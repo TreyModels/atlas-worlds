@@ -45,6 +45,7 @@ export function Home({ language }: { language: Language }) {
     </header>
     <Feature slug="guangzhou" language={language} large />
     <Feature slug="pinnacle-point" language={language} />
+    <Feature slug="cumulative-knowledge" language={language} />
     {shelves.map(shelf => <section key={shelf.id} className="wide home-shelf" id={`home-${shelf.id}`}>
       <h2><a href={`${base}#shelf-${shelf.id}`}>{c(shelf.label)}</a></h2>
       <p className="shelf-blurb">{shelf.blurb}</p>
