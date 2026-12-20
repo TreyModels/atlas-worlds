@@ -1,147 +1,145 @@
-// The Ecology of Cumulative Technological Knowledge.
-// Every number points at the pinnacle-point-models repo, branch explore/ecology-acquisition-theory,
-// at the pinned commit below. Model years are not calibrated to real dates.
+// The Ecology of Cumulative Technological Knowledge (v2, incorporating Astra's Dec 20 follow-up suite).
+// Every number points at pinnacle-point-models, branch explore/ecology-acquisition-theory, at COMMIT below.
+// Model years and practice costs are hypothetical and not calibrated to real dates.
 import type { Num, Project, Source } from '../types'
 
-const COMMIT = 'd94e0b34a37e9e279aa2cf32815e380a40f663e0'
+const COMMIT = '327d778416f724ae537b93093ea77674f49c0b85'
 const BASE = 'publication/theory/'
+const FREAD = `${BASE}followups/README.md`
+const FCOST = `${BASE}followups/study/cost_summary.csv`
 const T1 = `${BASE}results/hidalgo_three_way_v1/test1_REPORT.md`
 const T2B = `${BASE}results/hidalgo_three_way_v1/test2b_REPORT.md`
-const T3 = `${BASE}results/hidalgo_three_way_v1/test3_REPORT.md`
 const V3 = `${BASE}results/three_way_juvenility_v3/REPORT.md`
 const CHAINS = `${BASE}empirical/directed_chains_REPORT.md`
+const MSV2 = `${BASE}manuscript/unified/manuscript_v2.md`
 
 const src = (path: string, locator: string): Source => ({ repo: 'pinnacle-point-models', commit: COMMIT, path, locator })
 const num = (value: number, display: string, path: string, locator: string, unit?: string): Num => ({ value, display, unit, source: src(path, locator) })
 const blob = (path: string) => `https://github.com/TreyModels/pinnacle-point-models/blob/${COMMIT}/${path}`
 
-// Exact verbatim lines from pinned reports for source checking.
-const T3_N25_T0 = '| `tau0_free` | 25 | 0.881 (0.02) | 0.524 (0.00) | 0.834 (0.00) | 0.905 | 0.969 | 1.21 |'
-const T3_N25_T10 = '| `tau10_free` | 25 | 0.909 (0.02) | 0.687 (0.00) | 0.983 (0.04) | 0.943 | 0.997 | 2.04 |'
-const T3_N25_MOD = '| `tau10_moderate` | 25 | 0.892 (0.04) | 0.714 (0.00) | 0.974 (0.00) | 0.948 | 0.996 | 1.97 |'
-const T3_N10_T0 = '| `tau0_free` | 10 | 0.492 (0.00) | 0.010 (0.00) | 0.079 (0.00) | 0.553 | 0.640 | 0.08 |'
-const T3_INTER_FREE = '| `(spec_needed - gen) × (tau10_free - tau0)` | `+0.1204` | `[+0.0832, +0.1602]` |'
-const T3_INTER_MOD = '| `(spec_needed - gen) × (tau10_mod - tau0)` | `+0.1280` | `[+0.0908, +0.1664]` |'
-const T3_INDIV = 'boosts an individual specialist\'s adult mastery rate from `0.630–0.631` to **`0.898`** (`+0.27`), whereas a generalist\'s all-6 adult mastery rate rises only from `0.090` to **`0.128`**'
-const T1_B4 = '| 4 | 0.577–0.585 | 0.758–0.765 | 0.758–0.765 | 1.00 | 1.00 | 1.00 → 1.00 |'
-const T1_B5 = '| 5 | 0.142–0.153 | 0.188–0.195 | 0.145–0.155 | 0.00 | 0.00 | 0.18–0.58 → 1.00 |'
+// Exact verbatim lines from pinned reports/CSVs for check:numbers verification.
+const F_N40_0 = 'check,40,-1,0,0.9873600,0.9873600,0.1500000,0.1500000,0.4000000,0.4000000,2.5524100,3.8286150,200'
+const F_N40_10 = 'check,40,-1,10,0.9994800,0.9951100,0.8700000,0.3000000,0.9350000,0.5750000,3.7315100,5.5972650,200'
+const F_N25_SPEC_0 = 'check,25,-1,0,0.8268700,0.8268700,0.0000000,0.0000000,0.0000000,0.0000000,1.1821600,1.7732400,200'
+const F_N25_SPEC_10 = 'check,25,-1,10,0.9731200,0.9132200,0.0250000,0.0000000,0.1150000,0.0050000,1.9508500,2.9262750,200'
+const F_N25_SEQ_0 = 'check,25,0,0,0.8796800,0.8796800,0.0350000,0.0350000,0.1250000,0.1250000,0.4282087,0.4282087,200'
+const F_N25_SEQ_10 = 'check,25,0,10,0.9144400,0.9144200,0.0400000,0.0400000,0.1550000,0.1550000,0.4951308,0.4951308,200'
+const F_N25_FLEX_10 = 'check,25,6,10,1.0000000,0.9999600,1.0000000,0.9950000,1.0000000,0.9950000,2.2993475,2.3406967,200'
+const F_CROSSOVER = 'The change was 11.15 points (95% paired bootstrap interval 9.05 to 13.27). Restricting production to adults left a difference of −0.12 points with support'
+const F_BACKUP = 'moving from one flexible skill to two raised continuity from 32% to 97% with 1% annual loss plus upkeep and switching costs. In an exploratory scenario where keeping two skills exceeded ordinary practice time, continuity fell from 91% to 75%.'
+const F_SCALE6 = 'For six four-step specialties, 42 people reached 92.5% continuity with support and 33% without.'
+const F_LATEST = 'The latest study contains 47,920 simulated histories.'
 const T1_HYST = 'Mean difference: **`+0.0004`**, range **`[-0.0045, +0.0070]`**'
-const T1_CROWD = 'For **`b* = 5`**, only ~15% of adults hold `a1`, so provisioning youths consumes **38.5–51.6%** of all adult teaching slots'
-const T1_TAU_PEAK = 'peak lift **`+0.1858` to `+0.1872`** at `b*=4`'
-const V3_GRID = 'The grid contains 4,800 calibration worlds and 28,800 validation worlds, 50 per cell.'
 const V3_MOBILE = 'With informative fast-renewing traces, the strict-support youth change was +.1311 (.1278 to .1345).'
-const V3_TRACES = 'Informative traces gave .734 and .867. The difference-in-differences was +.0884 (.0802 to .0964).'
 const T2B_SHARED_N25 = '| `shared − disjoint` | 25 | 350 | +0.2697 [+0.2671, +0.2723] | +0.8242 [+0.8168, +0.8315] |'
-const T2B_SHARED_N100 = '| `shared − disjoint` | 100 | 350 | +0.2952 [+0.2931, +0.2972] | +0.8137 [+0.8094, +0.8179] |'
 const BOW_DISJOINT = '| MSA bow-and-arrow set | 64 | `disjoint` | 19 | **19** | 0.0% | 0.00 | 25 | **25** | 38.0 [32.0, 44.0] |'
 const BOW_LITHIC = '| MSA bow-and-arrow set | 64 | `lithic_fire_only` | 19 | **14** | 26.3% | 3.49 | 25 | **18** | 28.0 [23.0, 33.0] |'
 const BOW_FULL = '| MSA bow-and-arrow set | 64 | `full_hidalgo` | 19 | **3** | 84.2% | 11.18 | 25 | **5** | 6.0 [5.0, 8.0] |'
+const BOW_MED = 'yields a **median bow-and-arrow bottleneck of 5 phases**'
+const BOW_MED_LINE = 'an exhaustive ablation across all **512** subsets of organic intermediates (holding stone and fire fixed) gives a **median bow-and-arrow bottleneck of 5 phases**'
 
 const numbers = {
-  // Scale of the simulation program.
-  v3Validation: num(28800, '28,800', V3, V3_GRID, 'worlds'),
-  t1Worlds: num(4800, '4,800', T1, '96 cells × 50 seeds = 4,800 worlds', 'worlds'),
-  t2bWorlds: num(7200, '7,200', T2B, '144 cells × 50 seeds = 7,200 worlds', 'worlds'),
-  t3Worlds: num(9000, '9,000', T3, '(9,000 worlds; 180 cells × 50 seeds `203001–203050`)', 'worlds'),
+  // Follow-up scale & headline continuity at N=40.
+  latestRuns: num(47920, '47,920', FREAD, F_LATEST, 'runs'),
+  runsPerCond: num(200, '200', FREAD, 'Each point has 200 runs.', 'runs'),
+  band40: num(40, '40', FCOST, F_N40_0, 'people'),
+  availN40NoSup: num(98.7, '98.7%', FCOST, F_N40_0, '%'),
+  contN40NoSup: num(15, '15%', FCOST, F_N40_0, '%'),
+  contN40SupAll: num(87, '87%', FCOST, F_N40_10, '%'),
+  contN40SupAdult: num(30, '30%', FCOST, F_N40_10, '%'),
+  // Fair pooling crossover at N=25.
+  band25: num(25, '25', FCOST, F_N25_SPEC_0, 'people'),
+  specN25NoSup: num(82.7, '82.7%', FCOST, F_N25_SPEC_0, '%'),
+  seqN25NoSup: num(88.0, '88.0%', FCOST, F_N25_SEQ_0, '%'),
+  specN25Sup: num(97.3, '97.3%', FCOST, F_N25_SPEC_10, '%'),
+  seqN25Sup: num(91.4, '91.4%', FCOST, F_N25_SEQ_10, '%'),
+  flexN25Sup: num(100, '100%', FCOST, F_N25_FLEX_10, '%'),
+  shiftN25: num(11.15, '+11.15 percentage points', FREAD, F_CROSSOVER, 'pp'),
+  adultDiffN25: num(-0.12, '−0.12 percentage points', FREAD, F_CROSSOVER, 'pp'),
+  // Population scaling & backup-skill trade-off.
+  scale42Cont: num(92.5, '92.5%', FREAD, F_SCALE6, '%'),
+  scale42NoSup: num(33, '33%', FREAD, F_SCALE6, '%'),
+  backupLow: num(32, '32%', FREAD, F_BACKUP, '%'),
+  backupHigh: num(97, '97%', FREAD, F_BACKUP, '%'),
+  overloadHigh: num(91, '91%', FREAD, F_BACKUP, '%'),
+  overloadLow: num(75, '75%', FREAD, F_BACKUP, '%'),
+  // Original prospective suites & craft repertoires.
   modelYears: num(1000, '1,000', T1, 'Horizon:** 1,000 years', 'model years'),
-  // Test 3: The 25-person specialization crossover (M=6, k_mod=4, N=25).
-  band25: num(25, '25', T3, T3_N25_T0, 'people'),
-  genTau0: num(88.1, '88.1%', T3, T3_N25_T0, '%'),
-  specTau0: num(83.4, '83.4%', T3, T3_N25_T0, '%'),
-  genTau10: num(90.9, '90.9%', T3, T3_N25_T10, '%'),
-  specTau10: num(98.3, '98.3%', T3, T3_N25_T10, '%'),
-  specTau10Mod: num(97.4, '97.4%', T3, T3_N25_MOD, '%'),
-  genTau10Mod: num(89.2, '89.2%', T3, T3_N25_MOD, '%'),
-  crossoverFree: num(12.0, '+12.0 percentage points', T3, T3_INTER_FREE, 'pp'),
-  crossoverMod: num(12.8, '+12.8 percentage points', T3, T3_INTER_MOD, 'pp'),
-  specIndivLow: num(63, '63%', T3, T3_INDIV, '%'),
-  specIndivHigh: num(90, '90%', T3, T3_INDIV, '%'),
-  tinyGen: num(49.2, '49.2%', T3, T3_N10_T0, '%'),
-  tinySpec: num(7.9, '7.9%', T3, T3_N10_T0, '%'),
-  // Test 1: Bottleneck cliff, zero hysteresis, slot crowding.
   hysteresis: num(0.0004, '+0.04 percentage points', T1, T1_HYST, 'pp'),
-  cliffB4: num(57.7, '57.7%', T1, T1_B4, '%'),
-  cliffB4Youth: num(75.8, '75.8%', T1, T1_B4, '%'),
-  cliffB5: num(14.2, '14.2%', T1, T1_B5, '%'),
-  tauPeakB4: num(18.7, '+18.7 percentage points', T1, T1_TAU_PEAK, 'pp'),
-  slotCrowdLow: num(38.5, '38.5%', T1, T1_CROWD, '%'),
-  slotCrowdHigh: num(51.6, '51.6%', T1, T1_CROWD, '%'),
-  // v3: Mobile workshop traces.
-  mobileTracesBase: num(73.4, '73.4%', V3, V3_TRACES, '%'),
-  mobileTracesYouth: num(86.7, '86.7%', V3, V3_TRACES, '%'),
   mobileStrictLift: num(13.1, '+13.1 percentage points', V3, V3_MOBILE, 'pp'),
-  // Test 2b: Endogenous surplus financing.
   surplusN25: num(27.0, '+27.0 percentage points', T2B, T2B_SHARED_N25, 'pp'),
-  surplusN100: num(29.5, '+29.5 percentage points', T2B, T2B_SHARED_N100, 'pp'),
-  // Directed Paleolithic chains.
   bowTotal: num(19, '19', CHAINS, BOW_DISJOINT, 'phases'),
   bowLithic: num(14, '14', CHAINS, BOW_LITHIC, 'phases'),
   bowFull: num(3, '3', CHAINS, BOW_FULL, 'phases'),
-  bowReduction: num(84.2, '84.2%', CHAINS, BOW_FULL, '%'),
+  bowMedian: num(5, '5', MSV2, BOW_MED_LINE, 'phases'),
+  bowSubsets: num(512, '512', MSV2, BOW_MED_LINE, 'subsets'),
 } satisfies Record<string, Num>
 const n = numbers
+void BOW_MED
 
 const project: Project = {
   slug: 'cumulative-knowledge',
   shelf: 'featured',
   order: 3,
-  question: { en: 'How do small human bands keep complex technologies alive: bigger groups, stepping-stone crafts, or a longer childhood?' },
-  answer: { en: `No single mechanism wins everywhere. Shared stepping-stone crafts govern whether a multi-step technology is learnable at all; extended juvenility delivers its largest lift near that threshold and reverses which social organization wins in a ${n.band25.display}-person band (pushing coordinated specialists from ${n.specTau0.display} to ${n.specTau10.display}, past generalists at ${n.genTau10.display}); and population size stabilizes rare crafts against stochastic loss.` },
-  why: { en: 'Three major traditions try to explain how early humans built and kept complex tools. Demography emphasizes band size and connectedness; capability-network theory emphasizes shared intermediate skills and workshop traces; human life-history theory emphasizes our unusually long, adult-supported childhood. Because each tradition usually builds its own model, they rarely meet on the same ground. We put all three inside one shared architecture—and tested the resulting bottleneck measure on six reconstructed Paleolithic tool chains.' },
+  question: { en: 'How can a small community preserve a complex technology when no one person knows the entire recipe?' },
+  answer: { en: `A group can make a tool almost every year and still lose the ability to make it several times in a millennium. In simulated bands of ${n.band40.display} people assigned to six specialties, the band could make the complete kit in ${n.availN40NoSup.display} of late years without extra early practice—yet only ${n.contN40NoSup.display} of runs kept it continuously for all ${n.modelYears.display} model years. Ten years of supported early practice raised uninterrupted continuity to ${n.contN40SupAll.display} when skilled young people could contribute, and to ${n.contN40SupAdult.display} when only adults could.` },
+  why: { en: 'Imagine that only one person in a foraging band knows how to prepare a compound adhesive. Adding more people helps if somebody can learn the recipe before that expert dies. Giving a young apprentice extra practice helps sooner if the group can use the apprentice’s work. Training a backup maker buys insurance, but keeping two demanding crafts current takes time. Rather than picking a single winning theory—demography, shared craft repertoires, or a long childhood—we put all of them into a many-model suite to see where they substitute for each other and where they fail together.' },
   literature: [
     { who: 'Henrich', year: '2004', claim: { en: 'Larger, better-connected populations have more skilled models to copy, protecting complex skills from drift and loss.' } },
-    { who: 'Hidalgo & Stojkoski', year: '2025', claim: { en: 'Economic and technological complexity travels along networks of shared capabilities; knowledge is non-fungible and concentrated in specialists ("personbytes") who must coordinate.' } },
-    { who: 'Kaplan et al.', year: '2000', claim: { en: 'Human brain expansion and skill-intensive foraging co-evolved with a long, adult-provisioned juvenile period that buys years of protected practice.' } },
+    { who: 'Hidalgo & Stojkoski', year: '2025', claim: { en: 'Technological complexity travels along networks of shared capabilities; knowledge is non-fungible and concentrated in specialists ("personbytes") who must coordinate.' } },
+    { who: 'Kaplan et al.', year: '2000', claim: { en: 'Human brain expansion and skill-intensive foraging co-evolved with a long, adult-provisioned juvenile period.' } },
+    { who: 'Page', year: '2018', claim: { en: 'Using multiple simplified models reveals where the same question changes meaning across scales and which assumptions drive disagreement.' } },
     { who: 'Lombard & Haidle', year: '2012', claim: { en: 'Middle Stone Age bow-and-arrow sets are modular, multi-component systems combining stone, wood, cordage, and compound adhesives.' } },
-    { who: 'Paige & Perreault', year: '2024', claim: { en: 'Paleolithic manufacturing sequences lengthen sharply in the Middle and Late Pleistocene, creating a testbed for how step count relates to learning bottlenecks.' } },
+    { who: 'Zollikofer et al.', year: '2024', claim: { en: 'Dental evidence from early Homo at Dmanisi shows extended growth evolved in mosaic fashion rather than appearing abruptly with modern humans.' } },
   ],
   howItWorks: {
     anim: 'schematic',
     steps: [
-      { en: `A band of 10 to 200 foragers lives for ${n.modelYears.display} model years (not calibrated to real dates) with constant expected adult learning lifespan so a longer childhood does not smuggle in extra lifetime.` },
-      { en: 'Each technology is a network of hidden recipe steps. What governs difficulty is not total step count, but the minimum-bottleneck jump (b*): the largest single leap of unlearned steps a newcomer must clear along the best stepping-stone path.' },
-      { en: 'Learners practice with a modest teaching boost, may leave durable workshop traces at camp, and in costed arms draw on a finite pool of adult teaching slots or household food surplus.' },
-      { en: `Four prospective simulation suites (${n.v3Validation.display} mobile-workshop validation worlds plus ${n.t1Worlds.display}, ${n.t2bWorlds.display}, and ${n.t3Worlds.display} worlds testing traps, endogenous surplus, and specialist division of labor) test where each mechanism dominates or reverses.` },
-      { en: 'An exact bottleneck solver then computes b* on six published Paleolithic operational chains—from Oldowan flakes to Middle Stone Age bow-and-arrow sets—with and without shared organic crafts.' },
+      { en: `Bands of 6 to 260 simulated foragers live for ${n.modelYears.display} model years (not calibrated to real dates) with constant expected lifespan so extra early practice does not smuggle in extra lifetime.` },
+      { en: 'Each technology is built from hidden recipe steps. Difficulty is governed not by total step count, but by the minimum-bottleneck jump: the hardest single leap of unlearned steps along the best stepping-stone path.' },
+      { en: 'We separate four outcomes: all-age vs. adult prevalence, late availability (share of final 500 years the group can produce the complete kit, allowing gaps and relearning), and uninterrupted 1,000-year continuity (zero missing years).' },
+      { en: `Across original prospective suites (mobile workshops, traps, surplus financing, solo vs. specialist mastery) and a ${n.latestRuns.display}-run follow-up study (${n.runsPerCond.display} runs per condition), we test fair team pooling, adult-only production, population scaling across 2–20 specialties, and backup-skill maintenance costs.` },
+      { en: `An exact set-accessibility solver then evaluates six reconstructed Paleolithic craft sets—including a ${n.bowSubsets.display}-subset ablation of perishable organic intermediates.` },
     ],
   },
   scenarios: {
     mode: 'mechanism-only',
-    outcome: { en: `Share of late model years in which a ${n.band25.display}-person band keeps all 6 modules of a complex technology alive (6 modules of 4 hidden steps each, 50 simulated worlds per setting). Extended juvenility flips which form of social organization wins.` },
+    outcome: { en: `Uninterrupted 1,000-year continuity at ${n.band40.display} people (assigned specialists, 6 four-step specialties, ${n.runsPerCond.display} runs each) and backup-skill trade-offs under supported early practice.` },
     worlds: [
-      { id: 'gen-tau0', assumption: { en: 'Generalists (every adult tries to learn all 6 modules), no extended juvenility' }, result: n.genTau0, tag: 'sim',
-        note: { en: 'Without a long childhood, generalists beat specialists because any single skilled adult covers the whole technology.' } },
-      { id: 'spec-tau0', assumption: { en: 'Coordinated specialists (each adult masters 1 scarce module), no extended juvenility' }, result: n.specTau0, tag: 'sim',
-        note: { en: `Specialists suffer weak-link fragility: if any 1 of the 6 modules goes unheld, the whole kit fails. In a tiny 10-person band, specialists collapse to ${n.tinySpec.display} vs ${n.tinyGen.display} for generalists.` } },
-      { id: 'gen-tau10', assumption: { en: 'Generalists, with 10-year extended juvenility' }, result: n.genTau10, tag: 'sim',
-        note: { en: `A 10-year juvenile practice window adds only 2.8 percentage points to generalists (${n.genTau10Mod.display} when youth support debits adult teaching slots).` } },
-      { id: 'spec-tau10', assumption: { en: 'Coordinated specialists, with 10-year extended juvenility' }, result: n.specTau10, tag: 'sim',
-        note: { en: `The same 10-year window lifts individual specialist mastery from ${n.specIndivLow.display} to ${n.specIndivHigh.display}, pushing band-level survival to ${n.specTau10.display} free or ${n.specTau10Mod.display} slot-costed—a ${n.crossoverFree.display} (${n.crossoverMod.display} costed) crossover in favor of specialization.` } },
+      { id: 'n40-no-sup', assumption: { en: '40 assigned specialists, no extra early practice' }, result: n.contN40NoSup, tag: 'sim',
+        note: { en: `Even though the group can make the tool in ${n.availN40NoSup.display} of late years, 85% of runs suffer at least one gap where a specialty disappears.` } },
+      { id: 'n40-sup-all', assumption: { en: '40 assigned specialists, 10-year supported practice (all skilled ages contribute)' }, result: n.contN40SupAll, tag: 'sim',
+        note: { en: 'Supported early practice raises uninterrupted 1,000-year continuity by +72 percentage points when skilled adolescents can contribute to production.' } },
+      { id: 'n40-sup-adult', assumption: { en: '40 assigned specialists, 10-year supported practice (adults-only production)' }, result: n.contN40SupAdult, tag: 'sim',
+        note: { en: 'If only adults (age 10+) can contribute to production, continuity falls back to 30%—showing how strongly the payoff depends on adolescent participation.' } },
+      { id: 'backup-mid', assumption: { en: '40 flexible learners with 2 backup skills (modest upkeep + 1% annual loss)' }, result: n.backupHigh, tag: 'sim',
+        note: { en: `Adding a backup craft lifts continuity from ${n.backupLow.display} to ${n.backupHigh.display} when upkeep is affordable—but drops it from ${n.overloadHigh.display} to ${n.overloadLow.display} when keeping two skills exceeds ordinary practice time.` } },
     ],
-    caveat: { en: `All four worlds hold band size at ${n.band25.display}, expected learning lifespan constant, and the 6 modules identical. In the broader suites, lowering the bottleneck jump from 5 to 4 lifts prevalence from ${n.cliffB5.display} to ${n.cliffB4.display} (${n.cliffB4Youth.display} with extended juvenility, peak lift ${n.tauPeakB4.display}), with zero starting-state hysteresis (${n.hysteresis.display}). Inside a 5-step wall, slot-costed youth care consumes ${n.slotCrowdLow.display}–${n.slotCrowdHigh.display} of adult teaching slots and cancels the youth lift. On reconstructed Paleolithic chains, full lithic-and-organic scaffolding cuts a ${n.bowTotal.display}-phase bow-and-arrow set to a bottleneck of ${n.bowFull.display} (${n.bowReduction.display} drop), versus ${n.bowLithic.display} when stone and fire alone are shared.` },
+    caveat: { en: `At ${n.band25.display} people with fair team pooling, slot-costed early practice flips assigned specialists from trailing fixed-sequence teams (${n.specN25NoSup.display} vs. ${n.seqN25NoSup.display}) to leading them (${n.specN25Sup.display} vs. ${n.seqN25Sup.display}; shift ${n.shiftN25.display}), yet adult-only production eliminates the gap (${n.adultDiffN25.display}) and flexible learners targeting scarce skills reach ${n.flexN25Sup.display} under both schedules. Across 2 to 20 specialties, the first tested band size reaching 90% continuity scales smoothly with complexity (for 6 specialties: 42 people reaches ${n.scale42Cont.display} with support vs. ${n.scale42NoSup.display} without)—there is no universal prehistoric population cutoff.` },
   },
-  matters: { en: `The debate between demography, capability scaffolding, and human life history is not a winner-take-all contest—it is a conditional division of labor. Stepping-stone crafts decide whether a technology sits on the learnable side of the cliff and generate the surplus that finances youth support (+${n.surplusN25.display.slice(1)} funded youth-years in ${n.band25.display}-person bands, +${n.surplusN100.display.slice(1)} in 100-person bands). Near that cliff, a long childhood does something more consequential than speeding up individuals: it flips the viability of specialist division of labor in foraging-scale bands and pairs with mobile workshop traces (${n.mobileTracesBase.display} to ${n.mobileTracesYouth.display}; ${n.mobileStrictLift.display} even under strict support costs). And because perishable organic crafts—cordage, adhesives, wooden shafts—carry most of the bottleneck reduction on Paleolithic tool chains, stone-only records systematically understate how scaffolded prehistoric learning really was.` },
+  matters: { en: `Separating how often a group can make a tool from whether it ever loses a specialty resolves why demography, shared craft repertoires, and early practice look decisive in different models. Shared crafts keep a technology on the learnable side of the cliff (with zero starting-state hysteresis, ${n.hysteresis.display}) and generate the surplus that pays for youth support (+${n.surplusN25.display.slice(1)} funded youth-years in ${n.band25.display}-person bands). Mobile workshop traces reinforce early practice (${n.mobileStrictLift.display} strict-support lift). And on reconstructed Paleolithic craft repertoires, omitting perishable organic crafts leaves a ${n.bowTotal.display}-phase bow-and-arrow set at ${n.bowLithic.display} phases under stone and fire alone, versus a median of ${n.bowMedian.display} phases across ${n.bowSubsets.display} organic-intermediate subsets (${n.bowFull.display} for the full repertoire).` },
   unsure: [
-    { en: 'Model years are not calibrated to calendar time, and archaeological operational phases are not directly commensurable with simulated 5-option search steps; the chain analysis is a structural demonstration, not a measured prehistoric search space.' },
-    { en: 'In the mobile-workshop suite, front-loaded youth practice beats an equal-grant adult apprenticeship largely because youths actually use more of their practice grants before dying or mastering the craft; it is a policy contrast, not an equal-used-budget timing proof.' },
-    { en: 'Workshop traces in the model are assumed accurate and free to inspect; our companion Pinnacle Point runs show that noisy or misleading traces can erode their own benefit.' },
-    { en: 'Specialist coordination assumes newcomers can see which module is scarcest in their band. Random, uncoordinated specialization performs far worse in small groups.' },
-    { en: 'The manuscript is currently a working paper being circulated for specialist feedback prior to preprint posting.' },
+    { en: 'Model years, attempt budgets, and skill-forgetting rates are hypothetical and not calibrated to calendar dates or ethnographic calories; never read 42 people as an empirical prehistoric minimum.' },
+    { en: 'In the code, supported early practice adds 12 extra annual attempts (24/yr vs. 12/yr) while the baseline 12 remain charged to the personal budget, and holding expected lifespan fixed slightly raises adult mortality hazard. The models do not isolate a biological learning advantage or explain why childhood evolved.' },
+    { en: 'Flexible scarce-skill targeting outperforms rigid specialization only when learners have free, accurate information about which skills the group currently lacks.' },
+    { en: 'The craft-repertoire solver tracks changes in mastered component sets and does not enforce prerequisite ordering within a craft; operational phases are not directly commensurable with simulated five-option search steps.' },
+    { en: 'All simulated groups are closed; seasonal aggregation and restoration of missing crafts from neighboring bands remain open tests.' },
   ],
   explore: [
     { label: { en: 'Companion page: Pinnacle Point—why were early skills so easy to lose?' }, href: 'pinnacle-point/' },
-    { label: { en: 'Download the full paper (PDF, 21 pages, with figures and technical appendices)' }, href: 'research/cumulative-knowledge/Ecology_of_Cumulative_Technological_Knowledge.pdf' },
-    { label: { en: 'Download the full paper (Word DOCX)' }, href: 'research/cumulative-knowledge/Ecology_of_Cumulative_Technological_Knowledge.docx' },
+    { label: { en: 'Download the revised working paper (PDF, 18 pages, 7 figures, appendices)' }, href: 'research/cumulative-knowledge/Ecology_of_Cumulative_Technological_Knowledge.pdf' },
+    { label: { en: 'Download the revised working paper (Word DOCX)' }, href: 'research/cumulative-knowledge/Ecology_of_Cumulative_Technological_Knowledge.docx' },
   ],
   readMore: [
-    { label: { en: 'Test 1 report: capability traps, bottleneck cliffs, and slot crowding (4,800 worlds)' }, href: blob(T1) },
-    { label: { en: 'Test 2b report: endogenous surplus financing of extended juvenility (7,200 worlds)' }, href: blob(T2B) },
-    { label: { en: 'Test 3 report: specialist division of labor and the 25-person crossover (9,000 worlds)' }, href: blob(T3) },
-    { label: { en: 'Mobile workshop traces and life-history controls (28,800 validation worlds)' }, href: blob(V3) },
-    { label: { en: 'Directed Paleolithic tool-chain bottleneck analysis (6 technologies)' }, href: blob(CHAINS) },
+    { label: { en: 'Follow-up study overview: availability, continuity, band sizes, and backup costs' }, href: blob(FREAD) },
+    { label: { en: 'Cross-model synthesis: what survives across the simulation suites' }, href: blob(`${BASE}followups/study/synthesis.md`) },
+    { label: { en: 'Test 1 report: capability cliffs, zero hysteresis, and mentor-slot crowding' }, href: blob(T1) },
+    { label: { en: 'Test 2b report: endogenous surplus financing of early practice' }, href: blob(T2B) },
+    { label: { en: 'Mobile workshop traces and life-history controls (v3 validation)' }, href: blob(V3) },
+    { label: { en: 'Reconstructed Paleolithic craft repertoire summary' }, href: blob(CHAINS) },
   ],
   changelog: [
-    { date: '2026-12-20', text: { en: 'Added the unified working paper (PDF and Word), four new prospective simulation suites, and the directed Paleolithic tool-chain bottleneck analysis.' } },
+    { date: '2026-12-20', text: { en: 'Revised the working paper and page to lead with availability vs. uninterrupted continuity (15% → 87% at 40 people, 30% adults-only), fair 25-person team pooling, 2–20 specialty population curves, backup-skill upkeep vs. overload, and the 512-subset Paleolithic repertoire ablation.' } },
   ],
   numbers,
 }
