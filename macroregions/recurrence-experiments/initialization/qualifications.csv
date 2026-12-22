@@ -1,0 +1,17 @@
+region,family,level,map_seed,seed,qualified,qualification_time
+Europe,control,0,0,101,False,
+Europe,control,0,0,102,False,
+Europe,control,0,0,103,False,
+Europe,control,0,0,104,False,
+Europe,control,0,0,105,False,
+Europe,control,0,0,106,False,
+Europe,control,0,0,107,False,
+Europe,control,0,0,108,False,
+East Asia,control,0,0,101,True,945.0
+East Asia,control,0,0,102,True,660.0
+East Asia,control,0,0,103,True,545.0
+East Asia,control,0,0,104,True,540.0
+East Asia,control,0,0,105,True,600.0
+East Asia,control,0,0,106,True,575.0
+East Asia,control,0,0,107,True,515.0
+East Asia,control,0,0,108,True,670.0

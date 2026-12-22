@@ -1,0 +1,6 @@
+region,branch,n,durable_footprints,recoveries,median_endpoint_overlap,mean_collection_ratio,million_durable
+East Asia,reset_network,8,0,0.0,0.385253322710323,0.9346705455247423,4
+East Asia,reset_no_network,8,0,0.0,0.385253322710323,0.8808159421672245,4
+East Asia,retain_network,8,0,0.0,0.385253322710323,0.9677868880360833,4
+East Asia,retain_no_network,8,0,0.0,0.385253322710323,0.9387187821046428,4
+East Asia,undisturbed,8,8,,0.9633997303567645,0.9777881891308453,8

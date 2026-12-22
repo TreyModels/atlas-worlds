@@ -1,0 +1,40 @@
+{
+  "parent_commit": "c12e41e7637222258e84d26e6a497219a9d61a77",
+  "generated_utc": "2026-12-22T08:30:36.040821+00:00",
+  "python": "3.10.2",
+  "numpy": "1.24.3",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "workers": 3,
+  "initialization_runs": 304,
+  "collapse_branches": 40,
+  "selected_states": {
+    "Europe": 0,
+    "East Asia": 8
+  },
+  "dynamic_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "map_seeds": [
+    501,
+    502,
+    503
+  ],
+  "tests_passed": 14,
+  "input_sha256": {
+    "macroregions/economy/Europe-cells.npz": "649a1f220c9b6dca27bc68160edd8839387457572f0bef1a6bbe593b83c39192",
+    "macroregions/economy/East Asia-cells.npz": "451a50b96fe26eb6cf48596f8a4a783cfacc7f7cf66bd395baf84bbd8088d01d",
+    "macroregions/economy/communities/run_local.py": "b0e9096edda06d10144b1cdb7366391f4044510f362ed1dae46b2a64bc51bdaf",
+    "macroregions/recurrence.csv": "29128655314195285370c6af289ec6ada7bfccb3e070026361549dad5c1dab28"
+  },
+  "literature_source_records": 21,
+  "published_checkpoint_manifest_verified": 327,
+  "published_checkpoint_modified": false
+}

@@ -1,0 +1,40 @@
+{
+  "region": "East Asia",
+  "family": "control",
+  "level": 0,
+  "map_seed": 0,
+  "seed": 107,
+  "focal": 3,
+  "elapsed": 515,
+  "branch": "reset_no_network",
+  "successor_ids": [
+    3,
+    32,
+    33,
+    34
+  ],
+  "footprint_km2": 1070999.9999999804,
+  "footprint_domain_km2": 1070999.9999999804,
+  "split": [
+    {
+      "polity_id": 3,
+      "inside_share": 0.25023342670401616,
+      "domain_share": 0.25023342670401616
+    },
+    {
+      "polity_id": 32,
+      "inside_share": 0.2502334267040148,
+      "domain_share": 0.2502334267040148
+    },
+    {
+      "polity_id": 33,
+      "inside_share": 0.2502334267040127,
+      "domain_share": 0.2502334267040127
+    },
+    {
+      "polity_id": 34,
+      "inside_share": 0.24929971988795627,
+      "domain_share": 0.24929971988795627
+    }
+  ]
+}

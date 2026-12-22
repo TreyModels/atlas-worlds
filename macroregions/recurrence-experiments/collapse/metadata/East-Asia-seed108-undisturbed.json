@@ -1,0 +1,22 @@
+{
+  "region": "East Asia",
+  "family": "control",
+  "level": 0,
+  "map_seed": 0,
+  "seed": 108,
+  "focal": 3,
+  "elapsed": 670,
+  "branch": "undisturbed",
+  "successor_ids": [
+    3
+  ],
+  "footprint_km2": 1041465.0774349337,
+  "footprint_domain_km2": 1045999.9999999815,
+  "split": [
+    {
+      "polity_id": 3,
+      "inside_share": 1.0,
+      "domain_share": 1.0
+    }
+  ]
+}
