@@ -1,0 +1,69 @@
+# What the bounded mechanism tests establish
+
+*22 December 2026 · exploratory model audit*
+
+The new tests narrow what we can claim about recurrent large states. Filling unassigned territory still produces larger endpoint states after matching the initial total of collectible revenue. Equalizing expansion-initiation distance reduces the China–Europe unity-duration gap under three decision rules, although its magnitude and the regional ordering depend on the rule. Preserving fiscal capability after fragmentation improves collections but does not restore territorial unity in the eight states examined. These are explanations of behavior within our models; none estimates the historical cause of Chinese reunification.
+
+The published-version audit also corrects the earlier account of the original paper. The profitable takeover deviation reproduces under the explicit allocation rule in the 2014 working paper. The 2018 journal article changes that formulation, and the same deviation does not establish that its proposed equilibrium fails. The journal article also discusses Byzantium explicitly and defines a narrower comparison of Western Europe and China proper than our current map windows. The earlier checkpoint remains frozen as an audit record; this report supersedes its broader interpretation of the equilibrium counterexample. [Version-specific audit](published-audit/README.md)
+
+## The comparison study already exists
+
+Fernández-Villaverde, Koyama, Lin and Sng’s *The Fractured-Land Hypothesis* appeared in the *Quarterly Journal of Economics* 138(2), 1173–1231, in 2023. It models conquest and secession on geographic cells and examines both terrain and the distribution of productive land. It already includes alternative starting states, regime shocks and attempts to account for Rome. Its discussion recognizes that Charles V’s common crown differs from a unified state and that strategic alliances, marriages and investments are missing from the model. Higher spatial resolution alone therefore cannot distinguish our project from this existing research program. [Published article](https://doi.org/10.1093/qje/qjad003), [author PDF](https://markkoyama.github.io/Papers/fracturedland.pdf), [replication archive](https://doi.org/10.7910/DVN/OSTVNR)
+
+Several other studies help separate the mechanisms we have been combining. Garfias and Sellars distinguish conquest from the transition to direct rule. Cantoni, Mohr and Weigand examine fiscal administrations and territorial consolidation within the Holy Roman Empire. Galindo-Silva shows how threats can interact with domestic conflict rather than automatically create a common interest in fiscal capacity. Hui’s comparative history treats balancing and domination as political strategies. These studies support asking separate questions about territorial acquisition, collection, coordination and survival; they do not supply interchangeable measures of hegemony. [Garfias and Sellars 2021](https://doi.org/10.1086/711175), [Cantoni, Mohr and Weigand 2024](https://doi.org/10.3982/ECTA20612), [Galindo-Silva 2020](https://doi.org/10.1111/ecpo.12155), [Hui 2005](https://doi.org/10.1017/CBO9780511614545)
+
+The [citation review](citation-review/REVIEW.md) records eight verified incoming journal citations to Ko, Koyama and Sng, plus four related works. A verified citation edge is not evidence of agreement or replication. The register states which citation passages remain unread. The bounded search did not verify a direct published replication or corrigendum; it cannot establish that none exists.
+
+The uploaded NBER Working Paper 27774 is dated September 2020 and revised August 2022. It already examines least-cost internal mobilization routes, uncertainty in geographic inputs, collapse cycles and Mediterranean exceptions. The published main text adds explicit 250 CE and Carolingian-shaped initializations that were not located in the upload. These overlaps further narrow our prospective contribution toward government identity and durable recovery of a fixed former footprint. [Version comparison and verified PDF locators](citation-review/UPLOADED-PAPER.md)
+
+The upload also contains a documentation discrepancy: on PDF page 79, the text gives a polity-specific shock probability of 1/200, or 0.005, while Figure 29's caption gives 0.02. This is not yet a demonstrated code error. Checking the replication archive would establish which value was executed before assessing whether the discrepancy affects the result.
+
+## Political coverage and the fiscal endowment
+
+The coverage experiment crosses the original political map and six previously constructed filled maps with different initial collection authority. The six maps combine two partition targets, 20,000 and 60,000 km², with three map realizations. Each map has eight dynamic seeds per region, followed for 2,000 years. Full-authority histories are reused from the previous initialization experiment. The complete design contains 320 histories: 112 reused and 208 new. Each map’s eight histories remain its denominator.
+
+Filling the map initially adds both governments and collectible revenue. To separate these, one new arm scales initial collection authority uniformly until the filled map has the same domain-total initial direct receipts as the original map. This matches the total at the initial date only. Receipts remain differently distributed across rulers, and subsequent authority recovery follows the existing rule. The experiment therefore tests whether an added initial fiscal total explains the fill result by itself.
+
+| Region | Original map: median endpoint leading-state area | Filled maps, matched initial receipts: range of six map medians |
+|---|---:|---:|
+| Europe | 0.962 million km² | 1.258–1.917 million km² |
+| East Asia | 2.761 million km² | 3.261–4.014 million km² |
+
+All six matched-total map medians exceed the original-map median in each region. Quartering initial authority on the original maps leaves their endpoint medians unchanged, although collections differ earlier in the run. The fill effect therefore survives removal of the extra initial total. This does not identify political coverage alone: the location and concentration of receipts, fragmentation, local-autonomy conditions and later revenue recovery still change together. [Every map and fiscal arm](coverage/summary.csv), [individual histories](coverage/outcomes.csv), [paired fill contrasts](coverage/fill-pairs.csv)
+
+The domain distinction matters particularly for Europe. Even after matching whole-domain receipts, initial receipts within the European reporting window are 2.356 times the original control's; East Asia's are 0.942 times its control's. Regional fiscal endowments have therefore not been held fixed. Coverage outcomes labelled durable formation mean continuous regional large-state presence, allowing the leading government's identity to change; the collapse experiment below imposes the stronger same-government requirement. [Independent coverage audit](COVERAGE-VALIDATION.md)
+
+## Expansion initiation and distance
+
+The separate twelve-district model measures years in which one government owns all twelve districts. This is a different outcome from million-km² state formation or historical hegemony. The new test uses eight fresh seeds, 109–116, three initiation rules, two threat profiles, two regions and natural versus equalized initiation distance: 192 histories. Candidate selection, conditional victory and other spatial channels retain their existing rules.
+
+Each alternative initiation rule matches the archived natural-map expected initial attempt volume before observing outcomes. Its parameters then remain fixed across years and the distance intervention. This controls an initial total, not the distribution or later rate of attempts. The resulting change in the China–Europe mean unity-duration gap is:
+
+| Threat profile | Archived multiplicative rule | Smooth logistic distance cost | Margin-only rule |
+|---|---:|---:|---:|
+| Concentrated | −555.0 years | −595.4 years | −181.3 years |
+| Distributed | −234.5 years | −163.4 years | −79.3 years |
+
+Equalization reduces the gap in all six comparisons, but the margin-only concentrated-pressure reduction is about one third of the archived reduction. Under distributed pressure, the natural-map margin-only rule already favors Europe. The directional intervention result survives these alternatives; neither its size nor the regional ranking is invariant to how governments initiate expansion. This tests the sensitivity of our initiation-channel result, not the historical predominance of that channel over victory, diplomacy or administration. [Full report and replay checks](route-robustness/REPORT.md)
+
+## Collection capability after collapse
+
+The collapse experiment starts from the same eight saved East Asian states that qualified in the earlier pilot. Each is divided into four successors, then followed for 500 years under sixteen combinations of retained/reset initial collection capacity, independent/coordinated transfers, ordinary/faster authority recovery and reset/preserved authority when immediate successors exchange territory. No European state qualified under the original selection rule. These 128 branches are paired interventions on eight selected states, not 128 independent observations or a regional comparison.
+
+Coordinated transfers operate on fixed synthetic jurisdictions within the former state. Conditional on ordinary cell transfers, each bidder has the same expected gross acquired area, but acquisitions can move a jurisdiction’s current common-owner portion together. This changes spatial correlation and permits interior transfers. It does not hold realized expansion, net growth or individual cell probabilities constant, and it is not a historical model of provincial consent. Faster recovery halves the authority-recovery time constant from 40 to 20 years; preservation retains authority when immediate successors exchange a cell.
+
+No branch placed 80% of the former in-window footprint under the same government for 50 observed years. Larger states did sometimes form: depending on treatment, three to five of the eight branches produced a government above one million km² for 50 observed years. A large state somewhere in the region is therefore a materially weaker outcome than durable reassembly of the former footprint. The endpoint median footprint share ranges from 32.3% to 40.8% across the sixteen treatments. [Treatment summaries](collapse-components/summary.csv), [individual outcomes](collapse-components/outcomes.csv)
+
+The fiscal effects are clearer than the territorial effects. Across paired branches, faster authority recovery raises the first-100-year mean collection ratio by an average 6.32 percentage points, and transfer preservation raises it by 1.55 points. Resetting initial capacity instead of retaining it lowers that ratio by 20.49 points. Each faster-recovery and preservation comparison raises early collections, but their mean endpoint footprint-share changes are respectively +0.68 and −1.94 points. These pooled averages give equal weight to each saved state and treatment background; they are descriptive factorial contrasts, not independent-sample causal estimates about history.
+
+The early collection ratio averages the 21 saved observations at years 0–100 inclusive. Full-follow-up collections average all 101 observations through year 500. Neither statistic is an integrated revenue flow.
+
+Coordinated transfers change endpoint footprint share by an average +0.54 points, with a median paired change of −1.50 points and individual changes ranging from −11.76 to +30.09 points. Their effect is heterogeneous and never meets the durable reassembly criterion. The experiment leaves open whether a different inherited institution could coordinate successors. What it establishes is narrower: improved collection and this particular transfer coordination rule are insufficient in these selected cases. [All paired contrasts, including contrary effects](collapse-components/paired.csv)
+
+## What to measure before extending the model
+
+The historical target should remain several separate series: directly governed area, the leading state’s share of a fixed region, and authority exercised over governments that retain local control. State identity must accompany each series so that restoration by the old government differs from consolidation by a successor. Dynasty foundation dates, conquest dates and effective integration dates should remain distinct, with uncertain transitions recorded as ranges. Our [historical codebook](../measurement-review/CODEBOOK.md) and [chronology](../measurement-review/CHRONOLOGY.md) begin this work; they do not yet constitute a complete 2,000-year panel.
+
+The next simulation comparison should reproduce one published Fractured-Land result from its archived code and inputs, then change one mechanism under a shared outcome definition. That would give the current coverage and collection findings a common baseline. Adding examinations, law, infrastructure or economic complexity now would introduce mechanisms for which we have neither comparable historical measurements nor an identified mapping into the model. The present batches stop at the declared finite design.
+
+The new work comprises 528 simulated histories or branches: 208 coverage histories, 192 district histories and 128 collapse branches. Another 112 coverage histories are reused, and the earlier undisturbed collapse controls remain available as maintenance benchmarks. Files and validation records are indexed in [README.md](README.md). The original checkpoint’s 327 manifest entries, the preceding recurrence experiment’s 554 entries and the measurement review’s 22 entries were all verified unchanged.

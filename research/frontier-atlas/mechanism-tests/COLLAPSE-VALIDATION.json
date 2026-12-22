@@ -1,0 +1,31 @@
+{
+  "runs": 128,
+  "transitions": 12800,
+  "bidder_records": 60647,
+  "maximum_absolute_expected_minus_ordinary_area": 1.0913936421275139e-11,
+  "matched_old_branches": 32,
+  "replay_method": "exact array equality for all common regional columns, all new polity columns, and every numeric endstate array",
+  "regional_replay_columns": [
+    "assigned_km2",
+    "elapsed",
+    "focal_footprint_share",
+    "footprint_collection_ratio",
+    "footprint_direct_collection",
+    "governed_population",
+    "inhabited_local_km2",
+    "largest_footprint_share",
+    "largest_id",
+    "largest_km2",
+    "population",
+    "relative_year",
+    "revenue",
+    "states",
+    "successors_footprint_share",
+    "trade_km2",
+    "tribute_km2",
+    "unassigned_km2"
+  ],
+  "budget_scope": "gross acquisitions before endogenous secession; per transition and per bidder conditional on ordinary draw",
+  "realized_equals_expected_required": false,
+  "issues": []
+}

@@ -1,0 +1,18 @@
+{
+  "region": "Europe",
+  "family": "fill",
+  "target": 20000,
+  "map_seed": 501,
+  "seed": 108,
+  "fiscal": "full",
+  "reused": true,
+  "initial_authority_scale": 1.0,
+  "original_domain_receipts": 812795.2213105508,
+  "initial_domain_receipts": 3327117.3703169907,
+  "initial_regional_receipts": 2578573.78524107,
+  "initial_assigned_inside": 6634050.542250738,
+  "trajectory": "macroregions/recurrence-experiments/initialization/runs/Europe-fill-20000-501-seed108.csv",
+  "trajectory_sha256": "83d1f217271cdafda531ce91723e324e3d0913fd25d9eb83a50ab2ca2ec1e5cc",
+  "map": "macroregions/recurrence-experiments/initialization/maps/Europe-fill-20000-501.npz",
+  "map_sha256": "db764351930c7f292c9496168f7a3133efeb16103c0bb316c6cbe9a261f2448c"
+}

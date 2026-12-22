@@ -1,0 +1,1369 @@
+{
+  "queried_work": "https://openalex.org/W2793828330",
+  "doi": "10.1111/iere.12270",
+  "reported_incoming_records": 121,
+  "retrieved_records": 100,
+  "query": "https://api.openalex.org/works?filter=cites:W2793828330&per-page=100",
+  "warning": "Incoming records include versions, duplicate works and potentially erroneous links; eight selected journal records are documented, not121independentstudies.",
+  "selected_records": [
+    {
+      "id": "https://openalex.org/W4313856386",
+      "doi": "https://doi.org/10.1093/qje/qjad003",
+      "title": "The Fractured-Land Hypothesis",
+      "publication_year": 2023,
+      "biblio": {
+        "volume": "138",
+        "issue": "2",
+        "first_page": "1173",
+        "last_page": "1231"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5005262715",
+            "display_name": "Jes\u00fas Fern\u00e1ndez\u2010Villaverde",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8323-3261",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8323-3261"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79576946",
+              "display_name": "University of Pennsylvania",
+              "ror": "https://ror.org/00b30xv10",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79576946"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jes\u00fas Fern\u00e1ndez-Villaverde",
+          "raw_affiliation_strings": [
+            "University of Pennsylvania , United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Pennsylvania , United States",
+              "institution_ids": [
+                "https://openalex.org/I79576946"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5001756990",
+            "display_name": "Mark Koyama",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1229-4398",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1229-4398"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162714631",
+              "display_name": "George Mason University",
+              "ror": "https://ror.org/02jqj7156",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162714631"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mark Koyama",
+          "raw_affiliation_strings": [
+            "George Mason University , United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "George Mason University , United States",
+              "institution_ids": [
+                "https://openalex.org/I162714631"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5087264370",
+            "display_name": "Youhong Lin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7186-7144",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7186-7144"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I191208505",
+              "display_name": "Xiamen University",
+              "ror": "https://ror.org/00mcjh785",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Youhong Lin",
+          "raw_affiliation_strings": [
+            "Xiamen University , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Xiamen University , China",
+              "institution_ids": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5039326435",
+            "display_name": "Tuan\u2010Hwee Sng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6374-0565",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6374-0565"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165932596",
+              "display_name": "National University of Singapore",
+              "ror": "https://ror.org/01tgyzw49",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165932596"
+              ]
+            }
+          ],
+          "countries": [
+            "SG"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Tuan-Hwee Sng",
+          "raw_affiliation_strings": [
+            "National University of Singapore , Singapore"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "National University of Singapore , Singapore",
+              "institution_ids": [
+                "https://openalex.org/I165932596"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1093/qje/qjad003",
+        "doi": "https://doi.org/10.1093/qje/qjad003",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1093/qje/qjad003",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S203860005",
+          "display_name": "The Quarterly Journal of Economics",
+          "issn_l": "0033-5533",
+          "issn": [
+            "0033-5533",
+            "1531-4650"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "ft50",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
+          ],
+          "host_organization_lineage_names": [
+            "Oxford University Press",
+            "University of Oxford"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Quarterly Journal of Economics",
+        "raw_type": "journal-article"
+      }
+    },
+    {
+      "id": "https://openalex.org/W2968441428",
+      "doi": "https://doi.org/10.1093/jeea/jvz032",
+      "title": "Geography and State Fragmentation",
+      "publication_year": 2019,
+      "biblio": {
+        "volume": "18",
+        "issue": "4",
+        "first_page": "1726",
+        "last_page": "1769"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5082348457",
+            "display_name": "Shuhei Kitamura",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7288-3074",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7288-3074"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98285908",
+              "display_name": "The University of Osaka",
+              "ror": "https://ror.org/035t8zc32",
+              "country_code": "JP",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98285908"
+              ]
+            }
+          ],
+          "countries": [
+            "JP"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Shuhei Kitamura",
+          "raw_affiliation_strings": [
+            "OSIPP, Osaka University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "OSIPP, Osaka University",
+              "institution_ids": [
+                "https://openalex.org/I98285908"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5005561205",
+            "display_name": "Nils\u2010Petter Lagerl\u00f6f",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8857-3262",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8857-3262"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I192455969",
+              "display_name": "York University",
+              "ror": "https://ror.org/05fq50484",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I192455969"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Nils-Petter Lagerl\u00f6f",
+          "raw_affiliation_strings": [
+            "York University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "York University",
+              "institution_ids": [
+                "https://openalex.org/I192455969"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1093/jeea/jvz032",
+        "doi": "https://doi.org/10.1093/jeea/jvz032",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1093/jeea/jvz032",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S165087003",
+          "display_name": "Journal of the European Economic Association",
+          "issn_l": "1542-4766",
+          "issn": [
+            "1542-4766",
+            "1542-4774"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "erih-plus",
+            "jufo-3",
+            "ki-jl-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
+          ],
+          "host_organization_lineage_names": [
+            "Oxford University Press",
+            "University of Oxford"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the European Economic Association",
+        "raw_type": "journal-article"
+      }
+    },
+    {
+      "id": "https://openalex.org/W2999768503",
+      "doi": "https://doi.org/10.1111/ecpo.12155",
+      "title": "External threats, political turnover, and fiscal capacity",
+      "publication_year": 2020,
+      "biblio": {
+        "volume": "32",
+        "issue": "3",
+        "first_page": "430",
+        "last_page": "462"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5044444517",
+            "display_name": "Hector Galindo\u2010Silva",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3865-538X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3865-538X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I233745408",
+              "display_name": "Pontificia Universidad Javeriana",
+              "ror": "https://ror.org/03etyjw28",
+              "country_code": "CO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I233745408"
+              ]
+            }
+          ],
+          "countries": [
+            "CO"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hector Galindo\u2010Silva",
+          "raw_affiliation_strings": [
+            "Department of Economics Pontificia Universidad Javeriana Bogota Colombia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3865-538X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Economics Pontificia Universidad Javeriana Bogota Colombia",
+              "institution_ids": [
+                "https://openalex.org/I233745408"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1111/ecpo.12155",
+        "doi": "https://doi.org/10.1111/ecpo.12155",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1111/ecpo.12155",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S197981039",
+          "display_name": "Economics and Politics",
+          "issn_l": "0954-1985",
+          "issn": [
+            "0954-1985",
+            "1468-0343"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "erih-plus",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Economics &amp; Politics",
+        "raw_type": "journal-article"
+      }
+    },
+    {
+      "id": "https://openalex.org/W3080499820",
+      "doi": "https://doi.org/10.1086/711175",
+      "title": "From Conquest to Centralization: Domestic Conflict and the Transition to Direct Rule",
+      "publication_year": 2020,
+      "biblio": {
+        "volume": "83",
+        "issue": "3",
+        "first_page": "992",
+        "last_page": "1009"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5087792088",
+            "display_name": "Francisco Garfias",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0332-3716",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0332-3716"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36258959",
+              "display_name": "University of California San Diego",
+              "ror": "https://ror.org/0168r3w48",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Francisco Garfias",
+          "raw_affiliation_strings": [
+            "University of California, San Diego"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California, San Diego",
+              "institution_ids": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5075035951",
+            "display_name": "Emily A. Sellars",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0388-1697",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0388-1697"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I32971472",
+              "display_name": "Yale University",
+              "ror": "https://ror.org/03v76x132",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I32971472"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Emily A. Sellars",
+          "raw_affiliation_strings": [
+            "Yale University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Yale University",
+              "institution_ids": [
+                "https://openalex.org/I32971472"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1086/711175",
+        "doi": "https://doi.org/10.1086/711175",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1086/711175",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S95650557",
+          "display_name": "The Journal of Politics",
+          "issn_l": "0022-3816",
+          "issn": [
+            "0022-3816",
+            "1468-2508"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "erih-plus",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310315672",
+          "host_organization_name": "University of Chicago Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315672",
+            "https://openalex.org/P4310315690"
+          ],
+          "host_organization_lineage_names": [
+            "University of Chicago Press",
+            "University of Chicago"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Journal of Politics",
+        "raw_type": "journal-article"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4402682940",
+      "doi": "https://doi.org/10.3982/ecta20612",
+      "title": "The Rise of Fiscal Capacity: Administration and State Consolidation in the Holy Roman Empire",
+      "publication_year": 2024,
+      "biblio": {
+        "volume": "92",
+        "issue": "5",
+        "first_page": "1439",
+        "last_page": "1472"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5061039550",
+            "display_name": "Davide Cantoni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2654-3519",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2654-3519"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210140326",
+              "display_name": "Centre for Economic Policy Research",
+              "ror": "https://ror.org/04jzmdh37",
+              "country_code": "GB",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210140326"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405290357",
+              "display_name": "CESifo",
+              "ror": "https://ror.org/02r4hqj19",
+              "country_code": "DE",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1340728805",
+                "https://openalex.org/I315704651",
+                "https://openalex.org/I4405290357",
+                "https://openalex.org/I8204097"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I8204097",
+              "display_name": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+              "ror": "https://ror.org/05591te55",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I8204097"
+              ]
+            }
+          ],
+          "countries": [
+            "DE",
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Davide Cantoni",
+          "raw_affiliation_strings": [
+            "CEPR",
+            "CESifo",
+            "Department of Economics, Ludwig-Maximilians-Universit\u00e4t Munich"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CEPR",
+              "institution_ids": [
+                "https://openalex.org/I4210140326"
+              ]
+            },
+            {
+              "raw_affiliation_string": "CESifo",
+              "institution_ids": [
+                "https://openalex.org/I4405290357"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Economics, Ludwig-Maximilians-Universit\u00e4t Munich",
+              "institution_ids": [
+                "https://openalex.org/I8204097"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028259048",
+            "display_name": "Cathrin Mohr",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-0014-3696",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-0014-3696"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I135140700",
+              "display_name": "University of Bonn",
+              "ror": "https://ror.org/041nas322",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I135140700"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cathrin Mohr",
+          "raw_affiliation_strings": [
+            "Department of Economics, Universit\u00e4t Bonn"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Economics, Universit\u00e4t Bonn",
+              "institution_ids": [
+                "https://openalex.org/I135140700"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5027379024",
+            "display_name": "Matthias Weigand",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5553-4152",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5553-4152"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I136199984",
+              "display_name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Matthias Weigand",
+          "raw_affiliation_strings": [
+            "Department of Economics, Harvard University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Economics, Harvard University",
+              "institution_ids": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.3982/ecta20612",
+        "doi": "https://doi.org/10.3982/ecta20612",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3982/ecta20612",
+        "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2024/09/01/The-Rise-of-Fiscal-Capacity-Administration-and-State-Consolidation-in-the-Holy-Roman-Empire/file/ecta200723.pdf",
+        "source": {
+          "id": "https://openalex.org/S95464858",
+          "display_name": "Econometrica",
+          "issn_l": "0012-9682",
+          "issn": [
+            "0012-9682",
+            "1468-0262"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "fnege-1-star",
+            "ft50",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Econometrica",
+        "raw_type": "journal-article"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4390267229",
+      "doi": "https://doi.org/10.1111/ecca.12508",
+      "title": "Social organizations and political institutions: why China and Europe diverged",
+      "publication_year": 2023,
+      "biblio": {
+        "volume": "91",
+        "issue": "362",
+        "first_page": "347",
+        "last_page": "382"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5110900731",
+            "display_name": "Joel Mokyr",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I111979921",
+              "display_name": "Northwestern University",
+              "ror": "https://ror.org/000e0be47",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111979921"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Joel Mokyr",
+          "raw_affiliation_strings": [
+            "Northwestern University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Northwestern University",
+              "institution_ids": [
+                "https://openalex.org/I111979921"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5083259949",
+            "display_name": "Guido Tabellini",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2272-4638",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2272-4638"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71209653",
+              "display_name": "Bocconi University",
+              "ror": "https://ror.org/05crjpb27",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71209653"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Guido Tabellini",
+          "raw_affiliation_strings": [
+            "Bocconi University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Bocconi University",
+              "institution_ids": [
+                "https://openalex.org/I71209653"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1111/ecca.12508",
+        "doi": "https://doi.org/10.1111/ecca.12508",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1111/ecca.12508",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ecca.12508",
+        "source": {
+          "id": "https://openalex.org/S108845946",
+          "display_name": "Economica",
+          "issn_l": "0013-0427",
+          "issn": [
+            "0013-0427",
+            "1468-0335"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "erih-plus",
+            "fnege-3",
+            "jufo-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Economica",
+        "raw_type": "journal-article"
+      }
+    },
+    {
+      "id": "https://openalex.org/W2756167278",
+      "doi": "https://doi.org/10.1146/annurev-polisci-050317-064428",
+      "title": "Violent Conflict and Political Development Over the Long Run: China Versus Europe",
+      "publication_year": 2018,
+      "biblio": {
+        "volume": "21",
+        "issue": "1",
+        "first_page": "341",
+        "last_page": "358"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5007800932",
+            "display_name": "Mark Dincecco",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2860-7069",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2860-7069"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27837315",
+              "display_name": "University of Michigan",
+              "ror": "https://ror.org/00jmfr291",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mark Dincecco",
+          "raw_affiliation_strings": [
+            "Department of Political Science, University of Michigan, Ann Arbor, Michigan 48109, USA;"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Political Science, University of Michigan, Ann Arbor, Michigan 48109, USA;",
+              "institution_ids": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5070673811",
+            "display_name": "Yuhua Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4311-5425",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4311-5425"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I136199984",
+              "display_name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yuhua Wang",
+          "raw_affiliation_strings": [
+            "Department of Government, Harvard University, Cambridge, Massachusetts 02138, USA;"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Government, Harvard University, Cambridge, Massachusetts 02138, USA;",
+              "institution_ids": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1146/annurev-polisci-050317-064428",
+        "doi": "https://doi.org/10.1146/annurev-polisci-050317-064428",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1146/annurev-polisci-050317-064428",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S8194976",
+          "display_name": "Annual Review of Political Science",
+          "issn_l": "1094-2939",
+          "issn": [
+            "1094-2939",
+            "1545-1577"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320373",
+          "host_organization_name": "Annual Reviews",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320373"
+          ],
+          "host_organization_lineage_names": [
+            "Annual Reviews"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Annual Review of Political Science",
+        "raw_type": "journal-article"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4395958233",
+      "doi": "https://doi.org/10.1016/j.jebo.2024.04.022",
+      "title": "Political fragmentation versus a unified empire in a Malthusian economy",
+      "publication_year": 2024,
+      "biblio": {
+        "volume": "222",
+        "issue": null,
+        "first_page": "284",
+        "last_page": "293"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5053478612",
+            "display_name": "Angus C. Chu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7196-1277",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7196-1277"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204512498",
+              "display_name": "University of Macau",
+              "ror": "https://ror.org/01r4q9n85",
+              "country_code": "MO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204512498"
+              ]
+            }
+          ],
+          "countries": [
+            "MO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Angus C. Chu",
+          "raw_affiliation_strings": [
+            "Department of Economics, University of Macau, Macao Special Administrative Region of China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Economics, University of Macau, Macao Special Administrative Region of China",
+              "institution_ids": [
+                "https://openalex.org/I204512498"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5113501644",
+            "display_name": "Pietro F. Peretto",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I170897317",
+              "display_name": "Duke University",
+              "ror": "https://ror.org/00py81415",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I170897317"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Pietro F. Peretto",
+          "raw_affiliation_strings": [
+            "Department of Economics, Duke University, Durham, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Economics, Duke University, Durham, United States",
+              "institution_ids": [
+                "https://openalex.org/I170897317"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5018575774",
+            "display_name": "Yuichi Furukawa",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6339-5535",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6339-5535"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I96679780",
+              "display_name": "Chuo University",
+              "ror": "https://ror.org/03qvqb743",
+              "country_code": "JP",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I96679780"
+              ]
+            }
+          ],
+          "countries": [
+            "JP"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yuichi Furukawa",
+          "raw_affiliation_strings": [
+            "Faculty of Economics, Chuo University, Tokyo, Japan"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6339-5535",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Economics, Chuo University, Tokyo, Japan",
+              "institution_ids": [
+                "https://openalex.org/I96679780"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1016/j.jebo.2024.04.022",
+        "doi": "https://doi.org/10.1016/j.jebo.2024.04.022",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.jebo.2024.04.022",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S62201805",
+          "display_name": "Journal of Economic Behavior & Organization",
+          "issn_l": "0167-2681",
+          "issn": [
+            "0167-2681",
+            "1879-1751"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "erih-plus",
+            "fnege-2",
+            "jufo-2",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Economic Behavior &amp; Organization",
+        "raw_type": "journal-article"
+      }
+    }
+  ]
+}

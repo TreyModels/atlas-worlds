@@ -1,0 +1,23 @@
+{
+  "parameters": {
+    "y": 1500.0,
+    "beta": 100.0,
+    "theta": 1.0,
+    "epsilon": 1e-07
+  },
+  "separation": 0.33471647504108476,
+  "left_capital": 0.33264176247945765,
+  "right_capital": 0.6673582375205424,
+  "candidate_spending": 11.203511866392912,
+  "candidate_payoff": 624.4813218595932,
+  "collapse_threshold_2014": 22.407023732785824,
+  "deviation_spending": 22.407023832785825,
+  "deviation_payoff_2014": 997.925282956968,
+  "deviation_gain_2014": 373.44396109737477,
+  "raw_equality_border": 0.667358239014344,
+  "published_border_upper_bound": 0.6673582375205424,
+  "deviation_is_outside_published_border_domain": true,
+  "analyst_capital_clipped_share": 0.6673582375205424,
+  "analyst_capital_clipped_payoff": 498.9626392377816,
+  "interpretation": "2014 counterexample reproduced; transfer to published game NOT established"
+}

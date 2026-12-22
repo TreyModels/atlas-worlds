@@ -1,0 +1,18 @@
+{
+  "region": "East Asia",
+  "family": "control",
+  "target": 0,
+  "map_seed": 0,
+  "seed": 106,
+  "fiscal": "full",
+  "reused": true,
+  "initial_authority_scale": 1.0,
+  "original_domain_receipts": 3245043.599944849,
+  "initial_domain_receipts": 3245043.599944849,
+  "initial_regional_receipts": 3218867.0299936854,
+  "initial_assigned_inside": 1931173.0699214935,
+  "trajectory": "macroregions/recurrence-experiments/initialization/runs/East-Asia-control-0-0-seed106.csv",
+  "trajectory_sha256": "203484d808d89146a250d6fe5bf1cf730a6800dc80646a03d77fefaa5e88c502",
+  "map": "macroregions/recurrence-experiments/initialization/maps/East-Asia-control-0-0.npz",
+  "map_sha256": "5fc87b7233cf9d5d4c485adb6da18e0a4212b62405721875e54464be91df3fa1"
+}

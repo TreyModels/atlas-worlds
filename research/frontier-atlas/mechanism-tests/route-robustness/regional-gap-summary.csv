@@ -1,0 +1,7 @@
+profile,rule,natural_gap,equalized_gap,gap_change
+concentrated,archived,743.375,188.375,-555.0
+concentrated,logistic,824.625,229.25,-595.375
+concentrated,margin_only,451.625,270.375,-181.25
+distributed,archived,150.875,-83.625,-234.5
+distributed,logistic,168.5,5.125,-163.375
+distributed,margin_only,-19.375,-98.625,-79.25

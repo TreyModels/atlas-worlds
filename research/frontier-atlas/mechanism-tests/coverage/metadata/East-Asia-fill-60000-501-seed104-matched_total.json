@@ -1,0 +1,18 @@
+{
+  "region": "East Asia",
+  "family": "fill",
+  "target": 60000,
+  "map_seed": 501,
+  "seed": 104,
+  "fiscal": "matched_total",
+  "reused": false,
+  "initial_authority_scale": 0.6437413052709952,
+  "original_domain_receipts": 3245043.599944849,
+  "initial_domain_receipts": 3245043.5999448486,
+  "initial_regional_receipts": 3031464.357070668,
+  "initial_assigned_inside": 8054326.281731204,
+  "trajectory": "research/frontier-atlas/mechanism-tests/coverage/runs/East-Asia-fill-60000-501-seed104-matched_total.csv",
+  "trajectory_sha256": "0badcd3dbccbc9e9bbb99c5f7058ac9af0825817a411c570dc76be39ae956271",
+  "map": "macroregions/recurrence-experiments/initialization/maps/East-Asia-fill-60000-501.npz",
+  "map_sha256": "29f035911bf4411c81082bfe705050e248edc528b41d460d921eda5c33cdd538"
+}

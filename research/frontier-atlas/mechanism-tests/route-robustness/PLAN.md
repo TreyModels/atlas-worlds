@@ -1,0 +1,17 @@
+# Expansion decisions and distance
+
+Declared before new simulation results. This test concerns the earlier twelve-district initiation finding, not all internal costs and not the fine-grid model. It runs 192 histories: eight fresh seeds 109–116, two regions, two severe threat profiles, three initiation rules and two attempt-distance arms, for 2,000 years. Reinvestment, coalitions and natural shocks remain on. Seven states initialize each history.
+
+Candidate selection, conditional victory, defender reach, absorption reach, administration, threat exposure and conflict resolution retain the archived natural-distance rules. Only distance supplied to the decision to attempt expansion changes between natural and equalized arms. Equalization retains the archived 2,000-km median inter-anchor route convention. The same existing random streams drive paired histories.
+
+1. Archived: baseline/stress/positive-margin pressure multiplied by attacker access.
+2. Margin only: same pressure without the extra access multiplier. Distance continues to affect the projected advantage used in the margin. A scalar adjusts initial volume.
+3. Logistic: sigmoid(intercept + 4*projected margin + log(access) + 2*current loss + 2*clipped local debt). This smooth alternative permits attempts below the archived positive-margin cutoff and incorporates distance as an additive cost in log odds.
+
+For each region and threat profile, fit the margin-only scalar and logistic intercept to the archived natural-map expected number of first-year attempts, pooled across these eight starting configurations. Use only the first-year pre-decision state and probabilities, never realized outcomes. Hold these fitted values fixed when distance is equalized and thereafter. Preserve both overall initial volume and its distribution diagnostics: matching the total does not match attempts by state or district. Conditional winning and candidate selection remain archived mechanisms, so this is bounded structural sensitivity, not an independent historical validation.
+
+Primary outputs are paired changes in unified years, first formation and endpoint states. Also report attempted actions, victories, eligible opportunities and expected first-year volume. Compare the China–Europe duration gap under natural and equalized attempt distances for each rule and profile. Do not select a preferred alternative from its regional ordering. All per-seed results and null comparisons are retained. No independent-event significance test will treat district decisions as independent historical observations.
+
+Validation: untouched archived source is loaded directly; a separately instrumented copy changes only the probability immediately before the original attempt draw. The default hook must reproduce selected archived 2,000-year histories, including attempts and wins. Test calibration matching, bounded probabilities, scalar monotonicity and source patch uniqueness. No full batch starts before the primary agent releases a compute slot.
+
+The checkout omits the two generated catchment CSVs. Copies retained in the earlier review workspace (`Documents/Codex/2026-12-22/review-treymodels-atlas-worlds-at-commit/research/frontier-atlas/model/hydraulic`) are copied into this experiment's `inputs` directory. The Geography loader's data-directory variable is redirected in memory, without editing the original module. Replay is the gate for accepting these inputs. Python `/Users/treymenefee/code/ooa-coast-vs-herds/.venv/bin/python` supplies existing SciPy 1.15.3; no package installation is needed.

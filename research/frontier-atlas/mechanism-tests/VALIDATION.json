@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-22",
+  "python": "3.10.2 (v3.10.2:a58ebcc701, Jan 13 2022, 14:50:16) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "numpy": "1.24.3",
+  "pandas": "2.3.3",
+  "fine_grid_workers": 1,
+  "blas_threads": 1,
+  "priority_nice": 10,
+  "new_histories_or_branches": 528,
+  "reused_coverage_histories": 112,
+  "unit_tests": {
+    "fine_grid": {
+      "tests": 5,
+      "passed": 5
+    },
+    "route": {
+      "tests": 3,
+      "passed": 3
+    }
+  },
+  "frozen_manifests": [
+    {
+      "manifest": "research/frontier-atlas/checkpoint/manifest.sha256",
+      "files": 327,
+      "mismatches": 0
+    },
+    {
+      "manifest": "macroregions/recurrence-experiments/manifest.sha256",
+      "files": 554,
+      "mismatches": 0
+    },
+    {
+      "manifest": "research/frontier-atlas/measurement-review/manifest.sha256",
+      "files": 22,
+      "mismatches": 0
+    }
+  ],
+  "independent_audits": [
+    "COVERAGE-VALIDATION.md",
+    "COLLAPSE-VALIDATION.md",
+    "route-robustness/VALIDATION.json"
+  ],
+  "uploaded_pdf": {
+    "path": "/tmp/codex-remote-attachments/01a29cd1-56c2-7913-a4ff-605f65806e52/515EF729-1DD3-4453-8A39-C8A17867AB60/1-fractured_land_NBER_w27774.pdf",
+    "bytes": 3408566,
+    "sha256": "d36d622e7f74ea8a4c87ebaba8a9cac0f104023088d2319e9e726aae110c302b"
+  },
+  "timing": {
+    "coverage_wall_seconds": 205.5,
+    "collapse_wall_seconds": null,
+    "route_wall_seconds": null,
+    "note": "Missing batch times were not instrumented; no performance inference."
+  }
+}

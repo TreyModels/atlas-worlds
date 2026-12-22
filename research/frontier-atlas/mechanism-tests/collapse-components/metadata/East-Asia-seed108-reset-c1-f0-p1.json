@@ -1,0 +1,23 @@
+{
+  "region": "East Asia",
+  "family": "control",
+  "level": 0,
+  "map_seed": 0,
+  "seed": 108,
+  "focal": 3,
+  "elapsed": 670,
+  "capacity": "reset",
+  "coordinated": true,
+  "fast_recovery": false,
+  "preserve_authority": true,
+  "successor_ids": [
+    3,
+    41,
+    42,
+    43
+  ],
+  "footprint_km2": 1041465.0774349337,
+  "district_target": 60000,
+  "district_seed": 501,
+  "districts": 22
+}

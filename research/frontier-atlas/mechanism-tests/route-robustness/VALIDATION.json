@@ -1,0 +1,32 @@
+{
+  "histories": 192,
+  "years": 2000,
+  "seeds": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "python": "3.10.2",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "workers": 1,
+  "priority_nice": 10,
+  "blas_threads": 1,
+  "calibration_max_absolute_error": 1.7763568394002505e-15,
+  "archived_replays": [
+    "china/concentrated/1007",
+    "europe/distributed/1007"
+  ],
+  "elapsed_wall_seconds": null,
+  "elapsed_note": "Not instrumented. Both sequential regional batches completed during the assigned compute slot; no inference uses execution time.",
+  "source_sha256": "a2358a6d160014f8e4a8b4cdd6d63a55dca45fb6f0812e127e1a8ea17aa62afa",
+  "input_sha256": {
+    "europe-catchments.csv": "e0ae6bead219388f280c3ba41b55b7466b1c7f3930792d45021579e48dc08b7c",
+    "china-catchments.csv": "6e019605c447efb582fd29eb5d190984d02d2a80801353520cb0788ff5c74fe4"
+  }
+}

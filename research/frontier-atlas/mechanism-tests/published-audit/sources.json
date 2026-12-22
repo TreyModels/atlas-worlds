@@ -1,0 +1,18 @@
+[
+  {
+    "label": "published",
+    "url": "https://markkoyama.github.io/Papers/unified_china_europe.pdf",
+    "local_cache": "/tmp/kks-published2018.pdf",
+    "version": "Version of record: International Economic Review 59(1), February2018, pp285\u2013327, 43PDFpages",
+    "bytes": 1831053,
+    "sha256": "9befbc75e4fc5969feaa4155135517493a8ba9036f28cc810e8fec216e34a510"
+  },
+  {
+    "label": "working2014",
+    "url": "https://hit-u.repo.nii.ac.jp/record/2057398/files/wp2014-7.pdf",
+    "local_cache": "/tmp/ko-koyama-sng-2014.pdf",
+    "version": "June2014 CEIworkingpaper2014-7, 41PDFpages including repository covers",
+    "bytes": 4906625,
+    "sha256": "722c21657c3485f6c6d3eb3360b15824c41924b1dc2b75f69d96d714dad9a005"
+  }
+]

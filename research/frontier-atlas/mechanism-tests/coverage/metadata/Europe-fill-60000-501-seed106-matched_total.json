@@ -1,0 +1,18 @@
+{
+  "region": "Europe",
+  "family": "fill",
+  "target": 60000,
+  "map_seed": 501,
+  "seed": 106,
+  "fiscal": "matched_total",
+  "reused": false,
+  "initial_authority_scale": 0.24429412336394726,
+  "original_domain_receipts": 812795.2213105508,
+  "initial_domain_receipts": 812795.2213105507,
+  "initial_regional_receipts": 629930.4223947225,
+  "initial_assigned_inside": 6634050.542250736,
+  "trajectory": "research/frontier-atlas/mechanism-tests/coverage/runs/Europe-fill-60000-501-seed106-matched_total.csv",
+  "trajectory_sha256": "3ae69677d75e2bd7d9da4c2e0e7a997b3850d554ffe2caa593803c9e6f9d995d",
+  "map": "macroregions/recurrence-experiments/initialization/maps/Europe-fill-60000-501.npz",
+  "map_sha256": "bb1de84be1a706816ebc73011fb5f1ed0be5ee3ff51439350cb6eaf78ac836c2"
+}
