@@ -1,0 +1,17 @@
+profile,region,internal,external,early,ending,mean_unified_years
+concentrated,china,0,0,21,12,1032.375
+concentrated,china,0,1,22,12,1022.625
+concentrated,china,1,0,17,9,793.0
+concentrated,china,1,1,16,9,818.125
+concentrated,europe,0,0,8,3,247.91666666666666
+concentrated,europe,0,1,8,4,264.5
+concentrated,europe,1,0,17,11,801.9583333333334
+concentrated,europe,1,1,14,12,848.125
+distributed,china,0,0,19,12,1162.2083333333333
+distributed,china,0,1,20,13,1192.5416666666667
+distributed,china,1,0,17,9,824.1666666666666
+distributed,china,1,1,17,8,860.5416666666666
+distributed,europe,0,0,15,11,840.375
+distributed,europe,0,1,14,10,740.9583333333334
+distributed,europe,1,0,21,14,1147.7916666666667
+distributed,europe,1,1,19,14,1123.375

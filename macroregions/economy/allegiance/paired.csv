@@ -1,0 +1,9 @@
+region,contrast,mean_change_km2,increases,decreases
+Europe,units only,97222.70385727867,23,1
+Europe,sea only,0.0,0,0
+Europe,both,98712.71879518912,23,1
+Europe,interaction,1490.0149379104598,1,0
+East Asia,units only,290728.9524835984,23,1
+East Asia,sea only,-3916.7835611707073,7,9
+East Asia,both,342268.8868008011,23,0
+East Asia,interaction,55456.71787837349,16,8

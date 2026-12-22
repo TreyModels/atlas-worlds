@@ -1,0 +1,86 @@
+archive 67 92439
+listings 32 []
+china original 20 24 13
+equal vs ref concentrated 1 4 1.1511108658298157
+equal vs ref distributed 0 4 1.1511108658298157
+                        first_unified        qin_like breakaways whole_absorptions seed
+                                  min median      sum       mean              mean size
+reinvest natural_shocks                                                                
+0        0                         53  135.0       31  19.875000         38.187500   48
+         1                         53  122.0       27  41.562500         72.604167   48
+1        0                         53  107.0       28  20.062500         38.729167   48
+         1                         53  110.5       25  41.895833         74.166667   48
+profile       arm              
+concentrated  strong_contingent    1393.88
+              strong_fixed         1403.94
+              zero                  749.53
+distributed   strong_contingent    1310.91
+              strong_fixed         1360.53
+              zero                  757.75
+Name: years_unified, dtype: float64
+cash concentrated 32 32 1 0 0 {'damage_only': 1362.40625, 'neither': 1393.875, 'treasury_and_damage': 1367.1875, 'treasury_only': 1398.65625}
+cash distributed 32 31 2 0 0 {'damage_only': 1307.1875, 'neither': 1310.90625, 'treasury_and_damage': 1293.78125, 'treasury_only': 1308.46875}
+control 406 237 406 388 21 5 18.0
+alliance 384 129 169
+crisis case
+no_alliances                 (96, 26)
+no_alliances_no_pandemics    (96, 14)
+Name: breakaways, dtype: object
+europe original 3 20 3
+equal vs ref concentrated 10 1 0.8024364703890077
+equal vs ref distributed 3 0 0.8024364703890077
+                        first_unified        qin_like breakaways whole_absorptions seed
+                                  min median      sum       mean              mean size
+reinvest natural_shocks                                                                
+0        0                         60  161.0       20  27.666667         47.833333   48
+         1                         60  129.5       30  51.291667         85.104167   48
+1        0                         58  105.5       29  27.562500         47.708333   48
+         1                         58   96.0       35  54.708333         90.604167   48
+profile       arm              
+concentrated  strong_contingent     627.44
+              strong_fixed          624.44
+              zero                  248.66
+distributed   strong_contingent    1330.09
+              strong_fixed         1369.69
+              zero                  771.62
+Name: years_unified, dtype: float64
+cash concentrated 32 24 0 0 0 {'damage_only': 566.125, 'neither': 627.4375, 'treasury_and_damage': 581.875, 'treasury_only': 627.4375}
+cash distributed 32 32 0 0 0 {'damage_only': 1253.875, 'neither': 1330.09375, 'treasury_and_damage': 1254.21875, 'treasury_only': 1330.5}
+control 225 200 221 203 17 0 20.0
+alliance 384 154 208
+crisis case
+no_alliances                 (96, 7)
+no_alliances_no_pandemics    (96, 0)
+Name: breakaways, dtype: object
+                              seed  largest_network  active_links
+arm                regime                                        
+no_spillovers      federated    32          5.15625      94.75000
+                   local        32          1.00000       0.00000
+                   pooled       32         22.75000     184.09375
+observed_geography federated    32          6.06250     100.18750
+                   local        32          1.00000       0.00000
+                   pooled       32         34.87500     226.37500
+integrals 0.55 0.5572949016875157 [(0.5572949016875157, False, 10.977988726115258), (0.5572949016875157, True, 5.683585166624024), (0.55, False, 10.977083333441652), (0.55, True, 5.682679773954708)]
+integrals 0.33264176247945765 0.26456824370018106 [(0.26456824370018106, False, 2.318719807129193), (0.26456824370018106, True, 2.318719807129193), (0.33264176247945765, False, 2.2165945408236825), (0.33264176247945765, True, 2.2165945408236825)]
+Quantity                                                 Computed        Paper  Check
+Empire capital                                           0.550000         0.55  OK
+Empire investment                                        0.500000          0.5  OK
+Empire tax rebate                                        0.250000         0.25  OK
+Empire shock income effect                              -5.432680      -5.4327  OK
+Each state's capital, measured from its frontier         0.332642      0.33264  OK
+Each state's investment                                 11.203512       11.204  OK
+Two-state shock damage                                   4.637440       4.6374  OK
+Shock income gap, using rounded components              -0.795300      -0.7953  OK
+Shock income gap under the literal physical-blocking equation: -6.090549
+Appendix A.6 parameters, no-threat continuation
+distance                 0.33471648
+left_seat                0.33264176
+right_seat               0.66735824
+equilibrium_spending     11.20351187
+equilibrium_payoff       624.48132186
+deviation_spending       22.40702396
+deviation_payoff         997.92527740
+deviation_gain           373.44395554
+gain_limit               373.44396558
+profitable_deviation     True
+Verified local optimality and the collapse-deviation threshold in 95 cases

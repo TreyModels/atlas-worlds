@@ -1,0 +1,9 @@
+# Inputs and replay
+
+Use the saved outputs directly for synthesis. To rebuild the original catchment inputs, download and unpack HydroBASINS level six for Asia and Europe, WorldClim 2.1 10-minute BIO and elevation archives, and follow [the parent runbook](../README.md). The two generated catchment source extracts can be rebuilt with model/hydraulic/prepare.py. To rebuild the new layers use the following sources.
+
+- Cliopatria v0.0.1 from [Zenodo](https://zenodo.org/records/13363121). Extract cliopatria.geojson from the release's inner ZIP. Pass its path to macroregions/run.py, the economy experiment with --source, and the historical footprint checks. Use repository root as cwd for the historical checks.
+- HYDE 3.2 TIFFs [1000 BCE](https://storage.googleapis.com/aqueduct30_v01/Y2019M07D22_RH_Hyde_Convert_Geotiff_V01/output_V01/output_V01/popd_1000BC.tif) and [0 AD](https://storage.googleapis.com/aqueduct30_v01/Y2019M07D22_RH_Hyde_Convert_Geotiff_V01/output_V01/output_V01/popd_0AD.tif) go in macroregions/economy. Both are necessary for rebuilding the 300 BCE density interpolation.
+- From the [WorldClim 2.1](https://www.worldclim.org/data/worldclim21.html) archives, copy wc2.1_10m_bio_1.tif, wc2.1_10m_bio_12.tif and wc2.1_10m_elev.tif into macroregions/economy/worldclim. The climate layer is a modern proxy. The distributed NPZs already contain the derived farm and density values.
+- Natural Earth 1:110m land and country data supply the study-region masks. The preliminary Ourednik basemap was inspected and superseded by Cliopatria; it does not initialize the simulations.
+- Python dependencies: numpy, scipy, matplotlib, pandas, pyproj, shapely 2, Pillow and pyshp. Use pandas in the same interpreter as the numerical stack when running the analysis scripts. The experiment drivers in nested folders read cached cells or route results; see their code and local METHOD files for arguments.
