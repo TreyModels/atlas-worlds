@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-22",
+  "research_agents": [
+    "china_units",
+    "original_measure",
+    "europe_units"
+  ],
+  "main_case": "Carolingians",
+  "historical_events": 39,
+  "sources": 34,
+  "agent_second_review": true,
+  "new_simulations": 0,
+  "saved_histories_recalculated": 400,
+  "metric_records": 12000,
+  "same_label_records": 480,
+  "reference": "Rome inside European reporting window around117CE, not whole Roman Empire",
+  "raw_map_download": "Zenodo attempt timed out; no new geometries used",
+  "published_checkpoint_manifest_verified": 327
+}
