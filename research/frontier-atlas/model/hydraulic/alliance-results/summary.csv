@@ -1,0 +1,17 @@
+region,profile,arm,both_alive_at_end,draws,median_first_failure_year,ever_allied,median_allied_share_survivors
+europe,north,rivalry,80,384,11.0,0,0.0
+europe,north,tilly,149,384,10.0,0,0.0
+europe,north,alliance,154,384,23.0,359,1.0
+europe,north,tilly_alliance,208,384,20.5,361,1.0
+europe,dispersed,rivalry,136,384,22.0,0,0.0
+europe,dispersed,tilly,238,384,18.0,0,0.0
+europe,dispersed,alliance,243,384,58.0,382,1.0
+europe,dispersed,tilly_alliance,312,384,38.0,382,1.0
+china,north,rivalry,67,384,9.0,0,0.0
+china,north,tilly,115,384,8.0,0,0.0
+china,north,alliance,129,384,20.0,357,1.0
+china,north,tilly_alliance,169,384,18.0,358,1.0
+china,dispersed,rivalry,149,384,24.0,0,0.0
+china,dispersed,tilly,234,384,21.5,0,0.0
+china,dispersed,alliance,264,384,53.0,382,1.0
+china,dispersed,tilly_alliance,311,384,55.0,382,1.0

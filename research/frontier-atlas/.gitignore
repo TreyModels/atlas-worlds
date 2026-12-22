@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+/model/hydraulic/china-catchments.csv
+/model/hydraulic/europe-catchments.csv
+/sources/wp2014-7.pdf

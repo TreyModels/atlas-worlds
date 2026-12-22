@@ -1,0 +1,13 @@
+region,geography,pressure,severity,pairs,ever_unified,ending_unified,mean_end_states,by_250,median_unification_among_unified,qin_like,succession_assessable,retained_after_succession
+europe,flat,concentrated,moderate,24,24,19,1.5,24,97.5,14,24,2
+europe,flat,concentrated,severe,24,24,19,1.4166666666666667,24,70.0,11,24,3
+europe,flat,distributed,moderate,24,24,19,1.4166666666666667,23,69.5,15,24,3
+europe,flat,distributed,severe,24,24,19,1.375,24,55.5,12,24,5
+europe,distance,concentrated,moderate,24,24,10,2.6666666666666665,21,170.0,8,24,6
+europe,distance,concentrated,severe,24,24,12,2.125,20,113.0,12,24,6
+europe,distance,distributed,moderate,24,24,17,1.8333333333333333,21,141.0,13,24,4
+europe,distance,distributed,severe,24,24,16,2.4583333333333335,22,100.5,14,24,3
+europe,terrain,concentrated,moderate,24,23,5,3.5416666666666665,6,368.0,3,23,5
+europe,terrain,concentrated,severe,24,20,3,3.75,3,679.0,5,20,4
+europe,terrain,distributed,moderate,24,23,9,2.375,15,200.0,8,23,2
+europe,terrain,distributed,severe,24,24,9,2.5833333333333335,20,173.5,11,24,5

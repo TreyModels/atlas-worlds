@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One empire or two states? · Frontier Atlas</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap mast"><strong>Frontier Atlas</strong><span>Political economy · Model 01</span></div></header>
+<main class="wrap">
+  <section class="intro">
+    <h1>One empire<br>or two states?</h1>
+    <p>Run both political arrangements on the same landscape. Change how much pressure reaches the frontier, and how concentrated it is.</p>
+  </section>
+  <section class="workbench" aria-label="Model controls">
+    <label>Landscape<select id="landscape"><option value="ridge">Ridge and lowlands</option><option value="plain">Open plain</option></select></label>
+    <label>Total pressure <output id="pressure-value"></output><input id="pressure" type="range" min="0" max="1.6" step="0.05" value="0.8"></label>
+    <label>Western concentration <output id="concentration-value"></output><input id="concentration" type="range" min="0" max="1" step="0.05" value="0.5"></label>
+    <label>World seed<input id="seed" type="number" min="1" max="999999" value="7"></label>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>Same world, two arrangements</h2><span id="split"></span></div>
+    <div class="maps" id="maps" aria-live="polite"></div>
+    <p class="legend"><i class="protected"></i> Protected <i class="exposed"></i> Exposed <b>◆</b> Capital <span>Darker cells have rougher terrain.</span></p>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>Where viability changes</h2><label>Grid metric<select id="metric"><option value="viability">Viability advantage</option><option value="cost">Fiscal advantage</option><option value="coverage">Protection advantage</option></select></label></div>
+    <p>Each cell compares both arrangements across 24 paired worlds. Select a cell to see that pressure scenario on the map.</p>
+    <div id="matrix"></div>
+    <p id="matrix-caption" aria-live="polite"></p>
+  </section>
+  <section class="section reference">
+    <h2>One-dimensional reference</h2>
+    <p>For a one-sided threat, the paper’s empire invests only after frontier pressure exceeds α(1 − δ). The reference also shows the two capital positions and investment from the paper’s no-threat, two-state equilibrium.</p>
+    <div id="reference"></div>
+  </section>
+  <details class="section"><summary>Model assumptions and sources</summary>
+    <p>The landscapes are synthetic. Population, terrain, attenuation and the minimum protected population share vary across draws. The same world is reused for both arrangements and throughout the pressure grid. Total pressure is split between the two edges. A value of 0% concentration splits it equally and 100% puts it all in the west.</p>
+    <p>In the spatial model, pressure travels along east–west rows and falls with distance. A regime can stop pressure within its territory when local capacity meets the incoming load. This stops pressure farther along that row for the same regime. Each ruler chooses a capital and the least costly investment that covers its population threshold. Investment costs are quadratic. Each regime is fiscally viable when its own costs fit its tax base.</p>
+    <p>The two-state border is fixed at the midpoint. Both states inherit a competition spending floor from the one-dimensional no-threat equilibrium. The spatial model uses this floor in place of a strategic border game. The reference cases are analytical. The spatial outcomes are simulations and use no historical calibration.</p>
+    <p><a href="https://hit-u.repo.nii.ac.jp/record/2057398/files/wp2014-7.pdf">Ko, Koyama &amp; Sng, Unified China and Divided Europe, §3 and Appendix A</a> · <a href="https://github.com/TreyModels/ooa-coast-vs-herds">Out of Africa paired simulations</a></p>
+  </details>
+</main>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</html>

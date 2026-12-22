@@ -1,0 +1,37 @@
+region,jurisdiction,seat,lon,lat
+china,Zhili,Beijing,116.41,39.90
+china,Shandong,Jinan,117.12,36.65
+china,Shanxi,Taiyuan,112.55,37.87
+china,Henan,Kaifeng,114.31,34.80
+china,Shaanxi,Xi'an,108.94,34.34
+china,Gansu,Lanzhou,103.83,36.06
+china,Jiangsu,Suzhou,120.59,31.30
+china,Anhui,Anqing,117.06,30.53
+china,Zhejiang,Hangzhou,120.16,30.25
+china,Fujian,Fuzhou,119.30,26.08
+china,Jiangxi,Nanchang,115.86,28.68
+china,Hubei,Wuchang,114.30,30.54
+china,Hunan,Changsha,112.94,28.23
+china,Guangdong,Guangzhou,113.26,23.13
+china,Guangxi,Guilin,110.29,25.27
+china,Sichuan,Chengdu,104.07,30.57
+china,Guizhou,Guiyang,106.63,26.65
+china,Yunnan,Kunming,102.71,25.04
+europe,Great Britain,London,-0.13,51.51
+europe,France,Paris,2.35,48.86
+europe,Spain,Madrid,-3.70,40.42
+europe,Portugal,Lisbon,-9.14,38.72
+europe,Dutch Republic,The Hague,4.30,52.07
+europe,Prussia,Berlin,13.40,52.52
+europe,Habsburg monarchy,Vienna,16.37,48.21
+europe,Poland-Lithuania,Warsaw,21.01,52.23
+europe,Denmark-Norway,Copenhagen,12.57,55.68
+europe,Sweden,Stockholm,18.07,59.33
+europe,Russia,St Petersburg,30.34,59.93
+europe,Ottoman Empire,Istanbul,28.98,41.01
+europe,Naples,Naples,14.27,40.85
+europe,Papal States,Rome,12.50,41.90
+europe,Venice,Venice,12.34,45.44
+europe,Bavaria,Munich,11.58,48.14
+europe,Sardinia,Turin,7.69,45.07
+europe,Swiss Confederacy,Bern,7.45,46.95

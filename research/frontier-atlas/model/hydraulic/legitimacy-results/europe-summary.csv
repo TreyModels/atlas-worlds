@@ -1,0 +1,11 @@
+region,profile,arm,years,draws,ever_unified,by_250,ending_unified,qin_like,succession_assessable,retained_after_succession,mean_years_unified,mean_reunifications,mean_fragments,mean_low_recognition_fragments,mean_total_relief,mean_gains_by_recognized_claimants
+europe,concentrated,zero,2000,32,24,6,7,6,24,6,248.65625,2.90625,3.4375,0.21875,5.609943328793438,0.0
+europe,concentrated,weak_fixed,2000,32,24,6,7,6,24,8,371.9375,1.5,2.03125,0.09375,5.578124411624005,6.21875
+europe,concentrated,weak_contingent,2000,32,24,6,7,6,24,8,367.4375,1.4375,1.96875,0.15625,5.583492366903292,5.03125
+europe,concentrated,strong_fixed,2000,32,24,6,14,6,24,8,624.4375,0.75,1.0625,0.03125,5.592663153931014,3.59375
+europe,concentrated,strong_contingent,2000,32,24,6,15,6,24,8,627.4375,0.75,1.03125,0.03125,5.591111852586824,2.96875
+europe,distributed,zero,2000,32,32,25,12,14,32,4,771.625,14.375,15.0,2.71875,4.699393563631874,0.0
+europe,distributed,weak_fixed,2000,32,32,25,16,14,32,6,936.09375,10.03125,10.53125,2.15625,4.755975508553018,32.6875
+europe,distributed,weak_contingent,2000,32,32,25,16,14,32,6,926.40625,10.0,10.5,2.4375,4.741381370698535,25.34375
+europe,distributed,strong_fixed,2000,32,32,25,28,14,32,11,1369.6875,4.1875,4.3125,1.28125,5.01787521403962,15.25
+europe,distributed,strong_contingent,2000,32,32,25,29,14,32,9,1330.09375,4.1875,4.28125,1.125,4.9828869339224315,12.1875

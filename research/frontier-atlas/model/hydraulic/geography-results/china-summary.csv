@@ -1,0 +1,13 @@
+region,geography,pressure,severity,pairs,ever_unified,ending_unified,mean_end_states,by_250,median_unification_among_unified,qin_like,succession_assessable,retained_after_succession
+china,flat,concentrated,moderate,24,24,22,1.1666666666666667,22,107.5,12,24,8
+china,flat,concentrated,severe,24,24,21,1.3333333333333333,24,73.0,12,24,3
+china,flat,distributed,moderate,24,24,21,1.1666666666666667,23,89.0,10,24,6
+china,flat,distributed,severe,24,24,23,1.0833333333333333,23,81.0,10,24,7
+china,distance,concentrated,moderate,24,24,17,1.9583333333333333,22,144.0,10,24,4
+china,distance,concentrated,severe,24,24,17,1.6666666666666667,23,97.5,15,24,5
+china,distance,distributed,moderate,24,24,21,1.1666666666666667,22,133.0,11,24,6
+china,distance,distributed,severe,24,24,21,1.25,20,100.0,15,24,4
+china,terrain,concentrated,moderate,24,24,14,2.0416666666666665,19,184.5,9,24,4
+china,terrain,concentrated,severe,24,24,13,1.7083333333333333,20,199.0,9,24,5
+china,terrain,distributed,moderate,24,24,15,1.4166666666666667,18,173.5,4,24,2
+china,terrain,distributed,severe,24,22,14,3.75,18,147.0,12,22,5

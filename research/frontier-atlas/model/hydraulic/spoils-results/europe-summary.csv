@@ -1,0 +1,9 @@
+region,profile,arm,draws,ever_unified,by_250,ending_unified,mean_territorial_gains,mean_whole_absorptions,mean_unified_years,mean_territorial_breakups,mean_captured_treasury,mean_transfers_with_cash,mean_district_output_loss_years
+europe,concentrated,neither,32,24,6,15,126.40625,103.84375,627.4375,1.03125,0.0,0.0,0.0
+europe,concentrated,treasury_only,32,24,6,15,125.46875,103.375,627.4375,1.03125,0.7131154502275623,25.09375,0.0
+europe,concentrated,damage_only,32,23,5,13,133.0,108.875,566.125,0.96875,0.0,0.0,165.2616115873446
+europe,concentrated,treasury_and_damage,32,23,6,13,130.71875,107.46875,581.875,0.96875,0.7488464647968929,25.90625,162.77720383218028
+europe,distributed,neither,32,32,25,29,120.625,100.28125,1330.09375,4.28125,0.0,0.0,0.0
+europe,distributed,treasury_only,32,32,25,29,120.71875,100.34375,1330.5,4.28125,0.12289352178693737,5.90625,0.0
+europe,distributed,damage_only,32,32,24,24,140.40625,117.90625,1253.875,4.40625,0.0,0.0,167.4626698731963
+europe,distributed,treasury_and_damage,32,32,24,24,140.03125,117.71875,1254.21875,4.4375,0.11064088280776775,5.53125,166.94183653986295
