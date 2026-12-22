@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-22",
+  "research_agents": [
+    "original_measure",
+    "china_units",
+    "europe_units"
+  ],
+  "new_simulations": 0,
+  "primary_paper_sha256": "722c21657c3485f6c6d3eb3360b15824c41924b1dc2b75f69d96d714dad9a005",
+  "primary_paper_locators": [
+    "printed pp.4\u20136 / PDF pp.6\u20138",
+    "appendix PDF pp.29\u201341"
+  ],
+  "scope": "Measurement review and operational proposals; no new historical unity fraction estimated"
+}

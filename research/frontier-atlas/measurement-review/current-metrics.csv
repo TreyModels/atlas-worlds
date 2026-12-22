@@ -1,0 +1,3 @@
+region,reporting_land_km2,large_state_threshold_km2,threshold_share_percent,simulation_start,simulation_end,sampling_years,observations_per_run,original_historical_start,original_historical_end,input,input_sha256
+Europe,7349404.972773196,1000000,13.606543709383642,300 BCE,1701 CE,5,401,1 CE,1800 CE,macroregions/economy/Europe-cells.npz,649a1f220c9b6dca27bc68160edd8839387457572f0bef1a6bbe593b83c39192
+East Asia,8986813.629560983,1000000,11.127414467688824,300 BCE,1701 CE,5,401,1 CE,1800 CE,macroregions/economy/East Asia-cells.npz,451a50b96fe26eb6cf48596f8a4a783cfacc7f7cf66bd395baf84bbd8088d01d
