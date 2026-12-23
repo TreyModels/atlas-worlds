@@ -1,0 +1,114 @@
+{
+  "draws_completed": 15,
+  "draws_expected": 400,
+  "real_partition_available": true,
+  "status_counts": {
+    "complete": 1532718,
+    "small": 25253,
+    "zero_residual": 30,
+    "rank": 15
+  },
+  "mean_seconds_per_draw": 29.748596742749214,
+  "counts": {
+    "legacy all eligible CR0": {
+      "trend_0": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "trend_1": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "both_FE_and_trend": {
+        "BH_up": 0,
+        "BY_up": 0
+      }
+    },
+    "legacy paired CR0": {
+      "trend_0": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "trend_1": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "both_FE_and_trend": {
+        "BH_up": 0,
+        "BY_up": 0
+      }
+    },
+    "joint paired CR0": {
+      "trend_0": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "trend_1": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "both_FE_and_trend": {
+        "BH_up": 0,
+        "BY_up": 0
+      }
+    },
+    "joint paired CR1 t": {
+      "trend_0": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "trend_1": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "both_FE_and_trend": {
+        "BH_up": 0,
+        "BY_up": 0
+      }
+    },
+    "joint all eligible CR1 t": {
+      "trend_0": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "trend_1": {
+        "BH_up": 0,
+        "BY_up": 0,
+        "global_BH_up": 0,
+        "global_BY_up": 0
+      },
+      "both_FE_and_trend": {
+        "BH_up": 0,
+        "BY_up": 0
+      }
+    }
+  },
+  "variants": [
+    "legacy all eligible CR0",
+    "legacy paired CR0",
+    "joint paired CR0",
+    "joint paired CR1 t",
+    "joint all eligible CR1 t"
+  ],
+  "family_weighting": "average estimable group cells within each grouping, then groupings equally within family, then families equally, as archived",
+  "null": "Original 400 seeded random repartitions of the same covered countries; plus-one empirical tail; not independent datasets.",
+  "caveats": "Legacy-all uses archived saved z values and archived heterogeneity flags. Joint paired variants restrict to common valid cells and exclude near-zero outcome residuals. Q/flip legacy-all and corrected-paired have different eligibility. P values and FDR require a valid exchangeability null and model assumptions; random partitions reuse fixed data, grouping choices are data-derived, CR1/t does not account for common time shocks."
+}

@@ -1,0 +1,11 @@
+draw 3 seconds 28.6 counts {'complete': 95844, 'small': 1532} elapsed 28.6
+draw 6 seconds 28.6 counts {'complete': 95777, 'small': 1599} elapsed 57.2
+draw 9 seconds 30.0 counts {'complete': 95823, 'small': 1553} elapsed 87.2
+draw 12 seconds 31.3 counts {'complete': 95784, 'small': 1592} elapsed 118.5
+draw 15 seconds 31.5 counts {'complete': 95745, 'small': 1631} elapsed 150.0
+draw 18 seconds 32.2 counts {'complete': 95711, 'small': 1665} elapsed 182.2
+draw 21 seconds 32.0 counts {'complete': 95847, 'small': 1529} elapsed 214.2
+draw 24 seconds 32.0 counts {'complete': 95737, 'small': 1639} elapsed 246.2
+draw 27 seconds 32.2 counts {'complete': 95778, 'small': 1598} elapsed 278.4
+draw 30 seconds 32.5 counts {'complete': 95956, 'small': 1420} elapsed 310.9
+draw 33 seconds 32.4 counts {'complete': 95776, 'small': 1600} elapsed 343.2

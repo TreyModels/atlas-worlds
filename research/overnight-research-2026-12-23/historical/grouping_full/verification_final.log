@@ -1,0 +1,411 @@
+{
+  "real_share": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.999999999866223e-07,
+      "wage_emp",
+      "gdppc_log"
+    ]
+  },
+  "random_mean": {
+    "compared": 272,
+    "max_abs_difference": [
+      2.093030753991254e-05,
+      "u5mr",
+      "fertility"
+    ]
+  },
+  "emp_p_up": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.987531172506721e-07,
+      "prm_cmp",
+      "emp_agri"
+    ]
+  },
+  "emp_p_down": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.912718204463928e-07,
+      "tax",
+      "flfp"
+    ]
+  },
+  "q_BH_separate_FE": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.929512952278614e-07,
+      "sec",
+      "gpi_sec"
+    ]
+  },
+  "both_real": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.999999999588667e-07,
+      "u5mr",
+      "ter"
+    ]
+  },
+  "both_emp_p_up": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.962593516122382e-07,
+      "gdppc_log",
+      "sec"
+    ]
+  },
+  "both_q_BH272": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.970906067880421e-07,
+      "gdppc_log",
+      "tax"
+    ]
+  },
+  "heterogeneity_Q": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.761904762173863e-07,
+      "ter",
+      "prm_cmp"
+    ]
+  },
+  "sign_flip": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.7619047618963073e-07,
+      "gpi_sec",
+      "gdppc_log"
+    ]
+  },
+  "heterogeneity_Q_tail": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.987531172506721e-07,
+      "prm_cmp",
+      "ter"
+    ]
+  },
+  "sign_flip_tail": {
+    "compared": 272,
+    "max_abs_difference": [
+      4.862842892805475e-07,
+      "lsc",
+      "gpi_sec"
+    ]
+  },
+  "reference_sign_changed": [
+    {
+      "spec": [
+        "wage_emp",
+        "gpi_ter",
+        1
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "lsc",
+        "urban",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "lsc",
+        "agri_va",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "lsc",
+        "life_exp",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "sec",
+        "tax",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "sec",
+        "emp_agri",
+        1
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "sec",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "gdppc_log",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "tax",
+        1
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "agri_va",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "emp_agri",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "gpi_sec",
+        1
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "prm_cmp",
+        "emp_agri",
+        1
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "gdppc_log",
+        "lsc",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "gdppc_log",
+        "ter",
+        1
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "urban",
+        "agri_va",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "urban",
+        "life_exp",
+        1
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "urban",
+        "u5mr",
+        1
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "tax",
+        "lsc",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "tax",
+        "sec",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "tax",
+        "prm_cmp",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "tax",
+        "urban",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "tax",
+        "gpi_ter",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "agri_va",
+        "ter",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "emp_agri",
+        "fertility",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "u5mr",
+        "ter",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "gpi_sec",
+        "emp_agri",
+        1
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "gpi_ter",
+        "prm_cmp",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "gpi_ter",
+        "gdppc_log",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    },
+    {
+      "spec": [
+        "gpi_ter",
+        "agri_va",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "gpi_ter",
+        "agri_va",
+        1
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "gpi_ter",
+        "flfp",
+        0
+      ],
+      "legacy": -1.0,
+      "joint": 1.0
+    },
+    {
+      "spec": [
+        "gpi_ter",
+        "life_exp",
+        0
+      ],
+      "legacy": 1.0,
+      "joint": -1.0
+    }
+  ],
+  "draw_validation": {
+    "count": 401,
+    "expected_ids": true,
+    "fit_slots": 39047776,
+    "expected_fit_slots": 39047776,
+    "status_counts": {
+      "complete": 38420319,
+      "small": 627412,
+      "zero_residual": 30,
+      "rank": 15
+    }
+  },
+  "sign_flip_label_note": "Archive field emp_p_flip_le is mislabeled: analyse400.py computes p_F = emp_p(FR, nF, up); its n_draws_flip_le_real counts the opposite inequality.",
+  "rows": 272
+}

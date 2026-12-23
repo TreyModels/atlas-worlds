@@ -1,0 +1,22 @@
+{
+  "draws": 20,
+  "expected_draws": 20,
+  "comparisons": 5440,
+  "exceptions": [],
+  "mismatched_availability": [],
+  "mismatches": [],
+  "max_beta_abs_diff": [
+    2.505036178490627e-10,
+    5.260680779883842e-12,
+    7,
+    "gpi_sec|u5mr|1"
+  ],
+  "max_se_abs_diff": [
+    9.22009135706503e-11,
+    6.377565142656749e-12,
+    14,
+    "gpi_sec|lsc|1"
+  ],
+  "sum_wall_seconds": 116.01486682891846,
+  "tolerance": "abs 1e-9 or rel 1e-7 for beta and SE, exact n and countries"
+}
