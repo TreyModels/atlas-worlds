@@ -1,0 +1,5 @@
+CXX = /opt/homebrew/bin/g++-16
+CXX11 = /opt/homebrew/bin/g++-16
+CXX14 = /opt/homebrew/bin/g++-16
+CXX17 = /opt/homebrew/bin/g++-16
+CXX20 = /opt/homebrew/bin/g++-16

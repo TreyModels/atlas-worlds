@@ -1,0 +1,5 @@
+"age","residence","difference","se","p","status","q_BY"
+"15-19","urban",-0.154,0.132,0.24297813,"complete_reported_stratum",0.50620444
+"15-19","rural",-0.352,0.096,0.00027808,"complete_reported_stratum",0.00231731
+"20-24","urban",-0.136,0.102,0.18117685,"complete_reported_stratum",0.50326903
+"20-24","rural",-0.369,0.175,0.03529627,"complete_reported_stratum",0.1470678

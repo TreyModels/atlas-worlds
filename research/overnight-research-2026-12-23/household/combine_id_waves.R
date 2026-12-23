@@ -1,0 +1,3 @@
+files<-expand.grid(wave=c(2007,2012,2017),sex=c('women','men'),stringsAsFactors=FALSE);res<-list()
+for(i in seq_len(nrow(files))){f<-paste0('id_',files$wave[i],'_',files$sex[i],'_ideal_contrasts.csv');if(!file.exists(f))next;d<-read.csv(f);d$wave<-files$wave[i];d$sex<-files$sex[i];res[[length(res)+1]]<-d}
+z<-do.call(rbind,res);z$q_BY_allwaves<-NA_real_;i<-which(!is.na(z$p));z$q_BY_allwaves[i]<-round(p.adjust(z$p[i],'BY'),6);write.csv(z,'id_youth_allwaves_contrasts.csv',row.names=FALSE,na='');cat('total aggregate cells:',nrow(z),'estimable:',length(i),'BY below .05:',sum(z$q_BY_allwaves<.05,na.rm=TRUE),'\n')

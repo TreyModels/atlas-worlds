@@ -1,0 +1,289 @@
+[
+  {
+    "archive": "/Users/treymenefee/Downloads/ID_2002-03_YOUNGADULTREPRODUCTIVEHEALTHSURVEY(IYARHS)_11252026_248_266534.ZIP",
+    "members": [
+      {
+        "name": "IDOD4ADT/CODEBOOK.TXT",
+        "bytes": 228384
+      },
+      {
+        "name": "IDOD4ADT/INDIVIDUAL_IDENTIFICATION.DTA",
+        "bytes": 887430
+      },
+      {
+        "name": "IDOD4ADT/HOUSEHOLD_CHARACTERISTICS.DTA",
+        "bytes": 280273
+      },
+      {
+        "name": "IDOD4ADT/REPRODUCTION.DTA",
+        "bytes": 602421
+      },
+      {
+        "name": "IDOD4ADT/SMOKING_DRINKING_DRUGS.DTA",
+        "bytes": 258905
+      },
+      {
+        "name": "IDOD4ADT/DATING_SEXUALBEHAVIOR.DTA",
+        "bytes": 475854
+      },
+      {
+        "name": "IDOD4ADT/HOUSEHOLD_IDENTIFICATION.DTA",
+        "bytes": 638208
+      },
+      {
+        "name": "IDOD4ADT/HOUSEHOLD_SCHEDULE.DTA",
+        "bytes": 1208395
+      },
+      {
+        "name": "IDOD4ADT/RESPONDENT_BACKGROUND.DTA",
+        "bytes": 502826
+      },
+      {
+        "name": "IDOD4ADT/README.DOC",
+        "bytes": 24576
+      },
+      {
+        "name": "IDOD4ADT/REPRODUCTION_CONTD.DTA",
+        "bytes": 642140
+      },
+      {
+        "name": "IDOD4ADT/FAMILY_SCHOOL_COMMUNITY_CONTD.DTA",
+        "bytes": 181852
+      },
+      {
+        "name": "IDOD4ADT/AIDS_STDS.DTA",
+        "bytes": 778547
+      },
+      {
+        "name": "IDOD4ADT/FAMILY_SCHOOL_COMMUNITY.DTA",
+        "bytes": 232312
+      },
+      {
+        "name": "IDOD4ADT/MARRIAGE_CHILDREN.DTA",
+        "bytes": 301759
+      },
+      {
+        "name": "IDOD4ADT/ALL_SECTIONS.DTA",
+        "bytes": 2598828
+      }
+    ]
+  },
+  {
+    "archive": "/Users/treymenefee/Downloads/ID_2007_YOUNGADULTREPRODUCTIVEHEALTHSURVEY(IYARHS)_11252026_249_266534.ZIP",
+    "members": [
+      {
+        "name": "IDOD5ADT/IDOD5AFL.DTA",
+        "bytes": 10421463
+      },
+      {
+        "name": "IDOD5ADT/IDOD5AFL.MAP",
+        "bytes": 128841
+      }
+    ]
+  },
+  {
+    "archive": "/Users/treymenefee/Downloads/ID_2012_YOUNGADULTREPRODUCTIVEHEALTHSURVEY(IYARHS)_11252026_249_266534.ZIP",
+    "members": [
+      {
+        "name": "IDOD6CDT/IDYW6CFL.DO",
+        "bytes": 46547
+      },
+      {
+        "name": "IDOD6CDT/IDYW6CFL.MAP",
+        "bytes": 105577
+      },
+      {
+        "name": "IDOD6CDT/IDYH6CFL.DO",
+        "bytes": 101016
+      },
+      {
+        "name": "IDOD6CDT/IDYM6CFL.DCT",
+        "bytes": 11955
+      },
+      {
+        "name": "IDOD6CDT/IDYW6CFL.DTA",
+        "bytes": 4230452
+      },
+      {
+        "name": "IDOD6CDT/IDOD6CFL.DOC",
+        "bytes": 25088
+      },
+      {
+        "name": "IDOD6CDT/IDYM6CFL.DTA",
+        "bytes": 5262602
+      },
+      {
+        "name": "IDOD6CDT/IDYW6CFL.DCT",
+        "bytes": 11955
+      },
+      {
+        "name": "IDOD6CDT/IDYH6CFL.DCT",
+        "bytes": 42731
+      },
+      {
+        "name": "IDOD6CDT/IDYM6CFL.DO",
+        "bytes": 46547
+      },
+      {
+        "name": "IDOD6CDT/IDYH6CFL.DTA",
+        "bytes": 50646572
+      },
+      {
+        "name": "IDOD6CDT/IDYH6CFL.MAP",
+        "bytes": 34957
+      },
+      {
+        "name": "IDOD6CDT/IDYM6CFL.MAP",
+        "bytes": 105577
+      }
+    ]
+  },
+  {
+    "archive": "/Users/treymenefee/Downloads/ID_2017_YOUNGADULTREPRODUCTIVEHEALTHSURVEY(IYARHS)_11252026_250_266534.ZIP",
+    "members": [
+      {
+        "name": "IDOD7ADT/IDML7ADT.ZIP",
+        "bytes": 1307736
+      },
+      {
+        "name": "IDOD7ADT/IDPQ7ADT.ZIP",
+        "bytes": 4057968
+      },
+      {
+        "name": "IDOD7ADT/IDBQ7ADT.ZIP",
+        "bytes": 27926
+      },
+      {
+        "name": "IDOD7ADT/IDCH7ADT.ZIP",
+        "bytes": 27906
+      },
+      {
+        "name": "IDOD7ADT/IDHH7ADT.ZIP",
+        "bytes": 1735107
+      },
+      {
+        "name": "IDOD7ADT/IDIQ7ADT.ZIP",
+        "bytes": 2107076
+      }
+    ]
+  },
+  {
+    "archive": "/Users/treymenefee/Downloads/KH_1998_NATIONALHEALTHSURVEY_11252026_218_266534.ZIP",
+    "members": [
+      {
+        "name": "KHIQ31SV/KHIQ31FL.MAP",
+        "bytes": 251073
+      },
+      {
+        "name": "KHHH31SV/KHHH31FL.MAP",
+        "bytes": 22916
+      },
+      {
+        "name": "KHIQ31SV/KHIQ31FL.SAV",
+        "bytes": 10109796
+      },
+      {
+        "name": "KHHH31SV/KHHH31FL.SAV",
+        "bytes": 4051708
+      },
+      {
+        "name": "KHHH31SD/KHHH31FL.SAS",
+        "bytes": 89922
+      },
+      {
+        "name": "KHIQ31SD/KHIQ31FL.SAS7BDAT",
+        "bytes": 28479488
+      },
+      {
+        "name": "KHIQ31SD/KHIQ31FL.SAS",
+        "bytes": 171355
+      },
+      {
+        "name": "KHHH31SD/KHHH31FL.MAP",
+        "bytes": 22916
+      },
+      {
+        "name": "KHHH31SD/KHHH31FL.SAS7BDAT",
+        "bytes": 11857408
+      },
+      {
+        "name": "KHIQ31SD/KHIQ31FL.MAP",
+        "bytes": 251073
+      }
+    ]
+  },
+  {
+    "archive": "/Users/treymenefee/Downloads/PH_1993_INDEPTH_11252026_228_266534.ZIP",
+    "members": [
+      {
+        "name": "PHSM3ISD/PHSM3IFL.MAP",
+        "bytes": 288283
+      },
+      {
+        "name": "PHSM3ISD/PHSM3IFL.SAS7BDAT",
+        "bytes": 33824256
+      },
+      {
+        "name": "PHSM3ISD/PHSM3IFL.SAS",
+        "bytes": 187837
+      }
+    ]
+  },
+  {
+    "archive": "/Users/treymenefee/Downloads/VN_2005_AIS_11252026_243_266534.ZIP",
+    "members": [
+      {
+        "name": "VNIR52DT/VNIR52FL.DOC",
+        "bytes": 60928
+      },
+      {
+        "name": "VNPR53DT/VNPR53FL.MAP",
+        "bytes": 41483
+      },
+      {
+        "name": "VNIR52DT/VNIR52FL.DTA",
+        "bytes": 6216570
+      },
+      {
+        "name": "VNHR52DT/VNHR52FL.FRQ",
+        "bytes": 302639
+      },
+      {
+        "name": "VNHR52DT/VNHR52FL.MAP",
+        "bytes": 41484
+      },
+      {
+        "name": "VNPR53DT/VNPR53FL.FRQ",
+        "bytes": 292928
+      },
+      {
+        "name": "VNIR52DT/VNIR52FL.FRW",
+        "bytes": 924069
+      },
+      {
+        "name": "VNHR52DT/VNHR52FL.DTA",
+        "bytes": 5256517
+      },
+      {
+        "name": "VNIR52DT/VNIR52FL.FRQ",
+        "bytes": 924069
+      },
+      {
+        "name": "VNPR53DT/VNPR53FL.FRW",
+        "bytes": 292927
+      },
+      {
+        "name": "VNHR52DT/VNHR52FL.FRW",
+        "bytes": 302639
+      },
+      {
+        "name": "VNPR53DT/VNPR53FL.DTA",
+        "bytes": 4295894
+      },
+      {
+        "name": "VNIR52DT/VNIR52FL.MAP",
+        "bytes": 131544
+      }
+    ]
+  }
+]

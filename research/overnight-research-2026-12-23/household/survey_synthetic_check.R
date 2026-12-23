@@ -1,0 +1,3 @@
+.libPaths(c(normalizePath('Rlib'),.libPaths()));suppressPackageStartupMessages(library(survey));options(survey.lonely.psu='fail')
+x<-data.frame(stratum=rep(1:2,each=4),psu=rep(1:4,each=2),w=rep(1,8),y=c(1,3,2,4,2,4,3,5),domain=c(1,1,1,0,1,1,1,0))
+d<-svydesign(id=~psu,strata=~stratum,weights=~w,data=x,nest=TRUE);z<-svymean(~y,subset(d,domain==1));mu<-mean(x$y[x$domain==1]);x$u<-x$domain*(x$y-mu)/sum(x$domain);s<-aggregate(u~stratum+psu,x,sum);var_manual<-sum(vapply(split(s$u,s$stratum),function(v)length(v)/(length(v)-1)*sum((v-mean(v))^2),numeric(1)));stopifnot(abs(as.numeric(coef(z))-mu)<1e-12,abs(as.numeric(SE(z))-sqrt(var_manual))<1e-12);cat('PASS: synthetic full-design domain mean and cluster-linearized SE agree with independent calculation\n')

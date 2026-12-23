@@ -1,0 +1,50 @@
+{
+  "country": "VNM",
+  "values": {
+    "fertility": [
+      [
+        "VNM",
+        2005,
+        1.887
+      ],
+      [
+        "VNM",
+        1995,
+        2.7
+      ]
+    ],
+    "sec": [],
+    "lsc": [
+      [
+        "VNM",
+        2005,
+        89.3802719116211
+      ]
+    ],
+    "gdppc_log": [
+      [
+        "VNM",
+        2005,
+        1609.96268313651
+      ],
+      [
+        "VNM",
+        1995,
+        927.625512005765
+      ]
+    ],
+    "urban": [
+      [
+        "VNM",
+        2005,
+        27.4285898187702
+      ],
+      [
+        "VNM",
+        1995,
+        21.4538464600183
+      ]
+    ]
+  },
+  "caveat": "National time-varying contextual indicators, not individual household exposures; children-ever-born parity is not the period fertility rate; no cross-level effect estimated."
+}

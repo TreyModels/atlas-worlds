@@ -1,0 +1,146 @@
+also installing the dependencies ‘minqa’, ‘Rcpp’, ‘RcppArmadillo’
+
+trying URL 'https://cloud.r-project.org/src/contrib/minqa_1.2.8.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/Rcpp_1.1.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/RcppArmadillo_15.8.1-1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/survey_4.5.tar.gz'
+* installing *source* package ‘Rcpp’ ...
+** this is package ‘Rcpp’ version ‘1.1.2’
+** package ‘Rcpp’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++-16 (Homebrew GCC 16.2.0) 16.2.0’
+using SDK: ‘MacOSX27.2.sdk’
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include/  -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c api.cpp -o api.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include/  -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c attributes.cpp -o attributes.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include/  -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c barrier.cpp -o barrier.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include/  -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c date.cpp -o date.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include/  -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c module.cpp -o module.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include/  -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c rcpp_init.cpp -o rcpp_init.o
+/opt/homebrew/bin/g++-16 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -L/opt/homebrew/opt/gettext/lib -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -o Rcpp.so api.o attributes.o barrier.o date.o module.o rcpp_init.o -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -lR
+installing to /Users/treymenefee/overnight-research-local/household/Rlib/00LOCK-Rcpp/00new/Rcpp/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (Rcpp)
+* installing *source* package ‘minqa’ ...
+** this is package ‘minqa’ version ‘1.2.8’
+** package ‘minqa’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using Fortran compiler: ‘GNU Fortran (Homebrew GCC 16.2.0) 16.2.0’
+using C++ compiler: ‘g++-16 (Homebrew GCC 16.2.0) 16.2.0’
+using SDK: ‘MacOSX27.2.sdk’
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c altmov.f -o altmov.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c bigden.f -o bigden.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c biglag.f -o biglag.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c bobyqa.f -o bobyqa.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c bobyqb.f -o bobyqb.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c lagmax.f -o lagmax.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG  -I'/Users/treymenefee/overnight-research-local/household/Rlib/Rcpp/include' -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c minqa.cpp -o minqa.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c newuoa.f -o newuoa.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c newuob.f -o newuob.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c prelim.f -o prelim.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c rescue.f -o rescue.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c trsapp.f -o trsapp.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c trsbox.f -o trsbox.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c trstep.f -o trstep.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c uobyqa.f -o uobyqa.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c uobyqb.f -o uobyqb.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c update.f -o update.o
+/opt/homebrew/opt/gcc/bin/gfortran  -fPIC  -g -O2  -c updatebobyqa.f -o updatebobyqa.o
+/opt/homebrew/bin/g++-16 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -L/opt/homebrew/opt/gettext/lib -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -o minqa.so altmov.o bigden.o biglag.o bobyqa.o bobyqb.o lagmax.o minqa.o newuoa.o newuob.o prelim.o rescue.o trsapp.o trsbox.o trstep.o uobyqa.o uobyqb.o update.o updatebobyqa.o -L/opt/homebrew/opt/gcc/lib/gcc/current/gcc/aarch64-apple-darwin25/16 -L/opt/homebrew/opt/gcc/lib/gcc/current/gcc -L/opt/homebrew/opt/gcc/lib/gcc/current -lemutls_w -lheapt_w -lgfortran -lquadmath -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -lR
+ld: warning: ignoring duplicate libraries: '-lemutls_w', '-lheapt_w'
+installing to /Users/treymenefee/overnight-research-local/household/Rlib/00LOCK-minqa/00new/minqa/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (minqa)
+* installing *source* package ‘RcppArmadillo’ ...
+** this is package ‘RcppArmadillo’ version ‘15.8.1-1’
+** package ‘RcppArmadillo’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C++... yes
+checking whether /opt/homebrew/bin/g++-16 accepts -g... yes
+checking for /opt/homebrew/bin/g++-16 option to enable C++11 features... -std=gnu++11
+checking how to run the C++ preprocessor... /opt/homebrew/bin/g++-16 -std=gnu++11 -E
+checking whether the compiler supports GNU C++... (cached) yes
+checking whether /opt/homebrew/bin/g++-16 -std=gnu++11 accepts -g... (cached) yes
+checking for /opt/homebrew/bin/g++-16 -std=gnu++11 option to enable C++11 features... (cached) -std=gnu++11
+checking what system we are on... running Darwin on arm64
+checking whether we have a suitable tempdir... /var/folders/jb/km5070j9141659tyckdk886r0000gn/T
+checking whether on Linux... no
+checking whether on macOS... yes
+checking whether R CMD SHLIB can compile OpenMP programs using '-Xclang -fopenmp'... no
+checking whether R CMD SHLIB can compile OpenMP programs using '-fopenmp'... yes
+checking for OpenMP... found and suitable
+configure: creating ./config.status
+config.status: creating inst/include/RcppArmadillo/config/RcppArmadilloConfigGenerated.h
+config.status: creating src/Makevars
+** libs
+using C++ compiler: ‘g++-16 (Homebrew GCC 16.2.0) 16.2.0’
+using SDK: ‘MacOSX27.2.sdk’
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include -DARMA_USE_CURRENT -I'/Users/treymenefee/overnight-research-local/household/Rlib/Rcpp/include' -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include   -fopenmp  -fPIC  -g -O2   -c RcppArmadillo.cpp -o RcppArmadillo.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include -DARMA_USE_CURRENT -I'/Users/treymenefee/overnight-research-local/household/Rlib/Rcpp/include' -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include   -fopenmp  -fPIC  -g -O2   -c RcppExports.cpp -o RcppExports.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG -I../inst/include -DARMA_USE_CURRENT -I'/Users/treymenefee/overnight-research-local/household/Rlib/Rcpp/include' -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include   -fopenmp  -fPIC  -g -O2   -c fastLm.cpp -o fastLm.o
+/opt/homebrew/bin/g++-16 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -L/opt/homebrew/opt/gettext/lib -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -o RcppArmadillo.so RcppArmadillo.o RcppExports.o fastLm.o -fopenmp -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -lRlapack -L/opt/homebrew/opt/openblas/lib -lopenblas -L/opt/homebrew/opt/gcc/lib/gcc/current/gcc/aarch64-apple-darwin25/16 -L/opt/homebrew/opt/gcc/lib/gcc/current/gcc -L/opt/homebrew/opt/gcc/lib/gcc/current -lemutls_w -lheapt_w -lgfortran -lquadmath -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -lR
+ld: warning: ignoring duplicate libraries: '-lemutls_w', '-lheapt_w'
+installing to /Users/treymenefee/overnight-research-local/household/Rlib/00LOCK-RcppArmadillo/00new/RcppArmadillo/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (RcppArmadillo)
+* installing *source* package ‘survey’ ...
+** this is package ‘survey’ version ‘4.5’
+** package ‘survey’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘g++-16 (Homebrew GCC 16.2.0) 16.2.0’
+using SDK: ‘MacOSX27.2.sdk’
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG  -I'/Users/treymenefee/overnight-research-local/household/Rlib/Rcpp/include' -I'/Users/treymenefee/overnight-research-local/household/Rlib/RcppArmadillo/include' -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c RcppExports.cpp -o RcppExports.o
+/opt/homebrew/bin/g++-16 -I"/opt/homebrew/Cellar/r/4.6.2/lib/R/include" -DNDEBUG  -I'/Users/treymenefee/overnight-research-local/household/Rlib/Rcpp/include' -I'/Users/treymenefee/overnight-research-local/household/Rlib/RcppArmadillo/include' -I/opt/homebrew/opt/gettext/include -I/opt/homebrew/opt/readline/include -I/opt/homebrew/opt/xz/include -I/opt/homebrew/include    -fPIC  -g -O2   -c arma_multistage.cpp -o arma_multistage.o
+/opt/homebrew/bin/g++-16 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -L/opt/homebrew/opt/gettext/lib -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -o survey.so RcppExports.o arma_multistage.o -L/opt/homebrew/Cellar/r/4.6.2/lib/R/lib -lR
+installing to /Users/treymenefee/overnight-research-local/household/Rlib/00LOCK-survey/00new/survey/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (survey)
+
+The downloaded source packages are in
+	‘/private/var/folders/jb/km5070j9141659tyckdk886r0000gn/T/RtmpcHS3YI/downloaded_packages’

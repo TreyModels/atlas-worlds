@@ -1,0 +1,5 @@
+"age","residence","difference","se","p","status","q_BY"
+"15-19","urban",-0.034,0.067,0.61062818,"complete_provisional_design",1
+"15-19","rural",-0.253,0.078,0.00127503,"complete_provisional_design",0.01062528
+"20-24","urban",-0.106,0.081,0.1921464,"complete_provisional_design",0.53374
+"20-24","rural",-0.222,0.084,0.00848537,"complete_provisional_design",0.03535572
