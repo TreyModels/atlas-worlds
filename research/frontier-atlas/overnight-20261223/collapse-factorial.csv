@@ -1,0 +1,13 @@
+region,capacity,factor,metric,n_seeds,mean,mcse,p_sign_flip,p_holm
+East Asia,reset,coordinated,early_collection,8,0.008662749220008259,0.0029711469444361556,0.0234375,0.1875
+East Asia,reset,coordinated,endpoint_overlap,8,0.00326113382850364,0.025283500487138125,0.96875,1.0
+East Asia,reset,fast_recovery,early_collection,8,0.11773676327115584,0.0009251384148829319,0.0078125,0.09375
+East Asia,reset,fast_recovery,endpoint_overlap,8,-0.00013758097516089474,0.01960304625143667,0.984375,1.0
+East Asia,reset,preserve_authority,early_collection,8,0.0125292283674487,0.0020085038697218523,0.0078125,0.09375
+East Asia,reset,preserve_authority,endpoint_overlap,8,-0.010728599701935175,0.013058300589047191,0.53125,1.0
+East Asia,retain,coordinated,early_collection,8,0.006917804380361978,0.00477898200786349,0.1796875,1.0
+East Asia,retain,coordinated,endpoint_overlap,8,0.007486784407068271,0.022322629297549475,0.734375,1.0
+East Asia,retain,fast_recovery,early_collection,8,0.008659680795483363,0.001048374274341037,0.0078125,0.09375
+East Asia,retain,fast_recovery,endpoint_overlap,8,0.013725788024128625,0.01393520720141843,0.375,1.0
+East Asia,retain,preserve_authority,early_collection,8,0.01855549860173894,0.0030076635476056347,0.0078125,0.09375
+East Asia,retain,preserve_authority,endpoint_overlap,8,-0.028159832727256563,0.010935083011040963,0.0625,0.4375

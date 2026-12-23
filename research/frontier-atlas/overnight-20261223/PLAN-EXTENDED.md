@@ -1,0 +1,5 @@
+# Additional saved output analyses
+
+Declare families before computing effects. Initialization compares paired outcomes by region, family and level, averaging histories within map before resampling maps. Coverage compares fill with control by region, target and fiscal specification, also resampling maps. Route robustness summarizes paired equalization changes by region, profile and rule, resampling seeds. Outcomes are unified years, attempts, wins, available opportunities, final states and ever unified. Collapse factorial main effects average over other factors within region, capacity and seed for endpoint overlap and early collection. Exact sign flips assume symmetric independent seed contrasts. Apply Holm across the entire collapse family. These are model contrasts. Repeated definitions and factors share histories.
+
+Each cluster bootstrap uses 2,000 draws and reports percentile intervals and Monte Carlo standard errors across cluster means. Different map and seed counts limit precision. Household surveys require separate design based analysis, with weights, strata and PSU. Historical context owns those tests. No pooled household and simulation inference.

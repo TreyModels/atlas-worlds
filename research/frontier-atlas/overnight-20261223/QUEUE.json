@@ -1,5 +1,116 @@
 [
-  {"id":"inventory","script":"inventory.py","outputs":["INVENTORY.csv"],"when":"light"},
-  {"id":"paired-effects","script":"analyze.py","outputs":["paired-effects.csv","analysis-provenance.json"],"when":"light"},
-  {"id":"paired-sign-flips","script":"paired_test.py","outputs":["paired-tests.csv"],"when":"light"}
+  {
+    "id": "inventory",
+    "script": "inventory.py",
+    "outputs": [
+      "INVENTORY.csv"
+    ],
+    "inputs": []
+  },
+  {
+    "id": "tree-inventory",
+    "script": "tree_inventory.py",
+    "outputs": [
+      "TREE-INVENTORY.csv"
+    ],
+    "inputs": []
+  },
+  {
+    "id": "paired-effects",
+    "script": "analyze.py",
+    "outputs": [
+      "paired-effects.csv",
+      "analysis-provenance.json"
+    ],
+    "inputs": [
+      "macroregions/recurrence-experiments/collapse/paired.csv"
+    ]
+  },
+  {
+    "id": "paired-sign-flips",
+    "script": "paired_test.py",
+    "outputs": [
+      "paired-tests.csv"
+    ],
+    "inputs": [
+      "macroregions/recurrence-experiments/collapse/paired.csv",
+      "research/frontier-atlas/overnight-20261223/stats_helpers.py"
+    ]
+  },
+  {
+    "id": "initialization",
+    "script": "structured.py",
+    "args": [
+      "initialization"
+    ],
+    "outputs": [
+      "initialization-effects.csv"
+    ],
+    "inputs": [
+      "macroregions/recurrence-experiments/initialization/paired.csv",
+      "research/frontier-atlas/overnight-20261223/stats_helpers.py"
+    ]
+  },
+  {
+    "id": "coverage",
+    "script": "structured.py",
+    "args": [
+      "coverage"
+    ],
+    "outputs": [
+      "coverage-effects.csv"
+    ],
+    "inputs": [
+      "research/frontier-atlas/mechanism-tests/coverage/fill-pairs.csv",
+      "research/frontier-atlas/overnight-20261223/stats_helpers.py"
+    ]
+  },
+  {
+    "id": "route",
+    "script": "structured.py",
+    "args": [
+      "route"
+    ],
+    "outputs": [
+      "route-effects.csv"
+    ],
+    "inputs": [
+      "research/frontier-atlas/mechanism-tests/route-robustness/paired.csv",
+      "research/frontier-atlas/overnight-20261223/stats_helpers.py"
+    ]
+  },
+  {
+    "id": "collapse",
+    "script": "structured.py",
+    "args": [
+      "collapse"
+    ],
+    "outputs": [
+      "collapse-factorial.csv"
+    ],
+    "inputs": [
+      "research/frontier-atlas/mechanism-tests/collapse-components/outcomes.csv",
+      "research/frontier-atlas/overnight-20261223/stats_helpers.py"
+    ]
+  },
+  {
+    "id": "threshold",
+    "script": "threshold.py",
+    "outputs": [
+      "definition-effects.csv"
+    ],
+    "inputs": [
+      "macroregions/recurrence-experiments/measurement/runs.csv"
+    ]
+  },
+  {
+    "id": "stats-tests",
+    "script": "test_stats.py",
+    "outputs": [
+      "TEST-RESULTS.json"
+    ],
+    "inputs": [
+      "research/frontier-atlas/overnight-20261223/stats_helpers.py"
+    ]
+  }
 ]

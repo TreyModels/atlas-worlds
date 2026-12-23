@@ -1,6 +1,6 @@
 {
-  "state": "waiting for 02:00 CPU lease",
+  "state": "stopped",
   "completed": [],
-  "pid": 15748,
-  "updated": "2026-12-23T23:28:25.883817+08:00"
+  "pid": 16536,
+  "updated": "2026-12-23T23:32:29.724523+08:00"
 }

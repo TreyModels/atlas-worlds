@@ -1,0 +1,9 @@
+region,arm,metric,n_histories,mean_change,mcse
+East Asia,baseline,n_losses,24,-0.20833333333333334,0.10389457216622948
+East Asia,baseline,n_returns,24,-0.20833333333333334,0.10389457216622948
+East Asia,local,n_losses,24,-0.3333333333333333,0.11526067913468745
+East Asia,local,n_returns,24,-0.25,0.09028938981432691
+Europe,baseline,n_losses,24,-0.25,0.09028938981432691
+Europe,baseline,n_returns,24,-0.25,0.09028938981432691
+Europe,local,n_losses,24,0,0.0
+Europe,local,n_returns,24,0,0.0

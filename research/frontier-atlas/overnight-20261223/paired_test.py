@@ -4,6 +4,7 @@ import csv
 import itertools
 import math
 import statistics as st
+from stats_helpers import mcse, sign_flip, holm
 
 OUT=Path(__file__).resolve().parent
 ROOT=OUT.parents[2]
@@ -21,17 +22,10 @@ def main():
         vals=list(byseed.values())
         if len(vals)>16:
             raise ValueError('Exact enumeration limited to 16 paired histories')
-        observed=abs(st.mean(vals))
-        extreme=sum(abs(sum(s*x for s,x in zip(signs,vals))/len(vals)) >= observed-1e-12
-                    for signs in itertools.product((-1,1),repeat=len(vals)))
         results.append(dict(zip(('region','comparison','metric'),key)) | dict(
-            n=len(vals),mean=st.mean(vals),mcse=st.stdev(vals)/math.sqrt(len(vals)),
-            p_sign_flip=extreme/(2**len(vals))))
-    # Holm adjustment over the full declared family of region, contrast and metric.
-    running=0
-    for rank,i in enumerate(sorted(range(len(results)),key=lambda i:results[i]['p_sign_flip'])):
-        running=max(running,min(1,(len(results)-rank)*results[i]['p_sign_flip']))
-        results[i]['p_holm']=running
+            n=len(vals),mean=st.mean(vals),mcse=mcse(vals),p_sign_flip=sign_flip(vals)))
+    for row,p in zip(results,holm([r['p_sign_flip'] for r in results])):
+        row['p_holm']=p
     with (OUT/'paired-tests.csv').open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(results[0]))
         w.writeheader(); w.writerows(results)

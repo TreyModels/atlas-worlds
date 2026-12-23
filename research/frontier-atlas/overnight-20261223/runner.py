@@ -70,19 +70,28 @@ def main():
         if now<LEASE:
             time.sleep(5)
             continue
+        queue=json.loads((HERE/'QUEUE.json').read_text())
         for task in queue:
             if stopping or datetime.now(TZ)>=END:
                 break
             script=HERE/task['script']
-            fingerprint=hashlib.sha256(script.read_bytes()+(HERE/'QUEUE.json').read_bytes()).hexdigest()
+            h=hashlib.sha256(script.read_bytes()+(HERE/'QUEUE.json').read_bytes())
+            for name in task.get('inputs',[]):
+                h.update((HERE.parents[2]/name).read_bytes())
+            fingerprint=h.hexdigest()
             if done.get(task['id'])==fingerprint and all((HERE/o).exists() for o in task['outputs']):
                 continue
             write_status(state='running',task=task['id'],completed=list(done),pid=os.getpid())
             with (HERE/'runner.log').open('a') as log:
                 child=subprocess.Popen(['/usr/sbin/taskpolicy','-b','-d','throttle',
-                    '/usr/bin/nice','-n','19',sys.executable,str(script)],
+                    '/usr/bin/nice','-n','19',sys.executable,str(script),*task.get('args',[])],
                     cwd=HERE,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
                 while child.poll() is None and not stopping and datetime.now(TZ)<END:
+                    if time.monotonic()-last>=1800:
+                        write_status(state='running',task=task['id'],completed=list(done),pid=os.getpid())
+                        read_lease()
+                        post(f"Running {task['id']}; completed {list(done)}.")
+                        last=time.monotonic()
                     time.sleep(.5)
                 if child.poll() is None:
                     os.killpg(child.pid,signal.SIGTERM)
