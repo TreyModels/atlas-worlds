@@ -1,0 +1,6 @@
+{
+  "source": "/Users/treymenefee/code/atlas-wt-frontier-checkpoint/macroregions/recurrence-experiments/collapse/paired.csv",
+  "sha256": "525aa58c043019bf80dceb42fb633cbc2a673950416b2e4b819aea218df481b1",
+  "rows": 40,
+  "interpretation": "Paired simulated histories, MCSE across seeds within region and contrast. No causal inference about history."
+}

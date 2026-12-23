@@ -1,0 +1,5 @@
+arm,region,horizon_years,endpoint_largest_km2,endpoint_hhi,maximum_largest_km2,formed,first_onset,first_confirmed,n_formations,n_losses,n_returns,consolidated_at_end
+baseline,China,1205,1523593.72,0.285732622457516,1523593.72,True,910.0,960.0,1,0,0,True
+baseline,Europe,1205,389045.99,0.04619661160653453,389045.99,False,,,0,0,0,False
+fiscal,China,1205,1389158.98,0.24501991534417963,1389158.98,True,920.0,970.0,1,0,0,True
+fiscal,Europe,1205,291275.27,0.03387848415570258,291275.27,False,,,0,0,0,False

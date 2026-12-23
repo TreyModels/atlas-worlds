@@ -1,0 +1,5 @@
+[
+  {"id":"inventory","script":"inventory.py","outputs":["INVENTORY.csv"],"when":"light"},
+  {"id":"paired-effects","script":"analyze.py","outputs":["paired-effects.csv","analysis-provenance.json"],"when":"light"},
+  {"id":"paired-sign-flips","script":"paired_test.py","outputs":["paired-tests.csv"],"when":"light"}
+]

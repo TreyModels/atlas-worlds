@@ -1,0 +1,244 @@
+{
+  "@context": "http://schema.org",
+  "@id": "https://doi.org/10.7910/DVN/OSTVNR",
+  "@type": "Dataset",
+  "author": [
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University of Pennsylvania"
+      },
+      "familyName": "Fernandez-Villaverde",
+      "givenName": "Jesus",
+      "name": "Fernandez-Villaverde, Jesus"
+    },
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "George Mason University"
+      },
+      "familyName": "Koyama",
+      "givenName": "Mark",
+      "name": "Koyama, Mark"
+    },
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Xiamen University"
+      },
+      "name": "Lin, Youhong"
+    },
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "National University of Singapore"
+      },
+      "name": "Sng, Tuan-Hwee"
+    }
+  ],
+  "citation": [
+    {
+      "@id": "https://doi.org/10.1093/qje/qjad003",
+      "@type": "CreativeWork",
+      "identifier": "https://doi.org/10.1093/qje/qjad003",
+      "name": "Fernandez-Villaverde, Jesus, Mark Koyama, Youhong Lin, and Tuan-Hwee Sng, \"The Fractured-Land Hypothesis,\" Quarterly Journal of Economics, v. 138 no. 2, May 2023, pp. 1173-1231.",
+      "url": "https://doi.org/10.1093/qje/qjad003"
+    }
+  ],
+  "creator": [
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University of Pennsylvania"
+      },
+      "familyName": "Fernandez-Villaverde",
+      "givenName": "Jesus",
+      "name": "Fernandez-Villaverde, Jesus"
+    },
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "George Mason University"
+      },
+      "familyName": "Koyama",
+      "givenName": "Mark",
+      "name": "Koyama, Mark"
+    },
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Xiamen University"
+      },
+      "name": "Lin, Youhong"
+    },
+    {
+      "@type": "Person",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "National University of Singapore"
+      },
+      "name": "Sng, Tuan-Hwee"
+    }
+  ],
+  "dateModified": "2023-04-07",
+  "datePublished": "2022-12-23",
+  "description": "The data and programs replicate figures from \"The Fractured-Land Hypothesis\", by Fernandez-Villaverde, Koyama, Lin, and Sng. Please see the README file for additional details.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentSize": 17657,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830009",
+      "encodingFormat": "application/octet-stream",
+      "name": ".Rhistory"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 0,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830004",
+      "encodingFormat": "application/octet-stream",
+      "name": ".Rhistory"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 1177,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830006",
+      "encodingFormat": "application/x-stata-syntax",
+      "name": "BootStrap_CN Baseline.do"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 1188,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830003",
+      "encodingFormat": "application/x-stata-syntax",
+      "name": "BootStrap_EU Baseline.do"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 61836,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6829997",
+      "encodingFormat": "application/zipped-shapefile",
+      "name": "China.zip"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 6498328,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830002",
+      "encodingFormat": "text/csv",
+      "name": "DistMatrix_World.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 85045,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830005",
+      "encodingFormat": "application/zipped-shapefile",
+      "name": "Euroasia_Dis.zip"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 63612,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830008",
+      "encodingFormat": "application/zipped-shapefile",
+      "name": "Europe.zip"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 40873122,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6829999",
+      "encodingFormat": "video/mp4",
+      "name": "FracturedLandIllustration.mp4"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 4136,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830000",
+      "encodingFormat": "application/x-stata-syntax",
+      "name": "GraphforCI_Baseline.do"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 36835,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6829998",
+      "encodingFormat": "type/x-r-syntax",
+      "name": "Maincode.R"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 2197,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6829995",
+      "encodingFormat": "type/x-r-syntax",
+      "name": "Plotcode.R"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 133926,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830011",
+      "encodingFormat": "application/pdf",
+      "name": "README.pdf"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 4235,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830010",
+      "encodingFormat": "type/x-r-syntax",
+      "name": "SeaDistance.R"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 17647,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6829996",
+      "encodingFormat": "type/x-r-syntax",
+      "name": "Start.R"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 9779152,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830007",
+      "encodingFormat": "application/zipped-shapefile",
+      "name": "World5.zip"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 5,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830012",
+      "encodingFormat": "application/octet-stream",
+      "name": "World5_Nodta.CPG"
+    },
+    {
+      "@type": "DataDownload",
+      "contentSize": 3649178,
+      "contentUrl": "https://dataverse.harvard.edu/api/access/datafile/6830001",
+      "encodingFormat": "application/zipped-shapefile",
+      "name": "World5_Nodta.zip"
+    }
+  ],
+  "identifier": "https://doi.org/10.7910/DVN/OSTVNR",
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Harvard Dataverse",
+    "url": "https://dataverse.harvard.edu"
+  },
+  "keywords": [
+    "Social Sciences",
+    "National Security and War",
+    "Government, War, Law, International Relations, and Regulation: General, International, or Comparative",
+    "Other Economic Systems: Legal Institutions; Property Rights; Natural Resources; Energy; Environment; Regional Studies"
+  ],
+  "license": "http://creativecommons.org/publicdomain/zero/1.0",
+  "name": "Replication Data for: 'The Fractured-Land Hypothesis'",
+  "provider": {
+    "@type": "Organization",
+    "name": "Harvard Dataverse"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Harvard Dataverse"
+  },
+  "version": "1"
+}

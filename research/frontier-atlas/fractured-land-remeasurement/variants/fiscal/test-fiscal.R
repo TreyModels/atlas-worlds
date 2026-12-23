@@ -1,0 +1,10 @@
+source('variants/fiscal/hooks.R')
+a <- fiscal_reset(c(1, .5, 1), 2)
+stopifnot(identical(a, c(1, .25, 1)))
+stopifnot(abs(fiscal_recover(a)[2] - (1-.75*exp(-5/40))) < 1e-12)
+stopifnot(abs(Reduce(function(x, unused) fiscal_recover(x), 1:8, init=.25) -
+              (1-.75*exp(-1))) < 1e-12)
+y <- c(2, 5, 7)
+r <- fiscal_receipts(y, a)
+stopifnot(all(r >= 0), abs(sum(r) - .18*(2+1.25+7)) < 1e-12)
+cat('Fiscal reset, recovery and receipt checks passed\n')

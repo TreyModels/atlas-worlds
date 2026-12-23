@@ -1,0 +1,9 @@
+arm,region,id_convention,horizon_years,anchor_qualified,anchor_id,anchor_onset,anchor_confirmed,anchor_footprint_km2,followup_after_anchor,first_displacement,displacement_without_fragmentation,first_fragmentation_loss,recovery_observed,recovery_id,recovery_identity,recovery_onset,recovery_confirmed,return_wait,return_onset_wait,possible_followup_after_loss,time_at_risk,loss_right_censored,endpoint_largest_footprint_share,endpoint_anchor_share
+baseline,China,strict,1205,True,109786.0,960.0,1010.0,1205838.8800000001,195.0,1110.0,True,,False,,,,,,,,,,0.9847972972972973,0.0
+baseline,China,largest,1205,True,43680.0,910.0,960.0,1097883.71,245.0,,,,False,,,,,,,,,,0.9907235621521335,0.9907235621521335
+baseline,Europe,strict,1205,False,,,,,,,,,False,,,,,,,,,,,
+baseline,Europe,largest,1205,False,,,,,,,,,False,,,,,,,,,,,
+fiscal,China,strict,1205,True,103421.0,920.0,970.0,1097883.71,235.0,1060.0,True,,False,,,,,,,,,,0.9851576994434137,0.0
+fiscal,China,largest,1205,True,38857.0,920.0,970.0,1097883.71,235.0,,,,False,,,,,,,,,,0.9851576994434137,0.9851576994434137
+fiscal,Europe,strict,1205,False,,,,,,,,,False,,,,,,,,,,,
+fiscal,Europe,largest,1205,False,,,,,,,,,False,,,,,,,,,,,

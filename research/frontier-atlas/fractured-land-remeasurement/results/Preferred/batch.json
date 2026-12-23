@@ -1,0 +1,18 @@
+{
+  "setting": "Preferred",
+  "count": 30,
+  "first_seed": 1001,
+  "periods": 500,
+  "workers": 1,
+  "nice": 10,
+  "blas_threads": 1,
+  "source_sha256": {
+    "run.R": "bcb4d1a9c6c6459f0151d66d0259558a22c5005a7e9d6f42c8e4012f5cb4f0d4",
+    "source/archive/R/Maincode.R": "59b1d99de7852c29600d5fcc8e04a56d47d50691b0f5215bc0e7ae04569f9e12",
+    "source/archive/R/Start.R": "6f086523a6d55b30e2dce32ea04131181fe8e1daeff3d0321039770b44c8107b",
+    "inputs/authors-inputs.rds": "9b0b1d50579b569d536f9f58125684a469ab1a8f127b5e3fcc516d9962002b4e",
+    "measure.py": "4a492f6e923c8347df698b95bfe20d40e573d541491f8d9b34664843aa68146b",
+    "render_report.py": "83cadc6e0df5017a7afa9878b417c3ba23aa1cd9200adea295c7a15632e361cb",
+    "run_batch.py": "026524f26f89999a96cfab0e054e7b36c535f18afb31b5c567ecc41fa709920c"
+  }
+}

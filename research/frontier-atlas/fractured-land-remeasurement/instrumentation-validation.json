@@ -1,0 +1,20 @@
+{
+  "replay_seed": 1001,
+  "replay_periods": 3,
+  "checks": [
+    "result",
+    "territories",
+    "origin",
+    "rng"
+  ],
+  "all_identical": true,
+  "wrapper_sha256": "bcb4d1a9c6c6459f0151d66d0259558a22c5005a7e9d6f42c8e4012f5cb4f0d4",
+  "sources": {
+    "run.R": "bcb4d1a9c6c6459f0151d66d0259558a22c5005a7e9d6f42c8e4012f5cb4f0d4",
+    "source/archive/R/Maincode.R": "59b1d99de7852c29600d5fcc8e04a56d47d50691b0f5215bc0e7ae04569f9e12",
+    "source/archive/R/Start.R": "6f086523a6d55b30e2dce32ea04131181fe8e1daeff3d0321039770b44c8107b",
+    "inputs/authors-inputs.rds": "9b0b1d50579b569d536f9f58125684a469ab1a8f127b5e3fcc516d9962002b4e"
+  },
+  "python": "3.10.2 (v3.10.2:a58ebcc701, Jan 13 2022, 14:50:16) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "notes": "Current local R environment; original archive does not pin exact package versions or published random seeds. Replay is a software check, not a substantive history."
+}

@@ -1,0 +1,21 @@
+region,comparison,metric,n_pairs,mean_difference,mcse,min,max
+East Asia,fragmentation,delta_collection_ratio,8,-0.03906940702620251,0.004335055498818879,-0.057802635371940636,-0.02389421390481561
+East Asia,fragmentation,delta_endpoint_overlap,8,-0.5849250207217599,0.03253958304492619,-0.7164335402573938,-0.4900654299720076
+East Asia,fragmentation,delta_footprint_durable,8,-1.0,0.0,-1.0,-1.0
+East Asia,fragmentation,delta_restricted_wait,8,450.0,0.0,450.0,450.0
+East Asia,network_with_reset,delta_collection_ratio,8,0.05385460335751781,0.0031887899228103867,0.042262832086631064,0.06607399771316491
+East Asia,network_with_reset,delta_endpoint_overlap,8,0.0018081665857496224,0.003196177027783607,-0.011248167999512781,0.020921049880986697
+East Asia,network_with_reset,delta_footprint_durable,8,0.0,0.0,0.0,0.0
+East Asia,network_with_reset,delta_restricted_wait,8,0.0,0.0,0.0,0.0
+East Asia,network_with_retention,delta_collection_ratio,8,0.02906810593144052,0.0026328051815268324,0.017559194828964952,0.03998036165780283
+East Asia,network_with_retention,delta_endpoint_overlap,8,0.0005962015396523343,0.0007884843643383004,-0.0019203716411940186,0.005752636625119989
+East Asia,network_with_retention,delta_footprint_durable,8,0.0,0.0,0.0,0.0
+East Asia,network_with_retention,delta_restricted_wait,8,0.0,0.0,0.0,0.0
+East Asia,reset_with_network,delta_collection_ratio,8,-0.03311634251134102,0.0009509391393771174,-0.03950646158119786,-0.03137114090710458
+East Asia,reset_with_network,delta_endpoint_overlap,8,0.00509850647232106,0.00279420382829481,0.0,0.020921049880986697
+East Asia,reset_with_network,delta_footprint_durable,8,0.0,0.0,0.0,0.0
+East Asia,reset_with_network,delta_restricted_wait,8,0.0,0.0,0.0,0.0
+East Asia,reset_without_network,delta_collection_ratio,8,-0.05790283993741831,0.0009933634859644273,-0.0647370932986101,-0.05619055665993433
+East Asia,reset_without_network,delta_endpoint_overlap,8,0.003886541426223772,0.003042207214858945,0.0,0.024371030665611082
+East Asia,reset_without_network,delta_footprint_durable,8,0.0,0.0,0.0,0.0
+East Asia,reset_without_network,delta_restricted_wait,8,0.0,0.0,0.0,0.0

@@ -1,0 +1,596 @@
+--- author-Aug2022
+
++++ mirror-Dec2022
+
+@@ -1,6 +1,7 @@
+
+ #Main Code
+-#You should run the Loopcode.R instead of this
+-
++#You should run the Start.R instead of this
++
++medsea=1;
+ 
+ dir.create(folder)
+ outfolder=paste0(folder,roundI,"/");
+@@ -17,7 +18,6 @@
+
+ pixel.EU=which(as.array(EAdta$Europe)==1)
+ pixel.CN=which(as.array(EAdta$China)==1)
+ pixel.India=which(as.array(EAdta$indiancont)==1)
+-pixel.CentralAsia=which(as.array(EAdta$centasia)==1)
+ pixel.Mideast=which(as.array(EAdta$mideast)==1)
+ pixel.SoutheastAsia=which(as.array(EAdta$seasia)==1)
+ pixel.EuropaX=which(as.array(EAdta$Europe)==1)
+@@ -37,9 +37,9 @@
+
+ 
+ 
+ 
+-if(medsea!=1){EAdta$medsea=0};#####################
+-EAdta$medsea[is.na(EAdta$medsea)] <- 0#####################
+-medsea.region=which(as.array(EAdta$medsea)==1);#####################
++if(medsea!=1){EAdta$medsea=0};
++EAdta$medsea[is.na(EAdta$medsea)] <- 0
++medsea.region=which(as.array(EAdta$medsea)==1)
+ 
+ 
+ 
+@@ -47,68 +47,57 @@
+
+ 
+ 
+ 
+-EAdta$ipmidtn[is.na(EAdta$ipmidtn)] <- 0
+-pixel.temp=as.array(EAdta$ipmidtn)*1;
+-pixel.cold=log(pmax(9-pixel.temp,1))/3.108;#(2*90thpercentile)
+-
+-EAdta$ipmidtxTp[is.na(EAdta$ipmidtxTp)] <- 0
+-pixel.temp2=as.array(EAdta$ipmidtxTp)*1;
+-
+-pixel.torrid=log(pmax(pixel.temp2-21,1))/2.35147;#(2*90thpercentile)
+-
++EAdta$tmin[is.na(EAdta$tmin)] <- 0
++pixel.temp=as.array(EAdta$tmin)*1;
++pixel.cold=log(pmax(9-pixel.temp,1));
++Theta_cold=Theta_cold/log(9-quantile(pixel.temp,0.1))
++
++
++EAdta$tmax[is.na(EAdta$tmax)] <- 0
++pixel.temp2=as.array(EAdta$tmax)*1;
++pixel.hot=log(pmax(pixel.temp2-21,1));
++Theta_hot=Theta_hot/log(quantile(pixel.temp2,0.9)-21)
+ 
+ 
+ 
+ 
+ ############Theta######################;
+-Theta_rugged=1/quantile(pixel.ruggedness,0.9)*Theta0;
++Theta_rugged=1/quantile(pixel.ruggedness,0.9)*Theta_rugged_90th;
+ Theta_sea=0;
+-Theta_frigid=Theta0*(1-barebone);
+-Theta_torrid=Theta0*(1-barebone);
+-Theta_steppe=-1;
+-steppe_advantage=2;
+-
+-
+-
+-Pheta_rugged=0;
+-Pheta_sea=0;
+-Pheta_frigid=5.14;
+-Pheta_torrid=4.26;
+-Pheta_steppe=0;
+-
+-Alpha_seanowar=0.9;#Equal to one minus alpha_sea
++
++Theta0=1
++if(Theta_rugged_90th==0 & Theta_cold==0 & Theta_hot==0){Theta0=0}
++
+ 
+ ##############Y settings#################;
+ 
+-if(yielddta=="1000BC"){pixel.Y=as.array(EAdta$pd_1000BC)}
+-if(yielddta=="0AD"){pixel.Y=as.array(EAdta$pd_0AD)}
+-if(yielddta=="Suit_Raman"){pixel.Y=as.array(EAdta$Suit_Raman)}
+-if(yielddta=="G4CaloUSA"){pixel.Y=as.array(EAdta$G4CaloUSA)}
+-if(yielddta=="G4CaloMong"){pixel.Y=as.array(EAdta$G4CaloMong)}
+-if(yielddta=="Rome_MedY"){pixel.Y=as.array(EAdta$Rome_MedY)}
+-if(yielddta=="GuanoY"){pixel.Y=as.array(EAdta$GuanoY)}
+-
+-
+-if(yielddta=="KK_BC1000"){pixel.Y=as.array(EAdta$KK_BC1000)}
+-
+-
++if(yielddta=="YKK10"){pixel.Y=as.array(EAdta$YKK10)}
++if(yielddta=="YCSI"){pixel.Y=as.array(EAdta$YCSI)}
++if(yielddta=="YGAEZ"){pixel.Y=as.array(EAdta$YGAEZ)}
++if(yielddta=="YGAEZ4"){pixel.Y=as.array(EAdta$YGAEZ4)}
++
++
++if(UniformY==1){
++  pixel.Y=as.array(rep(0.5,pixelno))
++}
+ 
+ pixel.Y[is.na(pixel.Y)]<-0
+ 
+-EAdta$KK_BC1000[is.na(EAdta$KK_BC1000)]<-0
+-EAdta$soilpercen[is.na(EAdta$soilpercen)]<-0
+-EAdta$soilcorn[is.na(EAdta$soilcorn)]<-0
+-EAdta$soilloess[is.na(EAdta$soilloess)]<-0
+-EAdta$HSWD[is.na(EAdta$HSWD)]<-0
+-
+-
+-if(steppe!=1){
+-  pixel.steppeeast=NULL
+-  pixel.steppe=as.array(rep(0,pixelno))
+-}else{
+-  pixel.steppeeast=which(EAdta$steppeeast==1);
+-  pixel.steppe=as.array(EAdta$GS1)
+-}
++EAdta$startKK10[is.na(EAdta$startKK10)]<-0
++EAdta$startDSMW[is.na(EAdta$startDSMW)]<-0
++EAdta$startloess[is.na(EAdta$startloess)]<-0
++EAdta$startHSWD[is.na(EAdta$startHSWD)]<-0
++
++
++
++pixel.steppeeast=as.array(EAdta$steppeeast) 
++id.steppeeast=which(pixel.steppeeast==1)
++
++pixel.steppe=as.array(EAdta$steppe_all)
++id.steppe=which(pixel.steppe==1)
++
++
++
+ 
+ 
+ 
+@@ -121,16 +110,19 @@
+
+ ################Self-defined Functions########################
+ pixelno=nrow(EAdta)
+ nation.territory=as.list(seq(1:pixelno))
++
++if(start_with_regime==1){
++  regimeid=as.array(EAdta$regimeid)
++  nation.territory=unstack(data.frame(seq(1:pixelno),regimeid))
++}
++
+ nation.orgpixel=seq(1:pixelno)
+ nationno=length(nation.territory)
+ 
+ theta<-function(pixel){
+-  return(pmax(Theta_rugged*pixel.ruggedness[pixel]+Theta_frigid*pixel.cold[pixel]+Theta_torrid*pixel.torrid[pixel]+Theta_steppe*pixel.steppe[pixel],0))
+-}
+-
+-pheta<-function(pixel){
+-  return(pmax(Pheta_rugged*pixel.ruggedness[pixel]+Pheta_frigid*pixel.cold[pixel]+Pheta_torrid*pixel.torrid[pixel]+Pheta_steppe*pixel.steppe[pixel],0))
+-}
++  return(pmax(Theta_rugged*pixel.ruggedness[pixel]+Theta_cold*pixel.cold[pixel]+Theta_hot*pixel.hot[pixel]+Theta_steppe*pixel.steppe[pixel],0))
++}
++
+ 
+ 
+ 
+@@ -215,8 +207,6 @@
+
+ 
+ 
+ PixelLandConnected<-function(target,territory){
+-  #target=pixel.attack.target[1]
+-  #territory=nation.territory[nation.defense][1]
+   territory=unlist(territory)
+   connectedlist=intersect(target,territory)
+   y=target
+@@ -234,7 +224,7 @@
+
+   connectpixel=mapply(function(x,y) PixelLandConnected(x,y),topixel,nation.territory[nationid], SIMPLIFY=FALSE)
+   connectY=sapply(connectpixel,function(x) sum(pixel.Y[x]))
+   unconnectY=nation.resource[nationid]-connectY
+-  return(connectY+coef_seacost*unconnectY)
++  return(connectY+sigma*unconnectY)
+ }
+ 
+ costYs<-function(nationids,topixels){
+@@ -246,6 +236,7 @@
+
+ 
+ 
+ drawing<-function(){
++  map<-readOGR(dsn=paste0(mapfile,".shp"))
+   
+   pixel.belong=stack(setNames(nation.territory, seq_along(nation.territory)))
+   colnames(pixel.belong)[1]="pixelid"
+@@ -277,100 +268,86 @@
+
+   }
+   ggp <- ggp + labs(title="")+theme_bw()+theme(axis.title.x=element_blank(),axis.text.x=element_blank(),axis.ticks.x=element_blank(),axis.title.y=element_blank(),axis.text.y=element_blank(),axis.ticks.y=element_blank())
+   ggsave(ggp, file=paste(outfolder,"Map",timer,".jpeg",sep=""), width=8, height=4,scale=2.5,dpi=300)
++  
+ }
+ 
+ ############################################
+ 
+ 
+-if(sameagr==1){
+-  pixel.Y=as.array(rep(0.5,pixelno))
+-}
++
++
++
++Chi_cold=(1/(1-Ydiscount_cold)-1)/log(pmax(9+4,1))
++Chi_hot=(1/(1-Ydiscount_hot)-1)/log(pmax(29.5-21,1))
++pixel.Y=pixel.Y/(1+Chi_cold*pixel.cold+Chi_hot*pixel.hot)
++
++
+ 
+ pixel.Y.unrest=pixel.Y
+ 
+-if(sameagr==0 & Ydevpheta_unrest==1){
+-  pixel.Y.unrest=pixel.Y.unrest/(1+pheta(seq(1:pixelno)))
+-}
+-if(sameagr==0 & Ydevpheta_war==1){
+-  pixel.Y=pixel.Y/(1+pheta(seq(1:pixelno)))
+-}
+-
+-alpha=ifelse(sameagr,1,1/quantile(pixel.Y.unrest[union(pixel.EU,pixel.CN)],0.95))#0.95
+-
+-if(sameagr!=1 & (yielddta=="500AD" | yielddta=="1000AD" | yielddta=="1500AD"  | yielddta=="1000BC")){
+-  if(Ydevpheta_unrest==1){alpha=1/quantile(EAdta$pd_0AD/(1+pheta(seq(1:pixelno))),0.95)}
+-  else{alpha=1/quantile(EAdta$pd_0AD,0.95)}
+-}
+-
+-
+-pixel.Y[pixel.EU]=pixel.Y[pixel.EU]
++alpha=ifelse(UniformY,1,1/quantile(pixel.Y.unrest[union(pixel.EU,pixel.CN)],0.95))#0.95
++
+ pixel.Y=pixel.Y+ymin
+-if(steppe==1){pixel.Y[pixel.steppeeast]=pmax(pixel.Y[pixel.steppeeast],0.1)} 
+-
+-pixel.Y.unrest[pixel.EU]=pixel.Y.unrest[pixel.EU]
+-if(steppe==1){pixel.Y.unrest[pixel.steppeeast]=pmax(pixel.Y.unrest[pixel.steppeeast],0.1)} 
+ 
+ 
+ ##################Main######################
+ 
+ timer=0;
+ Hihis=c();Hihis.EU=c();Hihis.CN=c();Hihis.Med=c();Hihis.Mideast=c();Hihis.India=c();Hihis.SEAsia=c();Hihis.EuropaX=c();
+-Empireno.CN=c();Empireno.EU=c();Empireno.India=c();Empireno.Mideast=c();Empireno.CentralAsia=c();Empireno.SoutheastAsia=c();Empireno.EuropaX=c()
++Empireno.CN=c();Empireno.EU=c();Empireno.India=c();Empireno.Mideast=c();Empireno.SoutheastAsia=c();Empireno.EuropaX=c()
+ Empireno.AfricaET=c();Empireno.AfricaWT=c();Empireno.AfricaME=c();Empireno.AfricaNH=c();Empireno.AfricaSH=c();
+ Empireno.AmericaNH=c();Empireno.AmericaSH=c();Empireno.AmericaCL=c();
+ regimeno.EU=c();
+-regimesize.EU=matrix(,nrow=10,ncol=period);
++regimesize.EU=matrix(,nrow=10,ncol=Tmax);
+ regimeno.CN=c();
+-regimesize.CN=matrix(,nrow=10,ncol=period);
++regimesize.CN=matrix(,nrow=10,ncol=Tmax);
+ regimeno.Med=c();
+-regimesize.Med=matrix(,nrow=10,ncol=period);
++regimesize.Med=matrix(,nrow=10,ncol=Tmax);
+ regimeno.Mideast=c();
+-regimesize.Mideast=matrix(,nrow=10,ncol=period);
++regimesize.Mideast=matrix(,nrow=10,ncol=Tmax);
+ regimeno.India=c();
+-regimesize.India=matrix(,nrow=10,ncol=period);
++regimesize.India=matrix(,nrow=10,ncol=Tmax);
+ regimeno.SEAsia=c();
+-regimesize.SEAsia=matrix(,nrow=10,ncol=period);
++regimesize.SEAsia=matrix(,nrow=10,ncol=Tmax);
+ regimeno.EuropaX=c();
+-regimesize.EuropaX=matrix(,nrow=10,ncol=period);
++regimesize.EuropaX=matrix(,nrow=10,ncol=Tmax);
+ 
+ regimeno.AfricaET=c();
+-regimesize.AfricaET=matrix(,nrow=10,ncol=period);
++regimesize.AfricaET=matrix(,nrow=10,ncol=Tmax);
+ regimeno.AfricaWT=c();
+-regimesize.AfricaWT=matrix(,nrow=10,ncol=period);
++regimesize.AfricaWT=matrix(,nrow=10,ncol=Tmax);
+ regimeno.AfricaME=c();
+-regimesize.AfricaME=matrix(,nrow=10,ncol=period);
++regimesize.AfricaME=matrix(,nrow=10,ncol=Tmax);
+ regimeno.AfricaNH=c();
+-regimesize.AfricaNH=matrix(,nrow=10,ncol=period);
++regimesize.AfricaNH=matrix(,nrow=10,ncol=Tmax);
+ regimeno.AfricaSH=c();
+-regimesize.AfricaSH=matrix(,nrow=10,ncol=period);
++regimesize.AfricaSH=matrix(,nrow=10,ncol=Tmax);
+ regimeno.AmericaNH=c();
+-regimesize.AmericaNH=matrix(,nrow=10,ncol=period);
++regimesize.AmericaNH=matrix(,nrow=10,ncol=Tmax);
+ regimeno.AmericaSH=c();
+-regimesize.AmericaSH=matrix(,nrow=10,ncol=period);
++regimesize.AmericaSH=matrix(,nrow=10,ncol=Tmax);
+ regimeno.AmericaCL=c();
+-regimesize.AmericaCL=matrix(,nrow=10,ncol=period);
++regimesize.AmericaCL=matrix(,nrow=10,ncol=Tmax);
+ 
+ 
+ 
+ 
+ IntersectCN=c();IntersectEU=c();UnionEU=c();UnionCN=c();
+ 
+-Corn1=which(EAdta$Corn1==1)
+-Corn2=which(EAdta$Corn2==1 & EAdta$Corn1!=1)
+-Corn3=which(EAdta$Corn3==1 & EAdta$Corn1!=1 & EAdta$Corn2!=1)
+-Corn4=which(EAdta$Corn4==1 & EAdta$Corn1!=1 & EAdta$Corn2!=1 & EAdta$Corn3!=1)
+-Corn5=which(EAdta$Corn5==1 & EAdta$Corn1!=1 & EAdta$Corn2!=1 & EAdta$Corn3!=1 & EAdta$Corn4!=1)
+-america=which(EAdta$Americas==1 & EAdta$Corn1!=1 & EAdta$Corn2!=1 & EAdta$Corn3!=1 & EAdta$Corn4!=1 & EAdta$Corn5!=1)
++Maize1=which(EAdta$Maize1==1)
++Maize2=which(EAdta$Maize2==1 & EAdta$Maize1!=1)
++Maize3=which(EAdta$Maize3==1 & EAdta$Maize1!=1 & EAdta$Maize2!=1)
++
++america=which(EAdta$Americas==1 & EAdta$Maize1!=1 & EAdta$Maize2!=1 & EAdta$Maize3!=1)
+ africa=which(EAdta$Africa==1)
+ australia=which(EAdta$Australia==1)
+ japan=which(EAdta$Japan==1)
+ 
+ startyr=rep(0,pixelno)
+-startyr[Corn1]=Corn1_Start
+-startyr[Corn2]=Corn2_Start
+-startyr[Corn3]=Corn3_Start
+-startyr[Corn4]=Corn4_Start
+-startyr[Corn5]=Corn5_Start
++startyr[Maize1]=Maize1_Start
++startyr[Maize2]=Maize2_Start
++startyr[Maize3]=Maize3_Start
++
+ startyr[america]=America_Start
+ startyr[africa]=Africa_Start
+ startyr[australia]=Australia_Start
+@@ -393,47 +370,56 @@
+
+     break;
+   }
+   timer=timer+1;
+-  print(paste0("run:",roundI," period:",timer));
+-  if(file.exists(paste0(mainfolder,"Output/","sim-",roundI,"-period-",timer-1))){
+-    file.rename(paste0(mainfolder,"Output/","sim-",roundI,"-period-",timer-1),paste0(outfolder,"sim-",roundI," period-",timer))
++  print(paste0("run:",roundI," T:",timer));
++  if(file.exists(paste0(mainfolder,"Output/","sim-",roundI,"-T-",timer-1))){
++    file.rename(paste0(mainfolder,"Output/","sim-",roundI,"-T-",timer-1),paste0(outfolder,"sim-",roundI," T-",timer))
+   }else{
+-    file.create(paste0(mainfolder,"Output/","sim-",roundI,"-period-",timer))
+-  }
+-
+-  if(BC1000Ratio=="KK_BC1000"){RatioY0=as.array(EAdta$KK_BC1000)}
+-  if(BC1000Ratio=="soilpercen"){RatioY0=as.array(EAdta$soilpercen)}
+-  if(BC1000Ratio=="soilcorn"){RatioY0=as.array(EAdta$soilcorn)}
+-  if(BC1000Ratio=="soilloess"){RatioY0=as.array(EAdta$soilloess)}
+-  if(BC1000Ratio=="HSWD"){RatioY0=as.array(EAdta$HSWD)}
+-  
+-  if(Ychange==1){
+-    if(timer==1){
+-      pixel.Y.500=pixel.Y;
+-      pixel.Y.unrest.500=pixel.Y.unrest;
+-      increment=pixel.Y*(1-RatioY0)/500/increcoef
+-
+-      
+-      pixel.Y=pixel.Y*RatioY0
+-      pixel.Y=pmax(pixel.Y,0.000001)
+-      increment2=pixel.Y.unrest*(1-RatioY0)/500/increcoef
+-      
+-      pixel.Y.unrest=pixel.Y.unrest*RatioY0
+-      pixel.Y.unrest=pmax(pixel.Y.unrest,0.000001)
+-      
+-      
+-
+-      increment=increment/(1+pixel.torrid*increcoef_torrid)
+-      increment2=increment2/(1+pixel.torrid*increcoef_torrid)
+-      
+-      increment=increment/(1+pixel.cold*increcoef_cold)
+-      increment2=increment2/(1+pixel.cold*increcoef_cold)
+-      
+-    }else{
+-      pixel.Y=pmin(pixel.Y+increment*(timer>=startyr),pixel.Y.500)
+-      pixel.Y.unrest=pmin(pixel.Y.unrest+increment2*(timer>=startyr),pixel.Y.unrest.500)
+-    }
+-  }
+-
++    file.create(paste0(mainfolder,"Output/","sim-",roundI,"-T-",timer))
++  }
++
++  RatioY0=as.array(rep(1,pixelno));
++  if(BC1000Ratio=="startKK10"){RatioY0=as.array(EAdta$startKK10)}
++  if(BC1000Ratio=="startDSMW"){RatioY0=as.array(EAdta$startDSMW)}
++  if(BC1000Ratio=="startloess"){RatioY0=as.array(EAdta$startloess)}
++  if(BC1000Ratio=="startHSWD"){RatioY0=as.array(EAdta$startHSWD)}
++  
++
++  if(timer==1){
++    pixel.Y.500=pixel.Y;
++    pixel.Y.unrest.500=pixel.Y.unrest;
++    increment=pixel.Y*(1-RatioY0)/500
++
++    
++    pixel.Y=pixel.Y*RatioY0
++    pixel.Y=pmax(pixel.Y,0.000001)
++    increment2=pixel.Y.unrest*(1-RatioY0)/500
++    
++    pixel.Y.unrest=pixel.Y.unrest*RatioY0
++    pixel.Y.unrest=pmax(pixel.Y.unrest,0.000001)
++    
++    
++  }else{
++    pixel.Y=pmin(pixel.Y+increment*(timer>=startyr),pixel.Y.500)
++    pixel.Y.unrest=pmin(pixel.Y.unrest+increment2*(timer>=startyr),pixel.Y.unrest.500)
++  }
++
++
++  if(!is.na(y_steppe)){
++    pixel.Y[id.steppe]=y_steppe
++  }
++  if(!is.na(y_steppe)){
++    pixel.Y.unrest[id.steppe]=y_steppe
++  }
++  
++  
++  if(!is.na(y_steppeeast)){
++    pixel.Y[id.steppeeast]=y_steppeeast
++  }
++  if(!is.na(y_steppeeast)){
++    pixel.Y.unrest[id.steppeeast]=y_steppeeast
++  }
++  
++  
+   if (drawmap & timer%%Tplot==0){
+     drawing()
+   }
+@@ -448,8 +434,8 @@
+
+   
+ 
+   pixel.unrestprob=pmax(pmin(alpha*pixel.Y.unrest,1),unrest_min);
+-  pixel.unrestprob[africa]=pixel.unrestprob[africa]*alpha_africa;
+-  pixel.unrestprob[EAdta$Americas==1]=pixel.unrestprob[EAdta$Americas==1]*alpha_america;
++  pixel.unrestprob[africa]=pixel.unrestprob[africa];
++  pixel.unrestprob[EAdta$Americas==1]=pixel.unrestprob[EAdta$Americas==1];
+   
+   pixel.unrestprob[timer<startyr]=unrest_min
+   
+@@ -461,7 +447,7 @@
+
+   pixel.unrest.neighbors=lapply(pixel.unrest,function(x) unique(unlist(pixel.borderM[x])))
+   
+   
+-  if(attacktype=="random"){
++  if(conflictmech=="random"){
+     pixel.unrest.neighbors.land=lapply(pixel.unrest,function(x) unique(unlist(pixel.borderM_land[x])))
+     pixel.unrest.neighbors.sea=mapply(setdiff,pixel.unrest.neighbors,pixel.unrest.neighbors.land,SIMPLIFY=FALSE)
+     pixel.unrest.landborder=lapply(pixel.unrest.neighbors.land,length)
+@@ -474,7 +460,7 @@
+
+         pixel.unrest.neighbors.sea.Y=lapply(pixel.unrest.neighbors.sea,function(x) rep(1,length(x)))
+     pixel.unrest.neighbors.sea.Ysum=lapply(pixel.unrest.neighbors.sea.Y,sum)
+     pixel.unrest.neighbors.sea.prob=lapply(pixel.unrest.neighbors.sea.Y,function(x) x/sum(x))
+-    pixel.unrest.neighbors.sea.prob=mapply(function(x,y) (1-Alpha_seanowar)*x*(6-y)/6,pixel.unrest.neighbors.sea.prob,pixel.unrest.landborder,SIMPLIFY=FALSE)
++    pixel.unrest.neighbors.sea.prob=mapply(function(x,y) (alpha_sea)*x*(6-y)/6,pixel.unrest.neighbors.sea.prob,pixel.unrest.landborder,SIMPLIFY=FALSE)
+     
+     
+     pixel.unrest.neighbors=mapply(function(x,y) c(x,y),pixel.unrest.neighbors.land,pixel.unrest.neighbors.sea,SIMPLIFY=FALSE)
+@@ -485,11 +471,11 @@
+
+     
+     unrest.belongnation=as.numeric(pixel.belong$nation.fid[pixel.unrest])
+     
+-    noseawar.prob=(6-unlist(pixel.unrest.landborder))/6*Alpha_seanowar
++    noseawar.prob=(6-unlist(pixel.unrest.landborder))/6*(1-alpha_sea)
+     noseawar.id=which(apply(as.array(noseawar.prob),1,function(x) rbinom(1, 1, x))==1)
+     
+   }
+-  if(attacktype=="expgain"){
++  if(conflictmech=="expgain"){
+ 
+     unrest.neighbors.belongnation=lapply(pixel.unrest.neighbors,function(x) pixel.belong$nation.fid[x])
+     unrest.belongnation=as.numeric(pixel.belong$nation.fid[pixel.unrest])
+@@ -509,15 +495,15 @@
+
+     unrest.enemyneighbors.seavector=mapply(function(x,y) 1-x%in%y,unrest.enemyneighbors,unrest.enemyneighbors.land,SIMPLIFY=FALSE) 
+     
+     
+-    pixel.unrest.expgain=mapply(function(Yattack,Ydefense,target,seavector) (1-seavector*Alpha_seanowar)*unlist(Yattack)/(unlist(Yattack)+unlist(Ydefense))*pixel.Y[target]/(1+theta(target)),pixel.unrest.self.costY,pixel.unrest.enemy.costY,unrest.enemyneighbors,unrest.enemyneighbors.seavector)
++    pixel.unrest.expgain=mapply(function(Yattack,Ydefense,target,seavector) (1-seavector*(1-alpha_sea))*unlist(Yattack)/(unlist(Yattack)+unlist(Ydefense))*pixel.Y[target]/(1+theta(target)),pixel.unrest.self.costY,pixel.unrest.enemy.costY,unrest.enemyneighbors,unrest.enemyneighbors.seavector)
+     pixel.unrest.target=mapply(function(x,y) x[which.max(y)],unrest.enemyneighbors,pixel.unrest.expgain,SIMPLIFY = TRUE)
+     
+     seawar.id=which(mapply(function(x,y) 1-x%in%y,pixel.unrest.target,unrest.enemyneighbors.land,SIMPLIFY=TRUE)==1)
+     #print(seawar.id)
+-    noseawar.id=seawar.id[which(rbinom(length(seawar.id), 1, Alpha_seanowar)==1)]
+-    
+-  }
+-  if(attacktype=="neighborY"){
++    noseawar.id=seawar.id[which(rbinom(length(seawar.id), 1, (1-alpha_sea))==1)]
++    
++  }
++  if(conflictmech=="neighborY"){
+     pixel.unrest.neighbors.land=lapply(pixel.unrest,function(x) unique(unlist(pixel.borderM_land[x])))
+     pixel.unrest.neighbors.sea=mapply(setdiff,pixel.unrest.neighbors,pixel.unrest.neighbors.land,SIMPLIFY=FALSE)
+     pixel.unrest.landborder=lapply(pixel.unrest.neighbors.land,length)
+@@ -531,7 +517,7 @@
+
+     pixel.unrest.neighbors.sea.Y=lapply(pixel.unrest.neighbors.sea,function(x) pixel.Y[x])
+     pixel.unrest.neighbors.sea.Ysum=lapply(pixel.unrest.neighbors.sea.Y,sum)
+     pixel.unrest.neighbors.sea.prob=lapply(pixel.unrest.neighbors.sea.Y,function(x) x/sum(x))
+-    pixel.unrest.neighbors.sea.prob=mapply(function(x,y) (1-Alpha_seanowar)*x*(6-y)/6,pixel.unrest.neighbors.sea.prob,pixel.unrest.landborder,SIMPLIFY=FALSE)
++    pixel.unrest.neighbors.sea.prob=mapply(function(x,y) (alpha_sea)*x*(6-y)/6,pixel.unrest.neighbors.sea.prob,pixel.unrest.landborder,SIMPLIFY=FALSE)
+     
+     
+     pixel.unrest.neighbors=mapply(function(x,y) c(x,y),pixel.unrest.neighbors.land,pixel.unrest.neighbors.sea,SIMPLIFY=FALSE)
+@@ -542,7 +528,7 @@
+
+     
+     unrest.belongnation=as.numeric(pixel.belong$nation.fid[pixel.unrest])
+ 
+-    noseawar.prob=(6-unlist(pixel.unrest.landborder))/6*Alpha_seanowar
++    noseawar.prob=(6-unlist(pixel.unrest.landborder))/6*(1-alpha_sea)
+     noseawar.id=which(apply(as.array(noseawar.prob),1,function(x) rbinom(1, 1, x))==1)
+   }
+   
+@@ -573,11 +559,11 @@
+
+ 
+     defense.connectY=sapply(defense.connectpixel,function(x) sum(pixel.Y[x]))
+     defense.unconnectY=nation.resource[nation.defense]-defense.connectY
+-    defense.Y.est=defense.connectY+coef_seacost*defense.unconnectY
++    defense.Y.est=defense.connectY+sigma*defense.unconnectY
+     
+     attack.connectY=sapply(attack.connectpixel,function(x) sum(pixel.Y[x]))
+     attack.unconnectY=nation.resource[nation.attack]-attack.connectY
+-    attack.Y.est=attack.connectY+coef_seacost*attack.unconnectY
++    attack.Y.est=attack.connectY+sigma*attack.unconnectY
+     
+     defender.oppos.Yest.sum=aggregate(attack.Y.est,list(nation.defense),sum,simplify = TRUE)
+     attack.oppos.Yest.sum=aggregate(defense.Y.est,list(nation.attack),sum,simplify = TRUE)
+@@ -613,8 +599,8 @@
+
+     
+     theta.max=theta.max+seawar*Theta_sea
+     
+-    nation.attack.stepborder=(nation.orgpixel[nation.attack]%in%pixel.steppeeast)*(sapply(nation.territory[nation.attack],function(x) length(intersect0(x,pixel.steppeeast))>0))*steppe_advantage+1
+-    nation.defense.stepborder=(nation.orgpixel[nation.defense]%in%pixel.steppeeast)*(sapply(nation.territory[nation.defense],function(x) length(intersect0(x,pixel.steppeeast))>0))*steppe_advantage+1
++    nation.attack.stepborder=(nation.orgpixel[nation.attack]%in%id.steppeeast)*(sapply(nation.territory[nation.attack],function(x) length(intersect0(x,id.steppeeast))>0))*(Psi_steppe-1)+1
++    nation.defense.stepborder=(nation.orgpixel[nation.defense]%in%id.steppeeast)*(sapply(nation.territory[nation.defense],function(x) length(intersect0(x,id.steppeeast))>0))*(Psi_steppe-1)+1
+     
+     
+     pixel.attack.winprob=nation.attack.stepborder*attack.Y.cost/(nation.attack.stepborder*attack.Y.cost+nation.defense.stepborder*defense.Y.cost)/(1+theta.max)
+@@ -708,15 +694,15 @@
+
+   
+   ######## Shock ############
+   
+-  if(breakprob>0){
+-    nation.break=which(rbinom(length(nation.territory),1,breakprob)==1)
++  if(shockprob_regime>0){
++    nation.break=which(rbinom(length(nation.territory),1,shockprob_regime)==1)
+     if(length(nation.break)>0){
+       nation.territory=c(nation.territory[-nation.break],as.vector(unlist(nation.territory[nation.break])))
+     }
+   }
+ 
+-  if(resetprob>0){
+-    if(rbinom(1, 1, resetprob)==1){
++  if(shockprob_general>0){
++    if(rbinom(1, 1, shockprob_general)==1){
+       nation.territory=as.list(seq(1:pixelno))
+     }
+   }
+@@ -859,7 +845,7 @@
+
+   
+   IntersectEU[timer]=length(unlist(nation.territoryEU[EUmax.id]));
+   UnionEU[timer]=length(union(pixel.EU,unlist(nation.territory[EUmax.id])));
+-  
++
+   EUmax.orgpixel=nation.orgpixel[EUmax.id]
+   CNmax.orgpixel=nation.orgpixel[CNmax.id]
+ 
+@@ -867,7 +853,7 @@
+
+ 
+ 
+ return(list(Hihis.EU=Hihis.EU,Hihis.CN=Hihis.CN,Hihis.Med=Hihis.Med,Hihis.Mideast=Hihis.Mideast,Hihis.India=Hihis.India,Hihis.SEAsia=Hihis.SEAsia,Hihis.EuropaX=Hihis.EuropaX
+-            ,Empireno.CN=Empireno.CN,Empireno.EU=Empireno.EU,Empireno.India=Empireno.India,Empireno.CentralAsia=Empireno.CentralAsia,Empireno.SoutheastAsia=Empireno.SoutheastAsia,Empireno.EuropaX=Empireno.EuropaX, Empireno.Mideast=Empireno.Mideast
++            ,Empireno.CN=Empireno.CN,Empireno.EU=Empireno.EU,Empireno.India=Empireno.India,Empireno.SoutheastAsia=Empireno.SoutheastAsia,Empireno.EuropaX=Empireno.EuropaX, Empireno.Mideast=Empireno.Mideast
+             ,Empireno.AfricaET=Empireno.AfricaET,Empireno.AfricaWT=Empireno.AfricaWT,Empireno.AfricaME=Empireno.AfricaME,Empireno.AfricaNH=Empireno.AfricaNH,Empireno.AfricaSH=Empireno.AfricaSH
+             ,Empireno.AmericaNH=Empireno.AmericaNH,Empireno.AmericaSH=Empireno.AmericaSH,Empireno.AmericaCL=Empireno.AmericaCL
+             ,EUmax.orgpixel=EUmax.orgpixel,CNmax.orgpixel=CNmax.orgpixel,EUmax=EUmax,CNmax=CNmax

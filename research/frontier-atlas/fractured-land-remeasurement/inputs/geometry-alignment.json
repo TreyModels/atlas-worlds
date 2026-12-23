@@ -1,0 +1,13 @@
+{
+  "World5": {
+    "shp_sha256": "f6e056b8881a89691eb7c553990e863fdc5341511dc08da0753ae7bce93e571b",
+    "bytes": 11027788,
+    "shape_type": 5
+  },
+  "World5_Nodta": {
+    "shp_sha256": "f6e056b8881a89691eb7c553990e863fdc5341511dc08da0753ae7bce93e571b",
+    "bytes": 11027788,
+    "shape_type": 5
+  },
+  "shp_bytes_identical": true
+}

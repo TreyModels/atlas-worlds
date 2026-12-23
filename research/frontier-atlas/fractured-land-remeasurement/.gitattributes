@@ -1,0 +1,5 @@
+source/archive/** -text whitespace=cr-at-eol
+mirror-discovery/author-aug2022/** -text whitespace=cr-at-eol
+source/archive/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+mirror-discovery/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+**/session.txt whitespace=-blank-at-eol

@@ -1,0 +1,19 @@
+{
+  "repository": "niwatoro/fractured-land-hypothesis-replication",
+  "commit": "c404d185035e698da520ead34e8be9051b42b3bc",
+  "note": "Third-party mirror, not official source. OriginalR/ files and README sizes match DataONE metadata forHarvardDOI10.7910/DVN/OSTVNR; size alone isnot contentauthentication. Do notuse Pythonrewrite.",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/Maincode.R",
+      "file": "Maincode.R",
+      "size": 36835,
+      "sha256": "59b1d99de7852c29600d5fcc8e04a56d47d50691b0f5215bc0e7ae04569f9e12"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/README.pdf",
+      "file": "README.pdf",
+      "size": 133926,
+      "sha256": "040628ddec5e1a46eed03962a32fe2ab7efb16346be75cf4835eb189d31d7824"
+    }
+  ]
+}

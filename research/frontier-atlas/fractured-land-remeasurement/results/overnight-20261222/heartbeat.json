@@ -1,0 +1,13 @@
+{
+  "state": "running",
+  "completed": 0,
+  "completed_seeds": [],
+  "active_seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+  ],
+  "free_percent": 46,
+  "updated": "2026-12-23T07:48:16.030433+08:00"
+}

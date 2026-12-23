@@ -1,0 +1,21 @@
+{
+  "ready": true,
+  "polygons": 65641,
+  "land_edges": 189350,
+  "every_ordered_neighbor_list_matches": true,
+  "dbf_rds_identity_checked": true,
+  "files": {
+    "attributes.csv": {
+      "bytes": 16214317,
+      "sha256": "97563d6ae8ab284b222da5cc5bbb45a51b4d9ea4273bd917d021002a2ca9222f"
+    },
+    "land-neighbors.txt": {
+      "bytes": 2207828,
+      "sha256": "dc196ef476976c5727bb3b06e9bf8f23516ced7b049ef0f56bc44bf8bb83cf40"
+    },
+    "authors-inputs.rds": {
+      "bytes": 7541985,
+      "sha256": "9b0b1d50579b569d536f9f58125684a469ab1a8f127b5e3fcc516d9962002b4e"
+    }
+  }
+}

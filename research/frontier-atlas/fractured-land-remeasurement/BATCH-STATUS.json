@@ -1,0 +1,15 @@
+{
+  "state": "stopped",
+  "experiment": "paper-world-fiscal-variant",
+  "seed": 1001,
+  "arms": [
+    "baseline",
+    "fiscal"
+  ],
+  "target": 2,
+  "completed": 0,
+  "active_arms": [],
+  "deadline": "2026-12-23T12:00:00+08:00",
+  "reason": "Interrupted, failed, or noon deadline; partial arms excluded",
+  "updated_utc": "2026-12-23T04:00:03.285807+00:00"
+}

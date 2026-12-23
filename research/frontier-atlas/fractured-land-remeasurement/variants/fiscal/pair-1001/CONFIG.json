@@ -1,0 +1,22 @@
+{
+  "seed": 1001,
+  "periods": 500,
+  "arms": [
+    "baseline",
+    "fiscal"
+  ],
+  "workers": 2,
+  "nice": 19,
+  "taskpolicy": "background/throttle",
+  "deadline": "2026-12-23T12:00:00+08:00",
+  "source_sha256": {
+    "source/archive/R/Maincode.R": "59b1d99de7852c29600d5fcc8e04a56d47d50691b0f5215bc0e7ae04569f9e12",
+    "inputs/authors-inputs.rds": "9b0b1d50579b569d536f9f58125684a469ab1a8f127b5e3fcc516d9962002b4e",
+    "variants/fiscal/run-variant.R": "15c5bd96c9d0492a0484e135a7cf42dceb9f71c183a100c327fa5f446b1d973e",
+    "variants/fiscal/hooks.R": "16cc07c5a20b694b13d3e8eb98cf940b37a7480d33da58b6684adbebfb40738c",
+    "variants/fiscal/MODEL-DELTA.md": "0cef7fb30ab1f5cbd3c6849eb354707084679ca749b481a52d09a48efd6291ee",
+    "variants/fiscal/variantpair.py": "e6dec91cc3921396a79e2b135c5067a7f882bea0048280d52ae6d7a24d060a2a",
+    "variants/fiscal/variantanalyze.py": "e7bb5fb4564a7a43f5853b497358acb5d8865abc7efc20716303ccb80efcfef6",
+    "measure.py": "4a492f6e923c8347df698b95bfe20d40e573d541491f8d9b34664843aa68146b"
+  }
+}

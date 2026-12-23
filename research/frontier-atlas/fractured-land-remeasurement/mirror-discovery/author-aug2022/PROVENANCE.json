@@ -1,0 +1,15 @@
+{
+  "author_archive_url": "https://www.dropbox.com/s/vd25cc9ajcqi1de/R2022Aug8.zip?dl=1",
+  "archive_bytes": 2039789560,
+  "central_directory_offset": 2037829553,
+  "central_directory_size": 1959985,
+  "archive_entry": "R2022Aug8/Maincode.R",
+  "local_header_offset": 8276,
+  "compression_method": 8,
+  "compressed_size": 7376,
+  "uncompressed_size": 38436,
+  "crc32": 1734085602,
+  "crc_verified": true,
+  "sha256": "ee63a0ec952ab5945a01083d3ae56eba3e09483f92d0103528a2b0804248349e",
+  "comparison": "Not byte-identical to mirror December2022 Maincode.R; olderauthorarchive independently confirms sourcefamily butcannotauthenticatefinaldepositbytes."
+}

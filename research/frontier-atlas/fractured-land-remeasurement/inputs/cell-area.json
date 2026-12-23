@@ -1,0 +1,9 @@
+{
+  "cell_area_km2": 2036.89,
+  "interpretation": "Nominal full regular hexagon area, not clipped land area",
+  "projection": "World_Goode_Homolosine_Land, meters",
+  "polygons": 65641,
+  "verified_polygon_area_min_km2": 2036.88999358,
+  "verified_polygon_area_max_km2": 2036.89000266,
+  "geometry_archive_sha256": "663b0d73a9cb96cb40bc55a73ffdeeb057cdfeeaf1b7097e7c1962dcb0e411fb"
+}

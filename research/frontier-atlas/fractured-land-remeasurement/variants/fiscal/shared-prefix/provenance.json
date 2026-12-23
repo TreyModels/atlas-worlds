@@ -1,0 +1,20 @@
+{
+  "seed": 1001,
+  "histories_per_arm": 1,
+  "completed_full_histories": 0,
+  "common_frames": 242,
+  "horizon_years": 1205,
+  "nominal_cell_area_km2": 2036.89,
+  "input_sha256": {
+    "variants/fiscal/pair-1001/baseline/China-strict.bin": "5bf5b05cc844ea5ac517f13c1aa72e9a7a9493e115cce7ba49a957f809286402",
+    "variants/fiscal/pair-1001/baseline/China-largest.bin": "df22dfa219b0a086cdd33495fc5e57425fbf2c3a6b06ff168dd2db0159e1af60",
+    "variants/fiscal/pair-1001/baseline/Europe-strict.bin": "92c5d1c7f06c81c0e36c74c4a4e594ff1d28de6d534ed09eeab46d9813acad00",
+    "variants/fiscal/pair-1001/baseline/Europe-largest.bin": "f8e45cf6ed47558891ca360229ba156b13b4815e010749f61e4ace82693a5ac1",
+    "variants/fiscal/pair-1001/fiscal/China-strict.bin": "b55e73ea5785553b46b101bbbb363b9440ec068ca0b7e6456e5dd51870dd26b0",
+    "variants/fiscal/pair-1001/fiscal/China-largest.bin": "0ec1d2224c8e51c528e53374ab51253a108cc86d896b7901e75dcf60e72fedbf",
+    "variants/fiscal/pair-1001/fiscal/Europe-strict.bin": "60de4d5d5ccf8e179d7b2e5cf26ab16d5295299c481ec097c85bc40e39dc75f8",
+    "variants/fiscal/pair-1001/fiscal/Europe-largest.bin": "bc3b2c68e638bcbb0f5b30aac5d0a18172aa279bfc2d9b42ce4aaeb31803e6e8"
+  },
+  "script_sha256": "d90eee82fc0c78f23aed643340ac2d6051e9b131e237d7e86695eb0a50239cb3",
+  "note": "Exploratory shared prefix after the noon resource deadline, not a completed 500-period experiment."
+}

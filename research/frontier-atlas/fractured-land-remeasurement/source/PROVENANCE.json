@@ -1,0 +1,163 @@
+{
+  "mirror_repository": "https://github.com/niwatoro/fractured-land-hypothesis-replication",
+  "mirror_commit": "c404d185035e698da520ead34e8be9051b42b3bc",
+  "official_doi": "10.7910/DVN/OSTVNR",
+  "metadata_source": "DataONE schema.org dataset metadata",
+  "excluded": [
+    "FracturedLandIllustration.mp4",
+    ".Rhistory"
+  ],
+  "authentication": "All15file sizes match officialDataONEmetadata and GitblobSHA1verified. Contentidentitywithofficialarchive notestablishedwithoutofficialchecksums.",
+  "files": [
+    {
+      "path": "R/Maincode.R",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/Maincode.R",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6829998",
+      "official_filename": "Maincode.R",
+      "bytes": 36835,
+      "metadata_size_match": true,
+      "git_blob_sha1": "2b193e8b19c0dbe787cf9852e8066ea4d2d58f0f",
+      "sha256": "59b1d99de7852c29600d5fcc8e04a56d47d50691b0f5215bc0e7ae04569f9e12"
+    },
+    {
+      "path": "R/Plotcode.R",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/Plotcode.R",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6829995",
+      "official_filename": "Plotcode.R",
+      "bytes": 2197,
+      "metadata_size_match": true,
+      "git_blob_sha1": "756dd107353961bba5a32596e1da9ae5c0817f1b",
+      "sha256": "e277df0b6aaf6902062cc84cce29d16df14b2843ed87a6c295d5777ae2c22829"
+    },
+    {
+      "path": "R/SeaDistance.R",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/SeaDistance.R",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830010",
+      "official_filename": "SeaDistance.R",
+      "bytes": 4235,
+      "metadata_size_match": true,
+      "git_blob_sha1": "eda4aa52e4ab22285326e73edc051f443a12c4bd",
+      "sha256": "27aaded0617f28f512f93f54d8a0ff87d4ee61944a1a8b13d555a76fed267ea9"
+    },
+    {
+      "path": "R/Start.R",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/Start.R",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6829996",
+      "official_filename": "Start.R",
+      "bytes": 17647,
+      "metadata_size_match": true,
+      "git_blob_sha1": "fff82ecbcb8b41228e9ffbfd0ffb24a1f5a12d00",
+      "sha256": "6f086523a6d55b30e2dce32ea04131181fe8e1daeff3d0321039770b44c8107b"
+    },
+    {
+      "path": "R/map/China.zip",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/map/China.zip",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6829997",
+      "official_filename": "China.zip",
+      "bytes": 61836,
+      "metadata_size_match": true,
+      "git_blob_sha1": "ba9b3e627fd8333b5d96ac268254bc4d51f8286a",
+      "sha256": "62a01f5635f64495398a3c6b5417319e2298d3aab73ce663dda7354331ff1c96"
+    },
+    {
+      "path": "R/map/DistMatrix_World.csv",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/map/DistMatrix_World.csv",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830002",
+      "official_filename": "DistMatrix_World.csv",
+      "bytes": 6498328,
+      "metadata_size_match": true,
+      "git_blob_sha1": "b8c09958305e648993fcb778b82fe2d4148e2725",
+      "sha256": "bb015bf4148921f6371028422ee6a3d34732eb0f2b019c9b99764a82303a3bba"
+    },
+    {
+      "path": "R/map/Euroasia_Dis.zip",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/map/Euroasia_Dis.zip",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830005",
+      "official_filename": "Euroasia_Dis.zip",
+      "bytes": 85045,
+      "metadata_size_match": true,
+      "git_blob_sha1": "9e0c15a0125ab3fbe3c1b6bcf76616f849015437",
+      "sha256": "c1cdced58b581795b53d9cfc07bd9e71512b8bf11e8686c04bb2bb59e139e3f1"
+    },
+    {
+      "path": "R/map/Europe.zip",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/map/Europe.zip",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830008",
+      "official_filename": "Europe.zip",
+      "bytes": 63612,
+      "metadata_size_match": true,
+      "git_blob_sha1": "f611bab566e6324e9a6e1cb71e28d9b9d390056a",
+      "sha256": "7eb5e400505e14d494ae08b4a93bae66acd772e773572511eb78a8273cda53e2"
+    },
+    {
+      "path": "R/map/World5.zip",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/map/World5.zip",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830007",
+      "official_filename": "World5.zip",
+      "bytes": 9779152,
+      "metadata_size_match": true,
+      "git_blob_sha1": "52cdc88674213c374571ffdd393387620879be44",
+      "sha256": "663b0d73a9cb96cb40bc55a73ffdeeb057cdfeeaf1b7097e7c1962dcb0e411fb"
+    },
+    {
+      "path": "R/map/World5_Nodta.CPG",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/map/World5_Nodta.CPG",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830012",
+      "official_filename": "World5_Nodta.CPG",
+      "bytes": 5,
+      "metadata_size_match": true,
+      "git_blob_sha1": "3ad133c048f2189041151425a73485649e6c32c0",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+      "path": "R/map/World5_Nodta.zip",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/R/map/World5_Nodta.zip",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830001",
+      "official_filename": "World5_Nodta.zip",
+      "bytes": 3649178,
+      "metadata_size_match": true,
+      "git_blob_sha1": "a0a7a52ae4cc6f24b0c8be98068108a8008f9466",
+      "sha256": "10fa1fb6c837c8685fdb332aeb84fd27b1246388e2611e7813e9553dd4313390"
+    },
+    {
+      "path": "README.pdf",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/README.pdf",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830011",
+      "official_filename": "README.pdf",
+      "bytes": 133926,
+      "metadata_size_match": true,
+      "git_blob_sha1": "fb9135d4eb39ff653cb284311d4fa7a5cfead5d0",
+      "sha256": "040628ddec5e1a46eed03962a32fe2ab7efb16346be75cf4835eb189d31d7824"
+    },
+    {
+      "path": "STATA/BootStrap_CN  Baseline.do",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/STATA/BootStrap_CN%20%20Baseline.do",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830006",
+      "official_filename": "BootStrap_CN Baseline.do",
+      "bytes": 1177,
+      "metadata_size_match": true,
+      "git_blob_sha1": "244939bb1aff948da21d90fff31273c65bb53624",
+      "sha256": "82533d8c397265693e11e0edc2ccaf9a81470337707fa225cd8859af73e1113b"
+    },
+    {
+      "path": "STATA/BootStrap_EU Baseline.do",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/STATA/BootStrap_EU%20Baseline.do",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830003",
+      "official_filename": "BootStrap_EU Baseline.do",
+      "bytes": 1188,
+      "metadata_size_match": true,
+      "git_blob_sha1": "728e60d22c1933f57965cf0688db9052e5d6d095",
+      "sha256": "359890e1b88a8ef3ec2924498cadb6546d13e190d5d268dc4fc7902c33ad2ed3"
+    },
+    {
+      "path": "STATA/GraphforCI_Baseline.do",
+      "mirror_url": "https://raw.githubusercontent.com/niwatoro/fractured-land-hypothesis-replication/c404d185035e698da520ead34e8be9051b42b3bc/ReplicationData/STATA/GraphforCI_Baseline.do",
+      "harvard_url": "https://dataverse.harvard.edu/api/access/datafile/6830000",
+      "official_filename": "GraphforCI_Baseline.do",
+      "bytes": 4136,
+      "metadata_size_match": true,
+      "git_blob_sha1": "80ce68d3d89b566f15b97dcc6c574c4f0a336f1e",
+      "sha256": "2285be0ebceb48ab71edbdb0bf9eb813c6d03c7a414f3ad3bbcf25ba44a1cff6"
+    }
+  ]
+}

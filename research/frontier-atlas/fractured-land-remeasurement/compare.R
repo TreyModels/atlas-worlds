@@ -1,0 +1,8 @@
+args <- commandArgs(trailingOnly=TRUE)
+stopifnot(length(args)==3L)
+a <- readRDS(file.path(args[1],'original-result.rds'))
+b <- readRDS(file.path(args[2],'original-result.rds'))
+checks <- vapply(names(a),function(key)identical(a[[key]],b[[key]]),logical(1))
+write.csv(data.frame(field=names(checks),identical=checks),args[3],row.names=FALSE)
+print(checks)
+stopifnot(all(checks))

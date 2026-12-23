@@ -1,0 +1,13 @@
+runtime-library/
+runtime/
+__pycache__/
+*.pyc
+*.tmp
+results/**/*.bin
+results/**/*.log
+results/**/Output/
+**/Output/
+*.log
+*.lock
+JOB.json
+SCHEDULE.json
