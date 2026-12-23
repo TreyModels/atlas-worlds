@@ -1,0 +1,28 @@
+[
+  {
+    "third": "income",
+    "train_rows": 949,
+    "test_rows": 530,
+    "countries": 106,
+    "third_coefficient": 0.0735814509553827,
+    "dyad_rmse": 0.4616845604754696,
+    "triad_rmse": 0.4605813189600958,
+    "country_equal_mean_mse_gain": 0.0010174820064059852,
+    "country_p_unadjusted": 0.6746226122914891,
+    "better_countries": 55,
+    "p_bonferroni_two": 1
+  },
+  {
+    "third": "life",
+    "train_rows": 949,
+    "test_rows": 530,
+    "countries": 106,
+    "third_coefficient": -0.03767989138348792,
+    "dyad_rmse": 0.4616845604754696,
+    "triad_rmse": 0.384055977457938,
+    "country_equal_mean_mse_gain": 0.06565363956025531,
+    "country_p_unadjusted": 1.0901545988005429e-05,
+    "better_countries": 72,
+    "p_bonferroni_two": 2.1803091976010857e-05
+  }
+]
