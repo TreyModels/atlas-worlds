@@ -127,10 +127,11 @@ const project: Project = {
   ],
   explore: [
     { label: { en: 'Companion page: Pinnacle Point—why were early skills so easy to lose?' }, href: 'pinnacle-point/' },
-    { label: { en: 'Download the revised working paper (PDF, 18 pages, 7 figures, appendices)' }, href: 'research/cumulative-knowledge/Ecology_of_Cumulative_Technological_Knowledge.pdf' },
+    { label: { en: 'Download the revised working paper (PDF, 19 pages, 7 figures, appendices)' }, href: 'research/cumulative-knowledge/Ecology_of_Cumulative_Technological_Knowledge.pdf' },
     { label: { en: 'Download the revised working paper (Word DOCX)' }, href: 'research/cumulative-knowledge/Ecology_of_Cumulative_Technological_Knowledge.docx' },
   ],
   readMore: [
+    { label: { en: 'December 23 experiments on learning, founding skills and transfer' }, href: 'https://github.com/TreyModels/pinnacle-point-models/tree/9f631d3c1a8e91f08befe07d5e6072048245cad8/publication/theory/followups/dec23' },
     { label: { en: 'Follow-up study overview: availability, continuity, band sizes, and backup costs' }, href: blob(FREAD) },
     { label: { en: 'Cross-model synthesis: what survives across the simulation suites' }, href: blob(`${BASE}followups/study/synthesis.md`) },
     { label: { en: 'Test 1 report: capability cliffs, zero hysteresis, and mentor-slot crowding' }, href: blob(T1) },
