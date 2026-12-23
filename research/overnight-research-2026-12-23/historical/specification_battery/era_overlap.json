@@ -1,0 +1,45 @@
+{
+  "series": {
+    "sec": {
+      "early_endpoint_country_years": 1639,
+      "late_baseline_country_years": 2909,
+      "shared_early_endpoint_late_baseline": 534
+    },
+    "lsc": {
+      "early_endpoint_country_years": 748,
+      "late_baseline_country_years": 2082,
+      "shared_early_endpoint_late_baseline": 176
+    },
+    "prm_cmp": {
+      "early_endpoint_country_years": 1044,
+      "late_baseline_country_years": 2517,
+      "shared_early_endpoint_late_baseline": 355
+    },
+    "ter": {
+      "early_endpoint_country_years": 1340,
+      "late_baseline_country_years": 2514,
+      "shared_early_endpoint_late_baseline": 433
+    },
+    "gpi_sec": {
+      "early_endpoint_country_years": 1855,
+      "late_baseline_country_years": 3045,
+      "shared_early_endpoint_late_baseline": 636
+    },
+    "gpi_ter": {
+      "early_endpoint_country_years": 960,
+      "late_baseline_country_years": 2238,
+      "shared_early_endpoint_late_baseline": 257
+    },
+    "mys_total": {
+      "early_endpoint_country_years": 565,
+      "late_baseline_country_years": 542,
+      "shared_early_endpoint_late_baseline": 203
+    },
+    "mys_female": {
+      "early_endpoint_country_years": 0,
+      "late_baseline_country_years": 4267,
+      "shared_early_endpoint_late_baseline": 0
+    }
+  },
+  "interpretation": "Same fertility observation can be the earlier change outcome endpoint and a later change starting value; the year-window test is not a clean held-out time partition."
+}

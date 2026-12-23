@@ -1,0 +1,516 @@
+{
+  "draws": 401,
+  "paired_group_estimates": 345552,
+  "status_total": 365712,
+  "statuses": {
+    "complete": 345552,
+    "small": 20160
+  },
+  "specifications": [
+    {
+      "spec": [
+        "sec",
+        "fertility",
+        0
+      ],
+      "old_reference_beta": -0.002514866101619089,
+      "new_reference_beta": -0.0015150155501746781,
+      "real_selected_family_share_old": 0.33095238095238094,
+      "real_selected_family_share_joint": 0.2595238095238095,
+      "null_mean_old": 0.11587499999999999,
+      "null_mean_joint": 0.06514285714285714,
+      "paired_null_mean_difference": -0.05073214285714286,
+      "draws": 400,
+      "p_empirical_old": 0.0024937655860349127,
+      "p_empirical_joint": 0.0024937655860349127,
+      "q_BH_old": 0.029925187032418952,
+      "q_BY_old": 0.11299625469586554,
+      "q_BH_joint": 0.059850374064837904,
+      "q_BY_joint": 0.22599250939173107
+    },
+    {
+      "spec": [
+        "sec",
+        "fertility",
+        1
+      ],
+      "old_reference_beta": -0.0012191411908168887,
+      "new_reference_beta": -0.0013920236470395745,
+      "real_selected_family_share_old": 0.11904761904761904,
+      "real_selected_family_share_joint": 0.08333333333333333,
+      "null_mean_old": 0.08153571428571428,
+      "null_mean_joint": 0.08321428571428571,
+      "paired_null_mean_difference": 0.0016785714285714284,
+      "draws": 400,
+      "p_empirical_old": 0.20448877805486285,
+      "p_empirical_joint": 0.46633416458852867,
+      "q_BH_old": 0.5453034081463008,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 0.9476309226932669,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "lsc",
+        "fertility",
+        0
+      ],
+      "old_reference_beta": 0.0023672992412720594,
+      "new_reference_beta": 0.0035376260190498623,
+      "real_selected_family_share_old": 0.011904761904761904,
+      "real_selected_family_share_joint": 0.05952380952380952,
+      "null_mean_old": 0.07991071428571428,
+      "null_mean_joint": 0.14097619047619048,
+      "paired_null_mean_difference": 0.06106547619047619,
+      "draws": 400,
+      "p_empirical_old": 0.9326683291770573,
+      "p_empirical_joint": 0.9152119700748129,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "lsc",
+        "fertility",
+        1
+      ],
+      "old_reference_beta": 0.000643166253668827,
+      "new_reference_beta": 0.0007024441478457992,
+      "real_selected_family_share_old": 0.06904761904761904,
+      "real_selected_family_share_joint": 0.06904761904761904,
+      "null_mean_old": 0.02930952380952381,
+      "null_mean_joint": 0.031678571428571424,
+      "paired_null_mean_difference": 0.0023690476190476187,
+      "draws": 400,
+      "p_empirical_old": 0.12468827930174564,
+      "p_empirical_joint": 0.12468827930174564,
+      "q_BH_old": 0.4275026718916993,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 0.49875311720698257,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "fertility",
+        0
+      ],
+      "old_reference_beta": 0.0064265393644126565,
+      "new_reference_beta": 0.00936380583342656,
+      "real_selected_family_share_old": 0.28095238095238095,
+      "real_selected_family_share_joint": 0.2785714285714286,
+      "null_mean_old": 0.4946547619047619,
+      "null_mean_joint": 0.7377559523809524,
+      "paired_null_mean_difference": 0.24310119047619047,
+      "draws": 400,
+      "p_empirical_old": 1.0,
+      "p_empirical_joint": 1.0,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "ter",
+        "fertility",
+        1
+      ],
+      "old_reference_beta": 0.005408571971227712,
+      "new_reference_beta": 0.004471256531753002,
+      "real_selected_family_share_old": 0.4357142857142857,
+      "real_selected_family_share_joint": 0.2833333333333333,
+      "null_mean_old": 0.19866071428571427,
+      "null_mean_joint": 0.15544642857142857,
+      "paired_null_mean_difference": -0.04321428571428571,
+      "draws": 400,
+      "p_empirical_old": 0.0024937655860349127,
+      "p_empirical_joint": 0.022443890274314215,
+      "q_BH_old": 0.029925187032418952,
+      "q_BY_old": 0.11299625469586554,
+      "q_BH_joint": 0.13466334164588528,
+      "q_BY_joint": 0.5084831461313949
+    },
+    {
+      "spec": [
+        "fertility",
+        "lsc",
+        0
+      ],
+      "old_reference_beta": -4.787873370948046,
+      "new_reference_beta": -3.07447262638478,
+      "real_selected_family_share_old": 0.5666666666666667,
+      "real_selected_family_share_joint": 0.2857142857142857,
+      "null_mean_old": 0.6330515873015873,
+      "null_mean_joint": 0.4062440476190476,
+      "paired_null_mean_difference": -0.22680753968253967,
+      "draws": 400,
+      "p_empirical_old": 0.8802992518703242,
+      "p_empirical_joint": 0.972568578553616,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "fertility",
+        "lsc",
+        1
+      ],
+      "old_reference_beta": -3.7749025922264323,
+      "new_reference_beta": -3.0054642182397617,
+      "real_selected_family_share_old": 0.3547619047619048,
+      "real_selected_family_share_joint": 0.2261904761904762,
+      "null_mean_old": 0.583547619047619,
+      "null_mean_joint": 0.4767876984126984,
+      "paired_null_mean_difference": -0.10675992063492064,
+      "draws": 400,
+      "p_empirical_old": 0.9975062344139651,
+      "p_empirical_joint": 0.9975062344139651,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "u5mr",
+        "sec",
+        0
+      ],
+      "old_reference_beta": -0.11415575356054472,
+      "new_reference_beta": -0.09037753221853545,
+      "real_selected_family_share_old": 0.9880952380952381,
+      "real_selected_family_share_joint": 0.7523809523809524,
+      "null_mean_old": 0.9716845238095239,
+      "null_mean_joint": 0.7471011904761905,
+      "paired_null_mean_difference": -0.22458333333333336,
+      "draws": 400,
+      "p_empirical_old": 0.38154613466334164,
+      "p_empirical_joint": 0.47381546134663344,
+      "q_BH_old": 0.9157107231920201,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 0.9476309226932669,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "u5mr",
+        "sec",
+        1
+      ],
+      "old_reference_beta": -0.055339872149304435,
+      "new_reference_beta": -0.054934625471269614,
+      "real_selected_family_share_old": 0.17857142857142858,
+      "real_selected_family_share_joint": 0.15476190476190477,
+      "null_mean_old": 0.17594047619047617,
+      "null_mean_joint": 0.19004166666666666,
+      "paired_null_mean_difference": 0.014101190476190475,
+      "draws": 400,
+      "p_empirical_old": 0.4538653366583541,
+      "p_empirical_joint": 0.7231920199501247,
+      "q_BH_old": 0.9675810473815462,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "sec",
+        "u5mr",
+        0
+      ],
+      "old_reference_beta": 0.28048721965343903,
+      "new_reference_beta": 0.3580894011169608,
+      "real_selected_family_share_old": 0.4380952380952381,
+      "real_selected_family_share_joint": 0.5857142857142857,
+      "null_mean_old": 0.781125,
+      "null_mean_joint": 0.8886607142857142,
+      "paired_null_mean_difference": 0.10753571428571429,
+      "draws": 400,
+      "p_empirical_old": 1.0,
+      "p_empirical_joint": 1.0,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "sec",
+        "u5mr",
+        1
+      ],
+      "old_reference_beta": 0.1010028895212276,
+      "new_reference_beta": 0.09008856981988654,
+      "real_selected_family_share_old": 0.23333333333333334,
+      "real_selected_family_share_joint": 0.20952380952380953,
+      "null_mean_old": 0.1433154761904762,
+      "null_mean_joint": 0.12216666666666666,
+      "paired_null_mean_difference": -0.02114880952380952,
+      "draws": 400,
+      "p_empirical_old": 0.08728179551122195,
+      "p_empirical_joint": 0.06733167082294264,
+      "q_BH_old": 0.3491271820448878,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 0.3231920199501247,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "urban",
+        "sec",
+        0
+      ],
+      "old_reference_beta": 0.7786533558908804,
+      "new_reference_beta": 0.580532157102419,
+      "real_selected_family_share_old": 0.7071428571428571,
+      "real_selected_family_share_joint": 0.5880952380952381,
+      "null_mean_old": 0.8361488095238095,
+      "null_mean_joint": 0.6120119047619047,
+      "paired_null_mean_difference": -0.22413690476190476,
+      "draws": 400,
+      "p_empirical_old": 0.9975062344139651,
+      "p_empirical_joint": 0.6708229426433915,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "urban",
+        "sec",
+        1
+      ],
+      "old_reference_beta": 0.6375714472139452,
+      "new_reference_beta": 0.637996324270694,
+      "real_selected_family_share_old": 0.319047619047619,
+      "real_selected_family_share_joint": 0.25,
+      "null_mean_old": 0.3642797619047619,
+      "null_mean_joint": 0.37117261904761906,
+      "paired_null_mean_difference": 0.006892857142857142,
+      "draws": 400,
+      "p_empirical_old": 0.7930174563591023,
+      "p_empirical_joint": 0.9800498753117207,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "gdppc_log",
+        "sec",
+        0
+      ],
+      "old_reference_beta": 5.968799136968864,
+      "new_reference_beta": 4.562632938659787,
+      "real_selected_family_share_old": 0.319047619047619,
+      "real_selected_family_share_joint": 0.16428571428571428,
+      "null_mean_old": 0.3588571428571428,
+      "null_mean_joint": 0.2823333333333333,
+      "paired_null_mean_difference": -0.07652380952380952,
+      "draws": 400,
+      "p_empirical_old": 0.7406483790523691,
+      "p_empirical_joint": 0.9625935162094763,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "gdppc_log",
+        "sec",
+        1
+      ],
+      "old_reference_beta": 4.245488560862009,
+      "new_reference_beta": 4.834940202653715,
+      "real_selected_family_share_old": 0.2619047619047619,
+      "real_selected_family_share_joint": 0.31666666666666665,
+      "null_mean_old": 0.2607857142857143,
+      "null_mean_joint": 0.30844047619047615,
+      "paired_null_mean_difference": 0.0476547619047619,
+      "draws": 400,
+      "p_empirical_old": 0.4837905236907731,
+      "p_empirical_joint": 0.46633416458852867,
+      "q_BH_old": 0.9675810473815462,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 0.9476309226932669,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "agri_va",
+        "fertility",
+        0
+      ],
+      "old_reference_beta": 0.01045585265446727,
+      "new_reference_beta": 0.008813577287194004,
+      "real_selected_family_share_old": 0.2642857142857143,
+      "real_selected_family_share_joint": 0.1857142857142857,
+      "null_mean_old": 0.46104761904761904,
+      "null_mean_joint": 0.34056547619047617,
+      "paired_null_mean_difference": -0.12048214285714286,
+      "draws": 400,
+      "p_empirical_old": 1.0,
+      "p_empirical_joint": 0.9950124688279302,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "agri_va",
+        "fertility",
+        1
+      ],
+      "old_reference_beta": -0.00035792839574422947,
+      "new_reference_beta": -0.0010950154751046832,
+      "real_selected_family_share_old": 0.13095238095238096,
+      "real_selected_family_share_joint": 0.13095238095238096,
+      "null_mean_old": 0.027160714285714285,
+      "null_mean_joint": 0.03398214285714286,
+      "paired_null_mean_difference": 0.006821428571428571,
+      "draws": 400,
+      "p_empirical_old": 0.004987531172069825,
+      "p_empirical_joint": 0.004987531172069825,
+      "q_BH_old": 0.0399002493765586,
+      "q_BY_old": 0.1506616729278207,
+      "q_BH_joint": 0.059850374064837904,
+      "q_BY_joint": 0.22599250939173107
+    },
+    {
+      "spec": [
+        "fertility",
+        "gpi_sec",
+        0
+      ],
+      "old_reference_beta": -0.0037219491054795023,
+      "new_reference_beta": -0.0012449108606629622,
+      "real_selected_family_share_old": 0.1880952380952381,
+      "real_selected_family_share_joint": 0.08333333333333333,
+      "null_mean_old": 0.07147023809523809,
+      "null_mean_joint": 0.05401190476190476,
+      "paired_null_mean_difference": -0.017458333333333333,
+      "draws": 400,
+      "p_empirical_old": 0.014962593516209476,
+      "p_empirical_joint": 0.22194513715710723,
+      "q_BH_old": 0.07182044887780549,
+      "q_BY_old": 0.2711910112700773,
+      "q_BH_joint": 0.7609547559672247,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "fertility",
+        "gpi_sec",
+        1
+      ],
+      "old_reference_beta": 0.007944868676131485,
+      "new_reference_beta": 0.00913991051252503,
+      "real_selected_family_share_old": 0.13095238095238093,
+      "real_selected_family_share_joint": 0.13095238095238093,
+      "null_mean_old": 0.03394642857142857,
+      "null_mean_joint": 0.038494047619047615,
+      "paired_null_mean_difference": 0.004547619047619048,
+      "draws": 400,
+      "p_empirical_old": 0.007481296758104738,
+      "p_empirical_joint": 0.014962593516209476,
+      "q_BH_old": 0.04488778054862843,
+      "q_BY_old": 0.1694943820437983,
+      "q_BH_joint": 0.11970074812967581,
+      "q_BY_joint": 0.45198501878346214
+    },
+    {
+      "spec": [
+        "wage_emp",
+        "ter",
+        0
+      ],
+      "old_reference_beta": 1.0831274863584883,
+      "new_reference_beta": 1.103504995491322,
+      "real_selected_family_share_old": 0.30476190476190473,
+      "real_selected_family_share_joint": 0.3761904761904762,
+      "null_mean_old": 0.3131547619047619,
+      "null_mean_joint": 0.34356547619047617,
+      "paired_null_mean_difference": 0.030410714285714284,
+      "draws": 400,
+      "p_empirical_old": 0.57356608478803,
+      "p_empirical_joint": 0.30174563591022446,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 0.9052369077306734,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "wage_emp",
+        "ter",
+        1
+      ],
+      "old_reference_beta": 0.6642644000281595,
+      "new_reference_beta": 0.6872085537140742,
+      "real_selected_family_share_old": 0.14047619047619048,
+      "real_selected_family_share_joint": 0.2238095238095238,
+      "null_mean_old": 0.19127777777777777,
+      "null_mean_joint": 0.20406349206349206,
+      "paired_null_mean_difference": 0.012785714285714284,
+      "draws": 400,
+      "p_empirical_old": 0.7930174563591023,
+      "p_empirical_joint": 0.371571072319202,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 0.9476309226932669,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "sec",
+        "ter",
+        0
+      ],
+      "old_reference_beta": 0.22788991748302534,
+      "new_reference_beta": 0.17231710453524085,
+      "real_selected_family_share_old": 0.6476190476190476,
+      "real_selected_family_share_joint": 0.3404761904761905,
+      "null_mean_old": 0.5899940476190476,
+      "null_mean_joint": 0.4085892857142857,
+      "paired_null_mean_difference": -0.1814047619047619,
+      "draws": 400,
+      "p_empirical_old": 0.18952618453865336,
+      "p_empirical_joint": 0.827930174563591,
+      "q_BH_old": 0.5453034081463008,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    },
+    {
+      "spec": [
+        "sec",
+        "ter",
+        1
+      ],
+      "old_reference_beta": 0.10081332416362258,
+      "new_reference_beta": 0.09389560908121104,
+      "real_selected_family_share_old": 0.16428571428571428,
+      "real_selected_family_share_joint": 0.13095238095238096,
+      "null_mean_old": 0.3158809523809524,
+      "null_mean_joint": 0.297875,
+      "paired_null_mean_difference": -0.01800595238095238,
+      "draws": 400,
+      "p_empirical_old": 0.9900249376558603,
+      "p_empirical_joint": 0.9975062344139651,
+      "q_BH_old": 1.0,
+      "q_BY_old": 1.0,
+      "q_BH_joint": 1.0,
+      "q_BY_joint": 1.0
+    }
+  ],
+  "caveat": "10 selected of 50 groupings, 12 selected of 272 edges, 2 FE modes; identical eligible group cells and original 400 seeds; family-balanced share is recalculated on selected schemes, not the published all-scheme score. Empirical p-values conditional on same countries, no independent validation, FWER/FDR claims need valid permutation null and selection accounting."
+}

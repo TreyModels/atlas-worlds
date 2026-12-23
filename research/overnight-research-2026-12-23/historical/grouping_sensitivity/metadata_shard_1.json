@@ -1,0 +1,226 @@
+{
+  "selected_groupings": [
+    {
+      "index": 0,
+      "name": "World Bank region",
+      "sizes": [
+        37,
+        58,
+        42,
+        23,
+        3,
+        6,
+        48
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Continent",
+      "sizes": [
+        54,
+        45,
+        50,
+        49,
+        19
+      ]
+    },
+    {
+      "index": 2,
+      "name": "World Bank income group",
+      "sizes": [
+        86,
+        25,
+        47,
+        59
+      ]
+    },
+    {
+      "index": 4,
+      "name": "log income 1990 x3",
+      "sizes": [
+        66,
+        66,
+        65
+      ]
+    },
+    {
+      "index": 8,
+      "name": "fertility 1990 x3",
+      "sizes": [
+        73,
+        72,
+        72
+      ]
+    },
+    {
+      "index": 12,
+      "name": "child mortality 1990 x3",
+      "sizes": [
+        66,
+        65,
+        65
+      ]
+    },
+    {
+      "index": 18,
+      "name": "secondary completion 1990 x3",
+      "sizes": [
+        47,
+        46,
+        46
+      ]
+    },
+    {
+      "index": 28,
+      "name": "urban share 1990 x3",
+      "sizes": [
+        73,
+        72,
+        72
+      ]
+    },
+    {
+      "index": 37,
+      "name": "k-means k=4",
+      "sizes": [
+        61,
+        52,
+        37,
+        39
+      ]
+    },
+    {
+      "index": 41,
+      "name": "GFE fertility G=3",
+      "sizes": [
+        78,
+        75,
+        63
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "sec",
+      "fertility",
+      0
+    ],
+    [
+      "sec",
+      "fertility",
+      1
+    ],
+    [
+      "lsc",
+      "fertility",
+      0
+    ],
+    [
+      "lsc",
+      "fertility",
+      1
+    ],
+    [
+      "ter",
+      "fertility",
+      0
+    ],
+    [
+      "ter",
+      "fertility",
+      1
+    ],
+    [
+      "fertility",
+      "lsc",
+      0
+    ],
+    [
+      "fertility",
+      "lsc",
+      1
+    ],
+    [
+      "u5mr",
+      "sec",
+      0
+    ],
+    [
+      "u5mr",
+      "sec",
+      1
+    ],
+    [
+      "sec",
+      "u5mr",
+      0
+    ],
+    [
+      "sec",
+      "u5mr",
+      1
+    ],
+    [
+      "urban",
+      "sec",
+      0
+    ],
+    [
+      "urban",
+      "sec",
+      1
+    ],
+    [
+      "gdppc_log",
+      "sec",
+      0
+    ],
+    [
+      "gdppc_log",
+      "sec",
+      1
+    ],
+    [
+      "agri_va",
+      "fertility",
+      0
+    ],
+    [
+      "agri_va",
+      "fertility",
+      1
+    ],
+    [
+      "fertility",
+      "gpi_sec",
+      0
+    ],
+    [
+      "fertility",
+      "gpi_sec",
+      1
+    ],
+    [
+      "wage_emp",
+      "ter",
+      0
+    ],
+    [
+      "wage_emp",
+      "ter",
+      1
+    ],
+    [
+      "sec",
+      "ter",
+      0
+    ],
+    [
+      "sec",
+      "ter",
+      1
+    ]
+  ],
+  "seed_rule": "draw r=1..400 uses numpy.default_rng(1000+r), original random_version over all groupings",
+  "caveat": "Exploratory selected 10 of 50 groupings and 12 of 272 edges, trend and no trend. Countries reused; random partitions are not independent data. CR0, unadjusted."
+}
