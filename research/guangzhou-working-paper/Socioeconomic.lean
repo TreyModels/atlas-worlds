@@ -107,6 +107,28 @@ theorem shared_route_bound (r : RouteUse) (h : r.Valid) :
   unfold RouteUse.Valid at h
   omega
 
+/-- One education budget period, in a fixed currency unit.
+    Record each usable transfer once and exclude restricted funds. -/
+structure EducationBudget where
+  openingCash : Nat
+  localRevenue : Nat
+  provincialTransfer : Nat
+  nationalTransfer : Nat
+  operations : Nat
+  otherCommitted : Nat
+  capital : Nat
+
+def EducationBudget.resources (b : EducationBudget) : Nat :=
+  b.openingCash + b.localRevenue + b.provincialTransfer + b.nationalTransfer
+
+def EducationBudget.Valid (b : EducationBudget) : Prop :=
+  b.operations + b.otherCommitted + b.capital ≤ b.resources
+
+theorem capital_bound_after_commitments (b : EducationBudget) (h : b.Valid) :
+    b.capital ≤ b.resources - (b.operations + b.otherCommitted) := by
+  unfold EducationBudget.Valid at h
+  omega
+
 inductive Jurisdiction where
   | municipal | provincial | national
 
@@ -137,6 +159,7 @@ theorem additional_rule_cannot_expand_eligibility {Person : Type}
 #print axioms boundary_movement_conserves_people
 #print axioms vacancy_bound_with_external_hires
 #print axioms shared_route_bound
+#print axioms capital_bound_after_commitments
 #print axioms additional_rule_cannot_expand_eligibility
 
 end Guangzhou.Socioeconomic
