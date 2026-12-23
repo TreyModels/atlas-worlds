@@ -1,0 +1,72 @@
+{
+  "ban": {
+    "settings": 64,
+    "seeds_per_setting": 9,
+    "cohort_size": 40000,
+    "contrast": "nored minus base",
+    "outcomes": {
+      "S": {
+        "median_within_setting_sd": 0.021235813212361083,
+        "median_mcse_full_replicates": 0.007078604404120361,
+        "nested_prefix_median_abs_difference_from_full_mean": {
+          "2": 0.009312987961953055,
+          "3": 0.00752441807600809,
+          "5": 0.0043002079346149075
+        }
+      },
+      "Sstar": {
+        "median_within_setting_sd": 0.029619923303811805,
+        "median_mcse_full_replicates": 0.009873307767937269,
+        "nested_prefix_median_abs_difference_from_full_mean": {
+          "2": 0.01435555873543395,
+          "3": 0.009583380600509426,
+          "5": 0.006589257508236515
+        }
+      },
+      "T": {
+        "median_within_setting_sd": 0.03461862607423365,
+        "median_mcse_full_replicates": 0.01153954202474455,
+        "nested_prefix_median_abs_difference_from_full_mean": {
+          "2": 0.013141710377556966,
+          "3": 0.013312067435919703,
+          "5": 0.0062811839749143976
+        }
+      }
+    }
+  },
+  "full": {
+    "settings": 342,
+    "seeds_per_setting": 10,
+    "cohort_size": 151000,
+    "contrast": "boardlag minus base",
+    "outcomes": {
+      "S": {
+        "median_within_setting_sd": 0.0028239981651935527,
+        "median_mcse_full_replicates": 0.0008930266310148063,
+        "nested_prefix_median_abs_difference_from_full_mean": {
+          "2": 0.0010597491675325577,
+          "3": 0.000808730763255848,
+          "5": 0.000649763938015612
+        }
+      },
+      "Sstar": {
+        "median_within_setting_sd": 0.004667199320133055,
+        "median_mcse_full_replicates": 0.0014758980145609807,
+        "nested_prefix_median_abs_difference_from_full_mean": {
+          "2": 0.0016402609911240545,
+          "3": 0.0013023765265560714,
+          "5": 0.0009239797263527055
+        }
+      },
+      "T": {
+        "median_within_setting_sd": 0.0049635091068113354,
+        "median_mcse_full_replicates": 0.0015695993964511793,
+        "nested_prefix_median_abs_difference_from_full_mean": {
+          "2": 0.0020129639948343724,
+          "3": 0.0014391254864059193,
+          "5": 0.0009312643845664579
+        }
+      }
+    }
+  }
+}

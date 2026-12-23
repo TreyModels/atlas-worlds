@@ -1,0 +1,402 @@
+{
+  "retained_n": 342,
+  "scope": "exploratory diagnostic among frozen retained settings; no probabilistic or posterior interpretation; original input designs have one cohort each",
+  "target_names": [
+    "pre_share",
+    "post_share",
+    "R2zk",
+    "pre_ratio"
+  ],
+  "target_scaling_widths": [
+    0.15,
+    0.2,
+    0.09,
+    3.5
+  ],
+  "pair_match_threshold_euclidean": 0.1,
+  "matched_pairs": 31,
+  "most_distant_input_pair": {
+    "draws": [
+      9576,
+      9461
+    ],
+    "target_scaled_euclidean_distance": 0.05759355347262927,
+    "parameter_range_scaled_rms_distance": 0.4603101867129802,
+    "targets": {
+      "pre_share": [
+        0.208825,
+        0.2153
+      ],
+      "post_share": [
+        0.38150342961131073,
+        0.3859895715257311
+      ],
+      "R2zk": [
+        0.14799061340307124,
+        0.15069772967396983
+      ],
+      "pre_ratio": [
+        3.1658630665380905,
+        3.1421845574387945
+      ]
+    },
+    "largest_input_differences": [
+      {
+        "name": "INC_SIGMA",
+        "value_1": 0.5750585103075154,
+        "value_2": 0.4817402294526273,
+        "fraction_of_range": 0.9331828085488816
+      },
+      {
+        "name": "TOP_TEACH",
+        "value_1": 0.3399274256419228,
+        "value_2": 0.1166488485416583,
+        "fraction_of_range": 0.8931143084010581
+      },
+      {
+        "name": "REBAND_PERF",
+        "value_1": 0.0063910500309694585,
+        "value_2": 0.41190229452621496,
+        "fraction_of_range": 0.811022488990491
+      },
+      {
+        "name": "INSURE",
+        "value_1": 0.3850844772703568,
+        "value_2": 1.8922648274041487,
+        "fraction_of_range": 0.753590175066896
+      },
+      {
+        "name": "PEER",
+        "value_1": 0.32886872653860355,
+        "value_2": 0.1422060956641088,
+        "fraction_of_range": 0.7466505234979791
+      },
+      {
+        "name": "ZB_FLOOR",
+        "value_1": 0.35211607304931,
+        "value_2": 0.20546399286870357,
+        "fraction_of_range": 0.733260400903032
+      },
+      {
+        "name": "NH_WEALTH",
+        "value_1": -0.48397721418557915,
+        "value_2": -0.06102817705586827,
+        "fraction_of_range": 0.7049150618828515
+      },
+      {
+        "name": "POST_EFF",
+        "value_1": 0.09853551859322768,
+        "value_2": 0.028263420753558855,
+        "fraction_of_range": 0.7027209783966882
+      },
+      {
+        "name": "KG_EFF",
+        "value_1": 0.09876971297272849,
+        "value_2": 0.029547906989121766,
+        "fraction_of_range": 0.6922180598360672
+      },
+      {
+        "name": "NONHUKOU",
+        "value_1": 0.10484945733863336,
+        "value_2": 0.30657796197624065,
+        "fraction_of_range": 0.6724283487920242
+      }
+    ]
+  },
+  "input_coverage": [
+    {
+      "name": "TEACH_SD",
+      "min_fraction_of_range": 0.0017366832863426511,
+      "max_fraction_of_range": 0.9997011396027994,
+      "p10_fraction": 0.13223510116191534,
+      "p90_fraction": 0.9049853775645871
+    },
+    {
+      "name": "TEACH_ZONE",
+      "min_fraction_of_range": 0.004036021115366939,
+      "max_fraction_of_range": 0.9969243903187128,
+      "p10_fraction": 0.1066069751433509,
+      "p90_fraction": 0.9061171809158294
+    },
+    {
+      "name": "HOME",
+      "min_fraction_of_range": 0.002408515271171696,
+      "max_fraction_of_range": 0.9958481596198973,
+      "p10_fraction": 0.1638680458119622,
+      "p90_fraction": 0.898431335818991
+    },
+    {
+      "name": "DECAY",
+      "min_fraction_of_range": 0.0009708150873847243,
+      "max_fraction_of_range": 0.9956669550931788,
+      "p10_fraction": 0.10059370381955841,
+      "p90_fraction": 0.8972257516879455
+    },
+    {
+      "name": "TAL_WEALTH",
+      "min_fraction_of_range": 0.014207466919945233,
+      "max_fraction_of_range": 0.9959589120807026,
+      "p10_fraction": 0.14912346967320533,
+      "p90_fraction": 0.8934589115713212
+    },
+    {
+      "name": "SCHOOL_VA",
+      "min_fraction_of_range": 0.0017289774535659275,
+      "max_fraction_of_range": 0.9952708266783513,
+      "p10_fraction": 0.08840590424115277,
+      "p90_fraction": 0.9085543246787978
+    },
+    {
+      "name": "ZB_FLOOR",
+      "min_fraction_of_range": 0.0029668992828897622,
+      "max_fraction_of_range": 0.9969894042530794,
+      "p10_fraction": 0.11576047145343135,
+      "p90_fraction": 0.9006734299734341
+    },
+    {
+      "name": "TOP_TEACH",
+      "min_fraction_of_range": 0.009700929779586922,
+      "max_fraction_of_range": 0.9985750401416622,
+      "p10_fraction": 0.11064103894613074,
+      "p90_fraction": 0.9131788664053758
+    },
+    {
+      "name": "PEER",
+      "min_fraction_of_range": 0.0007146551014994841,
+      "max_fraction_of_range": 0.9997462978195457,
+      "p10_fraction": 0.0823584448194271,
+      "p90_fraction": 0.8960082492411614
+    },
+    {
+      "name": "ZHIBIAO",
+      "min_fraction_of_range": 0.0008722007482932689,
+      "max_fraction_of_range": 0.9981982724554316,
+      "p10_fraction": 0.10042791004573677,
+      "p90_fraction": 0.9194710181600485
+    },
+    {
+      "name": "NONHUKOU",
+      "min_fraction_of_range": 0.008211971308759168,
+      "max_fraction_of_range": 0.9997422447298042,
+      "p10_fraction": 0.10571880014997273,
+      "p90_fraction": 0.8969747115919089
+    },
+    {
+      "name": "QUOTA",
+      "min_fraction_of_range": 0.0006320303558737805,
+      "max_fraction_of_range": 0.9986263478208052,
+      "p10_fraction": 0.11764375993808757,
+      "p90_fraction": 0.9046040442293491
+    },
+    {
+      "name": "MINBAN_PEN",
+      "min_fraction_of_range": 0.010170504579187667,
+      "max_fraction_of_range": 0.9982756880803039,
+      "p10_fraction": 0.12537807189992276,
+      "p90_fraction": 0.9131382273538937
+    },
+    {
+      "name": "NH_WEALTH",
+      "min_fraction_of_range": 0.004565475364661046,
+      "max_fraction_of_range": 0.9990743845359512,
+      "p10_fraction": 0.1004431513931125,
+      "p90_fraction": 0.912230892314656
+    },
+    {
+      "name": "NOISE",
+      "min_fraction_of_range": 0.0010003921083097111,
+      "max_fraction_of_range": 0.9975063104947812,
+      "p10_fraction": 0.0991729109674,
+      "p90_fraction": 0.9211929584499695
+    },
+    {
+      "name": "ACAD",
+      "min_fraction_of_range": 0.0023398854479208535,
+      "max_fraction_of_range": 0.9869751237203648,
+      "p10_fraction": 0.13925428308379756,
+      "p90_fraction": 0.8702925282962924
+    },
+    {
+      "name": "PRE_SHARE",
+      "min_fraction_of_range": 8.694951627516435e-05,
+      "max_fraction_of_range": 0.992149502667946,
+      "p10_fraction": 0.1027988568265281,
+      "p90_fraction": 0.7664191379492767
+    },
+    {
+      "name": "BAN_RED",
+      "min_fraction_of_range": 0.0014830149744767818,
+      "max_fraction_of_range": 0.9996783408889034,
+      "p10_fraction": 0.16734017796690695,
+      "p90_fraction": 0.8983111161847752
+    },
+    {
+      "name": "PRE_EFF",
+      "min_fraction_of_range": 0.000786533056673977,
+      "max_fraction_of_range": 0.9969973348343081,
+      "p10_fraction": 0.10482030402315926,
+      "p90_fraction": 0.8710712358537671
+    },
+    {
+      "name": "REBAND_PERF",
+      "min_fraction_of_range": 0.003482444152693942,
+      "max_fraction_of_range": 0.9997514871262634,
+      "p10_fraction": 0.12804518653904312,
+      "p90_fraction": 0.9132038547106566
+    },
+    {
+      "name": "TERM_SHARE",
+      "min_fraction_of_range": 0.004280270121101224,
+      "max_fraction_of_range": 0.9927876505318877,
+      "p10_fraction": 0.07277252438020877,
+      "p90_fraction": 0.817602902624422
+    },
+    {
+      "name": "HOL_SHARE",
+      "min_fraction_of_range": 0.00045636683949834057,
+      "max_fraction_of_range": 0.5281902997059825,
+      "p10_fraction": 0.03614270700348623,
+      "p90_fraction": 0.2993696688254651
+    },
+    {
+      "name": "POST_EFF",
+      "min_fraction_of_range": 0.0007928031652542078,
+      "max_fraction_of_range": 0.9950649886301622,
+      "p10_fraction": 0.11595207144305031,
+      "p90_fraction": 0.9050897916545662
+    },
+    {
+      "name": "FT_SHARE",
+      "min_fraction_of_range": 9.380723712593131e-06,
+      "max_fraction_of_range": 0.9999352494778618,
+      "p10_fraction": 0.10412966112214223,
+      "p90_fraction": 0.9288101194042536
+    },
+    {
+      "name": "FT_EFF",
+      "min_fraction_of_range": 0.0005883071371542981,
+      "max_fraction_of_range": 0.9982538212797514,
+      "p10_fraction": 0.10633276768300755,
+      "p90_fraction": 0.8944972612767362
+    },
+    {
+      "name": "INSURE",
+      "min_fraction_of_range": 0.0008463914150746987,
+      "max_fraction_of_range": 0.9992863748170305,
+      "p10_fraction": 0.07343901330059445,
+      "p90_fraction": 0.8521868890877221
+    },
+    {
+      "name": "RHO_DEMAND",
+      "min_fraction_of_range": 0.0008473139857974044,
+      "max_fraction_of_range": 0.9929585977043267,
+      "p10_fraction": 0.03773059489124654,
+      "p90_fraction": 0.7135819731094049
+    },
+    {
+      "name": "ART_SHARE",
+      "min_fraction_of_range": 0.00010838242640343054,
+      "max_fraction_of_range": 0.9951596083880656,
+      "p10_fraction": 0.11615900536862482,
+      "p90_fraction": 0.9098908227574837
+    },
+    {
+      "name": "ART_BONUS",
+      "min_fraction_of_range": 0.0003881857363564735,
+      "max_fraction_of_range": 0.9990572581453543,
+      "p10_fraction": 0.10160895244763309,
+      "p90_fraction": 0.8941163999245944
+    },
+    {
+      "name": "HK_SHARE",
+      "min_fraction_of_range": 0.004925627108489206,
+      "max_fraction_of_range": 0.9988544092413927,
+      "p10_fraction": 0.09455885365384609,
+      "p90_fraction": 0.8999606586779034
+    },
+    {
+      "name": "HK_BONUS",
+      "min_fraction_of_range": 0.0038069384495289516,
+      "max_fraction_of_range": 0.9994391175399893,
+      "p10_fraction": 0.10596509646441594,
+      "p90_fraction": 0.8864706544279259
+    },
+    {
+      "name": "BAN_GRAD",
+      "min_fraction_of_range": 0.0007986372732061708,
+      "max_fraction_of_range": 0.9986463109872804,
+      "p10_fraction": 0.08089142105061334,
+      "p90_fraction": 0.8911992194151924
+    },
+    {
+      "name": "HOME_HS",
+      "min_fraction_of_range": 0.001934291352036932,
+      "max_fraction_of_range": 0.9974948474587987,
+      "p10_fraction": 0.11826245751072653,
+      "p90_fraction": 0.8858424413509323
+    },
+    {
+      "name": "BOARD_HOME",
+      "min_fraction_of_range": 0.0039831698645659275,
+      "max_fraction_of_range": 0.9979982057072135,
+      "p10_fraction": 0.08952519207768396,
+      "p90_fraction": 0.8910184182757853
+    },
+    {
+      "name": "HOME_FADE_RATIO",
+      "min_fraction_of_range": 0.0015166974327197602,
+      "max_fraction_of_range": 0.9996479420395298,
+      "p10_fraction": 0.09330014866656798,
+      "p90_fraction": 0.9126363034634604
+    },
+    {
+      "name": "TUT_TAL_SLOPE",
+      "min_fraction_of_range": 0.001315993455579867,
+      "max_fraction_of_range": 0.9974373016736101,
+      "p10_fraction": 0.12053521170633624,
+      "p90_fraction": 0.9263268127149175
+    },
+    {
+      "name": "GROW",
+      "min_fraction_of_range": 1.868483647315955e-05,
+      "max_fraction_of_range": 0.9979852320795657,
+      "p10_fraction": 0.09308154493229226,
+      "p90_fraction": 0.8836619161744858
+    },
+    {
+      "name": "DYN_COMP",
+      "min_fraction_of_range": 0.012090022527635469,
+      "max_fraction_of_range": 0.9926634971515611,
+      "p10_fraction": 0.13416873325911807,
+      "p90_fraction": 0.9196323874323166
+    },
+    {
+      "name": "INC_SIGMA",
+      "min_fraction_of_range": 0.00039409715362925823,
+      "max_fraction_of_range": 0.9957620541829306,
+      "p10_fraction": 0.08413247973355249,
+      "p90_fraction": 0.8649799375145385
+    },
+    {
+      "name": "KG_EFF",
+      "min_fraction_of_range": 0.0173186059550684,
+      "max_fraction_of_range": 0.9966890084792812,
+      "p10_fraction": 0.11542616306659609,
+      "p90_fraction": 0.8916459591074575
+    },
+    {
+      "name": "KG_ACC_GAP",
+      "min_fraction_of_range": 0.004099837064635681,
+      "max_fraction_of_range": 0.9974680431957211,
+      "p10_fraction": 0.09050884863308387,
+      "p90_fraction": 0.8818065854112105
+    },
+    {
+      "name": "PRE_SLOPE",
+      "min_fraction_of_range": 0.0006009029365094953,
+      "max_fraction_of_range": 0.9590108757091148,
+      "p10_fraction": 0.14638442465189158,
+      "p90_fraction": 0.7976889429516922
+    }
+  ]
+}
