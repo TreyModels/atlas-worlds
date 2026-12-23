@@ -1,0 +1,16 @@
+# Historical follow-up manifest
+
+Generated 24 December 2026 in a non-iCloud local directory to reduce slow file hydration. Source CSV snapshots copied unchanged from the dated 2026-12-23 downloads in the earlier workspace. `SOURCE_SHA256SUMS` records snapshot hashes. Data and outputs are country-level aggregates, not household records.
+
+- Schooling: https://ourworldindata.org/grapher/mean-years-of-schooling-long-run.csv; underlying Lee–Lee 2016 historical reconstruction and Barro–Lee projections. Historical values are not direct observed census microdata.
+- Life expectancy: https://ourworldindata.org/grapher/life-expectancy.csv; historical HMD/Zijdeman composite, later WPP; uneven early country coverage.
+- GDP: https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database.csv; Maddison historical reconstruction. Consult corresponding metadata in earlier `anchors/` for units, sources and vintage.
+- Fertility: https://ourworldindata.org/grapher/children-born-per-woman.csv; Human Fertility Database before 1950 where available, WPP after; early availability sharply limited.
+
+`structural_breaks.py/json`: paired pre/post country slopes and bootstrap; not a formal breakpoint test. `turning_points.py/json`: country-specific in-sample knot search, unadjusted and not evidence of a true break. `imputation_exclusion_grid.py/json`: four same-support model comparisons excluding direct predictors from schooling imputation; retained proxies, reused calibration and unpaired RNG limit interpretation. Local `common.py`, `implib.py` are unchanged code copies from archived branch; `reproduce.py` copied from the previous audit. All fitting is exploratory and associational.
+
+Existing earlier scripts, source metadata, per-pair checkpoints and main `TEST_LEDGER.md` remain at `/Users/treymenefee/Documents/Codex/2026-12-23/look-up-atlas-bridge-look-at/overnight-research/historical`. Corrected-time placebo uses 2026-12-24 snapshots for two MYS inputs and archived-vintage values for others; it cannot exactly recover the older published run. Three disjoint `compare_sharded.py` jobs read paired old and corrected per-pair checkpoints, writing small local summaries. Their progress may be limited by iCloud file hydration. No source or frozen artifact is modified.
+
+Method references: van Buuren, *Flexible Imputation of Missing Data* ch. 2 https://stefvanbuuren.name/fimd/ch-mi.html; Hyndman and Athanasopoulos, *Forecasting: Principles and Practice* ch. 5 https://otexts.com/fpp3/toolbox.html; Huntington-Klein, *The Effect* ch. 16 https://theeffectbook.net/ch-FixedEffects.html; Simonsohn et al., *Specification Curve Analysis* https://doi.org/10.1038/s41562-020-0912-z.
+
+`full_placebo_grid_joint_exact_summary.json` is the completed 342-pair comparison; three disjoint `full_placebo_summary_shard_*.json` files are combined by `combine_shards.py`. The 1,542 old-only cells failed corrected eligibility checks; rank versus finite-positive-SE failure counts were not separately recorded. `focal_allrank.json` checks all FE variants in focal measures; the full grid checks country-trend rank only. Pair-level checkpoints remain in earlier workspace `placebo_pairs/` and `placebo_pairs_joint_exact/` and may require iCloud hydration.

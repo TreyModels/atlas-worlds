@@ -1,0 +1,2444 @@
+{
+  "seed": 209174,
+  "replicates": 2000,
+  "definitions": "Per-country linear slope 1900\u20131949 versus 1950\u20131970, at least 3 points and respective span >=20 and >=10 years; country bootstrap on paired slope differences. Report descriptive period change, not statistically identified break date.",
+  "limitations": "Historical benchmarks reconstructed, sometimes using later info; model slope assumption and selected country coverage; regional dependence and historical source vintages unaccounted.",
+  "series": {
+    "children-born-per-woman-2026-12-23.csv": {
+      "status": "complete",
+      "countries": 4,
+      "regional_counts": {
+        "North America": 1,
+        "Europe & Central Asia": 3
+      },
+      "pre_slope_median": -0.0286596071155735,
+      "post_slope_median": -0.012930519480519483,
+      "mean_slope_difference": 0.01609230169183661,
+      "bootstrap_95_percentile": [
+        -0.03384296520489073,
+        0.06639078264534654
+      ],
+      "sign_reversals": 1,
+      "blocks": [
+        {
+          "code": "CAN",
+          "region": "North America",
+          "n_pre": 29,
+          "n_post": 21,
+          "pre_slope": -0.00653546798029557,
+          "post_slope": -0.06411688311688311,
+          "difference": -0.057581415136587544,
+          "sign_reversal": false
+        },
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "n_pre": 34,
+          "n_post": 21,
+          "pre_slope": -0.0136585179526356,
+          "post_slope": -0.01957272727272727,
+          "difference": -0.005914209320091669,
+          "sign_reversal": false
+        },
+        {
+          "code": "ESP",
+          "region": "Europe & Central Asia",
+          "n_pre": 28,
+          "n_post": 21,
+          "pre_slope": -0.06189244663382594,
+          "post_slope": 0.028599999999999993,
+          "difference": 0.09049244663382594,
+          "sign_reversal": true
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": -0.0436606962785114,
+          "post_slope": -0.006288311688311697,
+          "difference": 0.0373723845901997,
+          "sign_reversal": false
+        }
+      ]
+    },
+    "gdp-per-capita-maddison-project-database-2026-12-23.csv": {
+      "status": "complete",
+      "countries": 66,
+      "regional_counts": {
+        "Europe & Central Asia": 24,
+        "Latin America & Caribbean": 18,
+        "East Asia & Pacific": 11,
+        "North America": 2,
+        "Sub-Saharan Africa": 9,
+        "South Asia": 2
+      },
+      "pre_slope_median": 25.717430972388954,
+      "post_slope_median": 134.65714285714284,
+      "mean_slope_difference": 158.91820831430283,
+      "bootstrap_95_percentile": [
+        122.93013985688755,
+        195.20892855771888
+      ],
+      "sign_reversals": 5,
+      "blocks": [
+        {
+          "code": "ALB",
+          "region": "Europe & Central Asia",
+          "n_pre": 4,
+          "n_post": 21,
+          "pre_slope": 13.112903225806452,
+          "post_slope": 80.32857142857142,
+          "difference": 67.21566820276497,
+          "sign_reversal": false
+        },
+        {
+          "code": "ARG",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 51.96821128451381,
+          "post_slope": 172.2948051948052,
+          "difference": 120.3265939102914,
+          "sign_reversal": false
+        },
+        {
+          "code": "AUS",
+          "region": "East Asia & Pacific",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 89.69094837935174,
+          "post_slope": 357.5610389610389,
+          "difference": 267.8700905816871,
+          "sign_reversal": false
+        },
+        {
+          "code": "AUT",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 8.068331332533017,
+          "post_slope": 463.73376623376623,
+          "difference": 455.6654349012332,
+          "sign_reversal": false
+        },
+        {
+          "code": "BEL",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 37.49517406962784,
+          "post_slope": 383.54155844155844,
+          "difference": 346.04638437193057,
+          "sign_reversal": false
+        },
+        {
+          "code": "BOL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 31.046674669867947,
+          "post_slope": 13.070129870129875,
+          "difference": -17.976544799738072,
+          "sign_reversal": false
+        },
+        {
+          "code": "BRA",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 22.566530612244897,
+          "post_slope": 111.00129870129868,
+          "difference": 88.43476808905379,
+          "sign_reversal": false
+        },
+        {
+          "code": "BGR",
+          "region": "Europe & Central Asia",
+          "n_pre": 29,
+          "n_post": 21,
+          "pre_slope": 17.84802864547269,
+          "post_slope": 252.82727272727277,
+          "difference": 234.9792440818001,
+          "sign_reversal": false
+        },
+        {
+          "code": "CAN",
+          "region": "North America",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 106.88782713085234,
+          "post_slope": 369.67662337662335,
+          "difference": 262.788796245771,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 37.32705882352941,
+          "post_slope": 113.3506493506493,
+          "difference": 76.0235905271199,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHN",
+          "region": "East Asia & Pacific",
+          "n_pre": 13,
+          "n_post": 21,
+          "pre_slope": 1.7581220829138842,
+          "post_slope": 14.28311688311688,
+          "difference": 12.524994800202997,
+          "sign_reversal": false
+        },
+        {
+          "code": "COL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 51.94050420168066,
+          "post_slope": 65.87792207792208,
+          "difference": 13.937417876241419,
+          "sign_reversal": false
+        },
+        {
+          "code": "CRI",
+          "region": "Latin America & Caribbean",
+          "n_pre": 30,
+          "n_post": 21,
+          "pre_slope": 16.644938820912124,
+          "post_slope": 134.112987012987,
+          "difference": 117.46804819207486,
+          "sign_reversal": false
+        },
+        {
+          "code": "CUB",
+          "region": "Latin America & Caribbean",
+          "n_pre": 48,
+          "n_post": 21,
+          "pre_slope": 6.414350846721667,
+          "post_slope": 31.822077922077916,
+          "difference": 25.40772707535625,
+          "sign_reversal": false
+        },
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 96.2425450180072,
+          "post_slope": 492.977922077922,
+          "difference": 396.7353770599148,
+          "sign_reversal": false
+        },
+        {
+          "code": "ECU",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 26.936230492196877,
+          "post_slope": 71.8025974025974,
+          "difference": 44.86636691040052,
+          "sign_reversal": false
+        },
+        {
+          "code": "SLV",
+          "region": "Latin America & Caribbean",
+          "n_pre": 30,
+          "n_post": 21,
+          "pre_slope": 23.521023359288098,
+          "post_slope": 64.85064935064933,
+          "difference": 41.32962599136124,
+          "sign_reversal": false
+        },
+        {
+          "code": "FIN",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 79.43923169267707,
+          "post_slope": 388.91558441558436,
+          "difference": 309.4763527229073,
+          "sign_reversal": false
+        },
+        {
+          "code": "FRA",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 41.45954381752701,
+          "post_slope": 480.8909090909091,
+          "difference": 439.4313652733821,
+          "sign_reversal": false
+        },
+        {
+          "code": "DEU",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 55.43889555822329,
+          "post_slope": 541.1662337662337,
+          "difference": 485.72733820801045,
+          "sign_reversal": false
+        },
+        {
+          "code": "GHA",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 38,
+          "n_post": 21,
+          "pre_slope": 15.659655086999972,
+          "post_slope": 21.822077922077916,
+          "difference": 6.162422835077944,
+          "sign_reversal": false
+        },
+        {
+          "code": "GRC",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 19.702665066026412,
+          "post_slope": 320.71688311688314,
+          "difference": 301.0142180508567,
+          "sign_reversal": false
+        },
+        {
+          "code": "GTM",
+          "region": "Latin America & Caribbean",
+          "n_pre": 30,
+          "n_post": 21,
+          "pre_slope": 53.96529477196884,
+          "post_slope": 66.91298701298702,
+          "difference": 12.947692241018174,
+          "sign_reversal": false
+        },
+        {
+          "code": "HND",
+          "region": "Latin America & Caribbean",
+          "n_pre": 30,
+          "n_post": 21,
+          "pre_slope": -9.972636262513904,
+          "post_slope": 20.86493506493506,
+          "difference": 30.837571327448963,
+          "sign_reversal": true
+        },
+        {
+          "code": "HUN",
+          "region": "Europe & Central Asia",
+          "n_pre": 27,
+          "n_post": 21,
+          "pre_slope": 19.164150747508327,
+          "post_slope": 221.16753246753254,
+          "difference": 202.0033817200242,
+          "sign_reversal": false
+        },
+        {
+          "code": "ISL",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 118.30365530372148,
+          "post_slope": 349.32077922077923,
+          "difference": 231.01712391705775,
+          "sign_reversal": false
+        },
+        {
+          "code": "IND",
+          "region": "South Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.5509723889555822,
+          "post_slope": 18.42207792207792,
+          "difference": 17.87110553312234,
+          "sign_reversal": false
+        },
+        {
+          "code": "IDN",
+          "region": "East Asia & Pacific",
+          "n_pre": 43,
+          "n_post": 21,
+          "pre_slope": 12.406640930251198,
+          "post_slope": 15.179220779220774,
+          "difference": 2.772579848969576,
+          "sign_reversal": false
+        },
+        {
+          "code": "IRL",
+          "region": "Europe & Central Asia",
+          "n_pre": 30,
+          "n_post": 21,
+          "pre_slope": 33.9007152770364,
+          "post_slope": 209.22987012987016,
+          "difference": 175.32915485283377,
+          "sign_reversal": false
+        },
+        {
+          "code": "ITA",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 24.60432172869147,
+          "post_slope": 498.925974025974,
+          "difference": 474.3216522972826,
+          "sign_reversal": false
+        },
+        {
+          "code": "JAM",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 21,
+          "pre_slope": 31.157611771363896,
+          "post_slope": 177.56493506493507,
+          "difference": 146.40732329357118,
+          "sign_reversal": false
+        },
+        {
+          "code": "JPN",
+          "region": "East Asia & Pacific",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 44.87146955102039,
+          "post_slope": 572.6818181818181,
+          "difference": 527.8103486307978,
+          "sign_reversal": false
+        },
+        {
+          "code": "KEN",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 28,
+          "n_post": 21,
+          "pre_slope": 14.102682214686508,
+          "post_slope": 15.11948051948052,
+          "difference": 1.016798304794012,
+          "sign_reversal": false
+        },
+        {
+          "code": "LBR",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 13.185057795918368,
+          "post_slope": 53.57922077922076,
+          "difference": 40.394162983302394,
+          "sign_reversal": false
+        },
+        {
+          "code": "MWI",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 38,
+          "n_post": 21,
+          "pre_slope": 6.550897996725191,
+          "post_slope": 9.198701298701298,
+          "difference": 2.647803301976107,
+          "sign_reversal": false
+        },
+        {
+          "code": "MYS",
+          "region": "East Asia & Pacific",
+          "n_pre": 46,
+          "n_post": 21,
+          "pre_slope": 43.581902809389476,
+          "post_slope": 47.097402597402606,
+          "difference": 3.5154997880131305,
+          "sign_reversal": false
+        },
+        {
+          "code": "MEX",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 20.4465306122449,
+          "post_slope": 167.9402597402597,
+          "difference": 147.49372912801482,
+          "sign_reversal": false
+        },
+        {
+          "code": "MMR",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 21,
+          "pre_slope": 9.115344576306475,
+          "post_slope": 18.775324675324676,
+          "difference": 9.6599800990182,
+          "sign_reversal": false
+        },
+        {
+          "code": "NLD",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 50.858055222088836,
+          "post_slope": 452.01948051948045,
+          "difference": 401.1614252973916,
+          "sign_reversal": false
+        },
+        {
+          "code": "NZL",
+          "region": "East Asia & Pacific",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 74.6621368547419,
+          "post_slope": 290.7350649350649,
+          "difference": 216.07292808032298,
+          "sign_reversal": false
+        },
+        {
+          "code": "NIC",
+          "region": "Latin America & Caribbean",
+          "n_pre": 30,
+          "n_post": 21,
+          "pre_slope": 7.988209121245829,
+          "post_slope": 98.24025974025976,
+          "difference": 90.25205061901393,
+          "sign_reversal": false
+        },
+        {
+          "code": "NGA",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 38,
+          "n_post": 21,
+          "pre_slope": -1.0257476228044118,
+          "post_slope": 7.150649350649352,
+          "difference": 8.176396973453764,
+          "sign_reversal": true
+        },
+        {
+          "code": "NOR",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 89.15294117647059,
+          "post_slope": 372.5116883116883,
+          "difference": 283.35874713521775,
+          "sign_reversal": false
+        },
+        {
+          "code": "PAN",
+          "region": "Latin America & Caribbean",
+          "n_pre": 44,
+          "n_post": 21,
+          "pre_slope": 4.8101479915433405,
+          "post_slope": 135.20129870129867,
+          "difference": 130.39115070975532,
+          "sign_reversal": false
+        },
+        {
+          "code": "PER",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 46.77651860744298,
+          "post_slope": 129.8077922077922,
+          "difference": 83.03127360034922,
+          "sign_reversal": false
+        },
+        {
+          "code": "PHL",
+          "region": "East Asia & Pacific",
+          "n_pre": 43,
+          "n_post": 21,
+          "pre_slope": 18.293935801059025,
+          "post_slope": 50.75974025974026,
+          "difference": 32.465804458681234,
+          "sign_reversal": false
+        },
+        {
+          "code": "POL",
+          "region": "Europe & Central Asia",
+          "n_pre": 16,
+          "n_post": 21,
+          "pre_slope": 13.046686684934162,
+          "post_slope": 162.13376623376627,
+          "difference": 149.0870795488321,
+          "sign_reversal": false
+        },
+        {
+          "code": "PRT",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 26.830540216086433,
+          "post_slope": 255.0701298701299,
+          "difference": 228.23958965404347,
+          "sign_reversal": false
+        },
+        {
+          "code": "ROU",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 4.068254860024011,
+          "post_slope": 138.66934324675321,
+          "difference": 134.6010883867292,
+          "sign_reversal": false
+        },
+        {
+          "code": "RUS",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 39.44652626554622,
+          "post_slope": 287.9198772727273,
+          "difference": 248.4733510071811,
+          "sign_reversal": false
+        },
+        {
+          "code": "SGP",
+          "region": "East Asia & Pacific",
+          "n_pre": 40,
+          "n_post": 21,
+          "pre_slope": 33.90234521575985,
+          "post_slope": 144.08051948051948,
+          "difference": 110.17817426475963,
+          "sign_reversal": false
+        },
+        {
+          "code": "ZAF",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 38,
+          "n_post": 21,
+          "pre_slope": 31.118386885542037,
+          "post_slope": 118.14545454545453,
+          "difference": 87.02706765991249,
+          "sign_reversal": false
+        },
+        {
+          "code": "KOR",
+          "region": "East Asia & Pacific",
+          "n_pre": 37,
+          "n_post": 21,
+          "pre_slope": 6.890469302484939,
+          "post_slope": 82.16353038961039,
+          "difference": 75.27306108712544,
+          "sign_reversal": false
+        },
+        {
+          "code": "ESP",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 16.243622545018013,
+          "post_slope": 295.4225951948052,
+          "difference": 279.17897264978717,
+          "sign_reversal": false
+        },
+        {
+          "code": "LKA",
+          "region": "South Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": -0.14842737094837952,
+          "post_slope": 11.064935064935066,
+          "difference": 11.213362435883445,
+          "sign_reversal": true
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 125.38919567827126,
+          "post_slope": 472.33896103896103,
+          "difference": 346.94976536068975,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHE",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 77.8041029819928,
+          "post_slope": 591.836505194805,
+          "difference": 514.0324022128123,
+          "sign_reversal": false
+        },
+        {
+          "code": "THA",
+          "region": "East Asia & Pacific",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": -1.408523908523909,
+          "post_slope": 68.0948051948052,
+          "difference": 69.50332910332911,
+          "sign_reversal": true
+        },
+        {
+          "code": "TUR",
+          "region": "Europe & Central Asia",
+          "n_pre": 29,
+          "n_post": 21,
+          "pre_slope": 29.476501601519306,
+          "post_slope": 100.4038961038961,
+          "difference": 70.9273945023768,
+          "sign_reversal": false
+        },
+        {
+          "code": "UGA",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 26,
+          "n_post": 21,
+          "pre_slope": 7.593961422537811,
+          "post_slope": 17.005194805194805,
+          "difference": 9.411233382656993,
+          "sign_reversal": false
+        },
+        {
+          "code": "GBR",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 83.8961824729892,
+          "post_slope": 310.5051948051947,
+          "difference": 226.6090123322055,
+          "sign_reversal": false
+        },
+        {
+          "code": "USA",
+          "region": "North America",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 116.21508333733496,
+          "post_slope": 438.9272727272727,
+          "difference": 322.71218938993775,
+          "sign_reversal": false
+        },
+        {
+          "code": "URY",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 39.53579831932773,
+          "post_slope": -7.068831168831169,
+          "difference": -46.6046294881589,
+          "sign_reversal": true
+        },
+        {
+          "code": "VEN",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 97.58396158463384,
+          "post_slope": 332.44675324675325,
+          "difference": 234.8627916621194,
+          "sign_reversal": false
+        },
+        {
+          "code": "ZMB",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 39,
+          "n_post": 21,
+          "pre_slope": 10.680410909865877,
+          "post_slope": 37.383116883116884,
+          "difference": 26.702705973251007,
+          "sign_reversal": false
+        },
+        {
+          "code": "ZWE",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 28,
+          "n_post": 21,
+          "pre_slope": 8.039105682566246,
+          "post_slope": 31.851948051948053,
+          "difference": 23.812842369381805,
+          "sign_reversal": false
+        }
+      ]
+    },
+    "life-expectancy-2026-12-23.csv": {
+      "status": "complete",
+      "countries": 56,
+      "regional_counts": {
+        "Middle East, North Africa, Afghanistan & Pakistan": 4,
+        "Latin America & Caribbean": 17,
+        "East Asia & Pacific": 5,
+        "Europe & Central Asia": 25,
+        "North America": 2,
+        "South Asia": 2,
+        "Sub-Saharan Africa": 1
+      },
+      "pre_slope_median": 0.3701255804588275,
+      "post_slope_median": 0.34417396103896114,
+      "mean_slope_difference": 0.07766149927906313,
+      "bootstrap_95_percentile": [
+        -0.0020433072680005647,
+        0.16366773620523903
+      ],
+      "sign_reversals": 1,
+      "blocks": [
+        {
+          "code": "DZA",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.24489999999999998,
+          "post_slope": 0.03504870129870124,
+          "difference": -0.20985129870129873,
+          "sign_reversal": false
+        },
+        {
+          "code": "ARG",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 21,
+          "pre_slope": 0.44133333333333324,
+          "post_slope": 0.20034220779220793,
+          "difference": -0.2409911255411253,
+          "sign_reversal": false
+        },
+        {
+          "code": "AUS",
+          "region": "East Asia & Pacific",
+          "n_pre": 30,
+          "n_post": 21,
+          "pre_slope": 0.2551827586206896,
+          "post_slope": 0.09469142857142857,
+          "difference": -0.16049133004926106,
+          "sign_reversal": false
+        },
+        {
+          "code": "AUT",
+          "region": "Europe & Central Asia",
+          "n_pre": 7,
+          "n_post": 21,
+          "pre_slope": 0.474307190853475,
+          "post_slope": 0.2514177922077922,
+          "difference": -0.2228893986456828,
+          "sign_reversal": false
+        },
+        {
+          "code": "BEL",
+          "region": "Europe & Central Asia",
+          "n_pre": 45,
+          "n_post": 21,
+          "pre_slope": 0.29722508610154397,
+          "post_slope": 0.1997096103896102,
+          "difference": -0.09751547571193378,
+          "sign_reversal": false
+        },
+        {
+          "code": "BOL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 6,
+          "n_post": 21,
+          "pre_slope": 0.2538775510204081,
+          "post_slope": 0.3209424675324674,
+          "difference": 0.06706491651205931,
+          "sign_reversal": false
+        },
+        {
+          "code": "BRA",
+          "region": "Latin America & Caribbean",
+          "n_pre": 6,
+          "n_post": 21,
+          "pre_slope": 0.2578082191780821,
+          "post_slope": 0.43586376623376627,
+          "difference": 0.17805554705568416,
+          "sign_reversal": false
+        },
+        {
+          "code": "BGR",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 21,
+          "pre_slope": 0.3086578875338341,
+          "post_slope": 0.5660364935064938,
+          "difference": 0.25737860597265966,
+          "sign_reversal": false
+        },
+        {
+          "code": "CAN",
+          "region": "North America",
+          "n_pre": 31,
+          "n_post": 21,
+          "pre_slope": 0.38936101644033994,
+          "post_slope": 0.20970415584415578,
+          "difference": -0.17965686059618416,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 15,
+          "n_post": 21,
+          "pre_slope": 0.3305431309904153,
+          "post_slope": 0.47363051948051943,
+          "difference": 0.1430873884901041,
+          "sign_reversal": false
+        },
+        {
+          "code": "COL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 8,
+          "n_post": 21,
+          "pre_slope": 0.2565193661971831,
+          "post_slope": 0.6823559740259741,
+          "difference": 0.42583660782879107,
+          "sign_reversal": false
+        },
+        {
+          "code": "CRI",
+          "region": "Latin America & Caribbean",
+          "n_pre": 5,
+          "n_post": 21,
+          "pre_slope": 0.43,
+          "post_slope": 0.46260896103896076,
+          "difference": 0.03260896103896077,
+          "sign_reversal": false
+        },
+        {
+          "code": "CUB",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 21,
+          "pre_slope": 0.37093696969696965,
+          "post_slope": 0.44674402597402607,
+          "difference": 0.07580705627705642,
+          "sign_reversal": false
+        },
+        {
+          "code": "CYP",
+          "region": "Europe & Central Asia",
+          "n_pre": 5,
+          "n_post": 21,
+          "pre_slope": 0.1748760330578512,
+          "post_slope": 0.5831327272727275,
+          "difference": 0.40825669421487626,
+          "sign_reversal": false
+        },
+        {
+          "code": "CZE",
+          "region": "Europe & Central Asia",
+          "n_pre": 4,
+          "n_post": 21,
+          "pre_slope": 0.5071471666196786,
+          "post_slope": 0.21099584415584458,
+          "difference": -0.296151322463834,
+          "sign_reversal": false
+        },
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.31027659063625457,
+          "post_slope": 0.12506337662337663,
+          "difference": -0.18521321401287794,
+          "sign_reversal": false
+        },
+        {
+          "code": "EGY",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 23,
+          "n_post": 21,
+          "pre_slope": 0.1471343873517787,
+          "post_slope": 0.746441038961039,
+          "difference": 0.5993066516092602,
+          "sign_reversal": false
+        },
+        {
+          "code": "SLV",
+          "region": "Latin America & Caribbean",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.4,
+          "post_slope": 0.39382662337662333,
+          "difference": -0.006173376623376692,
+          "sign_reversal": false
+        },
+        {
+          "code": "EST",
+          "region": "Europe & Central Asia",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.37787859424920117,
+          "post_slope": 0.219424155844156,
+          "difference": -0.15845443840504517,
+          "sign_reversal": false
+        },
+        {
+          "code": "FIN",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.2839164465786315,
+          "post_slope": 0.23205064935064965,
+          "difference": -0.051865797227981875,
+          "sign_reversal": false
+        },
+        {
+          "code": "FRA",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.3294885954381753,
+          "post_slope": 0.27974818181818173,
+          "difference": -0.049740413619993595,
+          "sign_reversal": false
+        },
+        {
+          "code": "DEU",
+          "region": "Europe & Central Asia",
+          "n_pre": 6,
+          "n_post": 21,
+          "pre_slope": 0.4688265545291603,
+          "post_slope": 0.20612987012986997,
+          "difference": -0.2626966843992903,
+          "sign_reversal": false
+        },
+        {
+          "code": "GRC",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 21,
+          "pre_slope": 0.3693141912206854,
+          "post_slope": 0.2980448051948055,
+          "difference": -0.0712693860258799,
+          "sign_reversal": false
+        },
+        {
+          "code": "GTM",
+          "region": "Latin America & Caribbean",
+          "n_pre": 6,
+          "n_post": 21,
+          "pre_slope": 0.11025728559533719,
+          "post_slope": 0.5725385714285713,
+          "difference": 0.46228128583323413,
+          "sign_reversal": false
+        },
+        {
+          "code": "HND",
+          "region": "Latin America & Caribbean",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.35,
+          "post_slope": 0.6893050649350648,
+          "difference": 0.33930506493506485,
+          "sign_reversal": false
+        },
+        {
+          "code": "HUN",
+          "region": "Europe & Central Asia",
+          "n_pre": 6,
+          "n_post": 21,
+          "pre_slope": 0.5120669745958428,
+          "post_slope": 0.3610080519480521,
+          "difference": -0.15105892264779075,
+          "sign_reversal": false
+        },
+        {
+          "code": "ISL",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.4148974789915966,
+          "post_slope": 0.10000441558441579,
+          "difference": -0.3148930634071808,
+          "sign_reversal": false
+        },
+        {
+          "code": "IND",
+          "region": "South Asia",
+          "n_pre": 9,
+          "n_post": 21,
+          "pre_slope": 0.24391035502958583,
+          "post_slope": 0.32733987012987015,
+          "difference": 0.08342951510028432,
+          "sign_reversal": false
+        },
+        {
+          "code": "IDN",
+          "region": "East Asia & Pacific",
+          "n_pre": 5,
+          "n_post": 21,
+          "pre_slope": -0.2,
+          "post_slope": 0.5844424675324674,
+          "difference": 0.7844424675324675,
+          "sign_reversal": true
+        },
+        {
+          "code": "IRL",
+          "region": "Europe & Central Asia",
+          "n_pre": 6,
+          "n_post": 21,
+          "pre_slope": 0.24875331564986736,
+          "post_slope": 0.25580207792207776,
+          "difference": 0.007048762272210407,
+          "sign_reversal": false
+        },
+        {
+          "code": "ITA",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.3827678271308524,
+          "post_slope": 0.29281844155844144,
+          "difference": -0.08994938557241094,
+          "sign_reversal": false
+        },
+        {
+          "code": "JAM",
+          "region": "Latin America & Caribbean",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.3771380552220889,
+          "post_slope": 0.5158251948051947,
+          "difference": 0.13868713958310586,
+          "sign_reversal": false
+        },
+        {
+          "code": "JPN",
+          "region": "East Asia & Pacific",
+          "n_pre": 12,
+          "n_post": 21,
+          "pre_slope": 0.2607022939677146,
+          "post_slope": 0.583561038961039,
+          "difference": 0.32285874499332434,
+          "sign_reversal": false
+        },
+        {
+          "code": "KAZ",
+          "region": "Europe & Central Asia",
+          "n_pre": 4,
+          "n_post": 21,
+          "pre_slope": 0.41897277575077174,
+          "post_slope": 0.2217555844155844,
+          "difference": -0.19721719133518734,
+          "sign_reversal": false
+        },
+        {
+          "code": "LUX",
+          "region": "Europe & Central Asia",
+          "n_pre": 49,
+          "n_post": 21,
+          "pre_slope": 0.3323998979591837,
+          "post_slope": 0.20722857142857123,
+          "difference": -0.12517132653061244,
+          "sign_reversal": false
+        },
+        {
+          "code": "MUS",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 5,
+          "n_post": 21,
+          "pre_slope": 0.24621597633136097,
+          "post_slope": 0.6680533766233768,
+          "difference": 0.4218374002920159,
+          "sign_reversal": false
+        },
+        {
+          "code": "MEX",
+          "region": "Latin America & Caribbean",
+          "n_pre": 40,
+          "n_post": 21,
+          "pre_slope": 0.3985248352755496,
+          "post_slope": 0.7578763636363635,
+          "difference": 0.35935152836081385,
+          "sign_reversal": false
+        },
+        {
+          "code": "NLD",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.38950012004801926,
+          "post_slope": 0.11245103896103906,
+          "difference": -0.27704908108698023,
+          "sign_reversal": false
+        },
+        {
+          "code": "NIC",
+          "region": "Latin America & Caribbean",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.5,
+          "post_slope": 0.6847341558441558,
+          "difference": 0.18473415584415576,
+          "sign_reversal": false
+        },
+        {
+          "code": "PRK",
+          "region": "East Asia & Pacific",
+          "n_pre": 8,
+          "n_post": 21,
+          "pre_slope": 0.6598696936138796,
+          "post_slope": 1.7689611688311686,
+          "difference": 1.109091475217289,
+          "sign_reversal": false
+        },
+        {
+          "code": "NOR",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.3281339735894358,
+          "post_slope": 0.07497818181818187,
+          "difference": -0.2531557917712539,
+          "sign_reversal": false
+        },
+        {
+          "code": "PAK",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.5812999999999999,
+          "post_slope": 0.9311853246753247,
+          "difference": 0.34988532467532474,
+          "sign_reversal": false
+        },
+        {
+          "code": "PRY",
+          "region": "Latin America & Caribbean",
+          "n_pre": 6,
+          "n_post": 21,
+          "pre_slope": 0.40267857142857144,
+          "post_slope": 0.2452059740259741,
+          "difference": -0.15747259740259734,
+          "sign_reversal": false
+        },
+        {
+          "code": "RUS",
+          "region": "Europe & Central Asia",
+          "n_pre": 25,
+          "n_post": 21,
+          "pre_slope": 0.5607395706992361,
+          "post_slope": 0.6931438961038962,
+          "difference": 0.13240432540466007,
+          "sign_reversal": false
+        },
+        {
+          "code": "KOR",
+          "region": "East Asia & Pacific",
+          "n_pre": 8,
+          "n_post": 21,
+          "pre_slope": 0.6598696936138796,
+          "post_slope": 1.534384285714286,
+          "difference": 0.8745145921004064,
+          "sign_reversal": false
+        },
+        {
+          "code": "ESP",
+          "region": "Europe & Central Asia",
+          "n_pre": 43,
+          "n_post": 21,
+          "pre_slope": 0.4568840124763732,
+          "post_slope": 0.4658083116883119,
+          "difference": 0.008924299211938658,
+          "sign_reversal": false
+        },
+        {
+          "code": "LKA",
+          "region": "South Asia",
+          "n_pre": 8,
+          "n_post": 21,
+          "pre_slope": 0.50217449520647,
+          "post_slope": 0.5627783116883116,
+          "difference": 0.060603816481841655,
+          "sign_reversal": false
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.341284993997599,
+          "post_slope": 0.15282883116883142,
+          "difference": -0.18845616282876756,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHE",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.3958218487394957,
+          "post_slope": 0.2108403896103898,
+          "difference": -0.1849814591291059,
+          "sign_reversal": false
+        },
+        {
+          "code": "TTO",
+          "region": "Latin America & Caribbean",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.6247368421052634,
+          "post_slope": 0.42449545454545456,
+          "difference": -0.2002413875598088,
+          "sign_reversal": false
+        },
+        {
+          "code": "TUN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 3,
+          "n_post": 21,
+          "pre_slope": 0.2459999999999999,
+          "post_slope": 0.7565822077922076,
+          "difference": 0.5105822077922078,
+          "sign_reversal": false
+        },
+        {
+          "code": "UKR",
+          "region": "Europe & Central Asia",
+          "n_pre": 13,
+          "n_post": 21,
+          "pre_slope": 0.14425202106356155,
+          "post_slope": 0.5421693506493507,
+          "difference": 0.3979173295857891,
+          "sign_reversal": false
+        },
+        {
+          "code": "GBR",
+          "region": "Europe & Central Asia",
+          "n_pre": 50,
+          "n_post": 21,
+          "pre_slope": 0.40431356542617053,
+          "post_slope": 0.151217922077922,
+          "difference": -0.2530956433482485,
+          "sign_reversal": false
+        },
+        {
+          "code": "USA",
+          "region": "North America",
+          "n_pre": 49,
+          "n_post": 21,
+          "pre_slope": 0.372604081632653,
+          "post_slope": 0.11347441558441551,
+          "difference": -0.2591296660482375,
+          "sign_reversal": false
+        },
+        {
+          "code": "URY",
+          "region": "Latin America & Caribbean",
+          "n_pre": 5,
+          "n_post": 21,
+          "pre_slope": 0.16,
+          "post_slope": 0.15380870129870117,
+          "difference": -0.006191298701298836,
+          "sign_reversal": false
+        },
+        {
+          "code": "VEN",
+          "region": "Latin America & Caribbean",
+          "n_pre": 5,
+          "n_post": 21,
+          "pre_slope": 0.23,
+          "post_slope": 0.6947651948051949,
+          "difference": 0.46476519480519496,
+          "sign_reversal": false
+        }
+      ]
+    },
+    "owid-mean-years-2026-12-23.csv": {
+      "status": "complete",
+      "countries": 109,
+      "regional_counts": {
+        "Middle East, North Africa, Afghanistan & Pakistan": 14,
+        "Europe & Central Asia": 28,
+        "Latin America & Caribbean": 25,
+        "East Asia & Pacific": 13,
+        "South Asia": 4,
+        "Sub-Saharan Africa": 23,
+        "North America": 2
+      },
+      "pre_slope_median": 0.033539393939393945,
+      "post_slope_median": 0.06919999999999998,
+      "mean_slope_difference": 0.028071226021684735,
+      "bootstrap_95_percentile": [
+        0.021675229357798163,
+        0.03471287183764248
+      ],
+      "sign_reversals": 1,
+      "blocks": [
+        {
+          "code": "AFG",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.00423030303030303,
+          "post_slope": 0.02,
+          "difference": 0.01576969696969697,
+          "sign_reversal": false
+        },
+        {
+          "code": "ALB",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03300606060606061,
+          "post_slope": 0.08919999999999999,
+          "difference": 0.05619393939393938,
+          "sign_reversal": false
+        },
+        {
+          "code": "DZA",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.008896969696969698,
+          "post_slope": 0.041,
+          "difference": 0.0321030303030303,
+          "sign_reversal": false
+        },
+        {
+          "code": "ARG",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.08350303030303029,
+          "post_slope": 0.0786,
+          "difference": -0.004903030303030284,
+          "sign_reversal": false
+        },
+        {
+          "code": "AUS",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.1024121212121212,
+          "post_slope": 0.08999999999999993,
+          "difference": -0.012412121212121277,
+          "sign_reversal": false
+        },
+        {
+          "code": "AUT",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05877575757575758,
+          "post_slope": 0.07280000000000002,
+          "difference": 0.014024242424242439,
+          "sign_reversal": false
+        },
+        {
+          "code": "BGD",
+          "region": "South Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.01583030303030303,
+          "post_slope": 0.025599999999999994,
+          "difference": 0.009769696969696963,
+          "sign_reversal": false
+        },
+        {
+          "code": "BRB",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.060278787878787876,
+          "post_slope": 0.1952,
+          "difference": 0.13492121212121214,
+          "sign_reversal": false
+        },
+        {
+          "code": "BEL",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.06949090909090909,
+          "post_slope": 0.053000000000000026,
+          "difference": -0.016490909090909063,
+          "sign_reversal": false
+        },
+        {
+          "code": "BLZ",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.09500606060606061,
+          "post_slope": 0.0322,
+          "difference": -0.06280606060606062,
+          "sign_reversal": false
+        },
+        {
+          "code": "BEN",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.010557575757575759,
+          "post_slope": 0.0176,
+          "difference": 0.007042424242424242,
+          "sign_reversal": false
+        },
+        {
+          "code": "BOL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04444848484848485,
+          "post_slope": 0.086,
+          "difference": 0.041551515151515145,
+          "sign_reversal": false
+        },
+        {
+          "code": "BRA",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.027539393939393933,
+          "post_slope": 0.0572,
+          "difference": 0.029660606060606068,
+          "sign_reversal": false
+        },
+        {
+          "code": "BGR",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.054303030303030304,
+          "post_slope": 0.1006,
+          "difference": 0.04629696969696969,
+          "sign_reversal": false
+        },
+        {
+          "code": "KHM",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0038181818181818182,
+          "post_slope": 0.076,
+          "difference": 0.07218181818181818,
+          "sign_reversal": false
+        },
+        {
+          "code": "CMR",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.008933333333333331,
+          "post_slope": 0.0598,
+          "difference": 0.05086666666666667,
+          "sign_reversal": false
+        },
+        {
+          "code": "CAN",
+          "region": "North America",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.07856969696969696,
+          "post_slope": 0.08320000000000005,
+          "difference": 0.004630303030303096,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0743151515151515,
+          "post_slope": 0.0642,
+          "difference": -0.010115151515151508,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHN",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03086060606060606,
+          "post_slope": 0.1192,
+          "difference": 0.08833939393939394,
+          "sign_reversal": false
+        },
+        {
+          "code": "COL",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0378060606060606,
+          "post_slope": 0.07880000000000001,
+          "difference": 0.04099393939393941,
+          "sign_reversal": false
+        },
+        {
+          "code": "CRI",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04483636363636363,
+          "post_slope": 0.025200000000000004,
+          "difference": -0.01963636363636363,
+          "sign_reversal": false
+        },
+        {
+          "code": "CIV",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.008981818181818181,
+          "post_slope": 0.022400000000000007,
+          "difference": 0.013418181818181826,
+          "sign_reversal": false
+        },
+        {
+          "code": "CUB",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.058606060606060606,
+          "post_slope": 0.091,
+          "difference": 0.03239393939393939,
+          "sign_reversal": false
+        },
+        {
+          "code": "CYP",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04980606060606062,
+          "post_slope": 0.13060000000000002,
+          "difference": 0.0807939393939394,
+          "sign_reversal": false
+        },
+        {
+          "code": "CZE",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05429090909090909,
+          "post_slope": 0.08220000000000002,
+          "difference": 0.027909090909090932,
+          "sign_reversal": false
+        },
+        {
+          "code": "COD",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.010460606060606059,
+          "post_slope": 0.034,
+          "difference": 0.023539393939393943,
+          "sign_reversal": false
+        },
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05619393939393939,
+          "post_slope": 0.088,
+          "difference": 0.0318060606060606,
+          "sign_reversal": false
+        },
+        {
+          "code": "DOM",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.047696969696969696,
+          "post_slope": 0.05980000000000001,
+          "difference": 0.012103030303030317,
+          "sign_reversal": false
+        },
+        {
+          "code": "ECU",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.033539393939393945,
+          "post_slope": 0.0986,
+          "difference": 0.06506060606060604,
+          "sign_reversal": false
+        },
+        {
+          "code": "EGY",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.007478787878787878,
+          "post_slope": 0.043,
+          "difference": 0.03552121212121212,
+          "sign_reversal": false
+        },
+        {
+          "code": "SLV",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.014399999999999998,
+          "post_slope": 0.06819999999999998,
+          "difference": 0.05379999999999999,
+          "sign_reversal": false
+        },
+        {
+          "code": "SWZ",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.02198787878787879,
+          "post_slope": 0.0814,
+          "difference": 0.05941212121212121,
+          "sign_reversal": false
+        },
+        {
+          "code": "FJI",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.07536969696969698,
+          "post_slope": 0.096,
+          "difference": 0.020630303030303027,
+          "sign_reversal": false
+        },
+        {
+          "code": "FIN",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.059442424242424255,
+          "post_slope": 0.1014,
+          "difference": 0.04195757575757575,
+          "sign_reversal": false
+        },
+        {
+          "code": "FRA",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04169696969696969,
+          "post_slope": 0.04600000000000001,
+          "difference": 0.004303030303030322,
+          "sign_reversal": false
+        },
+        {
+          "code": "GMB",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0038181818181818182,
+          "post_slope": 0.0088,
+          "difference": 0.004981818181818183,
+          "sign_reversal": false
+        },
+        {
+          "code": "DEU",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.07392727272727274,
+          "post_slope": -0.003800000000000008,
+          "difference": -0.07772727272727276,
+          "sign_reversal": true
+        },
+        {
+          "code": "GHA",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.01153939393939394,
+          "post_slope": 0.13,
+          "difference": 0.11846060606060607,
+          "sign_reversal": false
+        },
+        {
+          "code": "GRC",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.059842424242424246,
+          "post_slope": 0.11580000000000001,
+          "difference": 0.05595757575757577,
+          "sign_reversal": false
+        },
+        {
+          "code": "GTM",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.01304242424242424,
+          "post_slope": 0.021599999999999994,
+          "difference": 0.008557575757575753,
+          "sign_reversal": false
+        },
+        {
+          "code": "GUY",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04618181818181819,
+          "post_slope": 0.07099999999999997,
+          "difference": 0.024818181818181774,
+          "sign_reversal": false
+        },
+        {
+          "code": "HTI",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.013793939393939391,
+          "post_slope": 0.030999999999999996,
+          "difference": 0.017206060606060607,
+          "sign_reversal": false
+        },
+        {
+          "code": "HND",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.017503030303030305,
+          "post_slope": 0.0368,
+          "difference": 0.019296969696969694,
+          "sign_reversal": false
+        },
+        {
+          "code": "HKG",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.09059393939393941,
+          "post_slope": 0.1082,
+          "difference": 0.017606060606060597,
+          "sign_reversal": false
+        },
+        {
+          "code": "HUN",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.06111515151515153,
+          "post_slope": 0.050599999999999964,
+          "difference": -0.010515151515151568,
+          "sign_reversal": false
+        },
+        {
+          "code": "ISL",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0783878787878788,
+          "post_slope": 0.07240000000000002,
+          "difference": -0.005987878787878778,
+          "sign_reversal": false
+        },
+        {
+          "code": "IND",
+          "region": "South Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.018363636363636363,
+          "post_slope": 0.030199999999999994,
+          "difference": 0.011836363636363631,
+          "sign_reversal": false
+        },
+        {
+          "code": "IDN",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.021418181818181815,
+          "post_slope": 0.093,
+          "difference": 0.07158181818181819,
+          "sign_reversal": false
+        },
+        {
+          "code": "IRN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.010133333333333333,
+          "post_slope": 0.07840000000000001,
+          "difference": 0.06826666666666668,
+          "sign_reversal": false
+        },
+        {
+          "code": "IRQ",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.002472727272727273,
+          "post_slope": 0.062200000000000005,
+          "difference": 0.05972727272727273,
+          "sign_reversal": false
+        },
+        {
+          "code": "IRL",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.08943030303030304,
+          "post_slope": 0.07880000000000004,
+          "difference": -0.010630303030303004,
+          "sign_reversal": false
+        },
+        {
+          "code": "ITA",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05392727272727273,
+          "post_slope": 0.07319999999999999,
+          "difference": 0.019272727272727254,
+          "sign_reversal": false
+        },
+        {
+          "code": "JAM",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03172121212121212,
+          "post_slope": 0.0676,
+          "difference": 0.03587878787878787,
+          "sign_reversal": false
+        },
+        {
+          "code": "JPN",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.10265454545454546,
+          "post_slope": 0.06359999999999998,
+          "difference": -0.03905454545454548,
+          "sign_reversal": false
+        },
+        {
+          "code": "JOR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.028327272727272725,
+          "post_slope": 0.1154,
+          "difference": 0.08707272727272727,
+          "sign_reversal": false
+        },
+        {
+          "code": "KEN",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.023927272727272724,
+          "post_slope": 0.05159999999999999,
+          "difference": 0.02767272727272727,
+          "sign_reversal": false
+        },
+        {
+          "code": "KWT",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.030581818181818182,
+          "post_slope": 0.09,
+          "difference": 0.059418181818181814,
+          "sign_reversal": false
+        },
+        {
+          "code": "LSO",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.043175757575757576,
+          "post_slope": 0.0562,
+          "difference": 0.013024242424242424,
+          "sign_reversal": false
+        },
+        {
+          "code": "LBR",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.008206060606060604,
+          "post_slope": 0.029599999999999994,
+          "difference": 0.02139393939393939,
+          "sign_reversal": false
+        },
+        {
+          "code": "LBY",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.009672727272727272,
+          "post_slope": 0.05759999999999999,
+          "difference": 0.04792727272727272,
+          "sign_reversal": false
+        },
+        {
+          "code": "LUX",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05450909090909092,
+          "post_slope": 0.1676,
+          "difference": 0.11309090909090908,
+          "sign_reversal": false
+        },
+        {
+          "code": "MWI",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.019115151515151512,
+          "post_slope": 0.030799999999999998,
+          "difference": 0.011684848484848485,
+          "sign_reversal": false
+        },
+        {
+          "code": "MYS",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04376969696969697,
+          "post_slope": 0.10880000000000001,
+          "difference": 0.06503030303030304,
+          "sign_reversal": false
+        },
+        {
+          "code": "MLI",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0028242424242424244,
+          "post_slope": 0.0076,
+          "difference": 0.0047757575757575756,
+          "sign_reversal": false
+        },
+        {
+          "code": "MLT",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.041648484848484844,
+          "post_slope": 0.13379999999999997,
+          "difference": 0.09215151515151512,
+          "sign_reversal": false
+        },
+        {
+          "code": "MUS",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.029866666666666663,
+          "post_slope": 0.1262,
+          "difference": 0.09633333333333334,
+          "sign_reversal": false
+        },
+        {
+          "code": "MEX",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.030024242424242422,
+          "post_slope": 0.0644,
+          "difference": 0.03437575757575757,
+          "sign_reversal": false
+        },
+        {
+          "code": "MAR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.006072727272727273,
+          "post_slope": 0.037200000000000004,
+          "difference": 0.031127272727272733,
+          "sign_reversal": false
+        },
+        {
+          "code": "MOZ",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.008993939393939394,
+          "post_slope": 0.028800000000000003,
+          "difference": 0.01980606060606061,
+          "sign_reversal": false
+        },
+        {
+          "code": "MMR",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.020618181818181817,
+          "post_slope": 0.017800000000000003,
+          "difference": -0.0028181818181818134,
+          "sign_reversal": false
+        },
+        {
+          "code": "NPL",
+          "region": "South Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0025212121212121207,
+          "post_slope": 0.019600000000000003,
+          "difference": 0.01707878787878788,
+          "sign_reversal": false
+        },
+        {
+          "code": "NLD",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03724848484848484,
+          "post_slope": 0.11940000000000003,
+          "difference": 0.0821515151515152,
+          "sign_reversal": false
+        },
+        {
+          "code": "NZL",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.09012121212121213,
+          "post_slope": 0.0834,
+          "difference": -0.006721212121212128,
+          "sign_reversal": false
+        },
+        {
+          "code": "NIC",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.015515151515151515,
+          "post_slope": 0.07679999999999998,
+          "difference": 0.06128484848484846,
+          "sign_reversal": false
+        },
+        {
+          "code": "NER",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.00736969696969697,
+          "post_slope": 0.0058000000000000005,
+          "difference": -0.0015696969696969692,
+          "sign_reversal": false
+        },
+        {
+          "code": "NOR",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03290909090909091,
+          "post_slope": 0.051800000000000034,
+          "difference": 0.018890909090909125,
+          "sign_reversal": false
+        },
+        {
+          "code": "PAK",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.01955151515151515,
+          "post_slope": 0.03319999999999999,
+          "difference": 0.013648484848484844,
+          "sign_reversal": false
+        },
+        {
+          "code": "PAN",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.057600000000000005,
+          "post_slope": 0.07579999999999998,
+          "difference": 0.018199999999999973,
+          "sign_reversal": false
+        },
+        {
+          "code": "PRY",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04888484848484849,
+          "post_slope": 0.07460000000000001,
+          "difference": 0.025715151515151524,
+          "sign_reversal": false
+        },
+        {
+          "code": "PER",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05626666666666667,
+          "post_slope": 0.07619999999999999,
+          "difference": 0.019933333333333317,
+          "sign_reversal": false
+        },
+        {
+          "code": "PHL",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.04315151515151515,
+          "post_slope": 0.1122,
+          "difference": 0.06904848484848485,
+          "sign_reversal": false
+        },
+        {
+          "code": "POL",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.06884848484848485,
+          "post_slope": 0.10660000000000003,
+          "difference": 0.037751515151515175,
+          "sign_reversal": false
+        },
+        {
+          "code": "PRT",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.022424242424242423,
+          "post_slope": 0.055200000000000006,
+          "difference": 0.03277575757575758,
+          "sign_reversal": false
+        },
+        {
+          "code": "ROU",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.08404848484848484,
+          "post_slope": 0.12020000000000002,
+          "difference": 0.03615151515151517,
+          "sign_reversal": false
+        },
+        {
+          "code": "RUS",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.06991515151515153,
+          "post_slope": 0.1132,
+          "difference": 0.04328484848484847,
+          "sign_reversal": false
+        },
+        {
+          "code": "SEN",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03578181818181817,
+          "post_slope": 0.020399999999999988,
+          "difference": -0.015381818181818184,
+          "sign_reversal": false
+        },
+        {
+          "code": "SRB",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.08641212121212122,
+          "post_slope": 0.06919999999999998,
+          "difference": -0.017212121212121234,
+          "sign_reversal": false
+        },
+        {
+          "code": "SLE",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.005733333333333335,
+          "post_slope": 0.022800000000000004,
+          "difference": 0.017066666666666667,
+          "sign_reversal": false
+        },
+        {
+          "code": "ZAF",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.06978181818181817,
+          "post_slope": 0.02299999999999999,
+          "difference": -0.046781818181818174,
+          "sign_reversal": false
+        },
+        {
+          "code": "KOR",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.08567272727272728,
+          "post_slope": 0.0872,
+          "difference": 0.0015272727272727243,
+          "sign_reversal": false
+        },
+        {
+          "code": "ESP",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0029818181818181836,
+          "post_slope": 0.0732,
+          "difference": 0.07021818181818182,
+          "sign_reversal": false
+        },
+        {
+          "code": "LKA",
+          "region": "South Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.06852121212121212,
+          "post_slope": 0.1362,
+          "difference": 0.06767878787878787,
+          "sign_reversal": false
+        },
+        {
+          "code": "SDN",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.006618181818181818,
+          "post_slope": 0.021200000000000004,
+          "difference": 0.014581818181818185,
+          "sign_reversal": false
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05138181818181818,
+          "post_slope": 0.08479999999999999,
+          "difference": 0.033418181818181805,
+          "sign_reversal": false
+        },
+        {
+          "code": "CHE",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.07346666666666667,
+          "post_slope": 0.04539999999999999,
+          "difference": -0.028066666666666677,
+          "sign_reversal": false
+        },
+        {
+          "code": "SYR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.017006060606060608,
+          "post_slope": 0.0628,
+          "difference": 0.04579393939393939,
+          "sign_reversal": false
+        },
+        {
+          "code": "THA",
+          "region": "East Asia & Pacific",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03172121212121212,
+          "post_slope": 0.022200000000000008,
+          "difference": -0.009521212121212114,
+          "sign_reversal": false
+        },
+        {
+          "code": "TGO",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.006860606060606061,
+          "post_slope": 0.026800000000000004,
+          "difference": 0.019939393939393944,
+          "sign_reversal": false
+        },
+        {
+          "code": "TTO",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.07316363636363638,
+          "post_slope": 0.06759999999999998,
+          "difference": -0.005563636363636396,
+          "sign_reversal": false
+        },
+        {
+          "code": "TUN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.012896969696969698,
+          "post_slope": 0.0598,
+          "difference": 0.0469030303030303,
+          "sign_reversal": false
+        },
+        {
+          "code": "TUR",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.016884848484848485,
+          "post_slope": 0.07320000000000002,
+          "difference": 0.056315151515151526,
+          "sign_reversal": false
+        },
+        {
+          "code": "UGA",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.015636363636363636,
+          "post_slope": 0.031000000000000003,
+          "difference": 0.015363636363636368,
+          "sign_reversal": false
+        },
+        {
+          "code": "GBR",
+          "region": "Europe & Central Asia",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.08855757575757577,
+          "post_slope": 0.08120000000000002,
+          "difference": -0.007357575757575743,
+          "sign_reversal": false
+        },
+        {
+          "code": "USA",
+          "region": "North America",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.05784242424242425,
+          "post_slope": 0.11999999999999995,
+          "difference": 0.0621575757575757,
+          "sign_reversal": false
+        },
+        {
+          "code": "URY",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.07402424242424241,
+          "post_slope": 0.07200000000000002,
+          "difference": -0.0020242424242423868,
+          "sign_reversal": false
+        },
+        {
+          "code": "VEN",
+          "region": "Latin America & Caribbean",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.023042424242424246,
+          "post_slope": 0.0884,
+          "difference": 0.06535757575757575,
+          "sign_reversal": false
+        },
+        {
+          "code": "YEM",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.0002909090909090909,
+          "post_slope": 0.0022,
+          "difference": 0.0019090909090909093,
+          "sign_reversal": false
+        },
+        {
+          "code": "ZMB",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.03654545454545455,
+          "post_slope": 0.06420000000000001,
+          "difference": 0.02765454545454546,
+          "sign_reversal": false
+        },
+        {
+          "code": "ZWE",
+          "region": "Sub-Saharan Africa",
+          "n_pre": 10,
+          "n_post": 5,
+          "pre_slope": 0.030266666666666664,
+          "post_slope": 0.07620000000000002,
+          "difference": 0.045933333333333354,
+          "sign_reversal": false
+        }
+      ]
+    }
+  }
+}

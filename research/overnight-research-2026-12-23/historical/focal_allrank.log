@@ -1,0 +1,9 @@
+sec cells 324 elapsed 0.2
+lsc cells 300 elapsed 0.4
+prm_cmp cells 312 elapsed 0.5
+ter cells 300 elapsed 0.7
+gpi_sec cells 323 elapsed 0.9
+gpi_ter cells 300 elapsed 1.1
+mys_total cells 243 elapsed 1.2
+mys_female cells 288 elapsed 1.4
+{"source_commit": "9363079cb4d89b073de708ee520ef3b1c3affb22", "source": "archived Task21 estimator, 8 education measures, 2 from 2026-12-24 sources, 4 FE x 3 controls x 49 sample strata", "common_support": "x(t), x(t+10), y(t), y(t+10), controls(t); identical sample per paired cell", "errors": 0, "seconds": 1.3988120555877686, "limitation": "MYS input series use 2026-12-24 OWID vintage; archived original files unavailable. Exact archived 52.9% placebo calculation is not reproduced; eight-measure grid includes parity inputs. CR0; country-trend FE corrected by joint projection; no multiple-testing adjustment."}

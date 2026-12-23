@@ -1,0 +1,2037 @@
+{
+  "design": "Country-specific continuous two-line fit, candidate knots 1910..1960 every 5 years, >=3 values each side, >=12 total, coverage <=1920 and >=1970; choose minimum in-sample SSE.",
+  "limitations": "Exploratory candidate search inherently improves in-sample fit; no causal change-point test, no selection-adjusted uncertainty, and historical reconstructions may smooth/use future inputs. Not extrapolative validation.",
+  "results": {
+    "children-born-per-woman-2026-12-23.csv": {
+      "countries": 2,
+      "breakpoint_counts": {
+        "1930": 2
+      },
+      "median_best_year": 1930.0,
+      "median_in_sample_sse_reduction": 0.6232155199100029,
+      "blocks": [
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": -0.06657309833024182,
+          "post_slope": 0.005623691117245311,
+          "sse_reduction_fraction": 0.42591420201711727
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": -0.07520994517055347,
+          "post_slope": 0.009907159318687409,
+          "sse_reduction_fraction": 0.8205168378028884
+        }
+      ],
+      "status": "complete"
+    },
+    "gdp-per-capita-maddison-project-database-2026-12-23.csv": {
+      "countries": 80,
+      "breakpoint_counts": {
+        "1910": 1,
+        "1920": 1,
+        "1925": 3,
+        "1930": 4,
+        "1935": 9,
+        "1940": 7,
+        "1945": 12,
+        "1950": 15,
+        "1955": 19,
+        "1960": 9
+      },
+      "median_best_year": 1950.0,
+      "median_in_sample_sse_reduction": 0.7314842220728673,
+      "blocks": [
+        {
+          "code": "ALB",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 12.28005328196246,
+          "post_slope": 92.05030300771719,
+          "sse_reduction_fraction": 0.9771056381153733
+        },
+        {
+          "code": "DZA",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 13.820647052880432,
+          "post_slope": 62.938103583718814,
+          "sse_reduction_fraction": 0.34128095815281057
+        },
+        {
+          "code": "ARG",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 38.74550399722521,
+          "post_slope": 132.72946586503042,
+          "sse_reduction_fraction": 0.49774353561127527
+        },
+        {
+          "code": "AUS",
+          "region": "East Asia & Pacific",
+          "best_year": 1935,
+          "pre_slope": 42.59276148564669,
+          "post_slope": 247.49986091542638,
+          "sse_reduction_fraction": 0.6665191500967209
+        },
+        {
+          "code": "AUT",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 12.211024557520147,
+          "post_slope": 485.7025939420303,
+          "sse_reduction_fraction": 0.8549645415675151
+        },
+        {
+          "code": "BEL",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 38.551961434745266,
+          "post_slope": 389.1457338626352,
+          "sse_reduction_fraction": 0.8256134257302933
+        },
+        {
+          "code": "BOL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1950,
+          "pre_slope": 29.805257362937517,
+          "post_slope": 6.486856272771821,
+          "sse_reduction_fraction": 0.1644460507951655
+        },
+        {
+          "code": "BRA",
+          "region": "Latin America & Caribbean",
+          "best_year": 1945,
+          "pre_slope": 19.80076902262919,
+          "post_slope": 104.09114711324997,
+          "sse_reduction_fraction": 0.93922699832104
+        },
+        {
+          "code": "BGR",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 16.694871436527364,
+          "post_slope": 249.9543116511017,
+          "sse_reduction_fraction": 0.9318899635369543
+        },
+        {
+          "code": "CAN",
+          "region": "North America",
+          "best_year": 1935,
+          "pre_slope": 41.89434997508204,
+          "post_slope": 315.09538845550145,
+          "sse_reduction_fraction": 0.7477591165292385
+        },
+        {
+          "code": "CHL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 29.68349214396006,
+          "post_slope": 105.18843817682173,
+          "sse_reduction_fraction": 0.43513525085723015
+        },
+        {
+          "code": "CHN",
+          "region": "East Asia & Pacific",
+          "best_year": 1960,
+          "pre_slope": 1.9681244503010102,
+          "post_slope": 25.0753603468574,
+          "sse_reduction_fraction": 0.2737835983562049
+        },
+        {
+          "code": "COL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1910,
+          "pre_slope": 11.726694127025638,
+          "post_slope": 57.56393507970187,
+          "sse_reduction_fraction": 0.4778857253240859
+        },
+        {
+          "code": "CRI",
+          "region": "Latin America & Caribbean",
+          "best_year": 1945,
+          "pre_slope": 3.814534687324027,
+          "post_slope": 117.05460558416918,
+          "sse_reduction_fraction": 0.8081800573512514
+        },
+        {
+          "code": "CUB",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 3.1420256397772626,
+          "post_slope": 39.30409000029836,
+          "sse_reduction_fraction": 0.4148056106368989
+        },
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 97.57452073330273,
+          "post_slope": 500.0414296590354,
+          "sse_reduction_fraction": 0.88342872208728
+        },
+        {
+          "code": "ECU",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 22.354385441229013,
+          "post_slope": 79.00431974874613,
+          "sse_reduction_fraction": 0.9130820029397841
+        },
+        {
+          "code": "EGY",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": -6.162594836690371,
+          "post_slope": 39.320455021969096,
+          "sse_reduction_fraction": 0.9290913968308488
+        },
+        {
+          "code": "SLV",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 7.956707922786023,
+          "post_slope": 64.97667671005318,
+          "sse_reduction_fraction": 0.6932245259803003
+        },
+        {
+          "code": "FIN",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 82.20412289316198,
+          "post_slope": 403.5778862363367,
+          "sse_reduction_fraction": 0.8885363852737274
+        },
+        {
+          "code": "FRA",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 48.72682223707895,
+          "post_slope": 519.4295067703521,
+          "sse_reduction_fraction": 0.821795879693507
+        },
+        {
+          "code": "DEU",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 47.35495539213008,
+          "post_slope": 498.2968540975586,
+          "sse_reduction_fraction": 0.7120735171592936
+        },
+        {
+          "code": "GHA",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1925,
+          "pre_slope": 21.116526584547763,
+          "post_slope": 12.511224232186308,
+          "sse_reduction_fraction": 0.1151632226570336
+        },
+        {
+          "code": "GRC",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 20.062589505993827,
+          "post_slope": 379.62181503656086,
+          "sse_reduction_fraction": 0.7301993111032008
+        },
+        {
+          "code": "GTM",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 66.76211775444963,
+          "post_slope": 20.480995568381104,
+          "sse_reduction_fraction": 0.11963726082220749
+        },
+        {
+          "code": "HND",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": -20.13523773726762,
+          "post_slope": 21.588517802256487,
+          "sse_reduction_fraction": 0.434956069459449
+        },
+        {
+          "code": "HKG",
+          "region": "East Asia & Pacific",
+          "best_year": 1955,
+          "pre_slope": 36.95428031810428,
+          "post_slope": 311.351764178895,
+          "sse_reduction_fraction": 0.9268808175282875
+        },
+        {
+          "code": "HUN",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 15.113505327079992,
+          "post_slope": 210.82673822168988,
+          "sse_reduction_fraction": 0.8082983272980904
+        },
+        {
+          "code": "ISL",
+          "region": "Europe & Central Asia",
+          "best_year": 1935,
+          "pre_slope": 57.34498061475409,
+          "post_slope": 300.4019700894714,
+          "sse_reduction_fraction": 0.8244072881480622
+        },
+        {
+          "code": "IND",
+          "region": "South Asia",
+          "best_year": 1955,
+          "pre_slope": 0.0390330898919089,
+          "post_slope": 18.976679589733504,
+          "sse_reduction_fraction": 0.5387663075422802
+        },
+        {
+          "code": "IDN",
+          "region": "East Asia & Pacific",
+          "best_year": 1930,
+          "pre_slope": 16.353153270949292,
+          "post_slope": -0.33902260713081844,
+          "sse_reduction_fraction": 0.3775374221669896
+        },
+        {
+          "code": "IRN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1960,
+          "pre_slope": 36.737077259237594,
+          "post_slope": 338.29715272280583,
+          "sse_reduction_fraction": 0.9188837356742525
+        },
+        {
+          "code": "IRQ",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 53.25217990140152,
+          "post_slope": 174.89263117037376,
+          "sse_reduction_fraction": 0.5839907509986328
+        },
+        {
+          "code": "IRL",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 46.576669016404026,
+          "post_slope": 260.9112698686747,
+          "sse_reduction_fraction": 0.8700597693565237
+        },
+        {
+          "code": "ITA",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 26.980249573754094,
+          "post_slope": 511.5255913861547,
+          "sse_reduction_fraction": 0.9453435791515473
+        },
+        {
+          "code": "JAM",
+          "region": "Latin America & Caribbean",
+          "best_year": 1950,
+          "pre_slope": 34.48549071803852,
+          "post_slope": 182.5454789091819,
+          "sse_reduction_fraction": 0.8634683403519856
+        },
+        {
+          "code": "JPN",
+          "region": "East Asia & Pacific",
+          "best_year": 1960,
+          "pre_slope": 47.5122608822748,
+          "post_slope": 1007.1281145700964,
+          "sse_reduction_fraction": 0.8964664411223504
+        },
+        {
+          "code": "JOR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 36.8928719440661,
+          "post_slope": 125.8890338433687,
+          "sse_reduction_fraction": 0.3958546150264478
+        },
+        {
+          "code": "KEN",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1925,
+          "pre_slope": 21.126374478975855,
+          "post_slope": 5.491542845092511,
+          "sse_reduction_fraction": 0.39525924085028674
+        },
+        {
+          "code": "LBN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 90.52476396858638,
+          "post_slope": 56.54911602910486,
+          "sse_reduction_fraction": 0.04910934745456608
+        },
+        {
+          "code": "LBR",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1935,
+          "pre_slope": -2.292198355584162,
+          "post_slope": 86.70563877141252,
+          "sse_reduction_fraction": 0.8811860653839
+        },
+        {
+          "code": "MWI",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1935,
+          "pre_slope": 7.242989831883772,
+          "post_slope": 1.0390445276954363,
+          "sse_reduction_fraction": 0.22728844436664275
+        },
+        {
+          "code": "MYS",
+          "region": "East Asia & Pacific",
+          "best_year": 1930,
+          "pre_slope": 66.09220294874204,
+          "post_slope": 2.3729580006148723,
+          "sse_reduction_fraction": 0.5006397436357617
+        },
+        {
+          "code": "MEX",
+          "region": "Latin America & Caribbean",
+          "best_year": 1945,
+          "pre_slope": 15.485202010851765,
+          "post_slope": 150.7358317585897,
+          "sse_reduction_fraction": 0.8961687906032224
+        },
+        {
+          "code": "MAR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 26.500409279194603,
+          "post_slope": 3.074627370365633,
+          "sse_reduction_fraction": 0.3303042629708174
+        },
+        {
+          "code": "MMR",
+          "region": "East Asia & Pacific",
+          "best_year": 1955,
+          "pre_slope": -8.363437956239544,
+          "post_slope": 14.613236066474236,
+          "sse_reduction_fraction": 0.21827289630548674
+        },
+        {
+          "code": "NPL",
+          "region": "South Asia",
+          "best_year": 1955,
+          "pre_slope": 0.6927684386978221,
+          "post_slope": 13.672163344666702,
+          "sse_reduction_fraction": 0.698083170966876
+        },
+        {
+          "code": "NLD",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 56.76760192314464,
+          "post_slope": 483.35798575235185,
+          "sse_reduction_fraction": 0.7327691330425339
+        },
+        {
+          "code": "NZL",
+          "region": "East Asia & Pacific",
+          "best_year": 1935,
+          "pre_slope": 20.18676638206213,
+          "post_slope": 280.23838452337054,
+          "sse_reduction_fraction": 0.8491164083395015
+        },
+        {
+          "code": "NIC",
+          "region": "Latin America & Caribbean",
+          "best_year": 1945,
+          "pre_slope": 2.2494025898199723,
+          "post_slope": 96.23964718393566,
+          "sse_reduction_fraction": 0.6994374718711998
+        },
+        {
+          "code": "NGA",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1925,
+          "pre_slope": -7.234668490383788,
+          "post_slope": 13.662514665842162,
+          "sse_reduction_fraction": 0.48798227971999186
+        },
+        {
+          "code": "NOR",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": 80.6032033115444,
+          "post_slope": 356.0023460180683,
+          "sse_reduction_fraction": 0.9331396827819821
+        },
+        {
+          "code": "PSE",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": -4.834576978509233,
+          "post_slope": 85.45826914076106,
+          "sse_reduction_fraction": 0.8993924875803757
+        },
+        {
+          "code": "PAN",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 1.4114388736263734,
+          "post_slope": 152.27920673076923,
+          "sse_reduction_fraction": 0.804954870687872
+        },
+        {
+          "code": "PER",
+          "region": "Latin America & Caribbean",
+          "best_year": 1950,
+          "pre_slope": 48.023784519517775,
+          "post_slope": 136.42208113546135,
+          "sse_reduction_fraction": 0.7911554597541273
+        },
+        {
+          "code": "PHL",
+          "region": "East Asia & Pacific",
+          "best_year": 1920,
+          "pre_slope": 53.877466030828344,
+          "post_slope": 9.57112386181874,
+          "sse_reduction_fraction": 0.24539002094803175
+        },
+        {
+          "code": "POL",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": 3.5811415471011543,
+          "post_slope": 158.34177349439136,
+          "sse_reduction_fraction": 0.9004408613567578
+        },
+        {
+          "code": "PRT",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 31.081553846359753,
+          "post_slope": 317.8076704127202,
+          "sse_reduction_fraction": 0.9285672631617754
+        },
+        {
+          "code": "ROU",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": -1.4811849412933213,
+          "post_slope": 119.92392623812154,
+          "sse_reduction_fraction": 0.803740286124972
+        },
+        {
+          "code": "RUS",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": 31.002223119326516,
+          "post_slope": 257.0474795821962,
+          "sse_reduction_fraction": 0.9021521031833
+        },
+        {
+          "code": "SAU",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1960,
+          "pre_slope": 100.69634412810217,
+          "post_slope": 702.8381100902383,
+          "sse_reduction_fraction": 0.958088268541016
+        },
+        {
+          "code": "SGP",
+          "region": "East Asia & Pacific",
+          "best_year": 1960,
+          "pre_slope": 19.05398863426189,
+          "post_slope": 256.7168278137158,
+          "sse_reduction_fraction": 0.5001041268876725
+        },
+        {
+          "code": "ZAF",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1930,
+          "pre_slope": -1.4177344214650986,
+          "post_slope": 95.77098729291204,
+          "sse_reduction_fraction": 0.7800839860512219
+        },
+        {
+          "code": "KOR",
+          "region": "East Asia & Pacific",
+          "best_year": 1960,
+          "pre_slope": -0.5501405326348419,
+          "post_slope": 132.02699041844755,
+          "sse_reduction_fraction": 0.5004948521330597
+        },
+        {
+          "code": "ESP",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 19.580378946093504,
+          "post_slope": 361.0355887338663,
+          "sse_reduction_fraction": 0.8911435757888668
+        },
+        {
+          "code": "LKA",
+          "region": "South Asia",
+          "best_year": 1945,
+          "pre_slope": 0.06160345965244396,
+          "post_slope": 13.642114551750957,
+          "sse_reduction_fraction": 0.2735589815062709
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": 113.7010087488191,
+          "post_slope": 439.0973528069631,
+          "sse_reduction_fraction": 0.9248007448572133
+        },
+        {
+          "code": "CHE",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 80.6472388069663,
+          "post_slope": 606.9137406302671,
+          "sse_reduction_fraction": 0.9017708988600475
+        },
+        {
+          "code": "SYR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1960,
+          "pre_slope": 71.96991488112752,
+          "post_slope": 42.927966486111146,
+          "sse_reduction_fraction": 0.02652608530194822
+        },
+        {
+          "code": "THA",
+          "region": "East Asia & Pacific",
+          "best_year": 1960,
+          "pre_slope": 6.605175691803765,
+          "post_slope": 120.72950558767064,
+          "sse_reduction_fraction": 0.9396503603064278
+        },
+        {
+          "code": "TUN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 10.702766397456756,
+          "post_slope": 67.11110852805871,
+          "sse_reduction_fraction": 0.8475529635367055
+        },
+        {
+          "code": "TUR",
+          "region": "Europe & Central Asia",
+          "best_year": 1950,
+          "pre_slope": 30.435096386776216,
+          "post_slope": 102.36898895546597,
+          "sse_reduction_fraction": 0.5912391534603069
+        },
+        {
+          "code": "UGA",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1960,
+          "pre_slope": 7.121146876583589,
+          "post_slope": 27.081301895281996,
+          "sse_reduction_fraction": 0.3386921157133901
+        },
+        {
+          "code": "GBR",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": 20.59665818273237,
+          "post_slope": 194.8362176611648,
+          "sse_reduction_fraction": 0.628487856694816
+        },
+        {
+          "code": "USA",
+          "region": "North America",
+          "best_year": 1935,
+          "pre_slope": 44.127876432281454,
+          "post_slope": 348.9258279473297,
+          "sse_reduction_fraction": 0.6745699096518787
+        },
+        {
+          "code": "URY",
+          "region": "Latin America & Caribbean",
+          "best_year": 1935,
+          "pre_slope": 32.96203427277926,
+          "post_slope": 104.27029302433678,
+          "sse_reduction_fraction": 0.2755831812363314
+        },
+        {
+          "code": "VEN",
+          "region": "Latin America & Caribbean",
+          "best_year": 1935,
+          "pre_slope": 37.63273662594091,
+          "post_slope": 369.4162908723822,
+          "sse_reduction_fraction": 0.9383961747905349
+        },
+        {
+          "code": "VNM",
+          "region": "East Asia & Pacific",
+          "best_year": 1955,
+          "pre_slope": 1.8010284557287912,
+          "post_slope": 6.81125507475274,
+          "sse_reduction_fraction": 0.03210944906875102
+        },
+        {
+          "code": "ZMB",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1945,
+          "pre_slope": 9.91005499290031,
+          "post_slope": 35.961161087930684,
+          "sse_reduction_fraction": 0.7055999777969639
+        },
+        {
+          "code": "ZWE",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1945,
+          "pre_slope": 7.207157986667337,
+          "post_slope": 34.525662148362116,
+          "sse_reduction_fraction": 0.6363210857920077
+        }
+      ],
+      "status": "complete"
+    },
+    "life-expectancy-2026-12-23.csv": {
+      "countries": 54,
+      "breakpoint_counts": {
+        "1910": 1,
+        "1915": 2,
+        "1920": 4,
+        "1925": 4,
+        "1930": 6,
+        "1935": 2,
+        "1940": 7,
+        "1950": 3,
+        "1955": 15,
+        "1960": 10
+      },
+      "median_best_year": 1950.0,
+      "median_in_sample_sse_reduction": 0.35873829180844846,
+      "blocks": [
+        {
+          "code": "ARG",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.44258738053246005,
+          "post_slope": 0.15478303553559103,
+          "sse_reduction_fraction": 0.8514495416411468
+        },
+        {
+          "code": "AUS",
+          "region": "East Asia & Pacific",
+          "best_year": 1955,
+          "pre_slope": 0.25367763674580807,
+          "post_slope": 0.054197829972859046,
+          "sse_reduction_fraction": 0.5848112169100798
+        },
+        {
+          "code": "AUT",
+          "region": "Europe & Central Asia",
+          "best_year": 1960,
+          "pre_slope": 0.4896888850062347,
+          "post_slope": 0.07812244068694585,
+          "sse_reduction_fraction": 0.7095959935593229
+        },
+        {
+          "code": "BGD",
+          "region": "South Asia",
+          "best_year": 1950,
+          "pre_slope": 0.4208308243054809,
+          "post_slope": 0.5248905900920926,
+          "sse_reduction_fraction": 0.06751252840089261
+        },
+        {
+          "code": "BLR",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.5072844857476204,
+          "post_slope": 0.7151585030838502,
+          "sse_reduction_fraction": 0.24841477294102554
+        },
+        {
+          "code": "BEL",
+          "region": "Europe & Central Asia",
+          "best_year": 1940,
+          "pre_slope": 0.30449827598251855,
+          "post_slope": 0.43570115390367925,
+          "sse_reduction_fraction": 0.14056863100487293
+        },
+        {
+          "code": "BOL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1930,
+          "pre_slope": 0.251829317869263,
+          "post_slope": 0.33601772507157524,
+          "sse_reduction_fraction": 0.5058977269019372
+        },
+        {
+          "code": "BRA",
+          "region": "Latin America & Caribbean",
+          "best_year": 1930,
+          "pre_slope": 0.1932282710292017,
+          "post_slope": 0.6028399778830071,
+          "sse_reduction_fraction": 0.6081039737981766
+        },
+        {
+          "code": "BGR",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": 0.17700463046216847,
+          "post_slope": 0.6811951648940879,
+          "sse_reduction_fraction": 0.6083418543408938
+        },
+        {
+          "code": "CAN",
+          "region": "North America",
+          "best_year": 1955,
+          "pre_slope": 0.39417494114911344,
+          "post_slope": 0.18334983813976904,
+          "sse_reduction_fraction": 0.5927252905783766
+        },
+        {
+          "code": "CHL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1925,
+          "pre_slope": 0.1242380025463482,
+          "post_slope": 0.6876155347487217,
+          "sse_reduction_fraction": 0.6579610885893632
+        },
+        {
+          "code": "COL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1935,
+          "pre_slope": 0.1910139691781242,
+          "post_slope": 0.7995053550684199,
+          "sse_reduction_fraction": 0.88513438233791
+        },
+        {
+          "code": "CRI",
+          "region": "Latin America & Caribbean",
+          "best_year": 1920,
+          "pre_slope": 0.31267641856619743,
+          "post_slope": 0.622576909400358,
+          "sse_reduction_fraction": 0.3726768747245688
+        },
+        {
+          "code": "CUB",
+          "region": "Latin America & Caribbean",
+          "best_year": 1925,
+          "pre_slope": 0.2722193060896115,
+          "post_slope": 0.6725286738799918,
+          "sse_reduction_fraction": 0.48214035319833093
+        },
+        {
+          "code": "CYP",
+          "region": "Europe & Central Asia",
+          "best_year": 1935,
+          "pre_slope": 0.08093361412501132,
+          "post_slope": 0.567806649741414,
+          "sse_reduction_fraction": 0.7818794548018262
+        },
+        {
+          "code": "CZE",
+          "region": "Europe & Central Asia",
+          "best_year": 1960,
+          "pre_slope": 0.5168413055175558,
+          "post_slope": -0.10647306865992245,
+          "sse_reduction_fraction": 0.9275257002097008
+        },
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "best_year": 1960,
+          "pre_slope": 0.32456573683362666,
+          "post_slope": 0.04893137752758653,
+          "sse_reduction_fraction": 0.2139920425879669
+        },
+        {
+          "code": "SLV",
+          "region": "Latin America & Caribbean",
+          "best_year": 1960,
+          "pre_slope": 0.569158621166808,
+          "post_slope": 0.2792595005944817,
+          "sse_reduction_fraction": 0.45509240916364224
+        },
+        {
+          "code": "EST",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.48015677726202355,
+          "post_slope": 0.1896857530997753,
+          "sse_reduction_fraction": 0.7454512106161613
+        },
+        {
+          "code": "FIN",
+          "region": "Europe & Central Asia",
+          "best_year": 1940,
+          "pre_slope": 0.2796382602148538,
+          "post_slope": 0.6045608901293762,
+          "sse_reduction_fraction": 0.18072088769059702
+        },
+        {
+          "code": "FRA",
+          "region": "Europe & Central Asia",
+          "best_year": 1915,
+          "pre_slope": -0.1657961721549116,
+          "post_slope": 0.5079269162201634,
+          "sse_reduction_fraction": 0.19666463842133952
+        },
+        {
+          "code": "DEU",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.49790341877497163,
+          "post_slope": 0.16712714713714272,
+          "sse_reduction_fraction": 0.2749362553126603
+        },
+        {
+          "code": "GRC",
+          "region": "Europe & Central Asia",
+          "best_year": 1920,
+          "pre_slope": 0.22509509843800568,
+          "post_slope": 0.6231728574006952,
+          "sse_reduction_fraction": 0.28866952604472207
+        },
+        {
+          "code": "GTM",
+          "region": "Latin America & Caribbean",
+          "best_year": 1930,
+          "pre_slope": 0.0401684056154783,
+          "post_slope": 0.6222390136727621,
+          "sse_reduction_fraction": 0.8268815860376849
+        },
+        {
+          "code": "GUY",
+          "region": "Latin America & Caribbean",
+          "best_year": 1960,
+          "pre_slope": 0.5495989358332793,
+          "post_slope": 0.3605501247862155,
+          "sse_reduction_fraction": 0.26282821526627165
+        },
+        {
+          "code": "HND",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.40857738541335475,
+          "post_slope": 0.7463690258812343,
+          "sse_reduction_fraction": 0.9263868826463091
+        },
+        {
+          "code": "HUN",
+          "region": "Europe & Central Asia",
+          "best_year": 1960,
+          "pre_slope": 0.5656492393208284,
+          "post_slope": 0.1691088245453105,
+          "sse_reduction_fraction": 0.5015299570444873
+        },
+        {
+          "code": "ISL",
+          "region": "Europe & Central Asia",
+          "best_year": 1960,
+          "pre_slope": 0.4324904575613304,
+          "post_slope": -0.06371240861982091,
+          "sse_reduction_fraction": 0.18152233099813708
+        },
+        {
+          "code": "IND",
+          "region": "South Asia",
+          "best_year": 1920,
+          "pre_slope": 0.07483874688239839,
+          "post_slope": 0.5019048172718014,
+          "sse_reduction_fraction": 0.5351150176696844
+        },
+        {
+          "code": "IRL",
+          "region": "Europe & Central Asia",
+          "best_year": 1960,
+          "pre_slope": 0.3518352912395033,
+          "post_slope": 0.18467560127328878,
+          "sse_reduction_fraction": 0.14236720048075457
+        },
+        {
+          "code": "ITA",
+          "region": "Europe & Central Asia",
+          "best_year": 1915,
+          "pre_slope": -0.03077081758841893,
+          "post_slope": 0.5433760877013687,
+          "sse_reduction_fraction": 0.17111179830342793
+        },
+        {
+          "code": "JAM",
+          "region": "Latin America & Caribbean",
+          "best_year": 1920,
+          "pre_slope": -0.10419960438306419,
+          "post_slope": 0.6927186772431103,
+          "sse_reduction_fraction": 0.6636442974518548
+        },
+        {
+          "code": "JPN",
+          "region": "East Asia & Pacific",
+          "best_year": 1940,
+          "pre_slope": 0.23599900851304256,
+          "post_slope": 0.9524592363265609,
+          "sse_reduction_fraction": 0.32759614273685167
+        },
+        {
+          "code": "KAZ",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.5747097484594693,
+          "post_slope": 0.2099339355167571,
+          "sse_reduction_fraction": 0.5934597588432818
+        },
+        {
+          "code": "KWT",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.5924860259344963,
+          "post_slope": 1.0045108204229296,
+          "sse_reduction_fraction": 0.9452769068275402
+        },
+        {
+          "code": "LTU",
+          "region": "Europe & Central Asia",
+          "best_year": 1960,
+          "pre_slope": 0.48758382156247426,
+          "post_slope": 0.23026870876665417,
+          "sse_reduction_fraction": 0.4320370107460858
+        },
+        {
+          "code": "LUX",
+          "region": "Europe & Central Asia",
+          "best_year": 1910,
+          "pre_slope": 0.12127259029408849,
+          "post_slope": 0.391509208487887,
+          "sse_reduction_fraction": 0.01987943893250066
+        },
+        {
+          "code": "MEX",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 0.3576539705150641,
+          "post_slope": 0.6406683073176842,
+          "sse_reduction_fraction": 0.48211702244046595
+        },
+        {
+          "code": "NLD",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": 0.4873688251809791,
+          "post_slope": 0.28707386581863187,
+          "sse_reduction_fraction": 0.14193695656798277
+        },
+        {
+          "code": "NIC",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 0.4884019783616691,
+          "post_slope": 0.6787092095385296,
+          "sse_reduction_fraction": 0.6876607568140534
+        },
+        {
+          "code": "PRK",
+          "region": "East Asia & Pacific",
+          "best_year": 1950,
+          "pre_slope": 0.23201271554838598,
+          "post_slope": 1.5397309189308248,
+          "sse_reduction_fraction": 0.3385716671122918
+        },
+        {
+          "code": "NOR",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.3521422200609441,
+          "post_slope": 0.11187840077047395,
+          "sse_reduction_fraction": 0.1748466834608352
+        },
+        {
+          "code": "PRY",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.695610480659723,
+          "post_slope": 0.2930491831413766,
+          "sse_reduction_fraction": 0.3027078284226824
+        },
+        {
+          "code": "RUS",
+          "region": "Europe & Central Asia",
+          "best_year": 1925,
+          "pre_slope": 0.14135847730294981,
+          "post_slope": 0.96191943419552,
+          "sse_reduction_fraction": 0.3003851842239288
+        },
+        {
+          "code": "KOR",
+          "region": "East Asia & Pacific",
+          "best_year": 1950,
+          "pre_slope": 0.27739674204790177,
+          "post_slope": 1.3294691510727914,
+          "sse_reduction_fraction": 0.4136923552012868
+        },
+        {
+          "code": "ESP",
+          "region": "Europe & Central Asia",
+          "best_year": 1940,
+          "pre_slope": 0.42518264587994303,
+          "post_slope": 0.7704511774905549,
+          "sse_reduction_fraction": 0.2622304210263444
+        },
+        {
+          "code": "LKA",
+          "region": "South Asia",
+          "best_year": 1925,
+          "pre_slope": 0.24829308119339433,
+          "post_slope": 0.6710209772197234,
+          "sse_reduction_fraction": 0.3387432894882816
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.3516855798649997,
+          "post_slope": 0.15487423602591224,
+          "sse_reduction_fraction": 0.14013232439094392
+        },
+        {
+          "code": "CHE",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.396553810155835,
+          "post_slope": 0.18074473904401817,
+          "sse_reduction_fraction": 0.17330428312596868
+        },
+        {
+          "code": "UKR",
+          "region": "Europe & Central Asia",
+          "best_year": 1940,
+          "pre_slope": -0.03168597280128571,
+          "post_slope": 1.3848491886017655,
+          "sse_reduction_fraction": 0.34479970889232814
+        },
+        {
+          "code": "GBR",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.41369217317206597,
+          "post_slope": 0.13505472702066962,
+          "sse_reduction_fraction": 0.27051949869451364
+        },
+        {
+          "code": "USA",
+          "region": "North America",
+          "best_year": 1955,
+          "pre_slope": 0.38103332420257163,
+          "post_slope": 0.0924300777224007,
+          "sse_reduction_fraction": 0.34077549387382433
+        },
+        {
+          "code": "URY",
+          "region": "Latin America & Caribbean",
+          "best_year": 1960,
+          "pre_slope": 0.3607322982951463,
+          "post_slope": 0.07548830585692184,
+          "sse_reduction_fraction": 0.16523303404651268
+        },
+        {
+          "code": "VEN",
+          "region": "Latin America & Caribbean",
+          "best_year": 1930,
+          "pre_slope": 0.18003954702999592,
+          "post_slope": 0.834550647328561,
+          "sse_reduction_fraction": 0.8329042982829201
+        }
+      ],
+      "status": "complete"
+    },
+    "owid-mean-years-2026-12-23.csv": {
+      "countries": 109,
+      "breakpoint_counts": {
+        "1910": 2,
+        "1915": 6,
+        "1920": 6,
+        "1925": 14,
+        "1930": 9,
+        "1935": 5,
+        "1940": 6,
+        "1945": 11,
+        "1950": 6,
+        "1955": 44
+      },
+      "median_best_year": 1945,
+      "median_in_sample_sse_reduction": 0.7692632674343883,
+      "blocks": [
+        {
+          "code": "AFG",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1935,
+          "pre_slope": 0.001518045112781953,
+          "post_slope": 0.015510526315789475,
+          "sse_reduction_fraction": 0.7360805885718512
+        },
+        {
+          "code": "ALB",
+          "region": "Europe & Central Asia",
+          "best_year": 1935,
+          "pre_slope": 0.02219548872180463,
+          "post_slope": 0.10544736842105253,
+          "sse_reduction_fraction": 0.8874676215923787
+        },
+        {
+          "code": "DZA",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.006190243902439031,
+          "post_slope": 0.0459463414634146,
+          "sse_reduction_fraction": 0.703576209268826
+        },
+        {
+          "code": "ARG",
+          "region": "Latin America & Caribbean",
+          "best_year": 1925,
+          "pre_slope": 0.09478490566037816,
+          "post_slope": 0.0676578616352199,
+          "sse_reduction_fraction": 0.8107871291259073
+        },
+        {
+          "code": "AUS",
+          "region": "East Asia & Pacific",
+          "best_year": 1950,
+          "pre_slope": 0.10309545454545412,
+          "post_slope": 0.09205000000000069,
+          "sse_reduction_fraction": 0.09815833558411102
+        },
+        {
+          "code": "AUT",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": 0.07026428571428528,
+          "post_slope": 0.017454761904761952,
+          "sse_reduction_fraction": 0.4180297532574323
+        },
+        {
+          "code": "BGD",
+          "region": "South Asia",
+          "best_year": 1955,
+          "pre_slope": 0.0152350332594235,
+          "post_slope": 0.02829268292682928,
+          "sse_reduction_fraction": 0.5294285644512986
+        },
+        {
+          "code": "BRB",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.057355654101995474,
+          "post_slope": 0.23315609756097583,
+          "sse_reduction_fraction": 0.8278835788488172
+        },
+        {
+          "code": "BEL",
+          "region": "Europe & Central Asia",
+          "best_year": 1925,
+          "pre_slope": 0.04890566037735807,
+          "post_slope": 0.1002616352201258,
+          "sse_reduction_fraction": 0.5772396859416626
+        },
+        {
+          "code": "BLZ",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.1074842572062086,
+          "post_slope": 0.04786341463414594,
+          "sse_reduction_fraction": 0.3575067674295589
+        },
+        {
+          "code": "BEN",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1920,
+          "pre_slope": 0.0011999999999999737,
+          "post_slope": 0.016636363636363637,
+          "sse_reduction_fraction": 0.9535899476306803
+        },
+        {
+          "code": "BOL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1925,
+          "pre_slope": 0.02361509433962273,
+          "post_slope": 0.0714088050314465,
+          "sse_reduction_fraction": 0.8300379346953488
+        },
+        {
+          "code": "BRA",
+          "region": "Latin America & Caribbean",
+          "best_year": 1945,
+          "pre_slope": 0.027330817610062837,
+          "post_slope": 0.05605283018867932,
+          "sse_reduction_fraction": 0.8987867161957304
+        },
+        {
+          "code": "BGR",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.050268736141906904,
+          "post_slope": 0.09607804878048773,
+          "sse_reduction_fraction": 0.13255593622938322
+        },
+        {
+          "code": "KHM",
+          "region": "East Asia & Pacific",
+          "best_year": 1945,
+          "pre_slope": 0.002905660377358489,
+          "post_slope": 0.07098113207547171,
+          "sse_reduction_fraction": 0.961726519777331
+        },
+        {
+          "code": "CMR",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1945,
+          "pre_slope": 0.008593710691823884,
+          "post_slope": 0.057932075471698125,
+          "sse_reduction_fraction": 0.9445438911732955
+        },
+        {
+          "code": "CAN",
+          "region": "North America",
+          "best_year": 1935,
+          "pre_slope": 0.0788187969924815,
+          "post_slope": 0.07299548872180432,
+          "sse_reduction_fraction": 0.175152272697239
+        },
+        {
+          "code": "CHL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1925,
+          "pre_slope": 0.09353207547169849,
+          "post_slope": 0.046193710691823806,
+          "sse_reduction_fraction": 0.8066758597501322
+        },
+        {
+          "code": "CHN",
+          "region": "East Asia & Pacific",
+          "best_year": 1930,
+          "pre_slope": 0.0036285714285714393,
+          "post_slope": 0.09346190476190477,
+          "sse_reduction_fraction": 0.8920965501492537
+        },
+        {
+          "code": "COL",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.03187184035476715,
+          "post_slope": 0.07339512195121961,
+          "sse_reduction_fraction": 0.49557474301522053
+        },
+        {
+          "code": "CRI",
+          "region": "Latin America & Caribbean",
+          "best_year": 1925,
+          "pre_slope": 0.05713962264150888,
+          "post_slope": 0.026098113207547322,
+          "sse_reduction_fraction": 0.8314081195912488
+        },
+        {
+          "code": "CIV",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1940,
+          "pre_slope": 0.009392857142857177,
+          "post_slope": 0.03153571428571427,
+          "sse_reduction_fraction": 0.7692632674343883
+        },
+        {
+          "code": "CUB",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.04979645232815967,
+          "post_slope": 0.08498048780487807,
+          "sse_reduction_fraction": 0.24877858447056034
+        },
+        {
+          "code": "CYP",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": 0.050299371069182364,
+          "post_slope": 0.13331320754716988,
+          "sse_reduction_fraction": 0.9508043213124887
+        },
+        {
+          "code": "CZE",
+          "region": "Europe & Central Asia",
+          "best_year": 1935,
+          "pre_slope": 0.05058721804511319,
+          "post_slope": 0.12288421052631554,
+          "sse_reduction_fraction": 0.6803594078478007
+        },
+        {
+          "code": "COD",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1950,
+          "pre_slope": 0.011102272727272735,
+          "post_slope": 0.03592499999999998,
+          "sse_reduction_fraction": 0.8644125300352166
+        },
+        {
+          "code": "DNK",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.04662217294900235,
+          "post_slope": 0.09772195121951184,
+          "sse_reduction_fraction": 0.2276810241735796
+        },
+        {
+          "code": "DOM",
+          "region": "Latin America & Caribbean",
+          "best_year": 1925,
+          "pre_slope": 0.059418867924528,
+          "post_slope": 0.03229433962264158,
+          "sse_reduction_fraction": 0.40077811922055406
+        },
+        {
+          "code": "ECU",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.03499068736141906,
+          "post_slope": 0.11684878048780492,
+          "sse_reduction_fraction": 0.9643284997078899
+        },
+        {
+          "code": "EGY",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1950,
+          "pre_slope": 0.007495454545454562,
+          "post_slope": 0.04304999999999998,
+          "sse_reduction_fraction": 0.8635338974936613
+        },
+        {
+          "code": "SLV",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.013136141906873604,
+          "post_slope": 0.0784487804878049,
+          "sse_reduction_fraction": 0.9091364426159059
+        },
+        {
+          "code": "SWZ",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1945,
+          "pre_slope": 0.02114465408805033,
+          "post_slope": 0.07676226415094337,
+          "sse_reduction_fraction": 0.8384596348699319
+        },
+        {
+          "code": "FJI",
+          "region": "East Asia & Pacific",
+          "best_year": 1915,
+          "pre_slope": 0.033365853658536594,
+          "post_slope": 0.09343015521064296,
+          "sse_reduction_fraction": 0.8024810054091227
+        },
+        {
+          "code": "FIN",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.05227937915742793,
+          "post_slope": 0.1025365853658537,
+          "sse_reduction_fraction": 0.42171729919444056
+        },
+        {
+          "code": "FRA",
+          "region": "Europe & Central Asia",
+          "best_year": 1920,
+          "pre_slope": 0.05417499999999892,
+          "post_slope": 0.03181590909090928,
+          "sse_reduction_fraction": 0.2695258640250169
+        },
+        {
+          "code": "GMB",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1930,
+          "pre_slope": 0.0022285714285714218,
+          "post_slope": 0.007133333333333334,
+          "sse_reduction_fraction": 0.6440626517727055
+        },
+        {
+          "code": "DEU",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.07629933481152998,
+          "post_slope": -0.01785365853658552,
+          "sse_reduction_fraction": 0.7669717723611652
+        },
+        {
+          "code": "GHA",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.010878048780487828,
+          "post_slope": 0.1618292682926829,
+          "sse_reduction_fraction": 0.9231521937359917
+        },
+        {
+          "code": "GRC",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": 0.041671428571429116,
+          "post_slope": 0.11364761904761872,
+          "sse_reduction_fraction": 0.3996069840505788
+        },
+        {
+          "code": "GTM",
+          "region": "Latin America & Caribbean",
+          "best_year": 1915,
+          "pre_slope": 0.02665853658536623,
+          "post_slope": 0.006483370288248282,
+          "sse_reduction_fraction": 0.3978359454338196
+        },
+        {
+          "code": "GUY",
+          "region": "Latin America & Caribbean",
+          "best_year": 1945,
+          "pre_slope": 0.0482641509433962,
+          "post_slope": 0.0824528301886793,
+          "sse_reduction_fraction": 0.8276987186183145
+        },
+        {
+          "code": "HTI",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.011114412416851448,
+          "post_slope": 0.029429268292682914,
+          "sse_reduction_fraction": 0.43232282753949836
+        },
+        {
+          "code": "HND",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.01506164079822621,
+          "post_slope": 0.036239024390243776,
+          "sse_reduction_fraction": 0.25968756467610654
+        },
+        {
+          "code": "HKG",
+          "region": "East Asia & Pacific",
+          "best_year": 1915,
+          "pre_slope": 0.04657073170731675,
+          "post_slope": 0.09961286031042138,
+          "sse_reduction_fraction": 0.5092178536573927
+        },
+        {
+          "code": "HUN",
+          "region": "Europe & Central Asia",
+          "best_year": 1925,
+          "pre_slope": 0.04599245283018924,
+          "post_slope": 0.08076226415094323,
+          "sse_reduction_fraction": 0.5011319790335889
+        },
+        {
+          "code": "ISL",
+          "region": "Europe & Central Asia",
+          "best_year": 1925,
+          "pre_slope": 0.07405283018867911,
+          "post_slope": 0.08426415094339627,
+          "sse_reduction_fraction": 0.1942779543103903
+        },
+        {
+          "code": "IND",
+          "region": "South Asia",
+          "best_year": 1955,
+          "pre_slope": 0.016762749445676246,
+          "post_slope": 0.031195121951219568,
+          "sse_reduction_fraction": 0.5247935113595805
+        },
+        {
+          "code": "IDN",
+          "region": "East Asia & Pacific",
+          "best_year": 1955,
+          "pre_slope": 0.02271574279379162,
+          "post_slope": 0.11433658536585353,
+          "sse_reduction_fraction": 0.9552226554607652
+        },
+        {
+          "code": "IRN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.01131485587583151,
+          "post_slope": 0.09873170731707312,
+          "sse_reduction_fraction": 0.9535565846856843
+        },
+        {
+          "code": "IRQ",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.004314412416851446,
+          "post_slope": 0.08162926829268291,
+          "sse_reduction_fraction": 0.9288835857682501
+        },
+        {
+          "code": "IRL",
+          "region": "Europe & Central Asia",
+          "best_year": 1920,
+          "pre_slope": 0.0615999999999999,
+          "post_slope": 0.10563636363636361,
+          "sse_reduction_fraction": 0.5961850395269302
+        },
+        {
+          "code": "ITA",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": 0.046928571428571576,
+          "post_slope": 0.06928571428571427,
+          "sse_reduction_fraction": 0.8051540686843885
+        },
+        {
+          "code": "JAM",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.029783592017738288,
+          "post_slope": 0.07500975609756116,
+          "sse_reduction_fraction": 0.7981080873727576
+        },
+        {
+          "code": "JPN",
+          "region": "East Asia & Pacific",
+          "best_year": 1955,
+          "pre_slope": 0.10376407982261647,
+          "post_slope": 0.05550243902439016,
+          "sse_reduction_fraction": 0.5164920470430951
+        },
+        {
+          "code": "JOR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1950,
+          "pre_slope": 0.027577272727272777,
+          "post_slope": 0.11314999999999989,
+          "sse_reduction_fraction": 0.923355378365686
+        },
+        {
+          "code": "KEN",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.02296496674057652,
+          "post_slope": 0.05690731707317068,
+          "sse_reduction_fraction": 0.7162352213417679
+        },
+        {
+          "code": "KWT",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1940,
+          "pre_slope": 0.026409523809523848,
+          "post_slope": 0.08081428571428567,
+          "sse_reduction_fraction": 0.8429531763806337
+        },
+        {
+          "code": "LSO",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1920,
+          "pre_slope": 0.02494999999999998,
+          "post_slope": 0.05885000000000003,
+          "sse_reduction_fraction": 0.90942975167371
+        },
+        {
+          "code": "LBR",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.006274057649667406,
+          "post_slope": 0.03130731707317072,
+          "sse_reduction_fraction": 0.5743658001200774
+        },
+        {
+          "code": "LBY",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.009676718403547658,
+          "post_slope": 0.07032195121951222,
+          "sse_reduction_fraction": 0.9132986624155413
+        },
+        {
+          "code": "LUX",
+          "region": "Europe & Central Asia",
+          "best_year": 1930,
+          "pre_slope": 0.013150000000000217,
+          "post_slope": 0.16419761904761898,
+          "sse_reduction_fraction": 0.9871467797573024
+        },
+        {
+          "code": "MWI",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.01944124168514414,
+          "post_slope": 0.035926829268292645,
+          "sse_reduction_fraction": 0.6006730718713562
+        },
+        {
+          "code": "MYS",
+          "region": "East Asia & Pacific",
+          "best_year": 1955,
+          "pre_slope": 0.0446634146341464,
+          "post_slope": 0.12724878048780475,
+          "sse_reduction_fraction": 0.9132026374393317
+        },
+        {
+          "code": "MLI",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1925,
+          "pre_slope": 0.0005283018867924512,
+          "post_slope": 0.005841509433962264,
+          "sse_reduction_fraction": 0.8075031427230754
+        },
+        {
+          "code": "MLT",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1950,
+          "pre_slope": 0.04188181818181819,
+          "post_slope": 0.1345,
+          "sse_reduction_fraction": 0.9653702799158091
+        },
+        {
+          "code": "MUS",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.030388026607538816,
+          "post_slope": 0.14663414634146332,
+          "sse_reduction_fraction": 0.968272511052034
+        },
+        {
+          "code": "MEX",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.025913968957871337,
+          "post_slope": 0.06512682926829282,
+          "sse_reduction_fraction": 0.6017994942389553
+        },
+        {
+          "code": "MAR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.006584035476718392,
+          "post_slope": 0.045912195121951244,
+          "sse_reduction_fraction": 0.9489571957877321
+        },
+        {
+          "code": "MOZ",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1930,
+          "pre_slope": 0.0023214285714285472,
+          "post_slope": 0.02589285714285716,
+          "sse_reduction_fraction": 0.9043995007855016
+        },
+        {
+          "code": "MMR",
+          "region": "East Asia & Pacific",
+          "best_year": 1925,
+          "pre_slope": 0.02783396226415085,
+          "post_slope": 0.009169811320754753,
+          "sse_reduction_fraction": 0.7177785295865748
+        },
+        {
+          "code": "NPL",
+          "region": "South Asia",
+          "best_year": 1955,
+          "pre_slope": 0.001714855875831492,
+          "post_slope": 0.02313170731707316,
+          "sse_reduction_fraction": 0.8006978787860957
+        },
+        {
+          "code": "NLD",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": 0.0373383647798741,
+          "post_slope": 0.1198943396226416,
+          "sse_reduction_fraction": 0.7572156517838464
+        },
+        {
+          "code": "NZL",
+          "region": "East Asia & Pacific",
+          "best_year": 1915,
+          "pre_slope": 0.06240975609755947,
+          "post_slope": 0.10372904656319293,
+          "sse_reduction_fraction": 0.4209508852771926
+        },
+        {
+          "code": "NIC",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.014692239467849241,
+          "post_slope": 0.08690731707317069,
+          "sse_reduction_fraction": 0.9341186658925258
+        },
+        {
+          "code": "NER",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1910,
+          "pre_slope": -4.9999999999914696e-05,
+          "post_slope": 0.007603846153846149,
+          "sse_reduction_fraction": 0.407831680993052
+        },
+        {
+          "code": "NOR",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.02839068736141911,
+          "post_slope": 0.05124878048780486,
+          "sse_reduction_fraction": 0.23175697677314733
+        },
+        {
+          "code": "PAK",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.018025720620842567,
+          "post_slope": 0.03494146341463414,
+          "sse_reduction_fraction": 0.5748944659667277
+        },
+        {
+          "code": "PAN",
+          "region": "Latin America & Caribbean",
+          "best_year": 1940,
+          "pre_slope": 0.05693095238095239,
+          "post_slope": 0.07683571428571426,
+          "sse_reduction_fraction": 0.7548039512684805
+        },
+        {
+          "code": "PRY",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.0419631929046563,
+          "post_slope": 0.06549756097560985,
+          "sse_reduction_fraction": 0.24495318123956444
+        },
+        {
+          "code": "PER",
+          "region": "Latin America & Caribbean",
+          "best_year": 1955,
+          "pre_slope": 0.05277560975609747,
+          "post_slope": 0.07716585365853676,
+          "sse_reduction_fraction": 0.36196028212017906
+        },
+        {
+          "code": "PHL",
+          "region": "East Asia & Pacific",
+          "best_year": 1945,
+          "pre_slope": 0.04239748427672954,
+          "post_slope": 0.10805283018867921,
+          "sse_reduction_fraction": 0.8827877943204677
+        },
+        {
+          "code": "POL",
+          "region": "Europe & Central Asia",
+          "best_year": 1955,
+          "pre_slope": 0.06817028824833707,
+          "post_slope": 0.11733658536585367,
+          "sse_reduction_fraction": 0.735866351630118
+        },
+        {
+          "code": "PRT",
+          "region": "Europe & Central Asia",
+          "best_year": 1940,
+          "pre_slope": 0.019933333333333345,
+          "post_slope": 0.047885714285714295,
+          "sse_reduction_fraction": 0.8264313947464361
+        },
+        {
+          "code": "ROU",
+          "region": "Europe & Central Asia",
+          "best_year": 1915,
+          "pre_slope": 0.03983902439024304,
+          "post_slope": 0.104388913525499,
+          "sse_reduction_fraction": 0.5679072669911562
+        },
+        {
+          "code": "RUS",
+          "region": "Europe & Central Asia",
+          "best_year": 1925,
+          "pre_slope": 0.040973584905660526,
+          "post_slope": 0.10660125786163517,
+          "sse_reduction_fraction": 0.9048506062092183
+        },
+        {
+          "code": "SEN",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1915,
+          "pre_slope": 0.009307317073170202,
+          "post_slope": 0.042819512195122006,
+          "sse_reduction_fraction": 0.4924641491103331
+        },
+        {
+          "code": "SRB",
+          "region": "Europe & Central Asia",
+          "best_year": 1940,
+          "pre_slope": 0.0865000000000001,
+          "post_slope": 0.05878571428571423,
+          "sse_reduction_fraction": 0.6885802773438173
+        },
+        {
+          "code": "SLE",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.006183592017738351,
+          "post_slope": 0.028409756097561,
+          "sse_reduction_fraction": 0.9054354506800749
+        },
+        {
+          "code": "ZAF",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1945,
+          "pre_slope": 0.07039999999999999,
+          "post_slope": 0.026400000000000055,
+          "sse_reduction_fraction": 0.6540884466019856
+        },
+        {
+          "code": "KOR",
+          "region": "East Asia & Pacific",
+          "best_year": 1910,
+          "pre_slope": 0.07237500000000287,
+          "post_slope": 0.08658653846153824,
+          "sse_reduction_fraction": 0.013223980874902952
+        },
+        {
+          "code": "ESP",
+          "region": "Europe & Central Asia",
+          "best_year": 1940,
+          "pre_slope": -0.002092857142856855,
+          "post_slope": 0.06062142857142837,
+          "sse_reduction_fraction": 0.907803990816964
+        },
+        {
+          "code": "LKA",
+          "region": "South Asia",
+          "best_year": 1955,
+          "pre_slope": 0.06203680709534367,
+          "post_slope": 0.1465024390243902,
+          "sse_reduction_fraction": 0.44763956397500726
+        },
+        {
+          "code": "SDN",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.007053215077605314,
+          "post_slope": 0.025292682926829284,
+          "sse_reduction_fraction": 0.8753190949990055
+        },
+        {
+          "code": "SWE",
+          "region": "Europe & Central Asia",
+          "best_year": 1920,
+          "pre_slope": 0.021924999999999015,
+          "post_slope": 0.07493863636363653,
+          "sse_reduction_fraction": 0.8919345533325197
+        },
+        {
+          "code": "CHE",
+          "region": "Europe & Central Asia",
+          "best_year": 1925,
+          "pre_slope": 0.08877735849056487,
+          "post_slope": 0.053353459119497265,
+          "sse_reduction_fraction": 0.7731781531935121
+        },
+        {
+          "code": "SYR",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.017719733924612,
+          "post_slope": 0.07625853658536577,
+          "sse_reduction_fraction": 0.940969764051674
+        },
+        {
+          "code": "THA",
+          "region": "East Asia & Pacific",
+          "best_year": 1925,
+          "pre_slope": 0.020332075471698515,
+          "post_slope": 0.051927044025157146,
+          "sse_reduction_fraction": 0.47086866229432556
+        },
+        {
+          "code": "TGO",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1955,
+          "pre_slope": 0.007000443458980038,
+          "post_slope": 0.032102439024390264,
+          "sse_reduction_fraction": 0.8635257130349706
+        },
+        {
+          "code": "TTO",
+          "region": "Latin America & Caribbean",
+          "best_year": 1920,
+          "pre_slope": 0.08402499999999843,
+          "post_slope": 0.06227500000000042,
+          "sse_reduction_fraction": 0.7052801603646416
+        },
+        {
+          "code": "TUN",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.013914855875831494,
+          "post_slope": 0.07433170731707316,
+          "sse_reduction_fraction": 0.8946869853691237
+        },
+        {
+          "code": "TUR",
+          "region": "Europe & Central Asia",
+          "best_year": 1945,
+          "pre_slope": 0.015972327044025174,
+          "post_slope": 0.06818113207547168,
+          "sse_reduction_fraction": 0.9620616316432423
+        },
+        {
+          "code": "UGA",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1945,
+          "pre_slope": 0.01578113207547173,
+          "post_slope": 0.031796226415094324,
+          "sse_reduction_fraction": 0.7419978721779023
+        },
+        {
+          "code": "GBR",
+          "region": "Europe & Central Asia",
+          "best_year": 1935,
+          "pre_slope": 0.09177293233082659,
+          "post_slope": 0.05556992481203031,
+          "sse_reduction_fraction": 0.6790885890059194
+        },
+        {
+          "code": "USA",
+          "region": "North America",
+          "best_year": 1955,
+          "pre_slope": 0.05222172949002228,
+          "post_slope": 0.12221951219512187,
+          "sse_reduction_fraction": 0.7049595951169689
+        },
+        {
+          "code": "URY",
+          "region": "Latin America & Caribbean",
+          "best_year": 1930,
+          "pre_slope": 0.07622857142857166,
+          "post_slope": 0.06960952380952365,
+          "sse_reduction_fraction": 0.12614583061293672
+        },
+        {
+          "code": "VEN",
+          "region": "Latin America & Caribbean",
+          "best_year": 1950,
+          "pre_slope": 0.023434090909090884,
+          "post_slope": 0.08957500000000004,
+          "sse_reduction_fraction": 0.9218281811815753
+        },
+        {
+          "code": "YEM",
+          "region": "Middle East, North Africa, Afghanistan & Pakistan",
+          "best_year": 1955,
+          "pre_slope": 0.0003893569844789361,
+          "post_slope": 0.0029414634146341457,
+          "sse_reduction_fraction": 0.885759724929736
+        },
+        {
+          "code": "ZMB",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1925,
+          "pre_slope": 0.023267924528301835,
+          "post_slope": 0.054072955974842796,
+          "sse_reduction_fraction": 0.7848504654137883
+        },
+        {
+          "code": "ZWE",
+          "region": "Sub-Saharan Africa",
+          "best_year": 1930,
+          "pre_slope": 0.01671428571428578,
+          "post_slope": 0.06554761904761904,
+          "sse_reduction_fraction": 0.8991641490389979
+        }
+      ],
+      "status": "complete"
+    }
+  }
+}
