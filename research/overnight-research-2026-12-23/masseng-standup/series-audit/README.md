@@ -1,0 +1,7 @@
+# Screening the Cambodia participation-series break
+
+The saved UIS/OWID lower-secondary-age total-net series has observations in both 2005 and 2010 for 46 nonaggregate countries for each sex. Cambodia is the only country in this selected sample with a gain of at least 40 percentage points: girls 27.15→83.60 (+56.45); boys 29.72→86.78 (+57.06). The median changes are +3.29 and +2.20 points respectively. This exploratory threshold was chosen after the Cambodia discrepancy was found; it is a diagnostic, not a statistical test or a general estimate of data quality. Other countries may have breaks of smaller magnitude or lack either observation.
+
+This does not prove the source or size of an error in the Cambodian records. The published 2005 Cambodia DHS chart reports substantially higher age-specific attendance at any school level for ages 12–14; attendance and enrolment, survey and administrative populations, and reference periods differ. See [the decision pilot](../decision-pilot/REPORT.md). The sample and year pair were selected post hoc. Full matching country-level changes are in `country_changes.csv`; no household records were accessed.
+
+Reproduce: `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 ~/overnight-research-local/historical/.venv/bin/python research/overnight-research-2026-12-23/masseng-standup/series-audit/audit.py`. Input SHA-256 is recorded in `summary.json`. First exploratory attempt failed because rows without country codes duplicated pivot keys; the final script first filters to nonaggregate countries and asserts unique country-year keys.

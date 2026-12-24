@@ -1,0 +1,15 @@
+{
+  "Boys": {
+    "countries": 46,
+    "increase_40pp_or_more": 1,
+    "decrease_40pp_or_more": 0,
+    "median_change": 2.2012999999999963
+  },
+  "Girls": {
+    "countries": 46,
+    "increase_40pp_or_more": 1,
+    "decrease_40pp_or_more": 0,
+    "median_change": 3.2919079999999994
+  },
+  "source_sha256": "02616a9e3dc32c519147240e48be187cbbc6ae532f2db9f6d1880ca2f5b074d9"
+}
