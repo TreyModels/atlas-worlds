@@ -1,0 +1,16 @@
+{
+  "new_pairs": 650,
+  "unique_new_pair_ids": 650,
+  "complete_index": true,
+  "new_attempts": 15600,
+  "old_saved_attempts": 18144,
+  "combined_attempts": 33744,
+  "new_status_counts": {
+    "complete": 14490,
+    "outcome_perfect_fit": 160,
+    "small_sample": 816,
+    "nonpositive_two_way_variance": 14,
+    "nonidentifiable": 120
+  },
+  "family": "all estimable saved 28-variable cells plus new 10-series cells, separate country, country-year and country-decade BH/BY; exploratory post hoc family"
+}

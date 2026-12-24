@@ -1,0 +1,820 @@
+{
+  "ledger": [
+    {
+      "health": "water",
+      "train_rows": 107,
+      "train_countries": 71,
+      "test_countries": 19
+    },
+    {
+      "health": "dtp",
+      "train_rows": 228,
+      "train_countries": 109,
+      "test_countries": 23
+    }
+  ],
+  "results": [
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2015,
+      "variable": "health",
+      "n": 19,
+      "rmse": 2.662567024672401,
+      "bias": 0.09147209960032343,
+      "coverage90": 0.6842105263157895
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.419685354687956,
+      "bias": 0.2669256865099042,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.1441021662790369,
+      "bias": 0.05825131599406304,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.2287668476678926,
+      "bias": 0.0005118470161682665,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2015,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 9.544716721079203,
+      "bias": 1.829407653364496,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2020,
+      "variable": "health",
+      "n": 19,
+      "rmse": 4.7529614014165205,
+      "bias": 0.4221226566634882,
+      "coverage90": 0.631578947368421
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.570529548088585,
+      "bias": -0.39259841123115313,
+      "coverage90": 0.8947368421052632
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.3050833681372143,
+      "bias": 0.15315361513997008,
+      "coverage90": 0.7894736842105263
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.35852325342197144,
+      "bias": 0.005449336381318089,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "self",
+      "year": 2020,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 11.510922068107442,
+      "bias": 4.1216397946720855,
+      "coverage90": 0.8421052631578947
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2015,
+      "variable": "health",
+      "n": 19,
+      "rmse": 2.662567024672401,
+      "bias": 0.09147209960032343,
+      "coverage90": 0.6842105263157895
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.4205641404297173,
+      "bias": 0.22139821988691533,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.14405801114601263,
+      "bias": 0.05813282884708206,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.2539149500459455,
+      "bias": 0.02951645635272628,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2015,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 9.778489843624547,
+      "bias": 1.936349769272529,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2020,
+      "variable": "health",
+      "n": 19,
+      "rmse": 4.7529614014165205,
+      "bias": 0.4221226566634882,
+      "coverage90": 0.631578947368421
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.5820736649943947,
+      "bias": -0.4801648604343651,
+      "coverage90": 0.8421052631578947
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.3050160784365394,
+      "bias": 0.1528300292672002,
+      "coverage90": 0.7894736842105263
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.35387516381788847,
+      "bias": 0.05036227685737373,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "chain",
+      "year": 2020,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 11.795645332778593,
+      "bias": 4.1290518040834,
+      "coverage90": 0.8947368421052632
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "health",
+      "n": 19,
+      "rmse": 2.9315045216309334,
+      "bias": 0.5159514754867347,
+      "coverage90": 0.7368421052631579
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.3125844617711167,
+      "bias": 0.21144927732440352,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.12966694225922362,
+      "bias": 0.056214737433896836,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.22133306632514524,
+      "bias": 0.006393486469650854,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 9.544716721079203,
+      "bias": 1.829407653364496,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "health",
+      "n": 19,
+      "rmse": 5.483472358377046,
+      "bias": 1.3470831268968737,
+      "coverage90": 0.5789473684210527
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.5091107626390328,
+      "bias": -0.44331870726457845,
+      "coverage90": 0.8947368421052632
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.2862179620293222,
+      "bias": 0.1478449483826428,
+      "coverage90": 0.7894736842105263
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.32803355973750176,
+      "bias": 0.017970706780282435,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 11.510922068107442,
+      "bias": 4.1216397946720855,
+      "coverage90": 0.8421052631578947
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "health",
+      "n": 19,
+      "rmse": 2.9315045216309334,
+      "bias": 0.5159514754867347,
+      "coverage90": 0.7368421052631579
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.3038198764192528,
+      "bias": 0.17182280469226666,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.13192015363913867,
+      "bias": 0.05840118621344598,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.23356237307243563,
+      "bias": 0.02298616586048055,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 9.778489843624547,
+      "bias": 1.936349769272529,
+      "coverage90": 0.9473684210526315
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "health",
+      "n": 19,
+      "rmse": 5.488803781846733,
+      "bias": 1.3519242124851367,
+      "coverage90": 0.5789473684210527
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 19,
+      "rmse": 1.5011713497506436,
+      "bias": -0.520847532324893,
+      "coverage90": 0.8947368421052632
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 19,
+      "rmse": 0.28999184608285455,
+      "bias": 0.1537610001542748,
+      "coverage90": 0.7894736842105263
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 19,
+      "rmse": 0.31472867250581377,
+      "bias": 0.041536109487310104,
+      "coverage90": 1.0
+    },
+    {
+      "health": "water",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "sec",
+      "n": 19,
+      "rmse": 11.799777705871401,
+      "bias": 4.119035868163823,
+      "coverage90": 0.8947368421052632
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2015,
+      "variable": "health",
+      "n": 23,
+      "rmse": 11.55763348184363,
+      "bias": 3.564660973989931,
+      "coverage90": 0.8260869565217391
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 2.0098479159585008,
+      "bias": 0.3460495117459177,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.1272810169961282,
+      "bias": 0.012545869662754129,
+      "coverage90": 0.9565217391304348
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.3445872667694846,
+      "bias": 0.0012797350553879398,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2015,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 12.17253168931715,
+      "bias": -0.2187533510346337,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2020,
+      "variable": "health",
+      "n": 23,
+      "rmse": 13.069005549258938,
+      "bias": 6.45803614321933,
+      "coverage90": 0.782608695652174
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 2.4978763740283436,
+      "bias": -0.09014488337865205,
+      "coverage90": 0.8260869565217391
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.25072658288574384,
+      "bias": 0.05376428602952856,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.4490107262831749,
+      "bias": 0.08934477078317915,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "self",
+      "year": 2020,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 10.045993518677207,
+      "bias": 4.390513559100109,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2015,
+      "variable": "health",
+      "n": 23,
+      "rmse": 11.55763348184363,
+      "bias": 3.564660973989931,
+      "coverage90": 0.8260869565217391
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 2.0302605635024045,
+      "bias": 0.33502792147764593,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.12725788448904682,
+      "bias": 0.012599335121656953,
+      "coverage90": 0.9565217391304348
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.3929931461729878,
+      "bias": 0.07059874662516513,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2015,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 12.119128700595404,
+      "bias": 0.4630560945182086,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2020,
+      "variable": "health",
+      "n": 23,
+      "rmse": 13.069005549258938,
+      "bias": 6.45803614321933,
+      "coverage90": 0.782608695652174
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 2.497388825958523,
+      "bias": -0.11660525011887742,
+      "coverage90": 0.8260869565217391
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.2506588401559847,
+      "bias": 0.05390444437651556,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.5414426342204025,
+      "bias": 0.22683897071581074,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "chain",
+      "year": 2020,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 10.964076155729854,
+      "bias": 5.672927150032232,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "health",
+      "n": 23,
+      "rmse": 13.033279459689364,
+      "bias": 4.678874532029958,
+      "coverage90": 0.8260869565217391
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 1.9434207347115469,
+      "bias": 0.22547612434253275,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.1215201315966308,
+      "bias": 0.011845202725340736,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.3225316705477768,
+      "bias": 0.016168858319672824,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2015,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 12.17253168931715,
+      "bias": -0.2187533510346337,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "health",
+      "n": 23,
+      "rmse": 13.15161759395459,
+      "bias": 7.768856303058045,
+      "coverage90": 0.782608695652174
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 2.4762261774234404,
+      "bias": -0.2767793147593629,
+      "coverage90": 0.782608695652174
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.2593620895739868,
+      "bias": 0.055469172593725205,
+      "coverage90": 0.8695652173913043
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.426365563427842,
+      "bias": 0.10979687979415864,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "reverse",
+      "year": 2020,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 10.045993518677207,
+      "bias": 4.390513559100109,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "health",
+      "n": 23,
+      "rmse": 13.033279459689364,
+      "bias": 4.678874532029958,
+      "coverage90": 0.8260869565217391
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 1.9584540735748426,
+      "bias": 0.23560673680482883,
+      "coverage90": 0.8695652173913043
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.12399131818277202,
+      "bias": 0.015160805778086848,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.332410141945433,
+      "bias": 0.034137879490147724,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2015,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 12.119128700595404,
+      "bias": 0.4630560945182086,
+      "coverage90": 0.9130434782608695
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "health",
+      "n": 23,
+      "rmse": 13.148420508885058,
+      "bias": 7.761556862066667,
+      "coverage90": 0.782608695652174
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "u5mr",
+      "n": 23,
+      "rmse": 2.462921786495261,
+      "bias": -0.2764472396792459,
+      "coverage90": 0.8260869565217391
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "fertility",
+      "n": 23,
+      "rmse": 0.26322653513155714,
+      "bias": 0.06329084975272432,
+      "coverage90": 0.8695652173913043
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "mys_female",
+      "n": 23,
+      "rmse": 0.4392215577370665,
+      "bias": 0.1494886418869712,
+      "coverage90": 1.0
+    },
+    {
+      "health": "dtp",
+      "model": "feedback",
+      "year": 2020,
+      "variable": "sec",
+      "n": 23,
+      "rmse": 10.943579602660135,
+      "bias": 5.645432028187498,
+      "coverage90": 1.0
+    }
+  ],
+  "seed": 14571,
+  "draws": 2000
+}

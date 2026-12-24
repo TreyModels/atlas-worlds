@@ -1,0 +1,1480 @@
+{
+  "method": "179 countries with >=10 shared annual observations spanning >=10 years for DTP3, U5MR, TFR and secondary GER. Category A requires nonoverlapping observed secondary GER50 before mortality50 threshold intervals. Category B: at least five years with U5MR<=50 and TFR>4 at every observed common point. Category C: >=10 years, >=6 common observations, TFR declines >=1 birth/woman and within-window GER range <=5 percentage points; choose longest qualifying window. Threshold and temporal window rules exploratory.",
+  "caveats": "Category A concerns crossing 50, not whether school expansion began before mortality decline. B thresholds arbitrary; C concerns GER stability, not all schooling or female attainment. Source series modeled/survey and mixed vintages, intervals have gaps, many countries censored. No causal explanations or population rate; duration means first-to-last qualifying observation, not continuous daily adherence.",
+  "phase_test": "GER rises >=10 points over >=10y with U5MR falling less than 5%, followed by >=10y with U5MR declining >=10%; >=6 common observations per phase. Earliest qualifying window selected retrospectively. This identifies local windows, not the onset of either process.",
+  "results": [
+    {
+      "country": "IDN",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 43,
+      "common_start": 1981,
+      "common_end": 2024,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1995,
+        "upper_year": 1996,
+        "value_before": 47.5401992797852,
+        "value_after": 50.3027992248535
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2000,
+        "upper_year": 2001,
+        "value_before": 51.4,
+        "value_after": 49.0
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "CMR",
+      "school_expansion_then_mortality_decline": {
+        "start": 1986,
+        "middle": 2001,
+        "end": 2011,
+        "GER_start": 22.4186000823975,
+        "GER_middle": 33.5832786560059,
+        "u5_start": 145.1,
+        "u5_middle": 141.0,
+        "u5_end": 105.2,
+        "phase1_n": 14,
+        "phase2_n": 10
+      },
+      "common_n": 36,
+      "common_start": 1981,
+      "common_end": 2023,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2011,
+        "upper_year": 2012,
+        "value_before": 49.8732461065506,
+        "value_after": 53.102088720007
+      },
+      "mortality_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1987,
+        "end": 2000,
+        "common_n": 12,
+        "fertility_start": 6.538,
+        "fertility_end": 5.514,
+        "GER_min": 24.3035907745361,
+        "GER_max": 28.4606399536133
+      }
+    },
+    {
+      "country": "ERI",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 25,
+      "common_start": 1993,
+      "common_end": 2022,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2004,
+        "upper_year": 2005,
+        "value_before": 47.4052391052246,
+        "value_after": 51.6001396179199
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2012,
+        "upper_year": 2013,
+        "value_before": 51.4,
+        "value_after": 49.7
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          2013,
+          2018,
+          5
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "MAR",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 39,
+      "common_start": 1982,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2005,
+        "upper_year": 2006,
+        "value_before": 49.1547889709473,
+        "value_after": 52.2258186340332
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2001,
+        "upper_year": 2002,
+        "value_before": 50.2,
+        "value_after": 48.0
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1986,
+        "end": 1999,
+        "common_n": 14,
+        "fertility_start": 4.772,
+        "fertility_end": 2.882,
+        "GER_min": 34.0101699829102,
+        "GER_max": 38.4689292907715
+      }
+    },
+    {
+      "country": "VEN",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 36,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 50.0724411010742
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 44.2
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1982,
+        "end": 1999,
+        "common_n": 13,
+        "fertility_start": 4.014,
+        "fertility_end": 2.856,
+        "GER_min": 51.1844291687012,
+        "GER_max": 56.0293006896973
+      }
+    },
+    {
+      "country": "JOR",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 38,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 76.0694808959961
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1982,
+        "upper_year": 1983,
+        "value_before": 50.3,
+        "value_after": 48.0
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1983,
+          1996,
+          13
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 2007,
+        "end": 2024,
+        "common_n": 15,
+        "fertility_start": 3.797,
+        "fertility_end": 2.604,
+        "GER_min": 87.2317581176758,
+        "GER_max": 91.9696843781763
+      }
+    },
+    {
+      "country": "TUR",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 41,
+      "common_start": 1980,
+      "common_end": 2023,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1990,
+        "upper_year": 1991,
+        "value_before": 48.6131210327148,
+        "value_after": 50.329719543457
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1995,
+        "upper_year": 1997,
+        "value_before": 53.4,
+        "value_after": 46.4
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "MHL",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 17,
+      "common_start": 1999,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1999,
+        "first_value": 72.5843811035156
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1999,
+        "first_value": 42.6
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1999,
+          2007,
+          7
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "WSM",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 25,
+      "common_start": 1980,
+      "common_end": 2016,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 73.8614730834961
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 43.6
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1980,
+          2016,
+          25
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1982,
+        "end": 2002,
+        "common_n": 11,
+        "fertility_start": 5.677,
+        "fertility_end": 4.444,
+        "GER_min": 76.0142288208008,
+        "GER_max": 79.395866394043
+      }
+    },
+    {
+      "country": "MMR",
+      "school_expansion_then_mortality_decline": {
+        "start": 1993,
+        "middle": 2008,
+        "end": 2018,
+        "GER_start": 25.8163299560547,
+        "GER_middle": 49.9790115356445,
+        "u5_start": 106.8,
+        "u5_middle": 101.7,
+        "u5_end": 45.2,
+        "phase1_n": 13,
+        "phase2_n": 7
+      },
+      "common_n": 32,
+      "common_start": 1980,
+      "common_end": 2018,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2009,
+        "upper_year": 2010,
+        "value_before": 49.9621315002441,
+        "value_after": 50.8663902282715
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2014,
+        "upper_year": 2016,
+        "value_before": 52.4,
+        "value_after": 48.7
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "QAT",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 43,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1980,
+        "upper_year": 1981,
+        "value_before": 46.6809692382812,
+        "value_after": 52.1122093200684
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 36.1
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1980,
+          1990,
+          11
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "TON",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 32,
+      "common_start": 1981,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1981,
+        "first_value": 107.585403442383
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1981,
+        "first_value": 28.6
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1981,
+          2008,
+          19
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "GHA",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 36,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2009,
+        "upper_year": 2011,
+        "value_before": 47.9277191162109,
+        "value_after": 55.6069297790527
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2016,
+        "upper_year": 2017,
+        "value_before": 50.3,
+        "value_after": 48.2
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1980,
+        "end": 2000,
+        "common_n": 14,
+        "fertility_start": 6.474,
+        "fertility_end": 4.827,
+        "GER_min": 32.4118003845215,
+        "GER_max": 36.7949295043945
+      }
+    },
+    {
+      "country": "MWI",
+      "school_expansion_then_mortality_decline": {
+        "start": 1981,
+        "middle": 2001,
+        "end": 2011,
+        "GER_start": 16.7660102844238,
+        "GER_middle": 32.2248115539551,
+        "u5_start": 250.2,
+        "u5_middle": 239.0,
+        "u5_end": 74.0,
+        "phase1_n": 20,
+        "phase2_n": 10
+      },
+      "common_n": 42,
+      "common_start": 1980,
+      "common_end": 2023,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_crossing": {
+        "status": "not_sustained"
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1980,
+        "end": 1994,
+        "common_n": 15,
+        "fertility_start": 7.518,
+        "fertility_end": 6.488,
+        "GER_min": 15.6898698806763,
+        "GER_max": 19.5548591613769
+      }
+    },
+    {
+      "country": "STP",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 20,
+      "common_start": 1981,
+      "common_end": 2017,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2011,
+        "upper_year": 2012,
+        "value_before": 48.8370208740234,
+        "value_after": 56.3386497497559
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2005,
+        "upper_year": 2007,
+        "value_before": 55.7,
+        "value_after": 46.9
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          2007,
+          2017,
+          11
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "ARE",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 25,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1980,
+        "upper_year": 1981,
+        "value_before": 45.0272483825684,
+        "value_after": 51.0481910705566
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 34.0
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1980,
+          1992,
+          13
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "RWA",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 37,
+      "common_start": 1981,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2013,
+        "upper_year": 2014,
+        "value_before": 51.4,
+        "value_after": 49.2
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1981,
+        "end": 1992,
+        "common_n": 12,
+        "fertility_start": 8.102,
+        "fertility_end": 6.539,
+        "GER_min": 11.5773897171021,
+        "GER_max": 16.4957294464111
+      }
+    },
+    {
+      "country": "OMN",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 41,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1992,
+        "upper_year": 1993,
+        "value_before": 49.4911613464355,
+        "value_after": 55.2622985839844
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1987,
+        "upper_year": 1988,
+        "value_before": 53.5,
+        "value_after": 48.2
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1988,
+          1999,
+          12
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "TZA",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 27,
+      "common_start": 1980,
+      "common_end": 2021,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2016,
+        "upper_year": 2017,
+        "value_before": 52.0,
+        "value_after": 49.8
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1980,
+        "end": 1997,
+        "common_n": 17,
+        "fertility_start": 6.991,
+        "fertility_end": 5.836,
+        "GER_min": 3.16923999786377,
+        "GER_max": 5.5465898513794
+      }
+    },
+    {
+      "country": "THA",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 41,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1994,
+        "upper_year": 1995,
+        "value_before": 45.9383201599121,
+        "value_after": 51.2646713256836
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1984,
+        "upper_year": 1985,
+        "value_before": 50.4,
+        "value_after": 48.0
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1980,
+        "end": 1991,
+        "common_n": 11,
+        "fertility_start": 3.293,
+        "fertility_end": 2.036,
+        "GER_min": 27.5494499206543,
+        "GER_max": 32.2471084594727
+      }
+    },
+    {
+      "country": "IND",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 40,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2002,
+        "upper_year": 2003,
+        "value_before": 48.8069381713867,
+        "value_after": 51.4255714416504
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2012,
+        "upper_year": 2013,
+        "value_before": 52.0,
+        "value_after": 49.1
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "TCD",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 33,
+      "common_start": 1985,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 2008,
+        "end": 2024,
+        "common_n": 15,
+        "fertility_start": 7.063,
+        "fertility_end": 6.028,
+        "GER_min": 20.0021180694774,
+        "GER_max": 24.5326035474767
+      }
+    },
+    {
+      "country": "VCT",
+      "school_expansion_then_mortality_decline": {
+        "start": 1991,
+        "middle": 2005,
+        "end": 2015,
+        "GER_start": 56.3031806945801,
+        "GER_middle": 89.9227676391602,
+        "u5_start": 23.1,
+        "u5_middle": 22.8,
+        "u5_end": 17.4,
+        "phase1_n": 6,
+        "phase2_n": 10
+      },
+      "common_n": 27,
+      "common_start": 1982,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "not_sustained"
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1982,
+        "first_value": 43.4
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "SWZ",
+      "school_expansion_then_mortality_decline": {
+        "start": 1985,
+        "middle": 2005,
+        "end": 2015,
+        "GER_start": 39.7173385620117,
+        "GER_middle": 50.5027885437012,
+        "u5_start": 85.2,
+        "u5_middle": 117.0,
+        "u5_end": 57.5,
+        "phase1_n": 14,
+        "phase2_n": 10
+      },
+      "common_n": 24,
+      "common_start": 1985,
+      "common_end": 2016,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2004,
+        "upper_year": 2005,
+        "value_before": 48.3460006713867,
+        "value_after": 50.5027885437012
+      },
+      "mortality_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1992,
+        "end": 2003,
+        "common_n": 11,
+        "fertility_start": 4.981,
+        "fertility_end": 3.796,
+        "GER_min": 43.3038711547852,
+        "GER_max": 47.7011184692383
+      }
+    },
+    {
+      "country": "PHL",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 40,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 58.2425918579102
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1991,
+        "upper_year": 1992,
+        "value_before": 52.6,
+        "value_after": 49.7
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 2008,
+        "end": 2018,
+        "common_n": 7,
+        "fertility_start": 3.401,
+        "fertility_end": 2.378,
+        "GER_min": 78.008903503418,
+        "GER_max": 82.7837574272484
+      }
+    },
+    {
+      "country": "KWT",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 34,
+      "common_start": 1980,
+      "common_end": 2015,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 69.7720718383789
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 36.0
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1980,
+          1986,
+          7
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "SEN",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 28,
+      "common_start": 1986,
+      "common_end": 2023,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "not_sustained"
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2015,
+        "upper_year": 2019,
+        "value_before": 52.2,
+        "value_after": 46.2
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1986,
+        "end": 2002,
+        "common_n": 13,
+        "fertility_start": 6.902,
+        "fertility_end": 5.301,
+        "GER_min": 12.6751298904419,
+        "GER_max": 16.9281692504883
+      }
+    },
+    {
+      "country": "LSO",
+      "school_expansion_then_mortality_decline": {
+        "start": 1981,
+        "middle": 2002,
+        "end": 2012,
+        "GER_start": 17.9943504333496,
+        "GER_middle": 31.2329406738281,
+        "u5_start": 116.4,
+        "u5_middle": 112.1,
+        "u5_end": 81.4,
+        "phase1_n": 22,
+        "phase2_n": 11
+      },
+      "common_n": 38,
+      "common_start": 1980,
+      "common_end": 2017,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2009,
+        "upper_year": 2010,
+        "value_before": 49.1937294006348,
+        "value_after": 54.2426986694336
+      },
+      "mortality_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "IRN",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 31,
+      "common_start": 1985,
+      "common_end": 2023,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1988,
+        "upper_year": 1990,
+        "value_before": 49.9397392272949,
+        "value_after": 55.9345512390137
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1993,
+        "upper_year": 1994,
+        "value_before": 50.3,
+        "value_after": 48.2
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "YEM",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 11,
+      "common_start": 1999,
+      "common_end": 2016,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2012,
+        "upper_year": 2013,
+        "value_before": 51.6,
+        "value_after": 49.6
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 2001,
+        "end": 2013,
+        "common_n": 9,
+        "fertility_start": 6.143,
+        "fertility_end": 4.623,
+        "GER_min": 37.9779014587402,
+        "GER_max": 42.7084617614746
+      }
+    },
+    {
+      "country": "SLB",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 20,
+      "common_start": 1980,
+      "common_end": 2012,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "not_sustained"
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1981,
+        "upper_year": 1982,
+        "value_before": 51.1,
+        "value_after": 49.0
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1982,
+          2012,
+          18
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "SUR",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 31,
+      "common_start": 1983,
+      "common_end": 2023,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1984,
+        "upper_year": 1985,
+        "value_before": 43.7010383605957,
+        "value_after": 51.5629196166992
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1986,
+        "upper_year": 1987,
+        "value_before": 51.3,
+        "value_after": 49.6
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "NAM",
+      "school_expansion_then_mortality_decline": {
+        "start": 1991,
+        "middle": 2001,
+        "end": 2011,
+        "GER_start": 44.7891693115234,
+        "GER_middle": 67.4832611083984,
+        "u5_start": 72.3,
+        "u5_middle": 77.6,
+        "u5_end": 50.0,
+        "phase1_n": 11,
+        "phase2_n": 9
+      },
+      "common_n": 32,
+      "common_start": 1991,
+      "common_end": 2024,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1991,
+        "upper_year": 1992,
+        "value_before": 44.7891693115234,
+        "value_after": 50.7220191955566
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2016,
+        "upper_year": 2017,
+        "value_before": 51.4,
+        "value_after": 49.8
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "MRT",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 35,
+      "common_start": 1981,
+      "common_end": 2020,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2014,
+        "upper_year": 2015,
+        "value_before": 50.6,
+        "value_after": 49.1
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          2015,
+          2020,
+          6
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "PRY",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 39,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1996,
+        "upper_year": 1997,
+        "value_before": 46.9779205322266,
+        "value_after": 50.4627914428711
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1987,
+        "upper_year": 1988,
+        "value_before": 51.1,
+        "value_after": 49.2
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1988,
+          1996,
+          9
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "EGY",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 38,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1980,
+        "upper_year": 1981,
+        "value_before": 49.3188896179199,
+        "value_after": 50.3342895507812
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1999,
+        "upper_year": 2000,
+        "value_before": 50.2,
+        "value_after": 47.3
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "BWA",
+      "school_expansion_then_mortality_decline": {
+        "start": 1980,
+        "middle": 1998,
+        "end": 2008,
+        "GER_start": 20.0036296844482,
+        "GER_middle": 74.405143737793,
+        "u5_start": 73.3,
+        "u5_middle": 75.4,
+        "u5_end": 63.7,
+        "phase1_n": 16,
+        "phase2_n": 11
+      },
+      "common_n": 27,
+      "common_start": 1980,
+      "common_end": 2021,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1990,
+        "upper_year": 1991,
+        "value_before": 43.0783309936523,
+        "value_after": 51.9570999145508
+      },
+      "mortality_crossing": {
+        "status": "not_sustained"
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "BHR",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 42,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 55.7067718505859
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 33.1
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1980,
+          1988,
+          9
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "DZA",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 29,
+      "common_start": 1985,
+      "common_end": 2024,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1986,
+        "upper_year": 1987,
+        "value_before": 48.9760704040527,
+        "value_after": 51.4887809753418
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1992,
+        "upper_year": 1993,
+        "value_before": 50.2,
+        "value_after": 49.6
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "KEN",
+      "school_expansion_then_mortality_decline": {
+        "start": 1984,
+        "middle": 2000,
+        "end": 2015,
+        "GER_start": 30.5330390930176,
+        "GER_middle": 40.9617881774902,
+        "u5_start": 97.5,
+        "u5_middle": 95.2,
+        "u5_end": 46.8,
+        "phase1_n": 7,
+        "phase2_n": 11
+      },
+      "common_n": 21,
+      "common_start": 1984,
+      "common_end": 2023,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2006,
+        "upper_year": 2007,
+        "value_before": 48.8131103515625,
+        "value_after": 50.8713607788086
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2009,
+        "upper_year": 2015,
+        "value_before": 55.2,
+        "value_after": 46.8
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1985,
+        "end": 2002,
+        "common_n": 8,
+        "fertility_start": 6.96,
+        "fertility_end": 5.027,
+        "GER_min": 38.024341583252,
+        "GER_max": 41.8610191345215
+      }
+    },
+    {
+      "country": "LAO",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 39,
+      "common_start": 1981,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2012,
+        "upper_year": 2013,
+        "value_before": 49.0350189208984,
+        "value_after": 52.6759359354755
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2012,
+        "upper_year": 2013,
+        "value_before": 52.1,
+        "value_after": 49.4
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1981,
+        "end": 1996,
+        "common_n": 11,
+        "fertility_start": 6.35,
+        "fertility_end": 5.148,
+        "GER_min": 19.2803401947021,
+        "GER_max": 24.1481494903564
+      }
+    },
+    {
+      "country": "SYR",
+      "school_expansion_then_mortality_decline": {
+        "start": 1991,
+        "middle": 2012,
+        "end": 2023,
+        "GER_start": 48.0100402832031,
+        "GER_middle": 73.1369705200195,
+        "u5_start": 35.3,
+        "u5_middle": 34.2,
+        "u5_end": 20.1,
+        "phase1_n": 22,
+        "phase2_n": 6
+      },
+      "common_n": 39,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1983,
+        "upper_year": 1984,
+        "value_before": 48.5295104980469,
+        "value_after": 51.2318496704102
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1983,
+        "upper_year": 1984,
+        "value_before": 50.9,
+        "value_after": 48.4
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1984,
+          2000,
+          17
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 1992,
+        "end": 2002,
+        "common_n": 11,
+        "fertility_start": 5.141,
+        "fertility_end": 3.865,
+        "GER_min": 42.4340896606445,
+        "GER_max": 46.175178527832
+      }
+    },
+    {
+      "country": "DOM",
+      "school_expansion_then_mortality_decline": {
+        "start": 2004,
+        "middle": 2014,
+        "end": 2024,
+        "GER_start": 68.8893127441406,
+        "GER_middle": 80.11454424521,
+        "u5_start": 36.4,
+        "u5_middle": 34.9,
+        "u5_end": 30.6,
+        "phase1_n": 10,
+        "phase2_n": 11
+      },
+      "common_n": 31,
+      "common_start": 1980,
+      "common_end": 2024,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 1982,
+        "upper_year": 1984,
+        "value_before": 43.3141098022461,
+        "value_after": 53.4263191223145
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1986,
+        "upper_year": 1994,
+        "value_before": 69.4,
+        "value_after": 49.8
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "IRQ",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 18,
+      "common_start": 1980,
+      "common_end": 2007,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1980,
+        "first_value": 50.3667182922363
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1993,
+        "upper_year": 1996,
+        "value_before": 50.9,
+        "value_after": 48.2
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1996,
+          2007,
+          7
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "ZAF",
+      "school_expansion_then_mortality_decline": {
+        "start": 1989,
+        "middle": 1999,
+        "end": 2009,
+        "GER_start": 63.833080291748,
+        "GER_middle": 79.1032485961914,
+        "u5_start": 60.1,
+        "u5_middle": 68.7,
+        "u5_end": 56.9,
+        "phase1_n": 6,
+        "phase2_n": 11
+      },
+      "common_n": 29,
+      "common_start": 1989,
+      "common_end": 2023,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1989,
+        "first_value": 63.833080291748
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2010,
+        "upper_year": 2011,
+        "value_before": 50.3,
+        "value_after": 45.6
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "COM",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 13,
+      "common_start": 1986,
+      "common_end": 2022,
+      "school50_before_mortality50": true,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2004,
+        "upper_year": 2013,
+        "value_before": 42.5534706115723,
+        "value_after": 58.998580844006
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 2013,
+        "upper_year": 2014,
+        "value_before": 51.2,
+        "value_after": 50.0
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "VUT",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 15,
+      "common_start": 1983,
+      "common_end": 2023,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2004,
+        "upper_year": 2010,
+        "value_before": 40.8122901916504,
+        "value_after": 55.240120859084
+      },
+      "mortality_crossing": {
+        "status": "observed",
+        "lower_year": 1983,
+        "upper_year": 1989,
+        "value_before": 55.0,
+        "value_after": 36.9
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1989,
+          2010,
+          9
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "ZWE",
+      "school_expansion_then_mortality_decline": {
+        "start": 1982,
+        "middle": 1996,
+        "end": 2012,
+        "GER_start": 22.1568202972412,
+        "GER_middle": 40.5330085754395,
+        "u5_start": 109.8,
+        "u5_middle": 108.1,
+        "u5_end": 68.0,
+        "phase1_n": 15,
+        "phase2_n": 8
+      },
+      "common_n": 24,
+      "common_start": 1981,
+      "common_end": 2013,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "observed",
+        "lower_year": 2003,
+        "upper_year": 2012,
+        "value_before": 39.1011009216309,
+        "value_after": 75.8648109767885
+      },
+      "mortality_crossing": {
+        "status": "no_crossing"
+      },
+      "mortality_le50_TFR_gt4_spells": [],
+      "fertility_drop_ge1_GER_range_le5": null
+    },
+    {
+      "country": "PSE",
+      "school_expansion_then_mortality_decline": null,
+      "common_n": 28,
+      "common_start": 1995,
+      "common_end": 2023,
+      "school50_before_mortality50": false,
+      "school_crossing": {
+        "status": "left_censored",
+        "first_year": 1995,
+        "first_value": 65.2461013793945
+      },
+      "mortality_crossing": {
+        "status": "left_censored",
+        "first_year": 1995,
+        "first_value": 36.3
+      },
+      "mortality_le50_TFR_gt4_spells": [
+        [
+          1995,
+          2013,
+          18
+        ]
+      ],
+      "fertility_drop_ge1_GER_range_le5": {
+        "start": 2004,
+        "end": 2023,
+        "common_n": 20,
+        "fertility_start": 4.971,
+        "fertility_end": 3.311,
+        "GER_min": 86.8646087646484,
+        "GER_max": 91.0094011735985
+      }
+    }
+  ]
+}

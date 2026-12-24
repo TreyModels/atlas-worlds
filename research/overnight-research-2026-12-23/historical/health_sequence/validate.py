@@ -1,0 +1,3 @@
+import numpy as np
+from pathlib import Path
+p=Path(__file__).parent/'run.py';s=p.read_text().split('for variable,filename,threshold,direction in specs:')[0];n={'__file__':str(p)};exec(compile(s,'prefix','exec'),n);f=n['crossing'];y=np.arange(1990,2006);assert f(y,np.where(y<1997,30,70),50,'up')==(1996,1997,'observed_interval');assert f(y,np.where(y<1997,70,30),50,'down')==(1996,1997,'observed_interval');assert f(y,np.full(len(y),60),50,'up')[2]=='left_censored';assert f(y,np.full(len(y),60),50,'down')[2]=='no_crossing';print('up/down threshold intervals, left censoring and non-crossing passed')

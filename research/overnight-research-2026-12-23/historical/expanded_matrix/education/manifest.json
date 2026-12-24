@@ -1,0 +1,85 @@
+[
+  {
+    "file": "lower_secondary_gross_enrolment.zip",
+    "sha256": "383ff295bf2c6201591202bc62587257c0d5f44ba9999308a286acb647cea360",
+    "chart": {
+      "title": "Share of children enrolled in lower secondary school",
+      "subtitle": "Shown as the gross enrollment ratio \u2014 the number of children, regardless of their age, who are enrolled in lower secondary education, expressed as a percentage of the population of lower secondary school age (typically 12\u201314 years).",
+      "note": "Values may exceed 100% when children who are older or younger than the official age group also enroll.",
+      "citation": "UNESCO Institute for Statistics (2026)",
+      "originalChartUrl": "https://ourworldindata.org/grapher/school-enrolment?csvType=full&enrolment_type=gross_enrolment&level=lower_secondary&sex=sex_side_by_side&useColumnShortNames=false&v=1",
+      "selection": [
+        "World",
+        "Niger",
+        "Indonesia",
+        "Peru"
+      ]
+    }
+  },
+  {
+    "file": "lower_secondary_net_enrolment.zip",
+    "sha256": "b1e5d993138aa3c99d9cc7b7fd082fa711805ca56ce0af444ed2ef4392556ea8",
+    "chart": {
+      "title": "Share of children enrolled in lower secondary school",
+      "subtitle": "Shown as the net enrollment ratio \u2014 the share of children of lower secondary school age (typically 12\u201314 years) who are enrolled in lower secondary education.",
+      "citation": "UNESCO Institute for Statistics (2026)",
+      "originalChartUrl": "https://ourworldindata.org/grapher/school-enrolment?csvType=full&enrolment_type=net_enrolment&level=lower_secondary&sex=sex_side_by_side&useColumnShortNames=false&v=1",
+      "selection": [
+        "World",
+        "Niger",
+        "Indonesia",
+        "Peru"
+      ]
+    }
+  },
+  {
+    "file": "tertiary_gross_enrolment.zip",
+    "sha256": "202e76a8ec4a40ca8c58f9051760886183826d60782ee0a67bc0582c34bae6bc",
+    "chart": {
+      "title": "Share of people enrolled in tertiary education",
+      "subtitle": "Shown as the gross enrollment ratio \u2014 the number of people, regardless of their age, who are enrolled in tertiary education, expressed as a percentage of the population of tertiary education age (typically 18\u201322 years).",
+      "note": "Values may exceed 100% when children who are older or younger than the official age group also enroll.",
+      "citation": "UNESCO Institute for Statistics (2026)",
+      "originalChartUrl": "https://ourworldindata.org/grapher/school-enrolment?csvType=full&enrolment_type=gross_enrolment&level=tertiary&sex=sex_side_by_side&useColumnShortNames=false&v=1",
+      "selection": [
+        "World",
+        "Niger",
+        "Indonesia",
+        "Peru"
+      ]
+    }
+  },
+  {
+    "file": "upper_secondary_gross_enrolment.zip",
+    "sha256": "ede892f867aa81ff5f5e8cb4b3e67544f6194fde28b30883d3158c5da2cf894e",
+    "chart": {
+      "title": "Share of children enrolled in upper secondary school",
+      "subtitle": "Shown as the gross enrollment ratio \u2014 the number of children, regardless of their age, who are enrolled in upper secondary education, expressed as a percentage of the population of upper secondary school age (typically 15\u201317 years).",
+      "note": "Values may exceed 100% when children who are older or younger than the official age group also enroll.",
+      "citation": "UNESCO Institute for Statistics (2026)",
+      "originalChartUrl": "https://ourworldindata.org/grapher/school-enrolment?csvType=full&enrolment_type=gross_enrolment&level=upper_secondary&sex=sex_side_by_side&useColumnShortNames=false&v=1",
+      "selection": [
+        "World",
+        "Niger",
+        "Indonesia",
+        "Peru"
+      ]
+    }
+  },
+  {
+    "file": "upper_secondary_net_enrolment.zip",
+    "sha256": "655de56587ec32cc3e17c9d8bacf1a9871dd01cc7443554d2c1da436b60caa96",
+    "chart": {
+      "title": "Share of children enrolled in upper secondary school",
+      "subtitle": "Shown as the net enrollment ratio \u2014 the share of children of upper secondary school age (typically 15\u201317 years) who are enrolled in upper secondary education.",
+      "citation": "UNESCO Institute for Statistics (2026)",
+      "originalChartUrl": "https://ourworldindata.org/grapher/school-enrolment?csvType=full&enrolment_type=net_enrolment&level=upper_secondary&sex=sex_side_by_side&useColumnShortNames=false&v=1",
+      "selection": [
+        "World",
+        "Niger",
+        "Indonesia",
+        "Peru"
+      ]
+    }
+  }
+]
