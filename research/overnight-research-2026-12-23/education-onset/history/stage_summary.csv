@@ -1,0 +1,5 @@
+level,stage,n,countries,history,income,fertility,mortality,all,history_gain_low,history_gain_high,income_gain_low,income_gain_high,fertility_gain_low,fertility_gain_high,mortality_gain_low,mortality_gain_high,all_gain_low,all_gain_high
+pri,early,5,3,22.347,24.371,21.371,23.968,24.018,0.0,0.0,-259.27,-5.35,1.4,122.51,-222.2,0.95,-218.66,10.22
+pri,later,19,13,11.812,13.231,11.669,11.507,12.117,0.0,0.0,-77.09,-0.95,-12.71,18.38,-4.59,19.3,-35.0,18.24
+sec,early,33,16,17.087,17.84,18.057,15.904,16.578,0.0,0.0,-75.78,19.73,-149.24,38.52,1.26,74.88,-17.87,51.46
+sec,later,28,17,9.8,9.442,8.386,10.045,9.7,0.0,0.0,-40.24,57.65,-19.64,93.26,-73.26,65.74,-60.22,66.44

@@ -1,0 +1,128 @@
+{
+  "folds": [
+    {
+      "origin": 2005,
+      "train_rows": 112,
+      "test_rows": 26,
+      "train_countries": 71,
+      "test_countries": 26
+    },
+    {
+      "origin": 2010,
+      "train_rows": 207,
+      "test_rows": 24,
+      "train_countries": 106,
+      "test_countries": 24
+    },
+    {
+      "origin": 2015,
+      "train_rows": 304,
+      "test_rows": 25,
+      "train_countries": 115,
+      "test_countries": 25
+    }
+  ],
+  "results": [
+    {
+      "target": "emp_agri",
+      "rows": 75,
+      "countries": 33,
+      "rmse": {
+        "persistence": 3.048402377548874,
+        "own": 2.0991535035803452,
+        "augmented": 1.9188941969670963
+      },
+      "bias": {
+        "persistence": 1.8970228341036568,
+        "own": 0.3924953496920479,
+        "augmented": 0.13020708797275854
+      },
+      "equal_country_mean_mse_gain_own_minus_augmented": 1.1154629191277259,
+      "country_bootstrap_95": [
+        0.1168627202980423,
+        2.6501223009408017
+      ]
+    },
+    {
+      "target": "gdppc_log",
+      "rows": 75,
+      "countries": 33,
+      "rmse": {
+        "persistence": 0.11926757441692262,
+        "own": 0.10082841019527453,
+        "augmented": 0.10870776737129104
+      },
+      "bias": {
+        "persistence": -0.0710916274127862,
+        "own": 0.03742948073360815,
+        "augmented": 0.053021718138617044
+      },
+      "equal_country_mean_mse_gain_own_minus_augmented": -0.001266729064734283,
+      "country_bootstrap_95": [
+        -0.002850870178510681,
+        0.0001806087076045189
+      ]
+    },
+    {
+      "target": "sec",
+      "rows": 75,
+      "countries": 33,
+      "rmse": {
+        "persistence": 10.238224206524107,
+        "own": 9.802515447857896,
+        "augmented": 9.780219789006727
+      },
+      "bias": {
+        "persistence": -2.7570653204567397,
+        "own": 1.99179165269283,
+        "augmented": 1.731266879832646
+      },
+      "equal_country_mean_mse_gain_own_minus_augmented": -0.11147643571900671,
+      "country_bootstrap_95": [
+        -4.586736270756665,
+        4.266000730271827
+      ]
+    },
+    {
+      "target": "urban",
+      "rows": 75,
+      "countries": 33,
+      "rmse": {
+        "persistence": 2.5176906146221874,
+        "own": 2.1737896475651426,
+        "augmented": 2.2213481515027915
+      },
+      "bias": {
+        "persistence": -1.3872637805676744,
+        "own": 0.36413650890321175,
+        "augmented": 0.1540199757127352
+      },
+      "equal_country_mean_mse_gain_own_minus_augmented": -0.10906799512581905,
+      "country_bootstrap_95": [
+        -0.8068787779760993,
+        0.462031044712034
+      ]
+    },
+    {
+      "target": "wage_emp",
+      "rows": 75,
+      "countries": 33,
+      "rmse": {
+        "persistence": 2.3971864172657273,
+        "own": 2.0674042383703424,
+        "augmented": 2.0492375824478355
+      },
+      "bias": {
+        "persistence": -1.0915200953111253,
+        "own": -0.32521642224262576,
+        "augmented": -0.23124047469991502
+      },
+      "equal_country_mean_mse_gain_own_minus_augmented": 0.10830024171022441,
+      "country_bootstrap_95": [
+        -0.030044090003987917,
+        0.25505164612835246
+      ]
+    }
+  ],
+  "seed": 65431
+}
