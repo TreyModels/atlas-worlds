@@ -1,0 +1,2465 @@
+{
+  "variables": [
+    "mys_female",
+    "fertility",
+    "u5mr",
+    "sec",
+    "gdppc_log",
+    "wage_emp"
+  ],
+  "complete_rows": 471,
+  "folds": [
+    {
+      "origin": 1995,
+      "mode": "future",
+      "train": 0,
+      "test": 43,
+      "status": "insufficient"
+    },
+    {
+      "origin": 1995,
+      "mode": "new_country_future",
+      "train": 0,
+      "test": 9,
+      "status": "insufficient"
+    },
+    {
+      "origin": 2005,
+      "mode": "future",
+      "train": 122,
+      "test": 118,
+      "train_countries": 82,
+      "test_countries": 118,
+      "status": "complete"
+    },
+    {
+      "origin": 2005,
+      "mode": "new_country_future",
+      "train": 95,
+      "test": 26,
+      "train_countries": 63,
+      "test_countries": 26,
+      "status": "complete"
+    },
+    {
+      "origin": 2015,
+      "mode": "future",
+      "train": 358,
+      "test": 113,
+      "train_countries": 141,
+      "test_countries": 113,
+      "status": "complete"
+    },
+    {
+      "origin": 2015,
+      "mode": "new_country_future",
+      "train": 281,
+      "test": 25,
+      "train_countries": 110,
+      "test_countries": 25,
+      "status": "complete"
+    }
+  ],
+  "summary": [
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.5861028174880982,
+      "bias": -0.025133480310697683
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.941621649522746,
+      "bias": -0.41221250472401677
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "fertility",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.2713543230970983,
+      "bias": -1.1560560224907075
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.23750774386321885,
+      "bias": -0.0320184728167866
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.30141305447562555,
+      "bias": -0.03425155227606737
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "gdppc_log",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.4118443844193669,
+      "bias": -0.36709956677907574
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "joint",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.24096518188890723,
+      "bias": -0.021245321185313765
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "joint",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.29185583973460605,
+      "bias": -0.0484078790320184
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "joint",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.42689974862398733,
+      "bias": -0.39068551368624327
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.2498362063894227,
+      "bias": -0.03194155587115372
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.2983357190598622,
+      "bias": -0.04117105507152503
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "mys_female",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.43291572653390664,
+      "bias": -0.39596221297084555
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.26406842291287963,
+      "bias": 0.1117766497461929
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.5029616287551169,
+      "bias": 0.40953333333333336
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "persistence",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.27543647180429864,
+      "bias": 0.16575000000000029
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "sec",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.23679295501796035,
+      "bias": -0.014474111813588481
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "sec",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.2975843243329301,
+      "bias": -0.05208713880564
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "sec",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.43001256819635997,
+      "bias": -0.39200437972643076
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.24680345529818964,
+      "bias": -0.03330728747538699
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.2738143890938721,
+      "bias": 0.0193599380871725
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "u5mr",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.3738453260901233,
+      "bias": -0.31776357363936913
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.24106309374103746,
+      "bias": -0.022646496470915167
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.2919170767110474,
+      "bias": -0.050093117638047274
+    },
+    {
+      "mode": "future",
+      "variable": "fertility",
+      "model": "wage_emp",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.4291141678229838,
+      "bias": -0.3927197470486621
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.12151454254382099,
+      "bias": 0.0559520537252487
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.12950151468297175,
+      "bias": 0.02771913794370692
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "fertility",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.10804623829219626,
+      "bias": 0.051344228523553026
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.7018872362956265,
+      "bias": -0.04858349291333608
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.6213361961570898,
+      "bias": 0.12407188127922171
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "gdppc_log",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.4661279252464186,
+      "bias": 0.24460452706288782
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "joint",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.11876778788219615,
+      "bias": 0.05619459084989357
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "joint",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.12951750566380824,
+      "bias": 0.009414075617809707
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "joint",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07389706620873557,
+      "bias": 0.009995214606216551
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.1188397802664021,
+      "bias": 0.05443791888481439
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.12840448145655983,
+      "bias": 0.010564198724263433
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "mys_female",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07305906892316992,
+      "bias": 0.00914437019514902
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.13479861701631207,
+      "bias": -0.06368095745549784
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.18954289155264067,
+      "bias": -0.12482051775890733
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "persistence",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.13643620974459567,
+      "bias": -0.1100468011879423
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "sec",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.11819272821860687,
+      "bias": 0.05500717145553148
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "sec",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.13093316251724718,
+      "bias": 0.010190959370152885
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "sec",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07297602132312037,
+      "bias": 0.010293432217746146
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.11873652713868674,
+      "bias": 0.05511077523589472
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.12711780173488088,
+      "bias": 0.015270914915135651
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "u5mr",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07986585893036263,
+      "bias": 0.016457697332650678
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.11806723375923707,
+      "bias": 0.05406580640907394
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.12736534490854967,
+      "bias": 0.006342114212667068
+    },
+    {
+      "mode": "future",
+      "variable": "gdppc_log",
+      "model": "wage_emp",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07395777102358586,
+      "bias": 0.009230290387016948
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.5133328990287823,
+      "bias": -0.008284899603216876
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.36909389695853767,
+      "bias": 0.06488461038695119
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "fertility",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.3069203600469984,
+      "bias": 0.2452631300377353
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.5101761165054054,
+      "bias": -0.007550396208299291
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.37702478282787166,
+      "bias": 0.019674780605416425
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "gdppc_log",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.2471854245818065,
+      "bias": 0.14031181764927145
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "joint",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.5102133742544864,
+      "bias": -0.007319268427664631
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "joint",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.37702316159813226,
+      "bias": 0.01924675246021089
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "joint",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.24705266309866836,
+      "bias": 0.13983396577684085
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 1.7315665956097137,
+      "bias": -0.27966166275755006
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.4848709516260046,
+      "bias": 0.2266635955468864
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "mys_female",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.46457701720090416,
+      "bias": -0.004023906848150932
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.8046611577553694,
+      "bias": -0.6045106857868019
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.5641638024190962,
+      "bias": -0.4481224803333333
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "persistence",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.2029702365381797,
+      "bias": -0.10988327250000005
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "sec",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.5079147919985888,
+      "bias": -0.02054119636161393
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "sec",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.3787369258052025,
+      "bias": 0.026935201070510884
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "sec",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.2523273481829189,
+      "bias": 0.14266551575364114
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.511115389301449,
+      "bias": -0.007541818520848274
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.3795286096001948,
+      "bias": 0.01175285188848818
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "u5mr",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.24656886455786373,
+      "bias": 0.13779851912062058
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 0.5100856915534514,
+      "bias": 0.004120257593623414
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 0.3696626985691069,
+      "bias": 0.03525131361536533
+    },
+    {
+      "mode": "future",
+      "variable": "mys_female",
+      "model": "wage_emp",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.24947234237927965,
+      "bias": 0.1462325978166291
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 7.372974255796099,
+      "bias": 1.918020447460381
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 7.670005916927407,
+      "bias": -0.19539995434785037
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "fertility",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 2.2509669326031454,
+      "bias": -0.6580345873881757
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 7.340242087128698,
+      "bias": 1.8232984749540466
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 7.8016849139717,
+      "bias": -0.7829857695297212
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "gdppc_log",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 2.588561697440359,
+      "bias": -2.1585595186076745
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "joint",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 7.34243975299082,
+      "bias": 1.9490448610344735
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "joint",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 7.767981643488941,
+      "bias": -0.9227617774919139
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "joint",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 2.973689657025759,
+      "bias": -2.4396268911228565
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 7.320547749731902,
+      "bias": 1.9188866062527878
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 7.785068054055611,
+      "bias": -0.8450026694138231
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "mys_female",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.0297409064742387,
+      "bias": -2.478047347211774
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 7.854210536225555,
+      "bias": -2.2231558262643567
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 11.343708757982828,
+      "bias": -8.645820421543293
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "persistence",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 9.190675991524405,
+      "bias": -8.575676121171583
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "sec",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 12.989456860586374,
+      "bias": -1.1147680235448147
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "sec",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 12.184008034419042,
+      "bias": 0.14981987271013467
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "sec",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.1107678264617284,
+      "bias": -2.143909441372126
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 7.37886919836138,
+      "bias": 2.057615206602523
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 7.801724067273021,
+      "bias": -1.6567368257182586
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "u5mr",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.8908463543605167,
+      "bias": -3.143941986207966
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 7.277353973771043,
+      "bias": 1.8095451545846621
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 7.7876055984136405,
+      "bias": -1.1232002523336269
+    },
+    {
+      "mode": "future",
+      "variable": "sec",
+      "model": "wage_emp",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.0313989541870754,
+      "bias": -2.493697501946167
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 3.0797767227808537,
+      "bias": 0.0747153377075258
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 8.166748095224953,
+      "bias": 1.0611701498294106
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "fertility",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 7.217820628647934,
+      "bias": 6.388387705772011
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.6344225797532355,
+      "bias": -0.12275457895110456
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 8.904796313208868,
+      "bias": 1.5061626287529963
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "gdppc_log",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 8.281371329382488,
+      "bias": 7.2265665195958455
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "joint",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.986823060817526,
+      "bias": 0.08576607549464388
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "joint",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 8.19366812772997,
+      "bias": 1.2662028926017441
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "joint",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 7.592203445837904,
+      "bias": 6.762334488551971
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.625357106246043,
+      "bias": -0.05697248049434893
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 8.332648043809353,
+      "bias": 1.49573756399809
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "mys_female",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 7.382886571850139,
+      "bias": 6.637341046009347
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 5.558996001817536,
+      "bias": 2.937055837563452
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 18.995157277579988,
+      "bias": 16.646666666666665
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "persistence",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 32.2167270218438,
+      "bias": 32.12500000000001
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "sec",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.6084602668654995,
+      "bias": 0.5145155346336234
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "sec",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 7.920137538940887,
+      "bias": 1.0398654618594065
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "sec",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 7.496212492515397,
+      "bias": 6.68219558709896
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 13.087842039324485,
+      "bias": -2.017329319235552
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 29.31486667820836,
+      "bias": 15.1491719528648
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "u5mr",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 26.207809456219245,
+      "bias": 20.27607013805576
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.98437219873723,
+      "bias": 0.07482485478945852
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 8.048062704900929,
+      "bias": 1.2152308725324048
+    },
+    {
+      "mode": "future",
+      "variable": "u5mr",
+      "model": "wage_emp",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 7.756765756336369,
+      "bias": 6.918339284223148
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.250879211350244,
+      "bias": -0.11296545439779608
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.5854985691589487,
+      "bias": 0.5186585544362073
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "fertility",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.2337072274016931,
+      "bias": 1.0110059094978756
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.2528027952956013,
+      "bias": -0.15020423283370135
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.5476415013586973,
+      "bias": 0.5478975552776633
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "gdppc_log",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.38149745802728,
+      "bias": 1.1410033953421448
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "joint",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.2531856992140047,
+      "bias": -0.12422660020407139
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "joint",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.57787037125886,
+      "bias": 0.5182643334017685
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "joint",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.316335982424728,
+      "bias": 1.0831099297277493
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.1757425144667075,
+      "bias": -0.0542559798640676
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.5325390996256396,
+      "bias": 0.4447511157446763
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "mys_female",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.3605664286082706,
+      "bias": 1.128371302532254
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.439764414517664,
+      "bias": -0.9259269306299257
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.6793404399565888,
+      "bias": -1.0470946969610129
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "persistence",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.0669582242080402,
+      "bias": -0.5281685843917567
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "sec",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.233053734759299,
+      "bias": -0.20729350588602227
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "sec",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.5272612662352765,
+      "bias": 0.558751367567514
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "sec",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.2679280047012798,
+      "bias": 1.0969261120769747
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 2.277228975031721,
+      "bias": -0.09027283605314647
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 1.5651528575585019,
+      "bias": 0.3057463950188588
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "u5mr",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.1447826338633003,
+      "bias": 0.8694272076119742
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 197,
+      "countries": 121,
+      "rmse": 11.480932823490587,
+      "bias": 3.288777179107401
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 30,
+      "countries": 27,
+      "rmse": 15.628589024004473,
+      "bias": 4.747952886906474
+    },
+    {
+      "mode": "future",
+      "variable": "wage_emp",
+      "model": "wage_emp",
+      "stage": "pre_massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 5.949539696861781,
+      "bias": 5.470994550172238
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.6790601409637006,
+      "bias": -0.008324306747988772
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.3169278225849729,
+      "bias": 0.25144333581637424
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.25497140769765003,
+      "bias": -0.05412608979585759
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.21035100399646042,
+      "bias": -0.02700830035650237
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "joint",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.2721929457360071,
+      "bias": -0.050720218698878765
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "joint",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.2160966600577769,
+      "bias": -0.005464396175421937
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.28064959512923177,
+      "bias": -0.06583904631845497
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.20713138023330008,
+      "bias": 0.02477101095964218
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.23887217270669478,
+      "bias": 0.08570212765957448
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.41778283832632485,
+      "bias": 0.3320000000000001
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "sec",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.2546971624814167,
+      "bias": -0.03675862731121261
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "sec",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.24058624298733766,
+      "bias": -0.04835327668985212
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.2608930731165392,
+      "bias": -0.0584235278500163
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.2577882760655149,
+      "bias": 0.0557286691701675
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.27602972064988585,
+      "bias": -0.05604388207780266
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "fertility",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.20403543565582558,
+      "bias": -0.005124327326130662
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.11360849737053205,
+      "bias": 0.06564342503563188
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.0824455018267566,
+      "bias": -0.032176482297721964
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.6337790009921579,
+      "bias": 0.06187104932705194
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.21221439086321844,
+      "bias": -0.15417003573408294
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "joint",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.1127368495257103,
+      "bias": 0.0688101906062151
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "joint",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.0755598123244306,
+      "bias": -0.012401219144906772
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.11163960393448037,
+      "bias": 0.06521378472409005
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.073006108614193,
+      "bias": -0.0070312665339213876
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.11332481704385455,
+      "bias": -0.06790778171250263
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.18119258134921207,
+      "bias": -0.1494364028224897
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "sec",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.11324588349272381,
+      "bias": 0.06868011867259416
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "sec",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07666213105545172,
+      "bias": -0.010956093422239244
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.11272315539310063,
+      "bias": 0.06755070221966283
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07392376517972338,
+      "bias": -0.005148850380928938
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.11113064695393778,
+      "bias": 0.06701642812496106
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "gdppc_log",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.07646982424198032,
+      "bias": -0.012384915395508234
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.3210962328707923,
+      "bias": -0.011327851258967639
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.2653752189780588,
+      "bias": 0.21331580337352696
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.31798268234646626,
+      "bias": -0.0059016318613514356
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.3067492278253249,
+      "bias": 0.24350968885578772
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "joint",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.31738800321724736,
+      "bias": -0.006187773988331151
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "joint",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.30755301144170905,
+      "bias": 0.24458741921629468
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 1.2935452409456922,
+      "bias": -0.3959273650986307
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.4082591592124565,
+      "bias": 1.0266591189401988
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.6498273522945973,
+      "bias": -0.5537941446808511
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.46815568742272057,
+      "bias": -0.4118724
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "sec",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.3179856904772962,
+      "bias": -0.018877424591080667
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "sec",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.35315908204340263,
+      "bias": 0.28832806969676816
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.3192816082307632,
+      "bias": -0.005985766033450556
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.30416810737847866,
+      "bias": 0.23392402702539972
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 0.3161972965618478,
+      "bias": 0.007033736273068023
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "mys_female",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 0.30393143840593656,
+      "bias": 0.24428088132050718
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 8.710733001052219,
+      "bias": 2.9017130530462296
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.260743896385613,
+      "bias": 0.45164071089961233
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 8.859067752957628,
+      "bias": 3.0100084375668006
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 2.885216247506588,
+      "bias": 1.0479916340070208
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "joint",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 8.807490927660382,
+      "bias": 3.0241554078338777
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "joint",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.0758083506661675,
+      "bias": 1.2305198818286929
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 8.800921386370517,
+      "bias": 3.0356263718048195
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.0686748214172677,
+      "bias": 1.2449683059140515
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 8.565974347638843,
+      "bias": -1.4129450751049364
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 9.901136422232678,
+      "bias": -9.145167067906401
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "sec",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 11.679398985360292,
+      "bias": 0.8460490347913642
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "sec",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 8.659112569147291,
+      "bias": 6.302913301350653
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 8.80610400708812,
+      "bias": 3.0318694264574395
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.0314733617492013,
+      "bias": 0.7960789205596779
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 8.642352262918305,
+      "bias": 2.9303881702035213
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "sec",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 3.1236029500131357,
+      "bias": 1.2287172416149161
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 3.0187568592025076,
+      "bias": 0.009174637614632507
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 4.776083671638204,
+      "bias": 2.687209840017097
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.6187571622716046,
+      "bias": -0.058174664565837274
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 4.521343883950995,
+      "bias": 2.0883703502681534
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "joint",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.8507131276451516,
+      "bias": -0.041898322658418884
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "joint",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 4.610576557998476,
+      "bias": 2.365905599568128
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.7040124602428817,
+      "bias": -0.2629230739929032
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 5.620200612332086,
+      "bias": 3.185121451293991
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 5.979699700707243,
+      "bias": 3.172340425531915
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 12.603570922560003,
+      "bias": 11.8
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "sec",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.958819171678644,
+      "bias": 0.4583732820620015
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "sec",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 5.351326214793331,
+      "bias": 0.8217336279939857
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 15.27531589597187,
+      "bias": -0.580539922389033
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 14.41972889433832,
+      "bias": 10.73514238947356
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.789110008532713,
+      "bias": -0.2611533387970306
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "u5mr",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 4.4016582155011035,
+      "bias": 2.3739681558655015
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "fertility",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.141371588830287,
+      "bias": 0.08043963157377136
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "fertility",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.5657666870858022,
+      "bias": 0.44457495637283717
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "gdppc_log",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.1610073024533976,
+      "bias": 0.08192314820955067
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "gdppc_log",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.5154636256110552,
+      "bias": 0.43374384480149963
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "joint",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.138510300235698,
+      "bias": 0.08724873363808767
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "joint",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.5569716627224581,
+      "bias": 0.4842704700274343
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "mys_female",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.0225105447694935,
+      "bias": 0.19783241794475184
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "mys_female",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.7857342388774249,
+      "bias": 0.23197928541949864
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "persistence",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.33490881192272,
+      "bias": -0.8197349193286678
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "persistence",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 2.3420033687906496,
+      "bias": -1.2435549821303504
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "sec",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.101792932123929,
+      "bias": 0.012034424116555956
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "sec",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.7405500046196192,
+      "bias": 0.6959221637010469
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "u5mr",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 2.134048644440156,
+      "bias": 0.09286524369058426
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "u5mr",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 1.538624608443991,
+      "bias": 0.39502616502003995
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "wage_emp",
+      "stage": "higher",
+      "n": 47,
+      "countries": 31,
+      "rmse": 12.739366605180976,
+      "bias": 4.111575188112021
+    },
+    {
+      "mode": "new_country_future",
+      "variable": "wage_emp",
+      "model": "wage_emp",
+      "stage": "massification",
+      "n": 4,
+      "countries": 4,
+      "rmse": 13.34156603961575,
+      "bias": 0.27944126758226684
+    }
+  ]
+}

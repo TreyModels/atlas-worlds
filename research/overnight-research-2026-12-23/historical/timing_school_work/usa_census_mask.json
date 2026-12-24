@@ -1,0 +1,50 @@
+{
+  "source": "https://www2.census.gov/library/publications/decennial/1960/pc-s1-supplementary-reports/pc-s1-17.pdf#page=6",
+  "table": "Table 86 all industries; total combines men and women and combines private wage/salary workers and government workers",
+  "population": "age 14+, employed; 1960 tabulations based on 25% sample, 1940 and 1950 100% counts per source text",
+  "anchors": {
+    "1940": {
+      "employed_male": 33892239,
+      "employed_female": 11178076,
+      "private_male": 21758357,
+      "government_male": 2275343,
+      "private_female": 8248173,
+      "government_female": 1317609,
+      "employed": 45070315,
+      "wage_and_government": 33599482,
+      "percent": 74.54902855682282
+    },
+    "1950": {
+      "employed_male": 40662374,
+      "employed_female": 15772899,
+      "private_male": 27854243,
+      "government_male": 3510786,
+      "private_female": 12279035,
+      "government_female": 2043211,
+      "employed": 56435273,
+      "wage_and_government": 45687275,
+      "percent": 80.95517673849119
+    },
+    "1960": {
+      "employed_male": 43466946,
+      "employed_female": 21172301,
+      "private_male": 31743386,
+      "government_male": 4681582,
+      "private_female": 16459533,
+      "government_female": 3178415,
+      "employed": 64639247,
+      "wage_and_government": 56062916,
+      "percent": 86.73200663986695
+    }
+  },
+  "target_masked_year": 1940,
+  "training_years": [
+    1950,
+    1960
+  ],
+  "constant_prediction_percent": 80.95517673849119,
+  "linear_prediction_percent": 75.17834683711543,
+  "constant_error_pp": 6.406148181668371,
+  "linear_error_pp": 0.6293182802926083,
+  "caveat": "One selected country, one held-out decade, common publication/source and historical classifications may differ. Later tabulation 1940 ratio differs from 1940 original table because of revisions/source details. This is not independent evidence of general predictive accuracy, no uncertainty interval, no causal identification or direct modern ILO equivalence."
+}

@@ -1,0 +1,41 @@
+{
+  "status": "single_heldout_primary_census_anchor_definition_mismatch",
+  "method": "WDI 1991/2001/2011 predicts 1940 using constant or linear bounded [0,100]. Held-out 1940 census computed from published wage/employed counts excludes emergency workers and includes age 14; WDI modern definition differs. A separate late 10-year masking check uses 2001/2011/2021 to predict 1991 across countries, but its radius is NOT a 51-year interval.",
+  "warning": "One non-harmonized anchor and only a 33-year modern panel; no reliable 51-year predictive interval, causal conclusion or historical transition date.",
+  "results": [
+    {
+      "method": "constant",
+      "train_years": [
+        1991,
+        2001,
+        2011
+      ],
+      "target_year": 1940,
+      "prediction_percent": 90.4456332648624,
+      "source_1940_percent_excluding_emergency_age14plus": 74.67140996043425,
+      "difference_percentage_points_not_harmonized": 15.774223304428148,
+      "pseudo_10y_USA_target_1991": 90.4456332648624,
+      "pseudo_10y_USA_prediction": 92.0717544499855,
+      "pseudo_10y_USA_abs_error": 1.626121185123111,
+      "other_countries_pseudo_10y_count": 186,
+      "other_countries_pseudo_10y_p90_radius": 5.6451330350429
+    },
+    {
+      "method": "linear_bounded",
+      "train_years": [
+        1991,
+        2001,
+        2011
+      ],
+      "target_year": 1940,
+      "prediction_percent": 84.77645350597743,
+      "source_1940_percent_excluding_emergency_age14plus": 74.67140996043425,
+      "difference_percentage_points_not_harmonized": 10.105043545543182,
+      "pseudo_10y_USA_target_1991": 90.4456332648624,
+      "pseudo_10y_USA_prediction": 91.39527128325156,
+      "pseudo_10y_USA_abs_error": 0.949638018389166,
+      "other_countries_pseudo_10y_count": 186,
+      "other_countries_pseudo_10y_p90_radius": 6.24461590431163
+    }
+  ]
+}
