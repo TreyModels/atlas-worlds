@@ -1,0 +1,19 @@
+{
+  "partitions": 13800,
+  "expected": 13800,
+  "duplicate_partitions": 0,
+  "chunks": 1380,
+  "pair_modes": 1026,
+  "status_counts": {
+    "corrected_complete": 74908666,
+    "negative_CR0": 14644911,
+    "negative_CR1t": 13466876,
+    "legacy_eligible": 56078111,
+    "legacy_negative_CR0": 9546934,
+    "corrected_nonidentifiable": 8942396,
+    "corrected_small_sample": 1101734,
+    "corrected_invalid_se": 4
+  },
+  "method": "Group-share pooled across partitions; MC SE based on partition-level ratio residuals. Same countries repeatedly reused, conditional Monte Carlo precision only. Matched level uses change-compatible rows but estimability can differ. MYS newer vintage.",
+  "inference": "Observational, not causal; CR1/t uses country clusters and does not account for shared shocks."
+}

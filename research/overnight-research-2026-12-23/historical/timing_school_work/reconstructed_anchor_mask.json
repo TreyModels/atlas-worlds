@@ -1,0 +1,1018 @@
+{
+  "status": "exploratory_reconstruction_masking_not_observed_anchor_validation",
+  "source": "/Users/treymenefee/overnight-research-local/historical/anchors/mean-years-of-schooling-2026-12-24.csv",
+  "source_online": "https://ourworldindata.org/grapher/mean-years-of-schooling-long-run",
+  "target_definition": "Reconstructed average years schooling ages 15\u201364; not direct historical observations; no wage-employment anchor.",
+  "method": "Freeze 1950/60/70 training; mask earlier target. Compare constant and linear nonnegative extrapolation; 90% radius from leave-country-out absolute residuals at fixed origin 2000, same horizon, one residual per country, quantile rank ceil(0.9*(n+1)).",
+  "limitations": "Retrospective reconstruction may use future information; targets and calibration share sources, not independent observations. Countries and eras not exchangeable; early target may be outside coverage; calibrated radius is a transfer stress test, not guaranteed coverage. Wage/formal employment historical validation blocked until independent comparable anchors verified.",
+  "results": [
+    {
+      "country": "CHN",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.700000000000001,
+      "heldout_reconstruction": 1.39,
+      "prediction": 1.79,
+      "error": 0.40000000000000013,
+      "absolute_error": 0.40000000000000013,
+      "interval90": [
+        0.08999999999999897,
+        3.490000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "USA",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.700000000000001,
+      "heldout_reconstruction": 8.68,
+      "prediction": 8.74,
+      "error": 0.0600000000000005,
+      "absolute_error": 0.0600000000000005,
+      "interval90": [
+        7.039999999999999,
+        10.440000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "GBR",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.700000000000001,
+      "heldout_reconstruction": 6.24,
+      "prediction": 6.49,
+      "error": 0.25,
+      "absolute_error": 0.25,
+      "interval90": [
+        4.789999999999999,
+        8.190000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "JPN",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.700000000000001,
+      "heldout_reconstruction": 5.66,
+      "prediction": 6.86,
+      "error": 1.2000000000000002,
+      "absolute_error": 1.2000000000000002,
+      "interval90": [
+        5.159999999999999,
+        8.560000000000002
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "KHM",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.700000000000001,
+      "heldout_reconstruction": 0.07,
+      "prediction": 0.44,
+      "error": 0.37,
+      "absolute_error": 0.37,
+      "interval90": [
+        0,
+        2.140000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "IDN",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.700000000000001,
+      "heldout_reconstruction": 0.82,
+      "prediction": 1.14,
+      "error": 0.31999999999999995,
+      "absolute_error": 0.31999999999999995,
+      "interval90": [
+        0,
+        2.8400000000000007
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "VNM",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 111,
+      "calibration_radius90": 1.700000000000001,
+      "heldout_reconstruction": null,
+      "prediction": null,
+      "status": "missing_training_or_target"
+    },
+    {
+      "country": "CHN",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.2899999999999956,
+      "heldout_reconstruction": 1.39,
+      "prediction": 0.5466666666666651,
+      "error": -0.8433333333333348,
+      "absolute_error": 0.8433333333333348,
+      "interval90": [
+        0,
+        1.8366666666666607
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "USA",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.2899999999999956,
+      "heldout_reconstruction": 8.68,
+      "prediction": 7.463333333333333,
+      "error": -1.2166666666666668,
+      "absolute_error": 1.2166666666666668,
+      "interval90": [
+        6.173333333333337,
+        8.753333333333329
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "GBR",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.2899999999999956,
+      "heldout_reconstruction": 6.24,
+      "prediction": 5.616666666666664,
+      "error": -0.6233333333333366,
+      "absolute_error": 0.6233333333333366,
+      "interval90": [
+        4.326666666666668,
+        6.906666666666659
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "JPN",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.2899999999999956,
+      "heldout_reconstruction": 5.66,
+      "prediction": 6.236666666666663,
+      "error": 0.5766666666666627,
+      "absolute_error": 0.5766666666666627,
+      "interval90": [
+        4.946666666666667,
+        7.526666666666658
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "KHM",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.2899999999999956,
+      "heldout_reconstruction": 0.07,
+      "prediction": 0.0,
+      "error": -0.07,
+      "absolute_error": 0.07,
+      "interval90": [
+        0,
+        1.2899999999999956
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "IDN",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 110,
+      "calibration_radius90": 1.2899999999999956,
+      "heldout_reconstruction": 0.82,
+      "prediction": 0.08999999999999897,
+      "error": -0.730000000000001,
+      "absolute_error": 0.730000000000001,
+      "interval90": [
+        0,
+        1.3799999999999946
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "VNM",
+      "horizon_years": 10,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1940,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1990,
+      "calibration_countries": 111,
+      "calibration_radius90": 1.2899999999999956,
+      "heldout_reconstruction": null,
+      "prediction": null,
+      "status": "missing_training_or_target"
+    },
+    {
+      "country": "CHN",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.760000000000001,
+      "heldout_reconstruction": 0.08,
+      "prediction": 1.79,
+      "error": 1.71,
+      "absolute_error": 1.71,
+      "interval90": [
+        0,
+        6.550000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "USA",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.760000000000001,
+      "heldout_reconstruction": 7.2,
+      "prediction": 8.74,
+      "error": 1.54,
+      "absolute_error": 1.54,
+      "interval90": [
+        3.9799999999999995,
+        13.5
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "GBR",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.760000000000001,
+      "heldout_reconstruction": 4.49,
+      "prediction": 6.49,
+      "error": 2.0,
+      "absolute_error": 2.0,
+      "interval90": [
+        1.7299999999999995,
+        11.25
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "JPN",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.760000000000001,
+      "heldout_reconstruction": 3.92,
+      "prediction": 6.86,
+      "error": 2.9400000000000004,
+      "absolute_error": 2.9400000000000004,
+      "interval90": [
+        2.0999999999999996,
+        11.620000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "KHM",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.760000000000001,
+      "heldout_reconstruction": 0.02,
+      "prediction": 0.44,
+      "error": 0.42,
+      "absolute_error": 0.42,
+      "interval90": [
+        0,
+        5.200000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "IDN",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.760000000000001,
+      "heldout_reconstruction": 0.43,
+      "prediction": 1.14,
+      "error": 0.71,
+      "absolute_error": 0.71,
+      "interval90": [
+        0,
+        5.9
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "VNM",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 111,
+      "calibration_radius90": 4.760000000000001,
+      "heldout_reconstruction": null,
+      "prediction": null,
+      "status": "missing_training_or_target"
+    },
+    {
+      "country": "CHN",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 2.7966666666666633,
+      "heldout_reconstruction": 0.08,
+      "prediction": 0.0,
+      "error": -0.08,
+      "absolute_error": 0.08,
+      "interval90": [
+        0,
+        2.7966666666666633
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "USA",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 2.7966666666666633,
+      "heldout_reconstruction": 7.2,
+      "prediction": 5.103333333333332,
+      "error": -2.0966666666666685,
+      "absolute_error": 2.0966666666666685,
+      "interval90": [
+        2.3066666666666684,
+        7.899999999999995
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "GBR",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 2.7966666666666633,
+      "heldout_reconstruction": 4.49,
+      "prediction": 4.04666666666666,
+      "error": -0.44333333333334046,
+      "absolute_error": 0.44333333333334046,
+      "interval90": [
+        1.2499999999999964,
+        6.843333333333323
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "JPN",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 2.7966666666666633,
+      "heldout_reconstruction": 3.92,
+      "prediction": 4.846666666666659,
+      "error": 0.9266666666666588,
+      "absolute_error": 0.9266666666666588,
+      "interval90": [
+        2.0499999999999954,
+        7.643333333333322
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "KHM",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 2.7966666666666633,
+      "heldout_reconstruction": 0.02,
+      "prediction": 0.0,
+      "error": -0.02,
+      "absolute_error": 0.02,
+      "interval90": [
+        0,
+        2.7966666666666633
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "IDN",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 110,
+      "calibration_radius90": 2.7966666666666633,
+      "heldout_reconstruction": 0.43,
+      "prediction": 0.0,
+      "error": -0.43,
+      "absolute_error": 0.43,
+      "interval90": [
+        0,
+        2.7966666666666633
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "VNM",
+      "horizon_years": 30,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1920,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1970,
+      "calibration_countries": 111,
+      "calibration_radius90": 2.7966666666666633,
+      "heldout_reconstruction": null,
+      "prediction": null,
+      "status": "missing_training_or_target"
+    },
+    {
+      "country": "CHN",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 6.57,
+      "heldout_reconstruction": 0.02,
+      "prediction": 1.79,
+      "error": 1.77,
+      "absolute_error": 1.77,
+      "interval90": [
+        0,
+        8.36
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "USA",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 6.57,
+      "heldout_reconstruction": 6.38,
+      "prediction": 8.74,
+      "error": 2.3600000000000003,
+      "absolute_error": 2.3600000000000003,
+      "interval90": [
+        2.17,
+        15.31
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "GBR",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 6.57,
+      "heldout_reconstruction": 2.55,
+      "prediction": 6.49,
+      "error": 3.9400000000000004,
+      "absolute_error": 3.9400000000000004,
+      "interval90": [
+        0,
+        13.06
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "JPN",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 6.57,
+      "heldout_reconstruction": 1.85,
+      "prediction": 6.86,
+      "error": 5.01,
+      "absolute_error": 5.01,
+      "interval90": [
+        0.29000000000000004,
+        13.43
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "KHM",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 6.57,
+      "heldout_reconstruction": 0.01,
+      "prediction": 0.44,
+      "error": 0.43,
+      "absolute_error": 0.43,
+      "interval90": [
+        0,
+        7.010000000000001
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "IDN",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 6.57,
+      "heldout_reconstruction": 0.04,
+      "prediction": 1.14,
+      "error": 1.0999999999999999,
+      "absolute_error": 1.0999999999999999,
+      "interval90": [
+        0,
+        7.71
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "VNM",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "constant",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 111,
+      "calibration_radius90": 6.57,
+      "heldout_reconstruction": null,
+      "prediction": null,
+      "status": "missing_training_or_target"
+    },
+    {
+      "country": "CHN",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.166666666666657,
+      "heldout_reconstruction": 0.02,
+      "prediction": 0.0,
+      "error": -0.02,
+      "absolute_error": 0.02,
+      "interval90": [
+        0,
+        4.166666666666657
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "USA",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.166666666666657,
+      "heldout_reconstruction": 6.38,
+      "prediction": 2.7433333333333314,
+      "error": -3.6366666666666685,
+      "absolute_error": 3.6366666666666685,
+      "interval90": [
+        0,
+        6.909999999999989
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "GBR",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.166666666666657,
+      "heldout_reconstruction": 2.55,
+      "prediction": 2.4766666666666564,
+      "error": -0.07333333333334346,
+      "absolute_error": 0.07333333333334346,
+      "interval90": [
+        0,
+        6.643333333333313
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "JPN",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.166666666666657,
+      "heldout_reconstruction": 1.85,
+      "prediction": 3.4566666666666555,
+      "error": 1.6066666666666554,
+      "absolute_error": 1.6066666666666554,
+      "interval90": [
+        0,
+        7.623333333333313
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "KHM",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.166666666666657,
+      "heldout_reconstruction": 0.01,
+      "prediction": 0.0,
+      "error": -0.01,
+      "absolute_error": 0.01,
+      "interval90": [
+        0,
+        4.166666666666657
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "IDN",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 110,
+      "calibration_radius90": 4.166666666666657,
+      "heldout_reconstruction": 0.04,
+      "prediction": 0.0,
+      "error": -0.04,
+      "absolute_error": 0.04,
+      "interval90": [
+        0,
+        4.166666666666657
+      ],
+      "covered90": true,
+      "status": "complete"
+    },
+    {
+      "country": "VNM",
+      "horizon_years": 50,
+      "training_years": [
+        1950,
+        1960,
+        1970
+      ],
+      "heldout_year": 1900,
+      "method": "linear_nonnegative",
+      "calibration_origin": 2000,
+      "calibration_target": 1950,
+      "calibration_countries": 111,
+      "calibration_radius90": 4.166666666666657,
+      "heldout_reconstruction": null,
+      "prediction": null,
+      "status": "missing_training_or_target"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "levels": {
+    "train_n": 705,
+    "test_n": 766,
+    "countries": 200,
+    "train_first3_variance": [
+      0.44440805924394705,
+      0.12348655379879045,
+      0.07696945170412449
+    ],
+    "pc1_loadings": {
+      "electricity": 0.14093938314494595,
+      "wage_emp": 0.21998380354295974,
+      "lsc": 0.1690651134787827,
+      "sec": 0.24524408291416366,
+      "ter": 0.17025385514530186,
+      "prm_cmp": 0.22379410196747637,
+      "gdppc_log": 0.2876630771953858,
+      "urban": 0.27856952623031184,
+      "tax": 0.06627175656411528,
+      "agri_va": -0.25548866115663027,
+      "emp_agri": -0.2158634775255669,
+      "flfp": -0.0916946950929406,
+      "life_exp": 0.3170205931054828,
+      "u5mr": -0.30881326647434504,
+      "gpi_sec": 0.20601803976969071,
+      "gpi_ter": 0.1874677921806426,
+      "fertility": -0.29049359527186525,
+      "mys_total": 0.2557084561505519,
+      "mys_female": 0.2359964882560689
+    },
+    "time_holdout_pc1_cosine_separately_scaled": 0.9799110901896064,
+    "mean_observed_features_train": 13.04113475177305,
+    "mean_observed_features_test": 16.204960835509137
+  },
+  "changes10": {
+    "train_n": 249,
+    "test_n": 719,
+    "countries": 191,
+    "train_first3_variance": [
+      0.1576358202593785,
+      0.10082560547658288,
+      0.08720311657830643
+    ],
+    "pc1_loadings": {
+      "electricity": -0.004982280875860726,
+      "wage_emp": 8.326672684688674e-17,
+      "lsc": 0.356269360336138,
+      "sec": 0.40933001895303517,
+      "ter": 0.06187236779333384,
+      "prm_cmp": 0.36237592535205654,
+      "gdppc_log": 0.1056386481965154,
+      "urban": 0.21203056004951956,
+      "tax": -0.07507720835928437,
+      "agri_va": -0.04056680181450069,
+      "emp_agri": -0.0,
+      "flfp": -0.006290999599192629,
+      "life_exp": 0.38459823788445313,
+      "u5mr": -0.3551398818988563,
+      "gpi_sec": 0.19885820215121655,
+      "gpi_ter": 0.1837793929466879,
+      "fertility": -0.2749995223848218,
+      "mys_total": 0.28169296974970515,
+      "mys_female": 0.06766229256900076
+    },
+    "time_holdout_pc1_cosine_separately_scaled": 0.8334738965090499,
+    "mean_observed_features_train": 11.281124497991968,
+    "mean_observed_features_test": 14.602225312934632
+  },
+  "country_holdout": {
+    "rows": 1349,
+    "countries": 199,
+    "top20": [
+      {
+        "code": "JOR",
+        "year": 1980,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 3.881654929454197,
+        "features_observed": 11,
+        "abs_residual": 3.881654929454197
+      },
+      {
+        "code": "JOR",
+        "year": 1975,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 3.754774097778622,
+        "features_observed": 10,
+        "abs_residual": 3.754774097778622
+      },
+      {
+        "code": "JOR",
+        "year": 1985,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 3.5358980149484927,
+        "features_observed": 11,
+        "abs_residual": 3.5358980149484927
+      },
+      {
+        "code": "LBY",
+        "year": 1980,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 3.3548160479238005,
+        "features_observed": 10,
+        "abs_residual": 3.3548160479238005
+      },
+      {
+        "code": "YEM",
+        "year": 1995,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 3.1637192613378646,
+        "features_observed": 11,
+        "abs_residual": 3.1637192613378646
+      },
+      {
+        "code": "LBY",
+        "year": 1975,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 3.1093372299823177,
+        "features_observed": 10,
+        "abs_residual": 3.1093372299823177
+      },
+      {
+        "code": "PSE",
+        "year": 1995,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 3.032362716876547,
+        "features_observed": 11,
+        "abs_residual": 3.032362716876547
+      },
+      {
+        "code": "AFG",
+        "year": 2000,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 2.992821259757055,
+        "features_observed": 10,
+        "abs_residual": 2.992821259757055
+      },
+      {
+        "code": "OMN",
+        "year": 1990,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 2.641654954697276,
+        "features_observed": 13,
+        "abs_residual": 2.641654954697276
+      },
+      {
+        "code": "OMN",
+        "year": 1985,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 2.6266265969806346,
+        "features_observed": 11,
+        "abs_residual": 2.6266265969806346
+      },
+      {
+        "code": "KEN",
+        "year": 1980,
+        "region": "Sub-Saharan Africa",
+        "residual": 2.6140063533105815,
+        "features_observed": 10,
+        "abs_residual": 2.6140063533105815
+      },
+      {
+        "code": "QAT",
+        "year": 1980,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 2.5956712230202617,
+        "features_observed": 11,
+        "abs_residual": 2.5956712230202617
+      },
+      {
+        "code": "JOR",
+        "year": 1990,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 2.5949813444674072,
+        "features_observed": 15,
+        "abs_residual": 2.5949813444674072
+      },
+      {
+        "code": "MMR",
+        "year": 2000,
+        "region": "East Asia & Pacific",
+        "residual": -2.553649005987649,
+        "features_observed": 16,
+        "abs_residual": 2.553649005987649
+      },
+      {
+        "code": "PSE",
+        "year": 2000,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 2.4965900729192136,
+        "features_observed": 15,
+        "abs_residual": 2.4965900729192136
+      },
+      {
+        "code": "AGO",
+        "year": 2005,
+        "region": "Sub-Saharan Africa",
+        "residual": 2.4624369036185505,
+        "features_observed": 12,
+        "abs_residual": 2.4624369036185505
+      },
+      {
+        "code": "PER",
+        "year": 1975,
+        "region": "Latin America & Caribbean",
+        "residual": 2.4514911431908297,
+        "features_observed": 13,
+        "abs_residual": 2.4514911431908297
+      },
+      {
+        "code": "MMR",
+        "year": 2005,
+        "region": "East Asia & Pacific",
+        "residual": -2.4454823918060993,
+        "features_observed": 15,
+        "abs_residual": 2.4454823918060993
+      },
+      {
+        "code": "CHN",
+        "year": 1995,
+        "region": "East Asia & Pacific",
+        "residual": -2.433729187106577,
+        "features_observed": 15,
+        "abs_residual": 2.433729187106577
+      },
+      {
+        "code": "KWT",
+        "year": 1975,
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "residual": 2.330757596059543,
+        "features_observed": 11,
+        "abs_residual": 2.330757596059543
+      }
+    ],
+    "note": "contemporaneous cross-country fertility residual, PCA excludes fertility; not an event, shock or forecast; training includes other countries same year; coverage and sampling drive deviations."
+  },
+  "bootstrap": {
+    "threshold_births_per_woman": 2,
+    "observed": 44,
+    "resampling": "500 country-block bootstrap counts; sampling variability only, not a null or multiple-testing correction",
+    "p05_p95": [
+      28.0,
+      60.0
+    ]
+  }
+}

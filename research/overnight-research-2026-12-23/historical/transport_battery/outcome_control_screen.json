@@ -1,0 +1,447 @@
+{
+  "reason": "In these level models outcome equals an included baseline control. Exact projected outcome residual is zero; numerical coefficients, SEs and significance are not identified as a meaningful effect. Change outcomes are not identical to baseline controls.",
+  "flagged_pair_modes": 72,
+  "flagged_raw_counts": {
+    "corrected_complete": 5630394,
+    "negative_CR0": 1497868,
+    "negative_CR1t": 1399294,
+    "legacy_eligible": 2980800
+  },
+  "corrected_complete_remaining": 69278272,
+  "corrected_negative_CR1t_remaining": 12067582,
+  "archive_discrepancy": "Legacy original-level estimates are especially numerically unstable where dependent variable is a control.",
+  "rows": [
+    {
+      "outcome": "gdppc_log",
+      "predictor": "agri_va",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "agri_va",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "electricity",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "electricity",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "emp_agri",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "emp_agri",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "fertility",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "fertility",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "flfp",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "flfp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "gpi_sec",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "gpi_sec",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "gpi_ter",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "gpi_ter",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "life_exp",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "life_exp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "lsc",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "lsc",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "mys_female",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "mys_female",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "mys_total",
+      "mode": "matched_level",
+      "corrected_complete": "82799"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "mys_total",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "prm_cmp",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "prm_cmp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "sec",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "sec",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "tax",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "tax",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "ter",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "ter",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "u5mr",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "u5mr",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "urban",
+      "mode": "matched_level",
+      "corrected_complete": ""
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "urban",
+      "mode": "original_level",
+      "corrected_complete": ""
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "wage_emp",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "gdppc_log",
+      "predictor": "wage_emp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "agri_va",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "agri_va",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "electricity",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "electricity",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "emp_agri",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "emp_agri",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "fertility",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "fertility",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "flfp",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "flfp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "gdppc_log",
+      "mode": "matched_level",
+      "corrected_complete": ""
+    },
+    {
+      "outcome": "urban",
+      "predictor": "gdppc_log",
+      "mode": "original_level",
+      "corrected_complete": ""
+    },
+    {
+      "outcome": "urban",
+      "predictor": "gpi_sec",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "gpi_sec",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "gpi_ter",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "gpi_ter",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "life_exp",
+      "mode": "matched_level",
+      "corrected_complete": "82799"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "life_exp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "lsc",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "lsc",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "mys_female",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "mys_female",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "mys_total",
+      "mode": "matched_level",
+      "corrected_complete": "82798"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "mys_total",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "prm_cmp",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "prm_cmp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "sec",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "sec",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "tax",
+      "mode": "matched_level",
+      "corrected_complete": "82799"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "tax",
+      "mode": "original_level",
+      "corrected_complete": "82799"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "ter",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "ter",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "u5mr",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "u5mr",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "wage_emp",
+      "mode": "matched_level",
+      "corrected_complete": "82800"
+    },
+    {
+      "outcome": "urban",
+      "predictor": "wage_emp",
+      "mode": "original_level",
+      "corrected_complete": "82800"
+    }
+  ]
+}

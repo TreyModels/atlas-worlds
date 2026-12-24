@@ -1,0 +1,15 @@
+{
+  "country": "USA",
+  "year": 1940,
+  "indicator": "wage or salary workers as share of employed, excluding public emergency workers",
+  "numerator": 33726151,
+  "denominator": 45166083,
+  "derived_percent": 74.67140996043425,
+  "age": "14 years and over",
+  "reference_period": "1940-03-24 through 1940-03-30",
+  "source": "US Census, Sixteenth Census of the United States: 1940, Population Volume II, United States Summary, Table X, printed p. 14, PDF page 10",
+  "url": "https://www2.census.gov/library/publications/decennial/1940/population-volume-2/33973538v2p1ch2.pdf#page=10",
+  "source_type": "primary census tabulation; ratio calculated from published counts",
+  "important_denominator_note": "The printed 63.9% for wage/salary workers uses all labor-force members, not all employed persons. The 74.6714% here is the stated numerator divided by employed persons excluding emergency workers.",
+  "comparability": "Includes employees paid in cash or kind, tips, commissions and salaried managers; excludes public emergency workers; age 14+. Modern WDI/ILO wage-and-salaried share uses a different universe and possible modeling. Wage status is not formal-sector registration. Unknown residual class included in denominator. Do not splice without bridging the definitions."
+}

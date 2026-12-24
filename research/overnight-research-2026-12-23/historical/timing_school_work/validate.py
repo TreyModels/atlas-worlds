@@ -1,0 +1,3 @@
+from pathlib import Path
+import numpy as np
+s=Path('timing_school_work/run.py').read_text().split("for measure in ['sec','lsc']:")[0];ns={'__file__':str(Path('timing_school_work/run.py').resolve())};exec(compile(s,'timing_prefix','exec'),ns);cross,knot=ns['cross'],ns['knot'];y=np.arange(1990,2011);v=np.where(y<2000,30,60);assert cross(y,v,50)==(2000,'observed_interval',1999);assert cross(y,np.full(len(y),60),50)[1]=='left_censored';z=20+.5*(y-1990)+2*np.maximum(y-2000,0);k=knot(y,z);assert k[1]==2000 and abs(k[2]-.5)<1e-10 and abs(k[3]-2.5)<1e-10;print('threshold bracketing, left-censoring and exact synthetic knot passed')

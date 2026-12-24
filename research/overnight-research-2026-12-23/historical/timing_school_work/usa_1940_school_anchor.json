@@ -1,0 +1,12 @@
+{
+  "country": "USA",
+  "year": 1940,
+  "indicator": "median completed school years, persons 25 and older",
+  "total_years": 8.4,
+  "male_years": 8.3,
+  "female_years": 8.5,
+  "source": "US Census, Sixteenth Census of the United States, Population Volume II, United States Summary, Table VI, printed p. 11, PDF page 7",
+  "url": "https://www2.census.gov/library/publications/decennial/1940/population-volume-2/33973538v2p1ch2.pdf#page=7",
+  "source_type": "primary census tabulation, median estimated from grouped responses",
+  "comparability": "Median years completed for adults 25+, not the mean schooling of persons aged 15–64 used by the reconstructed series, not secondary GER, and not individually linked to wage status. Do not treat numerical similarity as validation of a different estimand."
+}

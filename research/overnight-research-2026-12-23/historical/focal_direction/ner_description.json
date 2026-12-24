@@ -1,0 +1,33 @@
+{
+  "status": "descriptive_inconclusive",
+  "caveat": "Only three non-random jurisdictions, transcribed 2026-11-21 WDI enrollment cache, irregular and sparse years, overlapping windows; no p values, no causal claim, cannot generalize; fertility from separate archived snapshot. Same-support correlations do not adjust trends or confounding.",
+  "results": [
+    {
+      "country": "HKG",
+      "common_years_NER_GER_fertility": 18,
+      "ten_year_forward_common": 14,
+      "contemporaneous_correlation_NER": 0.7560297975046913,
+      "contemporaneous_correlation_GER": 0.8072083991984906,
+      "forward_change_correlation_NER": -0.89049042191118,
+      "forward_change_correlation_GER": -0.8656130617123992
+    },
+    {
+      "country": "PHL",
+      "common_years_NER_GER_fertility": 18,
+      "ten_year_forward_common": 17,
+      "contemporaneous_correlation_NER": -0.7875901894098617,
+      "contemporaneous_correlation_GER": -0.9348096933722808,
+      "forward_change_correlation_NER": -0.5007664815623285,
+      "forward_change_correlation_GER": -0.2989493038551302
+    },
+    {
+      "country": "KHM",
+      "common_years_NER_GER_fertility": 10,
+      "ten_year_forward_common": 10,
+      "contemporaneous_correlation_NER": -0.9416749918706108,
+      "contemporaneous_correlation_GER": -0.9527465044546198,
+      "forward_change_correlation_NER": 0.9756036562324061,
+      "forward_change_correlation_GER": 0.9858385982863825
+    }
+  ]
+}
