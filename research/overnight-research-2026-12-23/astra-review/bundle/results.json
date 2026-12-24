@@ -1,0 +1,625 @@
+{
+  "common_windows": 499,
+  "common_countries": 167,
+  "eligible_rise_countries": 28,
+  "eligible_stall_countries": 19,
+  "school_year": {
+    "pairs": 17,
+    "measures": {
+      "electricity_base": {
+        "pairs": 17,
+        "rise_median": 67.3548355102539,
+        "stall_median": 32.4504508972168,
+        "median_paired_difference": 21.913659667968687
+      },
+      "electricity_change": {
+        "pairs": 17,
+        "rise_median": 7.300000000000004,
+        "stall_median": 4.713659667968699,
+        "median_paired_difference": 1.060562133789091
+      },
+      "electricity_pre": {
+        "pairs": 8,
+        "rise_median": 5.450000000000001,
+        "stall_median": 4.85,
+        "median_paired_difference": -0.3999999999999986
+      },
+      "electricity_post": {
+        "pairs": 13,
+        "rise_median": 5.1000000000000085,
+        "stall_median": 4.5,
+        "median_paired_difference": 0.20000000000000284
+      },
+      "sec_base": {
+        "pairs": 17,
+        "rise_median": 43.9865647318392,
+        "stall_median": 43.9351929825496,
+        "median_paired_difference": 0.16187295937830015
+      },
+      "sec_change": {
+        "pairs": 17,
+        "rise_median": 16.639858245849595,
+        "stall_median": -0.5592918395996023,
+        "median_paired_difference": 17.053527832031307
+      },
+      "sec_pre": {
+        "pairs": 7,
+        "rise_median": 8.010759353637702,
+        "stall_median": 5.1567115783691975,
+        "median_paired_difference": 1.481933593749993
+      },
+      "sec_post": {
+        "pairs": 8,
+        "rise_median": 10.787025451660153,
+        "stall_median": 4.944366416904353,
+        "median_paired_difference": 5.84517584625495
+      },
+      "u5mr_base": {
+        "pairs": 17,
+        "rise_median": 47.6,
+        "stall_median": 78.2,
+        "median_paired_difference": -30.400000000000006
+      },
+      "u5mr_change": {
+        "pairs": 17,
+        "rise_median": -10.599999999999994,
+        "stall_median": -11.5,
+        "median_paired_difference": -1.4000000000000021
+      },
+      "u5mr_pre": {
+        "pairs": 17,
+        "rise_median": -14.0,
+        "stall_median": -12.5,
+        "median_paired_difference": 3.499999999999993
+      },
+      "u5mr_post": {
+        "pairs": 13,
+        "rise_median": -6.5,
+        "stall_median": -8.800000000000004,
+        "median_paired_difference": 3.6999999999999993
+      },
+      "fertility_base": {
+        "pairs": 17,
+        "rise_median": 3.792,
+        "stall_median": 4.934,
+        "median_paired_difference": -0.5609999999999999
+      },
+      "fertility_change": {
+        "pairs": 17,
+        "rise_median": -0.41500000000000004,
+        "stall_median": -0.3489999999999993,
+        "median_paired_difference": 0.07999999999999963
+      },
+      "fertility_pre": {
+        "pairs": 17,
+        "rise_median": -0.548,
+        "stall_median": -0.4630000000000001,
+        "median_paired_difference": -0.0009999999999998899
+      },
+      "fertility_post": {
+        "pairs": 13,
+        "rise_median": -0.2120000000000002,
+        "stall_median": -0.2549999999999999,
+        "median_paired_difference": 0.11099999999999977
+      },
+      "dtp3_base": {
+        "pairs": 17,
+        "rise_median": 86.0,
+        "stall_median": 79.0,
+        "median_paired_difference": 7.0
+      },
+      "dtp3_change": {
+        "pairs": 17,
+        "rise_median": 2.0,
+        "stall_median": 5.0,
+        "median_paired_difference": -1.0
+      },
+      "dtp3_pre": {
+        "pairs": 17,
+        "rise_median": 3.0,
+        "stall_median": 0.0,
+        "median_paired_difference": 3.0
+      },
+      "dtp3_post": {
+        "pairs": 17,
+        "rise_median": 0.0,
+        "stall_median": -1.0,
+        "median_paired_difference": 2.0
+      },
+      "wage_emp_base": {
+        "pairs": 15,
+        "rise_median": 38.0928384236978,
+        "stall_median": 33.5759125210845,
+        "median_paired_difference": 7.850343111284801
+      },
+      "wage_emp_change": {
+        "pairs": 15,
+        "rise_median": 1.304274186472199,
+        "stall_median": 0.7680859244936009,
+        "median_paired_difference": 0.536188261978598
+      },
+      "wage_emp_pre": {
+        "pairs": 10,
+        "rise_median": 2.2114160081339502,
+        "stall_median": 0.9088716040423508,
+        "median_paired_difference": 1.2769585970994006
+      },
+      "wage_emp_post": {
+        "pairs": 12,
+        "rise_median": 1.2425386788683,
+        "stall_median": 0.8241377688876472,
+        "median_paired_difference": 0.9442539852463501
+      },
+      "emp_agri_base": {
+        "pairs": 15,
+        "rise_median": 35.3417431650155,
+        "stall_median": 43.1917046345585,
+        "median_paired_difference": -7.482584873529589
+      },
+      "emp_agri_change": {
+        "pairs": 15,
+        "rise_median": -2.5104658606530954,
+        "stall_median": -1.2493399440322008,
+        "median_paired_difference": 1.0136409188339002
+      },
+      "emp_agri_pre": {
+        "pairs": 10,
+        "rise_median": -1.4014091509347004,
+        "stall_median": -2.129344854127801,
+        "median_paired_difference": 1.122347659851549
+      },
+      "emp_agri_post": {
+        "pairs": 12,
+        "rise_median": -2.0122217926298003,
+        "stall_median": -1.0056681466656965,
+        "median_paired_difference": 0.30949270288769526
+      },
+      "gdppc_base": {
+        "pairs": 17,
+        "rise_median": 1755.74082446273,
+        "stall_median": 1002.41886879614,
+        "median_paired_difference": 432.06187825116405
+      },
+      "gdppc_change": {
+        "pairs": 17,
+        "rise_median": 240.36628908415014,
+        "stall_median": 118.56197778943988,
+        "median_paired_difference": 165.38808909641193
+      },
+      "gdppc_pre": {
+        "pairs": 17,
+        "rise_median": 223.60661829850005,
+        "stall_median": 82.628526178122,
+        "median_paired_difference": 3.9224365561601644
+      },
+      "gdppc_post": {
+        "pairs": 12,
+        "rise_median": 329.5757956411453,
+        "stall_median": 111.58445320805106,
+        "median_paired_difference": 109.36092938221316
+      },
+      "urban_base": {
+        "pairs": 17,
+        "rise_median": 49.6118603364468,
+        "stall_median": 35.1022033691406,
+        "median_paired_difference": 12.9144636596356
+      },
+      "urban_change": {
+        "pairs": 17,
+        "rise_median": 2.637588457016598,
+        "stall_median": 2.644430261101803,
+        "median_paired_difference": 0.1890256266183954
+      },
+      "urban_pre": {
+        "pairs": 17,
+        "rise_median": 3.3243623597475,
+        "stall_median": 2.6026865903455985,
+        "median_paired_difference": 1.0942367988469002
+      },
+      "urban_post": {
+        "pairs": 13,
+        "rise_median": 3.319939664066297,
+        "stall_median": 1.8556564414943963,
+        "median_paired_difference": 1.379962201155898
+      },
+      "flfp_base": {
+        "pairs": 16,
+        "rise_median": 41.6745,
+        "stall_median": 70.738,
+        "median_paired_difference": -17.661499999999997
+      },
+      "flfp_change": {
+        "pairs": 16,
+        "rise_median": 0.5175000000000018,
+        "stall_median": -0.1144999999999925,
+        "median_paired_difference": 0.7384999999999984
+      },
+      "flfp_pre": {
+        "pairs": 15,
+        "rise_median": 0.3119999999999976,
+        "stall_median": -0.01300000000000523,
+        "median_paired_difference": 0.13600000000000279
+      },
+      "flfp_post": {
+        "pairs": 12,
+        "rise_median": 0.31900000000000084,
+        "stall_median": -0.1910000000000025,
+        "median_paired_difference": 1.0165000000000028
+      }
+    },
+    "matched_prepost": {
+      "u5mr": {
+        "pairs": 13,
+        "rise_median_pre": -10.699999999999996,
+        "rise_median_post": -6.5,
+        "stall_median_pre": -13.199999999999989,
+        "stall_median_post": -8.800000000000004,
+        "median_paired_difference_in_change": 1.0000000000000142
+      },
+      "fertility": {
+        "pairs": 13,
+        "rise_median_pre": -0.6290000000000004,
+        "rise_median_post": -0.2120000000000002,
+        "stall_median_pre": -0.4630000000000001,
+        "stall_median_post": -0.2549999999999999,
+        "median_paired_difference_in_change": -0.006999999999999229
+      },
+      "wage_emp": {
+        "pairs": 6,
+        "rise_median_pre": 1.88741316063925,
+        "rise_median_post": 1.7741745627578513,
+        "stall_median_pre": 0.8824137666447989,
+        "stall_median_post": 0.5669282787374481,
+        "median_paired_difference_in_change": 0.10147904505057781
+      },
+      "emp_agri": {
+        "pairs": 6,
+        "rise_median_pre": 0.5292573305230022,
+        "rise_median_post": -2.347857319126751,
+        "stall_median_pre": -1.6056423504262938,
+        "stall_median_post": -0.34363349901484597,
+        "median_paired_difference_in_change": -2.4827327311075003
+      },
+      "gdppc": {
+        "pairs": 12,
+        "rise_median_pre": 257.18660561552997,
+        "rise_median_post": 329.5757956411453,
+        "stall_median_pre": 122.10653933658307,
+        "stall_median_post": 111.58445320805106,
+        "median_paired_difference_in_change": 1.6072832980354974
+      },
+      "urban": {
+        "pairs": 13,
+        "rise_median_pre": 3.596067270816402,
+        "rise_median_post": 3.319939664066297,
+        "stall_median_pre": 1.8379449191439008,
+        "stall_median_post": 1.8556564414943963,
+        "median_paired_difference_in_change": 1.1524176538501933
+      },
+      "flfp": {
+        "pairs": 11,
+        "rise_median_pre": 0.4029999999999987,
+        "rise_median_post": 0.06099999999999994,
+        "stall_median_pre": -0.02599999999999625,
+        "stall_median_post": -0.41100000000000136,
+        "median_paired_difference_in_change": 2.2150000000000034
+      }
+    }
+  },
+  "school_year_electricity_dtp": {
+    "pairs": 8,
+    "measures": {
+      "electricity_base": {
+        "pairs": 8,
+        "rise_median": 32.05,
+        "stall_median": 33.4752254486084,
+        "median_paired_difference": -1.4252254486083977
+      },
+      "electricity_change": {
+        "pairs": 8,
+        "rise_median": 8.45,
+        "stall_median": 5.15682983398435,
+        "median_paired_difference": 5.1752254486083995
+      },
+      "electricity_pre": {
+        "pairs": 4,
+        "rise_median": 8.799999999999999,
+        "stall_median": 3.9,
+        "median_paired_difference": 4.949999999999999
+      },
+      "electricity_post": {
+        "pairs": 7,
+        "rise_median": 4.700000000000003,
+        "stall_median": 4.5,
+        "median_paired_difference": 1.1000000000000014
+      },
+      "sec_base": {
+        "pairs": 8,
+        "rise_median": 38.486536026001,
+        "stall_median": 42.23295064776895,
+        "median_paired_difference": -0.2944107055663512
+      },
+      "sec_change": {
+        "pairs": 8,
+        "rise_median": 13.753131866455053,
+        "stall_median": -0.35925865173339844,
+        "median_paired_difference": 14.941133499145455
+      },
+      "sec_pre": {
+        "pairs": 4,
+        "rise_median": 4.092483520507802,
+        "stall_median": 4.971208572387653,
+        "median_paired_difference": -0.8787250518798508
+      },
+      "sec_post": {
+        "pairs": 5,
+        "rise_median": 5.155810959219998,
+        "stall_median": 4.829924226229501,
+        "median_paired_difference": 0.3258867329904973
+      },
+      "u5mr_base": {
+        "pairs": 8,
+        "rise_median": 96.65,
+        "stall_median": 67.85,
+        "median_paired_difference": 31.35
+      },
+      "u5mr_change": {
+        "pairs": 8,
+        "rise_median": -20.900000000000002,
+        "stall_median": -13.250000000000007,
+        "median_paired_difference": -12.099999999999994
+      },
+      "u5mr_pre": {
+        "pairs": 8,
+        "rise_median": -21.799999999999994,
+        "stall_median": -20.050000000000004,
+        "median_paired_difference": -0.14999999999999147
+      },
+      "u5mr_post": {
+        "pairs": 7,
+        "rise_median": -14.100000000000009,
+        "stall_median": -8.800000000000004,
+        "median_paired_difference": -5.300000000000011
+      },
+      "fertility_base": {
+        "pairs": 8,
+        "rise_median": 3.8440000000000003,
+        "stall_median": 5.1655,
+        "median_paired_difference": -0.9794
+      },
+      "fertility_change": {
+        "pairs": 8,
+        "rise_median": -0.3164999999999998,
+        "stall_median": -0.2609999999999999,
+        "median_paired_difference": 0.02431150000000004
+      },
+      "fertility_pre": {
+        "pairs": 8,
+        "rise_median": -0.48469300000000026,
+        "stall_median": -0.5139999999999998,
+        "median_paired_difference": 0.06380699999999995
+      },
+      "fertility_post": {
+        "pairs": 7,
+        "rise_median": -0.2020000000000004,
+        "stall_median": -0.3309999999999995,
+        "median_paired_difference": 0.19100000000000028
+      },
+      "dtp3_base": {
+        "pairs": 8,
+        "rise_median": 87.5,
+        "stall_median": 84.5,
+        "median_paired_difference": 1.0
+      },
+      "dtp3_change": {
+        "pairs": 8,
+        "rise_median": 4.5,
+        "stall_median": 6.5,
+        "median_paired_difference": 0.0
+      },
+      "dtp3_pre": {
+        "pairs": 8,
+        "rise_median": 5.5,
+        "stall_median": 0.5,
+        "median_paired_difference": 5.0
+      },
+      "dtp3_post": {
+        "pairs": 8,
+        "rise_median": -1.5,
+        "stall_median": -4.0,
+        "median_paired_difference": 2.0
+      },
+      "wage_emp_base": {
+        "pairs": 8,
+        "rise_median": 34.60435063632475,
+        "stall_median": 41.23701726790185,
+        "median_paired_difference": -10.388131431014951
+      },
+      "wage_emp_change": {
+        "pairs": 8,
+        "rise_median": 0.43139414899924944,
+        "stall_median": 0.09109151481350253,
+        "median_paired_difference": -0.02724192117800328
+      },
+      "wage_emp_pre": {
+        "pairs": 5,
+        "rise_median": 0.7533086263739008,
+        "stall_median": 0.7723106840807006,
+        "median_paired_difference": -0.04609640610080845
+      },
+      "wage_emp_post": {
+        "pairs": 7,
+        "rise_median": 1.156366266207801,
+        "stall_median": 0.6391399685258996,
+        "median_paired_difference": 0.5246925913718989
+      },
+      "emp_agri_base": {
+        "pairs": 8,
+        "rise_median": 36.7489536883416,
+        "stall_median": 62.2567934364957,
+        "median_paired_difference": -23.1246982113294
+      },
+      "emp_agri_change": {
+        "pairs": 8,
+        "rise_median": -2.335914659526397,
+        "stall_median": -1.9353525888929504,
+        "median_paired_difference": 0.30324442305570365
+      },
+      "emp_agri_pre": {
+        "pairs": 5,
+        "rise_median": -1.6074234099962013,
+        "stall_median": -1.9843146675581096,
+        "median_paired_difference": -0.6705137498411062
+      },
+      "emp_agri_post": {
+        "pairs": 7,
+        "rise_median": -3.3963985250881024,
+        "stall_median": -1.3773844297838984,
+        "median_paired_difference": -1.4044677840656057
+      },
+      "gdppc_base": {
+        "pairs": 8,
+        "rise_median": 1059.0551460524096,
+        "stall_median": 871.8450525666225,
+        "median_paired_difference": -167.0065225835885
+      },
+      "gdppc_change": {
+        "pairs": 8,
+        "rise_median": 95.88076132292986,
+        "stall_median": 103.47093663537197,
+        "median_paired_difference": -36.874548516332
+      },
+      "gdppc_pre": {
+        "pairs": 8,
+        "rise_median": 84.26392547935791,
+        "stall_median": 99.64545624635099,
+        "median_paired_difference": -0.5570489551910214
+      },
+      "gdppc_post": {
+        "pairs": 6,
+        "rise_median": 134.87519145395947,
+        "stall_median": 111.58445320805106,
+        "median_paired_difference": -47.62655722174455
+      },
+      "urban_base": {
+        "pairs": 8,
+        "rise_median": 36.933220462520396,
+        "stall_median": 31.977291012511998,
+        "median_paired_difference": 6.633466444067654
+      },
+      "urban_change": {
+        "pairs": 8,
+        "rise_median": 2.5417989253306494,
+        "stall_median": 2.3900837199932,
+        "median_paired_difference": 1.6404398616762528
+      },
+      "urban_pre": {
+        "pairs": 8,
+        "rise_median": 2.0421382558896006,
+        "stall_median": 2.868799828798249,
+        "median_paired_difference": -0.400890910385197
+      },
+      "urban_post": {
+        "pairs": 7,
+        "rise_median": 4.781528046342402,
+        "stall_median": 1.7650330397371015,
+        "median_paired_difference": 3.0164950066053002
+      },
+      "flfp_base": {
+        "pairs": 8,
+        "rise_median": 51.467,
+        "stall_median": 71.809,
+        "median_paired_difference": -21.809499999999996
+      },
+      "flfp_change": {
+        "pairs": 8,
+        "rise_median": 0.35800000000000054,
+        "stall_median": -0.46999999999999886,
+        "median_paired_difference": 0.23299999999999343
+      },
+      "flfp_pre": {
+        "pairs": 8,
+        "rise_median": 0.5015000000000001,
+        "stall_median": -0.01950000000000074,
+        "median_paired_difference": 0.7585000000000051
+      },
+      "flfp_post": {
+        "pairs": 7,
+        "rise_median": 0.6750000000000043,
+        "stall_median": -0.6769999999999925,
+        "median_paired_difference": 2.8269999999999946
+      }
+    },
+    "matched_prepost": {
+      "u5mr": {
+        "pairs": 7,
+        "rise_median_pre": -22.499999999999993,
+        "rise_median_post": -14.100000000000009,
+        "stall_median_pre": -17.799999999999997,
+        "stall_median_post": -8.800000000000004,
+        "median_paired_difference_in_change": 0.19999999999998863
+      },
+      "fertility": {
+        "pairs": 7,
+        "rise_median_pre": -0.3993860000000007,
+        "rise_median_post": -0.2020000000000004,
+        "stall_median_pre": -0.4630000000000001,
+        "stall_median_post": -0.3309999999999995,
+        "median_paired_difference_in_change": 0.010999999999998789
+      },
+      "wage_emp": {
+        "pairs": 4,
+        "rise_median_pre": 0.732260703437003,
+        "rise_median_post": 0.5589472943818521,
+        "stall_median_pre": 0.8824137666447989,
+        "stall_median_post": 0.5669282787374481,
+        "median_paired_difference_in_change": 0.3133668934043552
+      },
+      "emp_agri": {
+        "pairs": 4,
+        "rise_median_pre": -1.5880093467685512,
+        "rise_median_post": -4.417315757846351,
+        "stall_median_pre": -1.6056423504262938,
+        "stall_median_post": -0.34363349901484597,
+        "median_paired_difference_in_change": -6.176725005616445
+      },
+      "gdppc": {
+        "pairs": 6,
+        "rise_median_pre": 84.26392547935791,
+        "rise_median_post": 134.87519145395947,
+        "stall_median_pre": 122.10653933658307,
+        "stall_median_post": 111.58445320805106,
+        "median_paired_difference_in_change": 123.33560718714426
+      },
+      "urban": {
+        "pairs": 7,
+        "rise_median_pre": 1.959052886930607,
+        "rise_median_post": 4.781528046342402,
+        "stall_median_pre": 2.2468927175600975,
+        "stall_median_post": 1.7650330397371015,
+        "median_paired_difference_in_change": 3.5319691877799926
+      },
+      "flfp": {
+        "pairs": 7,
+        "rise_median_pre": 0.5339999999999989,
+        "rise_median_post": 0.6750000000000043,
+        "stall_median_pre": -0.02599999999999625,
+        "stall_median_post": -0.6769999999999925,
+        "median_paired_difference_in_change": 1.8569999999999887
+      }
+    }
+  },
+  "input_sha256": {
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/meta.json": "07174feb36520c2b5c62381e6b4f197b9c4b0dbf6dff6453ed02611443574ede",
+    "/Users/treymenefee/overnight-research-local/historical/expanded_matrix/owid/dtp.csv": "b4a537702b704909ad5e4a0377966d0919b4b8a26cdddf1090a5dc1808b95be8",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/electricity.json": "75346c2ad68bd51184da03de3603a933707d2642d45b48ddc3ceb54b13405e47",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/sec.json": "7013a1d5620da7e2105d3bfbca7c694554633815327eb1dc60c11c2941c2c15e",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/u5mr.json": "1938704b659ef160b0342c3bdc0ceb8b71eb5bd2f560c56a483b50d222f66ee5",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/fertility.json": "98436489d6b6841f9f369ab9622a347560259a00b8a99fb42e22ad08ffaa9f68",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/wage_emp.json": "e30de7ad444e56756d85c250a199659913e64428860e84ca77090e698f9ff3a0",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/emp_agri.json": "0957d15f9d3d92d0791241d74d65924f5acb0f74f80bcb5d70fd47a800182da5",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/gdppc_log.json": "c49189911bad6d5e34d81bc17e4d60e530cec858386bfa06ccbb1988a17dac9a",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/urban.json": "d1d3edcb10c6c5c4642791138ea70e35ff3448a19c0b6f63dd47ba471423319a",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/flfp.json": "07259c081fa030dfdfb614226aaa98bbb0fa317ba5b026ef48e72497d1d3eb9e"
+  }
+}

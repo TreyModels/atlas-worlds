@@ -1,0 +1,222 @@
+{
+  "results": [
+    {
+      "target": "emp_agri",
+      "rows": 285,
+      "countries": 129,
+      "equal_country_rmse": {
+        "augmented": 2.4011749172224865,
+        "drift": 2.887330971400794,
+        "own": 2.2705394273835804,
+        "persistence": 3.0857960995959246
+      },
+      "equal_country_mse_gain": -0.6102916917950574,
+      "country_bootstrap_95": [
+        -1.4422687481234135,
+        0.08842662128340674
+      ]
+    },
+    {
+      "target": "sec",
+      "rows": 285,
+      "countries": 129,
+      "equal_country_rmse": {
+        "augmented": 9.148648387149647,
+        "drift": 13.570959259340082,
+        "own": 9.092620952242875,
+        "persistence": 10.162824210231548
+      },
+      "equal_country_mse_gain": -1.0220115305297004,
+      "country_bootstrap_95": [
+        -3.5454995013106356,
+        1.470417139697718
+      ]
+    },
+    {
+      "target": "wage_emp",
+      "rows": 285,
+      "countries": 129,
+      "equal_country_rmse": {
+        "augmented": 2.2524663368243045,
+        "drift": 2.9621157468112127,
+        "own": 2.240062537883967,
+        "persistence": 2.4537591748092873
+      },
+      "equal_country_mse_gain": -0.05572442489554182,
+      "country_bootstrap_95": [
+        -0.46454771790783816,
+        0.41502978828725184
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "origin": 2000,
+      "fold": 0,
+      "train_rows": 0,
+      "test_rows": 8,
+      "train_countries": 0,
+      "test_countries": 8
+    },
+    {
+      "origin": 2000,
+      "fold": 1,
+      "train_rows": 0,
+      "test_rows": 14,
+      "train_countries": 0,
+      "test_countries": 14
+    },
+    {
+      "origin": 2000,
+      "fold": 2,
+      "train_rows": 0,
+      "test_rows": 7,
+      "train_countries": 0,
+      "test_countries": 7
+    },
+    {
+      "origin": 2000,
+      "fold": 3,
+      "train_rows": 0,
+      "test_rows": 10,
+      "train_countries": 0,
+      "test_countries": 10
+    },
+    {
+      "origin": 2000,
+      "fold": 4,
+      "train_rows": 0,
+      "test_rows": 10,
+      "train_countries": 0,
+      "test_countries": 10
+    },
+    {
+      "origin": 2005,
+      "fold": 0,
+      "train_rows": 41,
+      "test_rows": 17,
+      "train_countries": 41,
+      "test_countries": 17
+    },
+    {
+      "origin": 2005,
+      "fold": 1,
+      "train_rows": 35,
+      "test_rows": 19,
+      "train_countries": 35,
+      "test_countries": 19
+    },
+    {
+      "origin": 2005,
+      "fold": 2,
+      "train_rows": 42,
+      "test_rows": 14,
+      "train_countries": 42,
+      "test_countries": 14
+    },
+    {
+      "origin": 2005,
+      "fold": 3,
+      "train_rows": 39,
+      "test_rows": 13,
+      "train_countries": 39,
+      "test_countries": 13
+    },
+    {
+      "origin": 2005,
+      "fold": 4,
+      "train_rows": 39,
+      "test_rows": 14,
+      "train_countries": 39,
+      "test_countries": 14
+    },
+    {
+      "origin": 2010,
+      "fold": 0,
+      "train_rows": 101,
+      "test_rows": 21,
+      "train_countries": 65,
+      "test_countries": 21
+    },
+    {
+      "origin": 2010,
+      "fold": 1,
+      "train_rows": 93,
+      "test_rows": 27,
+      "train_countries": 63,
+      "test_countries": 27
+    },
+    {
+      "origin": 2010,
+      "fold": 2,
+      "train_rows": 105,
+      "test_rows": 19,
+      "train_countries": 68,
+      "test_countries": 19
+    },
+    {
+      "origin": 2010,
+      "fold": 3,
+      "train_rows": 103,
+      "test_rows": 19,
+      "train_countries": 68,
+      "test_countries": 19
+    },
+    {
+      "origin": 2010,
+      "fold": 4,
+      "train_rows": 102,
+      "test_rows": 23,
+      "train_countries": 68,
+      "test_countries": 23
+    },
+    {
+      "origin": 2015,
+      "fold": 0,
+      "train_rows": 189,
+      "test_rows": 21,
+      "train_countries": 99,
+      "test_countries": 21
+    },
+    {
+      "origin": 2015,
+      "fold": 1,
+      "train_rows": 175,
+      "test_rows": 22,
+      "train_countries": 95,
+      "test_countries": 22
+    },
+    {
+      "origin": 2015,
+      "fold": 2,
+      "train_rows": 195,
+      "test_rows": 18,
+      "train_countries": 104,
+      "test_countries": 18
+    },
+    {
+      "origin": 2015,
+      "fold": 3,
+      "train_rows": 193,
+      "test_rows": 14,
+      "train_countries": 103,
+      "test_countries": 14
+    },
+    {
+      "origin": 2015,
+      "fold": 4,
+      "train_rows": 188,
+      "test_rows": 24,
+      "train_countries": 99,
+      "test_countries": 24
+    }
+  ],
+  "seed": 20261224,
+  "input_sha256": {
+    "sec": "7013a1d5620da7e2105d3bfbca7c694554633815327eb1dc60c11c2941c2c15e",
+    "emp_agri": "0957d15f9d3d92d0791241d74d65924f5acb0f74f80bcb5d70fd47a800182da5",
+    "wage_emp": "e30de7ad444e56756d85c250a199659913e64428860e84ca77090e698f9ff3a0",
+    "gdppc_log": "c49189911bad6d5e34d81bc17e4d60e530cec858386bfa06ccbb1988a17dac9a",
+    "urban": "d1d3edcb10c6c5c4642791138ea70e35ff3448a19c0b6f63dd47ba471423319a"
+  }
+}

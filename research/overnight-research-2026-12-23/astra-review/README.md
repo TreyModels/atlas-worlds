@@ -1,5 +1,7 @@
 # Astra: independent massification audit, initial tests
 
+> **Correction, 24 December 2026:** Direct checks of the UNESCO 2026-02 source show the modern primary, lower-secondary and upper-secondary indicators are **total net enrolment rates**: participation at any level by children of the official age group. The OWID descriptions used in the initial audit mislabel them as level-specific net enrolment. References below to modern milestones, gaps or acceleration therefore describe age-group participation, not enrolment in the named level. In particular the 8/10 level-sequencing claim and Morocco/Cambodia/Tanzania milestone interpretations in earlier reports cannot establish progression through school levels. Tertiary remains a gross enrolment ratio. See `universal/` for the source audit. The country index retains the original labels for traceability and must be read with this correction.
+
 This is a partial audit, not the completed investigation requested in ASTRA_MASSIFICATION.md. It adds a nonoverlap sensitivity check and a matched-source diagnostic; it does not establish drivers of expansion or near-universal coverage. No household records were inspected.
 
 ## Results and interpretation

@@ -1,3 +1,5 @@
+> **Measurement correction (24 December 2026):** The modern UIS primary, lower-secondary and upper-secondary sex-specific net series used in this report are total net enrolment rates: enrolment at any level among children in the official age group. The OWID chart descriptions incorrectly identify them as enrolment in the named level. Read modern milestone, stage and age-for-grade claims accordingly; level-specific sequence and universalization claims based on these series are withdrawn. Tertiary remains a gross ratio. The historical Lee–Lee measure is a separate adjusted gross measure. The source audit and verified examples are in [astra-review/universal](../../astra-review/universal/README.md).
+
 # When did expansion begin, and what preceded it?
 
 ## Historical timing

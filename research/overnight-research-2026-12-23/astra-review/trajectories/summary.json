@@ -1,0 +1,46 @@
+{
+  "n_countries": 45,
+  "origin_counts": {
+    "1995": 1,
+    "2000": 24,
+    "2005": 7,
+    "2010": 13
+  },
+  "trajectory_counts": {
+    "fast +15pp": 20,
+    "intermediate 5\u201315pp": 16,
+    "slow <5pp": 9
+  },
+  "regions": {
+    "East Asia & Pacific | fast +15pp": 3,
+    "East Asia & Pacific | intermediate 5\u201315pp": 5,
+    "East Asia & Pacific | slow <5pp": 1,
+    "Europe & Central Asia | fast +15pp": 2,
+    "Europe & Central Asia | intermediate 5\u201315pp": 2,
+    "Europe & Central Asia | slow <5pp": 1,
+    "Latin America & Caribbean | fast +15pp": 7,
+    "Latin America & Caribbean | intermediate 5\u201315pp": 5,
+    "Latin America & Caribbean | slow <5pp": 3,
+    "Middle East, North Africa, Afghanistan & Pakistan | fast +15pp": 2,
+    "Middle East, North Africa, Afghanistan & Pakistan | intermediate 5\u201315pp": 1,
+    "Middle East, North Africa, Afghanistan & Pakistan | slow <5pp": 1,
+    "South Asia | fast +15pp": 2,
+    "South Asia | slow <5pp": 1,
+    "Sub-Saharan Africa | fast +15pp": 4,
+    "Sub-Saharan Africa | intermediate 5\u201315pp": 3,
+    "Sub-Saharan Africa | slow <5pp": 2
+  },
+  "girls_gain_quantiles": {
+    "0.1": -0.30004959999999936,
+    "0.25": 6.08737,
+    "0.5": 13.533120000000011,
+    "0.75": 20.446600000000004,
+    "0.9": 26.592502800000002
+  },
+  "pairs": 15,
+  "pair_countries": 20,
+  "paired_sex_n": 45,
+  "paired_sex_median_girls_gain": 13.533120000000011,
+  "paired_sex_median_boys_gain": 13.346329999999995,
+  "source_sha256": "5e29412b379e2a5efcd2cafa567fab6298740977b4b3de9590583677fe7233c4"
+}
