@@ -1,0 +1,42 @@
+{
+  "original_median_pair": {
+    "countries": 30,
+    "slower": 26,
+    "ties": 0,
+    "median_difference": -0.4545312690345782
+  },
+  "nonoverlap_first_pair": {
+    "countries": 14,
+    "slower": 9,
+    "ties": 0,
+    "median_difference": -0.4627841436972285
+  },
+  "same_country_years_modern": {
+    "countries": 0,
+    "slower": 0,
+    "ties": 0,
+    "median_difference": null
+  },
+  "same_country_years_historical": {
+    "countries": 0,
+    "slower": 0,
+    "ties": 0,
+    "median_difference": null
+  },
+  "matched_source_windows": {
+    "rows": 14,
+    "countries": 13,
+    "median_modern_baseline": 90.34121,
+    "median_historical_baseline": 94.90625,
+    "median_modern_closure": 0.5719530336515263,
+    "median_historical_closure": 1.0,
+    "historical_end_exactly_100": 9,
+    "opposite_gain_signs": 2
+  },
+  "sha256": {
+    "/Users/treymenefee/overnight-research-local/education-sequence/primary_net.csv": "9a478aef96a05b57a90bb68646988e1f9f9596d6f310f26efbc435319c766f40",
+    "/Users/treymenefee/overnight-research-local/education-onset/history/LeeLee_v1.dta": "892573a50e9b435bef212e61208a481fe2dc4f4f32b8e46e58726f4eab258b58",
+    "/Users/treymenefee/code/atlas-wt-gz-dec22/research/overnight-research-2026-12-23/education-onset/history/episodes.csv": "6ffc6b35d1909768ace7effd8a25400cd2e87de15bca4dc93a7c3dd88dc9ed78",
+    "/Users/treymenefee/atlas-work-2026-11-23/lead_verify/mirror/data/data/meta.json": "07174feb36520c2b5c62381e6b4f197b9c4b0dbf6dff6453ed02611443574ede"
+  }
+}
