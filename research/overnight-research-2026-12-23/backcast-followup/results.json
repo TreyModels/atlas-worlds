@@ -1,0 +1,816 @@
+{
+  "folds": [
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 971,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 1129,
+      "test": 42,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 1129,
+      "test": 43,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 817,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 971,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 1129,
+      "test": 42,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 533,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 665,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 817,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 886,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 1035,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 1035,
+      "test": 42,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 740,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 886,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 1035,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 471,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 596,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 740,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 221,
+      "test": 18,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 284,
+      "test": 23,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 284,
+      "test": 23,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 157,
+      "test": 8,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 196,
+      "test": 16,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 255,
+      "test": 23,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 84,
+      "test": 12,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 123,
+      "test": 9,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 164,
+      "test": 6,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 235,
+      "test": 38,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 373,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 373,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 116,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 235,
+      "test": 38,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 373,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 0,
+      "test": 0,
+      "status": "insufficient"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 0,
+      "test": 34,
+      "status": "insufficient"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 116,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 452,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 599,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 599,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 309,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 452,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 599,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 72,
+      "test": 33,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 185,
+      "test": 34,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 309,
+      "test": 40,
+      "status": "complete"
+    }
+  ],
+  "summary": [
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 123,
+      "countries": 41,
+      "mae": 7.991869918699187,
+      "bias": 0.07317073170731707,
+      "coverage90": null
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "model": "constant",
+      "n": 123,
+      "countries": 41,
+      "mae": 5.902439024390244,
+      "bias": 1.0731707317073171,
+      "coverage90": null
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 123,
+      "countries": 41,
+      "mae": 8.916524730234318,
+      "bias": -6.403941924342008,
+      "coverage90": 0.9512195121951219
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 122,
+      "countries": 41,
+      "mae": 11.98360655737705,
+      "bias": -0.5081967213114754,
+      "coverage90": null
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "model": "constant",
+      "n": 122,
+      "countries": 41,
+      "mae": 8.01639344262295,
+      "bias": 2.459016393442623,
+      "coverage90": null
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 122,
+      "countries": 41,
+      "mae": 13.277159205881794,
+      "bias": -10.965351438592949,
+      "coverage90": 0.9344262295081968
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 107,
+      "countries": 40,
+      "mae": 20.97196261682243,
+      "bias": 5.121495327102804,
+      "coverage90": null
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "model": "constant",
+      "n": 107,
+      "countries": 40,
+      "mae": 16.364485981308412,
+      "bias": 12.94392523364486,
+      "coverage90": null
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 107,
+      "countries": 40,
+      "mae": 20.295769357903264,
+      "bias": -16.659457001498254,
+      "coverage90": 0.8691588785046729
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 126,
+      "countries": 43,
+      "mae": 0.1988730158730158,
+      "bias": -0.016285714285714282,
+      "coverage90": null
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "model": "constant",
+      "n": 126,
+      "countries": 43,
+      "mae": 0.2204047619047619,
+      "bias": -0.11634126984126983,
+      "coverage90": null
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 126,
+      "countries": 43,
+      "mae": 0.27449351720641674,
+      "bias": 0.1982448382809821,
+      "coverage90": 0.8333333333333334
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 124,
+      "countries": 42,
+      "mae": 0.4207338709677419,
+      "bias": -0.10802419354838713,
+      "coverage90": null
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "model": "constant",
+      "n": 124,
+      "countries": 42,
+      "mae": 0.44391129032258064,
+      "bias": -0.30755645161290324,
+      "coverage90": null
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 124,
+      "countries": 42,
+      "mae": 0.5088108782782798,
+      "bias": 0.3520023132337167,
+      "coverage90": 0.7983870967741935
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 116,
+      "countries": 41,
+      "mae": 0.9457586206896551,
+      "bias": -0.6092068965517242,
+      "coverage90": null
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "model": "constant",
+      "n": 116,
+      "countries": 41,
+      "mae": 1.1512758620689656,
+      "bias": -1.079448275862069,
+      "coverage90": null
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 116,
+      "countries": 41,
+      "mae": 0.8324013492996422,
+      "bias": 0.26896322968371217,
+      "coverage90": 0.8362068965517241
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 118,
+      "countries": 40,
+      "mae": 0.35726258813559314,
+      "bias": 0.11769302711864403,
+      "coverage90": null
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "model": "constant",
+      "n": 118,
+      "countries": 40,
+      "mae": 0.691201120338983,
+      "bias": 0.6736457,
+      "coverage90": null
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 118,
+      "countries": 40,
+      "mae": 0.36747811122671237,
+      "bias": 0.01634808966501509,
+      "coverage90": 0.8305084745762712
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 113,
+      "countries": 40,
+      "mae": 0.7062138982300884,
+      "bias": 0.27447629646017685,
+      "coverage90": null
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "model": "constant",
+      "n": 113,
+      "countries": 40,
+      "mae": 1.3656030415929201,
+      "bias": 1.3624602982300884,
+      "coverage90": null
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 113,
+      "countries": 40,
+      "mae": 0.5857715369365005,
+      "bias": 0.044388120943056865,
+      "coverage90": 0.7876106194690266
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 35,
+      "countries": 35,
+      "mae": 1.3475498485714283,
+      "bias": 0.8538092771428571,
+      "coverage90": null
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "model": "constant",
+      "n": 35,
+      "countries": 35,
+      "mae": 2.684280214285714,
+      "bias": 2.684280214285714,
+      "coverage90": null
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 35,
+      "countries": 35,
+      "mae": 0.9277147584732239,
+      "bias": 0.1199353333859638,
+      "coverage90": 0.7714285714285715
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 64,
+      "countries": 30,
+      "mae": 10.58474689565727,
+      "bias": 1.6741316189961037,
+      "coverage90": null
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "model": "constant",
+      "n": 64,
+      "countries": 30,
+      "mae": 7.9153318604596885,
+      "bias": 5.2229709507047275,
+      "coverage90": null
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 64,
+      "countries": 30,
+      "mae": 7.197021083610325,
+      "bias": -0.9220812328761214,
+      "coverage90": 0.859375
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 47,
+      "countries": 30,
+      "mae": 16.396145721016694,
+      "bias": 8.28648139160388,
+      "coverage90": null
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "model": "constant",
+      "n": 47,
+      "countries": 30,
+      "mae": 12.921570183359258,
+      "bias": 12.042487190799465,
+      "coverage90": null
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 47,
+      "countries": 30,
+      "mae": 9.118705040005223,
+      "bias": -0.4204255715248638,
+      "coverage90": 0.9148936170212766
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 27,
+      "countries": 17,
+      "mae": 32.02796784633848,
+      "bias": 6.929195015441884,
+      "coverage90": null
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "model": "constant",
+      "n": 27,
+      "countries": 17,
+      "mae": 23.649274869468226,
+      "bias": 23.649274869468226,
+      "coverage90": null
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 27,
+      "countries": 17,
+      "mae": 12.842636446628296,
+      "bias": -1.931053064256314,
+      "coverage90": 0.7777777777777778
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 124,
+      "countries": 42,
+      "mae": 2.2870967741935484,
+      "bias": -1.1032258064516134,
+      "coverage90": null
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "model": "constant",
+      "n": 124,
+      "countries": 42,
+      "mae": 5.300806451612903,
+      "bias": -5.118548387096774,
+      "coverage90": null
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 124,
+      "countries": 42,
+      "mae": 4.858362473288635,
+      "bias": 3.2672857174671828,
+      "coverage90": 1.0
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 123,
+      "countries": 41,
+      "mae": 5.583739837398372,
+      "bias": -2.8081300813008134,
+      "coverage90": null
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "model": "constant",
+      "n": 123,
+      "countries": 41,
+      "mae": 11.266666666666666,
+      "bias": -10.842276422764229,
+      "coverage90": null
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 123,
+      "countries": 41,
+      "mae": 9.714203337060583,
+      "bias": 6.88342342110131,
+      "coverage90": 0.991869918699187
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 116,
+      "countries": 41,
+      "mae": 16.51724137931034,
+      "bias": -9.008620689655173,
+      "coverage90": null
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "model": "constant",
+      "n": 116,
+      "countries": 41,
+      "mae": 25.856896551724137,
+      "bias": -25.305172413793102,
+      "coverage90": null
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 116,
+      "countries": 41,
+      "mae": 21.981315420654834,
+      "bias": 14.36384809456339,
+      "coverage90": 0.9224137931034483
+    }
+  ]
+}

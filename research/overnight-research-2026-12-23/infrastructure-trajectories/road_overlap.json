@@ -1,0 +1,55 @@
+{
+  "IS.ROD.DNST.K2": {
+    "country_years": 132,
+    "countries": 52,
+    "common_five_year_grid_rows": 20,
+    "common_five_year_windows": 4,
+    "common_window_countries": [
+      "MAR",
+      "MRT",
+      "NER",
+      "SYC"
+    ]
+  },
+  "IS.ROD.PAVE.ZS": {
+    "country_years": 531,
+    "countries": 52,
+    "common_five_year_grid_rows": 48,
+    "common_five_year_windows": 15,
+    "common_window_countries": [
+      "CMR",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GHA",
+      "LSO",
+      "MAR",
+      "MLI",
+      "MRT",
+      "MUS",
+      "SYC",
+      "TUN"
+    ]
+  },
+  "IS.ROD.TOTL.KM": {
+    "country_years": 567,
+    "countries": 53,
+    "common_five_year_grid_rows": 55,
+    "common_five_year_windows": 17,
+    "common_window_countries": [
+      "CMR",
+      "ERI",
+      "ETH",
+      "GHA",
+      "MAR",
+      "MLI",
+      "MRT",
+      "MUS",
+      "NAM",
+      "NER",
+      "SYC",
+      "TCD",
+      "TUN"
+    ]
+  }
+}

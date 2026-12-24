@@ -1,0 +1,1086 @@
+{
+  "folds": [
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 971,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 1129,
+      "test": 42,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 1129,
+      "test": 43,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 817,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 971,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 1129,
+      "test": 42,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 533,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 665,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 817,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 886,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 1035,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 1035,
+      "test": 42,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 740,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 886,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 1035,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 471,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 596,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 740,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 221,
+      "test": 18,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 284,
+      "test": 23,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 284,
+      "test": 23,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 157,
+      "test": 8,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 196,
+      "test": 16,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 255,
+      "test": 23,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 84,
+      "test": 12,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 123,
+      "test": 9,
+      "status": "complete"
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 164,
+      "test": 6,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 235,
+      "test": 38,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 373,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 373,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 116,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 235,
+      "test": 38,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 373,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 0,
+      "test": 0,
+      "status": "insufficient"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 0,
+      "test": 34,
+      "status": "insufficient"
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 116,
+      "test": 35,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "origin": 2005,
+      "train": 452,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "origin": 2010,
+      "train": 599,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "origin": 2015,
+      "train": 599,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "origin": 2005,
+      "train": 309,
+      "test": 40,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "origin": 2010,
+      "train": 452,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "origin": 2015,
+      "train": 599,
+      "test": 41,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "origin": 2005,
+      "train": 72,
+      "test": 33,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "origin": 2010,
+      "train": 185,
+      "test": 34,
+      "status": "complete"
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "origin": 2015,
+      "train": 309,
+      "test": 40,
+      "status": "complete"
+    }
+  ],
+  "summary": [
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 123,
+      "countries": 41,
+      "mae": 7.991869918699187,
+      "bias": 0.07317073170731707,
+      "coverage90": 0.967479674796748,
+      "mean_width": 62.666666666666664,
+      "country_equal_mae": 7.991869918699187
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "model": "constant",
+      "n": 123,
+      "countries": 41,
+      "mae": 5.902439024390244,
+      "bias": 1.0731707317073171,
+      "coverage90": 0.975609756097561,
+      "mean_width": 58.666666666666664,
+      "country_equal_mae": 5.902439024390244
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "model": "modern_only",
+      "n": 123,
+      "countries": 41,
+      "mae": 9.826647572143468,
+      "bias": -7.528765141415612,
+      "coverage90": 0.959349593495935,
+      "mean_width": 55.533158224986174,
+      "country_equal_mae": 9.826647572143466
+    },
+    {
+      "target": "dtp",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 123,
+      "countries": 41,
+      "mae": 9.04762001951199,
+      "bias": -6.59195167449298,
+      "coverage90": 0.959349593495935,
+      "mean_width": 50.5732247501552,
+      "country_equal_mae": 9.047620019511989
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 122,
+      "countries": 41,
+      "mae": 11.98360655737705,
+      "bias": -0.5081967213114754,
+      "coverage90": 0.9426229508196722,
+      "mean_width": 103.90163934426229,
+      "country_equal_mae": 11.914634146341465
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "model": "constant",
+      "n": 122,
+      "countries": 41,
+      "mae": 8.01639344262295,
+      "bias": 2.459016393442623,
+      "coverage90": 0.9754098360655737,
+      "mean_width": 83.18032786885246,
+      "country_equal_mae": 7.959349593495935
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "model": "modern_only",
+      "n": 122,
+      "countries": 41,
+      "mae": 15.044749030003619,
+      "bias": -13.015529644048629,
+      "coverage90": 0.9426229508196722,
+      "mean_width": 70.6138137440577,
+      "country_equal_mae": 15.022340451068825
+    },
+    {
+      "target": "dtp",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 122,
+      "countries": 41,
+      "mae": 13.479740012451892,
+      "bias": -11.278947244825755,
+      "coverage90": 0.9508196721311475,
+      "mean_width": 70.62190012812852,
+      "country_equal_mae": 13.414336852284233
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 107,
+      "countries": 40,
+      "mae": 20.97196261682243,
+      "bias": 5.121495327102804,
+      "coverage90": 0.9719626168224299,
+      "mean_width": 135.79439252336448,
+      "country_equal_mae": 21.116666666666667
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "model": "constant",
+      "n": 107,
+      "countries": 40,
+      "mae": 16.364485981308412,
+      "bias": 12.94392523364486,
+      "coverage90": 0.9906542056074766,
+      "mean_width": 134.07476635514018,
+      "country_equal_mae": 16.35833333333333
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "model": "modern_only",
+      "n": 107,
+      "countries": 40,
+      "mae": 21.922965844644455,
+      "bias": -18.096665386277746,
+      "coverage90": 0.9439252336448598,
+      "mean_width": 84.43539147182386,
+      "country_equal_mae": 22.94442571415937
+    },
+    {
+      "target": "dtp",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 107,
+      "countries": 40,
+      "mae": 20.99261081517884,
+      "bias": -17.45972042702259,
+      "coverage90": 0.897196261682243,
+      "mean_width": 75.53750387909601,
+      "country_equal_mae": 21.83136121269109
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 126,
+      "countries": 43,
+      "mae": 0.1988730158730158,
+      "bias": -0.016285714285714282,
+      "coverage90": 0.9126984126984127,
+      "mean_width": 0.9892063492063489,
+      "country_equal_mae": 0.19980232558139535
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "model": "constant",
+      "n": 126,
+      "countries": 43,
+      "mae": 0.2204047619047619,
+      "bias": -0.11634126984126983,
+      "coverage90": 0.9920634920634921,
+      "mean_width": 1.6058571428571429,
+      "country_equal_mae": 0.2238643410852713
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "model": "modern_only",
+      "n": 126,
+      "countries": 43,
+      "mae": 0.21956456977406835,
+      "bias": 0.12443638771101755,
+      "coverage90": 0.8968253968253969,
+      "mean_width": 0.9316257485623914,
+      "country_equal_mae": 0.21906165733213004
+    },
+    {
+      "target": "fertility",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 126,
+      "countries": 43,
+      "mae": 0.2786736794836138,
+      "bias": 0.2031951916787873,
+      "coverage90": 0.8888888888888888,
+      "mean_width": 1.1085637829584756,
+      "country_equal_mae": 0.27854704906973
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 124,
+      "countries": 42,
+      "mae": 0.4207338709677419,
+      "bias": -0.10802419354838713,
+      "coverage90": 0.8870967741935484,
+      "mean_width": 1.9005806451612894,
+      "country_equal_mae": 0.4199444444444443
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "model": "constant",
+      "n": 124,
+      "countries": 42,
+      "mae": 0.44391129032258064,
+      "bias": -0.30755645161290324,
+      "coverage90": 0.9838709677419355,
+      "mean_width": 3.0458387096774193,
+      "country_equal_mae": 0.4415476190476191
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "model": "modern_only",
+      "n": 124,
+      "countries": 42,
+      "mae": 0.4525048627980611,
+      "bias": 0.25467218303492994,
+      "coverage90": 0.9032258064516129,
+      "mean_width": 1.678232294677645,
+      "country_equal_mae": 0.45649626391829723
+    },
+    {
+      "target": "fertility",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 124,
+      "countries": 42,
+      "mae": 0.5197919399198194,
+      "bias": 0.3631674186823569,
+      "coverage90": 0.9274193548387096,
+      "mean_width": 2.0755332381164098,
+      "country_equal_mae": 0.5242989132413398
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 116,
+      "countries": 41,
+      "mae": 0.9457586206896551,
+      "bias": -0.6092068965517242,
+      "coverage90": 0.9310344827586207,
+      "mean_width": 5.335086206896554,
+      "country_equal_mae": 0.9220365853658536
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "model": "constant",
+      "n": 116,
+      "countries": 41,
+      "mae": 1.1512758620689656,
+      "bias": -1.079448275862069,
+      "coverage90": 0.9655172413793104,
+      "mean_width": 5.997655172413792,
+      "country_equal_mae": 1.098052845528455
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "model": "modern_only",
+      "n": 116,
+      "countries": 41,
+      "mae": 0.8597619985806781,
+      "bias": 0.1482495287900287,
+      "coverage90": 0.9051724137931034,
+      "mean_width": 3.3622877812385688,
+      "country_equal_mae": 0.8741182460224924
+    },
+    {
+      "target": "fertility",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 116,
+      "countries": 41,
+      "mae": 0.8600494615739807,
+      "bias": 0.294516272120145,
+      "coverage90": 0.9655172413793104,
+      "mean_width": 3.694176965315611,
+      "country_equal_mae": 0.8963095211377561
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 118,
+      "countries": 40,
+      "mae": 0.35726258813559314,
+      "bias": 0.11769302711864403,
+      "coverage90": 0.788135593220339,
+      "mean_width": 1.3799180000000002,
+      "country_equal_mae": 0.3576883791666666
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "model": "constant",
+      "n": 118,
+      "countries": 40,
+      "mae": 0.691201120338983,
+      "bias": 0.6736457,
+      "coverage90": 0.8728813559322034,
+      "mean_width": 2.430053898305085,
+      "country_equal_mae": 0.6943734433333333
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "model": "modern_only",
+      "n": 118,
+      "countries": 40,
+      "mae": 0.33810476271912315,
+      "bias": 0.02859924841492293,
+      "coverage90": 0.8559322033898306,
+      "mean_width": 1.3535097383098043,
+      "country_equal_mae": 0.33773745275031236
+    },
+    {
+      "target": "mys_female",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 118,
+      "countries": 40,
+      "mae": 0.3681117805538752,
+      "bias": 0.020543368140037852,
+      "coverage90": 0.8898305084745762,
+      "mean_width": 1.4163790554317526,
+      "country_equal_mae": 0.3677217164814611
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 113,
+      "countries": 40,
+      "mae": 0.7062138982300884,
+      "bias": 0.27447629646017685,
+      "coverage90": 0.911504424778761,
+      "mean_width": 3.4369312831858405,
+      "country_equal_mae": 0.7225345383333333
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "model": "constant",
+      "n": 113,
+      "countries": 40,
+      "mae": 1.3656030415929201,
+      "bias": 1.3624602982300884,
+      "coverage90": 0.8584070796460177,
+      "mean_width": 4.437850601769911,
+      "country_equal_mae": 1.3803404808333333
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "model": "modern_only",
+      "n": 113,
+      "countries": 40,
+      "mae": 0.5742327486832257,
+      "bias": 0.060142887743257954,
+      "coverage90": 0.8672566371681416,
+      "mean_width": 2.352938127907365,
+      "country_equal_mae": 0.5827549665597921
+    },
+    {
+      "target": "mys_female",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 113,
+      "countries": 40,
+      "mae": 0.5880710005114387,
+      "bias": 0.05350151334826259,
+      "coverage90": 0.8141592920353983,
+      "mean_width": 2.2533683183432416,
+      "country_equal_mae": 0.5963386895249879
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 35,
+      "countries": 35,
+      "mae": 1.3475498485714283,
+      "bias": 0.8538092771428571,
+      "coverage90": 0.8,
+      "mean_width": 4.907000000000007,
+      "country_equal_mae": 1.3475498485714283
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "model": "constant",
+      "n": 35,
+      "countries": 35,
+      "mae": 2.684280214285714,
+      "bias": 2.684280214285714,
+      "coverage90": 0.8,
+      "mean_width": 7.422305999999998,
+      "country_equal_mae": 2.684280214285714
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "model": "modern_only",
+      "n": 35,
+      "countries": 35,
+      "mae": 0.93732612705569,
+      "bias": 0.1232253739134251,
+      "coverage90": 0.9142857142857143,
+      "mean_width": 3.676431020031913,
+      "country_equal_mae": 0.93732612705569
+    },
+    {
+      "target": "mys_female",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 35,
+      "countries": 35,
+      "mae": 0.9310206265114339,
+      "bias": 0.12504912449606656,
+      "coverage90": 0.8857142857142857,
+      "mean_width": 3.6527815599190774,
+      "country_equal_mae": 0.9310206265114339
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 64,
+      "countries": 30,
+      "mae": 10.58474689565727,
+      "bias": 1.6741316189961037,
+      "coverage90": 0.71875,
+      "mean_width": 24.346374511719006,
+      "country_equal_mae": 11.042694137227581
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "model": "constant",
+      "n": 64,
+      "countries": 30,
+      "mae": 7.9153318604596885,
+      "bias": 5.2229709507047275,
+      "coverage90": 0.921875,
+      "mean_width": 31.8808212280274,
+      "country_equal_mae": 8.295891527610653
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "model": "modern_only",
+      "n": 64,
+      "countries": 30,
+      "mae": 7.166439148465492,
+      "bias": -1.2016448816202696,
+      "coverage90": 0.8125,
+      "mean_width": 20.565607018754587,
+      "country_equal_mae": 7.686323037194179
+    },
+    {
+      "target": "sec",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 64,
+      "countries": 30,
+      "mae": 7.147375428655253,
+      "bias": -0.8382428859966042,
+      "coverage90": 0.78125,
+      "mean_width": 20.247662340422423,
+      "country_equal_mae": 7.71245837025783
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 47,
+      "countries": 30,
+      "mae": 16.396145721016694,
+      "bias": 8.28648139160388,
+      "coverage90": 0.8936170212765957,
+      "mean_width": 57.79830737824041,
+      "country_equal_mae": 16.39149061584009
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "model": "constant",
+      "n": 47,
+      "countries": 30,
+      "mae": 12.921570183359258,
+      "bias": 12.042487190799465,
+      "coverage90": 0.9787234042553191,
+      "mean_width": 69.34374772741441,
+      "country_equal_mae": 12.706639370185291
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "model": "modern_only",
+      "n": 47,
+      "countries": 30,
+      "mae": 9.040857088863282,
+      "bias": -0.15669617486976203,
+      "coverage90": 0.9574468085106383,
+      "mean_width": 46.30257977182871,
+      "country_equal_mae": 9.113117596595977
+    },
+    {
+      "target": "sec",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 47,
+      "countries": 30,
+      "mae": 9.062516954892658,
+      "bias": 0.4248414069511447,
+      "coverage90": 0.9787234042553191,
+      "mean_width": 45.30090527133739,
+      "country_equal_mae": 9.263831440821354
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 15,
+      "countries": 12,
+      "mae": 40.46436342467881,
+      "bias": 21.755367851118944,
+      "coverage90": 0.7333333333333333,
+      "mean_width": 74.59837398528984,
+      "country_equal_mae": 36.242698665300445
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "model": "constant",
+      "n": 15,
+      "countries": 12,
+      "mae": 24.787166037829273,
+      "bias": 24.787166037829273,
+      "coverage90": 0.9333333333333333,
+      "mean_width": 127.69533029292474,
+      "country_equal_mae": 21.756271352547515
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "model": "modern_only",
+      "n": 15,
+      "countries": 12,
+      "mae": 16.25033478027327,
+      "bias": 2.6667217058474924,
+      "coverage90": 1.0,
+      "mean_width": 90.92215840633666,
+      "country_equal_mae": 15.559038951955374
+    },
+    {
+      "target": "sec",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 15,
+      "countries": 12,
+      "mae": 15.629488887633634,
+      "bias": 1.3049159745446217,
+      "coverage90": 1.0,
+      "mean_width": 92.70015698513446,
+      "country_equal_mae": 15.42434693586626
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "model": "bounded_trend",
+      "n": 124,
+      "countries": 42,
+      "mae": 2.2870967741935484,
+      "bias": -1.1032258064516134,
+      "coverage90": 0.967741935483871,
+      "mean_width": 26.461290322580613,
+      "country_equal_mae": 2.282539682539683
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "model": "constant",
+      "n": 124,
+      "countries": 42,
+      "mae": 5.300806451612903,
+      "bias": -5.118548387096774,
+      "coverage90": 0.9919354838709677,
+      "mean_width": 57.327419354838675,
+      "country_equal_mae": 5.3087301587301585
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "model": "modern_only",
+      "n": 124,
+      "countries": 42,
+      "mae": 4.551351483874584,
+      "bias": 2.98258558876454,
+      "coverage90": 0.9758064516129032,
+      "mean_width": 29.42735707619612,
+      "country_equal_mae": 4.508386684213568
+    },
+    {
+      "target": "u5mr",
+      "horizon": 5,
+      "model": "pooled_regression",
+      "n": 124,
+      "countries": 42,
+      "mae": 4.79668417934665,
+      "bias": 3.414143585578039,
+      "coverage90": 0.9838709677419355,
+      "mean_width": 34.88106732038895,
+      "country_equal_mae": 4.80423969123914
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "model": "bounded_trend",
+      "n": 123,
+      "countries": 41,
+      "mae": 5.583739837398372,
+      "bias": -2.8081300813008134,
+      "coverage90": 0.967479674796748,
+      "mean_width": 66.93333333333331,
+      "country_equal_mae": 5.583739837398372
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "model": "constant",
+      "n": 123,
+      "countries": 41,
+      "mae": 11.266666666666666,
+      "bias": -10.842276422764229,
+      "coverage90": 1.0,
+      "mean_width": 109.59999999999998,
+      "country_equal_mae": 11.266666666666667
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "model": "modern_only",
+      "n": 123,
+      "countries": 41,
+      "mae": 9.678964325380713,
+      "bias": 6.265043190246723,
+      "coverage90": 0.991869918699187,
+      "mean_width": 61.499848482138795,
+      "country_equal_mae": 9.678964325380713
+    },
+    {
+      "target": "u5mr",
+      "horizon": 10,
+      "model": "pooled_regression",
+      "n": 123,
+      "countries": 41,
+      "mae": 9.44130868707179,
+      "bias": 6.945450559193844,
+      "coverage90": 0.991869918699187,
+      "mean_width": 64.64275567074831,
+      "country_equal_mae": 9.441308687071793
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "model": "bounded_trend",
+      "n": 116,
+      "countries": 41,
+      "mae": 16.51724137931034,
+      "bias": -9.008620689655173,
+      "coverage90": 0.9827586206896551,
+      "mean_width": 166.0068965517241,
+      "country_equal_mae": 16.016666666666666
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "model": "constant",
+      "n": 116,
+      "countries": 41,
+      "mae": 25.856896551724137,
+      "bias": -25.305172413793102,
+      "coverage90": 1.0,
+      "mean_width": 232.06379310344838,
+      "country_equal_mae": 25.166260162601624
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "model": "modern_only",
+      "n": 116,
+      "countries": 41,
+      "mae": 20.897240555956554,
+      "bias": 12.071727024819571,
+      "coverage90": 1.0,
+      "mean_width": 143.99772133190365,
+      "country_equal_mae": 20.74205886299133
+    },
+    {
+      "target": "u5mr",
+      "horizon": 20,
+      "model": "pooled_regression",
+      "n": 116,
+      "countries": 41,
+      "mae": 20.603789453001355,
+      "bias": 13.261686647764062,
+      "coverage90": 0.9913793103448276,
+      "mean_width": 131.13909928498168,
+      "country_equal_mae": 20.63861308792716
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "common_windows": 499,
+  "common_countries": 167,
+  "scenarios": [
+    {
+      "stall_max_pp": 2,
+      "jump_min_pp": 10,
+      "services": {
+        "electricity": {
+          "windows": 10,
+          "countries": 10,
+          "both_others_jump": 1,
+          "decline_at_least_5pp": 0,
+          "median_change_u5mr": -22.45,
+          "median_change_fertility": -0.16699999999999998
+        },
+        "dtp3": {
+          "windows": 10,
+          "countries": 8,
+          "both_others_jump": 1,
+          "decline_at_least_5pp": 2,
+          "median_change_u5mr": -17.4,
+          "median_change_fertility": -0.517
+        },
+        "sec": {
+          "windows": 14,
+          "countries": 14,
+          "both_others_jump": 2,
+          "decline_at_least_5pp": 2,
+          "median_change_u5mr": -12.15,
+          "median_change_fertility": -0.2465
+        }
+      }
+    },
+    {
+      "stall_max_pp": 0,
+      "jump_min_pp": 10,
+      "services": {
+        "electricity": {
+          "windows": 2,
+          "countries": 2,
+          "both_others_jump": 1,
+          "decline_at_least_5pp": 0,
+          "median_change_u5mr": -22.6,
+          "median_change_fertility": -0.2565
+        },
+        "dtp3": {
+          "windows": 8,
+          "countries": 6,
+          "both_others_jump": 0,
+          "decline_at_least_5pp": 2,
+          "median_change_u5mr": -19.25,
+          "median_change_fertility": -0.517
+        },
+        "sec": {
+          "windows": 9,
+          "countries": 9,
+          "both_others_jump": 2,
+          "decline_at_least_5pp": 2,
+          "median_change_u5mr": -14.5,
+          "median_change_fertility": -0.2
+        }
+      }
+    },
+    {
+      "stall_max_pp": 2,
+      "jump_min_pp": 15,
+      "services": {
+        "electricity": {
+          "windows": 6,
+          "countries": 6,
+          "both_others_jump": 0,
+          "decline_at_least_5pp": 0,
+          "median_change_u5mr": -22.35,
+          "median_change_fertility": -0.16699999999999998
+        },
+        "dtp3": {
+          "windows": 4,
+          "countries": 4,
+          "both_others_jump": 0,
+          "decline_at_least_5pp": 1,
+          "median_change_u5mr": -17.4,
+          "median_change_fertility": -0.706
+        },
+        "sec": {
+          "windows": 8,
+          "countries": 8,
+          "both_others_jump": 0,
+          "decline_at_least_5pp": 0,
+          "median_change_u5mr": -10.8,
+          "median_change_fertility": -0.19
+        }
+      }
+    }
+  ]
+}

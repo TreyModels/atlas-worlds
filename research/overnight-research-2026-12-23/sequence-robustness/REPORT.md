@@ -1,0 +1,7 @@
+# Which threshold inversions survive all 16 specifications?
+
+The saved four-stage results vary two thresholds each for DTP3, under-five mortality, total fertility and secondary gross enrolment. This audit counts the same country and stage-pair inversion across the 16 combinations, including cases where the other stages are censored. It does not refit any models.
+
+Eight countries cross the fertility threshold before the mortality threshold in **all 16** combinations: Bhutan, Indonesia, India, Morocco, Mongolia, Nepal, Türkiye and Uzbekistan. Mongolia and Uzbekistan are partial cases under the illustrative primary thresholds. The different vaccination and schooling thresholds reuse the same underlying fertility and mortality brackets, so 16 specifications are a sensitivity grid, not 16 independent confirmations. Earlier threshold crossings do not identify the onset of decline or its cause. The CSV includes all other threshold-sensitive inversions and records the gap from the end of the earlier crossing bracket to the start of the later one.
+
+The broader literature already documents heterogeneous demographic transitions and associations between fertility, survival and schooling. The contribution supported here is a reproducible, censoring-aware map of departures from this specific four-stage ordering, with an accompanying country-source audit. Priority for this exact design has not been established, and no new causal mechanism has been identified. See the earlier literature review and the country follow-up for the supporting evidence.
