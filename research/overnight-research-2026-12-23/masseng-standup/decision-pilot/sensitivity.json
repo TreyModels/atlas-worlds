@@ -1,0 +1,218 @@
+{
+  "status": "posthoc_sensitivity_not_validation",
+  "reason": "2005 independent survey calls early NERT.2 values into question",
+  "input_sha256": "70709c02be0c13850452d38b1bd8459c835b6ae160c7490e2eae43b9fd4c9c28",
+  "results": [
+    {
+      "specification": "original",
+      "keys": [
+        [
+          "NERT.1.CP",
+          2000
+        ],
+        [
+          "NERT.1.CP",
+          2010
+        ],
+        [
+          "NERT.2.CP",
+          2000
+        ],
+        [
+          "NERT.2.CP",
+          2005
+        ],
+        [
+          "NERT.2.CP",
+          2010
+        ]
+      ],
+      "selected": "b15_bar",
+      "training_rmse_pp": 19.87240483087823,
+      "test_rmse_pp": 11.266542163169571,
+      "exact_recovery": 4,
+      "n_truths": 9,
+      "cases": [
+        {
+          "truth": "b00_bar",
+          "selected": "b00_quota35",
+          "exact": false
+        },
+        {
+          "truth": "b00_quota55",
+          "selected": "b00_bar",
+          "exact": false
+        },
+        {
+          "truth": "b00_quota35",
+          "selected": "b00_quota35",
+          "exact": true
+        },
+        {
+          "truth": "b15_bar",
+          "selected": "b15_bar",
+          "exact": true
+        },
+        {
+          "truth": "b15_quota55",
+          "selected": "b30_quota55",
+          "exact": false
+        },
+        {
+          "truth": "b15_quota35",
+          "selected": "b15_quota35",
+          "exact": true
+        },
+        {
+          "truth": "b30_bar",
+          "selected": "b15_quota35",
+          "exact": false
+        },
+        {
+          "truth": "b30_quota55",
+          "selected": "b15_quota55",
+          "exact": false
+        },
+        {
+          "truth": "b30_quota35",
+          "selected": "b30_quota35",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "specification": "exclude_early_lower",
+      "keys": [
+        [
+          "NERT.1.CP",
+          2000
+        ],
+        [
+          "NERT.1.CP",
+          2010
+        ],
+        [
+          "NERT.2.CP",
+          2010
+        ]
+      ],
+      "selected": "b15_bar",
+      "training_rmse_pp": 19.804269666072226,
+      "test_rmse_pp": 11.266542163169571,
+      "exact_recovery": 5,
+      "n_truths": 9,
+      "cases": [
+        {
+          "truth": "b00_bar",
+          "selected": "b00_quota55",
+          "exact": false
+        },
+        {
+          "truth": "b00_quota55",
+          "selected": "b00_bar",
+          "exact": false
+        },
+        {
+          "truth": "b00_quota35",
+          "selected": "b00_quota35",
+          "exact": true
+        },
+        {
+          "truth": "b15_bar",
+          "selected": "b15_bar",
+          "exact": true
+        },
+        {
+          "truth": "b15_quota55",
+          "selected": "b15_quota55",
+          "exact": true
+        },
+        {
+          "truth": "b15_quota35",
+          "selected": "b15_quota35",
+          "exact": true
+        },
+        {
+          "truth": "b30_bar",
+          "selected": "b15_quota55",
+          "exact": false
+        },
+        {
+          "truth": "b30_quota55",
+          "selected": "b30_bar",
+          "exact": false
+        },
+        {
+          "truth": "b30_quota35",
+          "selected": "b30_quota35",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "specification": "2010_only",
+      "keys": [
+        [
+          "NERT.1.CP",
+          2010
+        ],
+        [
+          "NERT.2.CP",
+          2010
+        ]
+      ],
+      "selected": "b15_bar",
+      "training_rmse_pp": 17.976221591283295,
+      "test_rmse_pp": 11.266542163169571,
+      "exact_recovery": 4,
+      "n_truths": 9,
+      "cases": [
+        {
+          "truth": "b00_bar",
+          "selected": "b00_quota55",
+          "exact": false
+        },
+        {
+          "truth": "b00_quota55",
+          "selected": "b00_bar",
+          "exact": false
+        },
+        {
+          "truth": "b00_quota35",
+          "selected": "b00_quota35",
+          "exact": true
+        },
+        {
+          "truth": "b15_bar",
+          "selected": "b30_quota55",
+          "exact": false
+        },
+        {
+          "truth": "b15_quota55",
+          "selected": "b15_quota55",
+          "exact": true
+        },
+        {
+          "truth": "b15_quota35",
+          "selected": "b15_quota35",
+          "exact": true
+        },
+        {
+          "truth": "b30_bar",
+          "selected": "b30_quota55",
+          "exact": false
+        },
+        {
+          "truth": "b30_quota55",
+          "selected": "b30_bar",
+          "exact": false
+        },
+        {
+          "truth": "b30_quota35",
+          "selected": "b30_quota35",
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

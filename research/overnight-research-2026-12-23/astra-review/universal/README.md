@@ -1,5 +1,7 @@
 # Universalization: source correction and level-mismatch bounds
 
+> **Historical-row qualification:** Exact matching confirms that the OWID download reproduces UIS's labeled `NERT` series; it does not verify that every historical row uses the same underlying construct. Cambodia's 2005 `NERT.2.CP` reports 28.46%, whereas the published 2005 DHS age-specific any-level attendance chart shows roughly 82–94% for each sex at ages 12–14. Attendance and enrolment differ, but this discrepancy requires a source audit. See the [decision pilot](../../masseng-standup/decision-pilot/REPORT.md). Do not treat the apparent 2005–2010 increase as an established any-level participation transition.
+
 ## Correction
 
 The OWID chart metadata in the archived `education-sequence/primary_net.json` and the lower and upper secondary net-enrolment extracts calls its series the share of the official-age population enrolled at the corresponding education level. Its underlying short names, however, are `total_net_enrolment_rate__{primary,lower_secondary,upper_secondary}__{female,male}__pct`. The identical original-vintage UNESCO data identify these as `NERT.{1,2,3}.{F,M}.CP`, titled **total net enrolment rate**.

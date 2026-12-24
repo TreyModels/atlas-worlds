@@ -1,0 +1,1798 @@
+{
+  "design_sha256": "1e4c7f5e075341c900a7562d0d807ea0ba56aec1f2f85f9c11ea7006b4f0a545",
+  "input_sha256": "7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca",
+  "code_sha256": {
+    "research/overnight-research-2026-12-23/masseng-standup/decision-pilot/run.py": "642a26d266b64e7cebb16539bcc2d30c54e18d9a324addaed58b762837541614",
+    "engine/countries/cambodia.py": "d854ef1001332aaf7973a092920099c78543fd1c1428481eb8758d9deebd8754",
+    "engine/eduengine/__init__.py": "f4e53bb5b473b16d55283ed63e25862837f12574975e0ae5b9fb6d227a2b5a18",
+    "engine/eduengine/core.py": "2b7484a97d64bf5f498c95003dd249241373cdc25da4c4d02d59d256df59c064",
+    "engine/eduengine/ledger.py": "09eac82854a4b47bb17e615d35cb0429ac3660c94ad50562cae2d04c65f6daad",
+    "engine/eduengine/measure.py": "e2bf52032287bb3aea49c2db2cf79879a54736379140217ddeab4f69d6a65aa6",
+    "engine/eduengine/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "engine/eduengine/modules/anchor.py": "8888d67b4c6f9042fa4e482b4b36c6820c92c46cdc1fb843b5cc7361610a90d8",
+    "engine/eduengine/modules/labour.py": "bd3eaae6c280de253c61aa3374d8524da0fc59949b5ab3c1349e5f28ec9878b0",
+    "engine/eduengine/modules/schools.py": "9b079280e0b01cc0681dfdb956b9cff8bcc82a9274f03263f209999bc7142745",
+    "engine/eduengine/modules/sdg4.py": "5ce05c8b3663f32169a8a1f8b2407e0d5418a9dca50fdd1cba1af7fb02e592be",
+    "engine/eduengine/modules/state.py": "3c5500ae9b4fc5757be574e508a31b9d8627be979edc884d94d90cea60993068",
+    "engine/eduengine/modules/tutoring.py": "4bc58c3f9da26aa8a648d6f2dcebc86713fd46cc7521076d9c44aefc12ab14c7",
+    "engine/eduengine/planning.py": "ec31452aeb6aaa13e6ecf80e5a4214bfb9ae9ad38efc2d59a89838d69c63396b",
+    "engine/eduengine/settle.py": "5de975455eb6729af9659c52222db34788424342512fe431c45e49dadb218e31",
+    "engine/eduengine/struts.py": "07b0e39010811084ddc719fdab98e8704c2d730626f5f30b2465387e698feb8d"
+  },
+  "configs": [
+    {
+      "id": "b00_bar",
+      "borrow": 0.0,
+      "gate": "bar"
+    },
+    {
+      "id": "b00_quota55",
+      "borrow": 0.0,
+      "gate": "quota55"
+    },
+    {
+      "id": "b00_quota35",
+      "borrow": 0.0,
+      "gate": "quota35"
+    },
+    {
+      "id": "b15_bar",
+      "borrow": 0.15,
+      "gate": "bar"
+    },
+    {
+      "id": "b15_quota55",
+      "borrow": 0.15,
+      "gate": "quota55"
+    },
+    {
+      "id": "b15_quota35",
+      "borrow": 0.15,
+      "gate": "quota35"
+    },
+    {
+      "id": "b30_bar",
+      "borrow": 0.3,
+      "gate": "bar"
+    },
+    {
+      "id": "b30_quota55",
+      "borrow": 0.3,
+      "gate": "quota55"
+    },
+    {
+      "id": "b30_quota35",
+      "borrow": 0.3,
+      "gate": "quota35"
+    }
+  ],
+  "trainkeys": [
+    [
+      "NERT.1.CP",
+      2000
+    ],
+    [
+      "NERT.1.CP",
+      2010
+    ],
+    [
+      "NERT.2.CP",
+      2000
+    ],
+    [
+      "NERT.2.CP",
+      2005
+    ],
+    [
+      "NERT.2.CP",
+      2010
+    ]
+  ],
+  "testkeys": [
+    [
+      "NERT.1.CP",
+      2015
+    ],
+    [
+      "NERT.1.CP",
+      2020
+    ],
+    [
+      "NERT.2.CP",
+      2015
+    ],
+    [
+      "NERT.2.CP",
+      2020
+    ]
+  ],
+  "warnings": {},
+  "failures": [],
+  "runtime_seconds": 6.24,
+  "runs": [
+    {
+      "config": "b00_bar",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 63.583333333333336
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 72.66666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 80.16666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 84.41666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 87.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 38.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 45.166666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 55.50000000000001
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 61.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 71.5
+        }
+      ]
+    },
+    {
+      "config": "b00_bar",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 64.25
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 72.75
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 78.66666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 84.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 87.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 40.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 46.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 55.333333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 64.16666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 72.66666666666667
+        }
+      ]
+    },
+    {
+      "config": "b00_bar",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 64.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 73.16666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 78.16666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 83.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 88.75
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 37.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 48.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 53.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 64.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.66666666666667
+        }
+      ]
+    },
+    {
+      "config": "b00_quota55",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 64.16666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 73.41666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 77.66666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 83.66666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 87.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 40.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 48.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 51.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 61.16666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 71.5
+        }
+      ]
+    },
+    {
+      "config": "b00_quota55",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 65.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 72.25
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 78.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 84.16666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 88.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 43.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 47.16666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 55.166666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 64.66666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.66666666666667
+        }
+      ]
+    },
+    {
+      "config": "b00_quota55",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 65.0
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 71.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 79.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 82.5
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 88.58333333333334
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 37.16666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 48.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 55.333333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 65.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 71.83333333333334
+        }
+      ]
+    },
+    {
+      "config": "b00_quota35",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 64.75
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 73.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 79.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 84.83333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 88.41666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 38.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 46.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 51.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 62.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.33333333333333
+        }
+      ]
+    },
+    {
+      "config": "b00_quota35",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 64.91666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 74.5
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 79.75
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 84.33333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 88.58333333333334
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 39.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 48.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 51.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 59.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 75.5
+        }
+      ]
+    },
+    {
+      "config": "b00_quota35",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 66.0
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 74.0
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 77.83333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 84.75
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 90.08333333333334
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 36.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 50.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 50.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 62.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 71.66666666666667
+        }
+      ]
+    },
+    {
+      "config": "b15_bar",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 70.33333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 82.83333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 86.16666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 89.5
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 92.75
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 43.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 47.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 61.16666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 63.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 74.66666666666667
+        }
+      ]
+    },
+    {
+      "config": "b15_bar",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 73.41666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.66666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 87.91666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 90.33333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 41.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 51.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 60.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 66.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 75.5
+        }
+      ]
+    },
+    {
+      "config": "b15_bar",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 71.41666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.83333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 87.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 88.5
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 92.66666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 45.50000000000001
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 45.50000000000001
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 59.166666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 66.16666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 74.66666666666667
+        }
+      ]
+    },
+    {
+      "config": "b15_quota55",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 74.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.41666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 86.41666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 90.5
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.75
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 37.16666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 53.166666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 56.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 63.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 74.16666666666667
+        }
+      ]
+    },
+    {
+      "config": "b15_quota55",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 74.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 85.5
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 92.33333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 92.75
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 41.166666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 53.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 58.666666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 64.66666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 75.66666666666667
+        }
+      ]
+    },
+    {
+      "config": "b15_quota55",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 75.33333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 83.83333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 85.91666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 89.58333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 91.58333333333334
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 45.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 56.00000000000001
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 58.166666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 66.66666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.83333333333333
+        }
+      ]
+    },
+    {
+      "config": "b15_quota35",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 75.66666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.83333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 87.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 92.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 37.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 50.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 54.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 65.66666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 78.16666666666666
+        }
+      ]
+    },
+    {
+      "config": "b15_quota35",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 75.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.83333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 87.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 92.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 94.75
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 40.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 48.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 50.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 65.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 75.83333333333333
+        }
+      ]
+    },
+    {
+      "config": "b15_quota35",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 75.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 83.41666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 86.75
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 91.58333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 40.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 47.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 51.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 66.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 76.5
+        }
+      ]
+    },
+    {
+      "config": "b30_bar",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 74.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.33333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 85.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 90.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 91.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 52.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 55.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 57.49999999999999
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 61.16666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 71.83333333333334
+        }
+      ]
+    },
+    {
+      "config": "b30_bar",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 75.66666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 85.0
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 85.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 90.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.25
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 51.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 52.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 55.666666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 63.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.33333333333333
+        }
+      ]
+    },
+    {
+      "config": "b30_bar",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 79.08333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 90.83333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 90.25
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 91.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.58333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 41.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 44.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 58.166666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 65.66666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.0
+        }
+      ]
+    },
+    {
+      "config": "b30_quota55",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 74.25
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 86.91666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 85.75
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 90.16666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 92.41666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 45.666666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 51.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 60.16666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 61.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 72.5
+        }
+      ]
+    },
+    {
+      "config": "b30_quota55",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 73.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 86.58333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 86.91666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 91.58333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 91.58333333333334
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 43.333333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 52.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 56.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 63.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.83333333333333
+        }
+      ]
+    },
+    {
+      "config": "b30_quota55",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 75.0
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 83.66666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 88.33333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 90.58333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.25
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 41.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 57.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 55.666666666666664
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 66.16666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 73.16666666666667
+        }
+      ]
+    },
+    {
+      "config": "b30_quota35",
+      "seed": 10001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 75.83333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.91666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 86.75
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 93.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 95.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 43.99999999999999
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 48.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 48.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 66.16666666666666
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 76.16666666666667
+        }
+      ]
+    },
+    {
+      "config": "b30_quota35",
+      "seed": 10002,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 77.33333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 85.91666666666666
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 88.58333333333334
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 93.33333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 95.0
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 41.833333333333336
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 48.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 49.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 61.16666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 80.16666666666666
+        }
+      ]
+    },
+    {
+      "config": "b30_quota35",
+      "seed": 20001,
+      "series": [
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2000,
+          "value_pct": 76.91666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2005,
+          "value_pct": 84.08333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2010,
+          "value_pct": 88.33333333333333
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2015,
+          "value_pct": 92.41666666666667
+        },
+        {
+          "indicator": "NERT.1.CP",
+          "year": 2020,
+          "value_pct": 93.66666666666667
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2000,
+          "value_pct": 41.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2005,
+          "value_pct": 51.83333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2010,
+          "value_pct": 50.5
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2015,
+          "value_pct": 64.33333333333333
+        },
+        {
+          "indicator": "NERT.2.CP",
+          "year": 2020,
+          "value_pct": 77.0
+        }
+      ]
+    }
+  ],
+  "status": "complete_exploratory",
+  "observed_cells": [
+    {
+      "indicator": "NERT.1.CP",
+      "year": 2000,
+      "value_pct": 89.61994934082031
+    },
+    {
+      "indicator": "NERT.1.CP",
+      "year": 2010,
+      "value_pct": 93.2565689086914
+    },
+    {
+      "indicator": "NERT.1.CP",
+      "year": 2015,
+      "value_pct": 91.70945739746094
+    },
+    {
+      "indicator": "NERT.1.CP",
+      "year": 2020,
+      "value_pct": 90.5661392211914
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "year": 2000,
+      "value_pct": 15.00314998626709
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "year": 2005,
+      "value_pct": 28.4550895690918
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "year": 2010,
+      "value_pct": 85.23417663574219
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "year": 2015,
+      "value_pct": 86.58027648925781
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "year": 2020,
+      "value_pct": 79.71118927001953
+    }
+  ],
+  "candidate_train_rmse_pp": {
+    "b00_bar": 22.639588831750043,
+    "b00_quota55": 23.76207038685338,
+    "b00_quota35": 23.402358451658777,
+    "b15_bar": 19.87240483087823,
+    "b15_quota55": 19.900683413014555,
+    "b15_quota35": 20.206249770998728,
+    "b30_bar": 23.362420489881075,
+    "b30_quota55": 20.708730280521923,
+    "b30_quota35": 21.500653919540348
+  },
+  "selected": "b15_bar",
+  "model_test_rmse_pp": 11.266542163169571,
+  "persistence_test_rmse_pp": 3.238338315754318,
+  "test_cells": [
+    {
+      "indicator": "NERT.1.CP",
+      "year": 2015,
+      "observed_pct": 91.70945739746094,
+      "model_pct": 89.91666666666666,
+      "persistence_pct": 93.2565689086914
+    },
+    {
+      "indicator": "NERT.1.CP",
+      "year": 2020,
+      "observed_pct": 90.5661392211914,
+      "model_pct": 93.125,
+      "persistence_pct": 93.2565689086914
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "year": 2015,
+      "observed_pct": 86.58027648925781,
+      "model_pct": 64.75,
+      "persistence_pct": 85.23417663574219
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "year": 2020,
+      "observed_pct": 79.71118927001953,
+      "model_pct": 75.08333333333334,
+      "persistence_pct": 85.23417663574219
+    }
+  ],
+  "recovery": {
+    "cases": [
+      {
+        "truth": "b00_bar",
+        "selected": "b00_quota35",
+        "exact": false,
+        "borrow_correct": true,
+        "gate_correct": false,
+        "test_rmse_pp": 1.8624580532189179
+      },
+      {
+        "truth": "b00_quota55",
+        "selected": "b00_bar",
+        "exact": false,
+        "borrow_correct": true,
+        "gate_correct": false,
+        "test_rmse_pp": 1.6697887424594924
+      },
+      {
+        "truth": "b00_quota35",
+        "selected": "b00_quota35",
+        "exact": true,
+        "borrow_correct": true,
+        "gate_correct": true,
+        "test_rmse_pp": 1.8342800585879235
+      },
+      {
+        "truth": "b15_bar",
+        "selected": "b15_bar",
+        "exact": true,
+        "borrow_correct": true,
+        "gate_correct": true,
+        "test_rmse_pp": 1.04851912768013
+      },
+      {
+        "truth": "b15_quota55",
+        "selected": "b30_quota55",
+        "exact": false,
+        "borrow_correct": false,
+        "gate_correct": true,
+        "test_rmse_pp": 2.1381334344079916
+      },
+      {
+        "truth": "b15_quota35",
+        "selected": "b15_quota35",
+        "exact": true,
+        "borrow_correct": true,
+        "gate_correct": true,
+        "test_rmse_pp": 0.6975278767826323
+      },
+      {
+        "truth": "b30_bar",
+        "selected": "b15_quota35",
+        "exact": false,
+        "borrow_correct": false,
+        "gate_correct": false,
+        "test_rmse_pp": 2.057443296099959
+      },
+      {
+        "truth": "b30_quota55",
+        "selected": "b15_quota55",
+        "exact": false,
+        "borrow_correct": false,
+        "gate_correct": true,
+        "test_rmse_pp": 1.3925645805890308
+      },
+      {
+        "truth": "b30_quota35",
+        "selected": "b30_quota35",
+        "exact": true,
+        "borrow_correct": true,
+        "gate_correct": true,
+        "test_rmse_pp": 1.1435583476344493
+      }
+    ],
+    "exact": 4,
+    "borrow": 6,
+    "gate": 6,
+    "n": 9
+  }
+}
