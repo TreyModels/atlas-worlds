@@ -1,0 +1,118 @@
+{
+  "label": "exploratory country-pack diagnostic; NOT blind validation or causal attribution",
+  "notes": [
+    "Unanchored in this run, but country-pack parameters, future paths and policy dates were previously specified using historical knowledge.",
+    "Model has no sex, fixed cohort size, no migration; Cambodia age ranges agree with UNICEF guidance, but UIS denominator/source alignment requires verification.",
+    "Two selected indicators and one postperiod are too few for model selection; five seeds quantify only limited simulation noise.",
+    "Observed 2015 persistence is a simple comparison, not an estimated causal counterfactual."
+  ],
+  "archive_sha256": "7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca",
+  "code_sha256": {
+    "engine/worlds.py": "2e9ec71a882755d9402b9bbcf802ce4a3aeb1f32ef4ac06ef48b97fc7340e0da",
+    "engine/countries/cambodia.py": "d854ef1001332aaf7973a092920099c78543fd1c1428481eb8758d9deebd8754",
+    "engine/eduengine/__init__.py": "f4e53bb5b473b16d55283ed63e25862837f12574975e0ae5b9fb6d227a2b5a18",
+    "engine/eduengine/core.py": "2b7484a97d64bf5f498c95003dd249241373cdc25da4c4d02d59d256df59c064",
+    "engine/eduengine/ledger.py": "09eac82854a4b47bb17e615d35cb0429ac3660c94ad50562cae2d04c65f6daad",
+    "engine/eduengine/measure.py": "e2bf52032287bb3aea49c2db2cf79879a54736379140217ddeab4f69d6a65aa6",
+    "engine/eduengine/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "engine/eduengine/modules/anchor.py": "8888d67b4c6f9042fa4e482b4b36c6820c92c46cdc1fb843b5cc7361610a90d8",
+    "engine/eduengine/modules/labour.py": "bd3eaae6c280de253c61aa3374d8524da0fc59949b5ab3c1349e5f28ec9878b0",
+    "engine/eduengine/modules/schools.py": "9b079280e0b01cc0681dfdb956b9cff8bcc82a9274f03263f209999bc7142745",
+    "engine/eduengine/modules/sdg4.py": "5ce05c8b3663f32169a8a1f8b2407e0d5418a9dca50fdd1cba1af7fb02e592be",
+    "engine/eduengine/modules/state.py": "3c5500ae9b4fc5757be574e508a31b9d8627be979edc884d94d90cea60993068",
+    "engine/eduengine/modules/tutoring.py": "4bc58c3f9da26aa8a648d6f2dcebc86713fd46cc7521076d9c44aefc12ab14c7",
+    "engine/eduengine/planning.py": "ec31452aeb6aaa13e6ecf80e5a4214bfb9ae9ad38efc2d59a89838d69c63396b",
+    "engine/eduengine/settle.py": "5de975455eb6729af9659c52222db34788424342512fe431c45e49dadb218e31",
+    "engine/eduengine/struts.py": "07b0e39010811084ddc719fdab98e8704c2d730626f5f30b2465387e698feb8d",
+    "research/overnight-research-2026-12-23/masseng-standup/cambodia_check.py": "445705203ab853ee3e97ed6855435a01094577c92246c41c6bd914acc90d4485"
+  },
+  "cohort_size": 200,
+  "seed_count": 5,
+  "warnings": {},
+  "results": [
+    {
+      "indicator": "NERT.1.CP",
+      "age_range_assumed": [
+        6,
+        11
+      ],
+      "observed_2015_pct": 91.70945739746094,
+      "observed_2020_pct": 90.5661392211914,
+      "simulated_2020_mean_pct": 92.15,
+      "simulated_seed_range_pct": [
+        91.16666666666666,
+        92.83333333333333
+      ],
+      "abs_error_of_seed_mean_pp": 1.5838607788085994,
+      "persistence_abs_error_pp": 1.1433181762695312
+    },
+    {
+      "indicator": "NERT.2.CP",
+      "age_range_assumed": [
+        12,
+        14
+      ],
+      "observed_2015_pct": 86.58027648925781,
+      "observed_2020_pct": 79.71118927001953,
+      "simulated_2020_mean_pct": 73.23333333333333,
+      "simulated_seed_range_pct": [
+        68.5,
+        75.66666666666667
+      ],
+      "abs_error_of_seed_mean_pp": 6.477855936686197,
+      "persistence_abs_error_pp": 6.869087219238281
+    }
+  ],
+  "seed_runs": [
+    {
+      "seed": 20261224,
+      "indicator": "NERT.1.CP",
+      "simulated_2020_pct": 92.33333333333333
+    },
+    {
+      "seed": 20261224,
+      "indicator": "NERT.2.CP",
+      "simulated_2020_pct": 74.83333333333333
+    },
+    {
+      "seed": 20261225,
+      "indicator": "NERT.1.CP",
+      "simulated_2020_pct": 91.58333333333334
+    },
+    {
+      "seed": 20261225,
+      "indicator": "NERT.2.CP",
+      "simulated_2020_pct": 72.33333333333334
+    },
+    {
+      "seed": 20261226,
+      "indicator": "NERT.1.CP",
+      "simulated_2020_pct": 92.83333333333333
+    },
+    {
+      "seed": 20261226,
+      "indicator": "NERT.2.CP",
+      "simulated_2020_pct": 75.66666666666667
+    },
+    {
+      "seed": 20261227,
+      "indicator": "NERT.1.CP",
+      "simulated_2020_pct": 92.83333333333333
+    },
+    {
+      "seed": 20261227,
+      "indicator": "NERT.2.CP",
+      "simulated_2020_pct": 74.83333333333333
+    },
+    {
+      "seed": 20261228,
+      "indicator": "NERT.1.CP",
+      "simulated_2020_pct": 91.16666666666666
+    },
+    {
+      "seed": 20261228,
+      "indicator": "NERT.2.CP",
+      "simulated_2020_pct": 68.5
+    }
+  ]
+}

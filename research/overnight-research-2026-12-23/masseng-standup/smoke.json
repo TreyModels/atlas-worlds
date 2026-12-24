@@ -1,0 +1,1803 @@
+{
+  "status": "synthetic_exploration_not_country_calibrated",
+  "world": "formal_loop",
+  "definitions": {
+    "any_level": "enrolled at any level within fixed age group / constant-sized cohorts; not level-specific net enrolment",
+    "completion": "model cohort completion indicator; not matched to an empirical source",
+    "seeds": "same seed IDs do not guarantee aligned random streams across scenarios"
+  },
+  "limitations": [
+    "no sex or gender",
+    "constant cohort sizes",
+    "no demographic fertility dynamics",
+    "not calibrated; no empirical holdout",
+    "no migration or rural-urban sorting",
+    "scenario differences are model-dependent and not real-world causal effects"
+  ],
+  "settings": {
+    "N_per_cohort": 200,
+    "T": 60,
+    "start_year": 1960,
+    "seed_count": 5,
+    "base_seed": 20261224,
+    "scenarios": {
+      "baseline": {},
+      "higher_credit": {
+        "borrow": 0.4
+      },
+      "quota_gates": {
+        "gates": [
+          {
+            "kind": "bar",
+            "bar": 3.0
+          },
+          {
+            "kind": "quota",
+            "share": 0.55,
+            "cut0": 7.0
+          },
+          {
+            "kind": "quota",
+            "share": 0.45,
+            "cut0": 10.0
+          },
+          {
+            "kind": "bar",
+            "bar": 11.5
+          }
+        ]
+      }
+    }
+  },
+  "environment": {
+    "python": "3.10.2",
+    "numpy": "1.24.3",
+    "scipy": "1.15.3"
+  },
+  "code_sha256": {
+    "engine/worlds.py": "2e9ec71a882755d9402b9bbcf802ce4a3aeb1f32ef4ac06ef48b97fc7340e0da",
+    "engine/eduengine/__init__.py": "f4e53bb5b473b16d55283ed63e25862837f12574975e0ae5b9fb6d227a2b5a18",
+    "engine/eduengine/core.py": "2b7484a97d64bf5f498c95003dd249241373cdc25da4c4d02d59d256df59c064",
+    "engine/eduengine/ledger.py": "09eac82854a4b47bb17e615d35cb0429ac3660c94ad50562cae2d04c65f6daad",
+    "engine/eduengine/measure.py": "e2bf52032287bb3aea49c2db2cf79879a54736379140217ddeab4f69d6a65aa6",
+    "engine/eduengine/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "engine/eduengine/modules/anchor.py": "8888d67b4c6f9042fa4e482b4b36c6820c92c46cdc1fb843b5cc7361610a90d8",
+    "engine/eduengine/modules/labour.py": "bd3eaae6c280de253c61aa3374d8524da0fc59949b5ab3c1349e5f28ec9878b0",
+    "engine/eduengine/modules/schools.py": "9b079280e0b01cc0681dfdb956b9cff8bcc82a9274f03263f209999bc7142745",
+    "engine/eduengine/modules/sdg4.py": "5ce05c8b3663f32169a8a1f8b2407e0d5418a9dca50fdd1cba1af7fb02e592be",
+    "engine/eduengine/modules/state.py": "3c5500ae9b4fc5757be574e508a31b9d8627be979edc884d94d90cea60993068",
+    "engine/eduengine/modules/tutoring.py": "4bc58c3f9da26aa8a648d6f2dcebc86713fd46cc7521076d9c44aefc12ab14c7",
+    "engine/eduengine/planning.py": "ec31452aeb6aaa13e6ecf80e5a4214bfb9ae9ad38efc2d59a89838d69c63396b",
+    "engine/eduengine/settle.py": "5de975455eb6729af9659c52222db34788424342512fe431c45e49dadb218e31",
+    "engine/eduengine/struts.py": "07b0e39010811084ddc719fdab98e8704c2d730626f5f30b2465387e698feb8d",
+    "research/overnight-research-2026-12-23/masseng-standup/run.py": "7bedf492d4e827102c44f6fc58f530bf347b0f3b80e105c26a619142a7cc1af5"
+  },
+  "warnings": {},
+  "runs": [
+    {
+      "scenario": "baseline",
+      "seed": 20261224,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7358333333333333,
+          "lower_secondary_age_any_level": 0.46166666666666667,
+          "upper_secondary_age_any_level": 0.31666666666666665,
+          "primary_completion_cohort": 0.7016666666666667,
+          "lower_completion_cohort": 0.46,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8208333333333333,
+          "lower_secondary_age_any_level": 0.5333333333333333,
+          "upper_secondary_age_any_level": 0.43500000000000005,
+          "primary_completion_cohort": 0.5516666666666666,
+          "lower_completion_cohort": 0.42833333333333334,
+          "upper_completion_cohort": 0.3,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8258333333333333,
+          "lower_secondary_age_any_level": 0.6833333333333333,
+          "upper_secondary_age_any_level": 0.495,
+          "primary_completion_cohort": 0.695,
+          "lower_completion_cohort": 0.5016666666666667,
+          "upper_completion_cohort": 0.38666666666666666,
+          "tertiary_completion_cohort": 0.2
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9375,
+          "lower_secondary_age_any_level": 0.6983333333333334,
+          "upper_secondary_age_any_level": 0.5783333333333334,
+          "primary_completion_cohort": 0.7433333333333333,
+          "lower_completion_cohort": 0.6733333333333333,
+          "upper_completion_cohort": 0.4866666666666667,
+          "tertiary_completion_cohort": 0.31666666666666665
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9425,
+          "lower_secondary_age_any_level": 0.6716666666666666,
+          "upper_secondary_age_any_level": 0.5883333333333334,
+          "primary_completion_cohort": 0.8833333333333333,
+          "lower_completion_cohort": 0.665,
+          "upper_completion_cohort": 0.5666666666666667,
+          "tertiary_completion_cohort": 0.45166666666666666
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.905,
+          "lower_secondary_age_any_level": 0.705,
+          "upper_secondary_age_any_level": 0.5916666666666667,
+          "primary_completion_cohort": 0.8666666666666667,
+          "lower_completion_cohort": 0.6366666666666667,
+          "upper_completion_cohort": 0.5816666666666667,
+          "tertiary_completion_cohort": 0.44
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9233333333333333,
+          "lower_secondary_age_any_level": 0.6983333333333334,
+          "upper_secondary_age_any_level": 0.585,
+          "primary_completion_cohort": 0.81,
+          "lower_completion_cohort": 0.6783333333333333,
+          "upper_completion_cohort": 0.5883333333333334,
+          "tertiary_completion_cohort": 0.45666666666666667
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9316666666666666,
+          "lower_secondary_age_any_level": 0.7183333333333334,
+          "upper_secondary_age_any_level": 0.5766666666666667,
+          "primary_completion_cohort": 0.85,
+          "lower_completion_cohort": 0.6716666666666666,
+          "upper_completion_cohort": 0.575,
+          "tertiary_completion_cohort": 0.4583333333333333
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9258333333333333,
+          "lower_secondary_age_any_level": 0.74,
+          "upper_secondary_age_any_level": 0.59,
+          "primary_completion_cohort": 0.8466666666666667,
+          "lower_completion_cohort": 0.695,
+          "upper_completion_cohort": 0.5716666666666667,
+          "tertiary_completion_cohort": 0.44166666666666665
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.93,
+          "lower_secondary_age_any_level": 0.7033333333333334,
+          "upper_secondary_age_any_level": 0.6133333333333333,
+          "primary_completion_cohort": 0.8583333333333333,
+          "lower_completion_cohort": 0.7083333333333334,
+          "upper_completion_cohort": 0.5816666666666667,
+          "tertiary_completion_cohort": 0.475
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.824,
+        "completion_lower": 0.667,
+        "completion_upper": 0.577,
+        "completion_tertiary": 0.463,
+        "formal_rate": 0.08629929706464691,
+        "q_pub": 0.994192355687225,
+        "tut_rate": 0.2610031410280588
+      }
+    },
+    {
+      "scenario": "baseline",
+      "seed": 20261225,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7225,
+          "lower_secondary_age_any_level": 0.4766666666666667,
+          "upper_secondary_age_any_level": 0.3616666666666667,
+          "primary_completion_cohort": 0.7083333333333334,
+          "lower_completion_cohort": 0.505,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8208333333333333,
+          "lower_secondary_age_any_level": 0.5716666666666667,
+          "upper_secondary_age_any_level": 0.3733333333333333,
+          "primary_completion_cohort": 0.545,
+          "lower_completion_cohort": 0.42833333333333334,
+          "upper_completion_cohort": 0.3433333333333333,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8525,
+          "lower_secondary_age_any_level": 0.6416666666666667,
+          "upper_secondary_age_any_level": 0.43333333333333335,
+          "primary_completion_cohort": 0.68,
+          "lower_completion_cohort": 0.5366666666666666,
+          "upper_completion_cohort": 0.3433333333333333,
+          "tertiary_completion_cohort": 0.0016666666666666668
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9433333333333334,
+          "lower_secondary_age_any_level": 0.6966666666666667,
+          "upper_secondary_age_any_level": 0.5533333333333333,
+          "primary_completion_cohort": 0.76,
+          "lower_completion_cohort": 0.6216666666666667,
+          "upper_completion_cohort": 0.43333333333333335,
+          "tertiary_completion_cohort": 0.30333333333333334
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.94,
+          "lower_secondary_age_any_level": 0.68,
+          "upper_secondary_age_any_level": 0.5633333333333334,
+          "primary_completion_cohort": 0.88,
+          "lower_completion_cohort": 0.6783333333333333,
+          "upper_completion_cohort": 0.545,
+          "tertiary_completion_cohort": 0.40166666666666667
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.925,
+          "lower_secondary_age_any_level": 0.7233333333333334,
+          "upper_secondary_age_any_level": 0.575,
+          "primary_completion_cohort": 0.8366666666666667,
+          "lower_completion_cohort": 0.6516666666666666,
+          "upper_completion_cohort": 0.5466666666666666,
+          "tertiary_completion_cohort": 0.45166666666666666
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9358333333333333,
+          "lower_secondary_age_any_level": 0.6283333333333333,
+          "upper_secondary_age_any_level": 0.5716666666666667,
+          "primary_completion_cohort": 0.8283333333333334,
+          "lower_completion_cohort": 0.695,
+          "upper_completion_cohort": 0.5633333333333334,
+          "tertiary_completion_cohort": 0.45166666666666666
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9358333333333333,
+          "lower_secondary_age_any_level": 0.6916666666666667,
+          "upper_secondary_age_any_level": 0.5616666666666666,
+          "primary_completion_cohort": 0.8566666666666667,
+          "lower_completion_cohort": 0.5933333333333334,
+          "upper_completion_cohort": 0.5666666666666667,
+          "tertiary_completion_cohort": 0.4683333333333333
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9308333333333333,
+          "lower_secondary_age_any_level": 0.7033333333333334,
+          "upper_secondary_age_any_level": 0.5733333333333334,
+          "primary_completion_cohort": 0.855,
+          "lower_completion_cohort": 0.6616666666666666,
+          "upper_completion_cohort": 0.55,
+          "tertiary_completion_cohort": 0.48333333333333334
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9416666666666667,
+          "lower_secondary_age_any_level": 0.6916666666666667,
+          "upper_secondary_age_any_level": 0.6233333333333333,
+          "primary_completion_cohort": 0.8466666666666667,
+          "lower_completion_cohort": 0.6966666666666667,
+          "upper_completion_cohort": 0.5716666666666667,
+          "tertiary_completion_cohort": 0.445
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.832,
+        "completion_lower": 0.639,
+        "completion_upper": 0.553,
+        "completion_tertiary": 0.465,
+        "formal_rate": 0.08630385175060833,
+        "q_pub": 0.9887532869001706,
+        "tut_rate": 0.254671338179579
+      }
+    },
+    {
+      "scenario": "baseline",
+      "seed": 20261226,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7125,
+          "lower_secondary_age_any_level": 0.43666666666666665,
+          "upper_secondary_age_any_level": 0.3933333333333333,
+          "primary_completion_cohort": 0.6716666666666666,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.85,
+          "lower_secondary_age_any_level": 0.535,
+          "upper_secondary_age_any_level": 0.08666666666666667,
+          "primary_completion_cohort": 0.5616666666666666,
+          "lower_completion_cohort": 0.39,
+          "upper_completion_cohort": 0.38,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.81,
+          "lower_secondary_age_any_level": 0.5883333333333334,
+          "upper_secondary_age_any_level": 0.4650000000000001,
+          "primary_completion_cohort": 0.6883333333333334,
+          "lower_completion_cohort": 0.49666666666666665,
+          "upper_completion_cohort": 0.08666666666666667,
+          "tertiary_completion_cohort": 0.025
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9358333333333333,
+          "lower_secondary_age_any_level": 0.68,
+          "upper_secondary_age_any_level": 0.525,
+          "primary_completion_cohort": 0.7,
+          "lower_completion_cohort": 0.575,
+          "upper_completion_cohort": 0.465,
+          "tertiary_completion_cohort": 0.17333333333333334
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9591666666666666,
+          "lower_secondary_age_any_level": 0.7233333333333334,
+          "upper_secondary_age_any_level": 0.5833333333333334,
+          "primary_completion_cohort": 0.85,
+          "lower_completion_cohort": 0.6366666666666667,
+          "upper_completion_cohort": 0.5233333333333333,
+          "tertiary_completion_cohort": 0.43333333333333335
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9441666666666667,
+          "lower_secondary_age_any_level": 0.7316666666666667,
+          "upper_secondary_age_any_level": 0.5716666666666667,
+          "primary_completion_cohort": 0.875,
+          "lower_completion_cohort": 0.6966666666666667,
+          "upper_completion_cohort": 0.5783333333333334,
+          "tertiary_completion_cohort": 0.4766666666666667
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.94,
+          "lower_secondary_age_any_level": 0.71,
+          "upper_secondary_age_any_level": 0.585,
+          "primary_completion_cohort": 0.86,
+          "lower_completion_cohort": 0.7083333333333334,
+          "upper_completion_cohort": 0.565,
+          "tertiary_completion_cohort": 0.47333333333333333
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9466666666666667,
+          "lower_secondary_age_any_level": 0.6933333333333334,
+          "upper_secondary_age_any_level": 0.61,
+          "primary_completion_cohort": 0.8666666666666667,
+          "lower_completion_cohort": 0.6683333333333333,
+          "upper_completion_cohort": 0.575,
+          "tertiary_completion_cohort": 0.4533333333333333
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9291666666666667,
+          "lower_secondary_age_any_level": 0.665,
+          "upper_secondary_age_any_level": 0.5816666666666667,
+          "primary_completion_cohort": 0.8816666666666667,
+          "lower_completion_cohort": 0.67,
+          "upper_completion_cohort": 0.6033333333333334,
+          "tertiary_completion_cohort": 0.48833333333333334
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.93,
+          "lower_secondary_age_any_level": 0.7016666666666667,
+          "upper_secondary_age_any_level": 0.6016666666666667,
+          "primary_completion_cohort": 0.855,
+          "lower_completion_cohort": 0.6466666666666666,
+          "upper_completion_cohort": 0.5766666666666667,
+          "tertiary_completion_cohort": 0.4683333333333333
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.852,
+        "completion_lower": 0.684,
+        "completion_upper": 0.565,
+        "completion_tertiary": 0.466,
+        "formal_rate": 0.08547243933057005,
+        "q_pub": 0.9858387969947835,
+        "tut_rate": 0.2632326653847436
+      }
+    },
+    {
+      "scenario": "baseline",
+      "seed": 20261227,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7366666666666667,
+          "lower_secondary_age_any_level": 0.4916666666666667,
+          "upper_secondary_age_any_level": 0.2849999999999999,
+          "primary_completion_cohort": 0.6966666666666667,
+          "lower_completion_cohort": 0.45,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.7908333333333334,
+          "lower_secondary_age_any_level": 0.5483333333333333,
+          "upper_secondary_age_any_level": 0.43833333333333335,
+          "primary_completion_cohort": 0.5616666666666666,
+          "lower_completion_cohort": 0.445,
+          "upper_completion_cohort": 0.27166666666666667,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8458333333333333,
+          "lower_secondary_age_any_level": 0.6183333333333333,
+          "upper_secondary_age_any_level": 0.48,
+          "primary_completion_cohort": 0.655,
+          "lower_completion_cohort": 0.52,
+          "upper_completion_cohort": 0.43,
+          "tertiary_completion_cohort": 0.265
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9291666666666667,
+          "lower_secondary_age_any_level": 0.71,
+          "upper_secondary_age_any_level": 0.5816666666666667,
+          "primary_completion_cohort": 0.7783333333333333,
+          "lower_completion_cohort": 0.59,
+          "upper_completion_cohort": 0.4766666666666667,
+          "tertiary_completion_cohort": 0.3466666666666667
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.94,
+          "lower_secondary_age_any_level": 0.6933333333333334,
+          "upper_secondary_age_any_level": 0.5716666666666667,
+          "primary_completion_cohort": 0.8416666666666667,
+          "lower_completion_cohort": 0.69,
+          "upper_completion_cohort": 0.5733333333333334,
+          "tertiary_completion_cohort": 0.41333333333333333
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9325,
+          "lower_secondary_age_any_level": 0.7216666666666667,
+          "upper_secondary_age_any_level": 0.5933333333333334,
+          "primary_completion_cohort": 0.8716666666666667,
+          "lower_completion_cohort": 0.665,
+          "upper_completion_cohort": 0.5616666666666666,
+          "tertiary_completion_cohort": 0.45
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.92,
+          "lower_secondary_age_any_level": 0.675,
+          "upper_secondary_age_any_level": 0.615,
+          "primary_completion_cohort": 0.85,
+          "lower_completion_cohort": 0.7,
+          "upper_completion_cohort": 0.5866666666666667,
+          "tertiary_completion_cohort": 0.4633333333333333
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9383333333333334,
+          "lower_secondary_age_any_level": 0.6533333333333333,
+          "upper_secondary_age_any_level": 0.5733333333333334,
+          "primary_completion_cohort": 0.835,
+          "lower_completion_cohort": 0.6466666666666666,
+          "upper_completion_cohort": 0.61,
+          "tertiary_completion_cohort": 0.505
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9166666666666666,
+          "lower_secondary_age_any_level": 0.705,
+          "upper_secondary_age_any_level": 0.6066666666666667,
+          "primary_completion_cohort": 0.8516666666666667,
+          "lower_completion_cohort": 0.615,
+          "upper_completion_cohort": 0.5666666666666667,
+          "tertiary_completion_cohort": 0.455
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9291666666666667,
+          "lower_secondary_age_any_level": 0.685,
+          "upper_secondary_age_any_level": 0.63,
+          "primary_completion_cohort": 0.85,
+          "lower_completion_cohort": 0.685,
+          "upper_completion_cohort": 0.6016666666666667,
+          "tertiary_completion_cohort": 0.43666666666666665
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.843,
+        "completion_lower": 0.661,
+        "completion_upper": 0.588,
+        "completion_tertiary": 0.469,
+        "formal_rate": 0.08550258719570544,
+        "q_pub": 0.9971672098289251,
+        "tut_rate": 0.25690487593238154
+      }
+    },
+    {
+      "scenario": "baseline",
+      "seed": 20261228,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7333333333333333,
+          "lower_secondary_age_any_level": 0.4650000000000001,
+          "upper_secondary_age_any_level": 0.32499999999999996,
+          "primary_completion_cohort": 0.715,
+          "lower_completion_cohort": 0.42,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8225,
+          "lower_secondary_age_any_level": 0.5316666666666666,
+          "upper_secondary_age_any_level": 0.3833333333333333,
+          "primary_completion_cohort": 0.5583333333333333,
+          "lower_completion_cohort": 0.42333333333333334,
+          "upper_completion_cohort": 0.2966666666666667,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8466666666666667,
+          "lower_secondary_age_any_level": 0.64,
+          "upper_secondary_age_any_level": 0.5066666666666667,
+          "primary_completion_cohort": 0.655,
+          "lower_completion_cohort": 0.505,
+          "upper_completion_cohort": 0.38,
+          "tertiary_completion_cohort": 0.295
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.93,
+          "lower_secondary_age_any_level": 0.6533333333333333,
+          "upper_secondary_age_any_level": 0.5383333333333333,
+          "primary_completion_cohort": 0.7533333333333333,
+          "lower_completion_cohort": 0.62,
+          "upper_completion_cohort": 0.49833333333333335,
+          "tertiary_completion_cohort": 0.36333333333333334
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9441666666666667,
+          "lower_secondary_age_any_level": 0.6633333333333333,
+          "upper_secondary_age_any_level": 0.5383333333333333,
+          "primary_completion_cohort": 0.85,
+          "lower_completion_cohort": 0.6233333333333333,
+          "upper_completion_cohort": 0.5283333333333333,
+          "tertiary_completion_cohort": 0.4716666666666667
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9075,
+          "lower_secondary_age_any_level": 0.735,
+          "upper_secondary_age_any_level": 0.5866666666666667,
+          "primary_completion_cohort": 0.8666666666666667,
+          "lower_completion_cohort": 0.6333333333333333,
+          "upper_completion_cohort": 0.53,
+          "tertiary_completion_cohort": 0.43666666666666665
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9175,
+          "lower_secondary_age_any_level": 0.6916666666666667,
+          "upper_secondary_age_any_level": 0.5866666666666667,
+          "primary_completion_cohort": 0.8383333333333334,
+          "lower_completion_cohort": 0.7133333333333334,
+          "upper_completion_cohort": 0.58,
+          "tertiary_completion_cohort": 0.455
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.92,
+          "lower_secondary_age_any_level": 0.7116666666666667,
+          "upper_secondary_age_any_level": 0.5783333333333334,
+          "primary_completion_cohort": 0.82,
+          "lower_completion_cohort": 0.6733333333333333,
+          "upper_completion_cohort": 0.5816666666666667,
+          "tertiary_completion_cohort": 0.4766666666666667
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9491666666666667,
+          "lower_secondary_age_any_level": 0.6566666666666666,
+          "upper_secondary_age_any_level": 0.595,
+          "primary_completion_cohort": 0.845,
+          "lower_completion_cohort": 0.6883333333333334,
+          "upper_completion_cohort": 0.5716666666666667,
+          "tertiary_completion_cohort": 0.4816666666666667
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9366666666666666,
+          "lower_secondary_age_any_level": 0.7116666666666667,
+          "upper_secondary_age_any_level": 0.5666666666666667,
+          "primary_completion_cohort": 0.8883333333333333,
+          "lower_completion_cohort": 0.6416666666666667,
+          "upper_completion_cohort": 0.5883333333333334,
+          "tertiary_completion_cohort": 0.45666666666666667
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.829,
+        "completion_lower": 0.668,
+        "completion_upper": 0.588,
+        "completion_tertiary": 0.484,
+        "formal_rate": 0.08643570716640038,
+        "q_pub": 1.000458665358629,
+        "tut_rate": 0.2556039438938443
+      }
+    },
+    {
+      "scenario": "higher_credit",
+      "seed": 20261224,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7575,
+          "lower_secondary_age_any_level": 0.49,
+          "upper_secondary_age_any_level": 0.275,
+          "primary_completion_cohort": 0.69,
+          "lower_completion_cohort": 0.515,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8325,
+          "lower_secondary_age_any_level": 0.57,
+          "upper_secondary_age_any_level": 0.41333333333333333,
+          "primary_completion_cohort": 0.5883333333333334,
+          "lower_completion_cohort": 0.46,
+          "upper_completion_cohort": 0.255,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.875,
+          "lower_secondary_age_any_level": 0.69,
+          "upper_secondary_age_any_level": 0.5033333333333333,
+          "primary_completion_cohort": 0.7033333333333334,
+          "lower_completion_cohort": 0.5533333333333333,
+          "upper_completion_cohort": 0.41,
+          "tertiary_completion_cohort": 0.25166666666666665
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9683333333333334,
+          "lower_secondary_age_any_level": 0.7433333333333333,
+          "upper_secondary_age_any_level": 0.5966666666666667,
+          "primary_completion_cohort": 0.8033333333333333,
+          "lower_completion_cohort": 0.6766666666666666,
+          "upper_completion_cohort": 0.49833333333333335,
+          "tertiary_completion_cohort": 0.36833333333333335
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9425,
+          "lower_secondary_age_any_level": 0.75,
+          "upper_secondary_age_any_level": 0.575,
+          "primary_completion_cohort": 0.9183333333333333,
+          "lower_completion_cohort": 0.7216666666666667,
+          "upper_completion_cohort": 0.595,
+          "tertiary_completion_cohort": 0.46166666666666667
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9391666666666667,
+          "lower_secondary_age_any_level": 0.6683333333333333,
+          "upper_secondary_age_any_level": 0.6083333333333333,
+          "primary_completion_cohort": 0.9,
+          "lower_completion_cohort": 0.7233333333333334,
+          "upper_completion_cohort": 0.5733333333333334,
+          "tertiary_completion_cohort": 0.4716666666666667
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.935,
+          "lower_secondary_age_any_level": 0.7266666666666667,
+          "upper_secondary_age_any_level": 0.5716666666666667,
+          "primary_completion_cohort": 0.88,
+          "lower_completion_cohort": 0.655,
+          "upper_completion_cohort": 0.5983333333333334,
+          "tertiary_completion_cohort": 0.5033333333333333
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.955,
+          "lower_secondary_age_any_level": 0.68,
+          "upper_secondary_age_any_level": 0.56,
+          "primary_completion_cohort": 0.8683333333333333,
+          "lower_completion_cohort": 0.7033333333333334,
+          "upper_completion_cohort": 0.56,
+          "tertiary_completion_cohort": 0.5166666666666667
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9533333333333334,
+          "lower_secondary_age_any_level": 0.6783333333333333,
+          "upper_secondary_age_any_level": 0.5633333333333334,
+          "primary_completion_cohort": 0.8966666666666666,
+          "lower_completion_cohort": 0.6566666666666666,
+          "upper_completion_cohort": 0.5566666666666666,
+          "tertiary_completion_cohort": 0.505
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.955,
+          "lower_secondary_age_any_level": 0.7216666666666667,
+          "upper_secondary_age_any_level": 0.5816666666666667,
+          "primary_completion_cohort": 0.9133333333333333,
+          "lower_completion_cohort": 0.66,
+          "upper_completion_cohort": 0.5616666666666666,
+          "tertiary_completion_cohort": 0.4766666666666667
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.877,
+        "completion_lower": 0.675,
+        "completion_upper": 0.578,
+        "completion_tertiary": 0.514,
+        "formal_rate": 0.08647619944629399,
+        "q_pub": 0.9967820391925682,
+        "tut_rate": 0.252322705604061
+      }
+    },
+    {
+      "scenario": "higher_credit",
+      "seed": 20261225,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7358333333333333,
+          "lower_secondary_age_any_level": 0.5016666666666667,
+          "upper_secondary_age_any_level": 0.33666666666666667,
+          "primary_completion_cohort": 0.735,
+          "lower_completion_cohort": 0.485,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8175,
+          "lower_secondary_age_any_level": 0.5816666666666667,
+          "upper_secondary_age_any_level": 0.44999999999999996,
+          "primary_completion_cohort": 0.5683333333333334,
+          "lower_completion_cohort": 0.4683333333333333,
+          "upper_completion_cohort": 0.32166666666666666,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.9066666666666666,
+          "lower_secondary_age_any_level": 0.66,
+          "upper_secondary_age_any_level": 0.5016666666666667,
+          "primary_completion_cohort": 0.7083333333333334,
+          "lower_completion_cohort": 0.5616666666666666,
+          "upper_completion_cohort": 0.43333333333333335,
+          "tertiary_completion_cohort": 0.29833333333333334
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9425,
+          "lower_secondary_age_any_level": 0.72,
+          "upper_secondary_age_any_level": 0.5866666666666667,
+          "primary_completion_cohort": 0.8483333333333334,
+          "lower_completion_cohort": 0.645,
+          "upper_completion_cohort": 0.49833333333333335,
+          "tertiary_completion_cohort": 0.3466666666666667
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9525,
+          "lower_secondary_age_any_level": 0.705,
+          "upper_secondary_age_any_level": 0.5483333333333333,
+          "primary_completion_cohort": 0.8883333333333333,
+          "lower_completion_cohort": 0.6933333333333334,
+          "upper_completion_cohort": 0.5816666666666667,
+          "tertiary_completion_cohort": 0.4683333333333333
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9416666666666667,
+          "lower_secondary_age_any_level": 0.6783333333333333,
+          "upper_secondary_age_any_level": 0.5833333333333334,
+          "primary_completion_cohort": 0.9133333333333333,
+          "lower_completion_cohort": 0.6833333333333333,
+          "upper_completion_cohort": 0.545,
+          "tertiary_completion_cohort": 0.5216666666666666
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9558333333333333,
+          "lower_secondary_age_any_level": 0.7,
+          "upper_secondary_age_any_level": 0.5633333333333334,
+          "primary_completion_cohort": 0.895,
+          "lower_completion_cohort": 0.665,
+          "upper_completion_cohort": 0.5783333333333334,
+          "tertiary_completion_cohort": 0.4716666666666667
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9416666666666667,
+          "lower_secondary_age_any_level": 0.6833333333333333,
+          "upper_secondary_age_any_level": 0.6033333333333334,
+          "primary_completion_cohort": 0.9033333333333333,
+          "lower_completion_cohort": 0.6716666666666666,
+          "upper_completion_cohort": 0.5633333333333334,
+          "tertiary_completion_cohort": 0.49166666666666664
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9458333333333333,
+          "lower_secondary_age_any_level": 0.6833333333333333,
+          "upper_secondary_age_any_level": 0.6016666666666667,
+          "primary_completion_cohort": 0.8916666666666667,
+          "lower_completion_cohort": 0.6666666666666666,
+          "upper_completion_cohort": 0.6,
+          "tertiary_completion_cohort": 0.49333333333333335
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.94,
+          "lower_secondary_age_any_level": 0.7066666666666667,
+          "upper_secondary_age_any_level": 0.5633333333333334,
+          "primary_completion_cohort": 0.8966666666666666,
+          "lower_completion_cohort": 0.6616666666666666,
+          "upper_completion_cohort": 0.5916666666666667,
+          "tertiary_completion_cohort": 0.485
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.892,
+        "completion_lower": 0.649,
+        "completion_upper": 0.569,
+        "completion_tertiary": 0.49,
+        "formal_rate": 0.085868489493524,
+        "q_pub": 0.9971480509655818,
+        "tut_rate": 0.2518930695975827
+      }
+    },
+    {
+      "scenario": "higher_credit",
+      "seed": 20261226,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7291666666666666,
+          "lower_secondary_age_any_level": 0.4916666666666667,
+          "upper_secondary_age_any_level": 0.32666666666666666,
+          "primary_completion_cohort": 0.73,
+          "lower_completion_cohort": 0.5,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.84,
+          "lower_secondary_age_any_level": 0.5733333333333334,
+          "upper_secondary_age_any_level": 0.3833333333333333,
+          "primary_completion_cohort": 0.5683333333333334,
+          "lower_completion_cohort": 0.445,
+          "upper_completion_cohort": 0.32,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8775,
+          "lower_secondary_age_any_level": 0.6733333333333333,
+          "upper_secondary_age_any_level": 0.4966666666666666,
+          "primary_completion_cohort": 0.735,
+          "lower_completion_cohort": 0.545,
+          "upper_completion_cohort": 0.37833333333333335,
+          "tertiary_completion_cohort": 0.29333333333333333
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9525,
+          "lower_secondary_age_any_level": 0.7133333333333334,
+          "upper_secondary_age_any_level": 0.5633333333333334,
+          "primary_completion_cohort": 0.7933333333333333,
+          "lower_completion_cohort": 0.6633333333333333,
+          "upper_completion_cohort": 0.49166666666666664,
+          "tertiary_completion_cohort": 0.3466666666666667
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9525,
+          "lower_secondary_age_any_level": 0.7283333333333334,
+          "upper_secondary_age_any_level": 0.5833333333333334,
+          "primary_completion_cohort": 0.9116666666666666,
+          "lower_completion_cohort": 0.6916666666666667,
+          "upper_completion_cohort": 0.5566666666666666,
+          "tertiary_completion_cohort": 0.47833333333333333
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9225,
+          "lower_secondary_age_any_level": 0.6883333333333334,
+          "upper_secondary_age_any_level": 0.625,
+          "primary_completion_cohort": 0.8933333333333333,
+          "lower_completion_cohort": 0.71,
+          "upper_completion_cohort": 0.5766666666666667,
+          "tertiary_completion_cohort": 0.4666666666666667
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.96,
+          "lower_secondary_age_any_level": 0.7166666666666667,
+          "upper_secondary_age_any_level": 0.5583333333333333,
+          "primary_completion_cohort": 0.855,
+          "lower_completion_cohort": 0.655,
+          "upper_completion_cohort": 0.62,
+          "tertiary_completion_cohort": 0.5166666666666667
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9566666666666667,
+          "lower_secondary_age_any_level": 0.7566666666666667,
+          "upper_secondary_age_any_level": 0.58,
+          "primary_completion_cohort": 0.91,
+          "lower_completion_cohort": 0.6983333333333334,
+          "upper_completion_cohort": 0.555,
+          "tertiary_completion_cohort": 0.52
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9525,
+          "lower_secondary_age_any_level": 0.6983333333333334,
+          "upper_secondary_age_any_level": 0.5966666666666667,
+          "primary_completion_cohort": 0.9166666666666666,
+          "lower_completion_cohort": 0.7416666666666667,
+          "upper_completion_cohort": 0.5766666666666667,
+          "tertiary_completion_cohort": 0.47
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9466666666666667,
+          "lower_secondary_age_any_level": 0.6933333333333334,
+          "upper_secondary_age_any_level": 0.5916666666666667,
+          "primary_completion_cohort": 0.9066666666666666,
+          "lower_completion_cohort": 0.67,
+          "upper_completion_cohort": 0.5966666666666667,
+          "tertiary_completion_cohort": 0.5083333333333333
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.864,
+        "completion_lower": 0.671,
+        "completion_upper": 0.558,
+        "completion_tertiary": 0.464,
+        "formal_rate": 0.08568123315136508,
+        "q_pub": 0.9969829381933895,
+        "tut_rate": 0.2536457068891264
+      }
+    },
+    {
+      "scenario": "higher_credit",
+      "seed": 20261227,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.725,
+          "lower_secondary_age_any_level": 0.4766666666666667,
+          "upper_secondary_age_any_level": 0.3883333333333333,
+          "primary_completion_cohort": 0.73,
+          "lower_completion_cohort": 0.51,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8258333333333333,
+          "lower_secondary_age_any_level": 0.5816666666666667,
+          "upper_secondary_age_any_level": 0.45166666666666666,
+          "primary_completion_cohort": 0.5983333333333334,
+          "lower_completion_cohort": 0.43,
+          "upper_completion_cohort": 0.38333333333333336,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8333333333333334,
+          "lower_secondary_age_any_level": 0.6733333333333333,
+          "upper_secondary_age_any_level": 0.555,
+          "primary_completion_cohort": 0.6983333333333334,
+          "lower_completion_cohort": 0.555,
+          "upper_completion_cohort": 0.42333333333333334,
+          "tertiary_completion_cohort": 0.0
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9433333333333334,
+          "lower_secondary_age_any_level": 0.7133333333333334,
+          "upper_secondary_age_any_level": 0.65,
+          "primary_completion_cohort": 0.7866666666666666,
+          "lower_completion_cohort": 0.6566666666666666,
+          "upper_completion_cohort": 0.54,
+          "tertiary_completion_cohort": 0.205
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.945,
+          "lower_secondary_age_any_level": 0.725,
+          "upper_secondary_age_any_level": 0.6233333333333333,
+          "primary_completion_cohort": 0.88,
+          "lower_completion_cohort": 0.695,
+          "upper_completion_cohort": 0.6416666666666667,
+          "tertiary_completion_cohort": 0.45166666666666666
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9291666666666667,
+          "lower_secondary_age_any_level": 0.6783333333333333,
+          "upper_secondary_age_any_level": 0.6016666666666667,
+          "primary_completion_cohort": 0.8633333333333333,
+          "lower_completion_cohort": 0.7083333333333334,
+          "upper_completion_cohort": 0.6166666666666667,
+          "tertiary_completion_cohort": 0.49333333333333335
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9333333333333333,
+          "lower_secondary_age_any_level": 0.685,
+          "upper_secondary_age_any_level": 0.595,
+          "primary_completion_cohort": 0.87,
+          "lower_completion_cohort": 0.6683333333333333,
+          "upper_completion_cohort": 0.5916666666666667,
+          "tertiary_completion_cohort": 0.5233333333333333
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9391666666666667,
+          "lower_secondary_age_any_level": 0.7366666666666667,
+          "upper_secondary_age_any_level": 0.59,
+          "primary_completion_cohort": 0.8883333333333333,
+          "lower_completion_cohort": 0.6583333333333333,
+          "upper_completion_cohort": 0.5916666666666667,
+          "tertiary_completion_cohort": 0.48333333333333334
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9483333333333334,
+          "lower_secondary_age_any_level": 0.6733333333333333,
+          "upper_secondary_age_any_level": 0.5683333333333334,
+          "primary_completion_cohort": 0.89,
+          "lower_completion_cohort": 0.715,
+          "upper_completion_cohort": 0.58,
+          "tertiary_completion_cohort": 0.5133333333333333
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9633333333333334,
+          "lower_secondary_age_any_level": 0.695,
+          "upper_secondary_age_any_level": 0.5566666666666666,
+          "primary_completion_cohort": 0.8933333333333333,
+          "lower_completion_cohort": 0.655,
+          "upper_completion_cohort": 0.5633333333333334,
+          "tertiary_completion_cohort": 0.48833333333333334
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.873,
+        "completion_lower": 0.668,
+        "completion_upper": 0.587,
+        "completion_tertiary": 0.513,
+        "formal_rate": 0.08519068557863003,
+        "q_pub": 0.9900290598698104,
+        "tut_rate": 0.24994721323077596
+      }
+    },
+    {
+      "scenario": "higher_credit",
+      "seed": 20261228,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7383333333333333,
+          "lower_secondary_age_any_level": 0.46833333333333327,
+          "upper_secondary_age_any_level": 0.3383333333333334,
+          "primary_completion_cohort": 0.72,
+          "lower_completion_cohort": 0.475,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8566666666666667,
+          "lower_secondary_age_any_level": 0.585,
+          "upper_secondary_age_any_level": 0.27,
+          "primary_completion_cohort": 0.5833333333333334,
+          "lower_completion_cohort": 0.435,
+          "upper_completion_cohort": 0.32166666666666666,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8483333333333334,
+          "lower_secondary_age_any_level": 0.6933333333333334,
+          "upper_secondary_age_any_level": 0.5,
+          "primary_completion_cohort": 0.725,
+          "lower_completion_cohort": 0.56,
+          "upper_completion_cohort": 0.27,
+          "tertiary_completion_cohort": 0.2633333333333333
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9658333333333333,
+          "lower_secondary_age_any_level": 0.705,
+          "upper_secondary_age_any_level": 0.5916666666666667,
+          "primary_completion_cohort": 0.755,
+          "lower_completion_cohort": 0.6783333333333333,
+          "upper_completion_cohort": 0.495,
+          "tertiary_completion_cohort": 0.2866666666666667
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9366666666666666,
+          "lower_secondary_age_any_level": 0.72,
+          "upper_secondary_age_any_level": 0.6033333333333334,
+          "primary_completion_cohort": 0.91,
+          "lower_completion_cohort": 0.69,
+          "upper_completion_cohort": 0.59,
+          "tertiary_completion_cohort": 0.47333333333333333
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9533333333333334,
+          "lower_secondary_age_any_level": 0.7233333333333334,
+          "upper_secondary_age_any_level": 0.585,
+          "primary_completion_cohort": 0.8766666666666667,
+          "lower_completion_cohort": 0.695,
+          "upper_completion_cohort": 0.5966666666666667,
+          "tertiary_completion_cohort": 0.4766666666666667
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9366666666666666,
+          "lower_secondary_age_any_level": 0.6983333333333334,
+          "upper_secondary_age_any_level": 0.5933333333333334,
+          "primary_completion_cohort": 0.9066666666666666,
+          "lower_completion_cohort": 0.69,
+          "upper_completion_cohort": 0.5783333333333334,
+          "tertiary_completion_cohort": 0.5016666666666667
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9475,
+          "lower_secondary_age_any_level": 0.7016666666666667,
+          "upper_secondary_age_any_level": 0.5916666666666667,
+          "primary_completion_cohort": 0.8816666666666667,
+          "lower_completion_cohort": 0.6716666666666666,
+          "upper_completion_cohort": 0.5883333333333334,
+          "tertiary_completion_cohort": 0.5
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9533333333333334,
+          "lower_secondary_age_any_level": 0.69,
+          "upper_secondary_age_any_level": 0.6033333333333334,
+          "primary_completion_cohort": 0.8883333333333333,
+          "lower_completion_cohort": 0.6833333333333333,
+          "upper_completion_cohort": 0.59,
+          "tertiary_completion_cohort": 0.4866666666666667
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9591666666666666,
+          "lower_secondary_age_any_level": 0.7016666666666667,
+          "upper_secondary_age_any_level": 0.5966666666666667,
+          "primary_completion_cohort": 0.9183333333333333,
+          "lower_completion_cohort": 0.67,
+          "upper_completion_cohort": 0.5966666666666667,
+          "tertiary_completion_cohort": 0.48
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.897,
+        "completion_lower": 0.655,
+        "completion_upper": 0.579,
+        "completion_tertiary": 0.485,
+        "formal_rate": 0.08531636438346485,
+        "q_pub": 0.9939723004783524,
+        "tut_rate": 0.251073927870082
+      }
+    },
+    {
+      "scenario": "quota_gates",
+      "seed": 20261224,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7091666666666666,
+          "lower_secondary_age_any_level": 0.4733333333333334,
+          "upper_secondary_age_any_level": 0.3816666666666666,
+          "primary_completion_cohort": 0.6983333333333334,
+          "lower_completion_cohort": 0.445,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8383333333333334,
+          "lower_secondary_age_any_level": 0.5283333333333333,
+          "upper_secondary_age_any_level": 0.3983333333333333,
+          "primary_completion_cohort": 0.5316666666666666,
+          "lower_completion_cohort": 0.44,
+          "upper_completion_cohort": 0.36666666666666664,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.825,
+          "lower_secondary_age_any_level": 0.6783333333333333,
+          "upper_secondary_age_any_level": 0.4833333333333334,
+          "primary_completion_cohort": 0.7083333333333334,
+          "lower_completion_cohort": 0.49833333333333335,
+          "upper_completion_cohort": 0.37666666666666665,
+          "tertiary_completion_cohort": 0.0
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9333333333333333,
+          "lower_secondary_age_any_level": 0.6466666666666666,
+          "upper_secondary_age_any_level": 0.5066666666666667,
+          "primary_completion_cohort": 0.75,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.25833333333333336
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.935,
+          "lower_secondary_age_any_level": 0.6183333333333333,
+          "upper_secondary_age_any_level": 0.4766666666666667,
+          "primary_completion_cohort": 0.8583333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.37
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9283333333333333,
+          "lower_secondary_age_any_level": 0.66,
+          "upper_secondary_age_any_level": 0.4766666666666667,
+          "primary_completion_cohort": 0.8566666666666667,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.35833333333333334
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9475,
+          "lower_secondary_age_any_level": 0.655,
+          "upper_secondary_age_any_level": 0.49,
+          "primary_completion_cohort": 0.845,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.37
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9375,
+          "lower_secondary_age_any_level": 0.65,
+          "upper_secondary_age_any_level": 0.48,
+          "primary_completion_cohort": 0.8733333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.38166666666666665
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.945,
+          "lower_secondary_age_any_level": 0.6,
+          "upper_secondary_age_any_level": 0.4866666666666667,
+          "primary_completion_cohort": 0.855,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.37
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9475,
+          "lower_secondary_age_any_level": 0.605,
+          "upper_secondary_age_any_level": 0.4916666666666667,
+          "primary_completion_cohort": 0.8766666666666667,
+          "lower_completion_cohort": 0.5416666666666666,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.3566666666666667
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.857,
+        "completion_lower": 0.55,
+        "completion_upper": 0.45,
+        "completion_tertiary": 0.368,
+        "formal_rate": 0.09066278852569114,
+        "q_pub": 1.0219528537366906,
+        "tut_rate": 0.42728169178503117
+      }
+    },
+    {
+      "scenario": "quota_gates",
+      "seed": 20261225,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7483333333333333,
+          "lower_secondary_age_any_level": 0.4716666666666667,
+          "upper_secondary_age_any_level": 0.29166666666666674,
+          "primary_completion_cohort": 0.705,
+          "lower_completion_cohort": 0.46,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8416666666666667,
+          "lower_secondary_age_any_level": 0.5366666666666666,
+          "upper_secondary_age_any_level": 0.3916666666666666,
+          "primary_completion_cohort": 0.5633333333333334,
+          "lower_completion_cohort": 0.44166666666666665,
+          "upper_completion_cohort": 0.2916666666666667,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8225,
+          "lower_secondary_age_any_level": 0.6116666666666667,
+          "upper_secondary_age_any_level": 0.5183333333333333,
+          "primary_completion_cohort": 0.7316666666666667,
+          "lower_completion_cohort": 0.515,
+          "upper_completion_cohort": 0.355,
+          "tertiary_completion_cohort": 0.0
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9475,
+          "lower_secondary_age_any_level": 0.625,
+          "upper_secondary_age_any_level": 0.5216666666666666,
+          "primary_completion_cohort": 0.75,
+          "lower_completion_cohort": 0.545,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.17166666666666666
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9408333333333333,
+          "lower_secondary_age_any_level": 0.665,
+          "upper_secondary_age_any_level": 0.5066666666666667,
+          "primary_completion_cohort": 0.8633333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.395
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9425,
+          "lower_secondary_age_any_level": 0.7016666666666667,
+          "upper_secondary_age_any_level": 0.4933333333333334,
+          "primary_completion_cohort": 0.8483333333333334,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.39
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.94,
+          "lower_secondary_age_any_level": 0.6316666666666667,
+          "upper_secondary_age_any_level": 0.5066666666666667,
+          "primary_completion_cohort": 0.85,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.375
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9516666666666667,
+          "lower_secondary_age_any_level": 0.65,
+          "upper_secondary_age_any_level": 0.4783333333333333,
+          "primary_completion_cohort": 0.8683333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.38166666666666665
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9466666666666667,
+          "lower_secondary_age_any_level": 0.6583333333333333,
+          "upper_secondary_age_any_level": 0.45999999999999996,
+          "primary_completion_cohort": 0.8683333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.36
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9466666666666667,
+          "lower_secondary_age_any_level": 0.635,
+          "upper_secondary_age_any_level": 0.5,
+          "primary_completion_cohort": 0.8633333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.44666666666666666,
+          "tertiary_completion_cohort": 0.38666666666666666
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.862,
+        "completion_lower": 0.551,
+        "completion_upper": 0.45,
+        "completion_tertiary": 0.364,
+        "formal_rate": 0.09105395288789103,
+        "q_pub": 1.0265095884887603,
+        "tut_rate": 0.4218536763264238
+      }
+    },
+    {
+      "scenario": "quota_gates",
+      "seed": 20261226,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7333333333333333,
+          "lower_secondary_age_any_level": 0.42999999999999994,
+          "upper_secondary_age_any_level": 0.3666666666666667,
+          "primary_completion_cohort": 0.69,
+          "lower_completion_cohort": 0.5,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8433333333333334,
+          "lower_secondary_age_any_level": 0.535,
+          "upper_secondary_age_any_level": 0.3683333333333334,
+          "primary_completion_cohort": 0.5783333333333334,
+          "lower_completion_cohort": 0.395,
+          "upper_completion_cohort": 0.35,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.825,
+          "lower_secondary_age_any_level": 0.685,
+          "upper_secondary_age_any_level": 0.4916666666666667,
+          "primary_completion_cohort": 0.72,
+          "lower_completion_cohort": 0.515,
+          "upper_completion_cohort": 0.3516666666666667,
+          "tertiary_completion_cohort": 0.0
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9383333333333334,
+          "lower_secondary_age_any_level": 0.6816666666666666,
+          "upper_secondary_age_any_level": 0.49,
+          "primary_completion_cohort": 0.735,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.23166666666666666
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.945,
+          "lower_secondary_age_any_level": 0.6966666666666667,
+          "upper_secondary_age_any_level": 0.5166666666666667,
+          "primary_completion_cohort": 0.8366666666666667,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.38166666666666665
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.93,
+          "lower_secondary_age_any_level": 0.6516666666666666,
+          "upper_secondary_age_any_level": 0.4883333333333333,
+          "primary_completion_cohort": 0.8466666666666667,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.36333333333333334
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9383333333333334,
+          "lower_secondary_age_any_level": 0.6333333333333333,
+          "upper_secondary_age_any_level": 0.4783333333333333,
+          "primary_completion_cohort": 0.835,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.3883333333333333
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9383333333333334,
+          "lower_secondary_age_any_level": 0.6816666666666666,
+          "upper_secondary_age_any_level": 0.49,
+          "primary_completion_cohort": 0.8466666666666667,
+          "lower_completion_cohort": 0.5383333333333333,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.38666666666666666
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9416666666666667,
+          "lower_secondary_age_any_level": 0.645,
+          "upper_secondary_age_any_level": 0.4833333333333334,
+          "primary_completion_cohort": 0.8566666666666667,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.36
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9316666666666666,
+          "lower_secondary_age_any_level": 0.635,
+          "upper_secondary_age_any_level": 0.4933333333333334,
+          "primary_completion_cohort": 0.8633333333333333,
+          "lower_completion_cohort": 0.5516666666666666,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.395
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.842,
+        "completion_lower": 0.543,
+        "completion_upper": 0.45,
+        "completion_tertiary": 0.364,
+        "formal_rate": 0.09148626226563748,
+        "q_pub": 1.0302938600263842,
+        "tut_rate": 0.4327523509786296
+      }
+    },
+    {
+      "scenario": "quota_gates",
+      "seed": 20261227,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7533333333333333,
+          "lower_secondary_age_any_level": 0.45166666666666666,
+          "upper_secondary_age_any_level": 0.3483333333333334,
+          "primary_completion_cohort": 0.705,
+          "lower_completion_cohort": 0.51,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.845,
+          "lower_secondary_age_any_level": 0.5766666666666667,
+          "upper_secondary_age_any_level": 0.3566666666666667,
+          "primary_completion_cohort": 0.585,
+          "lower_completion_cohort": 0.435,
+          "upper_completion_cohort": 0.34,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8458333333333333,
+          "lower_secondary_age_any_level": 0.6866666666666666,
+          "upper_secondary_age_any_level": 0.41666666666666674,
+          "primary_completion_cohort": 0.6916666666666667,
+          "lower_completion_cohort": 0.5366666666666666,
+          "upper_completion_cohort": 0.34833333333333333,
+          "tertiary_completion_cohort": 0.04
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9416666666666667,
+          "lower_secondary_age_any_level": 0.68,
+          "upper_secondary_age_any_level": 0.4716666666666667,
+          "primary_completion_cohort": 0.7533333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.41333333333333333,
+          "tertiary_completion_cohort": 0.3416666666666667
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9491666666666667,
+          "lower_secondary_age_any_level": 0.635,
+          "upper_secondary_age_any_level": 0.4733333333333334,
+          "primary_completion_cohort": 0.8566666666666667,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.40166666666666667
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.94,
+          "lower_secondary_age_any_level": 0.655,
+          "upper_secondary_age_any_level": 0.4866666666666667,
+          "primary_completion_cohort": 0.8666666666666667,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.38166666666666665
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.9375,
+          "lower_secondary_age_any_level": 0.655,
+          "upper_secondary_age_any_level": 0.4766666666666667,
+          "primary_completion_cohort": 0.87,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.39166666666666666
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9375,
+          "lower_secondary_age_any_level": 0.6466666666666666,
+          "upper_secondary_age_any_level": 0.4833333333333334,
+          "primary_completion_cohort": 0.825,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.39666666666666667
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.9333333333333333,
+          "lower_secondary_age_any_level": 0.625,
+          "upper_secondary_age_any_level": 0.46833333333333327,
+          "primary_completion_cohort": 0.8583333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.37
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9366666666666666,
+          "lower_secondary_age_any_level": 0.6366666666666667,
+          "upper_secondary_age_any_level": 0.4833333333333334,
+          "primary_completion_cohort": 0.8633333333333333,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.36
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.863,
+        "completion_lower": 0.549,
+        "completion_upper": 0.45,
+        "completion_tertiary": 0.383,
+        "formal_rate": 0.09131493995133357,
+        "q_pub": 1.0227765425225197,
+        "tut_rate": 0.4241584696602407
+      }
+    },
+    {
+      "scenario": "quota_gates",
+      "seed": 20261228,
+      "series": [
+        {
+          "year": 1971,
+          "primary_age_any_level": 0.7516666666666667,
+          "lower_secondary_age_any_level": 0.4933333333333334,
+          "upper_secondary_age_any_level": 0.28833333333333333,
+          "primary_completion_cohort": 0.6883333333333334,
+          "lower_completion_cohort": 0.44,
+          "upper_completion_cohort": null,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1976,
+          "primary_age_any_level": 0.8266666666666667,
+          "lower_secondary_age_any_level": 0.545,
+          "upper_secondary_age_any_level": 0.41333333333333333,
+          "primary_completion_cohort": 0.595,
+          "lower_completion_cohort": 0.45,
+          "upper_completion_cohort": 0.2866666666666667,
+          "tertiary_completion_cohort": null
+        },
+        {
+          "year": 1981,
+          "primary_age_any_level": 0.8258333333333333,
+          "lower_secondary_age_any_level": 0.6583333333333333,
+          "upper_secondary_age_any_level": 0.44333333333333336,
+          "primary_completion_cohort": 0.7033333333333334,
+          "lower_completion_cohort": 0.5033333333333333,
+          "upper_completion_cohort": 0.375,
+          "tertiary_completion_cohort": 0.0
+        },
+        {
+          "year": 1986,
+          "primary_age_any_level": 0.9433333333333334,
+          "lower_secondary_age_any_level": 0.6883333333333334,
+          "upper_secondary_age_any_level": 0.485,
+          "primary_completion_cohort": 0.73,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.42333333333333334,
+          "tertiary_completion_cohort": 0.3566666666666667
+        },
+        {
+          "year": 1991,
+          "primary_age_any_level": 0.9533333333333334,
+          "lower_secondary_age_any_level": 0.6783333333333333,
+          "upper_secondary_age_any_level": 0.475,
+          "primary_completion_cohort": 0.855,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.37333333333333335
+        },
+        {
+          "year": 1996,
+          "primary_age_any_level": 0.9366666666666666,
+          "lower_secondary_age_any_level": 0.6066666666666667,
+          "upper_secondary_age_any_level": 0.4816666666666667,
+          "primary_completion_cohort": 0.875,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.445,
+          "tertiary_completion_cohort": 0.3883333333333333
+        },
+        {
+          "year": 2001,
+          "primary_age_any_level": 0.93,
+          "lower_secondary_age_any_level": 0.6866666666666666,
+          "upper_secondary_age_any_level": 0.475,
+          "primary_completion_cohort": 0.8716666666666667,
+          "lower_completion_cohort": 0.5366666666666666,
+          "upper_completion_cohort": 0.4483333333333333,
+          "tertiary_completion_cohort": 0.365
+        },
+        {
+          "year": 2006,
+          "primary_age_any_level": 0.9508333333333333,
+          "lower_secondary_age_any_level": 0.6316666666666667,
+          "upper_secondary_age_any_level": 0.485,
+          "primary_completion_cohort": 0.85,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.3616666666666667
+        },
+        {
+          "year": 2011,
+          "primary_age_any_level": 0.945,
+          "lower_secondary_age_any_level": 0.65,
+          "upper_secondary_age_any_level": 0.4983333333333333,
+          "primary_completion_cohort": 0.865,
+          "lower_completion_cohort": 0.5483333333333333,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.37166666666666665
+        },
+        {
+          "year": 2016,
+          "primary_age_any_level": 0.9383333333333334,
+          "lower_secondary_age_any_level": 0.6433333333333333,
+          "upper_secondary_age_any_level": 0.4866666666666667,
+          "primary_completion_cohort": 0.84,
+          "lower_completion_cohort": 0.55,
+          "upper_completion_cohort": 0.45,
+          "tertiary_completion_cohort": 0.37666666666666665
+        }
+      ],
+      "model_summary": {
+        "completion_primary": 0.853,
+        "completion_lower": 0.543,
+        "completion_upper": 0.45,
+        "completion_tertiary": 0.375,
+        "formal_rate": 0.09150419719763396,
+        "q_pub": 1.0249296045012213,
+        "tut_rate": 0.42419805216456824
+      }
+    }
+  ]
+}
