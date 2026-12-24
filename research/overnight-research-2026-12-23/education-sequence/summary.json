@@ -1,0 +1,307 @@
+{
+  "Girls": {
+    "primary": {
+      "countries": 203,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "50": {
+          "left": 155,
+          "unresolved": 16,
+          "gap": 10,
+          "observed": 22
+        },
+        "90": {
+          "left": 77,
+          "unresolved": 48,
+          "observed": 53,
+          "gap": 25
+        }
+      },
+      "paired_duration_n": 6,
+      "median_years": 21.0
+    },
+    "lower": {
+      "countries": 191,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "50": {
+          "left": 146,
+          "unresolved": 16,
+          "gap": 10,
+          "observed": 19
+        },
+        "90": {
+          "unresolved": 68,
+          "left": 62,
+          "observed": 46,
+          "gap": 15
+        }
+      },
+      "paired_duration_n": 4,
+      "median_years": 19.0
+    },
+    "upper": {
+      "countries": 196,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "50": {
+          "left": 119,
+          "unresolved": 42,
+          "gap": 12,
+          "observed": 23
+        },
+        "90": {
+          "observed": 40,
+          "unresolved": 125,
+          "gap": 5,
+          "left": 26
+        }
+      },
+      "paired_duration_n": 1,
+      "median_years": 16
+    },
+    "tertiary": {
+      "countries": 203,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "15": {
+          "left": 73,
+          "unresolved": 60,
+          "observed": 46,
+          "gap": 24
+        },
+        "50": {
+          "unresolved": 107,
+          "observed": 53,
+          "left": 33,
+          "gap": 10
+        }
+      },
+      "paired_duration_n": 18,
+      "median_years": 14.0
+    },
+    "primary90_vs_lower50": {
+      "unresolved": 180,
+      "second": 8,
+      "first": 2
+    },
+    "lower90_vs_upper50": {
+      "unresolved": 178,
+      "second": 10,
+      "first": 1
+    },
+    "upper90_vs_tertiary15": {
+      "unresolved": 181,
+      "second": 10
+    },
+    "primary50_vs_lower50": {
+      "unresolved": 180,
+      "first": 10
+    },
+    "lower50_vs_upper50": {
+      "unresolved": 184,
+      "first": 5
+    },
+    "upper50_vs_tertiary15": {
+      "unresolved": 181,
+      "second": 4,
+      "overlap": 1,
+      "first": 5
+    },
+    "primary80_vs_lower50": {
+      "first": 5,
+      "unresolved": 176,
+      "second": 8,
+      "overlap": 1
+    },
+    "lower80_vs_upper50": {
+      "unresolved": 177,
+      "second": 6,
+      "overlap": 2,
+      "first": 4
+    },
+    "primary95_vs_lower50": {
+      "unresolved": 186,
+      "second": 3,
+      "first": 1
+    },
+    "lower95_vs_upper50": {
+      "unresolved": 182,
+      "second": 7
+    }
+  },
+  "Boys": {
+    "primary": {
+      "countries": 203,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "50": {
+          "left": 171,
+          "unresolved": 14,
+          "observed": 15,
+          "gap": 3
+        },
+        "90": {
+          "left": 79,
+          "unresolved": 46,
+          "gap": 28,
+          "observed": 50
+        }
+      },
+      "paired_duration_n": 2,
+      "median_years": 17.0
+    },
+    "lower": {
+      "countries": 191,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "50": {
+          "left": 160,
+          "unresolved": 13,
+          "gap": 9,
+          "observed": 9
+        },
+        "90": {
+          "observed": 45,
+          "unresolved": 77,
+          "left": 55,
+          "gap": 14
+        }
+      },
+      "paired_duration_n": 1,
+      "median_years": 23
+    },
+    "upper": {
+      "countries": 196,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "50": {
+          "left": 116,
+          "gap": 13,
+          "unresolved": 38,
+          "observed": 29
+        },
+        "90": {
+          "observed": 41,
+          "unresolved": 131,
+          "gap": 4,
+          "left": 20
+        }
+      },
+      "paired_duration_n": 1,
+      "median_years": 8
+    },
+    "tertiary": {
+      "countries": 203,
+      "start": 1970,
+      "end": 2025,
+      "thresholds": {
+        "15": {
+          "left": 75,
+          "unresolved": 60,
+          "observed": 52,
+          "gap": 16
+        },
+        "50": {
+          "unresolved": 133,
+          "observed": 41,
+          "left": 23,
+          "gap": 6
+        }
+      },
+      "paired_duration_n": 7,
+      "median_years": 22
+    },
+    "primary90_vs_lower50": {
+      "unresolved": 189,
+      "first": 1
+    },
+    "lower90_vs_upper50": {
+      "unresolved": 175,
+      "second": 10,
+      "overlap": 3,
+      "first": 1
+    },
+    "upper90_vs_tertiary15": {
+      "unresolved": 184,
+      "first": 1,
+      "second": 6
+    },
+    "primary50_vs_lower50": {
+      "unresolved": 184,
+      "first": 5,
+      "second": 1
+    },
+    "lower50_vs_upper50": {
+      "unresolved": 187,
+      "first": 2
+    },
+    "upper50_vs_tertiary15": {
+      "unresolved": 181,
+      "second": 4,
+      "first": 6
+    },
+    "primary80_vs_lower50": {
+      "unresolved": 186,
+      "second": 4
+    },
+    "lower80_vs_upper50": {
+      "unresolved": 172,
+      "second": 9,
+      "first": 5,
+      "overlap": 3
+    },
+    "primary95_vs_lower50": {
+      "unresolved": 188,
+      "second": 1,
+      "first": 1
+    },
+    "lower95_vs_upper50": {
+      "unresolved": 183,
+      "second": 6
+    }
+  },
+  "snapshot_2019": {
+    "Girls": {
+      "primary_lower": {
+        "matched": 93,
+        "next_mass": 91,
+        "next_mass_previous_below90": 19
+      },
+      "lower_upper": {
+        "matched": 112,
+        "next_mass": 94,
+        "next_mass_previous_below90": 28
+      },
+      "upper_tertiary": {
+        "matched": 107,
+        "next_mass": 95,
+        "next_mass_previous_below90": 52
+      }
+    },
+    "Boys": {
+      "primary_lower": {
+        "matched": 93,
+        "next_mass": 90,
+        "next_mass_previous_below90": 21
+      },
+      "lower_upper": {
+        "matched": 112,
+        "next_mass": 90,
+        "next_mass_previous_below90": 26
+      },
+      "upper_tertiary": {
+        "matched": 107,
+        "next_mass": 91,
+        "next_mass_previous_below90": 51
+      }
+    }
+  }
+}
