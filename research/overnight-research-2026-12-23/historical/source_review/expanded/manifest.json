@@ -1,0 +1,150 @@
+{
+  "retrieved_utc": "2026-12-24T02:17:06.045989+00:00",
+  "caveat": "Includes aggregates, verify metadata and underlying observations versus estimates; per_page=20000, check pagination",
+  "series": {
+    "density": {
+      "code": "EN.POP.DNST",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=1900:2025",
+      "rows": 15306,
+      "error": null
+    },
+    "dependency": {
+      "code": "SP.POP.DPND",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.DPND?format=json&per_page=20000&date=1900:2025",
+      "rows": 17196,
+      "error": null
+    },
+    "age_0_14_pct": {
+      "code": "SP.POP.0014.TO.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 17226,
+      "error": null
+    },
+    "age_65plus_pct": {
+      "code": "SP.POP.65UP.TO.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 17226,
+      "error": null
+    },
+    "income_bottom20": {
+      "code": "SI.DST.FRST.20",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.FRST.20?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received"
+    },
+    "income_second20": {
+      "code": "SI.DST.02ND.20",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.02ND.20?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18011 milliseconds with 0 bytes received"
+    },
+    "income_middle20": {
+      "code": "SI.DST.03RD.20",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.03RD.20?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18001 milliseconds with 0 bytes received"
+    },
+    "income_fourth20": {
+      "code": "SI.DST.04TH.20",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.04TH.20?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18006 milliseconds with 0 bytes received"
+    },
+    "income_top20": {
+      "code": "SI.DST.05TH.20",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.05TH.20?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received"
+    },
+    "aid_pct_gni": {
+      "code": "DT.ODA.ODAT.GN.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/DT.ODA.ODAT.GN.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18006 milliseconds with 0 bytes received"
+    },
+    "debt_pct_gni": {
+      "code": "DT.DOD.DECT.GN.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18006 milliseconds with 0 bytes received"
+    },
+    "education_spend_pct_gdp": {
+      "code": "SE.XPD.TOTL.GD.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18006 milliseconds with 0 bytes received"
+    },
+    "education_spend_pct_gov": {
+      "code": "SE.XPD.TOTL.GB.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GB.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received"
+    },
+    "female_primary_ger": {
+      "code": "SE.PRM.ENRR.FE",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SE.PRM.ENRR.FE?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18010 milliseconds with 0 bytes received"
+    },
+    "female_secondary_ger": {
+      "code": "SE.SEC.ENRR.FE",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR.FE?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received"
+    },
+    "female_tertiary_ger": {
+      "code": "SE.TER.ENRR.FE",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SE.TER.ENRR.FE?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18000 milliseconds with 0 bytes received"
+    },
+    "female_lfp": {
+      "code": "SL.TLF.CACT.FE.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18006 milliseconds with 0 bytes received"
+    },
+    "primary_pupil_teacher": {
+      "code": "SE.PRM.ENRL.TC.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SE.PRM.ENRL.TC.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18006 milliseconds with 0 bytes received"
+    },
+    "basic_water": {
+      "code": "SH.H2O.BASW.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.H2O.BASW.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18001 milliseconds with 0 bytes received"
+    },
+    "basic_sanitation": {
+      "code": "SH.STA.BASS.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.BASS.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to api.worldbank.org:443"
+    },
+    "dtp_immunization": {
+      "code": "SH.IMM.IDPT",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.IMM.IDPT?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18007 milliseconds with 0 bytes received"
+    },
+    "measles_immunization": {
+      "code": "SH.IMM.MEAS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.IMM.MEAS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18003 milliseconds with 0 bytes received"
+    },
+    "child_stunting": {
+      "code": "SH.STA.STNT.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.STA.STNT.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18011 milliseconds with 0 bytes received"
+    },
+    "health_spending_pct_gdp": {
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?format=json&per_page=20000&date=1900:2025",
+      "rows": 0,
+      "error": "curl: (28) Operation timed out after 18012 milliseconds with 0 bytes received"
+    }
+  }
+}

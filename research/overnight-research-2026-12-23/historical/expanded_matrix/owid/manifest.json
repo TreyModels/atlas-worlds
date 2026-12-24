@@ -1,0 +1,90 @@
+{
+  "water": {
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Share of the population using safely managed drinking water"
+    ],
+    "source": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (2025)",
+    "title": "Share of the population using safely managed drinking water",
+    "downloaded": "2026-12-24",
+    "total_rows": 4414,
+    "nonempty_code_value": 4414,
+    "min_year": 2000,
+    "max_year": 2024,
+    "sha256": "7b99e0d15b3aedcfefbbd72daad3787c958d1143adf8e0e561ca3c3ed0917168",
+    "note": "Country metadata filters aggregate entities in analysis. OWID data as downloaded, estimates/survey observations vary; not raw records."
+  },
+  "sanitation": {
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Share of the population using safely managed sanitation facilities"
+    ],
+    "source": "WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene (2025)",
+    "title": "Share of the population using safely managed sanitation facilities",
+    "downloaded": "2026-12-24",
+    "total_rows": 4142,
+    "nonempty_code_value": 4142,
+    "min_year": 2000,
+    "max_year": 2024,
+    "sha256": "64a7182598dfd31b76684c1cc710e241cea6c28060f6eca4734b69f97c06a0c1",
+    "note": "Country metadata filters aggregate entities in analysis. OWID data as downloaded, estimates/survey observations vary; not raw records."
+  },
+  "dtp": {
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Diphtheria/tetanus/pertussis (DTP3)"
+    ],
+    "source": "WHO & UNICEF (2026); UN, World Population Prospects (2024)",
+    "title": null,
+    "downloaded": "2026-12-24",
+    "total_rows": 9444,
+    "nonempty_code_value": 9122,
+    "min_year": 1980,
+    "max_year": 2025,
+    "sha256": "b4a537702b704909ad5e4a0377966d0919b4b8a26cdddf1090a5dc1808b95be8",
+    "note": "Country metadata filters aggregate entities in analysis. OWID data as downloaded, estimates/survey observations vary; not raw records."
+  },
+  "measles": {
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Measles, first dose (MCV1)"
+    ],
+    "source": "WHO & UNICEF (2026); UN, World Population Prospects (2024)",
+    "title": "Share of one-year-olds vaccinated against measles",
+    "downloaded": "2026-12-24",
+    "total_rows": 9318,
+    "nonempty_code_value": 8996,
+    "min_year": 1980,
+    "max_year": 2025,
+    "sha256": "520c2d63763cedd8eebc55ebe42dbc605a6fda22e696c11c3385761b9a1ab14c",
+    "note": "Country metadata filters aggregate entities in analysis. OWID data as downloaded, estimates/survey observations vary; not raw records."
+  },
+  "stunting": {
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates - Sex: both sexes",
+      "GDP per capita",
+      "Population",
+      "World region according to OWID"
+    ],
+    "source": "World Health Organization \u2013 Global Health Observatory (2026)",
+    "title": "Malnutrition: Share of children who are stunted",
+    "downloaded": "2026-12-24",
+    "total_rows": 7544,
+    "nonempty_code_value": 1130,
+    "min_year": 1983,
+    "max_year": 2024,
+    "sha256": "5a4b95eb2d2fcf3e1dded9cd0da4bb367b4d4ffa0781703d0021addec0b6151e",
+    "note": "Country metadata filters aggregate entities in analysis. OWID data as downloaded, estimates/survey observations vary; not raw records."
+  }
+}

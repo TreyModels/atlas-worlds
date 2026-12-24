@@ -1,0 +1,96 @@
+{
+  "attempts": 432,
+  "status_counts": {
+    "complete": 420,
+    "nonidentifiable": 12
+  },
+  "summary": {
+    "current_level|-5": {
+      "estimable": 36,
+      "negative": 15,
+      "negative_country_nominal": 7,
+      "negative_country_BH": 6,
+      "negative_country_BY": 3
+    },
+    "current_level|0": {
+      "estimable": 32,
+      "negative": 20,
+      "negative_country_nominal": 6,
+      "negative_country_BH": 5,
+      "negative_country_BY": 4
+    },
+    "current_level|5": {
+      "estimable": 36,
+      "negative": 21,
+      "negative_country_nominal": 10,
+      "negative_country_BH": 9,
+      "negative_country_BY": 5
+    },
+    "current_level|10": {
+      "estimable": 36,
+      "negative": 22,
+      "negative_country_nominal": 11,
+      "negative_country_BH": 9,
+      "negative_country_BY": 7
+    },
+    "forward_level|-5": {
+      "estimable": 36,
+      "negative": 12,
+      "negative_country_nominal": 4,
+      "negative_country_BH": 4,
+      "negative_country_BY": 2
+    },
+    "forward_level|0": {
+      "estimable": 32,
+      "negative": 10,
+      "negative_country_nominal": 4,
+      "negative_country_BH": 3,
+      "negative_country_BY": 3
+    },
+    "forward_level|5": {
+      "estimable": 36,
+      "negative": 21,
+      "negative_country_nominal": 9,
+      "negative_country_BH": 7,
+      "negative_country_BY": 6
+    },
+    "forward_level|10": {
+      "estimable": 36,
+      "negative": 23,
+      "negative_country_nominal": 13,
+      "negative_country_BH": 11,
+      "negative_country_BY": 7
+    },
+    "decade_change|-5": {
+      "estimable": 36,
+      "negative": 11,
+      "negative_country_nominal": 2,
+      "negative_country_BH": 1,
+      "negative_country_BY": 1
+    },
+    "decade_change|0": {
+      "estimable": 32,
+      "negative": 12,
+      "negative_country_nominal": 2,
+      "negative_country_BH": 2,
+      "negative_country_BY": 0
+    },
+    "decade_change|5": {
+      "estimable": 36,
+      "negative": 16,
+      "negative_country_nominal": 3,
+      "negative_country_BH": 3,
+      "negative_country_BY": 3
+    },
+    "decade_change|10": {
+      "estimable": 36,
+      "negative": 22,
+      "negative_country_nominal": 5,
+      "negative_country_BH": 3,
+      "negative_country_BY": 3
+    }
+  },
+  "method": "x(t-5), x(t), x(t+5), x(t+10); y(t), y(t+10), y(t+10)-y(t). Same rows across all timings/outcomes within predictor; controls income and urbanization at t; two-way joint country+decade FE with/without country trends.",
+  "family": "all estimable 18 predictors x 4 timings x 3 mortality outcomes x 2 FE models, adjusted separately for each clustering procedure",
+  "caveat": "Observational, exploratory, not causal or out-of-sample predictive evidence. Future-value placebo assesses diagnostic association only; annual overlapping intervals and cross-country dependence matter. Country-decade p-values only sensitivity, few clusters; significance differences across models are not tests of coefficient differences."
+}

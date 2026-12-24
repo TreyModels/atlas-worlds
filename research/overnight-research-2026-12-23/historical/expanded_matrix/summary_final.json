@@ -1,0 +1,109 @@
+{
+  "variables": 23,
+  "pairs": 506,
+  "expected_pairs": 506,
+  "unique_pair_ids": 506,
+  "complete_pair_index_range": true,
+  "attempts": 12144,
+  "expected_attempts": 12144,
+  "status_counts": {
+    "complete": 11267,
+    "nonidentifiable": 264,
+    "small_sample": 264,
+    "nonpositive_two_way_variance": 1,
+    "outcome_perfect_fit": 348
+  },
+  "family": "all estimable 506 ordered pairs x 4 predictor timings x 3 outcome definitions x 2 FE models, separately for each clustering method",
+  "counts": {
+    "current_level": {
+      "-5": {
+        "estimable": 902,
+        "negative": 432,
+        "negative_nominal": 138,
+        "negative_BH": 84,
+        "negative_BY": 59
+      },
+      "0": {
+        "estimable": 818,
+        "negative": 412,
+        "negative_nominal": 127,
+        "negative_BH": 89,
+        "negative_BY": 56
+      },
+      "5": {
+        "estimable": 902,
+        "negative": 445,
+        "negative_nominal": 129,
+        "negative_BH": 83,
+        "negative_BY": 48
+      },
+      "10": {
+        "estimable": 902,
+        "negative": 461,
+        "negative_nominal": 126,
+        "negative_BH": 80,
+        "negative_BY": 41
+      }
+    },
+    "forward_level": {
+      "-5": {
+        "estimable": 990,
+        "negative": 499,
+        "negative_nominal": 135,
+        "negative_BH": 88,
+        "negative_BY": 46
+      },
+      "0": {
+        "estimable": 902,
+        "negative": 435,
+        "negative_nominal": 120,
+        "negative_BH": 76,
+        "negative_BY": 45
+      },
+      "5": {
+        "estimable": 990,
+        "negative": 470,
+        "negative_nominal": 166,
+        "negative_BH": 108,
+        "negative_BY": 65
+      },
+      "10": {
+        "estimable": 990,
+        "negative": 464,
+        "negative_nominal": 174,
+        "negative_BH": 108,
+        "negative_BY": 68
+      }
+    },
+    "decade_change": {
+      "-5": {
+        "estimable": 990,
+        "negative": 510,
+        "negative_nominal": 116,
+        "negative_BH": 67,
+        "negative_BY": 35
+      },
+      "0": {
+        "estimable": 902,
+        "negative": 455,
+        "negative_nominal": 110,
+        "negative_BH": 59,
+        "negative_BY": 27
+      },
+      "5": {
+        "estimable": 990,
+        "negative": 471,
+        "negative_nominal": 110,
+        "negative_BH": 71,
+        "negative_BY": 32
+      },
+      "10": {
+        "estimable": 990,
+        "negative": 482,
+        "negative_nominal": 104,
+        "negative_BH": 63,
+        "negative_BY": 39
+      }
+    }
+  }
+}

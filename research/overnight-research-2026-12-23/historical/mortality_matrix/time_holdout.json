@@ -1,0 +1,296 @@
+{
+  "target": "u5mr(t+10) minus u5mr(t), deaths per 1000 live births",
+  "design": "train t<=1989 (endpoints <=1999); test t>=2000; same rows for baseline and augmented, countries with >=3 training rows. Baseline t mortality, income, urban, country FE and linear calendar trend; add x(t). Equal-country average MAE; positive improvement favors augmentation; 2000 paired-country bootstrap draws conditional on fitted model, no re-training in bootstrap.",
+  "limits": "Post-hoc exploratory, countries shared between train/test, target windows overlap, fixed ex-post revised data/vintages not real-time forecast; predictor-specific support and selective coverage differ; indicators are not causal effects, baseline uses controls and time not naive persistence alone; country bootstrap ignores shared shocks/training uncertainty and multiplicity.",
+  "results": [
+    {
+      "predictor": "electricity",
+      "status": "insufficient_train_or_test",
+      "train_n": 0,
+      "test_n": 0,
+      "test_countries": 0
+    },
+    {
+      "predictor": "wage_emp",
+      "status": "insufficient_train_or_test",
+      "train_n": 0,
+      "test_n": 0,
+      "test_countries": 0
+    },
+    {
+      "predictor": "lsc",
+      "status": "complete",
+      "train_n": 718,
+      "test_n": 685,
+      "test_countries": 67,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 32.711338681599386,
+      "augmented_country_mean_MAE": 32.310061638830625,
+      "MAE_improvement": 0.4012770427687711,
+      "country_bootstrap95": [
+        -0.1791150368263039,
+        0.9816244289679509
+      ]
+    },
+    {
+      "predictor": "sec",
+      "status": "complete",
+      "train_n": 1567,
+      "test_n": 1183,
+      "test_countries": 108,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 29.634974679997097,
+      "augmented_country_mean_MAE": 28.805475869764283,
+      "MAE_improvement": 0.8294988102328179,
+      "country_bootstrap95": [
+        -0.26711987599700854,
+        1.7722926142879996
+      ]
+    },
+    {
+      "predictor": "ter",
+      "status": "complete",
+      "train_n": 1309,
+      "test_n": 951,
+      "test_countries": 95,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 32.638560950139166,
+      "augmented_country_mean_MAE": 31.78217722906681,
+      "MAE_improvement": 0.8563837210723634,
+      "country_bootstrap95": [
+        0.5177436333509665,
+        1.189819591211773
+      ]
+    },
+    {
+      "predictor": "prm_cmp",
+      "status": "complete",
+      "train_n": 1010,
+      "test_n": 893,
+      "test_countries": 80,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 30.366017113496035,
+      "augmented_country_mean_MAE": 30.566704285538652,
+      "MAE_improvement": -0.20068717204261718,
+      "country_bootstrap95": [
+        -0.5272268187485303,
+        0.1133259958210921
+      ]
+    },
+    {
+      "predictor": "gdppc_log",
+      "status": "predictor_collinear",
+      "train_n": 3832,
+      "test_n": 2460,
+      "test_countries": 164
+    },
+    {
+      "predictor": "urban",
+      "status": "predictor_collinear",
+      "train_n": 3832,
+      "test_n": 2460,
+      "test_countries": 164
+    },
+    {
+      "predictor": "tax",
+      "status": "complete",
+      "train_n": 813,
+      "test_n": 673,
+      "test_countries": 50,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 7.106978423964202,
+      "augmented_country_mean_MAE": 7.16813902404899,
+      "MAE_improvement": -0.06116060008479091,
+      "country_bootstrap95": [
+        -0.20597795730151108,
+        0.08423917076088126
+      ]
+    },
+    {
+      "predictor": "agri_va",
+      "status": "complete",
+      "train_n": 2313,
+      "test_n": 1721,
+      "test_countries": 115,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 20.97012823084738,
+      "augmented_country_mean_MAE": 20.839325055930345,
+      "MAE_improvement": 0.13080317491704138,
+      "country_bootstrap95": [
+        -0.41104892333149,
+        0.6577851732938435
+      ]
+    },
+    {
+      "predictor": "emp_agri",
+      "status": "insufficient_train_or_test",
+      "train_n": 0,
+      "test_n": 0,
+      "test_countries": 0
+    },
+    {
+      "predictor": "flfp",
+      "status": "insufficient_train_or_test",
+      "train_n": 0,
+      "test_n": 0,
+      "test_countries": 0
+    },
+    {
+      "predictor": "life_exp",
+      "status": "complete",
+      "train_n": 3828,
+      "test_n": 2460,
+      "test_countries": 164,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 26.51627442742671,
+      "augmented_country_mean_MAE": 26.464830280219314,
+      "MAE_improvement": 0.0514441472073904,
+      "country_bootstrap95": [
+        0.015150260922846803,
+        0.08400693077925984
+      ]
+    },
+    {
+      "predictor": "gpi_sec",
+      "status": "complete",
+      "train_n": 1764,
+      "test_n": 1452,
+      "test_countries": 127,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 24.937324535223585,
+      "augmented_country_mean_MAE": 24.12866192422583,
+      "MAE_improvement": 0.8086626109977442,
+      "country_bootstrap95": [
+        0.44238024706179085,
+        1.1630839236969284
+      ]
+    },
+    {
+      "predictor": "gpi_ter",
+      "status": "complete",
+      "train_n": 943,
+      "test_n": 811,
+      "test_countries": 88,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 31.09379483195436,
+      "augmented_country_mean_MAE": 30.733449847717317,
+      "MAE_improvement": 0.3603449842370395,
+      "country_bootstrap95": [
+        0.008480981648901393,
+        0.6923179896084198
+      ]
+    },
+    {
+      "predictor": "fertility",
+      "status": "complete",
+      "train_n": 3830,
+      "test_n": 2460,
+      "test_countries": 164,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 26.509978741271613,
+      "augmented_country_mean_MAE": 26.77815253669056,
+      "MAE_improvement": -0.26817379541893904,
+      "country_bootstrap95": [
+        -0.5506302594849848,
+        0.04205223435474661
+      ]
+    },
+    {
+      "predictor": "mys_total",
+      "status": "complete",
+      "train_n": 530,
+      "test_n": 288,
+      "test_countries": 96,
+      "test_year_min": 2000,
+      "test_year_max": 2010,
+      "baseline_country_mean_MAE": 26.43497490526022,
+      "augmented_country_mean_MAE": 25.96955165702585,
+      "MAE_improvement": 0.4654232482343674,
+      "country_bootstrap95": [
+        -0.7408432740091128,
+        1.561524489936946
+      ]
+    },
+    {
+      "predictor": "mys_female",
+      "status": "insufficient_train_or_test",
+      "train_n": 0,
+      "test_n": 0,
+      "test_countries": 0
+    },
+    {
+      "predictor": "density",
+      "status": "complete",
+      "train_n": 3542,
+      "test_n": 2265,
+      "test_countries": 151,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 26.982276296839718,
+      "augmented_country_mean_MAE": 27.037124544325184,
+      "MAE_improvement": -0.05484824748546908,
+      "country_bootstrap95": [
+        -0.31010692836639825,
+        0.11443865101775472
+      ]
+    },
+    {
+      "predictor": "dependency",
+      "status": "complete",
+      "train_n": 3832,
+      "test_n": 2460,
+      "test_countries": 164,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 26.48548846125976,
+      "augmented_country_mean_MAE": 24.925585065007485,
+      "MAE_improvement": 1.5599033962522764,
+      "country_bootstrap95": [
+        0.6401408719272971,
+        2.6362187865658364
+      ]
+    },
+    {
+      "predictor": "age_0_14_pct",
+      "status": "complete",
+      "train_n": 3832,
+      "test_n": 2460,
+      "test_countries": 164,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 26.48548846125976,
+      "augmented_country_mean_MAE": 23.46305412175224,
+      "MAE_improvement": 3.0224343395075213,
+      "country_bootstrap95": [
+        1.6616456328219704,
+        4.428122840474077
+      ]
+    },
+    {
+      "predictor": "age_65plus_pct",
+      "status": "complete",
+      "train_n": 3832,
+      "test_n": 2460,
+      "test_countries": 164,
+      "test_year_min": 2000,
+      "test_year_max": 2014,
+      "baseline_country_mean_MAE": 26.48548846125976,
+      "augmented_country_mean_MAE": 25.322386487259482,
+      "MAE_improvement": 1.1631019740002806,
+      "country_bootstrap95": [
+        -0.4311007705918391,
+        2.8453255013814376
+      ]
+    }
+  ]
+}
