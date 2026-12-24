@@ -1,0 +1,333 @@
+{
+  "variables": [
+    "u5mr",
+    "mys_female",
+    "gdppc_log",
+    "urban",
+    "electricity",
+    "fertility"
+  ],
+  "folds": [
+    {
+      "origin": 2000,
+      "mode": "future",
+      "train": 169,
+      "test": 174,
+      "countries": 174,
+      "status": "complete"
+    },
+    {
+      "origin": 2000,
+      "mode": "held_country",
+      "train": 128,
+      "test": 38,
+      "countries": 38,
+      "status": "complete"
+    },
+    {
+      "origin": 2010,
+      "mode": "future",
+      "train": 525,
+      "test": 186,
+      "countries": 186,
+      "status": "complete"
+    },
+    {
+      "origin": 2010,
+      "mode": "held_country",
+      "train": 406,
+      "test": 40,
+      "countries": 40,
+      "status": "complete"
+    },
+    {
+      "origin": 2015,
+      "mode": "future",
+      "train": 711,
+      "test": 188,
+      "countries": 188,
+      "status": "complete"
+    },
+    {
+      "origin": 2015,
+      "mode": "held_country",
+      "train": 552,
+      "test": 40,
+      "countries": 40,
+      "status": "complete"
+    }
+  ],
+  "results": [
+    {
+      "origin": 2000,
+      "mode": "future",
+      "model": "persistence",
+      "n": 174,
+      "rmse": 17.117345172284352,
+      "bias": 10.249999999999998,
+      "coverage90": null
+    },
+    {
+      "origin": 2000,
+      "mode": "future",
+      "model": "autoregression",
+      "n": 174,
+      "rmse": 46.30360350286519,
+      "bias": 2.3426935131467017,
+      "coverage90": 0.8218390804597702
+    },
+    {
+      "origin": 2000,
+      "mode": "future",
+      "model": "economic",
+      "n": 174,
+      "rmse": 33.495218398727516,
+      "bias": 7.188702330063568,
+      "coverage90": 0.8218390804597702
+    },
+    {
+      "origin": 2000,
+      "mode": "future",
+      "model": "education_demographic",
+      "n": 174,
+      "rmse": 35.86553113337995,
+      "bias": 2.1135162227845457,
+      "coverage90": 0.8275862068965517
+    },
+    {
+      "origin": 2000,
+      "mode": "future",
+      "model": "combined",
+      "n": 174,
+      "rmse": 33.569980743578874,
+      "bias": 6.901212055748301,
+      "coverage90": 0.7931034482758621
+    },
+    {
+      "origin": 2000,
+      "mode": "held_country",
+      "model": "persistence",
+      "n": 38,
+      "rmse": 8.519683092697756,
+      "bias": 5.918421052631579,
+      "coverage90": null
+    },
+    {
+      "origin": 2000,
+      "mode": "held_country",
+      "model": "autoregression",
+      "n": 38,
+      "rmse": 17.6000153688717,
+      "bias": -11.051072323965647,
+      "coverage90": 0.7368421052631579
+    },
+    {
+      "origin": 2000,
+      "mode": "held_country",
+      "model": "economic",
+      "n": 38,
+      "rmse": 13.141231921916427,
+      "bias": -4.977229058038439,
+      "coverage90": 0.7631578947368421
+    },
+    {
+      "origin": 2000,
+      "mode": "held_country",
+      "model": "education_demographic",
+      "n": 38,
+      "rmse": 16.59968324074984,
+      "bias": -9.362048179159418,
+      "coverage90": 0.8157894736842105
+    },
+    {
+      "origin": 2000,
+      "mode": "held_country",
+      "model": "combined",
+      "n": 38,
+      "rmse": 15.213153323238222,
+      "bias": -3.6578198288560957,
+      "coverage90": 0.7894736842105263
+    },
+    {
+      "origin": 2010,
+      "mode": "future",
+      "model": "persistence",
+      "n": 186,
+      "rmse": 14.154208310718964,
+      "bias": 5.072043010752688,
+      "coverage90": null
+    },
+    {
+      "origin": 2010,
+      "mode": "future",
+      "model": "autoregression",
+      "n": 186,
+      "rmse": 18.59583621937285,
+      "bias": -6.03915164204378,
+      "coverage90": 0.8225806451612904
+    },
+    {
+      "origin": 2010,
+      "mode": "future",
+      "model": "economic",
+      "n": 186,
+      "rmse": 16.460409514759803,
+      "bias": -2.376285890315234,
+      "coverage90": 0.8064516129032258
+    },
+    {
+      "origin": 2010,
+      "mode": "future",
+      "model": "education_demographic",
+      "n": 186,
+      "rmse": 16.923317455074752,
+      "bias": -3.771127888713974,
+      "coverage90": 0.8548387096774194
+    },
+    {
+      "origin": 2010,
+      "mode": "future",
+      "model": "combined",
+      "n": 186,
+      "rmse": 17.182750916034212,
+      "bias": -1.2486948483941676,
+      "coverage90": 0.8548387096774194
+    },
+    {
+      "origin": 2010,
+      "mode": "held_country",
+      "model": "persistence",
+      "n": 40,
+      "rmse": 6.871717398147278,
+      "bias": 4.415,
+      "coverage90": null
+    },
+    {
+      "origin": 2010,
+      "mode": "held_country",
+      "model": "autoregression",
+      "n": 40,
+      "rmse": 10.073865868627582,
+      "bias": -4.923331989990541,
+      "coverage90": 0.825
+    },
+    {
+      "origin": 2010,
+      "mode": "held_country",
+      "model": "economic",
+      "n": 40,
+      "rmse": 7.781430376138671,
+      "bias": -2.389731356229274,
+      "coverage90": 0.725
+    },
+    {
+      "origin": 2010,
+      "mode": "held_country",
+      "model": "education_demographic",
+      "n": 40,
+      "rmse": 9.137697604484892,
+      "bias": -4.613628542748225,
+      "coverage90": 0.825
+    },
+    {
+      "origin": 2010,
+      "mode": "held_country",
+      "model": "combined",
+      "n": 40,
+      "rmse": 7.3547410822063535,
+      "bias": -1.7479039023119491,
+      "coverage90": 0.775
+    },
+    {
+      "origin": 2015,
+      "mode": "future",
+      "model": "persistence",
+      "n": 188,
+      "rmse": 12.170112938513359,
+      "bias": 4.344148936170213,
+      "coverage90": null
+    },
+    {
+      "origin": 2015,
+      "mode": "future",
+      "model": "autoregression",
+      "n": 188,
+      "rmse": 72.98982038755906,
+      "bias": -0.7542439724948564,
+      "coverage90": 0.7712765957446809
+    },
+    {
+      "origin": 2015,
+      "mode": "future",
+      "model": "economic",
+      "n": 188,
+      "rmse": 24.411355869635635,
+      "bias": -0.7164377489016909,
+      "coverage90": 0.8191489361702128
+    },
+    {
+      "origin": 2015,
+      "mode": "future",
+      "model": "education_demographic",
+      "n": 188,
+      "rmse": 26.11847974840237,
+      "bias": -2.2747663127765847,
+      "coverage90": 0.8351063829787234
+    },
+    {
+      "origin": 2015,
+      "mode": "future",
+      "model": "combined",
+      "n": 188,
+      "rmse": 15.226053185533788,
+      "bias": -0.7252831234340789,
+      "coverage90": 0.8138297872340425
+    },
+    {
+      "origin": 2015,
+      "mode": "held_country",
+      "model": "persistence",
+      "n": 40,
+      "rmse": 3.9030116576817955,
+      "bias": 2.415,
+      "coverage90": null
+    },
+    {
+      "origin": 2015,
+      "mode": "held_country",
+      "model": "autoregression",
+      "n": 40,
+      "rmse": 10.180469101619272,
+      "bias": -4.272305570669461,
+      "coverage90": 0.775
+    },
+    {
+      "origin": 2015,
+      "mode": "held_country",
+      "model": "economic",
+      "n": 40,
+      "rmse": 7.887139741679492,
+      "bias": -2.2322990677130403,
+      "coverage90": 0.725
+    },
+    {
+      "origin": 2015,
+      "mode": "held_country",
+      "model": "education_demographic",
+      "n": 40,
+      "rmse": 9.671099091524137,
+      "bias": -4.334856812470042,
+      "coverage90": 0.8
+    },
+    {
+      "origin": 2015,
+      "mode": "held_country",
+      "model": "combined",
+      "n": 40,
+      "rmse": 7.935012094043212,
+      "bias": -1.973191062934763,
+      "coverage90": 0.825
+    }
+  ],
+  "mc_draws": 2000
+}

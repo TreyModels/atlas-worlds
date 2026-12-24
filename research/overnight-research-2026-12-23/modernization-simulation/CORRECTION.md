@@ -1,0 +1,5 @@
+# Correction: stochastic inverse transform
+
+The original inverse function was correct for two-dimensional deterministic predictions but indexed the second dimension of three-dimensional Monte Carlo arrays as if it were the feature dimension. This transformed particular countries rather than features. Previous 21.15% wage-share and 4.76% female-schooling boundary warnings and all previous stochastic coverage results are invalid. Deterministic predictions and paired loss comparisons were unaffected.
+
+The function now indexes the final axis in both 2D and 3D; test_transforms.py confirms both round trips and that GER above 100 survives. Corrected 2,000-path results: ten-year full-system fraction wage <0.1% is 0%, schooling >25 years 0%, GER >150% 1.876%. This remains a warning, not proof of model validity. Corrected coverage is in diagnostics_model_results.json; buggy outputs preserved with suffix _buggy. Updated code run.py and diagnostics.py. Expanded source panel is pending; no new-variable comparison has yet been performed.

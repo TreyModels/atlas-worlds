@@ -1,3 +1,5 @@
+> **Correction:** Earlier stochastic boundary and coverage results in this document are invalid due to a fixed inverse-transform indexing bug. See CORRECTION.md and the corrected diagnostics JSON. Deterministic errors are unaffected.
+
 # Autonomous modernization dynamics: exploratory pilot
 
 Ran run.py using the existing six-variable aggregate panel, low-priority one-thread execution. Eight signed reduced-form transition structures include self terms and all combinations of demographic, education and economic blocks; benchmarks are persistence, constant drift, and unrestricted ridge. Five-year lagged changes are simultaneous; ten-year forecasts recursively use the simulated state without subsequent observed inputs. Train is outcomes through 2010 excluding deterministic 20% country holdout; 187 training rows and 21 held-out countries with complete 2015 and 2020 outcomes. Starting states are observed 2010. Both horizons use the same countries. One ridge penalty fixed at 1. This is one inspected split, not independent confirmation.

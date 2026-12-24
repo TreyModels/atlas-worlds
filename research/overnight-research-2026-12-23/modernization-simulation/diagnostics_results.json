@@ -1,0 +1,601 @@
+{
+  "audits": [
+    {
+      "model": "persist",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.013404761904761905,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "persist",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.0360952380952381,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "drift",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.04738095238095238,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "drift",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.18016666666666667,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "ridge",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.006238095238095238,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "ridge",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.022333333333333334,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_0",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.005285714285714286,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_0",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.015904761904761904,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_1",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.005214285714285715,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_1",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.01661904761904762,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_2",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.005333333333333333,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_2",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.015809523809523808,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_3",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.005190476190476191,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_3",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.016547619047619047,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_4",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.006071428571428571,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_4",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.018404761904761906,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_5",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.00569047619047619,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_5",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.01876190476190476,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_6",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.006047619047619047,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_6",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.018452380952380953,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_7",
+      "horizon": 5,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.00569047619047619,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    },
+    {
+      "model": "blocks_7",
+      "horizon": 10,
+      "fraction_wage_below_0_1": 0.0,
+      "fraction_wage_above_99_9": 0.0,
+      "fraction_secondary_ger_above_150": 0.01876190476190476,
+      "fraction_secondary_ger_zero": 0.0,
+      "fraction_female_schooling_above_25": 0.0
+    }
+  ],
+  "paired_country_bootstrap": [
+    {
+      "horizon": 5,
+      "variable": "fertility",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": -0.0001726477393824669,
+      "p025_p975": [
+        -0.000784801717570338,
+        0.0004486142342617451
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "fertility",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 0.019644608094657214,
+      "p025_p975": [
+        0.003746542305396397,
+        0.03734566547206713
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "fertility",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": -0.0011415214386566183,
+      "p025_p975": [
+        -0.006280847179804604,
+        0.0036192900083643893
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "mys_female",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": 0.00034315338141454867,
+      "p025_p975": [
+        -0.029619504576087866,
+        0.03247712605754398
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "mys_female",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 0.3715194400594907,
+      "p025_p975": [
+        0.199820298671035,
+        0.5541319180201323
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "mys_female",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 0.015343879960301555,
+      "p025_p975": [
+        -0.007112184680279174,
+        0.04520144250759853
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "u5mr",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": -0.7397500385307382,
+      "p025_p975": [
+        -2.303280913918259,
+        0.22125391335295733
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "u5mr",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 25.572641551010786,
+      "p025_p975": [
+        7.295253011371692,
+        49.31092753922106
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "u5mr",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": -0.1677295763413642,
+      "p025_p975": [
+        -1.4463004564042141,
+        0.7597397460416087
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "sec",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": 3.9564454999060494,
+      "p025_p975": [
+        -16.608044068782423,
+        34.44569064498637
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "sec",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 29.42659620985649,
+      "p025_p975": [
+        -35.197689033590265,
+        119.35569926171421
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "sec",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 6.587915099117465,
+      "p025_p975": [
+        -3.4360808264667786,
+        17.771813301750925
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "gdppc_log",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": 5.3934961192420364e-05,
+      "p025_p975": [
+        -4.031064768351961e-05,
+        0.0001735719758670445
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "gdppc_log",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 0.004705367224373283,
+      "p025_p975": [
+        -0.00492925713282852,
+        0.01499729804756993
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "gdppc_log",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 0.005701101064358876,
+      "p025_p975": [
+        -0.00013711842565473868,
+        0.013122794147755112
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "wage_emp",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": -0.3931384832682033,
+      "p025_p975": [
+        -1.0114387823891704,
+        0.2001904922292473
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "wage_emp",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 2.9622347165680063,
+      "p025_p975": [
+        0.9153204794718669,
+        5.188966210371885
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 5,
+      "variable": "wage_emp",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": -0.12980917100123848,
+      "p025_p975": [
+        -0.9951820688933835,
+        0.7982894301483995
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "fertility",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": -0.0006511278185426019,
+      "p025_p975": [
+        -0.0023924297697697806,
+        0.0011116831765965941
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "fertility",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 0.07107337945356833,
+      "p025_p975": [
+        0.00482954170396857,
+        0.14441429306157247
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "fertility",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 0.003958480088693741,
+      "p025_p975": [
+        -0.013439185589379577,
+        0.022717918053291136
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "mys_female",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": 0.009791204797223304,
+      "p025_p975": [
+        -0.07560218021396328,
+        0.08480886023791433
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "mys_female",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 1.3451548377687377,
+      "p025_p975": [
+        0.8389371830066744,
+        1.8873834545912984
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "mys_female",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 0.033794398135255914,
+      "p025_p975": [
+        -0.026907212420911982,
+        0.10479299938700866
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "u5mr",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": -0.5082296709997274,
+      "p025_p975": [
+        -1.7431636063843428,
+        0.5858914045590186
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "u5mr",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 67.65179934803105,
+      "p025_p975": [
+        18.88496916652686,
+        132.00349671761768
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "u5mr",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 0.14159127540733488,
+      "p025_p975": [
+        -1.5239644005021238,
+        1.7449355557065307
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "sec",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": -31.390691098806183,
+      "p025_p975": [
+        -59.499738833668914,
+        -5.80037549090178
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "sec",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": -66.02551303476591,
+      "p025_p975": [
+        -131.40903896105715,
+        4.1654748593685555
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "sec",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 24.377128784029868,
+      "p025_p975": [
+        3.471554825012043,
+        46.57137865664412
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "gdppc_log",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": 1.6014792523594598e-05,
+      "p025_p975": [
+        -0.00029573535478026933,
+        0.00034295454005185986
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "gdppc_log",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": -0.0027202300698139594,
+      "p025_p975": [
+        -0.029702078540318293,
+        0.025657206344951593
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "gdppc_log",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": 0.020488477215860963,
+      "p025_p975": [
+        0.004230406703788373,
+        0.03928828972566175
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "wage_emp",
+      "comparison": "blocks_0 minus blocks_7",
+      "mean_mse_difference": -0.9647148225384529,
+      "p025_p975": [
+        -2.579191244951862,
+        0.6262477396573487
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "wage_emp",
+      "comparison": "persist minus blocks_7",
+      "mean_mse_difference": 6.554111908952481,
+      "p025_p975": [
+        0.6372338442367983,
+        12.958783269713178
+      ],
+      "n_countries": 21
+    },
+    {
+      "horizon": 10,
+      "variable": "wage_emp",
+      "comparison": "ridge minus blocks_7",
+      "mean_mse_difference": -0.6073214375182727,
+      "p025_p975": [
+        -3.17517426441315,
+        1.6573953756001887
+      ],
+      "n_countries": 21
+    }
+  ],
+  "note": "95% bootstrap intervals on mean squared-error differences resample held-out countries; split is selected once, post hoc and small; not causality or independent confirmation."
+}

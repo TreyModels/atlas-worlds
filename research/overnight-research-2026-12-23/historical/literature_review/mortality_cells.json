@@ -1,0 +1,74 @@
+[
+  {
+    "predictor": "lsc",
+    "outcome": "u5mr",
+    "mode": "change",
+    "estimable_cells": 312,
+    "negative": 40,
+    "negative_nominal": 6,
+    "negative_BY_full_family": 0
+  },
+  {
+    "predictor": "lsc",
+    "outcome": "u5mr",
+    "mode": "level",
+    "estimable_cells": 312,
+    "negative": 271,
+    "negative_nominal": 186,
+    "negative_BY_full_family": 103
+  },
+  {
+    "predictor": "sec",
+    "outcome": "u5mr",
+    "mode": "change",
+    "estimable_cells": 312,
+    "negative": 16,
+    "negative_nominal": 0,
+    "negative_BY_full_family": 0
+  },
+  {
+    "predictor": "sec",
+    "outcome": "u5mr",
+    "mode": "level",
+    "estimable_cells": 312,
+    "negative": 280,
+    "negative_nominal": 209,
+    "negative_BY_full_family": 121
+  },
+  {
+    "predictor": "u5mr",
+    "outcome": "lsc",
+    "mode": "change",
+    "estimable_cells": 288,
+    "negative": 137,
+    "negative_nominal": 25,
+    "negative_BY_full_family": 1
+  },
+  {
+    "predictor": "u5mr",
+    "outcome": "lsc",
+    "mode": "level",
+    "estimable_cells": 288,
+    "negative": 256,
+    "negative_nominal": 197,
+    "negative_BY_full_family": 119
+  },
+  {
+    "predictor": "u5mr",
+    "outcome": "sec",
+    "mode": "change",
+    "estimable_cells": 312,
+    "negative": 168,
+    "negative_nominal": 45,
+    "negative_BY_full_family": 9
+  },
+  {
+    "predictor": "u5mr",
+    "outcome": "sec",
+    "mode": "level",
+    "estimable_cells": 312,
+    "negative": 278,
+    "negative_nominal": 190,
+    "negative_BY_full_family": 134
+  }
+]

@@ -5,9 +5,9 @@ from pathlib import Path
 root=Path('/Users/treymenefee/overnight-research-local');p=root/'development-bundle/bundle.py';s=p.read_text();s=s[:s.index('prev=d.copy()')];g={'__file__':str(p)};exec(compile(s,str(p),'exec'),g);d=g['d'];O=Path(__file__).parent
 V=['fertility','mys_female','u5mr','sec','gdppc_log','wage_emp'];J={v:i for i,v in enumerate(V)}
 def trans(a):
- a=a.copy();a[:,:4]=np.log1p(np.maximum(a[:,:4],0));a[:,5]=np.log(np.clip(a[:,5]/100,1e-4,1-1e-4)/(1-np.clip(a[:,5]/100,1e-4,1-1e-4)));return a
+ a=a.copy();a[..., :4]=np.log1p(np.maximum(a[..., :4],0));a[..., 5]=np.log(np.clip(a[..., 5]/100,1e-4,1-1e-4)/(1-np.clip(a[..., 5]/100,1e-4,1-1e-4)));return a
 def inverse(a):
- a=a.copy();a[:,:4]=np.maximum(np.expm1(np.clip(a[:,:4],-10,10)),0);a[:,5]=100/(1+np.exp(-np.clip(a[:,5],-20,20)));return a
+ a=a.copy();a[..., :4]=np.maximum(np.expm1(np.clip(a[..., :4],-10,10)),0);a[..., 5]=100/(1+np.exp(-np.clip(a[..., 5],-20,20)));return a
 p0=d[['code','year']+V].copy();p0.year+=5;p0=p0.rename(columns={v:v+'_0' for v in V});a=d.merge(p0,on=['code','year']).dropna(subset=V+[v+'_0' for v in V]);a['held']=a.code.map(lambda c:int(hashlib.sha256(c.encode()).hexdigest()[:8],16)%5==0)
 tr=a[(a.year<=2010)&(~a.held)];first=a[(a.year==2015)&a.held];second=a[(a.year==2020)&a.held];test=first.merge(second[['code']+V],on='code',suffixes=('_5','_10'));print('training',len(tr),'test',len(test),flush=True)
 x0=trans(tr[[v+'_0' for v in V]].to_numpy());y0=trans(tr[V].to_numpy());mu=x0.mean(0);sd=x0.std(0);sd[sd==0]=1;x=(x0-mu)/sd;dy=(y0-x0)/sd
