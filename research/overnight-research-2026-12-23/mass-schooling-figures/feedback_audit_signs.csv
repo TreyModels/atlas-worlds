@@ -1,0 +1,7 @@
+method,within_region,systems,observed,primary_rise,fertility_fall,lower_rise,expected,lo95,hi95,right_tail
+global_long,False,111,85,108,88,109,84.07889,83,86,0.29398271
+global_long,True,111,85,108,88,109,84.822498,83,86,0.6640955
+survey_long,False,43,40,41,42,43,40.046512,40,41,1
+survey_long,True,43,40,41,42,43,40.041667,40,41,1
+survey_observed,False,22,21,21,22,22,21,21,21,1
+survey_observed,True,22,21,21,22,22,21,21,21,1

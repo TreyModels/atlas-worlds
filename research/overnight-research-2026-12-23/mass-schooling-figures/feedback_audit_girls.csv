@@ -1,0 +1,10 @@
+method,fertility,variant,stage,outcome,leg,systems,pairs,estimate,low,high,p_positive,p_both_positive,holm_three
+global_long,post,base,primary,primary,school_to_fewer,115,115,0.17273686,0.10310374,0.24236998,1.6329321e-06,2.7055177e-05,8.1165532e-05
+global_long,post,base,primary,primary,fewer_to_school,115,115,9.3231558,4.9357705,13.710541,2.7055177e-05,2.7055177e-05,8.1165532e-05
+global_long,post,base,primary,primary,school_to_school,115,115,1.1127785,-1.1471362,3.3726932,0.16553849,2.7055177e-05,8.1165532e-05
+global_long,post,base,primary,lower_secondary,school_to_fewer,111,111,0.16714015,0.099098132,0.23518217,2.0628196e-06,0.0002690629,0.00053812581
+global_long,post,base,primary,lower_secondary,fewer_to_school,111,111,10.825241,4.8231069,16.827375,0.0002690629,0.0002690629,0.00053812581
+global_long,post,base,primary,lower_secondary,school_to_school,111,111,3.4707204,1.1241956,5.8172453,0.0020742364,0.0002690629,0.00053812581
+global_long,post,base,secondary,upper_secondary,school_to_fewer,111,111,0.057773339,-0.015171783,0.13071846,0.059632735,0.059632735,0.059632735
+global_long,post,base,secondary,upper_secondary,fewer_to_school,111,111,9.0738688,4.3823672,13.76537,0.000109822,0.059632735,0.059632735
+global_long,post,base,secondary,upper_secondary,school_to_school,111,111,2.0897879,0.24172883,3.9378469,0.013537864,0.059632735,0.059632735

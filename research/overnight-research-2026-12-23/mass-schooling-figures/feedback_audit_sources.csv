@@ -1,0 +1,7 @@
+method,fertility,variant,stage,outcome,leg,systems,pairs,estimate,low,high,p_positive,p_both_positive,source
+survey_observed,reported,base,primary,lower,school_to_fewer,22,22,0.21042564,-0.036726577,0.45757786,0.043866025,0.29436744,published_survey
+survey_observed,reported,base,primary,lower,fewer_to_school,22,22,11.740717,-35.633746,59.115181,0.29436744,0.29436744,published_survey
+survey_observed,reported,base,primary,lower,school_to_school,22,22,1.1285303,-8.3187203,10.575781,0.39775996,0.29436744,published_survey
+survey_observed,reported,base,primary,lower,school_to_fewer,22,22,0.21042564,-0.036726577,0.45757786,0.043866025,0.31544317,modelled_at_same_waves
+survey_observed,reported,base,primary,lower,fewer_to_school,22,22,9.1133525,-32.340528,50.567233,0.31544317,0.31544317,modelled_at_same_waves
+survey_observed,reported,base,primary,lower,school_to_school,22,22,-0.4587014,-7.1742286,6.2568258,0.55896889,0.31544317,modelled_at_same_waves
