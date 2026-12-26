@@ -1,0 +1,893 @@
+path,status
+ASTRA_MASSIFICATION.md,indexed original; see family notes for source and coverage
+HISTORICAL_SOURCE_PROVENANCE.md,indexed original; see family notes for source and coverage
+HISTORICAL_TEST_LEDGER.md,indexed original; see family notes for source and coverage
+PLAN.md,indexed original; see family notes for source and coverage
+Reading_and_skills_report.md,indexed original; see family notes for source and coverage
+astra-review/DEVELOPMENT_STORY.md,indexed original; see family notes for source and coverage
+astra-review/README.md,indexed original; see family notes for source and coverage
+astra-review/audit.py,indexed original; see family notes for source and coverage
+astra-review/bundle/REPORT.md,indexed original; see family notes for source and coverage
+astra-review/bundle/compare.py,indexed original; see family notes for source and coverage
+astra-review/bundle/eligible.csv,indexed original; see family notes for source and coverage
+astra-review/bundle/pairs_school_year.csv,indexed original; see family notes for source and coverage
+astra-review/bundle/pairs_strict.csv,indexed original; see family notes for source and coverage
+astra-review/bundle/results.json,indexed original; see family notes for source and coverage
+astra-review/country_milestone_index.csv,indexed original; see family notes for source and coverage
+astra-review/directional/REPORT.md,indexed original; see family notes for source and coverage
+astra-review/directional/errors.csv,indexed original; see family notes for source and coverage
+astra-review/directional/forecast.py,indexed original; see family notes for source and coverage
+astra-review/directional/results.json,indexed original; see family notes for source and coverage
+astra-review/matched_source_pairs.csv,indexed original; see family notes for source and coverage
+astra-review/matched_source_windows.csv,indexed original; see family notes for source and coverage
+astra-review/nonoverlap_pairs.csv,indexed original; see family notes for source and coverage
+astra-review/results.json,indexed original; see family notes for source and coverage
+astra-review/trajectories/README.md,indexed original; see family notes for source and coverage
+astra-review/trajectories/compare.py,indexed original; see family notes for source and coverage
+astra-review/trajectories/country_windows.csv,indexed original; see family notes for source and coverage
+astra-review/trajectories/divergent_pairs.csv,indexed original; see family notes for source and coverage
+astra-review/trajectories/indicator_summaries.csv,indexed original; see family notes for source and coverage
+astra-review/trajectories/summary.json,indexed original; see family notes for source and coverage
+astra-review/universal/README.md,indexed original; see family notes for source and coverage
+astra-review/universal/diagnose.py,indexed original; see family notes for source and coverage
+astra-review/universal/source_matches.csv,indexed original; see family notes for source and coverage
+backcast-followup/REPORT.md,indexed original; see family notes for source and coverage
+backcast-followup/calibrated.py,indexed original; see family notes for source and coverage
+backcast-followup/calibrated_errors.csv,indexed original; see family notes for source and coverage
+backcast-followup/calibrated_results.json,indexed original; see family notes for source and coverage
+backcast-followup/cell_errors.csv,indexed original; see family notes for source and coverage
+backcast-followup/results.json,indexed original; see family notes for source and coverage
+backcast-followup/run.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/DESIGN.md,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/REPORT.md,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/SOURCES.md,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/age25_29_country_panel.csv,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/age25_29_summary.csv,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/cohort_inputs.json,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/cohorts.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/colombia_contrast.json,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/colombia_contrast.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/compare_histories.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/completion.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/completion_country_transitions.csv,paired source replay
+comparative-transitions-dec26/completion_coverage.csv,paired source replay
+comparative-transitions-dec26/completion_inputs.json,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/fee_inputs.json,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/fee_reform_changes.csv,paired source replay
+comparative-transitions-dec26/fee_reforms.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/figure.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/historical_country_transitions.csv,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/historical_hashes.json,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/historical_summary.csv,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/latest_tertiary.csv,paired source replay
+comparative-transitions-dec26/latest_wealth_completion.csv,paired source replay
+comparative-transitions-dec26/matched_historical_cases.csv,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/matched_historical_summary.csv,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/repeat_summary.csv,paired source replay
+comparative-transitions-dec26/repeat_surveys.csv,paired source replay
+comparative-transitions-dec26/same_survey_three_levels.csv,paired source replay
+comparative-transitions-dec26/survey_changes.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/tertiary_crossing_and_attainment.csv,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/transitions.py,indexed original; see family notes for source and coverage
+comparative-transitions-dec26/wealth_floor_ceiling.csv,paired source replay
+comparative-transitions-dec26/wealth_summary.csv,paired source replay
+comparative-transitions-dec26/wealth_survey_observations.csv,paired source replay
+comparative-transitions-dec26/within_survey_gaps.csv,paired source replay
+cross-level-dec26/administrative_sources.csv,paired source replay
+cross-level-dec26/analyze.py,indexed original; see family notes for source and coverage
+cross-level-dec26/annual_panel.csv.gz,indexed original; see family notes for source and coverage
+cross-level-dec26/coverage.csv,paired source replay
+cross-level-dec26/estimates.csv,paired source replay
+cross-level-dec26/extract_universities.R,indexed original; see family notes for source and coverage
+cross-level-dec26/fetch_flows.py,indexed original; see family notes for source and coverage
+cross-level-dec26/fetch_oecd.py,indexed original; see family notes for source and coverage
+cross-level-dec26/fetch_transition.py,indexed original; see family notes for source and coverage
+cross-level-dec26/first_university.py,indexed original; see family notes for source and coverage
+cross-level-dec26/first_university_events.csv,indexed original; see family notes for source and coverage
+cross-level-dec26/first_university_summary.csv,indexed original; see family notes for source and coverage
+cross-level-dec26/inputs.json,indexed original; see family notes for source and coverage
+cross-level-dec26/methods.json,indexed original; see family notes for source and coverage
+cross-level-dec26/prepare.py,indexed original; see family notes for source and coverage
+cross-level-dec26/verify.R,indexed original; see family notes for source and coverage
+development-bundle/bundle.py,indexed original; see family notes for source and coverage
+development-bundle/country_holdout_residuals.csv,indexed original; see family notes for source and coverage
+development-bundle/results.json,indexed original; see family notes for source and coverage
+development-stress/REPORT.md,indexed original; see family notes for source and coverage
+development-stress/results.json,indexed original; see family notes for source and coverage
+development-stress/run.py,indexed original; see family notes for source and coverage
+district-cohorts-dec26/README.md,indexed original; see family notes for source and coverage
+district-cohorts-dec26/REPORT.md,indexed original; see family notes for source and coverage
+district-cohorts-dec26/brazil.py,indexed original; see family notes for source and coverage
+district-cohorts-dec26/brazil_density.csv,indexed original; see family notes for source and coverage
+district-cohorts-dec26/brazil_matched.csv,indexed original; see family notes for source and coverage
+district-cohorts-dec26/brazil_opening_support.csv,indexed original; see family notes for source and coverage
+district-cohorts-dec26/colombia_exit_exam.csv,indexed original; see family notes for source and coverage
+district-cohorts-dec26/colombia_lottery.csv,indexed original; see family notes for source and coverage
+district-cohorts-dec26/kenya_cutoff.csv,indexed original; see family notes for source and coverage
+district-cohorts-dec26/student_cohorts.py,indexed original; see family notes for source and coverage
+dyads-triads/REPORT.md,indexed original; see family notes for source and coverage
+dyads-triads/pilot.py,indexed original; see family notes for source and coverage
+dyads-triads/pilot_results.json,indexed original; see family notes for source and coverage
+education-onset/history/REPORT.md,indexed original; see family notes for source and coverage
+education-onset/history/episodes.csv,indexed original; see family notes for source and coverage
+education-onset/history/fertility.json,indexed original; see family notes for source and coverage
+education-onset/history/hashes.json,indexed original; see family notes for source and coverage
+education-onset/history/history.py,indexed original; see family notes for source and coverage
+education-onset/history/mortality.json,indexed original; see family notes for source and coverage
+education-onset/history/near_universal.py,indexed original; see family notes for source and coverage
+education-onset/history/near_universal_errors.csv,indexed original; see family notes for source and coverage
+education-onset/history/near_universal_summary.csv,indexed original; see family notes for source and coverage
+education-onset/history/stage_errors.csv,indexed original; see family notes for source and coverage
+education-onset/history/stage_summary.csv,indexed original; see family notes for source and coverage
+education-onset/history/stages.py,indexed original; see family notes for source and coverage
+education-onset/history/summary.csv,indexed original; see family notes for source and coverage
+education-onset/markets/REPORT.md,indexed original; see family notes for source and coverage
+education-onset/markets/errors.csv,indexed original; see family notes for source and coverage
+education-onset/markets/results.json,indexed original; see family notes for source and coverage
+education-onset/markets/run.py,indexed original; see family notes for source and coverage
+education-onset/nonlinear/REPORT.md,indexed original; see family notes for source and coverage
+education-onset/nonlinear/all_primary_pri_80_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/all_primary_pri_90_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/comparison.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/folds.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/gap.py,indexed original; see family notes for source and coverage
+education-onset/nonlinear/history_errors.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/history_pri_80_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/history_pri_90_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/history_sec_80_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/history_sec_90_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/modern_errors.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/modern_pri_80_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/modern_pri_90_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/modern_sec_80_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/modern_sec_90_paired.csv,indexed original; see family notes for source and coverage
+education-onset/nonlinear/run.py,indexed original; see family notes for source and coverage
+education-onset/nonlinear/stage_gaps.csv,indexed original; see family notes for source and coverage
+education-onset/terra/REPORT.md,indexed original; see family notes for source and coverage
+education-onset/terra/onset.py,indexed original; see family notes for source and coverage
+education-onset/terra/results.csv,indexed original; see family notes for source and coverage
+education-onset/terra/results.json,indexed original; see family notes for source and coverage
+education-sequence/REPORT.md,indexed original; see family notes for source and coverage
+education-sequence/around_massification.py,indexed original; see family notes for source and coverage
+education-sequence/event_summary.csv,indexed original; see family notes for source and coverage
+education-sequence/event_windows.csv,indexed original; see family notes for source and coverage
+education-sequence/milestones.csv,indexed original; see family notes for source and coverage
+education-sequence/sequence.py,indexed original; see family notes for source and coverage
+education-sequence/sources.json,indexed original; see family notes for source and coverage
+education-sequence/summary.json,indexed original; see family notes for source and coverage
+global-goals-dec26/REPORT.md,indexed original; see family notes for source and coverage
+global-goals-dec26/REPRODUCE.md,indexed original; see family notes for source and coverage
+global-goals-dec26/alternative_memberships.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/analysis.py,indexed original; see family notes for source and coverage
+global-goals-dec26/baseline_checks.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/checks.py,indexed original; see family notes for source and coverage
+global-goals-dec26/cluster_checks.csv,paired source replay
+global-goals-dec26/country_groups.csv,paired source replay
+global-goals-dec26/direct_survey_check.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/economic_directions.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/economy.py,indexed original; see family notes for source and coverage
+global-goals-dec26/figure.py,indexed original; see family notes for source and coverage
+global-goals-dec26/future_checks.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/gender_gaps.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/goal_timing.csv,paired source replay
+global-goals-dec26/group_profiles.csv,paired source replay
+global-goals-dec26/milestone_timing.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/neighbor_dates.csv,paired source replay
+global-goals-dec26/parity.py,indexed original; see family notes for source and coverage
+global-goals-dec26/residual_group_stability.csv,indexed original; see family notes for source and coverage
+global-goals-dec26/run.json,indexed original; see family notes for source and coverage
+global-goals-dec26/tertiary_group_checks.csv,paired source replay
+global-goals-dec26/tertiary_group_members.csv,paired source replay
+global-history-dec26/decade_growth_by_level.csv,paired source replay
+global-history-dec26/figure.py,indexed original; see family notes for source and coverage
+global-history-dec26/historical_cells.csv,paired source replay
+global-history-dec26/historical_hashes.json,indexed original; see family notes for source and coverage
+global-history-dec26/historical_membership.csv,paired source replay
+global-history-dec26/history.py,indexed original; see family notes for source and coverage
+global-history-dec26/income_growth.csv,paired source replay
+global-history-dec26/income_pairs.csv,paired source replay
+global-history-dec26/inputs.json,indexed original; see family notes for source and coverage
+global-history-dec26/regional_history.csv,paired source replay
+global-history-dec26/wealth.py,indexed original; see family notes for source and coverage
+global-history-dec26/wealth_headroom.csv,paired source replay
+global-history-dec26/wealth_joint.csv,paired source replay
+global-history-dec26/wealth_pairs.csv,paired source replay
+global-history-dec26/wealth_regions.csv,paired source replay
+global-history-dec26/wealth_stage_contrast.csv,paired source replay
+global-history-dec26/wealth_summary.csv,paired source replay
+health-chain/REPORT.md,indexed original; see family notes for source and coverage
+health-chain/checkpoint.json,indexed original; see family notes for source and coverage
+health-chain/country_errors.csv,indexed original; see family notes for source and coverage
+health-chain/results.json,indexed original; see family notes for source and coverage
+health-chain/run.py,indexed original; see family notes for source and coverage
+health-chain/timing.csv,indexed original; see family notes for source and coverage
+historical/MANIFEST.md,indexed original; see family notes for source and coverage
+historical/README.md,indexed original; see family notes for source and coverage
+historical/REPORT.md,indexed original; see family notes for source and coverage
+historical/TEST_LEDGER_LOCAL.md,indexed original; see family notes for source and coverage
+historical/combine_shards.py,indexed original; see family notes for source and coverage
+historical/common.py,indexed original; see family notes for source and coverage
+historical/compare_sharded.py,indexed original; see family notes for source and coverage
+historical/exception-followup/COUNTRY_TABLE.md,indexed original; see family notes for source and coverage
+historical/exception-followup/REPORT.md,indexed original; see family notes for source and coverage
+historical/exception-followup/SOURCES.md,indexed original; see family notes for source and coverage
+historical/exception-followup/country_events.csv,indexed original; see family notes for source and coverage
+historical/exception-followup/extract.py,indexed original; see family notes for source and coverage
+historical/expanded_matrix/EDUCATION_REPORT.md,indexed original; see family notes for source and coverage
+historical/expanded_matrix/HEALTH_REPORT.md,indexed original; see family notes for source and coverage
+historical/expanded_matrix/REPORT.md,indexed original; see family notes for source and coverage
+historical/expanded_matrix/cells_final.csv,indexed original; see family notes for source and coverage
+historical/expanded_matrix/education/lower_female_ger.failed.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/education/lower_female_ner.failed.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/education/manifest.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/education/ter_female_ger.failed.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/education_combined_cells.csv,indexed original; see family notes for source and coverage
+historical/expanded_matrix/education_summary.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/health_cells_final.csv,indexed original; see family notes for source and coverage
+historical/expanded_matrix/health_summary_final.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/input_manifest.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/owid/dtp.metadata.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/owid/manifest.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/owid/measles.metadata.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/owid/sanitation.metadata.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/owid/stunting.metadata.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/owid/water.metadata.json,indexed original; see family notes for source and coverage
+historical/expanded_matrix/run.py,indexed original; see family notes for source and coverage
+historical/expanded_matrix/run_education_newpairs.py,indexed original; see family notes for source and coverage
+historical/expanded_matrix/run_health.py,indexed original; see family notes for source and coverage
+historical/expanded_matrix/summarize.py,indexed original; see family notes for source and coverage
+historical/expanded_matrix/summarize_education.py,indexed original; see family notes for source and coverage
+historical/expanded_matrix/summarize_health.py,indexed original; see family notes for source and coverage
+historical/expanded_matrix/summary_final.json,indexed original; see family notes for source and coverage
+historical/focal_allrank.json,indexed original; see family notes for source and coverage
+historical/focal_allrank.py,indexed original; see family notes for source and coverage
+historical/focal_direction/ner_describe.py,indexed original; see family notes for source and coverage
+historical/focal_direction/ner_description.json,indexed original; see family notes for source and coverage
+historical/full_placebo_grid_joint_exact_summary.json,indexed original; see family notes for source and coverage
+historical/full_placebo_summary_shard_0.json,indexed original; see family notes for source and coverage
+historical/full_placebo_summary_shard_1.json,indexed original; see family notes for source and coverage
+historical/full_placebo_summary_shard_2.json,indexed original; see family notes for source and coverage
+historical/grouping_full/REPORT.md,indexed original; see family notes for source and coverage
+historical/grouping_full/check_anomaly_rank.py,indexed original; see family notes for source and coverage
+historical/grouping_full/check_archive_anomaly.py,indexed original; see family notes for source and coverage
+historical/grouping_full/check_group_membership.py,indexed original; see family notes for source and coverage
+historical/grouping_full/check_null_archive.py,indexed original; see family notes for source and coverage
+historical/grouping_full/check_real_z.py,indexed original; see family notes for source and coverage
+historical/grouping_full/decode_outcomes.py,indexed original; see family notes for source and coverage
+historical/grouping_full/fixed_reference_final.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/fixed_reference_partial.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/gm_core.py,indexed original; see family notes for source and coverage
+historical/grouping_full/heterogeneity_cells_partial_initial.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/heterogeneity_outcomes_cells_final.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/heterogeneity_outcomes_cells_partial.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/membership_check.json,indexed original; see family notes for source and coverage
+historical/grouping_full/metadata_0.json,indexed original; see family notes for source and coverage
+historical/grouping_full/metadata_archive_0.json,indexed original; see family notes for source and coverage
+historical/grouping_full/metadata_final_0.json,indexed original; see family notes for source and coverage
+historical/grouping_full/metadata_outcomes_0.json,indexed original; see family notes for source and coverage
+historical/grouping_full/metadata_outcomes_1.json,indexed original; see family notes for source and coverage
+historical/grouping_full/metadata_outcomes_2.json,indexed original; see family notes for source and coverage
+historical/grouping_full/report_final.py,indexed original; see family notes for source and coverage
+historical/grouping_full/run.py,indexed original; see family notes for source and coverage
+historical/grouping_full/run_archive_paired.py,indexed original; see family notes for source and coverage
+historical/grouping_full/run_final.py,indexed original; see family notes for source and coverage
+historical/grouping_full/run_outcomes.py,indexed original; see family notes for source and coverage
+historical/grouping_full/summarize.py,indexed original; see family notes for source and coverage
+historical/grouping_full/summarize_fixed_reference.py,indexed original; see family notes for source and coverage
+historical/grouping_full/summarize_outcomes.py,indexed original; see family notes for source and coverage
+historical/grouping_full/summary_cells_partial_initial.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/summary_outcomes_cells_final.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/summary_outcomes_cells_partial.csv,indexed original; see family notes for source and coverage
+historical/grouping_full/summary_outcomes_final.json,indexed original; see family notes for source and coverage
+historical/grouping_full/summary_outcomes_partial.json,indexed original; see family notes for source and coverage
+historical/grouping_full/summary_partial.json,indexed original; see family notes for source and coverage
+historical/grouping_full/validate_archive_selected.py,indexed original; see family notes for source and coverage
+historical/grouping_full/validate_selected.py,indexed original; see family notes for source and coverage
+historical/grouping_full/verification_final.json,indexed original; see family notes for source and coverage
+historical/grouping_full/verify_final.py,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/archived_edge_table.csv,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/gm_core.py,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/metadata.json,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/metadata_shard_0.json,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/metadata_shard_1.json,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/reference.json,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/reference.py,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/run.py,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/summarize.py,indexed original; see family notes for source and coverage
+historical/grouping_sensitivity/summary.json,indexed original; see family notes for source and coverage
+historical/health_sequence/FOUR_STAGE_REPORT.md,indexed original; see family notes for source and coverage
+historical/health_sequence/REPORT.md,indexed original; see family notes for source and coverage
+historical/health_sequence/four_stage.py,indexed original; see family notes for source and coverage
+historical/health_sequence/four_stage_results.json,indexed original; see family notes for source and coverage
+historical/health_sequence/partial_order.py,indexed original; see family notes for source and coverage
+historical/health_sequence/partial_order_results.json,indexed original; see family notes for source and coverage
+historical/health_sequence/requested_exceptions.json,indexed original; see family notes for source and coverage
+historical/health_sequence/requested_exceptions.py,indexed original; see family notes for source and coverage
+historical/health_sequence/results.json,indexed original; see family notes for source and coverage
+historical/health_sequence/run.py,indexed original; see family notes for source and coverage
+historical/health_sequence/validate.py,indexed original; see family notes for source and coverage
+historical/health_sequence/validate_four_stage.py,indexed original; see family notes for source and coverage
+historical/implib.py,indexed original; see family notes for source and coverage
+historical/imputation_exclusion_grid.json,indexed original; see family notes for source and coverage
+historical/imputation_exclusion_grid.py,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_01.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_02.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_03.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_04.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_05.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_06.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_07.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_08.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_09.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_10.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_11.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_12.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_13.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_14.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_15.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_16.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_17.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_18.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_19.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/draw_20.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/draws/pilot_draw_01_10.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/run.py,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/summarize.py,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/summary.json,indexed original; see family notes for source and coverage
+historical/legacy_trend_verification/validate.py,indexed original; see family notes for source and coverage
+historical/literature_review/REVIEW.md,indexed original; see family notes for source and coverage
+historical/literature_review/check_mortality_cells.py,indexed original; see family notes for source and coverage
+historical/literature_review/mortality_cells.json,indexed original; see family notes for source and coverage
+historical/mortality_matrix/REPORT.md,indexed original; see family notes for source and coverage
+historical/mortality_matrix/cells.csv,indexed original; see family notes for source and coverage
+historical/mortality_matrix/results.json,indexed original; see family notes for source and coverage
+historical/mortality_matrix/run.py,indexed original; see family notes for source and coverage
+historical/mortality_matrix/summarize.py,indexed original; see family notes for source and coverage
+historical/mortality_matrix/summary.json,indexed original; see family notes for source and coverage
+historical/mortality_matrix/time_holdout.json,indexed original; see family notes for source and coverage
+historical/mortality_matrix/time_holdout.py,indexed original; see family notes for source and coverage
+historical/mortality_matrix/time_holdout_health.json,indexed original; see family notes for source and coverage
+historical/mortality_matrix/time_holdout_health.py,indexed original; see family notes for source and coverage
+historical/original_battery.py,indexed original; see family notes for source and coverage
+historical/reproduce.py,indexed original; see family notes for source and coverage
+historical/source_review/ANCHOR_INVENTORY.md,indexed original; see family notes for source and coverage
+historical/source_review/expanded/coverage_5year.csv,indexed original; see family notes for source and coverage
+historical/source_review/expanded/fetch.py,indexed original; see family notes for source and coverage
+historical/source_review/expanded/manifest.json,indexed original; see family notes for source and coverage
+historical/specification_battery/REPORT.md,indexed original; see family notes for source and coverage
+historical/specification_battery/cells.csv.gz,indexed original; see family notes for source and coverage
+historical/specification_battery/disjoint_eras.json,indexed original; see family notes for source and coverage
+historical/specification_battery/disjoint_eras.py,indexed original; see family notes for source and coverage
+historical/specification_battery/era_overlap.json,indexed original; see family notes for source and coverage
+historical/specification_battery/era_overlap.py,indexed original; see family notes for source and coverage
+historical/specification_battery/era_sensitivity.json,indexed original; see family notes for source and coverage
+historical/specification_battery/era_sensitivity.py,indexed original; see family notes for source and coverage
+historical/specification_battery/focal_directional.json,indexed original; see family notes for source and coverage
+historical/specification_battery/focal_directional.py,indexed original; see family notes for source and coverage
+historical/specification_battery/grid.py,indexed original; see family notes for source and coverage
+historical/specification_battery/region_domains.json,indexed original; see family notes for source and coverage
+historical/specification_battery/region_domains.py,indexed original; see family notes for source and coverage
+historical/specification_battery/region_exclusions.json,indexed original; see family notes for source and coverage
+historical/specification_battery/region_exclusions.py,indexed original; see family notes for source and coverage
+historical/specification_battery/region_holdout_pairs.json,indexed original; see family notes for source and coverage
+historical/specification_battery/region_holdout_pairs.py,indexed original; see family notes for source and coverage
+historical/specification_battery/summarize.py,indexed original; see family notes for source and coverage
+historical/specification_battery/summary.json,indexed original; see family notes for source and coverage
+historical/specification_battery/two_way_cluster.json,indexed original; see family notes for source and coverage
+historical/specification_battery/two_way_cluster.py,indexed original; see family notes for source and coverage
+historical/specification_battery/validate_grid.py,indexed original; see family notes for source and coverage
+historical/specification_battery/validate_two_way.py,indexed original; see family notes for source and coverage
+historical/structural_breaks.json,indexed original; see family notes for source and coverage
+historical/structural_breaks.py,indexed original; see family notes for source and coverage
+historical/timing_school_work/REPORT.md,indexed original; see family notes for source and coverage
+historical/timing_school_work/reconstructed_anchor_mask.json,indexed original; see family notes for source and coverage
+historical/timing_school_work/reconstructed_anchor_mask.py,indexed original; see family notes for source and coverage
+historical/timing_school_work/results.json,indexed original; see family notes for source and coverage
+historical/timing_school_work/run.py,indexed original; see family notes for source and coverage
+historical/timing_school_work/usa_1940_anchor.json,indexed original; see family notes for source and coverage
+historical/timing_school_work/usa_1940_school_anchor.json,indexed original; see family notes for source and coverage
+historical/timing_school_work/usa_census_mask.json,indexed original; see family notes for source and coverage
+historical/timing_school_work/usa_census_mask.py,indexed original; see family notes for source and coverage
+historical/timing_school_work/usa_wage_anchor_stress.json,indexed original; see family notes for source and coverage
+historical/timing_school_work/usa_wage_anchor_stress.py,indexed original; see family notes for source and coverage
+historical/timing_school_work/validate.py,indexed original; see family notes for source and coverage
+historical/transport_battery/FULL_REPORT.md,indexed original; see family notes for source and coverage
+historical/transport_battery/archived_pair_table.csv,indexed original; see family notes for source and coverage
+historical/transport_battery/full_run.py,indexed original; see family notes for source and coverage
+historical/transport_battery/full_summary_final.csv,indexed original; see family notes for source and coverage
+historical/transport_battery/full_summary_final.json,indexed original; see family notes for source and coverage
+historical/transport_battery/full_summary_screened.csv,indexed original; see family notes for source and coverage
+historical/transport_battery/outcome_control_screen.json,indexed original; see family notes for source and coverage
+historical/transport_battery/report_full.py,indexed original; see family notes for source and coverage
+historical/transport_battery/run.py,indexed original; see family notes for source and coverage
+historical/transport_battery/screen_outcome_controls.py,indexed original; see family notes for source and coverage
+historical/transport_battery/summarize.py,indexed original; see family notes for source and coverage
+historical/transport_battery/summarize_full.py,indexed original; see family notes for source and coverage
+historical/transport_battery/summary.json,indexed original; see family notes for source and coverage
+historical/turning_points.json,indexed original; see family notes for source and coverage
+historical/turning_points.py,indexed original; see family notes for source and coverage
+household/README.md,indexed original; see family notes for source and coverage
+household/REPORT.md,indexed original; see family notes for source and coverage
+household/TEST_LEDGER.md,indexed original; see family notes for source and coverage
+household/build_context.py,indexed original; see family notes for source and coverage
+household/cfps_2020_intentions.csv,indexed original; see family notes for source and coverage
+household/cfps_2022_analysis.py,indexed original; see family notes for source and coverage
+household/cfps_2022_coresident_children.csv,indexed original; see family notes for source and coverage
+household/cfps_2022_intentions.csv,indexed original; see family notes for source and coverage
+household/cfps_2022_runner.R,indexed original; see family notes for source and coverage
+household/cfps_intentions.R,indexed original; see family notes for source and coverage
+household/cfps_intentions.py,indexed original; see family notes for source and coverage
+household/combine_id_waves.R,indexed original; see family notes for source and coverage
+household/id_2007_analysis.py,indexed original; see family notes for source and coverage
+household/id_2007_men_benchmark.csv,indexed original; see family notes for source and coverage
+household/id_2007_men_ideal_cells.csv,indexed original; see family notes for source and coverage
+household/id_2007_men_ideal_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_2007_runner.R,indexed original; see family notes for source and coverage
+household/id_2007_women_benchmark.csv,indexed original; see family notes for source and coverage
+household/id_2007_women_ideal_cells.csv,indexed original; see family notes for source and coverage
+household/id_2007_women_ideal_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_2012_analysis.py,indexed original; see family notes for source and coverage
+household/id_2012_combined_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_2012_men_benchmark.csv,indexed original; see family notes for source and coverage
+household/id_2012_men_ideal_cells.csv,indexed original; see family notes for source and coverage
+household/id_2012_men_ideal_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_2012_runner.R,indexed original; see family notes for source and coverage
+household/id_2012_women_benchmark.csv,indexed original; see family notes for source and coverage
+household/id_2012_women_ideal_cells.csv,indexed original; see family notes for source and coverage
+household/id_2012_women_ideal_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_2017_analysis.py,indexed original; see family notes for source and coverage
+household/id_2017_men_benchmark.csv,indexed original; see family notes for source and coverage
+household/id_2017_men_ideal_cells.csv,indexed original; see family notes for source and coverage
+household/id_2017_men_ideal_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_2017_runner.R,indexed original; see family notes for source and coverage
+household/id_2017_women_benchmark.csv,indexed original; see family notes for source and coverage
+household/id_2017_women_ideal_cells.csv,indexed original; see family notes for source and coverage
+household/id_2017_women_ideal_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_wave_descriptive.py,indexed original; see family notes for source and coverage
+household/id_youth_allwaves_contrasts.csv,indexed original; see family notes for source and coverage
+household/id_youth_wave_descriptive.csv,indexed original; see family notes for source and coverage
+household/inventory.json,indexed original; see family notes for source and coverage
+household/kh_1998_analysis.py,indexed original; see family notes for source and coverage
+household/kh_1998_parity_cells.csv,indexed original; see family notes for source and coverage
+household/kh_1998_runner.R,indexed original; see family notes for source and coverage
+household/macro_context.csv,indexed original; see family notes for source and coverage
+household/survey_synthetic_check.R,indexed original; see family notes for source and coverage
+household/vn_ais_analysis.py,indexed original; see family notes for source and coverage
+household/vn_ais_benchmark.csv,indexed original; see family notes for source and coverage
+household/vn_ais_parity_cells.csv,indexed original; see family notes for source and coverage
+household/vn_ais_parity_contrasts.csv,indexed original; see family notes for source and coverage
+household/vn_ais_runner.R,indexed original; see family notes for source and coverage
+household/vn_context.json,indexed original; see family notes for source and coverage
+independent-anchors/ANCHORS.md,indexed original; see family notes for source and coverage
+infrastructure-trajectories/REPORT.md,indexed original; see family notes for source and coverage
+infrastructure-trajectories/audit_roads.py,indexed original; see family notes for source and coverage
+infrastructure-trajectories/episodes.csv,indexed original; see family notes for source and coverage
+infrastructure-trajectories/road_overlap.json,indexed original; see family notes for source and coverage
+infrastructure-trajectories/scan.py,indexed original; see family notes for source and coverage
+infrastructure-trajectories/summary.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/README.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/all_sex_cases.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/analyze.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/budget_influence.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/budget_periods.csv,paired source replay
+mass-schooling-figures/contract_gaps_china_2022.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/contracts.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/contracts_china_2022.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/credential-depth.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/credential_depth.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/credential_depth_results.csv,paired source replay
+mass-schooling-figures/credential_depth_verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/credential_depth_windows.csv,paired source replay
+mass-schooling-figures/dietetics_trends.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/dynamics.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/dynamics_family.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/dynamics_results.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/economic_intervals.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/economic_region_omissions.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/endpoint_results.csv,paired source replay
+mass-schooling-figures/endpoint_tests.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/endpoint_windows.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/README.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/admissions_stock.csv,paired source replay
+mass-schooling-figures/entry-duration/analyze.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/cohort_input.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/cohort_inputs.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/entry_bounds.csv,paired source replay
+mass-schooling-figures/entry-duration/eu_input.csv,paired source replay
+mass-schooling-figures/entry-duration/fetch.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/followed_cohorts.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/grad_input.csv,paired source replay
+mass-schooling-figures/entry-duration/period_changes.csv,paired source replay
+mass-schooling-figures/entry-duration/prepare.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/repeat_input.csv,paired source replay
+mass-schooling-figures/entry-duration/scorecard.csv,paired source replay
+mass-schooling-figures/entry-duration/source_hashes.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/survey_input.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-duration/uis_input.csv,paired source replay
+mass-schooling-figures/entry-duration/verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/PROTOCOL.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/README.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/annual_registers.csv,paired source replay
+mass-schooling-figures/entry-validation/attainment_cells.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/extract.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/matched_registers.csv,paired source replay
+mass-schooling-figures/entry-validation/participation.csv,paired source replay
+mass-schooling-figures/entry-validation/participation.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/prepare.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/score.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/source_audit.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/sources.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/entry-validation/systems.csv,paired source replay
+mass-schooling-figures/entry-validation/timing_diagnostic.csv,paired source replay
+mass-schooling-figures/entry-validation/universe.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/family_budget.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/family_budget_estimates.csv,paired source replay
+mass-schooling-figures/family_budget_hashes.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/family_budget_inputs.csv,paired source replay
+mass-schooling-figures/family_budget_intervals.csv,paired source replay
+mass-schooling-figures/family_completion.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/family_completion_estimates.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/feedback-findings.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/feedback-methods-audit.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/feedback.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/feedback_audit.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/feedback_audit_contrasts.csv,paired source replay
+mass-schooling-figures/feedback_audit_girls.csv,paired source replay
+mass-schooling-figures/feedback_audit_multiplicity.csv,paired source replay
+mass-schooling-figures/feedback_audit_signs.csv,paired source replay
+mass-schooling-figures/feedback_audit_sources.csv,paired source replay
+mass-schooling-figures/feedback_audit_timing.csv,paired source replay
+mass-schooling-figures/feedback_cohorts.csv,paired source replay
+mass-schooling-figures/feedback_estimates.csv,paired source replay
+mass-schooling-figures/feedback_inputs.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/feedback_observed.csv,paired source replay
+mass-schooling-figures/feedback_pairs.csv,paired source replay
+mass-schooling-figures/feedback_survey.csv,paired source replay
+mass-schooling-figures/fertility-findings.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/fertility_budget_summary.csv,paired source replay
+mass-schooling-figures/fertility_budget_systems.csv,paired source replay
+mass-schooling-figures/fertility_enrolment_summary.csv,paired source replay
+mass-schooling-figures/fertility_enrolment_systems.csv,paired source replay
+mass-schooling-figures/fertility_household_summary.csv,paired source replay
+mass-schooling-figures/fertility_household_systems.csv,paired source replay
+mass-schooling-figures/fertility_inputs.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/fertility_long_changes.csv,paired source replay
+mass-schooling-figures/fertility_long_systems.csv,paired source replay
+mass-schooling-figures/fertility_schooling.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/fertility_stable_duration.csv,paired source replay
+mass-schooling-figures/fertility_timing.csv,paired source replay
+mass-schooling-figures/fertility_windows.csv,paired source replay
+mass-schooling-figures/figures.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/final_checks.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/fiscal_common_windows.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/floor_formal_cells.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/floor_hashes.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/floor_normative_counts.csv,paired source replay
+mass-schooling-figures/floor_results.csv,paired source replay
+mass-schooling-figures/floor_schooling.csv,paired source replay
+mass-schooling-figures/floor_selected.csv,paired source replay
+mass-schooling-figures/floor_verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/floor_windows.csv,paired source replay
+mass-schooling-figures/floor_years.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/floor_years_inputs.csv,paired source replay
+mass-schooling-figures/floor_years_matches.csv,paired source replay
+mass-schooling-figures/flow_weights_staff.csv,paired source replay
+mass-schooling-figures/funding_provenance.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/jobs-findings.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/jobs-order.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/jobs-questions.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/jobs_country_inputs.csv,paired source replay
+mass-schooling-figures/jobs_coverage.csv,paired source replay
+mass-schooling-figures/jobs_order.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/jobs_pairs.csv,paired source replay
+mass-schooling-figures/jobs_pairs.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/jobs_results.csv,paired source replay
+mass-schooling-figures/jobs_verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/kenya_jobs.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/kenya_jobs.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/markets-notes.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/markets.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/markets_2015.csv,paired source replay
+mass-schooling-figures/markets_coverage.csv,paired source replay
+mass-schooling-figures/markets_inputs.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/markets_premium_cells.csv,paired source replay
+mass-schooling-figures/markets_premium_checks.csv,paired source replay
+mass-schooling-figures/markets_premium_interaction.csv,paired source replay
+mass-schooling-figures/markets_primary_influence.csv,paired source replay
+mass-schooling-figures/markets_timing.csv,paired source replay
+mass-schooling-figures/nine-systems/DESIGN.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/PANEL-DESIGN.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/README.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/analyze.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/baseline.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/baseline_cells.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/colombia_fee.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/common_support.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/coverage.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/crossings.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/income_1995.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/market.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/match.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/matches.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/metadata.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/order.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/pair_changes.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/panel.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/panel_cells.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/panel_results.csv,paired source replay
+mass-schooling-figures/nine-systems/panel_results_skip_year.csv,paired source replay
+mass-schooling-figures/nine-systems/panel_windows.csv,paired source replay
+mass-schooling-figures/nine-systems/panel_windows_skip_year.csv,paired source replay
+mass-schooling-figures/nine-systems/policy.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/prepare.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/source_cells.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/source_notes.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/sources.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/support.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/nine-systems/verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/order_checks.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/order_estimates.csv,paired source replay
+mass-schooling-figures/order_inputs.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/order_lower_checks.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/order_regions.csv,paired source replay
+mass-schooling-figures/order_windows.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/places-pair-findings.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/places-pair-questions.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/places_country_inputs.csv,paired source replay
+mass-schooling-figures/places_country_regressions.csv,paired source replay
+mass-schooling-figures/places_education_observations.csv,paired source replay
+mass-schooling-figures/places_estimates.csv,paired source replay
+mass-schooling-figures/places_input_hashes.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/places_matches.csv,paired source replay
+mass-schooling-figures/places_pairs.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/places_resource_observations.csv,paired source replay
+mass-schooling-figures/places_roster.csv,paired source replay
+mass-schooling-figures/places_school_sites.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/places_verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/private-public-findings.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/private-public-questions.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/private_public.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/regional_demography.csv,paired source replay
+mass-schooling-figures/relational-floor-metrics.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/relational_floor.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/review_checks.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/sector_coverage.csv,paired source replay
+mass-schooling-figures/sector_directions.csv,paired source replay
+mass-schooling-figures/sector_inputs.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/sector_last_periods.csv,paired source replay
+mass-schooling-figures/sector_panel.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/sector_results.csv,paired source replay
+mass-schooling-figures/sector_signals.csv,paired source replay
+mass-schooling-figures/sector_signals.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/sector_verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/sex_series_summary.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/shrinking-cohorts/README.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/shrinking-cohorts/aligned.csv,paired source replay
+mass-schooling-figures/shrinking-cohorts/analysis.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/shrinking-cohorts/annual.csv,paired source replay
+mass-schooling-figures/shrinking-cohorts/country_changes.csv,paired source replay
+mass-schooling-figures/shrinking-cohorts/scorecard.csv,paired source replay
+mass-schooling-figures/shrinking-cohorts/scorecard.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/shrinking-cohorts/timing.csv,paired source replay
+mass-schooling-figures/shrinking-cohorts/timing_models.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/shrinking-cohorts/timing_models.csv,paired source replay
+mass-schooling-figures/shrinking-cohorts/verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/shrinking-cohorts/windows.csv,paired source replay
+mass-schooling-figures/teacher_cycle.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/teacher_cycle_estimates.csv,paired source replay
+mass-schooling-figures/teacher_cycle_windows.csv,paired source replay
+mass-schooling-figures/textbook-methods-audit.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/textbook_audit.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/textbook_macro_audit.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/textbook_macro_family.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/textbook_macro_support.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/textbook_progression.csv,paired source replay
+mass-schooling-figures/threshold_cases.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/threshold_common_cases.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/threshold_summary.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/urban-gates.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/urban_history.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/urban_long_timing.csv,paired source replay
+mass-schooling-figures/urban_residence_pairs.csv,paired source replay
+mass-schooling-figures/urban_residence_summary.csv,paired source replay
+mass-schooling-figures/youth-endpoints-findings.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth-endpoints-questions.md,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_2000_2019.csv,paired source replay
+mass-schooling-figures/youth_age_comparison.csv,paired source replay
+mass-schooling-figures/youth_checks.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_count_changes.csv,paired source replay
+mass-schooling-figures/youth_exit_events.csv,paired source replay
+mass-schooling-figures/youth_hashes.json,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_historical_crossings.csv,paired source replay
+mass-schooling-figures/youth_neet_input.csv,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_neet_results.csv,paired source replay
+mass-schooling-figures/youth_opportunity.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_panel.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_response.py,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_results.csv,paired source replay
+mass-schooling-figures/youth_verify.R,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_windows.csv.gz,indexed original; see family notes for source and coverage
+mass-schooling-figures/youth_world.csv,paired source replay
+masseng-standup/README.md,indexed original; see family notes for source and coverage
+masseng-standup/cambodia_check.py,indexed original; see family notes for source and coverage
+masseng-standup/cambodia_diagnostic.json,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/DESIGN.md,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/EVIDENCE.md,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/REPORT.md,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/results.json,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/run.py,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/sensitivity.json,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/sensitivity.py,indexed original; see family notes for source and coverage
+masseng-standup/decision-pilot/test_pilot.py,indexed original; see family notes for source and coverage
+masseng-standup/run.py,indexed original; see family notes for source and coverage
+masseng-standup/series-audit/README.md,indexed original; see family notes for source and coverage
+masseng-standup/series-audit/audit.py,indexed original; see family notes for source and coverage
+masseng-standup/series-audit/country_changes.csv,indexed original; see family notes for source and coverage
+masseng-standup/series-audit/summary.json,indexed original; see family notes for source and coverage
+masseng-standup/smoke.json,indexed original; see family notes for source and coverage
+masseng-standup/test_standup.py,indexed original; see family notes for source and coverage
+modernization-pilot/REPORT.md,indexed original; see family notes for source and coverage
+modernization-pilot/benchmark.py,indexed original; see family notes for source and coverage
+modernization-pilot/errors.csv,indexed original; see family notes for source and coverage
+modernization-pilot/results.json,indexed original; see family notes for source and coverage
+modernization-simulation/CORRECTION.md,indexed original; see family notes for source and coverage
+modernization-simulation/DESIGN.md,indexed original; see family notes for source and coverage
+modernization-simulation/DIAGNOSTICS.md,indexed original; see family notes for source and coverage
+modernization-simulation/REPORT.md,indexed original; see family notes for source and coverage
+modernization-simulation/checkpoint.json,indexed original; see family notes for source and coverage
+modernization-simulation/diagnostics.py,indexed original; see family notes for source and coverage
+modernization-simulation/diagnostics_checkpoint.json,indexed original; see family notes for source and coverage
+modernization-simulation/diagnostics_model_results.json,indexed original; see family notes for source and coverage
+modernization-simulation/diagnostics_model_results_buggy.json,indexed original; see family notes for source and coverage
+modernization-simulation/diagnostics_results.json,indexed original; see family notes for source and coverage
+modernization-simulation/diagnostics_results_buggy.json,indexed original; see family notes for source and coverage
+modernization-simulation/results.json,indexed original; see family notes for source and coverage
+modernization-simulation/run.py,indexed original; see family notes for source and coverage
+modernization-simulation/test_transforms.py,indexed original; see family notes for source and coverage
+mortality-rivals/REPORT.md,indexed original; see family notes for source and coverage
+mortality-rivals/errors.csv,indexed original; see family notes for source and coverage
+mortality-rivals/results.json,indexed original; see family notes for source and coverage
+mortality-rivals/run.py,indexed original; see family notes for source and coverage
+pair-origins-dec26/analyze.py,indexed original; see family notes for source and coverage
+pair-origins-dec26/approval_summary.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/bank_project_windows.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/bank_projects.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/common_offset_pairs.csv,paired source replay
+pair-origins-dec26/common_offset_summary.csv,paired source replay
+pair-origins-dec26/compare_evidence.py,indexed original; see family notes for source and coverage
+pair-origins-dec26/completion_headroom.csv,paired source replay
+pair-origins-dec26/denominator_check.csv,paired source replay
+pair-origins-dec26/episode_changes.csv,paired source replay
+pair-origins-dec26/finance.py,indexed original; see family notes for source and coverage
+pair-origins-dec26/finance_sources.json,indexed original; see family notes for source and coverage
+pair-origins-dec26/indicators.csv,paired source replay
+pair-origins-dec26/input_hashes.json,indexed original; see family notes for source and coverage
+pair-origins-dec26/matched_summary.csv,paired source replay
+pair-origins-dec26/methods.json,indexed original; see family notes for source and coverage
+pair-origins-dec26/order_summary.csv,paired source replay
+pair-origins-dec26/outcome_audit.csv,paired source replay
+pair-origins-dec26/pair_differences.csv,paired source replay
+pair-origins-dec26/pair_interpretations.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/primary_staffing_decomposition.csv,paired source replay
+pair-origins-dec26/source_events.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/staffing_pair_balance.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/threshold_dates.csv,paired source replay
+pair-origins-dec26/universal_coverage.csv,paired source replay
+pair-origins-dec26/universal_summary.csv,paired source replay
+pair-origins-dec26/universal_survey_checks.csv,paired source replay
+pair-origins-dec26/universal_windows.csv,paired source replay
+pair-origins-dec26/wdi_input_observations.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/wdi_spending.csv,indexed original; see family notes for source and coverage
+pair-origins-dec26/wdi_summary.csv,indexed original; see family notes for source and coverage
+public-health-simulation/REPORT.md,indexed original; see family notes for source and coverage
+public-health-simulation/checkpoint.json,indexed original; see family notes for source and coverage
+public-health-simulation/results.json,indexed original; see family notes for source and coverage
+public-health-simulation/run.py,indexed original; see family notes for source and coverage
+road-coverage/STATUS.md,indexed original; see family notes for source and coverage
+secondary-followup-dec26/REPORT.md,indexed original; see family notes for source and coverage
+secondary-followup-dec26/all_headcounts.csv,paired source replay
+secondary-followup-dec26/figure.py,indexed original; see family notes for source and coverage
+secondary-followup-dec26/forecast.py,indexed original; see family notes for source and coverage
+secondary-followup-dec26/forecast_inputs.json,indexed original; see family notes for source and coverage
+secondary-followup-dec26/forecast_predictions.csv,paired source replay
+secondary-followup-dec26/forecast_scores.csv,paired source replay
+secondary-followup-dec26/headcount_inputs.json,indexed original; see family notes for source and coverage
+secondary-followup-dec26/headcounts.py,indexed original; see family notes for source and coverage
+secondary-followup-dec26/paired_headcounts.csv,paired source replay
+sequence-robustness/REPORT.md,indexed original; see family notes for source and coverage
+sequence-robustness/TEST_STATUS.md,indexed original; see family notes for source and coverage
+sequence-robustness/inversion_sensitivity.csv,indexed original; see family notes for source and coverage
+sequence-robustness/summarize_inversions.py,indexed original; see family notes for source and coverage
+seven-systems-dec26/atoll_growth.csv,indexed original; see family notes for source and coverage
+seven-systems-dec26/atolls.py,indexed original; see family notes for source and coverage
+seven-systems-dec26/benchmarks.csv,paired source replay
+seven-systems-dec26/case_timing.csv,paired source replay
+seven-systems-dec26/compare.py,indexed original; see family notes for source and coverage
+seven-systems-dec26/completion_by_sex.csv,paired source replay
+seven-systems-dec26/group_tests.csv,paired source replay
+seven-systems-dec26/inputs.json,indexed original; see family notes for source and coverage
+seven-systems-dec26/matched_stage_systems.csv,paired source replay
+seven-systems-dec26/matched_timing.csv,paired source replay
+seven-systems-dec26/regional_peers.csv,paired source replay
+seven-systems-dec26/reproduce.json,indexed original; see family notes for source and coverage
+seven-systems-dec26/seven_annual.csv,paired source replay
+seven-systems-dec26/seven_windows.csv,paired source replay
+seven-systems-dec26/source_records.csv,indexed original; see family notes for source and coverage
+seven-systems-dec26/stage_changes.csv,paired source replay
+seven-systems-dec26/tertiary_changes.csv,paired source replay
+seven-systems-dec26/tertiary_matched_systems.csv,paired source replay
+spending-growth-dec26/compare.py,indexed original; see family notes for source and coverage
+spending-growth-dec26/input_hashes.json,indexed original; see family notes for source and coverage
+spending-growth-dec26/methods.json,indexed original; see family notes for source and coverage
+spending-growth-dec26/pairs.csv,paired source replay
+spending-growth-dec26/panel.csv.gz,indexed original; see family notes for source and coverage
+spending-growth-dec26/prepare.py,indexed original; see family notes for source and coverage
+spending-growth-dec26/summary.csv,paired source replay
+spending-growth-dec26/support.csv,paired source replay
+surplus-actors-dec26/employer_ph.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/employer_ph.py,indexed original; see family notes for source and coverage
+surplus-actors-dec26/excluded_tax_values.csv,paired source replay
+surplus-actors-dec26/external_cases.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/family_offer.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/family_offer.py,indexed original; see family notes for source and coverage
+surplus-actors-dec26/family_wages.csv,paired source replay
+surplus-actors-dec26/fetch.py,indexed original; see family notes for source and coverage
+surplus-actors-dec26/funding_comparisons.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/funding_controls.py,indexed original; see family notes for source and coverage
+surplus-actors-dec26/historical_state.py,indexed original; see family notes for source and coverage
+surplus-actors-dec26/inputs.json,indexed original; see family notes for source and coverage
+surplus-actors-dec26/methods.json,indexed original; see family notes for source and coverage
+surplus-actors-dec26/modern.py,indexed original; see family notes for source and coverage
+surplus-actors-dec26/modern_estimates.csv,paired source replay
+surplus-actors-dec26/modern_windows.csv.gz,indexed original; see family notes for source and coverage
+surplus-actors-dec26/origin_coverage.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/origin_coverage_country.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/state_crossings.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/state_dates.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/state_summary.csv,indexed original; see family notes for source and coverage
+surplus-actors-dec26/timing_coverage.py,indexed original; see family notes for source and coverage
+surplus-actors-dec26/verify.R,indexed original; see family notes for source and coverage
+survey-attendance/REPORT.md,indexed original; see family notes for source and coverage
+survey-attendance/compare.py,indexed original; see family notes for source and coverage
+survey-attendance/comparison.csv,indexed original; see family notes for source and coverage
+survey-attendance/estimate.R,indexed original; see family notes for source and coverage
+survey-attendance/estimates.csv,indexed original; see family notes for source and coverage
+survey-attendance/input_hashes.json,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/associations.csv,paired source replay
+upper-secondary-mechanisms-dec26/baseline_sensitivity.csv,paired source replay
+upper-secondary-mechanisms-dec26/cohort_alignment.csv,paired source replay
+upper-secondary-mechanisms-dec26/cohort_summary.csv,paired source replay
+upper-secondary-mechanisms-dec26/compare.py,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/coverage.csv,paired source replay
+upper-secondary-mechanisms-dec26/endpoint_pairs.csv,paired source replay
+upper-secondary-mechanisms-dec26/endpoint_sensitivity.csv,paired source replay
+upper-secondary-mechanisms-dec26/household_costs.py,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/inputs.json,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/latin_household_budget_shares.csv,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/reform_evidence.csv,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/resource_matches.csv,paired source replay
+upper-secondary-mechanisms-dec26/stage_comparison.csv,paired source replay
+upper-secondary-mechanisms-dec26/stages_by_region.csv,paired source replay
+upper-secondary-mechanisms-dec26/starting_level_pairs.csv,paired source replay
+upper-secondary-mechanisms-dec26/starting_level_summary.csv,paired source replay
+upper-secondary-mechanisms-dec26/survey_endpoints.py,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/transition.py,indexed original; see family notes for source and coverage
+upper-secondary-mechanisms-dec26/wide_transition_changes.csv,paired source replay
+upper-secondary-mechanisms-dec26/wide_transition_regions.csv,paired source replay
+upper-secondary-mechanisms-dec26/wide_transition_surveys.csv,paired source replay
+wealth-definition-audit-dec26/audit.py,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/check_design.R,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/design_cells.csv,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/design_contrasts.csv,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/design_validation.csv,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/endpoint_grade_sensitivity.csv,paired source replay
+wealth-definition-audit-dec26/error_bounds.csv,paired source replay
+wealth-definition-audit-dec26/full_sample_sensitivity.csv,paired source replay
+wealth-definition-audit-dec26/full_sample_sensitivity.py,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/grade_summary.csv,paired source replay
+wealth-definition-audit-dec26/inputs.json,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/survey_design.py,indexed original; see family notes for source and coverage
+wealth-definition-audit-dec26/survey_matches.csv,paired source replay
+wealth-definition-audit-dec26/survey_sensitivity.csv,paired source replay
+wealth-definition-audit-dec26/system_sensitivity.csv,paired source replay
+wealth-definition-audit-dec26/systems.csv,paired source replay

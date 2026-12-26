@@ -1,0 +1,717 @@
+sex,level,cap,comparison,case,control,year,case_named,control_named,difference
+MF,sec,10,global,ALB,CHN,1975,False,True,3.467743
+MF,sec,3,global,ARG,CHN,1980,True,True,10.12249
+MF,sec,5,global,ARG,CHN,1980,True,True,10.12249
+MF,sec,5,same region,ARG,CRI,1980,True,True,0.56604
+MF,sec,10,global,ARG,CHN,1980,True,True,10.12249
+MF,sec,10,same region,ARG,CRI,1980,True,True,0.56604
+MF,sec,10,global,AUS,BRB,1960,True,True,-14.848595
+MF,sec,10,global,AUT,BGR,1960,True,True,-2.0
+MF,sec,10,same region,AUT,BGR,1960,True,True,-2.0
+MF,sec,10,global,BEL,CHE,1955,True,True,-5.941711
+MF,sec,10,same region,BEL,CHE,1955,True,True,-5.941711
+MF,sec,10,global,BGR,JAM,1965,True,True,0.0
+MF,sec,10,same region,BGR,CZE,1965,True,True,4.959999
+MF,sec,10,global,BLZ,IND,1995,True,True,3.0
+MF,sec,3,global,BOL,GHA,1995,True,True,14.131577
+MF,sec,5,global,BOL,GHA,1995,True,True,14.131577
+MF,sec,5,same region,BOL,GTM,1995,True,True,7.919998
+MF,sec,10,global,BOL,GHA,1995,True,True,14.131577
+MF,sec,10,same region,BOL,GTM,1995,True,True,7.919998
+MF,sec,10,global,BRA,SWZ,1995,True,True,-0.230003
+MF,sec,10,global,BRB,GUY,1965,True,True,-0.403564
+MF,sec,10,same region,BRB,GUY,1965,True,True,-0.403564
+MF,sec,10,global,CAN,CZE,1960,True,True,-16.279999
+MF,sec,3,global,CHE,KOR,1965,True,True,-12.065849
+MF,sec,3,same region,CHE,ROU,1965,True,True,-6.369354
+MF,sec,5,global,CHE,KOR,1965,True,True,-12.065849
+MF,sec,5,same region,CHE,ROU,1965,True,True,-6.369354
+MF,sec,10,global,CHE,KOR,1965,True,True,-12.065849
+MF,sec,10,same region,CHE,ROU,1965,True,True,-6.369354
+MF,sec,3,global,CHL,CRI,1980,True,True,8.080078
+MF,sec,3,same region,CHL,CRI,1980,True,True,8.080078
+MF,sec,5,global,CHL,CRI,1980,True,True,8.080078
+MF,sec,5,same region,CHL,CRI,1980,True,True,8.080078
+MF,sec,10,global,CHL,CRI,1980,True,True,8.080078
+MF,sec,10,same region,CHL,CRI,1980,True,True,8.080078
+MF,sec,3,global,CHN,DOM,1990,True,True,23.0
+MF,sec,5,global,CHN,DOM,1990,True,True,23.0
+MF,sec,10,global,CHN,DOM,1990,True,True,23.0
+MF,sec,3,global,COL,IDN,1990,True,True,-24.0
+MF,sec,3,same region,COL,ECU,1990,True,True,-14.5
+MF,sec,5,global,COL,IDN,1990,True,True,-24.0
+MF,sec,5,same region,COL,ECU,1990,True,True,-14.5
+MF,sec,10,global,COL,IDN,1990,True,True,-24.0
+MF,sec,10,same region,COL,ECU,1990,True,True,-14.5
+MF,sec,10,global,CRI,IND,1995,True,True,-0.769997
+MF,sec,3,global,CUB,CRI,1975,True,True,8.0
+MF,sec,3,same region,CUB,CRI,1975,True,True,8.0
+MF,sec,5,global,CUB,CRI,1975,True,True,8.0
+MF,sec,5,same region,CUB,CRI,1975,True,True,8.0
+MF,sec,10,global,CUB,CRI,1975,True,True,8.0
+MF,sec,10,same region,CUB,CRI,1975,True,True,8.0
+MF,sec,5,global,CYP,CZE,1970,True,True,-15.450096
+MF,sec,10,global,CYP,CZE,1970,True,True,-15.450096
+MF,sec,10,same region,CYP,JOR,1970,True,True,-1.916634
+MF,sec,3,global,CZE,IRN,1985,True,True,5.019997
+MF,sec,5,global,CZE,IRN,1985,True,True,5.019997
+MF,sec,10,global,CZE,IRN,1985,True,True,5.019997
+MF,sec,10,global,DNK,CHE,1955,True,True,12.782318
+MF,sec,10,same region,DNK,CHE,1955,True,True,12.782318
+MF,sec,5,global,DOM,IRQ,1995,True,True,16.639999
+MF,sec,10,global,DOM,IRQ,1995,True,True,16.639999
+MF,sec,10,global,DZA,PRT,1985,True,True,-5.680954
+MF,sec,10,global,ECU,SWZ,1995,True,True,-3.0
+MF,sec,5,global,EGY,MEX,1985,True,True,-14.164383
+MF,sec,10,global,EGY,MEX,1985,True,True,-14.164383
+MF,sec,5,global,ESP,LKA,1970,True,True,-2.116508
+MF,sec,10,global,ESP,LKA,1970,True,True,-2.116508
+MF,sec,10,same region,ESP,PRT,1970,True,True,11.0
+MF,sec,3,global,FIN,AUT,1955,True,True,0.0
+MF,sec,3,same region,FIN,AUT,1955,True,True,0.0
+MF,sec,5,global,FIN,AUT,1955,True,True,0.0
+MF,sec,5,same region,FIN,AUT,1955,True,True,0.0
+MF,sec,10,global,FIN,AUT,1955,True,True,0.0
+MF,sec,10,same region,FIN,AUT,1955,True,True,0.0
+MF,sec,3,global,FRA,CYP,1960,True,True,2.846153
+MF,sec,5,global,FRA,CYP,1960,True,True,2.846153
+MF,sec,10,global,FRA,CYP,1960,True,True,2.846153
+MF,sec,10,same region,FRA,HUN,1960,True,True,-2.0
+MF,sec,5,global,GBR,BRB,1955,True,True,31.039925
+MF,sec,10,global,GBR,BRB,1955,True,True,31.039925
+MF,sec,10,same region,GBR,CHE,1955,True,True,12.782318
+MF,sec,10,global,GRC,POL,1965,True,True,11.0
+MF,sec,10,same region,GRC,POL,1965,True,True,11.0
+MF,sec,3,global,GUY,URY,1975,True,True,-4.518181
+MF,sec,3,same region,GUY,URY,1975,True,True,-4.518181
+MF,sec,5,global,GUY,URY,1975,True,True,-4.518181
+MF,sec,5,same region,GUY,URY,1975,True,True,-4.518181
+MF,sec,10,global,GUY,URY,1975,True,True,-4.518181
+MF,sec,10,same region,GUY,URY,1975,True,True,-4.518181
+MF,sec,10,global,HKG,ARG,1975,True,True,-4.0
+MF,sec,10,same region,HKG,CHN,1975,True,True,-4.532257
+MF,sec,10,global,HND,GHA,2000,False,True,15.670868
+MF,sec,10,same region,HND,GTM,2000,False,True,8.435776
+MF,sec,10,global,IDN,SWZ,1995,True,True,2.0
+MF,sec,10,global,IND,GHA,2000,True,True,10.292267
+MF,sec,3,global,IRL,GUY,1965,True,True,-24.540817
+MF,sec,5,global,IRL,GUY,1965,True,True,-24.540817
+MF,sec,10,global,IRL,GUY,1965,True,True,-24.540817
+MF,sec,3,global,IRN,DOM,1990,False,True,19.0
+MF,sec,5,global,IRN,DOM,1990,False,True,19.0
+MF,sec,5,same region,IRN,TUR,1990,False,True,-6.0
+MF,sec,10,global,IRN,DOM,1990,False,True,19.0
+MF,sec,10,same region,IRN,TUR,1990,False,True,-6.0
+MF,sec,10,global,ISL,PAK,1955,True,True,72.801643
+MF,sec,10,same region,ISL,CHE,1955,True,True,12.782318
+MF,sec,10,global,ITA,GUY,1965,True,True,1.459183
+MF,sec,10,same region,ITA,LUX,1965,True,True,0.0
+MF,sec,10,global,JAM,GUY,1970,True,True,13.0
+MF,sec,10,same region,JAM,GUY,1970,True,True,13.0
+MF,sec,5,global,JOR,ARG,1975,True,True,-17.307693
+MF,sec,10,global,JOR,ARG,1975,True,True,-17.307693
+MF,sec,10,same region,JOR,IRN,1975,True,True,1.079201
+MF,sec,3,global,JPN,NZL,1945,True,True,4.835815
+MF,sec,5,global,JPN,NZL,1945,True,True,4.835815
+MF,sec,10,global,JPN,NZL,1945,True,True,4.835815
+MF,sec,5,global,KOR,LKA,1970,True,True,-2.116508
+MF,sec,5,same region,KOR,HKG,1970,True,True,7.0
+MF,sec,10,global,KOR,LKA,1970,True,True,-2.116508
+MF,sec,10,same region,KOR,HKG,1970,True,True,7.0
+MF,sec,3,global,KWT,CHN,1965,True,True,-16.185486
+MF,sec,5,global,KWT,CHN,1965,True,True,-16.185486
+MF,sec,5,same region,KWT,EGY,1965,True,True,-17.0
+MF,sec,10,global,KWT,CHN,1965,True,True,-16.185486
+MF,sec,10,same region,KWT,EGY,1965,True,True,-17.0
+MF,sec,10,global,LBY,CHN,1975,False,True,3.467743
+MF,sec,3,global,LKA,PAN,1980,True,True,7.14563
+MF,sec,5,global,LKA,PAN,1980,True,True,7.14563
+MF,sec,10,global,LKA,PAN,1980,True,True,7.14563
+MF,sec,3,global,LUX,URY,1970,True,True,0.678795
+MF,sec,5,global,LUX,URY,1970,True,True,0.678795
+MF,sec,10,global,LUX,URY,1970,True,True,0.678795
+MF,sec,10,same region,LUX,CZE,1970,True,True,0.213333
+MF,sec,10,global,MEX,DOM,1990,True,True,25.0
+MF,sec,10,same region,MEX,DOM,1990,True,True,25.0
+MF,sec,5,global,MUS,DOM,1990,True,True,17.0
+MF,sec,10,global,MUS,DOM,1990,True,True,17.0
+MF,sec,3,global,MYS,PAN,1980,True,True,7.0
+MF,sec,5,global,MYS,PAN,1980,True,True,7.0
+MF,sec,10,global,MYS,PAN,1980,True,True,7.0
+MF,sec,5,global,NIC,SWZ,1995,True,True,-3.699997
+MF,sec,10,global,NIC,SWZ,1995,True,True,-3.699997
+MF,sec,5,global,NLD,BRB,1955,True,True,19.05555
+MF,sec,10,global,NLD,BRB,1955,True,True,19.05555
+MF,sec,10,same region,NLD,CHE,1955,True,True,0.797943
+MF,sec,5,global,NOR,HUN,1960,True,True,-11.280701
+MF,sec,5,same region,NOR,HUN,1960,True,True,-11.280701
+MF,sec,10,global,NOR,HUN,1960,True,True,-11.280701
+MF,sec,10,same region,NOR,HUN,1960,True,True,-11.280701
+MF,sec,3,global,NZL,CYP,1955,True,True,-5.567795
+MF,sec,5,global,NZL,CYP,1955,True,True,-5.567795
+MF,sec,10,global,NZL,CYP,1955,True,True,-5.567795
+MF,sec,3,global,PAN,MUS,1985,True,True,-8.0
+MF,sec,5,global,PAN,MUS,1985,True,True,-8.0
+MF,sec,10,global,PAN,MUS,1985,True,True,-8.0
+MF,sec,10,same region,PAN,MEX,1985,True,True,-9.0
+MF,sec,3,global,PER,ECU,1990,True,True,11.5
+MF,sec,3,same region,PER,ECU,1990,True,True,11.5
+MF,sec,5,global,PER,ECU,1990,True,True,11.5
+MF,sec,5,same region,PER,ECU,1990,True,True,11.5
+MF,sec,10,global,PER,ECU,1990,True,True,11.5
+MF,sec,10,same region,PER,ECU,1990,True,True,11.5
+MF,sec,3,global,PHL,PAN,1980,True,True,6.0
+MF,sec,5,global,PHL,PAN,1980,True,True,6.0
+MF,sec,10,global,PHL,PAN,1980,True,True,6.0
+MF,sec,3,global,POL,CZE,1970,True,True,1.879997
+MF,sec,3,same region,POL,CZE,1970,True,True,1.879997
+MF,sec,5,global,POL,CZE,1970,True,True,1.879997
+MF,sec,5,same region,POL,CZE,1970,True,True,1.879997
+MF,sec,10,global,POL,CZE,1970,True,True,1.879997
+MF,sec,10,same region,POL,CZE,1970,True,True,1.879997
+MF,sec,5,global,PRT,CRI,1990,True,True,10.0
+MF,sec,10,global,PRT,CRI,1990,True,True,10.0
+MF,sec,3,global,PRY,MAR,1995,True,True,28.639999
+MF,sec,5,global,PRY,MAR,1995,True,True,28.639999
+MF,sec,10,global,PRY,MAR,1995,True,True,28.639999
+MF,sec,10,same region,PRY,HND,1995,True,False,1.510002
+MF,sec,10,global,REU,CZE,1975,False,True,-17.346283
+MF,sec,3,global,ROU,TTO,1970,True,True,7.95652
+MF,sec,5,global,ROU,TTO,1970,True,True,7.95652
+MF,sec,5,same region,ROU,CZE,1970,True,True,1.836517
+MF,sec,10,global,ROU,TTO,1970,True,True,7.95652
+MF,sec,10,same region,ROU,CZE,1970,True,True,1.836517
+MF,sec,5,global,SLV,HND,1995,True,False,-16.720001
+MF,sec,5,same region,SLV,HND,1995,True,False,-16.720001
+MF,sec,10,global,SLV,HND,1995,True,False,-16.720001
+MF,sec,10,same region,SLV,HND,1995,True,False,-16.720001
+MF,sec,3,global,SRB,JOR,1965,True,True,-0.95192
+MF,sec,3,same region,SRB,LUX,1965,True,True,-16.0
+MF,sec,5,global,SRB,JOR,1965,True,True,-0.95192
+MF,sec,5,same region,SRB,LUX,1965,True,True,-16.0
+MF,sec,10,global,SRB,JOR,1965,True,True,-0.95192
+MF,sec,10,same region,SRB,LUX,1965,True,True,-16.0
+MF,sec,3,global,SWE,LKA,1955,True,True,27.478844
+MF,sec,3,same region,SWE,GRC,1955,True,True,20.247978
+MF,sec,5,global,SWE,LKA,1955,True,True,27.478844
+MF,sec,5,same region,SWE,GRC,1955,True,True,20.247978
+MF,sec,10,global,SWE,LKA,1955,True,True,27.478844
+MF,sec,10,same region,SWE,GRC,1955,True,True,20.247978
+MF,sec,3,global,THA,SDN,1990,True,False,50.0
+MF,sec,3,same region,THA,KHM,1990,True,False,31.781082
+MF,sec,5,global,THA,SDN,1990,True,False,50.0
+MF,sec,5,same region,THA,KHM,1990,True,False,31.781082
+MF,sec,10,global,THA,SDN,1990,True,False,50.0
+MF,sec,10,same region,THA,KHM,1990,True,False,31.781082
+MF,sec,5,global,TTO,PAN,1980,True,True,0.0
+MF,sec,5,same region,TTO,PAN,1980,True,True,0.0
+MF,sec,10,global,TTO,PAN,1980,True,True,0.0
+MF,sec,10,same region,TTO,PAN,1980,True,True,0.0
+MF,sec,3,global,TUN,TUR,1990,True,True,-4.0
+MF,sec,3,same region,TUN,TUR,1990,True,True,-4.0
+MF,sec,5,global,TUN,TUR,1990,True,True,-4.0
+MF,sec,5,same region,TUN,TUR,1990,True,True,-4.0
+MF,sec,10,global,TUN,TUR,1990,True,True,-4.0
+MF,sec,10,same region,TUN,TUR,1990,True,True,-4.0
+MF,sec,5,global,TUR,IND,1995,True,True,1.650002
+MF,sec,10,global,TUR,IND,1995,True,True,1.650002
+MF,sec,10,same region,TUR,MAR,1995,True,True,27.099998
+MF,sec,3,global,TWN,HUN,1960,True,True,-4.919998
+MF,sec,5,global,TWN,HUN,1960,True,True,-4.919998
+MF,sec,10,global,TWN,HUN,1960,True,True,-4.919998
+MF,sec,3,global,URY,CHN,1980,True,True,7.24736
+MF,sec,5,global,URY,CHN,1980,True,True,7.24736
+MF,sec,10,global,URY,CHN,1980,True,True,7.24736
+MF,sec,10,same region,URY,PAN,1980,True,True,-0.30909
+MF,sec,5,global,USA,CHE,1955,True,True,12.782318
+MF,sec,10,global,USA,CHE,1955,True,True,12.782318
+MF,sec,10,same region,USA,CAN,1955,True,True,3.707436
+MF,sec,3,global,VEN,MAR,1995,True,True,9.549995
+MF,sec,5,global,VEN,MAR,1995,True,True,9.549995
+MF,sec,10,global,VEN,MAR,1995,True,True,9.549995
+MF,sec,10,same region,VEN,GTM,1995,True,True,7.019997
+MF,ter,10,global,ARG,BGR,1995,True,True,-4.840004
+MF,ter,10,same region,ARG,VEN,1995,True,True,39.829998
+MF,ter,3,global,AUS,AUT,1990,True,True,-12.0
+MF,ter,5,global,AUS,AUT,1990,True,True,-12.0
+MF,ter,10,global,AUS,AUT,1990,True,True,-12.0
+MF,ter,3,global,BEL,NLD,1990,True,True,9.0
+MF,ter,3,same region,BEL,NLD,1990,True,True,9.0
+MF,ter,5,global,BEL,NLD,1990,True,True,9.0
+MF,ter,5,same region,BEL,NLD,1990,True,True,9.0
+MF,ter,10,global,BEL,NLD,1990,True,True,9.0
+MF,ter,10,same region,BEL,NLD,1990,True,True,9.0
+MF,ter,3,global,BRB,PAN,2000,True,True,38.305294
+MF,ter,3,same region,BRB,PAN,2000,True,True,38.305294
+MF,ter,5,global,BRB,PAN,2000,True,True,38.305294
+MF,ter,5,same region,BRB,PAN,2000,True,True,38.305294
+MF,ter,10,global,BRB,PAN,2000,True,True,38.305294
+MF,ter,10,same region,BRB,PAN,2000,True,True,38.305294
+MF,ter,10,global,CAN,ECU,1980,True,True,45.774757
+MF,ter,3,global,CUB,COL,2000,True,True,12.077034
+MF,ter,3,same region,CUB,COL,2000,True,True,12.077034
+MF,ter,5,global,CUB,COL,2000,True,True,12.077034
+MF,ter,5,same region,CUB,COL,2000,True,True,12.077034
+MF,ter,10,global,CUB,COL,2000,True,True,12.077034
+MF,ter,10,same region,CUB,COL,2000,True,True,12.077034
+MF,ter,5,global,DEU,BGR,2000,False,True,2.019211
+MF,ter,5,same region,DEU,BGR,2000,False,True,2.019211
+MF,ter,10,global,DEU,BGR,2000,False,True,2.019211
+MF,ter,10,same region,DEU,BGR,2000,False,True,2.019211
+MF,ter,3,global,DNK,DEU,1995,True,False,-3.24334
+MF,ter,3,same region,DNK,DEU,1995,True,False,-3.24334
+MF,ter,5,global,DNK,DEU,1995,True,False,-3.24334
+MF,ter,5,same region,DNK,DEU,1995,True,False,-3.24334
+MF,ter,10,global,DNK,DEU,1995,True,False,-3.24334
+MF,ter,10,same region,DNK,DEU,1995,True,False,-3.24334
+MF,ter,3,global,ESP,AUT,1995,True,True,-3.849998
+MF,ter,3,same region,ESP,AUT,1995,True,True,-3.849998
+MF,ter,5,global,ESP,AUT,1995,True,True,-3.849998
+MF,ter,5,same region,ESP,AUT,1995,True,True,-3.849998
+MF,ter,10,global,ESP,AUT,1995,True,True,-3.849998
+MF,ter,10,same region,ESP,AUT,1995,True,True,-3.849998
+MF,ter,10,global,FIN,ARG,1990,True,True,37.777779
+MF,ter,10,same region,FIN,NLD,1990,True,True,15.0
+MF,ter,3,global,FRA,NLD,1990,True,True,4.0
+MF,ter,3,same region,FRA,NLD,1990,True,True,4.0
+MF,ter,5,global,FRA,NLD,1990,True,True,4.0
+MF,ter,5,same region,FRA,NLD,1990,True,True,4.0
+MF,ter,10,global,FRA,NLD,1990,True,True,4.0
+MF,ter,10,same region,FRA,NLD,1990,True,True,4.0
+MF,ter,10,global,GBR,AUT,1995,True,True,-5.849998
+MF,ter,10,same region,GBR,AUT,1995,True,True,-5.849998
+MF,ter,10,global,GRC,JPN,1995,True,True,-6.839996
+MF,ter,10,same region,GRC,PRT,1995,True,True,9.480003
+MF,ter,3,global,HUN,BOL,2000,True,False,19.747162
+MF,ter,3,same region,HUN,SRB,2000,True,False,23.401917
+MF,ter,5,global,HUN,BOL,2000,True,False,19.747162
+MF,ter,5,same region,HUN,SRB,2000,True,False,23.401917
+MF,ter,10,global,HUN,BOL,2000,True,False,19.747162
+MF,ter,10,same region,HUN,SRB,2000,True,False,23.401917
+MF,ter,3,global,IRL,BGR,1995,True,True,13.86911
+MF,ter,3,same region,IRL,BGR,1995,True,True,13.86911
+MF,ter,5,global,IRL,BGR,1995,True,True,13.86911
+MF,ter,5,same region,IRL,BGR,1995,True,True,13.86911
+MF,ter,10,global,IRL,BGR,1995,True,True,13.86911
+MF,ter,10,same region,IRL,BGR,1995,True,True,13.86911
+MF,ter,5,global,ISL,PAN,2000,True,True,21.305294
+MF,ter,5,same region,ISL,BGR,2000,True,True,-8.056244
+MF,ter,10,global,ISL,PAN,2000,True,True,21.305294
+MF,ter,10,same region,ISL,BGR,2000,True,True,-8.056244
+MF,ter,5,global,ITA,BGR,2000,True,True,-1.071472
+MF,ter,5,same region,ITA,BGR,2000,True,True,-1.071472
+MF,ter,10,global,ITA,BGR,2000,True,True,-1.071472
+MF,ter,10,same region,ITA,BGR,2000,True,True,-1.071472
+MF,ter,5,global,JPN,BGR,2000,True,True,7.943756
+MF,ter,10,global,JPN,BGR,2000,True,True,7.943756
+MF,ter,3,global,KOR,DNK,1990,True,True,-3.0
+MF,ter,5,global,KOR,DNK,1990,True,True,-3.0
+MF,ter,10,global,KOR,DNK,1990,True,True,-3.0
+MF,ter,10,same region,KOR,JPN,1990,True,True,-13.0
+MF,ter,3,global,LBY,MEX,1995,True,True,22.582382
+MF,ter,3,same region,LBY,SYR,1995,True,True,44.352379
+MF,ter,5,global,LBY,MEX,1995,True,True,22.582382
+MF,ter,5,same region,LBY,SYR,1995,True,True,44.352379
+MF,ter,10,global,LBY,MEX,1995,True,True,22.582382
+MF,ter,10,same region,LBY,SYR,1995,True,True,44.352379
+MF,ter,3,global,NLD,AUT,1995,True,True,-6.849998
+MF,ter,3,same region,NLD,AUT,1995,True,True,-6.849998
+MF,ter,5,global,NLD,AUT,1995,True,True,-6.849998
+MF,ter,5,same region,NLD,AUT,1995,True,True,-6.849998
+MF,ter,10,global,NLD,AUT,1995,True,True,-6.849998
+MF,ter,10,same region,NLD,AUT,1995,True,True,-6.849998
+MF,ter,5,global,NOR,ARG,1990,True,True,30.777779
+MF,ter,5,same region,NOR,NLD,1990,True,True,8.0
+MF,ter,10,global,NOR,ARG,1990,True,True,30.777779
+MF,ter,10,same region,NOR,NLD,1990,True,True,8.0
+MF,ter,3,global,NZL,NLD,1990,True,True,4.0
+MF,ter,5,global,NZL,NLD,1990,True,True,4.0
+MF,ter,10,global,NZL,NLD,1990,True,True,4.0
+MF,ter,3,global,POL,JOR,1995,True,True,33.319996
+MF,ter,5,global,POL,JOR,1995,True,True,33.319996
+MF,ter,5,same region,POL,SRB,1995,True,False,35.269997
+MF,ter,10,global,POL,JOR,1995,True,True,33.319996
+MF,ter,10,same region,POL,SRB,1995,True,False,35.269997
+MF,ter,10,global,PRT,PAN,2000,True,True,38.305294
+MF,ter,10,same region,PRT,BGR,2000,True,True,8.943756
+MF,ter,3,global,RUS,GBR,1980,True,True,14.050003
+MF,ter,3,same region,RUS,GBR,1980,True,True,14.050003
+MF,ter,5,global,RUS,GBR,1980,True,True,14.050003
+MF,ter,5,same region,RUS,GBR,1980,True,True,14.050003
+MF,ter,10,global,RUS,GBR,1980,True,True,14.050003
+MF,ter,10,same region,RUS,GBR,1980,True,True,14.050003
+MF,ter,3,global,SWE,ITA,1995,True,True,14.160004
+MF,ter,3,same region,SWE,ITA,1995,True,True,14.160004
+MF,ter,5,global,SWE,ITA,1995,True,True,14.160004
+MF,ter,5,same region,SWE,ITA,1995,True,True,14.160004
+MF,ter,10,global,SWE,ITA,1995,True,True,14.160004
+MF,ter,10,same region,SWE,ITA,1995,True,True,14.160004
+MF,ter,5,global,TWN,BGR,1995,True,True,12.029999
+MF,ter,10,global,TWN,BGR,1995,True,True,12.029999
+MF,ter,10,same region,TWN,JPN,1995,True,True,-9.75
+F,sec,3,global,ALB,CRI,1975,False,True,0.506866
+F,sec,5,global,ALB,CRI,1975,False,True,0.506866
+F,sec,10,global,ALB,CRI,1975,False,True,0.506866
+F,sec,10,same region,ALB,SRB,1975,False,False,9.000671
+F,sec,3,global,ARG,SRB,1975,False,False,13.493805
+F,sec,5,global,ARG,SRB,1975,False,False,13.493805
+F,sec,5,same region,ARG,PAN,1975,False,True,9.0
+F,sec,10,global,ARG,SRB,1975,False,False,13.493805
+F,sec,10,same region,ARG,PAN,1975,False,True,9.0
+F,sec,10,global,AUS,BRB,1955,True,True,29.05278
+F,sec,10,global,AUT,CZE,1965,True,True,-1.634857
+F,sec,10,same region,AUT,CZE,1965,True,True,-1.634857
+F,sec,3,global,BEL,CAN,1955,True,True,-7.116096
+F,sec,5,global,BEL,CAN,1955,True,True,-7.116096
+F,sec,10,global,BEL,CAN,1955,True,True,-7.116096
+F,sec,10,same region,BEL,ISL,1955,True,False,13.2463
+F,sec,3,global,BLZ,ZWE,1995,True,True,8.070633
+F,sec,5,global,BLZ,ZWE,1995,True,True,8.070633
+F,sec,10,global,BLZ,ZWE,1995,True,True,8.070633
+F,sec,3,global,BOL,MAR,1995,True,True,17.650002
+F,sec,5,global,BOL,MAR,1995,True,True,17.650002
+F,sec,5,same region,BOL,HND,1995,True,False,-20.559998
+F,sec,10,global,BOL,MAR,1995,True,True,17.650002
+F,sec,10,same region,BOL,HND,1995,True,False,-20.559998
+F,sec,3,global,BRA,SDN,1995,True,False,38.0
+F,sec,5,global,BRA,SDN,1995,True,False,38.0
+F,sec,5,same region,BRA,HTI,1995,True,False,59.0
+F,sec,10,global,BRA,SDN,1995,True,False,38.0
+F,sec,10,same region,BRA,HTI,1995,True,False,59.0
+F,sec,5,global,BRB,CYP,1965,True,True,-5.171425
+F,sec,5,same region,BRB,ARG,1965,True,True,-14.171425
+F,sec,10,global,BRB,CYP,1965,True,True,-5.171425
+F,sec,10,same region,BRB,ARG,1965,True,True,-14.171425
+F,sec,3,global,CAN,CZE,1965,True,True,-24.120003
+F,sec,5,global,CAN,CZE,1965,True,True,-24.120003
+F,sec,10,global,CAN,CZE,1965,True,True,-24.120003
+F,sec,10,global,CHE,PHL,1970,True,True,-20.89109
+F,sec,3,global,CHL,CRI,1980,True,True,6.852409
+F,sec,3,same region,CHL,CRI,1980,True,True,6.852409
+F,sec,5,global,CHL,CRI,1980,True,True,6.852409
+F,sec,5,same region,CHL,CRI,1980,True,True,6.852409
+F,sec,10,global,CHL,CRI,1980,True,True,6.852409
+F,sec,10,same region,CHL,CRI,1980,True,True,6.852409
+F,sec,5,global,CHN,BLZ,1990,True,False,-5.0
+F,sec,10,global,CHN,BLZ,1990,True,False,-5.0
+F,sec,5,global,COL,DZA,1990,True,True,-1.599998
+F,sec,5,same region,COL,ECU,1990,True,True,-8.070587
+F,sec,10,global,COL,DZA,1990,True,True,-1.599998
+F,sec,10,same region,COL,ECU,1990,True,True,-8.070587
+F,sec,5,global,CRI,SWZ,1995,True,True,-1.660004
+F,sec,10,global,CRI,SWZ,1995,True,True,-1.660004
+F,sec,3,global,CUB,COL,1975,True,True,12.0
+F,sec,3,same region,CUB,COL,1975,True,True,12.0
+F,sec,5,global,CUB,COL,1975,True,True,12.0
+F,sec,5,same region,CUB,COL,1975,True,True,12.0
+F,sec,10,global,CUB,COL,1975,True,True,12.0
+F,sec,10,same region,CUB,COL,1975,True,True,12.0
+F,sec,3,global,CYP,PHL,1970,True,True,-24.336365
+F,sec,5,global,CYP,PHL,1970,True,True,-24.336365
+F,sec,10,global,CYP,PHL,1970,True,True,-24.336365
+F,sec,3,global,CZE,MUS,1985,True,True,-0.980003
+F,sec,5,global,CZE,MUS,1985,True,True,-0.980003
+F,sec,10,global,CZE,MUS,1985,True,True,-0.980003
+F,sec,3,global,DNK,CZE,1965,True,True,6.879997
+F,sec,3,same region,DNK,CZE,1965,True,True,6.879997
+F,sec,5,global,DNK,CZE,1965,True,True,6.879997
+F,sec,5,same region,DNK,CZE,1965,True,True,6.879997
+F,sec,10,global,DNK,CZE,1965,True,True,6.879997
+F,sec,10,same region,DNK,CZE,1965,True,True,6.879997
+F,sec,10,global,ECU,LBY,1995,True,False,-3.816353
+F,sec,3,global,EGY,DOM,1985,True,True,10.0
+F,sec,3,same region,EGY,SYR,1985,True,True,-13.0
+F,sec,5,global,EGY,DOM,1985,True,True,10.0
+F,sec,5,same region,EGY,SYR,1985,True,True,-13.0
+F,sec,10,global,EGY,DOM,1985,True,True,10.0
+F,sec,10,same region,EGY,SYR,1985,True,True,-13.0
+F,sec,3,global,ESP,ARG,1970,True,False,-2.0
+F,sec,5,global,ESP,ARG,1970,True,False,-2.0
+F,sec,10,global,ESP,ARG,1970,True,False,-2.0
+F,sec,10,same region,ESP,SRB,1970,True,False,14.792564
+F,sec,3,global,FIN,FRA,1955,True,True,0.0
+F,sec,3,same region,FIN,FRA,1955,True,True,0.0
+F,sec,5,global,FIN,FRA,1955,True,True,0.0
+F,sec,5,same region,FIN,FRA,1955,True,True,0.0
+F,sec,10,global,FIN,FRA,1955,True,True,0.0
+F,sec,10,same region,FIN,FRA,1955,True,True,0.0
+F,sec,10,global,FJI,CHN,1975,True,True,20.175438
+F,sec,10,global,FRA,AUT,1960,True,True,5.514854
+F,sec,10,same region,FRA,AUT,1960,True,True,5.514854
+F,sec,10,global,GBR,BRB,1955,True,True,29.05278
+F,sec,10,global,GRC,PHL,1970,True,True,-3.0
+F,sec,5,global,GUY,POL,1965,True,True,13.0
+F,sec,10,global,GUY,POL,1965,True,True,13.0
+F,sec,10,same region,GUY,PAN,1965,True,True,15.0
+F,sec,5,global,HKG,PAN,1975,True,True,3.0
+F,sec,10,global,HKG,PAN,1975,True,True,3.0
+F,sec,10,same region,HKG,CHN,1975,True,True,11.175438
+F,sec,5,global,HND,MMR,2000,False,True,2.096664
+F,sec,10,global,HND,MMR,2000,False,True,2.096664
+F,sec,10,same region,HND,GTM,2000,False,True,14.036758
+F,sec,3,global,HUN,CRI,1980,True,True,4.0
+F,sec,5,global,HUN,CRI,1980,True,True,4.0
+F,sec,5,same region,HUN,CZE,1980,True,True,4.839996
+F,sec,10,global,HUN,CRI,1980,True,True,4.0
+F,sec,10,same region,HUN,CZE,1980,True,True,4.839996
+F,sec,3,global,IDN,LBY,1995,True,False,-0.816353
+F,sec,5,global,IDN,LBY,1995,True,False,-0.816353
+F,sec,10,global,IDN,LBY,1995,True,False,-0.816353
+F,sec,5,global,IND,LSO,2000,True,True,-15.590294
+F,sec,10,global,IND,LSO,2000,True,True,-15.590294
+F,sec,10,same region,IND,NPL,2000,True,True,1.509651
+F,sec,3,global,IRL,HUN,1965,True,True,-5.0
+F,sec,3,same region,IRL,HUN,1965,True,True,-5.0
+F,sec,5,global,IRL,HUN,1965,True,True,-5.0
+F,sec,5,same region,IRL,HUN,1965,True,True,-5.0
+F,sec,10,global,IRL,HUN,1965,True,True,-5.0
+F,sec,10,same region,IRL,HUN,1965,True,True,-5.0
+F,sec,5,global,IRN,BLZ,1990,False,False,-12.0
+F,sec,5,same region,IRN,LBY,1990,False,False,-3.0
+F,sec,10,global,IRN,BLZ,1990,False,False,-12.0
+F,sec,10,same region,IRN,LBY,1990,False,False,-3.0
+F,sec,10,global,ISL,AUT,1960,False,True,-17.485146
+F,sec,10,same region,ISL,AUT,1960,False,True,-17.485146
+F,sec,3,global,ITA,CHE,1965,True,True,18.963661
+F,sec,3,same region,ITA,CHE,1965,True,True,18.963661
+F,sec,5,global,ITA,CHE,1965,True,True,18.963661
+F,sec,5,same region,ITA,CHE,1965,True,True,18.963661
+F,sec,10,global,ITA,CHE,1965,True,True,18.963661
+F,sec,10,same region,ITA,CHE,1965,True,True,18.963661
+F,sec,3,global,JOR,ECU,1975,True,True,-2.911484
+F,sec,5,global,JOR,ECU,1975,True,True,-2.911484
+F,sec,5,same region,JOR,SYR,1975,True,True,3.088516
+F,sec,10,global,JOR,ECU,1975,True,True,-2.911484
+F,sec,10,same region,JOR,SYR,1975,True,True,3.088516
+F,sec,10,global,JPN,CAN,1945,True,False,12.353828
+F,sec,5,global,KOR,PAN,1975,True,True,12.0
+F,sec,10,global,KOR,PAN,1975,True,True,12.0
+F,sec,10,same region,KOR,CHN,1975,True,True,20.175438
+F,sec,3,global,LKA,CZE,1980,True,True,4.938042
+F,sec,5,global,LKA,CZE,1980,True,True,4.938042
+F,sec,10,global,LKA,CZE,1980,True,True,4.938042
+F,sec,5,global,LUX,PHL,1970,False,True,-4.0
+F,sec,10,global,LUX,PHL,1970,False,True,-4.0
+F,sec,3,global,MEX,MUS,1980,True,True,-0.882355
+F,sec,5,global,MEX,MUS,1980,True,True,-0.882355
+F,sec,5,same region,MEX,ECU,1980,True,True,6.470589
+F,sec,10,global,MEX,MUS,1980,True,True,-0.882355
+F,sec,10,same region,MEX,ECU,1980,True,True,6.470589
+F,sec,5,global,MUS,ECU,1990,True,True,4.529411
+F,sec,10,global,MUS,ECU,1990,True,True,4.529411
+F,sec,10,same region,MUS,ZWE,1990,True,True,3.375
+F,sec,5,global,MYS,COL,1980,True,True,-5.416672
+F,sec,10,global,MYS,COL,1980,True,True,-5.416672
+F,sec,10,global,NIC,SWZ,1995,True,True,-3.040001
+F,sec,10,global,NLD,CAN,1955,True,True,-7.665741
+F,sec,3,global,NOR,PAN,1955,True,True,21.912849
+F,sec,3,same region,NOR,SRB,1955,True,False,29.68885
+F,sec,5,global,NOR,PAN,1955,True,True,21.912849
+F,sec,5,same region,NOR,SRB,1955,True,False,29.68885
+F,sec,10,global,NOR,PAN,1955,True,True,21.912849
+F,sec,10,same region,NOR,SRB,1955,True,False,29.68885
+F,sec,3,global,NZL,ISL,1955,True,False,18.351669
+F,sec,5,global,NZL,ISL,1955,True,False,18.351669
+F,sec,10,global,NZL,ISL,1955,True,False,18.351669
+F,sec,3,global,PAN,CZE,1980,True,True,-1.160004
+F,sec,5,global,PAN,CZE,1980,True,True,-1.160004
+F,sec,10,global,PAN,CZE,1980,True,True,-1.160004
+F,sec,10,same region,PAN,COL,1980,True,True,-6.333336
+F,sec,3,global,PER,MUS,1980,True,True,-10.608246
+F,sec,5,global,PER,MUS,1980,True,True,-10.608246
+F,sec,5,same region,PER,COL,1980,True,True,-12.941582
+F,sec,10,global,PER,MUS,1980,True,True,-10.608246
+F,sec,10,same region,PER,COL,1980,True,True,-12.941582
+F,sec,3,global,PHL,CZE,1980,True,True,3.839996
+F,sec,5,global,PHL,CZE,1980,True,True,3.839996
+F,sec,10,global,PHL,CZE,1980,True,True,3.839996
+F,sec,10,global,POL,CZE,1970,True,True,0.919998
+F,sec,10,same region,POL,CZE,1970,True,True,0.919998
+F,sec,3,global,PRT,DZA,1985,True,True,22.0
+F,sec,5,global,PRT,DZA,1985,True,True,22.0
+F,sec,10,global,PRT,DZA,1985,True,True,22.0
+F,sec,3,global,PRY,IND,1995,True,True,10.970001
+F,sec,5,global,PRY,IND,1995,True,True,10.970001
+F,sec,10,global,PRY,IND,1995,True,True,10.970001
+F,sec,3,global,REU,PHL,1970,False,True,0.0
+F,sec,5,global,REU,PHL,1970,False,True,0.0
+F,sec,10,global,REU,PHL,1970,False,True,0.0
+F,sec,3,global,ROU,CHL,1970,True,True,0.921364
+F,sec,5,global,ROU,CHL,1970,True,True,0.921364
+F,sec,10,global,ROU,CHL,1970,True,True,0.921364
+F,sec,10,same region,ROU,PRT,1970,True,True,7.701027
+F,sec,5,global,SLV,LSO,1995,True,True,-0.800003
+F,sec,10,global,SLV,LSO,1995,True,True,-0.800003
+F,sec,3,global,SRB,CZE,1980,False,True,-3.355049
+F,sec,3,same region,SRB,CZE,1980,False,True,-3.355049
+F,sec,5,global,SRB,CZE,1980,False,True,-3.355049
+F,sec,5,same region,SRB,CZE,1980,False,True,-3.355049
+F,sec,10,global,SRB,CZE,1980,False,True,-3.355049
+F,sec,10,same region,SRB,CZE,1980,False,True,-3.355049
+F,sec,3,global,SWE,ISL,1955,True,False,26.0
+F,sec,3,same region,SWE,ISL,1955,True,False,26.0
+F,sec,5,global,SWE,ISL,1955,True,False,26.0
+F,sec,5,same region,SWE,ISL,1955,True,False,26.0
+F,sec,10,global,SWE,ISL,1955,True,False,26.0
+F,sec,10,same region,SWE,ISL,1955,True,False,26.0
+F,sec,5,global,SYR,LSO,2000,True,True,-3.168526
+F,sec,10,global,SYR,LSO,2000,True,True,-3.168526
+F,sec,10,same region,SYR,MAR,2000,True,True,21.635414
+F,sec,5,global,THA,LSO,1995,True,True,10.440002
+F,sec,10,global,THA,LSO,1995,True,True,10.440002
+F,sec,3,global,TTO,MUS,1980,True,True,-2.0
+F,sec,5,global,TTO,MUS,1980,True,True,-2.0
+F,sec,10,global,TTO,MUS,1980,True,True,-2.0
+F,sec,10,same region,TTO,ECU,1980,True,True,5.352943
+F,sec,5,global,TUN,SWZ,1995,True,True,-6.400002
+F,sec,10,global,TUN,SWZ,1995,True,True,-6.400002
+F,sec,10,same region,TUN,LBY,1995,True,False,-6.216354
+F,sec,3,global,TUR,IND,1995,True,True,8.459999
+F,sec,5,global,TUR,IND,1995,True,True,8.459999
+F,sec,10,global,TUR,IND,1995,True,True,8.459999
+F,sec,10,same region,TUR,MAR,1995,True,True,34.510002
+F,sec,10,global,TWN,PHL,1970,True,True,-2.980003
+F,sec,10,global,URY,PAN,1965,True,True,7.0
+F,sec,10,same region,URY,PAN,1965,True,True,7.0
+F,sec,3,global,USA,BRB,1955,True,True,29.05278
+F,sec,5,global,USA,BRB,1955,True,True,29.05278
+F,sec,10,global,USA,BRB,1955,True,True,29.05278
+F,sec,10,same region,USA,CAN,1955,True,True,5.637604
+F,sec,5,global,VEN,LBY,1995,True,False,-14.826355
+F,sec,10,global,VEN,LBY,1995,True,False,-14.826355
+F,sec,3,global,ZAF,TUR,1990,True,True,-8.0
+F,sec,5,global,ZAF,TUR,1990,True,True,-8.0
+F,sec,10,global,ZAF,TUR,1990,True,True,-8.0
+F,sec,10,same region,ZAF,SWZ,1990,True,True,5.0
+F,ter,10,global,ARG,SRB,1995,True,False,6.201797
+F,ter,10,same region,ARG,VEN,1995,True,True,38.009998
+F,ter,3,global,AUS,NLD,1990,True,True,0.0
+F,ter,5,global,AUS,NLD,1990,True,True,0.0
+F,ter,10,global,AUS,NLD,1990,True,True,0.0
+F,ter,5,global,AUT,BGR,1995,True,True,19.719994
+F,ter,5,same region,AUT,BGR,1995,True,True,19.719994
+F,ter,10,global,AUT,BGR,1995,True,True,19.719994
+F,ter,10,same region,AUT,BGR,1995,True,True,19.719994
+F,ter,5,global,BEL,NLD,1990,True,True,9.0
+F,ter,5,same region,BEL,NLD,1990,True,True,9.0
+F,ter,10,global,BEL,NLD,1990,True,True,9.0
+F,ter,10,same region,BEL,NLD,1990,True,True,9.0
+F,ter,3,global,BRB,JPN,1995,True,True,-22.300003
+F,ter,3,same region,BRB,URY,1995,True,True,5.826752
+F,ter,5,global,BRB,JPN,1995,True,True,-22.300003
+F,ter,5,same region,BRB,URY,1995,True,True,5.826752
+F,ter,10,global,BRB,JPN,1995,True,True,-22.300003
+F,ter,10,same region,BRB,URY,1995,True,True,5.826752
+F,ter,10,global,CAN,SWE,1980,True,True,-2.763824
+F,ter,3,global,CUB,COL,2000,True,True,10.941612
+F,ter,3,same region,CUB,COL,2000,True,True,10.941612
+F,ter,5,global,CUB,COL,2000,True,True,10.941612
+F,ter,5,same region,CUB,COL,2000,True,True,10.941612
+F,ter,10,global,CUB,COL,2000,True,True,10.941612
+F,ter,10,same region,CUB,COL,2000,True,True,10.941612
+F,ter,3,global,CZE,EGY,2000,True,True,12.1782
+F,ter,3,same region,CZE,CHE,2000,True,True,-0.979889
+F,ter,5,global,CZE,EGY,2000,True,True,12.1782
+F,ter,5,same region,CZE,CHE,2000,True,True,-0.979889
+F,ter,10,global,CZE,EGY,2000,True,True,12.1782
+F,ter,10,same region,CZE,CHE,2000,True,True,-0.979889
+F,ter,3,global,DNK,NLD,1990,True,True,9.0
+F,ter,3,same region,DNK,NLD,1990,True,True,9.0
+F,ter,5,global,DNK,NLD,1990,True,True,9.0
+F,ter,5,same region,DNK,NLD,1990,True,True,9.0
+F,ter,10,global,DNK,NLD,1990,True,True,9.0
+F,ter,10,same region,DNK,NLD,1990,True,True,9.0
+F,ter,3,global,ESP,NLD,1990,True,True,16.224716
+F,ter,3,same region,ESP,NLD,1990,True,True,16.224716
+F,ter,5,global,ESP,NLD,1990,True,True,16.224716
+F,ter,5,same region,ESP,NLD,1990,True,True,16.224716
+F,ter,10,global,ESP,NLD,1990,True,True,16.224716
+F,ter,10,same region,ESP,NLD,1990,True,True,16.224716
+F,ter,3,global,FIN,SRB,1985,True,False,25.079369
+F,ter,3,same region,FIN,SRB,1985,True,False,25.079369
+F,ter,5,global,FIN,SRB,1985,True,False,25.079369
+F,ter,5,same region,FIN,SRB,1985,True,False,25.079369
+F,ter,10,global,FIN,SRB,1985,True,False,25.079369
+F,ter,10,same region,FIN,SRB,1985,True,False,25.079369
+F,ter,10,global,FRA,ARG,1990,True,True,28.559322
+F,ter,10,same region,FRA,NLD,1990,True,True,6.0
+F,ter,3,global,GBR,IRL,1990,True,True,-1.0
+F,ter,3,same region,GBR,IRL,1990,True,True,-1.0
+F,ter,5,global,GBR,IRL,1990,True,True,-1.0
+F,ter,5,same region,GBR,IRL,1990,True,True,-1.0
+F,ter,10,global,GBR,IRL,1990,True,True,-1.0
+F,ter,10,same region,GBR,IRL,1990,True,True,-1.0
+F,ter,5,global,GRC,DEU,1995,True,False,-6.779999
+F,ter,5,same region,GRC,DEU,1995,True,False,-6.779999
+F,ter,10,global,GRC,DEU,1995,True,False,-6.779999
+F,ter,10,same region,GRC,DEU,1995,True,False,-6.779999
+F,ter,5,global,HUN,THA,2000,True,True,39.040119
+F,ter,10,global,HUN,THA,2000,True,True,39.040119
+F,ter,10,same region,HUN,CHE,2000,True,True,5.244621
+F,ter,3,global,IRL,DEU,1995,True,False,-6.006668
+F,ter,3,same region,IRL,DEU,1995,True,False,-6.006668
+F,ter,5,global,IRL,DEU,1995,True,False,-6.006668
+F,ter,5,same region,IRL,DEU,1995,True,False,-6.006668
+F,ter,10,global,IRL,DEU,1995,True,False,-6.006668
+F,ter,10,same region,IRL,DEU,1995,True,False,-6.006668
+F,ter,3,global,ISL,DEU,1995,True,False,-10.49469
+F,ter,3,same region,ISL,DEU,1995,True,False,-10.49469
+F,ter,5,global,ISL,DEU,1995,True,False,-10.49469
+F,ter,5,same region,ISL,DEU,1995,True,False,-10.49469
+F,ter,10,global,ISL,DEU,1995,True,False,-10.49469
+F,ter,10,same region,ISL,DEU,1995,True,False,-10.49469
+F,ter,5,global,ITA,DEU,1995,True,False,-17.100006
+F,ter,5,same region,ITA,DEU,1995,True,False,-17.100006
+F,ter,10,global,ITA,DEU,1995,True,False,-17.100006
+F,ter,10,same region,ITA,DEU,1995,True,False,-17.100006
+F,ter,10,global,JPN,CHL,2000,True,True,18.81192
+F,ter,3,global,KOR,JPN,1995,True,True,-4.0
+F,ter,3,same region,KOR,JPN,1995,True,True,-4.0
+F,ter,5,global,KOR,JPN,1995,True,True,-4.0
+F,ter,5,same region,KOR,JPN,1995,True,True,-4.0
+F,ter,10,global,KOR,JPN,1995,True,True,-4.0
+F,ter,10,same region,KOR,JPN,1995,True,True,-4.0
+F,ter,3,global,LBY,HND,1995,False,True,20.030243
+F,ter,3,same region,LBY,MAR,1995,False,True,14.456909
+F,ter,5,global,LBY,HND,1995,False,True,20.030243
+F,ter,5,same region,LBY,MAR,1995,False,True,14.456909
+F,ter,10,global,LBY,HND,1995,False,True,20.030243
+F,ter,10,same region,LBY,MAR,1995,False,True,14.456909
+F,ter,10,global,NLD,DEU,1995,True,False,-7.940002
+F,ter,10,same region,NLD,DEU,1995,True,False,-7.940002
+F,ter,10,global,NOR,ARG,1990,True,True,30.559322
+F,ter,10,same region,NOR,NLD,1990,True,True,8.0
+F,ter,10,global,NZL,ARG,1990,True,True,25.559322
+F,ter,3,global,PAN,VEN,1995,True,True,16.469997
+F,ter,3,same region,PAN,VEN,1995,True,True,16.469997
+F,ter,5,global,PAN,VEN,1995,True,True,16.469997
+F,ter,5,same region,PAN,VEN,1995,True,True,16.469997
+F,ter,10,global,PAN,VEN,1995,True,True,16.469997
+F,ter,10,same region,PAN,VEN,1995,True,True,16.469997
+F,ter,3,global,POL,CRI,1995,True,True,50.27
+F,ter,5,global,POL,CRI,1995,True,True,50.27
+F,ter,5,same region,POL,CHE,1995,True,True,10.669998
+F,ter,10,global,POL,CRI,1995,True,True,50.27
+F,ter,10,same region,POL,CHE,1995,True,True,10.669998
+F,ter,3,global,PRT,DEU,1995,True,False,-12.360001
+F,ter,3,same region,PRT,DEU,1995,True,False,-12.360001
+F,ter,5,global,PRT,DEU,1995,True,False,-12.360001
+F,ter,5,same region,PRT,DEU,1995,True,False,-12.360001
+F,ter,10,global,PRT,DEU,1995,True,False,-12.360001
+F,ter,10,same region,PRT,DEU,1995,True,False,-12.360001
+F,ter,3,global,ROU,HKG,2000,True,False,7.528435
+F,ter,5,global,ROU,HKG,2000,True,False,7.528435
+F,ter,10,global,ROU,HKG,2000,True,False,7.528435
+F,ter,10,same region,ROU,MLT,2000,True,True,1.428368
+F,ter,3,global,RUS,NZL,1980,True,True,20.431038
+F,ter,3,same region,RUS,BGR,1980,True,True,31.0
+F,ter,5,global,RUS,NZL,1980,True,True,20.431038
+F,ter,5,same region,RUS,BGR,1980,True,True,31.0
+F,ter,10,global,RUS,NZL,1980,True,True,20.431038
+F,ter,10,same region,RUS,BGR,1980,True,True,31.0
+F,ter,5,global,SWE,BGR,1995,True,True,20.769997
+F,ter,5,same region,SWE,BGR,1995,True,True,20.769997
+F,ter,10,global,SWE,BGR,1995,True,True,20.769997
+F,ter,10,same region,SWE,BGR,1995,True,True,20.769997
+F,ter,10,global,URY,CHL,2000,True,True,12.983246
+F,ter,10,same region,URY,CHL,2000,True,True,12.983246

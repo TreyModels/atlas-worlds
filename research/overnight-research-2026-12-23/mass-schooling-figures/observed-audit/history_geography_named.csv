@@ -1,0 +1,1704 @@
+sex,year,region,level,systems,median
+F,1835.0,Latin America and the Caribbean,pri,1,1.7067509
+F,1840.0,Latin America and the Caribbean,pri,1,3.3234754
+F,1845.0,Europe,pri,1,66.49234
+F,1845.0,Latin America and the Caribbean,pri,1,3.147532
+F,1850.0,Europe,pri,1,56.659958
+F,1850.0,Latin America and the Caribbean,pri,2,3.9803696
+F,1850.0,Northern America,sec,1,10.238157
+F,1855.0,Latin America and the Caribbean,pri,1,5.552282
+F,1860.0,Latin America and the Caribbean,pri,1,8.799372
+F,1860.0,Northern America,sec,1,12.312673
+F,1865.0,Europe,pri,1,3.6911242
+F,1865.0,Latin America and the Caribbean,pri,1,12.127566
+F,1870.0,Europe,pri,1,6.917536
+F,1870.0,Latin America and the Caribbean,pri,2,10.135478
+F,1870.0,Northern America,sec,1,12.922628
+F,1870.0,Northern America,ter,1,0.08845572
+F,1875.0,Europe,pri,2,77.08206
+F,1875.0,Latin America and the Caribbean,pri,1,10.907797
+F,1880.0,Eastern Asia,pri,1,35.81676
+F,1880.0,Eastern Asia,sec,1,0.38571838
+F,1880.0,Eastern Asia,ter,1,0.0
+F,1880.0,Europe,pri,5,57.137924
+F,1880.0,Latin America and the Caribbean,pri,1,12.691981
+F,1880.0,South-eastern Asia,pri,2,0.63399637
+F,1880.0,South-eastern Asia,sec,1,0.0005147398
+F,1880.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1880.0,Southern Asia,pri,1,0.47530258
+F,1880.0,Southern Asia,sec,1,0.011410111
+F,1880.0,Southern Asia,ter,1,0.0
+F,1885.0,Eastern Asia,pri,1,57.321465
+F,1885.0,Eastern Asia,sec,1,0.22895984
+F,1885.0,Eastern Asia,ter,1,0.0021842173
+F,1885.0,Europe,pri,9,59.681034
+F,1885.0,Latin America and the Caribbean,pri,7,17.600315
+F,1885.0,Northern America,pri,1,78.74343
+F,1885.0,Oceania,pri,1,58.43036
+F,1885.0,South-eastern Asia,pri,1,0.5379645
+F,1885.0,South-eastern Asia,sec,1,0.0011201642
+F,1885.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1885.0,Southern Asia,pri,1,0.61883795
+F,1885.0,Southern Asia,sec,1,0.077618316
+F,1885.0,Southern Asia,ter,1,0.0
+F,1890.0,Eastern Asia,pri,1,51.826416
+F,1890.0,Eastern Asia,sec,1,0.36202565
+F,1890.0,Eastern Asia,ter,1,0.0021428864
+F,1890.0,Europe,pri,11,45.442245
+F,1890.0,Latin America and the Caribbean,pri,6,20.057835
+F,1890.0,Northern America,ter,1,0.15084435
+F,1890.0,Oceania,pri,1,47.87423
+F,1890.0,South-eastern Asia,pri,2,1.8075451
+F,1890.0,South-eastern Asia,sec,1,0.0017864257
+F,1890.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1890.0,Southern Asia,pri,1,1.0016695
+F,1890.0,Southern Asia,sec,1,0.12711398
+F,1890.0,Southern Asia,ter,1,0.00062819594
+F,1895.0,Eastern Asia,pri,1,70.47969
+F,1895.0,Eastern Asia,sec,1,0.365741
+F,1895.0,Eastern Asia,ter,1,0.0019060951
+F,1895.0,Europe,pri,8,67.23322
+F,1895.0,Latin America and the Caribbean,pri,6,23.615643
+F,1895.0,Northern America,pri,2,72.92424
+F,1895.0,Northern America,ter,1,0.28140175
+F,1895.0,Oceania,pri,1,82.674576
+F,1895.0,South-eastern Asia,pri,2,1.1277359
+F,1895.0,South-eastern Asia,sec,1,0.0015704763
+F,1895.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1895.0,Southern Asia,pri,1,1.2364868
+F,1895.0,Southern Asia,sec,1,0.12924887
+F,1895.0,Southern Asia,ter,1,0.0006035888
+F,1895.0,Sub-Saharan Africa,pri,1,1.3185271
+F,1900.0,Eastern Asia,pri,1,70.58005
+F,1900.0,Eastern Asia,sec,1,1.5532813
+F,1900.0,Eastern Asia,ter,1,0.0073955487
+F,1900.0,Europe,pri,11,66.026634
+F,1900.0,Latin America and the Caribbean,pri,2,27.345938
+F,1900.0,Northern America,pri,1,42.046783
+F,1900.0,Northern America,ter,1,0.33555284
+F,1900.0,Oceania,pri,1,82.326195
+F,1900.0,South-eastern Asia,pri,2,2.96059
+F,1900.0,South-eastern Asia,sec,1,0.0032198522
+F,1900.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1900.0,Southern Asia,pri,2,6.697882
+F,1900.0,Southern Asia,sec,1,0.1315598
+F,1900.0,Southern Asia,ter,1,0.00060644286
+F,1900.0,Sub-Saharan Africa,pri,1,22.111311
+F,1905.0,Eastern Asia,pri,2,42.77575
+F,1905.0,Eastern Asia,sec,1,4.5700927
+F,1905.0,Eastern Asia,ter,1,0.04886584
+F,1905.0,Europe,pri,13,73.789764
+F,1905.0,Latin America and the Caribbean,pri,8,31.28167
+F,1905.0,Middle East and North Africa,pri,1,2.243747
+F,1905.0,Northern America,pri,2,73.648315
+F,1905.0,Northern America,ter,1,0.4409509
+F,1905.0,Oceania,pri,1,86.62954
+F,1905.0,South-eastern Asia,pri,3,2.172061
+F,1905.0,South-eastern Asia,sec,1,0.004190402
+F,1905.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1905.0,Southern Asia,pri,2,10.092092
+F,1905.0,Southern Asia,sec,1,0.16262297
+F,1905.0,Southern Asia,ter,1,0.0011716534
+F,1905.0,Sub-Saharan Africa,pri,1,1.7021865
+F,1910.0,Eastern Asia,pri,1,98.09043
+F,1910.0,Eastern Asia,sec,2,3.1110873
+F,1910.0,Eastern Asia,ter,1,0.04111087
+F,1910.0,Europe,pri,12,78.37008
+F,1910.0,Latin America and the Caribbean,pri,7,41.39228
+F,1910.0,Middle East and North Africa,pri,1,3.1549134
+F,1910.0,Northern America,pri,2,83.543976
+F,1910.0,Northern America,sec,2,13.245235
+F,1910.0,Northern America,ter,1,0.8333462
+F,1910.0,Oceania,pri,1,93.61764
+F,1910.0,South-eastern Asia,pri,4,5.8351803
+F,1910.0,South-eastern Asia,sec,1,0.008137739
+F,1910.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1910.0,Southern Asia,pri,1,2.5236447
+F,1910.0,Southern Asia,sec,1,0.289221
+F,1910.0,Southern Asia,ter,1,0.0011455673
+F,1910.0,Sub-Saharan Africa,pri,1,4.310064
+F,1915.0,Eastern Asia,pri,2,50.380936
+F,1915.0,Eastern Asia,sec,2,4.4416966
+F,1915.0,Eastern Asia,ter,1,0.05525842
+F,1915.0,Europe,sec,1,2.3663807
+F,1915.0,Europe,ter,1,0.05603155
+F,1915.0,Latin America and the Caribbean,pri,2,49.794945
+F,1915.0,Northern America,pri,2,83.7551
+F,1915.0,Northern America,sec,1,23.586185
+F,1915.0,Northern America,ter,1,1.37834
+F,1915.0,Oceania,pri,1,90.629875
+F,1915.0,South-eastern Asia,pri,1,2.5651002
+F,1915.0,South-eastern Asia,sec,1,0.00996721
+F,1915.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1915.0,Southern Asia,pri,1,3.1432624
+F,1915.0,Southern Asia,sec,1,0.2787991
+F,1915.0,Southern Asia,ter,1,0.0023183776
+F,1920.0,Eastern Asia,pri,2,50.776993
+F,1920.0,Eastern Asia,sec,2,6.3150806
+F,1920.0,Eastern Asia,ter,1,0.103484035
+F,1920.0,Europe,sec,1,3.1051433
+F,1920.0,Europe,ter,1,0.12245804
+F,1920.0,Middle East and North Africa,pri,1,0.15381679
+F,1920.0,Northern America,sec,1,4.049052
+F,1920.0,Oceania,pri,1,100.0
+F,1920.0,South-eastern Asia,pri,1,3.3299236
+F,1920.0,South-eastern Asia,sec,1,0.01853608
+F,1920.0,South-eastern Asia,ter,1,9.1431255e-05
+F,1920.0,Southern Asia,pri,1,3.7554357
+F,1920.0,Southern Asia,sec,1,0.28529721
+F,1920.0,Southern Asia,ter,1,0.0052957996
+F,1925.0,Eastern Asia,pri,2,53.224476
+F,1925.0,Eastern Asia,sec,2,9.611406
+F,1925.0,Eastern Asia,ter,1,0.30106854
+F,1925.0,Europe,sec,1,1.7395422
+F,1925.0,Europe,ter,1,0.1385828
+F,1925.0,Middle East and North Africa,pri,1,1.3209689
+F,1925.0,Northern America,pri,1,100.0
+F,1925.0,Northern America,sec,1,34.017662
+F,1925.0,Oceania,pri,1,90.51819
+F,1925.0,South-eastern Asia,pri,2,35.063087
+F,1925.0,South-eastern Asia,sec,1,0.019757332
+F,1925.0,South-eastern Asia,ter,1,0.00022487371
+F,1925.0,Southern Asia,pri,1,4.6332836
+F,1925.0,Southern Asia,sec,1,0.3318947
+F,1925.0,Southern Asia,ter,1,0.0047424617
+F,1930.0,Eastern Asia,pri,3,8.118143
+F,1930.0,Eastern Asia,sec,2,11.057459
+F,1930.0,Eastern Asia,ter,3,0.10219796
+F,1930.0,Europe,sec,12,2.8935802
+F,1930.0,Europe,ter,13,0.7077015
+F,1930.0,Latin America and the Caribbean,sec,3,0.77789927
+F,1930.0,Latin America and the Caribbean,ter,1,0.25092316
+F,1930.0,Middle East and North Africa,pri,1,2.2492287
+F,1930.0,Middle East and North Africa,sec,3,0.35039684
+F,1930.0,Middle East and North Africa,ter,2,0.07605551
+F,1930.0,Northern America,sec,1,19.24542
+F,1930.0,Northern America,ter,2,5.1955895
+F,1930.0,Oceania,pri,1,77.26646
+F,1930.0,Oceania,sec,2,12.59669
+F,1930.0,Oceania,ter,1,2.0371752
+F,1930.0,South-eastern Asia,pri,1,7.684481
+F,1930.0,South-eastern Asia,sec,5,0.48136955
+F,1930.0,South-eastern Asia,ter,2,0.0020048742
+F,1930.0,Southern Asia,pri,1,3.9007294
+F,1930.0,Southern Asia,sec,2,2.2032735
+F,1930.0,Southern Asia,ter,1,0.009435742
+F,1930.0,Sub-Saharan Africa,sec,2,0.018191196
+F,1930.0,Sub-Saharan Africa,ter,1,0.8068961
+F,1935.0,Eastern Asia,pri,3,13.577076
+F,1935.0,Eastern Asia,sec,1,24.798122
+F,1935.0,Eastern Asia,ter,3,0.12052506
+F,1935.0,Europe,sec,12,3.9080067
+F,1935.0,Europe,ter,14,0.69982487
+F,1935.0,Latin America and the Caribbean,sec,4,2.7773116
+F,1935.0,Latin America and the Caribbean,ter,2,0.15953133
+F,1935.0,Middle East and North Africa,pri,1,4.660811
+F,1935.0,Middle East and North Africa,sec,4,0.3177277
+F,1935.0,Middle East and North Africa,ter,5,0.01933063
+F,1935.0,Northern America,sec,1,20.736717
+F,1935.0,Northern America,ter,2,4.9280376
+F,1935.0,Oceania,pri,1,76.11288
+F,1935.0,Oceania,sec,2,14.0237055
+F,1935.0,Oceania,ter,1,1.2604362
+F,1935.0,South-eastern Asia,pri,1,9.315678
+F,1935.0,South-eastern Asia,sec,4,0.6429282
+F,1935.0,South-eastern Asia,ter,2,0.014323743
+F,1935.0,Southern Asia,pri,1,4.4392695
+F,1935.0,Southern Asia,sec,2,2.2322693
+F,1935.0,Southern Asia,ter,1,0.016958242
+F,1935.0,Sub-Saharan Africa,sec,2,0.106138445
+F,1935.0,Sub-Saharan Africa,ter,1,0.72264165
+F,1940.0,Eastern Asia,pri,3,30.683775
+F,1940.0,Eastern Asia,sec,1,33.256126
+F,1940.0,Eastern Asia,ter,3,0.14084108
+F,1940.0,Europe,sec,10,5.009637
+F,1940.0,Europe,ter,16,0.63859785
+F,1940.0,Latin America and the Caribbean,sec,5,1.741415
+F,1940.0,Latin America and the Caribbean,ter,3,0.08016265
+F,1940.0,Middle East and North Africa,pri,1,5.197511
+F,1940.0,Middle East and North Africa,sec,4,0.56150967
+F,1940.0,Middle East and North Africa,ter,5,0.023880186
+F,1940.0,Northern America,pri,1,97.35901
+F,1940.0,Northern America,sec,2,33.629185
+F,1940.0,Northern America,ter,2,5.267873
+F,1940.0,Oceania,pri,1,72.68214
+F,1940.0,Oceania,sec,2,16.286444
+F,1940.0,Oceania,ter,2,1.6536028
+F,1940.0,South-eastern Asia,pri,1,10.71193
+F,1940.0,South-eastern Asia,sec,4,0.8790056
+F,1940.0,South-eastern Asia,ter,1,0.040195346
+F,1940.0,Southern Asia,pri,1,6.3779078
+F,1940.0,Southern Asia,sec,2,2.6816251
+F,1940.0,Southern Asia,ter,2,0.03641996
+F,1940.0,Sub-Saharan Africa,sec,3,0.4047165
+F,1940.0,Sub-Saharan Africa,ter,1,1.0428246
+F,1945.0,Eastern Asia,pri,2,58.546303
+F,1945.0,Eastern Asia,sec,3,0.6209198
+F,1945.0,Eastern Asia,ter,4,0.042798877
+F,1945.0,Europe,sec,12,7.732652
+F,1945.0,Europe,ter,19,1.1730733
+F,1945.0,Latin America and the Caribbean,sec,8,2.877061
+F,1945.0,Latin America and the Caribbean,ter,6,0.13394529
+F,1945.0,Middle East and North Africa,pri,1,6.0887876
+F,1945.0,Middle East and North Africa,sec,4,0.9125228
+F,1945.0,Middle East and North Africa,ter,6,0.08052416
+F,1945.0,Northern America,pri,1,96.12572
+F,1945.0,Northern America,sec,2,34.72639
+F,1945.0,Northern America,ter,2,7.52598
+F,1945.0,Oceania,pri,1,74.88316
+F,1945.0,Oceania,sec,2,19.542805
+F,1945.0,Oceania,ter,3,2.0444627
+F,1945.0,South-eastern Asia,pri,1,12.694501
+F,1945.0,South-eastern Asia,sec,4,1.021145
+F,1945.0,South-eastern Asia,ter,1,0.20801991
+F,1945.0,Southern Asia,pri,1,8.057025
+F,1945.0,Southern Asia,sec,2,3.4535334
+F,1945.0,Southern Asia,ter,2,0.05025833
+F,1945.0,Sub-Saharan Africa,sec,4,0.24636129
+F,1945.0,Sub-Saharan Africa,ter,2,0.5174955
+F,1950.0,Eastern Asia,pri,4,67.83175
+F,1950.0,Eastern Asia,sec,4,5.7011833
+F,1950.0,Eastern Asia,ter,5,0.14472777
+F,1950.0,Europe,pri,25,99.42161
+F,1950.0,Europe,sec,26,13.455111
+F,1950.0,Europe,ter,24,0.9409373
+F,1950.0,Latin America and the Caribbean,pri,20,65.65582
+F,1950.0,Latin America and the Caribbean,sec,24,3.1493661
+F,1950.0,Latin America and the Caribbean,ter,18,0.21277635
+F,1950.0,Middle East and North Africa,pri,12,16.05906
+F,1950.0,Middle East and North Africa,sec,13,1.6673007
+F,1950.0,Middle East and North Africa,ter,6,0.17608887
+F,1950.0,Northern America,pri,2,95.50108
+F,1950.0,Northern America,sec,2,25.517143
+F,1950.0,Northern America,ter,2,4.5616474
+F,1950.0,Oceania,pri,3,95.02213
+F,1950.0,Oceania,sec,3,17.32494
+F,1950.0,Oceania,ter,3,2.8130465
+F,1950.0,South-eastern Asia,pri,5,44.717014
+F,1950.0,South-eastern Asia,sec,6,1.4551716
+F,1950.0,South-eastern Asia,ter,1,0.29835513
+F,1950.0,Southern Asia,pri,6,8.535437
+F,1950.0,Southern Asia,sec,4,3.1553266
+F,1950.0,Southern Asia,ter,4,0.14498976
+F,1950.0,Sub-Saharan Africa,pri,20,11.670344
+F,1950.0,Sub-Saharan Africa,sec,21,0.19690222
+F,1950.0,Sub-Saharan Africa,ter,6,0.0024684742
+F,1955.0,Eastern Asia,pri,4,88.90598
+F,1955.0,Eastern Asia,sec,5,11.184162
+F,1955.0,Eastern Asia,ter,5,0.5854744
+F,1955.0,Europe,pri,26,92.07042
+F,1955.0,Europe,sec,26,17.055164
+F,1955.0,Europe,ter,27,1.4389651
+F,1955.0,Latin America and the Caribbean,pri,21,72.020706
+F,1955.0,Latin America and the Caribbean,sec,24,4.2315283
+F,1955.0,Latin America and the Caribbean,ter,19,0.31606513
+F,1955.0,Middle East and North Africa,pri,13,18.82715
+F,1955.0,Middle East and North Africa,sec,13,2.5925243
+F,1955.0,Middle East and North Africa,ter,7,0.14468516
+F,1955.0,Northern America,pri,2,97.1812
+F,1955.0,Northern America,sec,2,29.709354
+F,1955.0,Northern America,ter,2,5.5885186
+F,1955.0,Oceania,pri,3,92.35167
+F,1955.0,Oceania,sec,3,23.61126
+F,1955.0,Oceania,ter,3,2.8789215
+F,1955.0,South-eastern Asia,pri,5,49.32305
+F,1955.0,South-eastern Asia,sec,5,2.9205399
+F,1955.0,South-eastern Asia,ter,3,0.46638975
+F,1955.0,Southern Asia,pri,5,5.065057
+F,1955.0,Southern Asia,sec,3,5.4000297
+F,1955.0,Southern Asia,ter,2,0.25756305
+F,1955.0,Sub-Saharan Africa,pri,22,16.478228
+F,1955.0,Sub-Saharan Africa,sec,21,0.62390554
+F,1955.0,Sub-Saharan Africa,ter,8,0.024299491
+F,1960.0,Eastern Asia,pri,5,90.34952
+F,1960.0,Eastern Asia,sec,5,15.429787
+F,1960.0,Eastern Asia,ter,5,1.57
+F,1960.0,Europe,pri,25,96.33962
+F,1960.0,Europe,sec,25,35.2
+F,1960.0,Europe,ter,25,4.21
+F,1960.0,Latin America and the Caribbean,pri,23,81.0
+F,1960.0,Latin America and the Caribbean,sec,24,8.9
+F,1960.0,Latin America and the Caribbean,ter,24,0.94
+F,1960.0,Middle East and North Africa,pri,12,33.9125
+F,1960.0,Middle East and North Africa,sec,12,6.0
+F,1960.0,Middle East and North Africa,ter,12,0.37
+F,1960.0,Northern America,pri,2,83.95918
+F,1960.0,Northern America,sec,2,58.870266
+F,1960.0,Northern America,ter,2,18.05
+F,1960.0,Oceania,pri,3,77.0
+F,1960.0,Oceania,sec,3,54.252872
+F,1960.0,Oceania,ter,3,7.07
+F,1960.0,South-eastern Asia,pri,5,81.583336
+F,1960.0,South-eastern Asia,sec,5,5.0
+F,1960.0,South-eastern Asia,ter,5,0.84
+F,1960.0,Southern Asia,pri,6,14.714286
+F,1960.0,Southern Asia,sec,6,2.35
+F,1960.0,Southern Asia,ter,6,0.24000001
+F,1960.0,Sub-Saharan Africa,pri,23,26.043957
+F,1960.0,Sub-Saharan Africa,sec,23,1.0
+F,1960.0,Sub-Saharan Africa,ter,23,0.0
+F,1965.0,Eastern Asia,pri,5,88.52427
+F,1965.0,Eastern Asia,sec,5,23.4375
+F,1965.0,Eastern Asia,ter,5,3.5
+F,1965.0,Europe,pri,26,96.02475
+F,1965.0,Europe,sec,25,46.280487
+F,1965.0,Europe,ter,25,7.54
+F,1965.0,Latin America and the Caribbean,pri,24,75.41429
+F,1965.0,Latin America and the Caribbean,sec,24,15.0
+F,1965.0,Latin America and the Caribbean,ter,24,2.035
+F,1965.0,Middle East and North Africa,pri,12,48.1875
+F,1965.0,Middle East and North Africa,sec,13,9.565217
+F,1965.0,Middle East and North Africa,ter,12,0.71000004
+F,1965.0,Northern America,pri,2,82.45918
+F,1965.0,Northern America,sec,2,63.820656
+F,1965.0,Northern America,ter,2,25.75
+F,1965.0,Oceania,pri,3,78.0
+F,1965.0,Oceania,sec,3,55.172413
+F,1965.0,Oceania,ter,3,9.71
+F,1965.0,South-eastern Asia,pri,5,68.0
+F,1965.0,South-eastern Asia,sec,5,8.0
+F,1965.0,South-eastern Asia,ter,5,1.03
+F,1965.0,Southern Asia,pri,6,23.088234
+F,1965.0,Southern Asia,sec,6,4.3
+F,1965.0,Southern Asia,ter,6,0.55
+F,1965.0,Sub-Saharan Africa,pri,23,34.725273
+F,1965.0,Sub-Saharan Africa,sec,24,2.5129871
+F,1965.0,Sub-Saharan Africa,ter,23,0.02
+F,1970.0,Eastern Asia,pri,5,94.0
+F,1970.0,Eastern Asia,sec,5,30.0
+F,1970.0,Eastern Asia,ter,5,4.6
+F,1970.0,Europe,pri,25,93.10525
+F,1970.0,Europe,sec,26,53.86667
+F,1970.0,Europe,ter,25,9.5
+F,1970.0,Latin America and the Caribbean,pri,24,80.83333
+F,1970.0,Latin America and the Caribbean,sec,24,19.632353
+F,1970.0,Latin America and the Caribbean,ter,24,3.9
+F,1970.0,Middle East and North Africa,pri,12,54.0
+F,1970.0,Middle East and North Africa,sec,12,14.126087
+F,1970.0,Middle East and North Africa,ter,12,1.52
+F,1970.0,Northern America,pri,2,94.45918
+F,1970.0,Northern America,sec,2,70.07308
+F,1970.0,Northern America,ter,2,34.5
+F,1970.0,Oceania,pri,3,91.0
+F,1970.0,Oceania,sec,3,73.56322
+F,1970.0,Oceania,ter,3,11.2
+F,1970.0,South-eastern Asia,pri,5,70.68421
+F,1970.0,South-eastern Asia,sec,5,12.0
+F,1970.0,South-eastern Asia,ter,5,1.75
+F,1970.0,Southern Asia,pri,6,24.5
+F,1970.0,Southern Asia,sec,6,6.027451
+F,1970.0,Southern Asia,ter,6,0.865
+F,1970.0,Sub-Saharan Africa,pri,23,33.0
+F,1970.0,Sub-Saharan Africa,sec,23,4.0
+F,1970.0,Sub-Saharan Africa,ter,23,0.2
+F,1975.0,Eastern Asia,pri,5,97.02
+F,1975.0,Eastern Asia,sec,5,45.0
+F,1975.0,Eastern Asia,ter,5,5.4
+F,1975.0,Europe,pri,25,95.06
+F,1975.0,Europe,sec,26,63.826775
+F,1975.0,Europe,ter,25,14.6
+F,1975.0,Latin America and the Caribbean,pri,24,84.088234
+F,1975.0,Latin America and the Caribbean,sec,24,31.822205
+F,1975.0,Latin America and the Caribbean,ter,24,6.575
+F,1975.0,Middle East and North Africa,pri,12,64.0
+F,1975.0,Middle East and North Africa,sec,13,23.422106
+F,1975.0,Middle East and North Africa,ter,12,3.05
+F,1975.0,Northern America,pri,2,93.07942
+F,1975.0,Northern America,sec,2,82.13133
+F,1975.0,Northern America,ter,2,44.0
+F,1975.0,Oceania,pri,3,100.0
+F,1975.0,Oceania,sec,3,80.0
+F,1975.0,Oceania,ter,3,19.8
+F,1975.0,South-eastern Asia,pri,5,72.47369
+F,1975.0,South-eastern Asia,sec,5,18.4
+F,1975.0,South-eastern Asia,ter,5,2.7
+F,1975.0,Southern Asia,pri,6,33.818184
+F,1975.0,Southern Asia,sec,6,8.361765
+F,1975.0,Southern Asia,ter,6,0.815
+F,1975.0,Sub-Saharan Africa,pri,22,39.39484
+F,1975.0,Sub-Saharan Africa,sec,23,7.0
+F,1975.0,Sub-Saharan Africa,ter,23,0.3
+F,1980.0,Eastern Asia,pri,5,97.02
+F,1980.0,Eastern Asia,sec,5,65.0
+F,1980.0,Eastern Asia,ter,5,7.5
+F,1980.0,Europe,pri,25,95.0
+F,1980.0,Europe,sec,26,70.05544
+F,1980.0,Europe,ter,25,20.1
+F,1980.0,Latin America and the Caribbean,pri,24,88.796295
+F,1980.0,Latin America and the Caribbean,sec,23,41.78921
+F,1980.0,Latin America and the Caribbean,ter,24,11.15
+F,1980.0,Middle East and North Africa,pri,12,76.5
+F,1980.0,Middle East and North Africa,sec,12,29.847826
+F,1980.0,Middle East and North Africa,ter,12,3.75
+F,1980.0,Northern America,pri,2,93.589745
+F,1980.0,Northern America,sec,2,81.694176
+F,1980.0,Northern America,ter,2,48.3
+F,1980.0,Oceania,pri,3,100.0
+F,1980.0,Oceania,sec,3,78.0
+F,1980.0,Oceania,ter,3,21.1
+F,1980.0,South-eastern Asia,pri,5,85.89474
+F,1980.0,South-eastern Asia,sec,5,22.4
+F,1980.0,South-eastern Asia,ter,5,4.5
+F,1980.0,Southern Asia,pri,6,40.76857
+F,1980.0,Southern Asia,sec,6,6.875
+F,1980.0,Southern Asia,ter,6,1.2
+F,1980.0,Sub-Saharan Africa,pri,22,44.487846
+F,1980.0,Sub-Saharan Africa,sec,22,8.642857
+F,1980.0,Sub-Saharan Africa,ter,23,0.6
+F,1985.0,Eastern Asia,pri,5,95.0
+F,1985.0,Eastern Asia,sec,5,71.75258
+F,1985.0,Eastern Asia,ter,5,11.0
+F,1985.0,Europe,pri,26,97.009995
+F,1985.0,Europe,sec,25,78.0
+F,1985.0,Europe,ter,26,23.8
+F,1985.0,Latin America and the Caribbean,pri,24,88.38904
+F,1985.0,Latin America and the Caribbean,sec,24,44.94686
+F,1985.0,Latin America and the Caribbean,ter,25,12.2
+F,1985.0,Middle East and North Africa,pri,12,84.5
+F,1985.0,Middle East and North Africa,sec,12,35.0
+F,1985.0,Middle East and North Africa,ter,13,6.0
+F,1985.0,Northern America,pri,2,96.5
+F,1985.0,Northern America,sec,2,91.0
+F,1985.0,Northern America,ter,2,71.0
+F,1985.0,Oceania,pri,3,100.0
+F,1985.0,Oceania,sec,3,85.0
+F,1985.0,Oceania,ter,3,27.0
+F,1985.0,South-eastern Asia,pri,5,95.0
+F,1985.0,South-eastern Asia,sec,5,28.850407
+F,1985.0,South-eastern Asia,ter,5,5.2
+F,1985.0,Southern Asia,pri,6,40.0
+F,1985.0,Southern Asia,sec,6,10.0
+F,1985.0,Southern Asia,ter,6,1.9
+F,1985.0,Sub-Saharan Africa,pri,23,51.27907
+F,1985.0,Sub-Saharan Africa,sec,23,10.0
+F,1985.0,Sub-Saharan Africa,ter,23,0.6
+F,1990.0,Eastern Asia,pri,5,98.0
+F,1990.0,Eastern Asia,sec,5,84.0
+F,1990.0,Eastern Asia,ter,5,22.9
+F,1990.0,Europe,pri,26,94.0
+F,1990.0,Europe,sec,25,82.0
+F,1990.0,Europe,ter,25,29.4
+F,1990.0,Latin America and the Caribbean,pri,25,90.0
+F,1990.0,Latin America and the Caribbean,sec,25,49.875
+F,1990.0,Latin America and the Caribbean,ter,25,15.2
+F,1990.0,Middle East and North Africa,pri,13,91.0
+F,1990.0,Middle East and North Africa,sec,12,40.0
+F,1990.0,Middle East and North Africa,ter,13,9.0
+F,1990.0,Northern America,pri,2,98.0
+F,1990.0,Northern America,sec,2,86.0
+F,1990.0,Northern America,ter,2,91.85
+F,1990.0,Oceania,pri,3,99.21875
+F,1990.0,Oceania,sec,3,79.0
+F,1990.0,Oceania,ter,3,38.2
+F,1990.0,South-eastern Asia,pri,6,85.94643
+F,1990.0,South-eastern Asia,sec,6,30.8
+F,1990.0,South-eastern Asia,ter,5,6.8
+F,1990.0,Southern Asia,pri,6,58.428574
+F,1990.0,Southern Asia,sec,6,13.0
+F,1990.0,Southern Asia,ter,6,2.0
+F,1990.0,Sub-Saharan Africa,pri,23,47.0
+F,1990.0,Sub-Saharan Africa,sec,23,12.0
+F,1990.0,Sub-Saharan Africa,ter,22,0.7
+F,1995.0,Eastern Asia,pri,5,98.0
+F,1995.0,Eastern Asia,sec,5,91.35
+F,1995.0,Eastern Asia,ter,5,34.0
+F,1995.0,Europe,pri,26,99.0
+F,1995.0,Europe,sec,26,91.58
+F,1995.0,Europe,ter,25,44.8
+F,1995.0,Latin America and the Caribbean,pri,25,91.14
+F,1995.0,Latin America and the Caribbean,sec,25,48.95
+F,1995.0,Latin America and the Caribbean,ter,25,17.6
+F,1995.0,Middle East and North Africa,pri,13,88.35
+F,1995.0,Middle East and North Africa,sec,12,47.355003
+F,1995.0,Middle East and North Africa,ter,13,12.8
+F,1995.0,Northern America,pri,2,94.74637
+F,1995.0,Northern America,sec,2,89.95823
+F,1995.0,Northern America,ter,2,95.05
+F,1995.0,Oceania,pri,3,100.0
+F,1995.0,Oceania,sec,3,90.0
+F,1995.0,Oceania,ter,3,65.8
+F,1995.0,South-eastern Asia,pri,5,93.12
+F,1995.0,South-eastern Asia,sec,5,43.56
+F,1995.0,South-eastern Asia,ter,5,9.5
+F,1995.0,Southern Asia,pri,6,67.155
+F,1995.0,Southern Asia,sec,6,17.15
+F,1995.0,Southern Asia,ter,6,2.3
+F,1995.0,Sub-Saharan Africa,pri,23,54.94
+F,1995.0,Sub-Saharan Africa,sec,23,13.2
+F,1995.0,Sub-Saharan Africa,ter,23,1.2
+F,2000.0,Eastern Asia,pri,4,100.0
+F,2000.0,Eastern Asia,sec,5,93.0
+F,2000.0,Eastern Asia,ter,3,59.0
+F,2000.0,Europe,pri,27,100.0
+F,2000.0,Europe,sec,25,93.64821
+F,2000.0,Europe,ter,24,55.0
+F,2000.0,Latin America and the Caribbean,pri,25,98.58757
+F,2000.0,Latin America and the Caribbean,sec,23,72.24041
+F,2000.0,Latin America and the Caribbean,ter,20,21.0
+F,2000.0,Middle East and North Africa,pri,12,93.97743
+F,2000.0,Middle East and North Africa,sec,11,59.60215
+F,2000.0,Middle East and North Africa,ter,12,18.5
+F,2000.0,Northern America,pri,2,100.0
+F,2000.0,Northern America,sec,1,88.0
+F,2000.0,Northern America,ter,2,73.0
+F,2000.0,Oceania,pri,3,97.0
+F,2000.0,Oceania,sec,3,93.0
+F,2000.0,Oceania,ter,2,75.5
+F,2000.0,South-eastern Asia,pri,6,97.24545
+F,2000.0,South-eastern Asia,sec,6,56.235527
+F,2000.0,South-eastern Asia,ter,6,20.0
+F,2000.0,Southern Asia,pri,6,83.65488
+F,2000.0,Southern Asia,sec,5,36.529335
+F,2000.0,Southern Asia,ter,4,3.0
+F,2000.0,Sub-Saharan Africa,pri,22,76.5761
+F,2000.0,Sub-Saharan Africa,sec,21,20.720697
+F,2000.0,Sub-Saharan Africa,ter,19,2.0
+F,2005.0,Eastern Asia,pri,4,100.0
+F,2005.0,Eastern Asia,sec,5,93.0
+F,2005.0,Eastern Asia,ter,5,52.0
+F,2005.0,Europe,pri,27,98.99988
+F,2005.0,Europe,sec,25,96.736435
+F,2005.0,Europe,ter,26,65.5
+F,2005.0,Latin America and the Caribbean,pri,24,100.0
+F,2005.0,Latin America and the Caribbean,sec,24,77.15977
+F,2005.0,Latin America and the Caribbean,ter,23,28.0
+F,2005.0,Middle East and North Africa,pri,12,99.1253
+F,2005.0,Middle East and North Africa,sec,12,74.52804
+F,2005.0,Middle East and North Africa,ter,13,28.0
+F,2005.0,Northern America,pri,1,99.0
+F,2005.0,Northern America,sec,1,91.0
+F,2005.0,Northern America,ter,2,79.13
+F,2005.0,Oceania,pri,3,96.03
+F,2005.0,Oceania,sec,2,94.225464
+F,2005.0,Oceania,ter,3,79.0
+F,2005.0,South-eastern Asia,pri,6,100.0
+F,2005.0,South-eastern Asia,sec,6,63.334232
+F,2005.0,South-eastern Asia,ter,6,22.5
+F,2005.0,Southern Asia,pri,6,89.1028
+F,2005.0,Southern Asia,sec,6,41.59648
+F,2005.0,Southern Asia,ter,5,4.0
+F,2005.0,Sub-Saharan Africa,pri,22,83.80409
+F,2005.0,Sub-Saharan Africa,sec,18,30.333464
+F,2005.0,Sub-Saharan Africa,ter,17,4.0
+F,2010.0,Eastern Asia,pri,4,100.0
+F,2010.0,Eastern Asia,sec,4,90.09773
+F,2010.0,Eastern Asia,ter,4,56.0
+F,2010.0,Europe,pri,25,100.0
+F,2010.0,Europe,sec,26,96.924324
+F,2010.0,Europe,ter,26,72.5
+F,2010.0,Latin America and the Caribbean,pri,22,100.0
+F,2010.0,Latin America and the Caribbean,sec,22,80.75695
+F,2010.0,Latin America and the Caribbean,ter,18,43.5
+F,2010.0,Middle East and North Africa,pri,10,100.0
+F,2010.0,Middle East and North Africa,sec,10,78.12234
+F,2010.0,Middle East and North Africa,ter,10,38.5
+F,2010.0,Northern America,pri,1,99.0
+F,2010.0,Northern America,sec,1,88.0
+F,2010.0,Northern America,ter,1,100.0
+F,2010.0,Oceania,pri,3,97.97
+F,2010.0,Oceania,sec,3,95.0
+F,2010.0,Oceania,ter,2,96.0
+F,2010.0,South-eastern Asia,pri,5,100.0
+F,2010.0,South-eastern Asia,sec,6,71.29918
+F,2010.0,South-eastern Asia,ter,6,27.0
+F,2010.0,Southern Asia,pri,6,96.55947
+F,2010.0,Southern Asia,sec,6,53.288277
+F,2010.0,Southern Asia,ter,6,9.5
+F,2010.0,Sub-Saharan Africa,pri,21,96.19213
+F,2010.0,Sub-Saharan Africa,sec,19,42.556416
+F,2010.0,Sub-Saharan Africa,ter,18,6.0
+MF,1820.0,Eastern Asia,sec,1,0.0
+MF,1820.0,Eastern Asia,ter,1,0.0
+MF,1820.0,Europe,pri,1,3.0133903
+MF,1820.0,Europe,sec,1,0.20161916
+MF,1820.0,Europe,ter,7,0.20658645
+MF,1820.0,Latin America and the Caribbean,pri,1,0.0
+MF,1820.0,Latin America and the Caribbean,sec,1,0.0
+MF,1820.0,Latin America and the Caribbean,ter,2,0.0
+MF,1820.0,South-eastern Asia,ter,1,0.0
+MF,1825.0,Eastern Asia,sec,1,0.0
+MF,1825.0,Eastern Asia,ter,1,0.0
+MF,1825.0,Europe,pri,1,3.110176
+MF,1825.0,Europe,sec,1,0.20479688
+MF,1825.0,Europe,ter,6,0.21223551
+MF,1825.0,Latin America and the Caribbean,pri,1,0.0
+MF,1825.0,Latin America and the Caribbean,sec,1,0.0
+MF,1825.0,Latin America and the Caribbean,ter,3,0.0
+MF,1825.0,Northern America,pri,1,42.944725
+MF,1825.0,South-eastern Asia,ter,1,0.0
+MF,1830.0,Eastern Asia,sec,1,0.0
+MF,1830.0,Eastern Asia,ter,1,0.0
+MF,1830.0,Europe,pri,3,41.250565
+MF,1830.0,Europe,sec,1,0.20179772
+MF,1830.0,Europe,ter,8,0.16301854
+MF,1830.0,Latin America and the Caribbean,pri,1,0.0
+MF,1830.0,Latin America and the Caribbean,sec,1,0.0
+MF,1830.0,Latin America and the Caribbean,ter,4,0.0
+MF,1830.0,Northern America,pri,1,53.367687
+MF,1830.0,Northern America,ter,1,0.67449075
+MF,1830.0,South-eastern Asia,ter,1,0.0
+MF,1830.0,Southern Asia,pri,1,4.844088
+MF,1835.0,Eastern Asia,sec,1,0.0
+MF,1835.0,Eastern Asia,ter,1,0.0
+MF,1835.0,Europe,pri,2,30.381577
+MF,1835.0,Europe,sec,1,0.20828953
+MF,1835.0,Europe,ter,7,0.14973442
+MF,1835.0,Latin America and the Caribbean,pri,2,3.9689229
+MF,1835.0,Latin America and the Caribbean,sec,1,0.0
+MF,1835.0,Latin America and the Caribbean,ter,4,0.0
+MF,1835.0,Northern America,pri,1,55.381607
+MF,1835.0,Northern America,ter,1,0.56066823
+MF,1835.0,South-eastern Asia,ter,1,0.0
+MF,1840.0,Eastern Asia,sec,1,0.0
+MF,1840.0,Eastern Asia,ter,1,0.0
+MF,1840.0,Europe,pri,2,33.721985
+MF,1840.0,Europe,sec,4,0.22524072
+MF,1840.0,Europe,ter,8,0.15526749
+MF,1840.0,Latin America and the Caribbean,pri,3,0.40850654
+MF,1840.0,Latin America and the Caribbean,sec,1,0.0
+MF,1840.0,Latin America and the Caribbean,ter,8,0.0
+MF,1840.0,Middle East and North Africa,ter,1,0.110452294
+MF,1840.0,Northern America,pri,1,59.727074
+MF,1840.0,Northern America,ter,1,0.5340276
+MF,1840.0,South-eastern Asia,ter,1,0.0
+MF,1840.0,Southern Asia,pri,1,4.452646
+MF,1845.0,Eastern Asia,sec,1,0.0
+MF,1845.0,Eastern Asia,ter,1,0.0
+MF,1845.0,Europe,pri,2,31.471178
+MF,1845.0,Europe,sec,3,0.21907777
+MF,1845.0,Europe,ter,8,0.15495804
+MF,1845.0,Latin America and the Caribbean,pri,3,0.4788547
+MF,1845.0,Latin America and the Caribbean,sec,2,0.0
+MF,1845.0,Latin America and the Caribbean,ter,10,0.0
+MF,1845.0,Middle East and North Africa,ter,1,0.22038235
+MF,1845.0,Northern America,pri,1,70.000374
+MF,1845.0,Northern America,ter,1,0.44364348
+MF,1845.0,South-eastern Asia,ter,1,0.0
+MF,1850.0,Eastern Asia,sec,1,0.0
+MF,1850.0,Eastern Asia,ter,1,0.0
+MF,1850.0,Europe,pri,5,20.780537
+MF,1850.0,Europe,sec,4,0.5282563
+MF,1850.0,Europe,ter,10,0.1653229
+MF,1850.0,Latin America and the Caribbean,pri,4,4.6772647
+MF,1850.0,Latin America and the Caribbean,sec,2,0.0
+MF,1850.0,Latin America and the Caribbean,ter,10,0.0
+MF,1850.0,Northern America,pri,1,80.124
+MF,1850.0,Northern America,sec,1,10.867903
+MF,1850.0,Northern America,ter,1,0.41617703
+MF,1850.0,South-eastern Asia,ter,1,0.0
+MF,1850.0,Southern Asia,pri,1,4.029001
+MF,1850.0,Sub-Saharan Africa,ter,1,0.0
+MF,1855.0,Eastern Asia,sec,1,0.0
+MF,1855.0,Eastern Asia,ter,1,0.0
+MF,1855.0,Europe,pri,7,28.718018
+MF,1855.0,Europe,sec,6,0.39601624
+MF,1855.0,Europe,ter,10,0.18059562
+MF,1855.0,Latin America and the Caribbean,pri,5,11.050134
+MF,1855.0,Latin America and the Caribbean,sec,2,0.0
+MF,1855.0,Latin America and the Caribbean,ter,10,0.0
+MF,1855.0,Northern America,pri,1,88.02942
+MF,1855.0,Northern America,ter,1,0.5159492
+MF,1855.0,South-eastern Asia,ter,1,0.0
+MF,1855.0,Sub-Saharan Africa,ter,1,0.0
+MF,1860.0,Eastern Asia,sec,1,0.0
+MF,1860.0,Eastern Asia,ter,1,0.0
+MF,1860.0,Europe,pri,10,30.543541
+MF,1860.0,Europe,sec,8,0.4755448
+MF,1860.0,Europe,ter,13,0.16679458
+MF,1860.0,Latin America and the Caribbean,pri,5,14.05643
+MF,1860.0,Latin America and the Caribbean,sec,2,0.0
+MF,1860.0,Latin America and the Caribbean,ter,10,0.0
+MF,1860.0,Middle East and North Africa,pri,1,3.607553
+MF,1860.0,Northern America,pri,1,97.464386
+MF,1860.0,Northern America,ter,1,0.62587434
+MF,1860.0,Oceania,pri,1,56.81831
+MF,1860.0,South-eastern Asia,ter,1,0.0
+MF,1860.0,Southern Asia,pri,2,3.2113245
+MF,1860.0,Sub-Saharan Africa,ter,1,0.0
+MF,1865.0,Eastern Asia,sec,1,0.0
+MF,1865.0,Eastern Asia,ter,1,0.0
+MF,1865.0,Europe,pri,11,33.62845
+MF,1865.0,Europe,sec,8,0.63583994
+MF,1865.0,Europe,ter,14,0.20355812
+MF,1865.0,Latin America and the Caribbean,pri,6,16.421627
+MF,1865.0,Latin America and the Caribbean,sec,2,0.0
+MF,1865.0,Latin America and the Caribbean,ter,10,0.0
+MF,1865.0,Middle East and North Africa,pri,1,5.718348
+MF,1865.0,Northern America,pri,2,88.20441
+MF,1865.0,Northern America,sec,1,2.3660424
+MF,1865.0,Northern America,ter,2,0.34858972
+MF,1865.0,South-eastern Asia,ter,1,0.0
+MF,1865.0,Sub-Saharan Africa,ter,1,0.0
+MF,1870.0,Eastern Asia,pri,1,41.411842
+MF,1870.0,Eastern Asia,sec,1,0.0
+MF,1870.0,Eastern Asia,ter,1,0.0
+MF,1870.0,Europe,pri,14,42.896473
+MF,1870.0,Europe,sec,9,0.7094628
+MF,1870.0,Europe,ter,15,0.28187338
+MF,1870.0,Latin America and the Caribbean,pri,9,20.918196
+MF,1870.0,Latin America and the Caribbean,sec,3,0.0
+MF,1870.0,Latin America and the Caribbean,ter,10,0.0
+MF,1870.0,Middle East and North Africa,pri,1,6.111741
+MF,1870.0,Northern America,pri,2,90.93577
+MF,1870.0,Northern America,sec,2,8.06488
+MF,1870.0,Northern America,ter,2,0.40030792
+MF,1870.0,Oceania,pri,1,76.469246
+MF,1870.0,South-eastern Asia,pri,1,7.4271164
+MF,1870.0,South-eastern Asia,ter,1,0.0
+MF,1870.0,Southern Asia,pri,2,4.4306817
+MF,1870.0,Sub-Saharan Africa,pri,2,17.940321
+MF,1870.0,Sub-Saharan Africa,ter,1,0.0
+MF,1875.0,Eastern Asia,pri,1,59.362293
+MF,1875.0,Eastern Asia,sec,1,0.1366315
+MF,1875.0,Eastern Asia,ter,1,0.09582174
+MF,1875.0,Europe,pri,12,51.381638
+MF,1875.0,Europe,sec,10,0.9303601
+MF,1875.0,Europe,ter,15,0.29020476
+MF,1875.0,Latin America and the Caribbean,pri,8,20.632492
+MF,1875.0,Latin America and the Caribbean,sec,3,0.0
+MF,1875.0,Latin America and the Caribbean,ter,10,0.0
+MF,1875.0,Middle East and North Africa,pri,1,7.6423674
+MF,1875.0,Middle East and North Africa,sec,1,0.34461603
+MF,1875.0,Northern America,pri,2,92.29249
+MF,1875.0,Northern America,sec,2,8.155062
+MF,1875.0,Northern America,ter,2,0.5414311
+MF,1875.0,Oceania,pri,1,81.63709
+MF,1875.0,Oceania,ter,1,0.32397002
+MF,1875.0,South-eastern Asia,pri,1,0.47202718
+MF,1875.0,South-eastern Asia,sec,1,0.004141491
+MF,1875.0,South-eastern Asia,ter,1,0.0
+MF,1875.0,Southern Asia,ter,1,0.02712171
+MF,1875.0,Sub-Saharan Africa,ter,2,0.00342389
+MF,1880.0,Eastern Asia,pri,1,70.8026
+MF,1880.0,Eastern Asia,sec,1,0.19527535
+MF,1880.0,Eastern Asia,ter,1,0.07948937
+MF,1880.0,Europe,pri,16,56.947533
+MF,1880.0,Europe,sec,12,0.98393214
+MF,1880.0,Europe,ter,16,0.2626661
+MF,1880.0,Latin America and the Caribbean,pri,13,17.319155
+MF,1880.0,Latin America and the Caribbean,sec,5,0.3163015
+MF,1880.0,Latin America and the Caribbean,ter,10,0.0
+MF,1880.0,Middle East and North Africa,pri,2,15.903053
+MF,1880.0,Middle East and North Africa,sec,1,0.42889017
+MF,1880.0,Northern America,pri,2,91.81781
+MF,1880.0,Northern America,sec,2,9.573776
+MF,1880.0,Northern America,ter,2,0.7861635
+MF,1880.0,Oceania,pri,2,99.8489
+MF,1880.0,Oceania,sec,1,2.0103626
+MF,1880.0,Oceania,ter,1,0.27910054
+MF,1880.0,South-eastern Asia,pri,2,9.122247
+MF,1880.0,South-eastern Asia,sec,1,0.0065850657
+MF,1880.0,South-eastern Asia,ter,1,0.0
+MF,1880.0,Southern Asia,pri,2,10.4974785
+MF,1880.0,Southern Asia,sec,1,0.648047
+MF,1880.0,Southern Asia,ter,1,0.02859594
+MF,1880.0,Sub-Saharan Africa,pri,3,20.864124
+MF,1880.0,Sub-Saharan Africa,ter,2,0.0055252784
+MF,1885.0,Eastern Asia,pri,1,93.23346
+MF,1885.0,Eastern Asia,sec,1,0.2360804
+MF,1885.0,Eastern Asia,ter,1,0.12887177
+MF,1885.0,Europe,pri,17,59.407078
+MF,1885.0,Europe,sec,14,1.0795906
+MF,1885.0,Europe,ter,18,0.36598697
+MF,1885.0,Latin America and the Caribbean,pri,16,19.892197
+MF,1885.0,Latin America and the Caribbean,sec,12,0.50303036
+MF,1885.0,Latin America and the Caribbean,ter,14,0.0
+MF,1885.0,Middle East and North Africa,pri,1,9.464715
+MF,1885.0,Middle East and North Africa,sec,1,0.38323453
+MF,1885.0,Middle East and North Africa,ter,1,0.085056834
+MF,1885.0,Northern America,pri,2,93.63936
+MF,1885.0,Northern America,sec,2,8.55321
+MF,1885.0,Northern America,ter,2,1.2228222
+MF,1885.0,Oceania,pri,1,100.0
+MF,1885.0,Oceania,sec,1,2.7395399
+MF,1885.0,Oceania,ter,1,0.49330357
+MF,1885.0,South-eastern Asia,pri,1,1.4528384
+MF,1885.0,South-eastern Asia,sec,1,0.006224819
+MF,1885.0,South-eastern Asia,ter,1,0.0
+MF,1885.0,Southern Asia,pri,1,5.532758
+MF,1885.0,Southern Asia,sec,1,0.9636976
+MF,1885.0,Southern Asia,ter,1,0.03478378
+MF,1885.0,Sub-Saharan Africa,ter,2,0.00945721
+MF,1890.0,Eastern Asia,pri,2,53.83883
+MF,1890.0,Eastern Asia,sec,1,0.20934704
+MF,1890.0,Eastern Asia,ter,1,0.15828367
+MF,1890.0,Europe,pri,20,62.116196
+MF,1890.0,Europe,sec,17,1.2172284
+MF,1890.0,Europe,ter,19,0.3974359
+MF,1890.0,Latin America and the Caribbean,pri,22,26.88572
+MF,1890.0,Latin America and the Caribbean,sec,16,0.5186871
+MF,1890.0,Latin America and the Caribbean,ter,15,0.0
+MF,1890.0,Middle East and North Africa,pri,2,27.921486
+MF,1890.0,Middle East and North Africa,sec,1,0.4011813
+MF,1890.0,Middle East and North Africa,ter,1,0.056482784
+MF,1890.0,Northern America,pri,2,95.273735
+MF,1890.0,Northern America,sec,2,9.147329
+MF,1890.0,Northern America,ter,2,1.9013438
+MF,1890.0,Oceania,pri,2,97.608345
+MF,1890.0,Oceania,sec,1,1.6642156
+MF,1890.0,Oceania,ter,1,0.5676191
+MF,1890.0,South-eastern Asia,pri,2,8.780102
+MF,1890.0,South-eastern Asia,sec,1,0.0059250807
+MF,1890.0,South-eastern Asia,ter,1,0.0
+MF,1890.0,Southern Asia,pri,2,15.526424
+MF,1890.0,Southern Asia,sec,1,1.0666354
+MF,1890.0,Southern Asia,ter,1,0.049124356
+MF,1890.0,Sub-Saharan Africa,pri,5,11.8
+MF,1890.0,Sub-Saharan Africa,ter,2,0.0073730587
+MF,1895.0,Eastern Asia,pri,1,100.0
+MF,1895.0,Eastern Asia,sec,1,0.3885661
+MF,1895.0,Eastern Asia,ter,1,0.1501664
+MF,1895.0,Europe,pri,16,63.419685
+MF,1895.0,Europe,sec,18,1.5286212
+MF,1895.0,Europe,ter,20,0.37918717
+MF,1895.0,Latin America and the Caribbean,pri,18,26.433498
+MF,1895.0,Latin America and the Caribbean,sec,18,0.5042253
+MF,1895.0,Latin America and the Caribbean,ter,16,0.0
+MF,1895.0,Middle East and North Africa,pri,1,11.868851
+MF,1895.0,Middle East and North Africa,sec,1,0.41828322
+MF,1895.0,Middle East and North Africa,ter,2,0.003504483
+MF,1895.0,Northern America,pri,2,96.21494
+MF,1895.0,Northern America,sec,2,10.273914
+MF,1895.0,Northern America,ter,2,2.4064713
+MF,1895.0,Oceania,pri,1,94.69477
+MF,1895.0,Oceania,sec,1,1.578776
+MF,1895.0,Oceania,ter,1,0.5638298
+MF,1895.0,South-eastern Asia,pri,1,1.9120975
+MF,1895.0,South-eastern Asia,sec,1,0.01015873
+MF,1895.0,South-eastern Asia,ter,2,0.0028133416
+MF,1895.0,Southern Asia,pri,1,6.800886
+MF,1895.0,Southern Asia,sec,1,1.0787938
+MF,1895.0,Southern Asia,ter,1,0.056047242
+MF,1895.0,Sub-Saharan Africa,pri,1,7.7838607
+MF,1895.0,Sub-Saharan Africa,ter,2,0.016258022
+MF,1900.0,Eastern Asia,pri,3,15.430741
+MF,1900.0,Eastern Asia,sec,1,2.0259366
+MF,1900.0,Eastern Asia,ter,2,0.23959887
+MF,1900.0,Europe,pri,21,61.04497
+MF,1900.0,Europe,sec,18,1.68462
+MF,1900.0,Europe,ter,20,0.4261587
+MF,1900.0,Latin America and the Caribbean,pri,21,30.334227
+MF,1900.0,Latin America and the Caribbean,sec,19,0.4675681
+MF,1900.0,Latin America and the Caribbean,ter,16,0.084367834
+MF,1900.0,Middle East and North Africa,pri,2,36.06966
+MF,1900.0,Middle East and North Africa,sec,1,0.44779512
+MF,1900.0,Middle East and North Africa,ter,2,0.04649128
+MF,1900.0,Northern America,pri,2,97.91799
+MF,1900.0,Northern America,sec,2,10.836038
+MF,1900.0,Northern America,ter,2,2.956488
+MF,1900.0,Oceania,pri,2,97.83025
+MF,1900.0,Oceania,sec,1,1.5051725
+MF,1900.0,Oceania,ter,1,0.55364513
+MF,1900.0,South-eastern Asia,pri,3,17.879612
+MF,1900.0,South-eastern Asia,sec,1,0.011801889
+MF,1900.0,South-eastern Asia,ter,2,0.0048006973
+MF,1900.0,Southern Asia,pri,2,18.75924
+MF,1900.0,Southern Asia,sec,1,1.1156105
+MF,1900.0,Southern Asia,ter,1,0.065170124
+MF,1900.0,Sub-Saharan Africa,pri,8,13.74562
+MF,1900.0,Sub-Saharan Africa,ter,2,3.2425887e-05
+MF,1905.0,Eastern Asia,pri,1,90.523445
+MF,1905.0,Eastern Asia,sec,1,3.134528
+MF,1905.0,Eastern Asia,ter,1,0.723796
+MF,1905.0,Europe,pri,17,71.13802
+MF,1905.0,Europe,sec,18,2.225368
+MF,1905.0,Europe,ter,20,0.40024257
+MF,1905.0,Latin America and the Caribbean,pri,19,26.53295
+MF,1905.0,Latin America and the Caribbean,sec,19,0.3814196
+MF,1905.0,Latin America and the Caribbean,ter,16,0.0
+MF,1905.0,Middle East and North Africa,pri,3,12.977933
+MF,1905.0,Middle East and North Africa,sec,2,1.0422249
+MF,1905.0,Middle East and North Africa,ter,2,0.052892677
+MF,1905.0,Northern America,pri,2,95.19806
+MF,1905.0,Northern America,sec,2,11.107704
+MF,1905.0,Northern America,ter,2,2.91332
+MF,1905.0,Oceania,pri,1,99.26973
+MF,1905.0,Oceania,sec,1,3.1967044
+MF,1905.0,Oceania,ter,2,0.69831944
+MF,1905.0,South-eastern Asia,pri,2,21.812958
+MF,1905.0,South-eastern Asia,sec,3,0.0209242
+MF,1905.0,South-eastern Asia,ter,2,0.011370644
+MF,1905.0,Southern Asia,pri,1,8.020259
+MF,1905.0,Southern Asia,sec,1,1.2550527
+MF,1905.0,Southern Asia,ter,1,0.07156881
+MF,1905.0,Sub-Saharan Africa,pri,1,15.230634
+MF,1905.0,Sub-Saharan Africa,sec,1,0.0
+MF,1905.0,Sub-Saharan Africa,ter,2,3.1422438e-05
+MF,1910.0,Eastern Asia,pri,4,10.416186
+MF,1910.0,Eastern Asia,sec,2,6.145975
+MF,1910.0,Eastern Asia,ter,1,0.81254035
+MF,1910.0,Europe,pri,23,78.85322
+MF,1910.0,Europe,sec,18,2.5570443
+MF,1910.0,Europe,ter,20,0.46510065
+MF,1910.0,Latin America and the Caribbean,pri,24,33.286987
+MF,1910.0,Latin America and the Caribbean,sec,21,0.5150909
+MF,1910.0,Latin America and the Caribbean,ter,18,0.06969524
+MF,1910.0,Middle East and North Africa,pri,4,12.5294
+MF,1910.0,Middle East and North Africa,sec,2,1.3683887
+MF,1910.0,Middle East and North Africa,ter,2,0.07758004
+MF,1910.0,Northern America,pri,2,96.18959
+MF,1910.0,Northern America,sec,2,11.696145
+MF,1910.0,Northern America,ter,2,3.173715
+MF,1910.0,Oceania,pri,2,100.0
+MF,1910.0,Oceania,sec,1,3.623008
+MF,1910.0,Oceania,ter,2,0.87573314
+MF,1910.0,South-eastern Asia,pri,4,18.792986
+MF,1910.0,South-eastern Asia,sec,4,0.14145084
+MF,1910.0,South-eastern Asia,ter,2,0.006770373
+MF,1910.0,Southern Asia,pri,2,26.047174
+MF,1910.0,Southern Asia,sec,1,1.5808909
+MF,1910.0,Southern Asia,ter,1,0.08667789
+MF,1910.0,Sub-Saharan Africa,pri,11,9.60561
+MF,1910.0,Sub-Saharan Africa,sec,1,0.0
+MF,1910.0,Sub-Saharan Africa,ter,2,0.06421611
+MF,1915.0,Eastern Asia,pri,2,51.334785
+MF,1915.0,Eastern Asia,sec,3,0.14062916
+MF,1915.0,Eastern Asia,ter,1,0.911172
+MF,1915.0,Europe,pri,16,77.82104
+MF,1915.0,Europe,sec,18,2.8959079
+MF,1915.0,Europe,ter,20,0.3880903
+MF,1915.0,Latin America and the Caribbean,pri,21,35.39136
+MF,1915.0,Latin America and the Caribbean,sec,22,0.53506297
+MF,1915.0,Latin America and the Caribbean,ter,17,0.13195302
+MF,1915.0,Middle East and North Africa,pri,4,17.144447
+MF,1915.0,Middle East and North Africa,sec,1,0.027243363
+MF,1915.0,Middle East and North Africa,ter,2,0.021088123
+MF,1915.0,Northern America,pri,2,94.08926
+MF,1915.0,Northern America,sec,2,13.373852
+MF,1915.0,Northern America,ter,2,3.3411012
+MF,1915.0,Oceania,pri,1,100.0
+MF,1915.0,Oceania,sec,1,4.5615077
+MF,1915.0,Oceania,ter,2,0.97651875
+MF,1915.0,South-eastern Asia,pri,3,27.192142
+MF,1915.0,South-eastern Asia,sec,4,0.29558507
+MF,1915.0,South-eastern Asia,ter,2,0.02556419
+MF,1915.0,Southern Asia,pri,1,10.679677
+MF,1915.0,Southern Asia,sec,1,1.858478
+MF,1915.0,Southern Asia,ter,1,0.15505771
+MF,1915.0,Sub-Saharan Africa,pri,3,14.729221
+MF,1915.0,Sub-Saharan Africa,sec,3,0.066511035
+MF,1915.0,Sub-Saharan Africa,ter,2,0.062315818
+MF,1920.0,Eastern Asia,pri,5,21.994963
+MF,1920.0,Eastern Asia,sec,3,0.24346983
+MF,1920.0,Eastern Asia,ter,2,0.6517997
+MF,1920.0,Europe,pri,24,87.22328
+MF,1920.0,Europe,sec,21,4.567622
+MF,1920.0,Europe,ter,24,0.64469826
+MF,1920.0,Latin America and the Caribbean,pri,24,38.35463
+MF,1920.0,Latin America and the Caribbean,sec,21,0.6021564
+MF,1920.0,Latin America and the Caribbean,ter,17,0.16711627
+MF,1920.0,Middle East and North Africa,pri,7,11.851853
+MF,1920.0,Middle East and North Africa,sec,4,0.42239645
+MF,1920.0,Middle East and North Africa,ter,4,0.12533292
+MF,1920.0,Northern America,pri,2,99.18704
+MF,1920.0,Northern America,sec,2,14.885475
+MF,1920.0,Northern America,ter,2,4.1325994
+MF,1920.0,Oceania,pri,2,100.0
+MF,1920.0,Oceania,sec,1,7.238806
+MF,1920.0,Oceania,ter,2,1.9070458
+MF,1920.0,South-eastern Asia,pri,4,20.511366
+MF,1920.0,South-eastern Asia,sec,4,0.8451978
+MF,1920.0,South-eastern Asia,ter,4,0.01751505
+MF,1920.0,Southern Asia,pri,1,45.166275
+MF,1920.0,Southern Asia,sec,1,0.0
+MF,1920.0,Southern Asia,ter,4,0.016500995
+MF,1920.0,Sub-Saharan Africa,pri,11,10.862423
+MF,1920.0,Sub-Saharan Africa,sec,4,0.052056596
+MF,1920.0,Sub-Saharan Africa,ter,2,0.14489576
+MF,1925.0,Eastern Asia,pri,3,18.450064
+MF,1925.0,Eastern Asia,sec,3,0.98938125
+MF,1925.0,Eastern Asia,ter,3,0.12678303
+MF,1925.0,Europe,pri,22,78.37894
+MF,1925.0,Europe,sec,22,5.313424
+MF,1925.0,Europe,ter,24,0.76258194
+MF,1925.0,Latin America and the Caribbean,pri,21,36.98915
+MF,1925.0,Latin America and the Caribbean,sec,21,0.7019429
+MF,1925.0,Latin America and the Caribbean,ter,17,0.20498843
+MF,1925.0,Middle East and North Africa,pri,7,14.264505
+MF,1925.0,Middle East and North Africa,sec,6,0.6465215
+MF,1925.0,Middle East and North Africa,ter,6,0.095558226
+MF,1925.0,Northern America,pri,2,100.0
+MF,1925.0,Northern America,sec,2,21.497063
+MF,1925.0,Northern America,ter,2,5.0437183
+MF,1925.0,Oceania,pri,1,100.0
+MF,1925.0,Oceania,sec,1,8.938301
+MF,1925.0,Oceania,ter,2,1.7848309
+MF,1925.0,South-eastern Asia,pri,4,34.59096
+MF,1925.0,South-eastern Asia,sec,3,0.9218733
+MF,1925.0,South-eastern Asia,ter,4,0.04578255
+MF,1925.0,Southern Asia,pri,1,14.064399
+MF,1925.0,Southern Asia,sec,2,1.3720335
+MF,1925.0,Southern Asia,ter,4,0.023049435
+MF,1925.0,Sub-Saharan Africa,pri,5,6.0685077
+MF,1925.0,Sub-Saharan Africa,sec,4,0.05359275
+MF,1925.0,Sub-Saharan Africa,ter,2,0.23216084
+MF,1930.0,Eastern Asia,pri,5,53.801434
+MF,1930.0,Eastern Asia,sec,4,1.7662178
+MF,1930.0,Eastern Asia,ter,5,0.1567928
+MF,1930.0,Europe,pri,27,87.85705
+MF,1930.0,Europe,sec,22,5.195361
+MF,1930.0,Europe,ter,24,0.94064724
+MF,1930.0,Latin America and the Caribbean,pri,23,51.729736
+MF,1930.0,Latin America and the Caribbean,sec,21,1.0436705
+MF,1930.0,Latin America and the Caribbean,ter,18,0.24361679
+MF,1930.0,Middle East and North Africa,pri,9,17.50759
+MF,1930.0,Middle East and North Africa,sec,8,0.7151662
+MF,1930.0,Middle East and North Africa,ter,6,0.10772788
+MF,1930.0,Northern America,pri,2,100.0
+MF,1930.0,Northern America,sec,2,29.414219
+MF,1930.0,Northern America,ter,2,5.8106585
+MF,1930.0,Oceania,pri,3,91.85026
+MF,1930.0,Oceania,sec,2,12.991373
+MF,1930.0,Oceania,ter,2,2.1366792
+MF,1930.0,South-eastern Asia,pri,5,25.586514
+MF,1930.0,South-eastern Asia,sec,5,1.3053031
+MF,1930.0,South-eastern Asia,ter,4,0.050999507
+MF,1930.0,Southern Asia,pri,2,32.358547
+MF,1930.0,Southern Asia,sec,3,3.4203844
+MF,1930.0,Southern Asia,ter,4,0.033088658
+MF,1930.0,Sub-Saharan Africa,pri,17,7.4924545
+MF,1930.0,Sub-Saharan Africa,sec,7,0.134514
+MF,1930.0,Sub-Saharan Africa,ter,2,0.42700306
+MF,1935.0,Eastern Asia,pri,5,55.897205
+MF,1935.0,Eastern Asia,sec,4,1.8843474
+MF,1935.0,Eastern Asia,ter,5,0.15543982
+MF,1935.0,Europe,pri,24,94.22114
+MF,1935.0,Europe,sec,21,5.960314
+MF,1935.0,Europe,ter,25,1.0346211
+MF,1935.0,Latin America and the Caribbean,pri,22,50.521576
+MF,1935.0,Latin America and the Caribbean,sec,21,1.5495926
+MF,1935.0,Latin America and the Caribbean,ter,18,0.27291217
+MF,1935.0,Middle East and North Africa,pri,8,17.262896
+MF,1935.0,Middle East and North Africa,sec,8,0.9416995
+MF,1935.0,Middle East and North Africa,ter,8,0.08241015
+MF,1935.0,Northern America,pri,2,100.0
+MF,1935.0,Northern America,sec,2,32.191326
+MF,1935.0,Northern America,ter,2,5.8446455
+MF,1935.0,Oceania,pri,2,67.78019
+MF,1935.0,Oceania,sec,2,14.4724045
+MF,1935.0,Oceania,ter,2,2.04985
+MF,1935.0,South-eastern Asia,pri,5,17.116814
+MF,1935.0,South-eastern Asia,sec,5,2.3001206
+MF,1935.0,South-eastern Asia,ter,4,0.092567295
+MF,1935.0,Southern Asia,pri,2,37.384033
+MF,1935.0,Southern Asia,sec,3,3.4001403
+MF,1935.0,Southern Asia,ter,4,0.041879725
+MF,1935.0,Sub-Saharan Africa,pri,13,4.723122
+MF,1935.0,Sub-Saharan Africa,sec,10,0.08662652
+MF,1935.0,Sub-Saharan Africa,ter,2,0.4222572
+MF,1940.0,Eastern Asia,pri,5,56.127605
+MF,1940.0,Eastern Asia,sec,3,4.0189857
+MF,1940.0,Eastern Asia,ter,4,0.24815455
+MF,1940.0,Europe,pri,25,91.43275
+MF,1940.0,Europe,sec,17,6.454222
+MF,1940.0,Europe,ter,22,1.0961592
+MF,1940.0,Latin America and the Caribbean,pri,24,57.2539
+MF,1940.0,Latin America and the Caribbean,sec,23,1.6581196
+MF,1940.0,Latin America and the Caribbean,ter,17,0.30986664
+MF,1940.0,Middle East and North Africa,pri,10,24.524128
+MF,1940.0,Middle East and North Africa,sec,7,1.133067
+MF,1940.0,Middle East and North Africa,ter,8,0.17504072
+MF,1940.0,Northern America,pri,2,99.48703
+MF,1940.0,Northern America,sec,2,32.893326
+MF,1940.0,Northern America,ter,2,6.077201
+MF,1940.0,Oceania,pri,2,71.29855
+MF,1940.0,Oceania,sec,2,17.167217
+MF,1940.0,Oceania,ter,2,2.6628864
+MF,1940.0,South-eastern Asia,pri,4,59.764656
+MF,1940.0,South-eastern Asia,sec,4,2.0372746
+MF,1940.0,South-eastern Asia,ter,2,0.26192093
+MF,1940.0,Southern Asia,pri,2,33.80719
+MF,1940.0,Southern Asia,sec,3,3.612848
+MF,1940.0,Southern Asia,ter,4,0.14112896
+MF,1940.0,Sub-Saharan Africa,pri,19,10.613088
+MF,1940.0,Sub-Saharan Africa,sec,8,0.12197164
+MF,1940.0,Sub-Saharan Africa,ter,3,0.0044321455
+MF,1945.0,Eastern Asia,pri,5,61.132122
+MF,1945.0,Eastern Asia,sec,4,3.4070876
+MF,1945.0,Eastern Asia,ter,5,0.17505969
+MF,1945.0,Europe,pri,19,94.786705
+MF,1945.0,Europe,sec,21,10.155788
+MF,1945.0,Europe,ter,22,1.9584506
+MF,1945.0,Latin America and the Caribbean,pri,22,63.55272
+MF,1945.0,Latin America and the Caribbean,sec,23,2.3832107
+MF,1945.0,Latin America and the Caribbean,ter,19,0.51311976
+MF,1945.0,Middle East and North Africa,pri,10,17.802595
+MF,1945.0,Middle East and North Africa,sec,12,1.075493
+MF,1945.0,Middle East and North Africa,ter,10,0.1491577
+MF,1945.0,Northern America,pri,2,95.012115
+MF,1945.0,Northern America,sec,2,33.00226
+MF,1945.0,Northern America,ter,2,8.778479
+MF,1945.0,Oceania,pri,2,82.476746
+MF,1945.0,Oceania,sec,2,21.045341
+MF,1945.0,Oceania,ter,3,3.522406
+MF,1945.0,South-eastern Asia,pri,4,56.524765
+MF,1945.0,South-eastern Asia,sec,4,1.8766713
+MF,1945.0,South-eastern Asia,ter,2,1.2437103
+MF,1945.0,Southern Asia,pri,6,14.100211
+MF,1945.0,Southern Asia,sec,6,6.2251177
+MF,1945.0,Southern Asia,ter,6,0.027251251
+MF,1945.0,Sub-Saharan Africa,pri,14,23.907452
+MF,1945.0,Sub-Saharan Africa,sec,14,0.35113037
+MF,1945.0,Sub-Saharan Africa,ter,4,0.013767432
+MF,1950.0,Eastern Asia,pri,5,86.9106
+MF,1950.0,Eastern Asia,sec,5,8.957111
+MF,1950.0,Eastern Asia,ter,5,0.5890236
+MF,1950.0,Europe,pri,27,100.0
+MF,1950.0,Europe,sec,27,15.837611
+MF,1950.0,Europe,ter,26,1.7367915
+MF,1950.0,Latin America and the Caribbean,pri,24,67.440735
+MF,1950.0,Latin America and the Caribbean,sec,24,3.5590792
+MF,1950.0,Latin America and the Caribbean,ter,24,0.58106506
+MF,1950.0,Middle East and North Africa,pri,12,29.333025
+MF,1950.0,Middle East and North Africa,sec,13,2.9319215
+MF,1950.0,Middle East and North Africa,ter,7,0.267438
+MF,1950.0,Northern America,pri,2,96.52649
+MF,1950.0,Northern America,sec,2,24.817142
+MF,1950.0,Northern America,ter,2,11.041441
+MF,1950.0,Oceania,pri,3,95.39615
+MF,1950.0,Oceania,sec,3,17.285654
+MF,1950.0,Oceania,ter,3,4.624102
+MF,1950.0,South-eastern Asia,pri,6,54.823753
+MF,1950.0,South-eastern Asia,sec,6,2.185508
+MF,1950.0,South-eastern Asia,ter,4,0.46390444
+MF,1950.0,Southern Asia,pri,5,21.799376
+MF,1950.0,Southern Asia,sec,4,13.263927
+MF,1950.0,Southern Asia,ter,4,0.64527357
+MF,1950.0,Sub-Saharan Africa,pri,22,28.221647
+MF,1950.0,Sub-Saharan Africa,sec,21,0.6315759
+MF,1950.0,Sub-Saharan Africa,ter,7,0.03243197
+MF,1955.0,Eastern Asia,pri,5,88.518814
+MF,1955.0,Eastern Asia,sec,5,15.496471
+MF,1955.0,Eastern Asia,ter,5,1.4889272
+MF,1955.0,Europe,pri,27,93.405
+MF,1955.0,Europe,sec,27,20.580606
+MF,1955.0,Europe,ter,27,2.0992453
+MF,1955.0,Latin America and the Caribbean,pri,24,72.39024
+MF,1955.0,Latin America and the Caribbean,sec,24,4.8291464
+MF,1955.0,Latin America and the Caribbean,ter,24,0.71077335
+MF,1955.0,Middle East and North Africa,pri,13,30.750027
+MF,1955.0,Middle East and North Africa,sec,13,4.5194573
+MF,1955.0,Middle East and North Africa,ter,7,0.3345766
+MF,1955.0,Northern America,pri,2,98.146286
+MF,1955.0,Northern America,sec,2,28.85445
+MF,1955.0,Northern America,ter,2,8.554522
+MF,1955.0,Oceania,pri,3,94.432205
+MF,1955.0,Oceania,sec,3,23.524218
+MF,1955.0,Oceania,ter,3,4.2184978
+MF,1955.0,South-eastern Asia,pri,6,56.03437
+MF,1955.0,South-eastern Asia,sec,6,4.9801984
+MF,1955.0,South-eastern Asia,ter,5,0.41939762
+MF,1955.0,Southern Asia,pri,5,27.198359
+MF,1955.0,Southern Asia,sec,5,9.610825
+MF,1955.0,Southern Asia,ter,4,0.86349785
+MF,1955.0,Sub-Saharan Africa,pri,22,38.352966
+MF,1955.0,Sub-Saharan Africa,sec,21,1.2259624
+MF,1955.0,Sub-Saharan Africa,ter,9,0.060988285
+MF,1960.0,Eastern Asia,pri,5,85.78641
+MF,1960.0,Eastern Asia,sec,5,24.428572
+MF,1960.0,Eastern Asia,ter,5,4.6113305
+MF,1960.0,Europe,pri,27,93.0
+MF,1960.0,Europe,sec,27,43.0
+MF,1960.0,Europe,ter,27,7.2
+MF,1960.0,Latin America and the Caribbean,pri,24,71.615074
+MF,1960.0,Latin America and the Caribbean,sec,24,10.4
+MF,1960.0,Latin America and the Caribbean,ter,24,2.0500002
+MF,1960.0,Middle East and North Africa,pri,13,50.16
+MF,1960.0,Middle East and North Africa,sec,13,10.0
+MF,1960.0,Middle East and North Africa,ter,13,0.9
+MF,1960.0,Northern America,pri,2,86.5
+MF,1960.0,Northern America,sec,2,59.24369
+MF,1960.0,Northern America,ter,2,24.05
+MF,1960.0,Oceania,pri,3,77.0
+MF,1960.0,Oceania,sec,3,46.310345
+MF,1960.0,Oceania,ter,3,13.099999
+MF,1960.0,South-eastern Asia,pri,5,84.07079
+MF,1960.0,South-eastern Asia,sec,5,7.142857
+MF,1960.0,South-eastern Asia,ter,5,1.5
+MF,1960.0,Southern Asia,pri,6,31.453703
+MF,1960.0,Southern Asia,sec,6,8.41239
+MF,1960.0,Southern Asia,ter,6,0.6
+MF,1960.0,Sub-Saharan Africa,pri,23,39.0
+MF,1960.0,Sub-Saharan Africa,sec,23,2.0
+MF,1960.0,Sub-Saharan Africa,ter,23,0.1
+MF,1965.0,Eastern Asia,pri,5,92.17476
+MF,1965.0,Eastern Asia,sec,5,31.666666
+MF,1965.0,Eastern Asia,ter,5,6.2
+MF,1965.0,Europe,pri,27,93.36703
+MF,1965.0,Europe,sec,27,45.439026
+MF,1965.0,Europe,ter,27,10.7
+MF,1965.0,Latin America and the Caribbean,pri,24,78.0
+MF,1965.0,Latin America and the Caribbean,sec,24,14.692307
+MF,1965.0,Latin America and the Caribbean,ter,24,3.35
+MF,1965.0,Middle East and North Africa,pri,13,58.0
+MF,1965.0,Middle East and North Africa,sec,13,17.0
+MF,1965.0,Middle East and North Africa,ter,13,1.8
+MF,1965.0,Northern America,pri,2,82.45918
+MF,1965.0,Northern America,sec,2,65.509705
+MF,1965.0,Northern America,ter,2,33.1
+MF,1965.0,Oceania,pri,3,78.0
+MF,1965.0,Oceania,sec,3,56.29885
+MF,1965.0,Oceania,ter,3,14.599999
+MF,1965.0,South-eastern Asia,pri,5,71.0
+MF,1965.0,South-eastern Asia,sec,5,10.714286
+MF,1965.0,South-eastern Asia,ter,5,2.0
+MF,1965.0,Southern Asia,pri,6,37.824074
+MF,1965.0,Southern Asia,sec,6,11.313517
+MF,1965.0,Southern Asia,ter,6,1.3
+MF,1965.0,Sub-Saharan Africa,pri,23,47.747368
+MF,1965.0,Sub-Saharan Africa,sec,24,4.367857
+MF,1965.0,Sub-Saharan Africa,ter,23,0.2
+MF,1970.0,Eastern Asia,pri,5,94.0
+MF,1970.0,Eastern Asia,sec,5,38.0
+MF,1970.0,Eastern Asia,ter,5,8.0
+MF,1970.0,Europe,pri,27,94.0
+MF,1970.0,Europe,sec,27,58.0
+MF,1970.0,Europe,ter,27,13.500001
+MF,1970.0,Latin America and the Caribbean,pri,24,79.0
+MF,1970.0,Latin America and the Caribbean,sec,24,17.846153
+MF,1970.0,Latin America and the Caribbean,ter,24,5.6
+MF,1970.0,Middle East and North Africa,pri,13,67.0
+MF,1970.0,Middle East and North Africa,sec,13,21.214285
+MF,1970.0,Middle East and North Africa,ter,13,3.1
+MF,1970.0,Northern America,pri,2,93.95918
+MF,1970.0,Northern America,sec,2,69.52913
+MF,1970.0,Northern America,ter,2,42.0
+MF,1970.0,Oceania,pri,3,91.30435
+MF,1970.0,Oceania,sec,3,74.45977
+MF,1970.0,Oceania,ter,3,16.6
+MF,1970.0,South-eastern Asia,pri,5,75.551285
+MF,1970.0,South-eastern Asia,sec,5,15.0
+MF,1970.0,South-eastern Asia,ter,5,2.8
+MF,1970.0,Southern Asia,pri,6,40.0
+MF,1970.0,Southern Asia,sec,6,15.2146435
+MF,1970.0,Southern Asia,ter,6,1.9
+MF,1970.0,Sub-Saharan Africa,pri,23,51.28421
+MF,1970.0,Sub-Saharan Africa,sec,23,7.0
+MF,1970.0,Sub-Saharan Africa,ter,23,0.5
+MF,1975.0,Eastern Asia,pri,5,97.02
+MF,1975.0,Eastern Asia,sec,5,52.0
+MF,1975.0,Eastern Asia,ter,5,10.3
+MF,1975.0,Europe,pri,27,96.03
+MF,1975.0,Europe,sec,27,70.71405
+MF,1975.0,Europe,ter,27,18.8
+MF,1975.0,Latin America and the Caribbean,pri,24,83.64084
+MF,1975.0,Latin America and the Caribbean,sec,24,27.8
+MF,1975.0,Latin America and the Caribbean,ter,24,10.25
+MF,1975.0,Middle East and North Africa,pri,13,77.613106
+MF,1975.0,Middle East and North Africa,sec,13,34.4
+MF,1975.0,Middle East and North Africa,ter,13,6.3
+MF,1975.0,Northern America,pri,2,81.30226
+MF,1975.0,Northern America,sec,2,81.590775
+MF,1975.0,Northern America,ter,2,48.300003
+MF,1975.0,Oceania,pri,3,100.0
+MF,1975.0,Oceania,sec,3,79.0
+MF,1975.0,Oceania,ter,3,24.0
+MF,1975.0,South-eastern Asia,pri,5,75.551285
+MF,1975.0,South-eastern Asia,sec,5,17.0
+MF,1975.0,South-eastern Asia,ter,5,3.1
+MF,1975.0,Southern Asia,pri,6,49.475
+MF,1975.0,Southern Asia,sec,6,16.066895
+MF,1975.0,Southern Asia,ter,6,2.1
+MF,1975.0,Sub-Saharan Africa,pri,23,56.58915
+MF,1975.0,Sub-Saharan Africa,sec,23,11.0
+MF,1975.0,Sub-Saharan Africa,ter,23,1.2
+MF,1980.0,Eastern Asia,pri,5,98.0
+MF,1980.0,Eastern Asia,sec,5,69.0
+MF,1980.0,Eastern Asia,ter,5,15.800001
+MF,1980.0,Europe,pri,27,96.0
+MF,1980.0,Europe,sec,27,70.0
+MF,1980.0,Europe,ter,27,20.9
+MF,1980.0,Latin America and the Caribbean,pri,24,86.625
+MF,1980.0,Latin America and the Caribbean,sec,24,35.9
+MF,1980.0,Latin America and the Caribbean,ter,24,13.6
+MF,1980.0,Middle East and North Africa,pri,13,83.0
+MF,1980.0,Middle East and North Africa,sec,13,40.0
+MF,1980.0,Middle East and North Africa,ter,13,6.2
+MF,1980.0,Northern America,pri,2,93.89467
+MF,1980.0,Northern America,sec,2,81.58738
+MF,1980.0,Northern America,ter,2,49.05
+MF,1980.0,Oceania,pri,3,100.0
+MF,1980.0,Oceania,sec,3,76.0
+MF,1980.0,Oceania,ter,3,25.400002
+MF,1980.0,South-eastern Asia,pri,5,90.11539
+MF,1980.0,South-eastern Asia,sec,5,24.596296
+MF,1980.0,South-eastern Asia,ter,5,5.1
+MF,1980.0,Southern Asia,pri,6,56.319775
+MF,1980.0,Southern Asia,sec,6,16.56
+MF,1980.0,Southern Asia,ter,6,2.9
+MF,1980.0,Sub-Saharan Africa,pri,23,66.0
+MF,1980.0,Sub-Saharan Africa,sec,23,15.0
+MF,1980.0,Sub-Saharan Africa,ter,23,1.3000001
+MF,1985.0,Eastern Asia,pri,5,95.0
+MF,1985.0,Eastern Asia,sec,5,87.53469
+MF,1985.0,Eastern Asia,ter,5,18.0
+MF,1985.0,Europe,pri,26,97.0
+MF,1985.0,Europe,sec,26,78.69444
+MF,1985.0,Europe,ter,27,22.3
+MF,1985.0,Latin America and the Caribbean,pri,24,87.0
+MF,1985.0,Latin America and the Caribbean,sec,24,38.31273
+MF,1985.0,Latin America and the Caribbean,ter,25,15.9
+MF,1985.0,Middle East and North Africa,pri,13,86.0
+MF,1985.0,Middle East and North Africa,sec,12,44.5
+MF,1985.0,Middle East and North Africa,ter,13,8.9
+MF,1985.0,Northern America,pri,2,96.5
+MF,1985.0,Northern America,sec,2,90.5
+MF,1985.0,Northern America,ter,2,64.9
+MF,1985.0,Oceania,pri,3,100.0
+MF,1985.0,Oceania,sec,3,83.0
+MF,1985.0,Oceania,ter,3,27.7
+MF,1985.0,South-eastern Asia,pri,5,95.0
+MF,1985.0,South-eastern Asia,sec,5,37.0
+MF,1985.0,South-eastern Asia,ter,5,6.5
+MF,1985.0,Southern Asia,pri,6,55.0
+MF,1985.0,Southern Asia,sec,6,18.0
+MF,1985.0,Southern Asia,ter,6,4.05
+MF,1985.0,Sub-Saharan Africa,pri,22,60.515846
+MF,1985.0,Sub-Saharan Africa,sec,22,16.441538
+MF,1985.0,Sub-Saharan Africa,ter,23,1.8
+MF,1990.0,Eastern Asia,pri,5,98.0
+MF,1990.0,Eastern Asia,sec,5,84.0
+MF,1990.0,Eastern Asia,ter,5,29.1
+MF,1990.0,Europe,pri,27,93.0
+MF,1990.0,Europe,sec,27,80.0
+MF,1990.0,Europe,ter,26,30.5
+MF,1990.0,Latin America and the Caribbean,pri,25,90.0
+MF,1990.0,Latin America and the Caribbean,sec,25,40.456894
+MF,1990.0,Latin America and the Caribbean,ter,25,17.4
+MF,1990.0,Middle East and North Africa,pri,13,94.0
+MF,1990.0,Middle East and North Africa,sec,12,46.5
+MF,1990.0,Middle East and North Africa,ter,13,13.70244
+MF,1990.0,Northern America,pri,2,98.0
+MF,1990.0,Northern America,sec,2,85.5
+MF,1990.0,Northern America,ter,2,84.95
+MF,1990.0,Oceania,pri,3,100.0
+MF,1990.0,Oceania,sec,3,78.0
+MF,1990.0,Oceania,ter,3,35.5
+MF,1990.0,South-eastern Asia,pri,6,95.5
+MF,1990.0,South-eastern Asia,sec,6,30.615051
+MF,1990.0,South-eastern Asia,ter,6,8.2
+MF,1990.0,Southern Asia,pri,6,69.58861
+MF,1990.0,Southern Asia,sec,6,20.504444
+MF,1990.0,Southern Asia,ter,6,4.5
+MF,1990.0,Sub-Saharan Africa,pri,23,55.0
+MF,1990.0,Sub-Saharan Africa,sec,23,19.714285
+MF,1990.0,Sub-Saharan Africa,ter,22,2.1999998
+MF,1995.0,Eastern Asia,pri,5,98.0
+MF,1995.0,Eastern Asia,sec,5,89.25
+MF,1995.0,Eastern Asia,ter,5,39.1
+MF,1995.0,Europe,pri,27,98.01
+MF,1995.0,Europe,sec,27,91.0
+MF,1995.0,Europe,ter,26,41.95
+MF,1995.0,Latin America and the Caribbean,pri,25,93.12
+MF,1995.0,Latin America and the Caribbean,sec,25,48.06
+MF,1995.0,Latin America and the Caribbean,ter,25,17.2
+MF,1995.0,Middle East and North Africa,pri,13,92.0
+MF,1995.0,Middle East and North Africa,sec,13,53.32
+MF,1995.0,Middle East and North Africa,ter,13,17.1
+MF,1995.0,Northern America,pri,2,94.767975
+MF,1995.0,Northern America,sec,2,89.42757
+MF,1995.0,Northern America,ter,2,86.15
+MF,1995.0,Oceania,pri,3,99.84906
+MF,1995.0,Oceania,sec,3,89.0
+MF,1995.0,Oceania,ter,3,58.2
+MF,1995.0,South-eastern Asia,pri,5,91.0
+MF,1995.0,South-eastern Asia,sec,5,52.25
+MF,1995.0,South-eastern Asia,ter,5,11.1
+MF,1995.0,Southern Asia,pri,6,77.95
+MF,1995.0,Southern Asia,sec,6,27.850002
+MF,1995.0,Southern Asia,ter,6,5.05
+MF,1995.0,Sub-Saharan Africa,pri,23,62.78
+MF,1995.0,Sub-Saharan Africa,sec,23,20.24
+MF,1995.0,Sub-Saharan Africa,ter,23,2.5
+MF,2000.0,Eastern Asia,pri,5,100.0
+MF,2000.0,Eastern Asia,sec,5,92.0
+MF,2000.0,Eastern Asia,ter,4,52.5
+MF,2000.0,Europe,pri,27,100.0
+MF,2000.0,Europe,sec,26,93.53773
+MF,2000.0,Europe,ter,25,50.0
+MF,2000.0,Latin America and the Caribbean,pri,25,99.408485
+MF,2000.0,Latin America and the Caribbean,sec,23,68.773705
+MF,2000.0,Latin America and the Caribbean,ter,21,21.0
+MF,2000.0,Middle East and North Africa,pri,12,96.276794
+MF,2000.0,Middle East and North Africa,sec,11,60.186127
+MF,2000.0,Middle East and North Africa,ter,13,19.0
+MF,2000.0,Northern America,pri,2,99.5
+MF,2000.0,Northern America,sec,1,87.0
+MF,2000.0,Northern America,ter,2,63.5
+MF,2000.0,Oceania,pri,3,96.03
+MF,2000.0,Oceania,sec,3,92.0
+MF,2000.0,Oceania,ter,2,65.5
+MF,2000.0,South-eastern Asia,pri,6,97.74451
+MF,2000.0,South-eastern Asia,sec,6,56.414837
+MF,2000.0,South-eastern Asia,ter,6,20.5
+MF,2000.0,Southern Asia,pri,6,93.345726
+MF,2000.0,Southern Asia,sec,4,44.795776
+MF,2000.0,Southern Asia,ter,4,4.5
+MF,2000.0,Sub-Saharan Africa,pri,22,80.7137
+MF,2000.0,Sub-Saharan Africa,sec,21,25.320711
+MF,2000.0,Sub-Saharan Africa,ter,22,3.0
+MF,2005.0,Eastern Asia,pri,5,100.0
+MF,2005.0,Eastern Asia,sec,5,93.0
+MF,2005.0,Eastern Asia,ter,5,55.0
+MF,2005.0,Europe,pri,27,99.0
+MF,2005.0,Europe,sec,26,95.897354
+MF,2005.0,Europe,ter,26,59.0
+MF,2005.0,Latin America and the Caribbean,pri,24,100.0
+MF,2005.0,Latin America and the Caribbean,sec,24,76.04977
+MF,2005.0,Latin America and the Caribbean,ter,23,25.0
+MF,2005.0,Middle East and North Africa,pri,12,100.0
+MF,2005.0,Middle East and North Africa,sec,12,74.448975
+MF,2005.0,Middle East and North Africa,ter,13,23.0
+MF,2005.0,Northern America,pri,1,100.0
+MF,2005.0,Northern America,sec,1,89.0
+MF,2005.0,Northern America,ter,2,71.5
+MF,2005.0,Oceania,pri,3,97.0
+MF,2005.0,Oceania,sec,2,94.25404
+MF,2005.0,Oceania,ter,3,71.0
+MF,2005.0,South-eastern Asia,pri,6,100.0
+MF,2005.0,South-eastern Asia,sec,6,62.865
+MF,2005.0,South-eastern Asia,ter,6,23.0
+MF,2005.0,Southern Asia,pri,6,90.56735
+MF,2005.0,Southern Asia,sec,6,41.779556
+MF,2005.0,Southern Asia,ter,5,6.0
+MF,2005.0,Sub-Saharan Africa,pri,22,86.13956
+MF,2005.0,Sub-Saharan Africa,sec,18,31.78994
+MF,2005.0,Sub-Saharan Africa,ter,19,5.0
+MF,2010.0,Eastern Asia,pri,4,100.0
+MF,2010.0,Eastern Asia,sec,4,90.0
+MF,2010.0,Eastern Asia,ter,4,58.0
+MF,2010.0,Europe,pri,26,100.0
+MF,2010.0,Europe,sec,27,96.38341
+MF,2010.0,Europe,ter,26,64.0
+MF,2010.0,Latin America and the Caribbean,pri,22,100.0
+MF,2010.0,Latin America and the Caribbean,sec,22,79.463806
+MF,2010.0,Latin America and the Caribbean,ter,18,41.0
+MF,2010.0,Middle East and North Africa,pri,10,100.0
+MF,2010.0,Middle East and North Africa,sec,10,75.27255
+MF,2010.0,Middle East and North Africa,ter,10,34.5
+MF,2010.0,Northern America,pri,1,99.0
+MF,2010.0,Northern America,sec,1,87.0
+MF,2010.0,Northern America,ter,1,93.0
+MF,2010.0,Oceania,pri,3,97.97
+MF,2010.0,Oceania,sec,3,95.0
+MF,2010.0,Oceania,ter,3,80.0
+MF,2010.0,South-eastern Asia,pri,5,100.0
+MF,2010.0,South-eastern Asia,sec,6,70.935425
+MF,2010.0,South-eastern Asia,ter,6,26.5
+MF,2010.0,Southern Asia,pri,6,94.65799
+MF,2010.0,Southern Asia,sec,5,56.625156
+MF,2010.0,Southern Asia,ter,6,12.0
+MF,2010.0,Sub-Saharan Africa,pri,21,98.48241
+MF,2010.0,Sub-Saharan Africa,sec,19,42.429432
+MF,2010.0,Sub-Saharan Africa,ter,19,7.0
+F,1835.0,World,pri,1,1.7067509
+F,1840.0,World,pri,1,3.3234754
+F,1845.0,World,pri,2,34.819935
+F,1850.0,World,pri,3,4.647046
+F,1850.0,World,sec,1,10.238157
+F,1855.0,World,pri,1,5.552282
+F,1860.0,World,pri,1,8.799372
+F,1860.0,World,sec,1,12.312673
+F,1865.0,World,pri,2,7.909345
+F,1870.0,World,pri,3,6.917536
+F,1870.0,World,sec,1,12.922628
+F,1870.0,World,ter,1,0.08845572
+F,1875.0,World,pri,3,54.164116
+F,1880.0,World,pri,10,24.254372
+F,1880.0,World,sec,3,0.011410111
+F,1880.0,World,ter,3,0.0
+F,1885.0,World,pri,21,29.871487
+F,1885.0,World,sec,3,0.077618316
+F,1885.0,World,ter,3,9.1431255e-05
+F,1890.0,World,pri,22,21.064125
+F,1890.0,World,sec,3,0.12711398
+F,1890.0,World,ter,4,0.0013855412
+F,1895.0,World,pri,22,38.32321
+F,1895.0,World,sec,3,0.12924887
+F,1895.0,World,ter,4,0.0012548419
+F,1900.0,World,pri,21,38.646652
+F,1900.0,World,sec,3,0.1315598
+F,1900.0,World,ter,4,0.004000996
+F,1905.0,World,pri,33,43.554565
+F,1905.0,World,sec,3,0.16262297
+F,1905.0,World,ter,4,0.025018746
+F,1910.0,World,pri,30,58.892643
+F,1910.0,World,sec,6,3.2434213
+F,1910.0,World,ter,4,0.021128219
+F,1915.0,World,pri,9,62.572983
+F,1915.0,World,sec,6,1.3225899
+F,1915.0,World,ter,5,0.05525842
+F,1920.0,World,pri,6,3.5426798
+F,1920.0,World,sec,6,1.6952202
+F,1920.0,World,ter,4,0.054389916
+F,1925.0,World,pri,8,35.967964
+F,1925.0,World,sec,6,1.0357184
+F,1925.0,World,ter,4,0.07166263
+F,1930.0,World,pri,7,7.684481
+F,1930.0,World,sec,32,1.71668
+F,1930.0,World,ter,26,0.44601148
+F,1935.0,World,pri,7,9.315678
+F,1935.0,World,sec,32,2.5282848
+F,1935.0,World,ter,31,0.253434
+F,1940.0,World,pri,8,20.697853
+F,1940.0,World,sec,33,2.58963
+F,1940.0,World,ter,35,0.34567416
+F,1945.0,World,pri,7,17.092606
+F,1945.0,World,sec,41,3.9172127
+F,1945.0,World,ter,45,0.4240233
+F,1950.0,World,pri,97,62.55165
+F,1950.0,World,sec,103,2.9928281
+F,1950.0,World,ter,69,0.3852217
+F,1955.0,World,pri,101,72.020706
+F,1955.0,World,sec,102,5.282525
+F,1955.0,World,ter,76,0.6056079
+F,1960.0,World,pri,104,69.5063
+F,1960.0,World,sec,105,9.863013
+F,1960.0,World,ter,105,0.92
+F,1965.0,World,pri,106,74.35
+F,1965.0,World,sec,107,16.0
+F,1965.0,World,ter,105,1.45
+F,1970.0,World,pri,105,79.10891
+F,1970.0,World,sec,106,21.139038
+F,1970.0,World,ter,105,2.9
+F,1975.0,World,pri,104,81.5
+F,1975.0,World,sec,107,32.0
+F,1975.0,World,ter,105,5.4
+F,1980.0,World,pri,104,85.32353
+F,1980.0,World,sec,104,41.144608
+F,1980.0,World,ter,105,7.5
+F,1985.0,World,pri,106,88.3913
+F,1985.0,World,sec,105,44.625
+F,1985.0,World,ter,108,9.25
+F,1990.0,World,pri,109,90.0
+F,1990.0,World,sec,107,49.875
+F,1990.0,World,ter,106,11.5
+F,1995.0,World,pri,108,91.98428
+F,1995.0,World,sec,107,56.32
+F,1995.0,World,ter,107,14.4
+F,2000.0,World,pri,107,97.71565
+F,2000.0,World,sec,100,72.767
+F,2000.0,World,ter,92,22.0
+F,2005.0,World,pri,105,98.67693
+F,2005.0,World,sec,99,77.86977
+F,2005.0,World,ter,100,30.5
+F,2010.0,World,pri,97,100.0
+F,2010.0,World,sec,97,82.66382
+F,2010.0,World,ter,91,42.0
+MF,1820.0,World,pri,2,1.5066952
+MF,1820.0,World,sec,3,0.0
+MF,1820.0,World,ter,11,0.011031736
+MF,1825.0,World,pri,3,3.110176
+MF,1825.0,World,sec,3,0.0
+MF,1825.0,World,ter,11,0.020396503
+MF,1830.0,World,pri,6,23.047327
+MF,1830.0,World,sec,3,0.0
+MF,1830.0,World,ter,15,0.06212664
+MF,1835.0,World,pri,5,7.9378457
+MF,1835.0,World,sec,3,0.0
+MF,1835.0,World,ter,14,0.0597753
+MF,1840.0,World,pri,7,4.452646
+MF,1840.0,World,sec,6,0.10472321
+MF,1840.0,World,ter,20,0.013505681
+MF,1845.0,World,pri,6,6.3494782
+MF,1845.0,World,sec,6,0.0
+MF,1845.0,World,ter,22,0.0
+MF,1850.0,World,pri,11,9.162064
+MF,1850.0,World,sec,8,0.26208103
+MF,1850.0,World,ter,24,0.0
+MF,1855.0,World,pri,13,24.483402
+MF,1855.0,World,sec,9,0.22340153
+MF,1855.0,World,ter,24,0.0
+MF,1860.0,World,pri,20,25.236557
+MF,1860.0,World,sec,11,0.3014767
+MF,1860.0,World,ter,27,0.05043062
+MF,1865.0,World,pri,20,29.704638
+MF,1865.0,World,sec,12,0.43271345
+MF,1865.0,World,ter,29,0.058393884
+MF,1870.0,World,pri,33,32.451176
+MF,1870.0,World,sec,15,0.65299344
+MF,1870.0,World,ter,30,0.08458964
+MF,1875.0,World,pri,26,40.026752
+MF,1875.0,World,sec,18,0.8079089
+MF,1875.0,World,ter,33,0.09582174
+MF,1880.0,World,pri,43,34.857323
+MF,1880.0,World,sec,24,0.8356055
+MF,1880.0,World,ter,34,0.088650264
+MF,1885.0,World,pri,40,34.420795
+MF,1885.0,World,sec,33,0.8188328
+MF,1885.0,World,ter,41,0.18472612
+MF,1890.0,World,pri,59,29.370157
+MF,1890.0,World,sec,40,0.85049397
+MF,1890.0,World,ter,43,0.21099848
+MF,1895.0,World,pri,42,37.371204
+MF,1895.0,World,sec,43,0.86163425
+MF,1895.0,World,ter,47,0.123592205
+MF,1900.0,World,pri,64,36.638733
+MF,1900.0,World,sec,44,1.1398585
+MF,1900.0,World,ter,48,0.21296483
+MF,1905.0,World,pri,47,43.112488
+MF,1905.0,World,sec,48,0.82360256
+MF,1905.0,World,ter,48,0.22422832
+MF,1910.0,World,pri,76,41.03775
+MF,1910.0,World,sec,52,1.1985023
+MF,1910.0,World,ter,50,0.21562758
+MF,1915.0,World,pri,53,44.847248
+MF,1915.0,World,sec,55,1.274069
+MF,1915.0,World,ter,49,0.2325357
+MF,1920.0,World,pri,80,45.008137
+MF,1920.0,World,sec,61,1.4079133
+MF,1920.0,World,ter,61,0.2832861
+MF,1925.0,World,pri,66,48.21437
+MF,1925.0,World,sec,64,1.5230064
+MF,1925.0,World,ter,64,0.31832713
+MF,1930.0,World,pri,93,50.125458
+MF,1930.0,World,sec,74,2.1596243
+MF,1930.0,World,ter,67,0.4510309
+MF,1935.0,World,pri,83,54.134037
+MF,1935.0,World,sec,76,2.4015076
+MF,1935.0,World,ter,70,0.41315174
+MF,1940.0,World,pri,93,54.94263
+MF,1940.0,World,sec,69,3.1354558
+MF,1940.0,World,ter,64,0.4677471
+MF,1945.0,World,pri,84,60.365616
+MF,1945.0,World,sec,88,3.06745
+MF,1945.0,World,ter,73,0.6272732
+MF,1950.0,World,pri,106,66.326385
+MF,1950.0,World,sec,105,4.184412
+MF,1950.0,World,ter,82,0.8919557
+MF,1955.0,World,pri,107,71.707115
+MF,1955.0,World,sec,106,6.644368
+MF,1955.0,World,ter,86,1.0920911
+MF,1960.0,World,pri,108,69.1729
+MF,1960.0,World,sec,108,13.375
+MF,1960.0,World,ter,108,1.8
+MF,1965.0,World,pri,108,73.95652
+MF,1965.0,World,sec,109,21.0
+MF,1965.0,World,ter,108,3.1
+MF,1970.0,World,pri,108,78.63367
+MF,1970.0,World,sec,108,26.57072
+MF,1970.0,World,ter,108,4.95
+MF,1975.0,World,pri,108,83.14084
+MF,1975.0,World,sec,108,35.0
+MF,1975.0,World,ter,108,8.450001
+MF,1980.0,World,pri,108,87.0
+MF,1980.0,World,sec,108,40.4
+MF,1980.0,World,ter,108,9.9
+MF,1985.0,World,pri,106,88.14743
+MF,1985.0,World,sec,105,45.0
+MF,1985.0,World,ter,109,10.5
+MF,1990.0,World,pri,110,91.0
+MF,1990.0,World,sec,109,47.0
+MF,1990.0,World,ter,108,13.751221
+MF,1995.0,World,pri,109,93.42056
+MF,1995.0,World,sec,109,58.88
+MF,1995.0,World,ter,108,17.25
+MF,2000.0,World,pri,108,98.43535
+MF,2000.0,World,sec,100,71.70201
+MF,2000.0,World,ter,99,20.0
+MF,2005.0,World,pri,106,98.96265
+MF,2005.0,World,sec,100,77.745865
+MF,2005.0,World,ter,102,28.0
+MF,2010.0,World,pri,98,100.0
+MF,2010.0,World,sec,97,82.13626
+MF,2010.0,World,ter,93,39.0
