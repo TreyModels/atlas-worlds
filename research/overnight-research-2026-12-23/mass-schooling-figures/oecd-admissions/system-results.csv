@@ -1,0 +1,21 @@
+system,year,coverage,graduate_application_pct,offer_per_100_applicants,no_offer_per_100_applicants,unused_offer_per_100_applicants,studying_per_100_applicants,studying_per_100_accepted,larger_loss_per_100_applicants,larger_loss_1pp_tie,larger_conditional_loss
+France,2024,complete,,95.215226,4.784774,12.710114,82.505112,86.651175,after offer,after offer,after offer
+Greece,2024,complete,,90.474,9.526,3.026746,87.447254,96.654568,no offer,no offer,no offer
+Slovak Republic,2024,complete,,86.116211,13.883789,10.328487,75.787724,88.006338,no offer,no offer,no offer
+Czechia,2023,complete,,82.757839,17.242161,3.649414,79.108425,95.590249,no offer,no offer,no offer
+Slovenia,2024,offers combined,,80.983929,19.016071,,,,,,
+Spain,2024,complete,,80.211607,19.788393,1.230507,78.9811,98.465924,no offer,no offer,no offer
+Israel,2024,complete,,78.605843,21.394157,13.803178,64.802665,82.44001,no offer,no offer,no offer
+Denmark,2024,complete,,77.691393,22.308607,22.243718,55.447674,71.369134,no offer,tie,after offer
+Lithuania,2024,complete,,74.89233,25.10767,12.709612,62.182718,83.029487,no offer,no offer,no offer
+Chile,2024,complete,,71.250132,28.749868,18.218866,53.031267,74.429709,no offer,no offer,no offer
+Norway,2024,complete,,70.237575,29.762425,27.394148,42.843427,60.997874,no offer,no offer,after offer
+England (UK),2024,studying only,,,,,68.763493,,,,
+Hungary,2024,complete,,66.491568,33.508432,6.036944,60.454624,90.920737,no offer,no offer,no offer
+Luxembourg,2024,complete,,63.503937,36.496063,17.677165,45.826772,72.16367,no offer,no offer,no offer
+Estonia,2024,complete,,63.096564,36.903436,18.267501,44.829063,71.048343,no offer,no offer,no offer
+Türkiye,2024,studying only,,,,,58.720323,,,,
+Flemish Comm. (Belgium),2023,complete,,42.04461,57.95539,1.598513,40.446097,96.198055,no offer,no offer,no offer
+Finland,2024,complete,,40.609886,59.397023,11.785692,28.824194,70.978269,no offer,no offer,no offer
+Sweden,2024,complete,,39.493671,60.506329,4.46525,35.028421,88.693759,no offer,no offer,no offer
+Scotland (UK),2024,post-offer category inapplicable,,34.37025,65.62975,,34.37025,,,,
