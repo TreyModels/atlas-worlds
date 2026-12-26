@@ -1,0 +1,16 @@
+design,rule,eligible_systems,eligible_windows,matched_pairs
+primary,all three higher,33,207,8
+primary,at least two higher,33,207,11
+primary,tight income,33,207,4
+lower,all three higher,44,351,11
+lower,at least two higher,44,351,12
+lower,tight income,44,351,8
+upper,all three higher,47,367,11
+upper,at least two higher,47,367,13
+upper,tight income,47,367,6
+tertiary,all three higher,15,47,1
+tertiary,at least two higher,15,47,1
+tertiary,tight income,15,47,0
+common,all three higher,2,2,0
+common,at least two higher,2,2,0
+common,tight income,2,2,0
