@@ -1,0 +1,1303 @@
+start,market,code,region,status
+2005,formal,ABW,Latin America & Caribbean,missing field
+2005,formal,AFG,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,AGO,Sub-Saharan Africa,missing field
+2005,formal,ALB,Europe & Central Asia,missing field
+2005,formal,AND,Europe & Central Asia,missing field
+2005,formal,ARE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,ARG,Latin America & Caribbean,matched
+2005,formal,ARM,Europe & Central Asia,missing field
+2005,formal,ASM,East Asia & Pacific,missing field
+2005,formal,ATG,Latin America & Caribbean,missing field
+2005,formal,AUS,East Asia & Pacific,missing field
+2005,formal,AUT,Europe & Central Asia,missing field
+2005,formal,AZE,Europe & Central Asia,missing field
+2005,formal,BDI,Sub-Saharan Africa,missing field
+2005,formal,BEL,Europe & Central Asia,missing field
+2005,formal,BEN,Sub-Saharan Africa,missing field
+2005,formal,BFA,Sub-Saharan Africa,missing field
+2005,formal,BGD,South Asia,missing field
+2005,formal,BGR,Europe & Central Asia,missing field
+2005,formal,BHR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,BHS,Latin America & Caribbean,missing field
+2005,formal,BIH,Europe & Central Asia,missing field
+2005,formal,BLR,Europe & Central Asia,missing field
+2005,formal,BLZ,Latin America & Caribbean,missing field
+2005,formal,BMU,North America,missing field
+2005,formal,BOL,Latin America & Caribbean,missing field
+2005,formal,BRA,Latin America & Caribbean,missing field
+2005,formal,BRB,Latin America & Caribbean,missing field
+2005,formal,BRN,East Asia & Pacific,missing field
+2005,formal,BTN,South Asia,missing field
+2005,formal,BWA,Sub-Saharan Africa,missing field
+2005,formal,CAF,Sub-Saharan Africa,missing field
+2005,formal,CAN,North America,missing field
+2005,formal,CHE,Europe & Central Asia,missing field
+2005,formal,CHI,Europe & Central Asia,missing field
+2005,formal,CHL,Latin America & Caribbean,missing field
+2005,formal,CHN,East Asia & Pacific,missing field
+2005,formal,CIV,Sub-Saharan Africa,missing field
+2005,formal,CMR,Sub-Saharan Africa,missing field
+2005,formal,COD,Sub-Saharan Africa,missing field
+2005,formal,COG,Sub-Saharan Africa,missing field
+2005,formal,COL,Latin America & Caribbean,missing field
+2005,formal,COM,Sub-Saharan Africa,missing field
+2005,formal,CPV,Sub-Saharan Africa,missing field
+2005,formal,CRI,Latin America & Caribbean,missing field
+2005,formal,CUB,Latin America & Caribbean,missing field
+2005,formal,CUW,Latin America & Caribbean,missing field
+2005,formal,CYM,Latin America & Caribbean,missing field
+2005,formal,CYP,Europe & Central Asia,missing field
+2005,formal,CZE,Europe & Central Asia,missing field
+2005,formal,DEU,Europe & Central Asia,missing field
+2005,formal,DJI,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,DMA,Latin America & Caribbean,missing field
+2005,formal,DNK,Europe & Central Asia,missing field
+2005,formal,DOM,Latin America & Caribbean,matched
+2005,formal,DZA,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,ECU,Latin America & Caribbean,matched
+2005,formal,EGY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,ERI,Sub-Saharan Africa,missing field
+2005,formal,ESP,Europe & Central Asia,missing field
+2005,formal,EST,Europe & Central Asia,missing field
+2005,formal,ETH,Sub-Saharan Africa,missing field
+2005,formal,FIN,Europe & Central Asia,missing field
+2005,formal,FJI,East Asia & Pacific,missing field
+2005,formal,FRA,Europe & Central Asia,missing field
+2005,formal,FRO,Europe & Central Asia,missing field
+2005,formal,FSM,East Asia & Pacific,missing field
+2005,formal,GAB,Sub-Saharan Africa,missing field
+2005,formal,GBR,Europe & Central Asia,missing field
+2005,formal,GEO,Europe & Central Asia,missing field
+2005,formal,GHA,Sub-Saharan Africa,missing field
+2005,formal,GIB,Europe & Central Asia,missing field
+2005,formal,GIN,Sub-Saharan Africa,missing field
+2005,formal,GMB,Sub-Saharan Africa,missing field
+2005,formal,GNB,Sub-Saharan Africa,missing field
+2005,formal,GNQ,Sub-Saharan Africa,missing field
+2005,formal,GRC,Europe & Central Asia,missing field
+2005,formal,GRD,Latin America & Caribbean,missing field
+2005,formal,GRL,Europe & Central Asia,missing field
+2005,formal,GTM,Latin America & Caribbean,missing field
+2005,formal,GUM,East Asia & Pacific,missing field
+2005,formal,GUY,Latin America & Caribbean,missing field
+2005,formal,HKG,East Asia & Pacific,missing field
+2005,formal,HND,Latin America & Caribbean,missing field
+2005,formal,HRV,Europe & Central Asia,missing field
+2005,formal,HTI,Latin America & Caribbean,missing field
+2005,formal,HUN,Europe & Central Asia,missing field
+2005,formal,IDN,East Asia & Pacific,missing field
+2005,formal,IMN,Europe & Central Asia,missing field
+2005,formal,IND,South Asia,missing field
+2005,formal,IRL,Europe & Central Asia,missing field
+2005,formal,IRN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,ISL,Europe & Central Asia,missing field
+2005,formal,ISR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,ITA,Europe & Central Asia,missing field
+2005,formal,JAM,Latin America & Caribbean,missing field
+2005,formal,JOR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,JPN,East Asia & Pacific,missing field
+2005,formal,KAZ,Europe & Central Asia,missing field
+2005,formal,KEN,Sub-Saharan Africa,missing field
+2005,formal,KGZ,Europe & Central Asia,missing field
+2005,formal,KHM,East Asia & Pacific,missing field
+2005,formal,KIR,East Asia & Pacific,missing field
+2005,formal,KNA,Latin America & Caribbean,missing field
+2005,formal,KOR,East Asia & Pacific,missing field
+2005,formal,KWT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,LAO,East Asia & Pacific,missing field
+2005,formal,LBN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,LBR,Sub-Saharan Africa,missing field
+2005,formal,LBY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,LCA,Latin America & Caribbean,missing field
+2005,formal,LIE,Europe & Central Asia,missing field
+2005,formal,LKA,South Asia,missing field
+2005,formal,LSO,Sub-Saharan Africa,missing field
+2005,formal,LTU,Europe & Central Asia,missing field
+2005,formal,LUX,Europe & Central Asia,missing field
+2005,formal,LVA,Europe & Central Asia,missing field
+2005,formal,MAC,East Asia & Pacific,missing field
+2005,formal,MAF,Latin America & Caribbean,missing field
+2005,formal,MAR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,MCO,Europe & Central Asia,missing field
+2005,formal,MDA,Europe & Central Asia,eligible unmatched
+2005,formal,MDG,Sub-Saharan Africa,missing field
+2005,formal,MDV,South Asia,missing field
+2005,formal,MEX,Latin America & Caribbean,missing field
+2005,formal,MHL,East Asia & Pacific,missing field
+2005,formal,MKD,Europe & Central Asia,missing field
+2005,formal,MLI,Sub-Saharan Africa,missing field
+2005,formal,MLT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,MMR,East Asia & Pacific,missing field
+2005,formal,MNE,Europe & Central Asia,missing field
+2005,formal,MNG,East Asia & Pacific,missing field
+2005,formal,MNP,East Asia & Pacific,missing field
+2005,formal,MOZ,Sub-Saharan Africa,missing field
+2005,formal,MRT,Sub-Saharan Africa,missing field
+2005,formal,MUS,Sub-Saharan Africa,missing field
+2005,formal,MWI,Sub-Saharan Africa,missing field
+2005,formal,MYS,East Asia & Pacific,missing field
+2005,formal,NAM,Sub-Saharan Africa,missing field
+2005,formal,NCL,East Asia & Pacific,missing field
+2005,formal,NER,Sub-Saharan Africa,missing field
+2005,formal,NGA,Sub-Saharan Africa,missing field
+2005,formal,NIC,Latin America & Caribbean,missing field
+2005,formal,NLD,Europe & Central Asia,missing field
+2005,formal,NOR,Europe & Central Asia,missing field
+2005,formal,NPL,South Asia,missing field
+2005,formal,NRU,East Asia & Pacific,missing field
+2005,formal,NZL,East Asia & Pacific,missing field
+2005,formal,OMN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,PAK,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,PAN,Latin America & Caribbean,missing field
+2005,formal,PER,Latin America & Caribbean,missing field
+2005,formal,PHL,East Asia & Pacific,missing field
+2005,formal,PLW,East Asia & Pacific,missing field
+2005,formal,PNG,East Asia & Pacific,missing field
+2005,formal,POL,Europe & Central Asia,missing field
+2005,formal,PRI,Latin America & Caribbean,missing field
+2005,formal,PRK,East Asia & Pacific,missing field
+2005,formal,PRT,Europe & Central Asia,missing field
+2005,formal,PRY,Latin America & Caribbean,missing field
+2005,formal,PSE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,PYF,East Asia & Pacific,missing field
+2005,formal,QAT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,ROU,Europe & Central Asia,missing field
+2005,formal,RUS,Europe & Central Asia,missing field
+2005,formal,RWA,Sub-Saharan Africa,missing field
+2005,formal,SAU,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,SDN,Sub-Saharan Africa,missing field
+2005,formal,SEN,Sub-Saharan Africa,missing field
+2005,formal,SGP,East Asia & Pacific,missing field
+2005,formal,SLB,East Asia & Pacific,missing field
+2005,formal,SLE,Sub-Saharan Africa,missing field
+2005,formal,SLV,Latin America & Caribbean,missing field
+2005,formal,SMR,Europe & Central Asia,missing field
+2005,formal,SOM,Sub-Saharan Africa,missing field
+2005,formal,SRB,Europe & Central Asia,missing field
+2005,formal,SSD,Sub-Saharan Africa,missing field
+2005,formal,STP,Sub-Saharan Africa,missing field
+2005,formal,SUR,Latin America & Caribbean,missing field
+2005,formal,SVK,Europe & Central Asia,missing field
+2005,formal,SVN,Europe & Central Asia,missing field
+2005,formal,SWE,Europe & Central Asia,missing field
+2005,formal,SWZ,Sub-Saharan Africa,missing field
+2005,formal,SXM,Latin America & Caribbean,missing field
+2005,formal,SYC,Sub-Saharan Africa,missing field
+2005,formal,SYR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,TCA,Latin America & Caribbean,missing field
+2005,formal,TCD,Sub-Saharan Africa,missing field
+2005,formal,TGO,Sub-Saharan Africa,missing field
+2005,formal,THA,East Asia & Pacific,missing field
+2005,formal,TJK,Europe & Central Asia,missing field
+2005,formal,TKM,Europe & Central Asia,missing field
+2005,formal,TLS,East Asia & Pacific,missing field
+2005,formal,TON,East Asia & Pacific,missing field
+2005,formal,TTO,Latin America & Caribbean,missing field
+2005,formal,TUN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,TUR,Europe & Central Asia,eligible unmatched
+2005,formal,TUV,East Asia & Pacific,missing field
+2005,formal,TZA,Sub-Saharan Africa,missing field
+2005,formal,UGA,Sub-Saharan Africa,missing field
+2005,formal,UKR,Europe & Central Asia,missing field
+2005,formal,URY,Latin America & Caribbean,missing field
+2005,formal,USA,North America,missing field
+2005,formal,UZB,Europe & Central Asia,missing field
+2005,formal,VCT,Latin America & Caribbean,missing field
+2005,formal,VEN,Latin America & Caribbean,missing field
+2005,formal,VGB,Latin America & Caribbean,missing field
+2005,formal,VIR,Latin America & Caribbean,missing field
+2005,formal,VNM,East Asia & Pacific,missing field
+2005,formal,VUT,East Asia & Pacific,missing field
+2005,formal,WSM,East Asia & Pacific,missing field
+2005,formal,XKX,Europe & Central Asia,missing field
+2005,formal,YEM,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,formal,ZAF,Sub-Saharan Africa,matched
+2005,formal,ZMB,Sub-Saharan Africa,missing field
+2005,formal,ZWE,Sub-Saharan Africa,missing field
+2005,wage,ABW,Latin America & Caribbean,missing field
+2005,wage,AFG,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,AGO,Sub-Saharan Africa,eligible unmatched
+2005,wage,ALB,Europe & Central Asia,eligible unmatched
+2005,wage,AND,Europe & Central Asia,missing field
+2005,wage,ARE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,ARG,Latin America & Caribbean,eligible unmatched
+2005,wage,ARM,Europe & Central Asia,matched
+2005,wage,ASM,East Asia & Pacific,missing field
+2005,wage,ATG,Latin America & Caribbean,missing field
+2005,wage,AUS,East Asia & Pacific,eligible unmatched
+2005,wage,AUT,Europe & Central Asia,no primary gain
+2005,wage,AZE,Europe & Central Asia,matched
+2005,wage,BDI,Sub-Saharan Africa,eligible unmatched
+2005,wage,BEL,Europe & Central Asia,eligible unmatched
+2005,wage,BEN,Sub-Saharan Africa,eligible unmatched
+2005,wage,BFA,Sub-Saharan Africa,eligible unmatched
+2005,wage,BGD,South Asia,eligible unmatched
+2005,wage,BGR,Europe & Central Asia,eligible unmatched
+2005,wage,BHR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,BHS,Latin America & Caribbean,missing field
+2005,wage,BIH,Europe & Central Asia,eligible unmatched
+2005,wage,BLR,Europe & Central Asia,no primary gain
+2005,wage,BLZ,Latin America & Caribbean,missing field
+2005,wage,BMU,North America,missing field
+2005,wage,BOL,Latin America & Caribbean,eligible unmatched
+2005,wage,BRA,Latin America & Caribbean,matched
+2005,wage,BRB,Latin America & Caribbean,no primary gain
+2005,wage,BRN,East Asia & Pacific,missing field
+2005,wage,BTN,South Asia,eligible unmatched
+2005,wage,BWA,Sub-Saharan Africa,matched
+2005,wage,CAF,Sub-Saharan Africa,eligible unmatched
+2005,wage,CAN,North America,eligible unmatched
+2005,wage,CHE,Europe & Central Asia,eligible unmatched
+2005,wage,CHI,Europe & Central Asia,missing field
+2005,wage,CHL,Latin America & Caribbean,eligible unmatched
+2005,wage,CHN,East Asia & Pacific,matched
+2005,wage,CIV,Sub-Saharan Africa,eligible unmatched
+2005,wage,CMR,Sub-Saharan Africa,eligible unmatched
+2005,wage,COD,Sub-Saharan Africa,matched
+2005,wage,COG,Sub-Saharan Africa,eligible unmatched
+2005,wage,COL,Latin America & Caribbean,matched
+2005,wage,COM,Sub-Saharan Africa,matched
+2005,wage,CPV,Sub-Saharan Africa,missing field
+2005,wage,CRI,Latin America & Caribbean,eligible unmatched
+2005,wage,CUB,Latin America & Caribbean,matched
+2005,wage,CUW,Latin America & Caribbean,missing field
+2005,wage,CYM,Latin America & Caribbean,missing field
+2005,wage,CYP,Europe & Central Asia,matched
+2005,wage,CZE,Europe & Central Asia,no primary gain
+2005,wage,DEU,Europe & Central Asia,eligible unmatched
+2005,wage,DJI,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,DMA,Latin America & Caribbean,missing field
+2005,wage,DNK,Europe & Central Asia,eligible unmatched
+2005,wage,DOM,Latin America & Caribbean,matched
+2005,wage,DZA,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,ECU,Latin America & Caribbean,matched
+2005,wage,EGY,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,ERI,Sub-Saharan Africa,missing field
+2005,wage,ESP,Europe & Central Asia,no primary gain
+2005,wage,EST,Europe & Central Asia,no primary gain
+2005,wage,ETH,Sub-Saharan Africa,eligible unmatched
+2005,wage,FIN,Europe & Central Asia,no primary gain
+2005,wage,FJI,East Asia & Pacific,no primary gain
+2005,wage,FRA,Europe & Central Asia,eligible unmatched
+2005,wage,FRO,Europe & Central Asia,missing field
+2005,wage,FSM,East Asia & Pacific,missing field
+2005,wage,GAB,Sub-Saharan Africa,matched
+2005,wage,GBR,Europe & Central Asia,matched
+2005,wage,GEO,Europe & Central Asia,matched
+2005,wage,GHA,Sub-Saharan Africa,eligible unmatched
+2005,wage,GIB,Europe & Central Asia,missing field
+2005,wage,GIN,Sub-Saharan Africa,matched
+2005,wage,GMB,Sub-Saharan Africa,eligible unmatched
+2005,wage,GNB,Sub-Saharan Africa,eligible unmatched
+2005,wage,GNQ,Sub-Saharan Africa,eligible unmatched
+2005,wage,GRC,Europe & Central Asia,matched
+2005,wage,GRD,Latin America & Caribbean,missing field
+2005,wage,GRL,Europe & Central Asia,missing field
+2005,wage,GTM,Latin America & Caribbean,eligible unmatched
+2005,wage,GUM,East Asia & Pacific,missing field
+2005,wage,GUY,Latin America & Caribbean,matched
+2005,wage,HKG,East Asia & Pacific,missing field
+2005,wage,HND,Latin America & Caribbean,matched
+2005,wage,HRV,Europe & Central Asia,matched
+2005,wage,HTI,Latin America & Caribbean,eligible unmatched
+2005,wage,HUN,Europe & Central Asia,eligible unmatched
+2005,wage,IDN,East Asia & Pacific,matched
+2005,wage,IMN,Europe & Central Asia,missing field
+2005,wage,IND,South Asia,eligible unmatched
+2005,wage,IRL,Europe & Central Asia,eligible unmatched
+2005,wage,IRN,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2005,wage,ISL,Europe & Central Asia,no primary gain
+2005,wage,ISR,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,ITA,Europe & Central Asia,eligible unmatched
+2005,wage,JAM,Latin America & Caribbean,matched
+2005,wage,JOR,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2005,wage,JPN,East Asia & Pacific,missing field
+2005,wage,KAZ,Europe & Central Asia,matched
+2005,wage,KEN,Sub-Saharan Africa,eligible unmatched
+2005,wage,KGZ,Europe & Central Asia,eligible unmatched
+2005,wage,KHM,East Asia & Pacific,eligible unmatched
+2005,wage,KIR,East Asia & Pacific,missing field
+2005,wage,KNA,Latin America & Caribbean,missing field
+2005,wage,KOR,East Asia & Pacific,matched
+2005,wage,KWT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,LAO,East Asia & Pacific,eligible unmatched
+2005,wage,LBN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,LBR,Sub-Saharan Africa,eligible unmatched
+2005,wage,LBY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,LCA,Latin America & Caribbean,eligible unmatched
+2005,wage,LIE,Europe & Central Asia,missing field
+2005,wage,LKA,South Asia,missing field
+2005,wage,LSO,Sub-Saharan Africa,eligible unmatched
+2005,wage,LTU,Europe & Central Asia,matched
+2005,wage,LUX,Europe & Central Asia,no primary gain
+2005,wage,LVA,Europe & Central Asia,no primary gain
+2005,wage,MAC,East Asia & Pacific,missing field
+2005,wage,MAF,Latin America & Caribbean,missing field
+2005,wage,MAR,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,MCO,Europe & Central Asia,missing field
+2005,wage,MDA,Europe & Central Asia,matched
+2005,wage,MDG,Sub-Saharan Africa,matched
+2005,wage,MDV,South Asia,matched
+2005,wage,MEX,Latin America & Caribbean,eligible unmatched
+2005,wage,MHL,East Asia & Pacific,missing field
+2005,wage,MKD,Europe & Central Asia,matched
+2005,wage,MLI,Sub-Saharan Africa,eligible unmatched
+2005,wage,MLT,"Middle East, North Africa, Afghanistan & Pakistan",no primary gain
+2005,wage,MMR,East Asia & Pacific,eligible unmatched
+2005,wage,MNE,Europe & Central Asia,eligible unmatched
+2005,wage,MNG,East Asia & Pacific,matched
+2005,wage,MNP,East Asia & Pacific,missing field
+2005,wage,MOZ,Sub-Saharan Africa,eligible unmatched
+2005,wage,MRT,Sub-Saharan Africa,matched
+2005,wage,MUS,Sub-Saharan Africa,matched
+2005,wage,MWI,Sub-Saharan Africa,eligible unmatched
+2005,wage,MYS,East Asia & Pacific,eligible unmatched
+2005,wage,NAM,Sub-Saharan Africa,matched
+2005,wage,NCL,East Asia & Pacific,missing field
+2005,wage,NER,Sub-Saharan Africa,matched
+2005,wage,NGA,Sub-Saharan Africa,eligible unmatched
+2005,wage,NIC,Latin America & Caribbean,matched
+2005,wage,NLD,Europe & Central Asia,matched
+2005,wage,NOR,Europe & Central Asia,no primary gain
+2005,wage,NPL,South Asia,matched
+2005,wage,NRU,East Asia & Pacific,missing field
+2005,wage,NZL,East Asia & Pacific,missing field
+2005,wage,OMN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,PAK,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,PAN,Latin America & Caribbean,matched
+2005,wage,PER,Latin America & Caribbean,matched
+2005,wage,PHL,East Asia & Pacific,matched
+2005,wage,PLW,East Asia & Pacific,missing field
+2005,wage,PNG,East Asia & Pacific,eligible unmatched
+2005,wage,POL,Europe & Central Asia,no primary gain
+2005,wage,PRI,Latin America & Caribbean,missing field
+2005,wage,PRK,East Asia & Pacific,missing field
+2005,wage,PRT,Europe & Central Asia,matched
+2005,wage,PRY,Latin America & Caribbean,matched
+2005,wage,PSE,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,PYF,East Asia & Pacific,missing field
+2005,wage,QAT,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2005,wage,ROU,Europe & Central Asia,matched
+2005,wage,RUS,Europe & Central Asia,no primary gain
+2005,wage,RWA,Sub-Saharan Africa,eligible unmatched
+2005,wage,SAU,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,SDN,Sub-Saharan Africa,matched
+2005,wage,SEN,Sub-Saharan Africa,eligible unmatched
+2005,wage,SGP,East Asia & Pacific,missing field
+2005,wage,SLB,East Asia & Pacific,missing field
+2005,wage,SLE,Sub-Saharan Africa,eligible unmatched
+2005,wage,SLV,Latin America & Caribbean,matched
+2005,wage,SMR,Europe & Central Asia,missing field
+2005,wage,SOM,Sub-Saharan Africa,eligible unmatched
+2005,wage,SRB,Europe & Central Asia,eligible unmatched
+2005,wage,SSD,Sub-Saharan Africa,missing field
+2005,wage,STP,Sub-Saharan Africa,eligible unmatched
+2005,wage,SUR,Latin America & Caribbean,matched
+2005,wage,SVK,Europe & Central Asia,no primary gain
+2005,wage,SVN,Europe & Central Asia,no primary gain
+2005,wage,SWE,Europe & Central Asia,eligible unmatched
+2005,wage,SWZ,Sub-Saharan Africa,missing field
+2005,wage,SXM,Latin America & Caribbean,missing field
+2005,wage,SYC,Sub-Saharan Africa,missing field
+2005,wage,SYR,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,TCA,Latin America & Caribbean,missing field
+2005,wage,TCD,Sub-Saharan Africa,eligible unmatched
+2005,wage,TGO,Sub-Saharan Africa,matched
+2005,wage,THA,East Asia & Pacific,matched
+2005,wage,TJK,Europe & Central Asia,matched
+2005,wage,TKM,Europe & Central Asia,matched
+2005,wage,TLS,East Asia & Pacific,eligible unmatched
+2005,wage,TON,East Asia & Pacific,matched
+2005,wage,TTO,Latin America & Caribbean,matched
+2005,wage,TUN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,wage,TUR,Europe & Central Asia,matched
+2005,wage,TUV,East Asia & Pacific,missing field
+2005,wage,TZA,Sub-Saharan Africa,eligible unmatched
+2005,wage,UGA,Sub-Saharan Africa,eligible unmatched
+2005,wage,UKR,Europe & Central Asia,eligible unmatched
+2005,wage,URY,Latin America & Caribbean,matched
+2005,wage,USA,North America,eligible unmatched
+2005,wage,UZB,Europe & Central Asia,eligible unmatched
+2005,wage,VCT,Latin America & Caribbean,missing field
+2005,wage,VEN,Latin America & Caribbean,matched
+2005,wage,VGB,Latin America & Caribbean,missing field
+2005,wage,VIR,Latin America & Caribbean,missing field
+2005,wage,VNM,East Asia & Pacific,matched
+2005,wage,VUT,East Asia & Pacific,eligible unmatched
+2005,wage,WSM,East Asia & Pacific,eligible unmatched
+2005,wage,XKX,Europe & Central Asia,missing field
+2005,wage,YEM,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2005,wage,ZAF,Sub-Saharan Africa,matched
+2005,wage,ZMB,Sub-Saharan Africa,matched
+2005,wage,ZWE,Sub-Saharan Africa,matched
+2005,women_formal,ABW,Latin America & Caribbean,missing field
+2005,women_formal,AFG,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,AGO,Sub-Saharan Africa,missing field
+2005,women_formal,ALB,Europe & Central Asia,missing field
+2005,women_formal,AND,Europe & Central Asia,missing field
+2005,women_formal,ARE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,ARG,Latin America & Caribbean,matched
+2005,women_formal,ARM,Europe & Central Asia,missing field
+2005,women_formal,ASM,East Asia & Pacific,missing field
+2005,women_formal,ATG,Latin America & Caribbean,missing field
+2005,women_formal,AUS,East Asia & Pacific,missing field
+2005,women_formal,AUT,Europe & Central Asia,missing field
+2005,women_formal,AZE,Europe & Central Asia,missing field
+2005,women_formal,BDI,Sub-Saharan Africa,missing field
+2005,women_formal,BEL,Europe & Central Asia,missing field
+2005,women_formal,BEN,Sub-Saharan Africa,missing field
+2005,women_formal,BFA,Sub-Saharan Africa,missing field
+2005,women_formal,BGD,South Asia,missing field
+2005,women_formal,BGR,Europe & Central Asia,missing field
+2005,women_formal,BHR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,BHS,Latin America & Caribbean,missing field
+2005,women_formal,BIH,Europe & Central Asia,missing field
+2005,women_formal,BLR,Europe & Central Asia,missing field
+2005,women_formal,BLZ,Latin America & Caribbean,missing field
+2005,women_formal,BMU,North America,missing field
+2005,women_formal,BOL,Latin America & Caribbean,missing field
+2005,women_formal,BRA,Latin America & Caribbean,missing field
+2005,women_formal,BRB,Latin America & Caribbean,missing field
+2005,women_formal,BRN,East Asia & Pacific,missing field
+2005,women_formal,BTN,South Asia,missing field
+2005,women_formal,BWA,Sub-Saharan Africa,missing field
+2005,women_formal,CAF,Sub-Saharan Africa,missing field
+2005,women_formal,CAN,North America,missing field
+2005,women_formal,CHE,Europe & Central Asia,missing field
+2005,women_formal,CHI,Europe & Central Asia,missing field
+2005,women_formal,CHL,Latin America & Caribbean,missing field
+2005,women_formal,CHN,East Asia & Pacific,missing field
+2005,women_formal,CIV,Sub-Saharan Africa,missing field
+2005,women_formal,CMR,Sub-Saharan Africa,missing field
+2005,women_formal,COD,Sub-Saharan Africa,missing field
+2005,women_formal,COG,Sub-Saharan Africa,missing field
+2005,women_formal,COL,Latin America & Caribbean,missing field
+2005,women_formal,COM,Sub-Saharan Africa,missing field
+2005,women_formal,CPV,Sub-Saharan Africa,missing field
+2005,women_formal,CRI,Latin America & Caribbean,missing field
+2005,women_formal,CUB,Latin America & Caribbean,missing field
+2005,women_formal,CUW,Latin America & Caribbean,missing field
+2005,women_formal,CYM,Latin America & Caribbean,missing field
+2005,women_formal,CYP,Europe & Central Asia,missing field
+2005,women_formal,CZE,Europe & Central Asia,missing field
+2005,women_formal,DEU,Europe & Central Asia,missing field
+2005,women_formal,DJI,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,DMA,Latin America & Caribbean,missing field
+2005,women_formal,DNK,Europe & Central Asia,missing field
+2005,women_formal,DOM,Latin America & Caribbean,matched
+2005,women_formal,DZA,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,ECU,Latin America & Caribbean,eligible unmatched
+2005,women_formal,EGY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,ERI,Sub-Saharan Africa,missing field
+2005,women_formal,ESP,Europe & Central Asia,missing field
+2005,women_formal,EST,Europe & Central Asia,missing field
+2005,women_formal,ETH,Sub-Saharan Africa,missing field
+2005,women_formal,FIN,Europe & Central Asia,missing field
+2005,women_formal,FJI,East Asia & Pacific,missing field
+2005,women_formal,FRA,Europe & Central Asia,missing field
+2005,women_formal,FRO,Europe & Central Asia,missing field
+2005,women_formal,FSM,East Asia & Pacific,missing field
+2005,women_formal,GAB,Sub-Saharan Africa,missing field
+2005,women_formal,GBR,Europe & Central Asia,missing field
+2005,women_formal,GEO,Europe & Central Asia,missing field
+2005,women_formal,GHA,Sub-Saharan Africa,missing field
+2005,women_formal,GIB,Europe & Central Asia,missing field
+2005,women_formal,GIN,Sub-Saharan Africa,missing field
+2005,women_formal,GMB,Sub-Saharan Africa,missing field
+2005,women_formal,GNB,Sub-Saharan Africa,missing field
+2005,women_formal,GNQ,Sub-Saharan Africa,missing field
+2005,women_formal,GRC,Europe & Central Asia,missing field
+2005,women_formal,GRD,Latin America & Caribbean,missing field
+2005,women_formal,GRL,Europe & Central Asia,missing field
+2005,women_formal,GTM,Latin America & Caribbean,missing field
+2005,women_formal,GUM,East Asia & Pacific,missing field
+2005,women_formal,GUY,Latin America & Caribbean,missing field
+2005,women_formal,HKG,East Asia & Pacific,missing field
+2005,women_formal,HND,Latin America & Caribbean,missing field
+2005,women_formal,HRV,Europe & Central Asia,missing field
+2005,women_formal,HTI,Latin America & Caribbean,missing field
+2005,women_formal,HUN,Europe & Central Asia,missing field
+2005,women_formal,IDN,East Asia & Pacific,missing field
+2005,women_formal,IMN,Europe & Central Asia,missing field
+2005,women_formal,IND,South Asia,missing field
+2005,women_formal,IRL,Europe & Central Asia,missing field
+2005,women_formal,IRN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,ISL,Europe & Central Asia,missing field
+2005,women_formal,ISR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,ITA,Europe & Central Asia,missing field
+2005,women_formal,JAM,Latin America & Caribbean,missing field
+2005,women_formal,JOR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,JPN,East Asia & Pacific,missing field
+2005,women_formal,KAZ,Europe & Central Asia,missing field
+2005,women_formal,KEN,Sub-Saharan Africa,missing field
+2005,women_formal,KGZ,Europe & Central Asia,missing field
+2005,women_formal,KHM,East Asia & Pacific,missing field
+2005,women_formal,KIR,East Asia & Pacific,missing field
+2005,women_formal,KNA,Latin America & Caribbean,missing field
+2005,women_formal,KOR,East Asia & Pacific,missing field
+2005,women_formal,KWT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,LAO,East Asia & Pacific,missing field
+2005,women_formal,LBN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,LBR,Sub-Saharan Africa,missing field
+2005,women_formal,LBY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,LCA,Latin America & Caribbean,missing field
+2005,women_formal,LIE,Europe & Central Asia,missing field
+2005,women_formal,LKA,South Asia,missing field
+2005,women_formal,LSO,Sub-Saharan Africa,missing field
+2005,women_formal,LTU,Europe & Central Asia,missing field
+2005,women_formal,LUX,Europe & Central Asia,missing field
+2005,women_formal,LVA,Europe & Central Asia,missing field
+2005,women_formal,MAC,East Asia & Pacific,missing field
+2005,women_formal,MAF,Latin America & Caribbean,missing field
+2005,women_formal,MAR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,MCO,Europe & Central Asia,missing field
+2005,women_formal,MDA,Europe & Central Asia,eligible unmatched
+2005,women_formal,MDG,Sub-Saharan Africa,missing field
+2005,women_formal,MDV,South Asia,missing field
+2005,women_formal,MEX,Latin America & Caribbean,missing field
+2005,women_formal,MHL,East Asia & Pacific,missing field
+2005,women_formal,MKD,Europe & Central Asia,missing field
+2005,women_formal,MLI,Sub-Saharan Africa,missing field
+2005,women_formal,MLT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,MMR,East Asia & Pacific,missing field
+2005,women_formal,MNE,Europe & Central Asia,missing field
+2005,women_formal,MNG,East Asia & Pacific,missing field
+2005,women_formal,MNP,East Asia & Pacific,missing field
+2005,women_formal,MOZ,Sub-Saharan Africa,missing field
+2005,women_formal,MRT,Sub-Saharan Africa,missing field
+2005,women_formal,MUS,Sub-Saharan Africa,missing field
+2005,women_formal,MWI,Sub-Saharan Africa,missing field
+2005,women_formal,MYS,East Asia & Pacific,missing field
+2005,women_formal,NAM,Sub-Saharan Africa,missing field
+2005,women_formal,NCL,East Asia & Pacific,missing field
+2005,women_formal,NER,Sub-Saharan Africa,missing field
+2005,women_formal,NGA,Sub-Saharan Africa,missing field
+2005,women_formal,NIC,Latin America & Caribbean,missing field
+2005,women_formal,NLD,Europe & Central Asia,missing field
+2005,women_formal,NOR,Europe & Central Asia,missing field
+2005,women_formal,NPL,South Asia,missing field
+2005,women_formal,NRU,East Asia & Pacific,missing field
+2005,women_formal,NZL,East Asia & Pacific,missing field
+2005,women_formal,OMN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,PAK,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,PAN,Latin America & Caribbean,missing field
+2005,women_formal,PER,Latin America & Caribbean,missing field
+2005,women_formal,PHL,East Asia & Pacific,missing field
+2005,women_formal,PLW,East Asia & Pacific,missing field
+2005,women_formal,PNG,East Asia & Pacific,missing field
+2005,women_formal,POL,Europe & Central Asia,missing field
+2005,women_formal,PRI,Latin America & Caribbean,missing field
+2005,women_formal,PRK,East Asia & Pacific,missing field
+2005,women_formal,PRT,Europe & Central Asia,missing field
+2005,women_formal,PRY,Latin America & Caribbean,missing field
+2005,women_formal,PSE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,PYF,East Asia & Pacific,missing field
+2005,women_formal,QAT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,ROU,Europe & Central Asia,missing field
+2005,women_formal,RUS,Europe & Central Asia,missing field
+2005,women_formal,RWA,Sub-Saharan Africa,missing field
+2005,women_formal,SAU,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,SDN,Sub-Saharan Africa,missing field
+2005,women_formal,SEN,Sub-Saharan Africa,missing field
+2005,women_formal,SGP,East Asia & Pacific,missing field
+2005,women_formal,SLB,East Asia & Pacific,missing field
+2005,women_formal,SLE,Sub-Saharan Africa,missing field
+2005,women_formal,SLV,Latin America & Caribbean,missing field
+2005,women_formal,SMR,Europe & Central Asia,missing field
+2005,women_formal,SOM,Sub-Saharan Africa,missing field
+2005,women_formal,SRB,Europe & Central Asia,missing field
+2005,women_formal,SSD,Sub-Saharan Africa,missing field
+2005,women_formal,STP,Sub-Saharan Africa,missing field
+2005,women_formal,SUR,Latin America & Caribbean,missing field
+2005,women_formal,SVK,Europe & Central Asia,missing field
+2005,women_formal,SVN,Europe & Central Asia,missing field
+2005,women_formal,SWE,Europe & Central Asia,missing field
+2005,women_formal,SWZ,Sub-Saharan Africa,missing field
+2005,women_formal,SXM,Latin America & Caribbean,missing field
+2005,women_formal,SYC,Sub-Saharan Africa,missing field
+2005,women_formal,SYR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,TCA,Latin America & Caribbean,missing field
+2005,women_formal,TCD,Sub-Saharan Africa,missing field
+2005,women_formal,TGO,Sub-Saharan Africa,missing field
+2005,women_formal,THA,East Asia & Pacific,missing field
+2005,women_formal,TJK,Europe & Central Asia,missing field
+2005,women_formal,TKM,Europe & Central Asia,missing field
+2005,women_formal,TLS,East Asia & Pacific,missing field
+2005,women_formal,TON,East Asia & Pacific,missing field
+2005,women_formal,TTO,Latin America & Caribbean,missing field
+2005,women_formal,TUN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,TUR,Europe & Central Asia,matched
+2005,women_formal,TUV,East Asia & Pacific,missing field
+2005,women_formal,TZA,Sub-Saharan Africa,missing field
+2005,women_formal,UGA,Sub-Saharan Africa,missing field
+2005,women_formal,UKR,Europe & Central Asia,missing field
+2005,women_formal,URY,Latin America & Caribbean,missing field
+2005,women_formal,USA,North America,missing field
+2005,women_formal,UZB,Europe & Central Asia,missing field
+2005,women_formal,VCT,Latin America & Caribbean,missing field
+2005,women_formal,VEN,Latin America & Caribbean,missing field
+2005,women_formal,VGB,Latin America & Caribbean,missing field
+2005,women_formal,VIR,Latin America & Caribbean,missing field
+2005,women_formal,VNM,East Asia & Pacific,missing field
+2005,women_formal,VUT,East Asia & Pacific,missing field
+2005,women_formal,WSM,East Asia & Pacific,missing field
+2005,women_formal,XKX,Europe & Central Asia,missing field
+2005,women_formal,YEM,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2005,women_formal,ZAF,Sub-Saharan Africa,matched
+2005,women_formal,ZMB,Sub-Saharan Africa,missing field
+2005,women_formal,ZWE,Sub-Saharan Africa,missing field
+2009,formal,ABW,Latin America & Caribbean,missing field
+2009,formal,AFG,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,AGO,Sub-Saharan Africa,missing field
+2009,formal,ALB,Europe & Central Asia,missing field
+2009,formal,AND,Europe & Central Asia,missing field
+2009,formal,ARE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,ARG,Latin America & Caribbean,eligible unmatched
+2009,formal,ARM,Europe & Central Asia,missing field
+2009,formal,ASM,East Asia & Pacific,missing field
+2009,formal,ATG,Latin America & Caribbean,missing field
+2009,formal,AUS,East Asia & Pacific,missing field
+2009,formal,AUT,Europe & Central Asia,no primary gain
+2009,formal,AZE,Europe & Central Asia,missing field
+2009,formal,BDI,Sub-Saharan Africa,missing field
+2009,formal,BEL,Europe & Central Asia,eligible unmatched
+2009,formal,BEN,Sub-Saharan Africa,missing field
+2009,formal,BFA,Sub-Saharan Africa,missing field
+2009,formal,BGD,South Asia,missing field
+2009,formal,BGR,Europe & Central Asia,matched
+2009,formal,BHR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,BHS,Latin America & Caribbean,missing field
+2009,formal,BIH,Europe & Central Asia,matched
+2009,formal,BLR,Europe & Central Asia,missing field
+2009,formal,BLZ,Latin America & Caribbean,missing field
+2009,formal,BMU,North America,missing field
+2009,formal,BOL,Latin America & Caribbean,matched
+2009,formal,BRA,Latin America & Caribbean,missing field
+2009,formal,BRB,Latin America & Caribbean,missing field
+2009,formal,BRN,East Asia & Pacific,missing field
+2009,formal,BTN,South Asia,missing field
+2009,formal,BWA,Sub-Saharan Africa,missing field
+2009,formal,CAF,Sub-Saharan Africa,missing field
+2009,formal,CAN,North America,missing field
+2009,formal,CHE,Europe & Central Asia,no primary gain
+2009,formal,CHI,Europe & Central Asia,missing field
+2009,formal,CHL,Latin America & Caribbean,missing field
+2009,formal,CHN,East Asia & Pacific,missing field
+2009,formal,CIV,Sub-Saharan Africa,missing field
+2009,formal,CMR,Sub-Saharan Africa,missing field
+2009,formal,COD,Sub-Saharan Africa,missing field
+2009,formal,COG,Sub-Saharan Africa,missing field
+2009,formal,COL,Latin America & Caribbean,matched
+2009,formal,COM,Sub-Saharan Africa,missing field
+2009,formal,CPV,Sub-Saharan Africa,missing field
+2009,formal,CRI,Latin America & Caribbean,missing field
+2009,formal,CUB,Latin America & Caribbean,missing field
+2009,formal,CUW,Latin America & Caribbean,missing field
+2009,formal,CYM,Latin America & Caribbean,missing field
+2009,formal,CYP,Europe & Central Asia,matched
+2009,formal,CZE,Europe & Central Asia,matched
+2009,formal,DEU,Europe & Central Asia,missing field
+2009,formal,DJI,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,DMA,Latin America & Caribbean,missing field
+2009,formal,DNK,Europe & Central Asia,no primary gain
+2009,formal,DOM,Latin America & Caribbean,matched
+2009,formal,DZA,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,ECU,Latin America & Caribbean,matched
+2009,formal,EGY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,ERI,Sub-Saharan Africa,missing field
+2009,formal,ESP,Europe & Central Asia,matched
+2009,formal,EST,Europe & Central Asia,matched
+2009,formal,ETH,Sub-Saharan Africa,missing field
+2009,formal,FIN,Europe & Central Asia,no primary gain
+2009,formal,FJI,East Asia & Pacific,missing field
+2009,formal,FRA,Europe & Central Asia,eligible unmatched
+2009,formal,FRO,Europe & Central Asia,missing field
+2009,formal,FSM,East Asia & Pacific,missing field
+2009,formal,GAB,Sub-Saharan Africa,missing field
+2009,formal,GBR,Europe & Central Asia,matched
+2009,formal,GEO,Europe & Central Asia,missing field
+2009,formal,GHA,Sub-Saharan Africa,missing field
+2009,formal,GIB,Europe & Central Asia,missing field
+2009,formal,GIN,Sub-Saharan Africa,missing field
+2009,formal,GMB,Sub-Saharan Africa,missing field
+2009,formal,GNB,Sub-Saharan Africa,missing field
+2009,formal,GNQ,Sub-Saharan Africa,missing field
+2009,formal,GRC,Europe & Central Asia,matched
+2009,formal,GRD,Latin America & Caribbean,missing field
+2009,formal,GRL,Europe & Central Asia,missing field
+2009,formal,GTM,Latin America & Caribbean,missing field
+2009,formal,GUM,East Asia & Pacific,missing field
+2009,formal,GUY,Latin America & Caribbean,missing field
+2009,formal,HKG,East Asia & Pacific,missing field
+2009,formal,HND,Latin America & Caribbean,missing field
+2009,formal,HRV,Europe & Central Asia,missing field
+2009,formal,HTI,Latin America & Caribbean,missing field
+2009,formal,HUN,Europe & Central Asia,matched
+2009,formal,IDN,East Asia & Pacific,missing field
+2009,formal,IMN,Europe & Central Asia,missing field
+2009,formal,IND,South Asia,missing field
+2009,formal,IRL,Europe & Central Asia,matched
+2009,formal,IRN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,ISL,Europe & Central Asia,missing field
+2009,formal,ISR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,ITA,Europe & Central Asia,matched
+2009,formal,JAM,Latin America & Caribbean,missing field
+2009,formal,JOR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,JPN,East Asia & Pacific,missing field
+2009,formal,KAZ,Europe & Central Asia,missing field
+2009,formal,KEN,Sub-Saharan Africa,missing field
+2009,formal,KGZ,Europe & Central Asia,missing field
+2009,formal,KHM,East Asia & Pacific,missing field
+2009,formal,KIR,East Asia & Pacific,missing field
+2009,formal,KNA,Latin America & Caribbean,missing field
+2009,formal,KOR,East Asia & Pacific,missing field
+2009,formal,KWT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,LAO,East Asia & Pacific,missing field
+2009,formal,LBN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,LBR,Sub-Saharan Africa,missing field
+2009,formal,LBY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,LCA,Latin America & Caribbean,missing field
+2009,formal,LIE,Europe & Central Asia,missing field
+2009,formal,LKA,South Asia,missing field
+2009,formal,LSO,Sub-Saharan Africa,missing field
+2009,formal,LTU,Europe & Central Asia,missing field
+2009,formal,LUX,Europe & Central Asia,no primary gain
+2009,formal,LVA,Europe & Central Asia,matched
+2009,formal,MAC,East Asia & Pacific,missing field
+2009,formal,MAF,Latin America & Caribbean,missing field
+2009,formal,MAR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,MCO,Europe & Central Asia,missing field
+2009,formal,MDA,Europe & Central Asia,eligible unmatched
+2009,formal,MDG,Sub-Saharan Africa,missing field
+2009,formal,MDV,South Asia,missing field
+2009,formal,MEX,Latin America & Caribbean,matched
+2009,formal,MHL,East Asia & Pacific,missing field
+2009,formal,MKD,Europe & Central Asia,matched
+2009,formal,MLI,Sub-Saharan Africa,missing field
+2009,formal,MLT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,MMR,East Asia & Pacific,missing field
+2009,formal,MNE,Europe & Central Asia,missing field
+2009,formal,MNG,East Asia & Pacific,matched
+2009,formal,MNP,East Asia & Pacific,missing field
+2009,formal,MOZ,Sub-Saharan Africa,missing field
+2009,formal,MRT,Sub-Saharan Africa,missing field
+2009,formal,MUS,Sub-Saharan Africa,missing field
+2009,formal,MWI,Sub-Saharan Africa,missing field
+2009,formal,MYS,East Asia & Pacific,missing field
+2009,formal,NAM,Sub-Saharan Africa,missing field
+2009,formal,NCL,East Asia & Pacific,missing field
+2009,formal,NER,Sub-Saharan Africa,missing field
+2009,formal,NGA,Sub-Saharan Africa,missing field
+2009,formal,NIC,Latin America & Caribbean,missing field
+2009,formal,NLD,Europe & Central Asia,matched
+2009,formal,NOR,Europe & Central Asia,eligible unmatched
+2009,formal,NPL,South Asia,missing field
+2009,formal,NRU,East Asia & Pacific,missing field
+2009,formal,NZL,East Asia & Pacific,missing field
+2009,formal,OMN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,PAK,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,formal,PAN,Latin America & Caribbean,missing field
+2009,formal,PER,Latin America & Caribbean,missing field
+2009,formal,PHL,East Asia & Pacific,missing field
+2009,formal,PLW,East Asia & Pacific,missing field
+2009,formal,PNG,East Asia & Pacific,missing field
+2009,formal,POL,Europe & Central Asia,matched
+2009,formal,PRI,Latin America & Caribbean,missing field
+2009,formal,PRK,East Asia & Pacific,missing field
+2009,formal,PRT,Europe & Central Asia,eligible unmatched
+2009,formal,PRY,Latin America & Caribbean,missing field
+2009,formal,PSE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,PYF,East Asia & Pacific,missing field
+2009,formal,QAT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,ROU,Europe & Central Asia,missing field
+2009,formal,RUS,Europe & Central Asia,missing field
+2009,formal,RWA,Sub-Saharan Africa,missing field
+2009,formal,SAU,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,SDN,Sub-Saharan Africa,missing field
+2009,formal,SEN,Sub-Saharan Africa,missing field
+2009,formal,SGP,East Asia & Pacific,missing field
+2009,formal,SLB,East Asia & Pacific,missing field
+2009,formal,SLE,Sub-Saharan Africa,missing field
+2009,formal,SLV,Latin America & Caribbean,missing field
+2009,formal,SMR,Europe & Central Asia,missing field
+2009,formal,SOM,Sub-Saharan Africa,missing field
+2009,formal,SRB,Europe & Central Asia,missing field
+2009,formal,SSD,Sub-Saharan Africa,missing field
+2009,formal,STP,Sub-Saharan Africa,missing field
+2009,formal,SUR,Latin America & Caribbean,missing field
+2009,formal,SVK,Europe & Central Asia,matched
+2009,formal,SVN,Europe & Central Asia,matched
+2009,formal,SWE,Europe & Central Asia,no primary gain
+2009,formal,SWZ,Sub-Saharan Africa,missing field
+2009,formal,SXM,Latin America & Caribbean,missing field
+2009,formal,SYC,Sub-Saharan Africa,missing field
+2009,formal,SYR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,TCA,Latin America & Caribbean,missing field
+2009,formal,TCD,Sub-Saharan Africa,missing field
+2009,formal,TGO,Sub-Saharan Africa,missing field
+2009,formal,THA,East Asia & Pacific,missing field
+2009,formal,TJK,Europe & Central Asia,missing field
+2009,formal,TKM,Europe & Central Asia,missing field
+2009,formal,TLS,East Asia & Pacific,missing field
+2009,formal,TON,East Asia & Pacific,missing field
+2009,formal,TTO,Latin America & Caribbean,missing field
+2009,formal,TUN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,TUR,Europe & Central Asia,matched
+2009,formal,TUV,East Asia & Pacific,missing field
+2009,formal,TZA,Sub-Saharan Africa,missing field
+2009,formal,UGA,Sub-Saharan Africa,missing field
+2009,formal,UKR,Europe & Central Asia,missing field
+2009,formal,URY,Latin America & Caribbean,matched
+2009,formal,USA,North America,missing field
+2009,formal,UZB,Europe & Central Asia,missing field
+2009,formal,VCT,Latin America & Caribbean,missing field
+2009,formal,VEN,Latin America & Caribbean,missing field
+2009,formal,VGB,Latin America & Caribbean,missing field
+2009,formal,VIR,Latin America & Caribbean,missing field
+2009,formal,VNM,East Asia & Pacific,eligible unmatched
+2009,formal,VUT,East Asia & Pacific,missing field
+2009,formal,WSM,East Asia & Pacific,missing field
+2009,formal,XKX,Europe & Central Asia,missing field
+2009,formal,YEM,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,formal,ZAF,Sub-Saharan Africa,matched
+2009,formal,ZMB,Sub-Saharan Africa,missing field
+2009,formal,ZWE,Sub-Saharan Africa,missing field
+2009,wage,ABW,Latin America & Caribbean,missing field
+2009,wage,AFG,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,AGO,Sub-Saharan Africa,matched
+2009,wage,ALB,Europe & Central Asia,no primary gain
+2009,wage,AND,Europe & Central Asia,missing field
+2009,wage,ARE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,ARG,Latin America & Caribbean,matched
+2009,wage,ARM,Europe & Central Asia,matched
+2009,wage,ASM,East Asia & Pacific,missing field
+2009,wage,ATG,Latin America & Caribbean,missing field
+2009,wage,AUS,East Asia & Pacific,eligible unmatched
+2009,wage,AUT,Europe & Central Asia,no primary gain
+2009,wage,AZE,Europe & Central Asia,eligible unmatched
+2009,wage,BDI,Sub-Saharan Africa,eligible unmatched
+2009,wage,BEL,Europe & Central Asia,eligible unmatched
+2009,wage,BEN,Sub-Saharan Africa,matched
+2009,wage,BFA,Sub-Saharan Africa,eligible unmatched
+2009,wage,BGD,South Asia,eligible unmatched
+2009,wage,BGR,Europe & Central Asia,matched
+2009,wage,BHR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,BHS,Latin America & Caribbean,missing field
+2009,wage,BIH,Europe & Central Asia,matched
+2009,wage,BLR,Europe & Central Asia,eligible unmatched
+2009,wage,BLZ,Latin America & Caribbean,missing field
+2009,wage,BMU,North America,missing field
+2009,wage,BOL,Latin America & Caribbean,matched
+2009,wage,BRA,Latin America & Caribbean,matched
+2009,wage,BRB,Latin America & Caribbean,matched
+2009,wage,BRN,East Asia & Pacific,missing field
+2009,wage,BTN,South Asia,eligible unmatched
+2009,wage,BWA,Sub-Saharan Africa,matched
+2009,wage,CAF,Sub-Saharan Africa,eligible unmatched
+2009,wage,CAN,North America,eligible unmatched
+2009,wage,CHE,Europe & Central Asia,no primary gain
+2009,wage,CHI,Europe & Central Asia,missing field
+2009,wage,CHL,Latin America & Caribbean,no primary gain
+2009,wage,CHN,East Asia & Pacific,matched
+2009,wage,CIV,Sub-Saharan Africa,matched
+2009,wage,CMR,Sub-Saharan Africa,eligible unmatched
+2009,wage,COD,Sub-Saharan Africa,eligible unmatched
+2009,wage,COG,Sub-Saharan Africa,eligible unmatched
+2009,wage,COL,Latin America & Caribbean,matched
+2009,wage,COM,Sub-Saharan Africa,matched
+2009,wage,CPV,Sub-Saharan Africa,missing field
+2009,wage,CRI,Latin America & Caribbean,matched
+2009,wage,CUB,Latin America & Caribbean,matched
+2009,wage,CUW,Latin America & Caribbean,missing field
+2009,wage,CYM,Latin America & Caribbean,missing field
+2009,wage,CYP,Europe & Central Asia,matched
+2009,wage,CZE,Europe & Central Asia,matched
+2009,wage,DEU,Europe & Central Asia,no primary gain
+2009,wage,DJI,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,DMA,Latin America & Caribbean,missing field
+2009,wage,DNK,Europe & Central Asia,no primary gain
+2009,wage,DOM,Latin America & Caribbean,eligible unmatched
+2009,wage,DZA,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2009,wage,ECU,Latin America & Caribbean,matched
+2009,wage,EGY,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2009,wage,ERI,Sub-Saharan Africa,missing field
+2009,wage,ESP,Europe & Central Asia,matched
+2009,wage,EST,Europe & Central Asia,eligible unmatched
+2009,wage,ETH,Sub-Saharan Africa,matched
+2009,wage,FIN,Europe & Central Asia,no primary gain
+2009,wage,FJI,East Asia & Pacific,no primary gain
+2009,wage,FRA,Europe & Central Asia,eligible unmatched
+2009,wage,FRO,Europe & Central Asia,missing field
+2009,wage,FSM,East Asia & Pacific,missing field
+2009,wage,GAB,Sub-Saharan Africa,eligible unmatched
+2009,wage,GBR,Europe & Central Asia,matched
+2009,wage,GEO,Europe & Central Asia,matched
+2009,wage,GHA,Sub-Saharan Africa,eligible unmatched
+2009,wage,GIB,Europe & Central Asia,missing field
+2009,wage,GIN,Sub-Saharan Africa,matched
+2009,wage,GMB,Sub-Saharan Africa,eligible unmatched
+2009,wage,GNB,Sub-Saharan Africa,eligible unmatched
+2009,wage,GNQ,Sub-Saharan Africa,matched
+2009,wage,GRC,Europe & Central Asia,matched
+2009,wage,GRD,Latin America & Caribbean,missing field
+2009,wage,GRL,Europe & Central Asia,missing field
+2009,wage,GTM,Latin America & Caribbean,eligible unmatched
+2009,wage,GUM,East Asia & Pacific,missing field
+2009,wage,GUY,Latin America & Caribbean,matched
+2009,wage,HKG,East Asia & Pacific,missing field
+2009,wage,HND,Latin America & Caribbean,matched
+2009,wage,HRV,Europe & Central Asia,matched
+2009,wage,HTI,Latin America & Caribbean,eligible unmatched
+2009,wage,HUN,Europe & Central Asia,matched
+2009,wage,IDN,East Asia & Pacific,matched
+2009,wage,IMN,Europe & Central Asia,missing field
+2009,wage,IND,South Asia,eligible unmatched
+2009,wage,IRL,Europe & Central Asia,eligible unmatched
+2009,wage,IRN,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,wage,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,wage,ISL,Europe & Central Asia,no primary gain
+2009,wage,ISR,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,wage,ITA,Europe & Central Asia,eligible unmatched
+2009,wage,JAM,Latin America & Caribbean,matched
+2009,wage,JOR,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,wage,JPN,East Asia & Pacific,missing field
+2009,wage,KAZ,Europe & Central Asia,matched
+2009,wage,KEN,Sub-Saharan Africa,eligible unmatched
+2009,wage,KGZ,Europe & Central Asia,matched
+2009,wage,KHM,East Asia & Pacific,eligible unmatched
+2009,wage,KIR,East Asia & Pacific,missing field
+2009,wage,KNA,Latin America & Caribbean,missing field
+2009,wage,KOR,East Asia & Pacific,matched
+2009,wage,KWT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,LAO,East Asia & Pacific,matched
+2009,wage,LBN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,LBR,Sub-Saharan Africa,eligible unmatched
+2009,wage,LBY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,LCA,Latin America & Caribbean,eligible unmatched
+2009,wage,LIE,Europe & Central Asia,missing field
+2009,wage,LKA,South Asia,missing field
+2009,wage,LSO,Sub-Saharan Africa,matched
+2009,wage,LTU,Europe & Central Asia,eligible unmatched
+2009,wage,LUX,Europe & Central Asia,no primary gain
+2009,wage,LVA,Europe & Central Asia,eligible unmatched
+2009,wage,MAC,East Asia & Pacific,missing field
+2009,wage,MAF,Latin America & Caribbean,missing field
+2009,wage,MAR,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2009,wage,MCO,Europe & Central Asia,missing field
+2009,wage,MDA,Europe & Central Asia,matched
+2009,wage,MDG,Sub-Saharan Africa,matched
+2009,wage,MDV,South Asia,no primary gain
+2009,wage,MEX,Latin America & Caribbean,eligible unmatched
+2009,wage,MHL,East Asia & Pacific,missing field
+2009,wage,MKD,Europe & Central Asia,matched
+2009,wage,MLI,Sub-Saharan Africa,eligible unmatched
+2009,wage,MLT,"Middle East, North Africa, Afghanistan & Pakistan",no primary gain
+2009,wage,MMR,East Asia & Pacific,matched
+2009,wage,MNE,Europe & Central Asia,matched
+2009,wage,MNG,East Asia & Pacific,matched
+2009,wage,MNP,East Asia & Pacific,missing field
+2009,wage,MOZ,Sub-Saharan Africa,eligible unmatched
+2009,wage,MRT,Sub-Saharan Africa,eligible unmatched
+2009,wage,MUS,Sub-Saharan Africa,eligible unmatched
+2009,wage,MWI,Sub-Saharan Africa,eligible unmatched
+2009,wage,MYS,East Asia & Pacific,eligible unmatched
+2009,wage,NAM,Sub-Saharan Africa,matched
+2009,wage,NCL,East Asia & Pacific,missing field
+2009,wage,NER,Sub-Saharan Africa,matched
+2009,wage,NGA,Sub-Saharan Africa,eligible unmatched
+2009,wage,NIC,Latin America & Caribbean,eligible unmatched
+2009,wage,NLD,Europe & Central Asia,eligible unmatched
+2009,wage,NOR,Europe & Central Asia,eligible unmatched
+2009,wage,NPL,South Asia,eligible unmatched
+2009,wage,NRU,East Asia & Pacific,missing field
+2009,wage,NZL,East Asia & Pacific,missing field
+2009,wage,OMN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,PAK,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,wage,PAN,Latin America & Caribbean,eligible unmatched
+2009,wage,PER,Latin America & Caribbean,matched
+2009,wage,PHL,East Asia & Pacific,matched
+2009,wage,PLW,East Asia & Pacific,missing field
+2009,wage,PNG,East Asia & Pacific,matched
+2009,wage,POL,Europe & Central Asia,matched
+2009,wage,PRI,Latin America & Caribbean,missing field
+2009,wage,PRK,East Asia & Pacific,missing field
+2009,wage,PRT,Europe & Central Asia,matched
+2009,wage,PRY,Latin America & Caribbean,matched
+2009,wage,PSE,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,wage,PYF,East Asia & Pacific,missing field
+2009,wage,QAT,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,wage,ROU,Europe & Central Asia,no primary gain
+2009,wage,RUS,Europe & Central Asia,eligible unmatched
+2009,wage,RWA,Sub-Saharan Africa,eligible unmatched
+2009,wage,SAU,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,SDN,Sub-Saharan Africa,matched
+2009,wage,SEN,Sub-Saharan Africa,eligible unmatched
+2009,wage,SGP,East Asia & Pacific,missing field
+2009,wage,SLB,East Asia & Pacific,missing field
+2009,wage,SLE,Sub-Saharan Africa,eligible unmatched
+2009,wage,SLV,Latin America & Caribbean,eligible unmatched
+2009,wage,SMR,Europe & Central Asia,missing field
+2009,wage,SOM,Sub-Saharan Africa,eligible unmatched
+2009,wage,SRB,Europe & Central Asia,matched
+2009,wage,SSD,Sub-Saharan Africa,eligible unmatched
+2009,wage,STP,Sub-Saharan Africa,eligible unmatched
+2009,wage,SUR,Latin America & Caribbean,matched
+2009,wage,SVK,Europe & Central Asia,eligible unmatched
+2009,wage,SVN,Europe & Central Asia,matched
+2009,wage,SWE,Europe & Central Asia,no primary gain
+2009,wage,SWZ,Sub-Saharan Africa,missing field
+2009,wage,SXM,Latin America & Caribbean,missing field
+2009,wage,SYC,Sub-Saharan Africa,missing field
+2009,wage,SYR,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2009,wage,TCA,Latin America & Caribbean,missing field
+2009,wage,TCD,Sub-Saharan Africa,eligible unmatched
+2009,wage,TGO,Sub-Saharan Africa,eligible unmatched
+2009,wage,THA,East Asia & Pacific,matched
+2009,wage,TJK,Europe & Central Asia,eligible unmatched
+2009,wage,TKM,Europe & Central Asia,matched
+2009,wage,TLS,East Asia & Pacific,eligible unmatched
+2009,wage,TON,East Asia & Pacific,matched
+2009,wage,TTO,Latin America & Caribbean,eligible unmatched
+2009,wage,TUN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,wage,TUR,Europe & Central Asia,matched
+2009,wage,TUV,East Asia & Pacific,missing field
+2009,wage,TZA,Sub-Saharan Africa,eligible unmatched
+2009,wage,UGA,Sub-Saharan Africa,no primary gain
+2009,wage,UKR,Europe & Central Asia,matched
+2009,wage,URY,Latin America & Caribbean,eligible unmatched
+2009,wage,USA,North America,eligible unmatched
+2009,wage,UZB,Europe & Central Asia,eligible unmatched
+2009,wage,VCT,Latin America & Caribbean,missing field
+2009,wage,VEN,Latin America & Caribbean,eligible unmatched
+2009,wage,VGB,Latin America & Caribbean,missing field
+2009,wage,VIR,Latin America & Caribbean,missing field
+2009,wage,VNM,East Asia & Pacific,matched
+2009,wage,VUT,East Asia & Pacific,eligible unmatched
+2009,wage,WSM,East Asia & Pacific,matched
+2009,wage,XKX,Europe & Central Asia,missing field
+2009,wage,YEM,"Middle East, North Africa, Afghanistan & Pakistan",matched
+2009,wage,ZAF,Sub-Saharan Africa,eligible unmatched
+2009,wage,ZMB,Sub-Saharan Africa,matched
+2009,wage,ZWE,Sub-Saharan Africa,eligible unmatched
+2009,women_formal,ABW,Latin America & Caribbean,missing field
+2009,women_formal,AFG,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,AGO,Sub-Saharan Africa,missing field
+2009,women_formal,ALB,Europe & Central Asia,missing field
+2009,women_formal,AND,Europe & Central Asia,missing field
+2009,women_formal,ARE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,ARG,Latin America & Caribbean,eligible unmatched
+2009,women_formal,ARM,Europe & Central Asia,missing field
+2009,women_formal,ASM,East Asia & Pacific,missing field
+2009,women_formal,ATG,Latin America & Caribbean,missing field
+2009,women_formal,AUS,East Asia & Pacific,missing field
+2009,women_formal,AUT,Europe & Central Asia,no primary gain
+2009,women_formal,AZE,Europe & Central Asia,missing field
+2009,women_formal,BDI,Sub-Saharan Africa,missing field
+2009,women_formal,BEL,Europe & Central Asia,eligible unmatched
+2009,women_formal,BEN,Sub-Saharan Africa,missing field
+2009,women_formal,BFA,Sub-Saharan Africa,missing field
+2009,women_formal,BGD,South Asia,missing field
+2009,women_formal,BGR,Europe & Central Asia,matched
+2009,women_formal,BHR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,BHS,Latin America & Caribbean,missing field
+2009,women_formal,BIH,Europe & Central Asia,matched
+2009,women_formal,BLR,Europe & Central Asia,missing field
+2009,women_formal,BLZ,Latin America & Caribbean,missing field
+2009,women_formal,BMU,North America,missing field
+2009,women_formal,BOL,Latin America & Caribbean,matched
+2009,women_formal,BRA,Latin America & Caribbean,missing field
+2009,women_formal,BRB,Latin America & Caribbean,missing field
+2009,women_formal,BRN,East Asia & Pacific,missing field
+2009,women_formal,BTN,South Asia,missing field
+2009,women_formal,BWA,Sub-Saharan Africa,missing field
+2009,women_formal,CAF,Sub-Saharan Africa,missing field
+2009,women_formal,CAN,North America,missing field
+2009,women_formal,CHE,Europe & Central Asia,no primary gain
+2009,women_formal,CHI,Europe & Central Asia,missing field
+2009,women_formal,CHL,Latin America & Caribbean,missing field
+2009,women_formal,CHN,East Asia & Pacific,missing field
+2009,women_formal,CIV,Sub-Saharan Africa,missing field
+2009,women_formal,CMR,Sub-Saharan Africa,missing field
+2009,women_formal,COD,Sub-Saharan Africa,missing field
+2009,women_formal,COG,Sub-Saharan Africa,missing field
+2009,women_formal,COL,Latin America & Caribbean,matched
+2009,women_formal,COM,Sub-Saharan Africa,missing field
+2009,women_formal,CPV,Sub-Saharan Africa,missing field
+2009,women_formal,CRI,Latin America & Caribbean,missing field
+2009,women_formal,CUB,Latin America & Caribbean,missing field
+2009,women_formal,CUW,Latin America & Caribbean,missing field
+2009,women_formal,CYM,Latin America & Caribbean,missing field
+2009,women_formal,CYP,Europe & Central Asia,matched
+2009,women_formal,CZE,Europe & Central Asia,matched
+2009,women_formal,DEU,Europe & Central Asia,missing field
+2009,women_formal,DJI,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,DMA,Latin America & Caribbean,missing field
+2009,women_formal,DNK,Europe & Central Asia,no primary gain
+2009,women_formal,DOM,Latin America & Caribbean,matched
+2009,women_formal,DZA,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,ECU,Latin America & Caribbean,matched
+2009,women_formal,EGY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,ERI,Sub-Saharan Africa,missing field
+2009,women_formal,ESP,Europe & Central Asia,eligible unmatched
+2009,women_formal,EST,Europe & Central Asia,matched
+2009,women_formal,ETH,Sub-Saharan Africa,missing field
+2009,women_formal,FIN,Europe & Central Asia,no primary gain
+2009,women_formal,FJI,East Asia & Pacific,missing field
+2009,women_formal,FRA,Europe & Central Asia,matched
+2009,women_formal,FRO,Europe & Central Asia,missing field
+2009,women_formal,FSM,East Asia & Pacific,missing field
+2009,women_formal,GAB,Sub-Saharan Africa,missing field
+2009,women_formal,GBR,Europe & Central Asia,matched
+2009,women_formal,GEO,Europe & Central Asia,missing field
+2009,women_formal,GHA,Sub-Saharan Africa,missing field
+2009,women_formal,GIB,Europe & Central Asia,missing field
+2009,women_formal,GIN,Sub-Saharan Africa,missing field
+2009,women_formal,GMB,Sub-Saharan Africa,missing field
+2009,women_formal,GNB,Sub-Saharan Africa,missing field
+2009,women_formal,GNQ,Sub-Saharan Africa,missing field
+2009,women_formal,GRC,Europe & Central Asia,matched
+2009,women_formal,GRD,Latin America & Caribbean,missing field
+2009,women_formal,GRL,Europe & Central Asia,missing field
+2009,women_formal,GTM,Latin America & Caribbean,missing field
+2009,women_formal,GUM,East Asia & Pacific,missing field
+2009,women_formal,GUY,Latin America & Caribbean,missing field
+2009,women_formal,HKG,East Asia & Pacific,missing field
+2009,women_formal,HND,Latin America & Caribbean,missing field
+2009,women_formal,HRV,Europe & Central Asia,missing field
+2009,women_formal,HTI,Latin America & Caribbean,missing field
+2009,women_formal,HUN,Europe & Central Asia,matched
+2009,women_formal,IDN,East Asia & Pacific,missing field
+2009,women_formal,IMN,Europe & Central Asia,missing field
+2009,women_formal,IND,South Asia,missing field
+2009,women_formal,IRL,Europe & Central Asia,matched
+2009,women_formal,IRN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,ISL,Europe & Central Asia,missing field
+2009,women_formal,ISR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,ITA,Europe & Central Asia,matched
+2009,women_formal,JAM,Latin America & Caribbean,missing field
+2009,women_formal,JOR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,JPN,East Asia & Pacific,missing field
+2009,women_formal,KAZ,Europe & Central Asia,missing field
+2009,women_formal,KEN,Sub-Saharan Africa,missing field
+2009,women_formal,KGZ,Europe & Central Asia,missing field
+2009,women_formal,KHM,East Asia & Pacific,missing field
+2009,women_formal,KIR,East Asia & Pacific,missing field
+2009,women_formal,KNA,Latin America & Caribbean,missing field
+2009,women_formal,KOR,East Asia & Pacific,missing field
+2009,women_formal,KWT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,LAO,East Asia & Pacific,missing field
+2009,women_formal,LBN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,LBR,Sub-Saharan Africa,missing field
+2009,women_formal,LBY,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,LCA,Latin America & Caribbean,missing field
+2009,women_formal,LIE,Europe & Central Asia,missing field
+2009,women_formal,LKA,South Asia,missing field
+2009,women_formal,LSO,Sub-Saharan Africa,missing field
+2009,women_formal,LTU,Europe & Central Asia,missing field
+2009,women_formal,LUX,Europe & Central Asia,no primary gain
+2009,women_formal,LVA,Europe & Central Asia,matched
+2009,women_formal,MAC,East Asia & Pacific,missing field
+2009,women_formal,MAF,Latin America & Caribbean,missing field
+2009,women_formal,MAR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,MCO,Europe & Central Asia,missing field
+2009,women_formal,MDA,Europe & Central Asia,eligible unmatched
+2009,women_formal,MDG,Sub-Saharan Africa,missing field
+2009,women_formal,MDV,South Asia,missing field
+2009,women_formal,MEX,Latin America & Caribbean,matched
+2009,women_formal,MHL,East Asia & Pacific,missing field
+2009,women_formal,MKD,Europe & Central Asia,matched
+2009,women_formal,MLI,Sub-Saharan Africa,missing field
+2009,women_formal,MLT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,MMR,East Asia & Pacific,missing field
+2009,women_formal,MNE,Europe & Central Asia,missing field
+2009,women_formal,MNG,East Asia & Pacific,eligible unmatched
+2009,women_formal,MNP,East Asia & Pacific,missing field
+2009,women_formal,MOZ,Sub-Saharan Africa,missing field
+2009,women_formal,MRT,Sub-Saharan Africa,missing field
+2009,women_formal,MUS,Sub-Saharan Africa,missing field
+2009,women_formal,MWI,Sub-Saharan Africa,missing field
+2009,women_formal,MYS,East Asia & Pacific,missing field
+2009,women_formal,NAM,Sub-Saharan Africa,missing field
+2009,women_formal,NCL,East Asia & Pacific,missing field
+2009,women_formal,NER,Sub-Saharan Africa,missing field
+2009,women_formal,NGA,Sub-Saharan Africa,missing field
+2009,women_formal,NIC,Latin America & Caribbean,missing field
+2009,women_formal,NLD,Europe & Central Asia,eligible unmatched
+2009,women_formal,NOR,Europe & Central Asia,eligible unmatched
+2009,women_formal,NPL,South Asia,missing field
+2009,women_formal,NRU,East Asia & Pacific,missing field
+2009,women_formal,NZL,East Asia & Pacific,missing field
+2009,women_formal,OMN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,PAK,"Middle East, North Africa, Afghanistan & Pakistan",eligible unmatched
+2009,women_formal,PAN,Latin America & Caribbean,missing field
+2009,women_formal,PER,Latin America & Caribbean,missing field
+2009,women_formal,PHL,East Asia & Pacific,missing field
+2009,women_formal,PLW,East Asia & Pacific,missing field
+2009,women_formal,PNG,East Asia & Pacific,missing field
+2009,women_formal,POL,Europe & Central Asia,matched
+2009,women_formal,PRI,Latin America & Caribbean,missing field
+2009,women_formal,PRK,East Asia & Pacific,missing field
+2009,women_formal,PRT,Europe & Central Asia,eligible unmatched
+2009,women_formal,PRY,Latin America & Caribbean,missing field
+2009,women_formal,PSE,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,PYF,East Asia & Pacific,missing field
+2009,women_formal,QAT,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,ROU,Europe & Central Asia,missing field
+2009,women_formal,RUS,Europe & Central Asia,missing field
+2009,women_formal,RWA,Sub-Saharan Africa,missing field
+2009,women_formal,SAU,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,SDN,Sub-Saharan Africa,missing field
+2009,women_formal,SEN,Sub-Saharan Africa,missing field
+2009,women_formal,SGP,East Asia & Pacific,missing field
+2009,women_formal,SLB,East Asia & Pacific,missing field
+2009,women_formal,SLE,Sub-Saharan Africa,missing field
+2009,women_formal,SLV,Latin America & Caribbean,missing field
+2009,women_formal,SMR,Europe & Central Asia,missing field
+2009,women_formal,SOM,Sub-Saharan Africa,missing field
+2009,women_formal,SRB,Europe & Central Asia,missing field
+2009,women_formal,SSD,Sub-Saharan Africa,missing field
+2009,women_formal,STP,Sub-Saharan Africa,missing field
+2009,women_formal,SUR,Latin America & Caribbean,missing field
+2009,women_formal,SVK,Europe & Central Asia,matched
+2009,women_formal,SVN,Europe & Central Asia,matched
+2009,women_formal,SWE,Europe & Central Asia,no primary gain
+2009,women_formal,SWZ,Sub-Saharan Africa,missing field
+2009,women_formal,SXM,Latin America & Caribbean,missing field
+2009,women_formal,SYC,Sub-Saharan Africa,missing field
+2009,women_formal,SYR,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,TCA,Latin America & Caribbean,missing field
+2009,women_formal,TCD,Sub-Saharan Africa,missing field
+2009,women_formal,TGO,Sub-Saharan Africa,missing field
+2009,women_formal,THA,East Asia & Pacific,missing field
+2009,women_formal,TJK,Europe & Central Asia,missing field
+2009,women_formal,TKM,Europe & Central Asia,missing field
+2009,women_formal,TLS,East Asia & Pacific,missing field
+2009,women_formal,TON,East Asia & Pacific,missing field
+2009,women_formal,TTO,Latin America & Caribbean,missing field
+2009,women_formal,TUN,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,TUR,Europe & Central Asia,matched
+2009,women_formal,TUV,East Asia & Pacific,missing field
+2009,women_formal,TZA,Sub-Saharan Africa,missing field
+2009,women_formal,UGA,Sub-Saharan Africa,missing field
+2009,women_formal,UKR,Europe & Central Asia,missing field
+2009,women_formal,URY,Latin America & Caribbean,matched
+2009,women_formal,USA,North America,missing field
+2009,women_formal,UZB,Europe & Central Asia,missing field
+2009,women_formal,VCT,Latin America & Caribbean,missing field
+2009,women_formal,VEN,Latin America & Caribbean,missing field
+2009,women_formal,VGB,Latin America & Caribbean,missing field
+2009,women_formal,VIR,Latin America & Caribbean,missing field
+2009,women_formal,VNM,East Asia & Pacific,eligible unmatched
+2009,women_formal,VUT,East Asia & Pacific,missing field
+2009,women_formal,WSM,East Asia & Pacific,missing field
+2009,women_formal,XKX,Europe & Central Asia,missing field
+2009,women_formal,YEM,"Middle East, North Africa, Afghanistan & Pakistan",missing field
+2009,women_formal,ZAF,Sub-Saharan Africa,matched
+2009,women_formal,ZMB,Sub-Saharan Africa,missing field
+2009,women_formal,ZWE,Sub-Saharan Africa,missing field
