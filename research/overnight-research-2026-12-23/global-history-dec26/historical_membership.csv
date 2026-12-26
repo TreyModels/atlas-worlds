@@ -1,0 +1,112 @@
+country,code,region
+Australia,AUS,Oceania
+Austria,AUT,Europe
+Belgium,BEL,Europe
+Canada,CAN,Northern America
+Denmark,DNK,Europe
+Finland,FIN,Europe
+France,FRA,Europe
+Germany,DEU,Europe
+Greece,GRC,Europe
+Iceland,ISL,Europe
+Ireland,IRL,Europe
+Italy,ITA,Europe
+Japan,JPN,Eastern Asia
+Luxembourg,LUX,Europe
+Netherlands,NLD,Europe
+New Zealand,NZL,Oceania
+Norway,NOR,Europe
+Portugal,PRT,Europe
+Spain,ESP,Europe
+Sweden,SWE,Europe
+Switzerland,CHE,Europe
+Turkey,TUR,Middle East and North Africa
+USA,USA,Northern America
+United Kingdom,GBR,Europe
+Afghanistan,AFG,Southern Asia
+Bangladesh,BGD,Southern Asia
+Cambodia,KHM,South-eastern Asia
+China,CHN,Eastern Asia
+Fiji,FJI,Oceania
+"Hong Kong, China",HKG,Eastern Asia
+India,IND,Southern Asia
+Indonesia,IDN,South-eastern Asia
+Malaysia,MYS,South-eastern Asia
+Myanmar,MMR,South-eastern Asia
+Nepal,NPL,Southern Asia
+Pakistan,PAK,Southern Asia
+Philippines,PHL,South-eastern Asia
+Republic of Korea,KOR,Eastern Asia
+Sri Lanka,LKA,Southern Asia
+Taiwan,TWN,Eastern Asia
+Thailand,THA,South-eastern Asia
+Albania,ALB,Europe
+Bulgaria,BGR,Europe
+Czech Republic,CZE,Europe
+Hungary,HUN,Europe
+Poland,POL,Europe
+Romania,ROU,Europe
+Russian Federation,RUS,Europe
+Serbia,SRB,Europe
+Argentina,ARG,Latin America and the Caribbean
+Barbados,BRB,Latin America and the Caribbean
+Belize,BLZ,Latin America and the Caribbean
+Bolivia,BOL,Latin America and the Caribbean
+Brazil,BRA,Latin America and the Caribbean
+Chile,CHL,Latin America and the Caribbean
+Colombia,COL,Latin America and the Caribbean
+Costa Rica,CRI,Latin America and the Caribbean
+Cuba,CUB,Latin America and the Caribbean
+Dominican Rep.,DOM,Latin America and the Caribbean
+Ecuador,ECU,Latin America and the Caribbean
+El Salvador,SLV,Latin America and the Caribbean
+Guatemala,GTM,Latin America and the Caribbean
+Guyana,GUY,Latin America and the Caribbean
+Haiti,HTI,Latin America and the Caribbean
+Honduras,HND,Latin America and the Caribbean
+Jamaica,JAM,Latin America and the Caribbean
+Mexico,MEX,Latin America and the Caribbean
+Nicaragua,NIC,Latin America and the Caribbean
+Panama,PAN,Latin America and the Caribbean
+Paraguay,PRY,Latin America and the Caribbean
+Peru,PER,Latin America and the Caribbean
+Trinidad and Tobago,TTO,Latin America and the Caribbean
+Uruguay,URY,Latin America and the Caribbean
+Venezuela,VEN,Latin America and the Caribbean
+Algeria,DZA,Middle East and North Africa
+Cyprus,CYP,Middle East and North Africa
+Egypt,EGY,Middle East and North Africa
+Iran,IRN,Middle East and North Africa
+Iraq,IRQ,Middle East and North Africa
+Jordan,JOR,Middle East and North Africa
+Kuwait,KWT,Middle East and North Africa
+Libya,LBY,Middle East and North Africa
+Malta,MLT,Europe
+Morocco,MAR,Middle East and North Africa
+Syria,SYR,Middle East and North Africa
+Tunisia,TUN,Middle East and North Africa
+Yemen,YEM,Middle East and North Africa
+Benin,BEN,Sub-Saharan Africa
+Cameroon,CMR,Sub-Saharan Africa
+"Congo, D.R.",COD,Sub-Saharan Africa
+Cote dIvoire,CIV,Sub-Saharan Africa
+Gambia,GMB,Sub-Saharan Africa
+Ghana,GHA,Sub-Saharan Africa
+Kenya,KEN,Sub-Saharan Africa
+Lesotho,LSO,Sub-Saharan Africa
+Liberia,LBR,Sub-Saharan Africa
+Malawi,MWI,Sub-Saharan Africa
+Mali,MLI,Sub-Saharan Africa
+Mauritius,MUS,Sub-Saharan Africa
+Mozambique,MOZ,Sub-Saharan Africa
+Niger,NER,Sub-Saharan Africa
+Reunion,REU,Sub-Saharan Africa
+Senegal,SEN,Sub-Saharan Africa
+Sierra Leone,SLE,Sub-Saharan Africa
+South Africa,ZAF,Sub-Saharan Africa
+Sudan,SDN,Sub-Saharan Africa
+Swaziland,SWZ,Sub-Saharan Africa
+Togo,TGO,Sub-Saharan Africa
+Uganda,UGA,Sub-Saharan Africa
+Zambia,ZMB,Sub-Saharan Africa
+Zimbabwe,ZWE,Sub-Saharan Africa

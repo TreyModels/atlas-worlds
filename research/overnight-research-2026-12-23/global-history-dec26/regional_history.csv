@@ -1,0 +1,1171 @@
+region,year,stage,n,named_n,median,named_median,at50,named_at50
+All systems,1820,pri,111,2,0.380,1.507,7,0
+All systems,1820,sec,111,3,0.000,0.000,0,0
+All systems,1820,ter,111,11,0.000,0.011,0,0
+All systems,1825,pri,111,3,0.485,3.110,8,0
+All systems,1825,sec,111,3,0.000,0.000,0,0
+All systems,1825,ter,111,11,0.000,0.020,0,0
+All systems,1830,pri,111,6,0.619,23.047,9,2
+All systems,1830,sec,111,3,0.000,0.000,0,0
+All systems,1830,ter,111,15,0.000,0.062,0,0
+All systems,1835,pri,111,5,0.790,7.938,10,2
+All systems,1835,sec,111,3,0.000,0.000,0,0
+All systems,1835,ter,111,14,0.000,0.060,0,0
+All systems,1840,pri,111,7,1.007,4.453,10,2
+All systems,1840,sec,111,6,0.000,0.105,0,0
+All systems,1840,ter,111,20,0.000,0.014,0,0
+All systems,1845,pri,111,6,1.283,6.349,10,2
+All systems,1845,sec,111,6,0.000,0.000,0,0
+All systems,1845,ter,111,22,0.000,0.000,0,0
+All systems,1850,pri,111,11,1.595,9.162,11,3
+All systems,1850,sec,111,8,0.000,0.262,0,0
+All systems,1850,ter,111,24,0.000,0.000,0,0
+All systems,1855,pri,111,13,2.077,24.483,11,3
+All systems,1855,sec,111,9,0.000,0.223,0,0
+All systems,1855,ter,111,24,0.000,0.000,0,0
+All systems,1860,pri,111,20,3.181,25.237,11,4
+All systems,1860,sec,111,11,0.001,0.301,0,0
+All systems,1860,ter,111,27,0.000,0.050,0,0
+All systems,1865,pri,111,20,4.149,29.705,11,5
+All systems,1865,sec,111,12,0.005,0.433,0,0
+All systems,1865,ter,111,29,0.000,0.058,0,0
+All systems,1870,pri,111,33,5.251,32.451,13,8
+All systems,1870,sec,111,15,0.008,0.653,0,0
+All systems,1870,ter,111,30,0.000,0.085,0,0
+All systems,1875,pri,111,26,6.624,40.027,17,10
+All systems,1875,sec,111,18,0.018,0.808,0,0
+All systems,1875,ter,111,33,0.000,0.096,0,0
+All systems,1880,pri,111,43,8.339,34.857,20,17
+All systems,1880,sec,111,24,0.027,0.836,0,0
+All systems,1880,ter,111,34,0.000,0.089,0,0
+All systems,1885,pri,111,40,9.783,34.421,21,16
+All systems,1885,sec,111,33,0.042,0.819,0,0
+All systems,1885,ter,111,41,0.000,0.185,0,0
+All systems,1890,pri,111,59,12.958,29.370,23,20
+All systems,1890,sec,111,40,0.068,0.850,0,0
+All systems,1890,ter,111,43,0.000,0.211,0,0
+All systems,1895,pri,111,42,15.433,37.371,26,17
+All systems,1895,sec,111,43,0.116,0.862,0,0
+All systems,1895,ter,111,47,0.000,0.124,0,0
+All systems,1900,pri,111,64,16.600,36.639,28,25
+All systems,1900,sec,111,44,0.159,1.140,0,0
+All systems,1900,ter,111,48,0.001,0.213,0,0
+All systems,1905,pri,111,47,17.794,43.112,29,21
+All systems,1905,sec,111,48,0.219,0.824,0,0
+All systems,1905,ter,111,48,0.002,0.224,0,0
+All systems,1910,pri,111,76,21.255,41.038,35,33
+All systems,1910,sec,111,52,0.302,1.199,0,0
+All systems,1910,ter,111,50,0.005,0.216,0,0
+All systems,1915,pri,111,53,22.690,44.847,36,25
+All systems,1915,sec,111,55,0.417,1.274,0,0
+All systems,1915,ter,111,49,0.012,0.233,0,0
+All systems,1920,pri,111,80,26.856,45.008,37,36
+All systems,1920,sec,111,61,0.602,1.408,0,0
+All systems,1920,ter,111,61,0.032,0.283,0,0
+All systems,1925,pri,111,66,35.343,48.214,41,32
+All systems,1925,sec,111,64,0.800,1.523,0,0
+All systems,1925,ter,111,64,0.056,0.318,0,0
+All systems,1930,pri,111,93,36.088,50.125,48,48
+All systems,1930,sec,111,74,1.083,2.160,0,0
+All systems,1930,ter,111,67,0.082,0.451,0,0
+All systems,1935,pri,111,83,45.617,54.134,52,45
+All systems,1935,sec,111,76,1.579,2.402,0,0
+All systems,1935,ter,111,70,0.125,0.413,0,0
+All systems,1940,pri,111,93,51.334,54.943,57,52
+All systems,1940,sec,111,69,1.973,3.135,0,0
+All systems,1940,ter,111,64,0.222,0.468,0,0
+All systems,1945,pri,111,84,58.470,60.366,62,48
+All systems,1945,sec,111,88,2.626,3.067,0,0
+All systems,1945,ter,111,73,0.353,0.627,0,0
+All systems,1950,pri,111,106,65.975,66.326,64,63
+All systems,1950,sec,111,105,4.068,4.184,2,2
+All systems,1950,ter,111,82,0.520,0.892,0,0
+All systems,1955,pri,111,107,68.960,71.707,74,73
+All systems,1955,sec,111,106,6.567,6.644,2,2
+All systems,1955,ter,111,86,0.720,1.092,0,0
+All systems,1960,pri,111,108,68.856,69.173,78,76
+All systems,1960,sec,111,108,12.497,13.375,12,12
+All systems,1960,ter,111,108,1.700,1.800,0,0
+All systems,1965,pri,111,108,73.913,73.957,86,84
+All systems,1965,sec,111,109,20.769,21.000,18,18
+All systems,1965,ter,111,108,2.900,3.100,0,0
+All systems,1970,pri,111,108,78.267,78.634,91,89
+All systems,1970,sec,111,108,25.000,26.571,25,25
+All systems,1970,ter,111,108,4.700,4.950,0,0
+All systems,1975,pri,111,108,83.000,83.141,94,92
+All systems,1975,sec,111,108,34.400,35.000,34,34
+All systems,1975,ter,111,108,8.000,8.450,1,1
+All systems,1980,pri,111,108,87.000,87.000,99,97
+All systems,1980,sec,111,108,39.000,40.400,43,43
+All systems,1980,ter,111,108,8.800,9.900,1,1
+All systems,1985,pri,111,106,87.000,88.147,101,97
+All systems,1985,sec,111,105,45.000,45.000,51,48
+All systems,1985,ter,111,109,10.000,10.500,3,3
+All systems,1990,pri,111,110,91.000,91.000,101,100
+All systems,1990,sec,111,109,47.040,47.000,55,53
+All systems,1990,ter,111,108,13.100,13.751,3,3
+All systems,1995,pri,111,109,93.120,93.421,105,103
+All systems,1995,sec,111,109,58.880,58.880,63,62
+All systems,1995,ter,111,108,17.100,17.250,9,9
+All systems,2000,pri,111,108,98.000,98.435,107,104
+All systems,2000,sec,111,100,70.320,71.702,75,70
+All systems,2000,ter,111,99,19.000,20.000,22,22
+All systems,2005,pri,111,106,98.869,98.963,110,105
+All systems,2005,sec,111,100,77.379,77.746,79,74
+All systems,2005,ter,111,102,25.000,28.000,29,28
+All systems,2010,pri,111,98,100.000,100.000,111,98
+All systems,2010,sec,111,97,82.136,82.136,88,80
+All systems,2010,ter,111,93,36.000,39.000,41,37
+Eastern Asia,1820,pri,5,0,0.000,,0,0
+Eastern Asia,1820,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1820,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1825,pri,5,0,0.000,,0,0
+Eastern Asia,1825,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1825,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1830,pri,5,0,0.000,,0,0
+Eastern Asia,1830,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1830,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1835,pri,5,0,0.000,,0,0
+Eastern Asia,1835,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1835,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1840,pri,5,0,0.000,,0,0
+Eastern Asia,1840,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1840,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1845,pri,5,0,0.000,,0,0
+Eastern Asia,1845,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1845,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1850,pri,5,0,0.000,,0,0
+Eastern Asia,1850,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1850,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1855,pri,5,0,0.000,,0,0
+Eastern Asia,1855,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1855,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1860,pri,5,0,0.029,,0,0
+Eastern Asia,1860,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1860,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1865,pri,5,0,0.050,,0,0
+Eastern Asia,1865,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1865,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1870,pri,5,1,0.084,41.412,0,0
+Eastern Asia,1870,sec,5,1,0.000,0.000,0,0
+Eastern Asia,1870,ter,5,1,0.000,0.000,0,0
+Eastern Asia,1875,pri,5,1,0.139,59.362,1,1
+Eastern Asia,1875,sec,5,1,0.000,0.137,0,0
+Eastern Asia,1875,ter,5,1,0.000,0.096,0,0
+Eastern Asia,1880,pri,5,1,0.226,70.803,1,1
+Eastern Asia,1880,sec,5,1,0.000,0.195,0,0
+Eastern Asia,1880,ter,5,1,0.000,0.079,0,0
+Eastern Asia,1885,pri,5,1,0.534,93.233,1,1
+Eastern Asia,1885,sec,5,1,0.002,0.236,0,0
+Eastern Asia,1885,ter,5,1,0.000,0.129,0,0
+Eastern Asia,1890,pri,5,2,1.214,53.839,1,1
+Eastern Asia,1890,sec,5,1,0.005,0.209,0,0
+Eastern Asia,1890,ter,5,1,0.003,0.158,0,0
+Eastern Asia,1895,pri,5,1,2.441,100.000,1,1
+Eastern Asia,1895,sec,5,1,0.010,0.389,0,0
+Eastern Asia,1895,ter,5,1,0.008,0.150,0,0
+Eastern Asia,1900,pri,5,3,4.560,15.431,1,1
+Eastern Asia,1900,sec,5,1,0.028,2.026,0,0
+Eastern Asia,1900,ter,5,2,0.017,0.240,0,0
+Eastern Asia,1905,pri,5,1,5.803,90.523,1,1
+Eastern Asia,1905,sec,5,1,0.062,3.135,0,0
+Eastern Asia,1905,ter,5,1,0.032,0.724,0,0
+Eastern Asia,1910,pri,5,4,7.047,10.416,1,1
+Eastern Asia,1910,sec,5,2,0.120,6.146,0,0
+Eastern Asia,1910,ter,5,1,0.057,0.813,0,0
+Eastern Asia,1915,pri,5,2,17.890,51.335,1,1
+Eastern Asia,1915,sec,5,3,0.153,0.141,0,0
+Eastern Asia,1915,ter,5,1,0.083,0.911,0,0
+Eastern Asia,1920,pri,5,5,21.995,21.995,1,1
+Eastern Asia,1920,sec,5,3,0.464,0.243,0,0
+Eastern Asia,1920,ter,5,2,0.103,0.652,0,0
+Eastern Asia,1925,pri,5,3,37.898,18.450,2,1
+Eastern Asia,1925,sec,5,3,1.056,0.989,0,0
+Eastern Asia,1925,ter,5,3,0.127,0.127,0,0
+Eastern Asia,1930,pri,5,5,53.801,53.801,3,3
+Eastern Asia,1930,sec,5,4,1.706,1.766,0,0
+Eastern Asia,1930,ter,5,5,0.157,0.157,0,0
+Eastern Asia,1935,pri,5,5,55.897,55.897,3,3
+Eastern Asia,1935,sec,5,4,2.164,1.884,0,0
+Eastern Asia,1935,ter,5,5,0.155,0.155,0,0
+Eastern Asia,1940,pri,5,5,56.128,56.128,3,3
+Eastern Asia,1940,sec,5,3,3.896,4.019,0,0
+Eastern Asia,1940,ter,5,4,0.200,0.248,0,0
+Eastern Asia,1945,pri,5,5,61.132,61.132,3,3
+Eastern Asia,1945,sec,5,4,5.635,3.407,0,0
+Eastern Asia,1945,ter,5,5,0.175,0.175,0,0
+Eastern Asia,1950,pri,5,5,86.911,86.911,3,3
+Eastern Asia,1950,sec,5,5,8.957,8.957,1,1
+Eastern Asia,1950,ter,5,5,0.589,0.589,0,0
+Eastern Asia,1955,pri,5,5,88.519,88.519,4,4
+Eastern Asia,1955,sec,5,5,15.496,15.496,1,1
+Eastern Asia,1955,ter,5,5,1.489,1.489,0,0
+Eastern Asia,1960,pri,5,5,85.786,85.786,5,5
+Eastern Asia,1960,sec,5,5,24.429,24.429,1,1
+Eastern Asia,1960,ter,5,5,4.611,4.611,0,0
+Eastern Asia,1965,pri,5,5,92.175,92.175,5,5
+Eastern Asia,1965,sec,5,5,31.667,31.667,2,2
+Eastern Asia,1965,ter,5,5,6.200,6.200,0,0
+Eastern Asia,1970,pri,5,5,94.000,94.000,5,5
+Eastern Asia,1970,sec,5,5,38.000,38.000,2,2
+Eastern Asia,1970,ter,5,5,8.000,8.000,0,0
+Eastern Asia,1975,pri,5,5,97.020,97.020,5,5
+Eastern Asia,1975,sec,5,5,52.000,52.000,3,3
+Eastern Asia,1975,ter,5,5,10.300,10.300,0,0
+Eastern Asia,1980,pri,5,5,98.000,98.000,5,5
+Eastern Asia,1980,sec,5,5,69.000,69.000,4,4
+Eastern Asia,1980,ter,5,5,15.800,15.800,0,0
+Eastern Asia,1985,pri,5,5,95.000,95.000,5,5
+Eastern Asia,1985,sec,5,5,87.535,87.535,4,4
+Eastern Asia,1985,ter,5,5,18.000,18.000,0,0
+Eastern Asia,1990,pri,5,5,98.000,98.000,5,5
+Eastern Asia,1990,sec,5,5,84.000,84.000,4,4
+Eastern Asia,1990,ter,5,5,29.100,29.100,0,0
+Eastern Asia,1995,pri,5,5,98.000,98.000,5,5
+Eastern Asia,1995,sec,5,5,89.250,89.250,5,5
+Eastern Asia,1995,ter,5,5,39.100,39.100,1,1
+Eastern Asia,2000,pri,5,5,100.000,100.000,5,5
+Eastern Asia,2000,sec,5,5,92.000,92.000,5,5
+Eastern Asia,2000,ter,5,4,49.000,52.500,2,2
+Eastern Asia,2005,pri,5,5,100.000,100.000,5,5
+Eastern Asia,2005,sec,5,5,93.000,93.000,5,5
+Eastern Asia,2005,ter,5,5,55.000,55.000,3,3
+Eastern Asia,2010,pri,5,4,100.000,100.000,5,4
+Eastern Asia,2010,sec,5,4,95.609,90.000,5,4
+Eastern Asia,2010,ter,5,4,58.000,58.000,4,3
+Europe,1820,pri,27,1,13.340,3.013,5,0
+Europe,1820,sec,27,1,0.018,0.202,0,0
+Europe,1820,ter,27,7,0.011,0.207,0,0
+Europe,1825,pri,27,1,14.798,3.110,6,0
+Europe,1825,sec,27,1,0.024,0.205,0,0
+Europe,1825,ter,27,6,0.020,0.212,0,0
+Europe,1830,pri,27,3,16.386,41.251,6,1
+Europe,1830,sec,27,1,0.032,0.202,0,0
+Europe,1830,ter,27,8,0.019,0.163,0,0
+Europe,1835,pri,27,2,18.355,30.382,7,1
+Europe,1835,sec,27,1,0.043,0.208,0,0
+Europe,1835,ter,27,7,0.028,0.150,0,0
+Europe,1840,pri,27,2,20.640,33.722,7,1
+Europe,1840,sec,27,4,0.070,0.225,0,0
+Europe,1840,ter,27,8,0.061,0.155,0,0
+Europe,1845,pri,27,2,22.760,31.471,7,1
+Europe,1845,sec,27,3,0.098,0.219,0,0
+Europe,1845,ter,27,8,0.076,0.155,0,0
+Europe,1850,pri,27,5,25.825,20.781,7,2
+Europe,1850,sec,27,4,0.167,0.528,0,0
+Europe,1850,ter,27,10,0.093,0.165,0,0
+Europe,1855,pri,27,7,28.718,28.718,7,2
+Europe,1855,sec,27,6,0.205,0.396,0,0
+Europe,1855,ter,27,10,0.098,0.181,0,0
+Europe,1860,pri,27,10,30.651,30.544,7,2
+Europe,1860,sec,27,8,0.267,0.476,0,0
+Europe,1860,ter,27,13,0.109,0.167,0,0
+Europe,1865,pri,27,11,32.410,33.628,7,3
+Europe,1865,sec,27,8,0.308,0.636,0,0
+Europe,1865,ter,27,14,0.112,0.204,0,0
+Europe,1870,pri,27,14,39.004,42.896,9,5
+Europe,1870,sec,27,9,0.402,0.709,0,0
+Europe,1870,ter,27,15,0.137,0.282,0,0
+Europe,1875,pri,27,12,49.808,51.382,12,6
+Europe,1875,sec,27,10,0.538,0.930,0,0
+Europe,1875,ter,27,15,0.158,0.290,0,0
+Europe,1880,pri,27,16,43.682,56.948,13,10
+Europe,1880,sec,27,12,0.685,0.984,0,0
+Europe,1880,ter,27,16,0.200,0.263,0,0
+Europe,1885,pri,27,17,57.711,59.407,15,12
+Europe,1885,sec,27,14,0.859,1.080,0,0
+Europe,1885,ter,27,18,0.234,0.366,0,0
+Europe,1890,pri,27,20,55.860,62.116,15,12
+Europe,1890,sec,27,17,1.095,1.217,0,0
+Europe,1890,ter,27,19,0.288,0.397,0,0
+Europe,1895,pri,27,16,60.588,63.420,17,11
+Europe,1895,sec,27,18,1.244,1.529,0,0
+Europe,1895,ter,27,20,0.286,0.379,0,0
+Europe,1900,pri,27,21,60.322,61.045,18,15
+Europe,1900,sec,27,18,1.549,1.685,0,0
+Europe,1900,ter,27,20,0.397,0.426,0,0
+Europe,1905,pri,27,17,64.639,71.138,18,13
+Europe,1905,sec,27,18,1.985,2.225,0,0
+Europe,1905,ter,27,20,0.390,0.400,0,0
+Europe,1910,pri,27,23,77.689,78.853,21,19
+Europe,1910,sec,27,18,2.397,2.557,0,0
+Europe,1910,ter,27,20,0.392,0.465,0,0
+Europe,1915,pri,27,16,76.222,77.821,20,12
+Europe,1915,sec,27,18,2.948,2.896,0,0
+Europe,1915,ter,27,20,0.374,0.388,0,0
+Europe,1920,pri,27,24,79.084,87.223,20,19
+Europe,1920,sec,27,21,4.142,4.568,0,0
+Europe,1920,ter,27,24,0.500,0.645,0,0
+Europe,1925,pri,27,22,78.494,78.379,21,17
+Europe,1925,sec,27,22,5.270,5.313,0,0
+Europe,1925,ter,27,24,0.735,0.763,0,0
+Europe,1930,pri,27,27,87.857,87.857,24,24
+Europe,1930,sec,27,22,5.770,5.195,0,0
+Europe,1930,ter,27,24,0.872,0.941,0,0
+Europe,1935,pri,27,24,94.243,94.221,25,23
+Europe,1935,sec,27,21,6.157,5.960,0,0
+Europe,1935,ter,27,25,0.992,1.035,0,0
+Europe,1940,pri,27,25,91.433,91.433,25,23
+Europe,1940,sec,27,17,7.475,6.454,0,0
+Europe,1940,ter,27,22,1.136,1.096,0,0
+Europe,1945,pri,27,19,94.787,94.787,27,19
+Europe,1945,sec,27,21,10.292,10.156,0,0
+Europe,1945,ter,27,22,1.722,1.958,0,0
+Europe,1950,pri,27,27,100.000,100.000,27,27
+Europe,1950,sec,27,27,15.838,15.838,1,1
+Europe,1950,ter,27,26,1.708,1.737,0,0
+Europe,1955,pri,27,27,93.405,93.405,27,27
+Europe,1955,sec,27,27,20.581,20.581,1,1
+Europe,1955,ter,27,27,2.099,2.099,0,0
+Europe,1960,pri,27,27,93.000,93.000,27,27
+Europe,1960,sec,27,27,43.000,43.000,9,9
+Europe,1960,ter,27,27,7.200,7.200,0,0
+Europe,1965,pri,27,27,93.367,93.367,27,27
+Europe,1965,sec,27,27,45.439,45.439,12,12
+Europe,1965,ter,27,27,10.700,10.700,0,0
+Europe,1970,pri,27,27,94.000,94.000,27,27
+Europe,1970,sec,27,27,58.000,58.000,17,17
+Europe,1970,ter,27,27,13.500,13.500,0,0
+Europe,1975,pri,27,27,96.030,96.030,27,27
+Europe,1975,sec,27,27,70.714,70.714,22,22
+Europe,1975,ter,27,27,18.800,18.800,0,0
+Europe,1980,pri,27,27,96.000,96.000,27,27
+Europe,1980,sec,27,27,70.000,70.000,25,25
+Europe,1980,ter,27,27,20.900,20.900,0,0
+Europe,1985,pri,27,26,97.000,97.000,27,26
+Europe,1985,sec,27,26,78.389,78.694,25,24
+Europe,1985,ter,27,27,22.300,22.300,1,1
+Europe,1990,pri,27,27,93.000,93.000,27,27
+Europe,1990,sec,27,27,80.000,80.000,26,26
+Europe,1990,ter,27,26,30.200,30.500,1,1
+Europe,1995,pri,27,27,98.010,98.010,27,27
+Europe,1995,sec,27,27,91.000,91.000,26,26
+Europe,1995,ter,27,26,41.400,41.950,4,4
+Europe,2000,pri,27,27,100.000,100.000,27,27
+Europe,2000,sec,27,26,93.075,93.538,27,26
+Europe,2000,ter,27,25,50.000,50.000,14,14
+Europe,2005,pri,27,27,99.000,99.000,27,27
+Europe,2005,sec,27,26,95.795,95.897,27,26
+Europe,2005,ter,27,26,59.000,59.000,18,17
+Europe,2010,pri,27,26,100.000,100.000,27,26
+Europe,2010,sec,27,27,96.383,96.383,27,27
+Europe,2010,ter,27,26,64.000,64.000,23,22
+Latin America and the Caribbean,1820,pri,25,1,1.496,0.000,0,0
+Latin America and the Caribbean,1820,sec,25,1,0.000,0.000,0,0
+Latin America and the Caribbean,1820,ter,25,2,0.000,0.000,0,0
+Latin America and the Caribbean,1825,pri,25,1,1.859,0.000,0,0
+Latin America and the Caribbean,1825,sec,25,1,0.000,0.000,0,0
+Latin America and the Caribbean,1825,ter,25,3,0.000,0.000,0,0
+Latin America and the Caribbean,1830,pri,25,1,2.327,0.000,0,0
+Latin America and the Caribbean,1830,sec,25,1,0.000,0.000,0,0
+Latin America and the Caribbean,1830,ter,25,4,0.000,0.000,0,0
+Latin America and the Caribbean,1835,pri,25,2,2.863,3.969,0,0
+Latin America and the Caribbean,1835,sec,25,1,0.000,0.000,0,0
+Latin America and the Caribbean,1835,ter,25,4,0.000,0.000,0,0
+Latin America and the Caribbean,1840,pri,25,3,3.546,0.409,0,0
+Latin America and the Caribbean,1840,sec,25,1,0.000,0.000,0,0
+Latin America and the Caribbean,1840,ter,25,8,0.000,0.000,0,0
+Latin America and the Caribbean,1845,pri,25,3,4.376,0.479,0,0
+Latin America and the Caribbean,1845,sec,25,2,0.000,0.000,0,0
+Latin America and the Caribbean,1845,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1850,pri,25,4,5.320,4.677,0,0
+Latin America and the Caribbean,1850,sec,25,2,0.000,0.000,0,0
+Latin America and the Caribbean,1850,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1855,pri,25,5,6.455,11.050,0,0
+Latin America and the Caribbean,1855,sec,25,2,0.000,0.000,0,0
+Latin America and the Caribbean,1855,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1860,pri,25,5,8.174,14.056,0,0
+Latin America and the Caribbean,1860,sec,25,2,0.000,0.000,0,0
+Latin America and the Caribbean,1860,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1865,pri,25,6,9.995,16.422,0,0
+Latin America and the Caribbean,1865,sec,25,2,0.018,0.000,0,0
+Latin America and the Caribbean,1865,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1870,pri,25,9,12.169,20.918,0,0
+Latin America and the Caribbean,1870,sec,25,3,0.036,0.000,0,0
+Latin America and the Caribbean,1870,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1875,pri,25,8,14.740,20.632,0,0
+Latin America and the Caribbean,1875,sec,25,3,0.048,0.000,0,0
+Latin America and the Caribbean,1875,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1880,pri,25,13,17.319,17.319,2,2
+Latin America and the Caribbean,1880,sec,25,5,0.063,0.316,0,0
+Latin America and the Caribbean,1880,ter,25,10,0.000,0.000,0,0
+Latin America and the Caribbean,1885,pri,25,16,20.182,19.892,1,0
+Latin America and the Caribbean,1885,sec,25,12,0.082,0.503,0,0
+Latin America and the Caribbean,1885,ter,25,14,0.000,0.000,0,0
+Latin America and the Caribbean,1890,pri,25,22,26.555,26.886,3,3
+Latin America and the Caribbean,1890,sec,25,16,0.412,0.519,0,0
+Latin America and the Caribbean,1890,ter,25,15,0.000,0.000,0,0
+Latin America and the Caribbean,1895,pri,25,18,26.548,26.433,3,2
+Latin America and the Caribbean,1895,sec,25,18,0.434,0.504,0,0
+Latin America and the Caribbean,1895,ter,25,16,0.002,0.000,0,0
+Latin America and the Caribbean,1900,pri,25,21,26.540,30.334,4,4
+Latin America and the Caribbean,1900,sec,25,19,0.410,0.468,0,0
+Latin America and the Caribbean,1900,ter,25,16,0.008,0.084,0,0
+Latin America and the Caribbean,1905,pri,25,19,26.533,26.533,5,3
+Latin America and the Caribbean,1905,sec,25,19,0.381,0.381,0,0
+Latin America and the Caribbean,1905,ter,25,16,0.011,0.000,0,0
+Latin America and the Caribbean,1910,pri,25,24,33.164,33.287,7,7
+Latin America and the Caribbean,1910,sec,25,21,0.370,0.515,0,0
+Latin America and the Caribbean,1910,ter,25,18,0.016,0.070,0,0
+Latin America and the Caribbean,1915,pri,25,21,35.391,35.391,8,7
+Latin America and the Caribbean,1915,sec,25,22,0.426,0.535,0,0
+Latin America and the Caribbean,1915,ter,25,17,0.043,0.132,0,0
+Latin America and the Caribbean,1920,pri,25,24,37.603,38.355,9,9
+Latin America and the Caribbean,1920,sec,25,21,0.577,0.602,0,0
+Latin America and the Caribbean,1920,ter,25,17,0.140,0.167,0,0
+Latin America and the Caribbean,1925,pri,25,21,39.529,36.989,10,8
+Latin America and the Caribbean,1925,sec,25,21,0.702,0.702,0,0
+Latin America and the Caribbean,1925,ter,25,17,0.192,0.205,0,0
+Latin America and the Caribbean,1930,pri,25,23,45.003,51.730,12,12
+Latin America and the Caribbean,1930,sec,25,21,0.914,1.044,0,0
+Latin America and the Caribbean,1930,ter,25,18,0.212,0.244,0,0
+Latin America and the Caribbean,1935,pri,25,22,51.683,50.522,13,11
+Latin America and the Caribbean,1935,sec,25,21,1.343,1.550,0,0
+Latin America and the Caribbean,1935,ter,25,18,0.216,0.273,0,0
+Latin America and the Caribbean,1940,pri,25,24,57.722,57.254,16,15
+Latin America and the Caribbean,1940,sec,25,23,1.497,1.658,0,0
+Latin America and the Caribbean,1940,ter,25,17,0.256,0.310,0,0
+Latin America and the Caribbean,1945,pri,25,22,63.344,63.553,18,16
+Latin America and the Caribbean,1945,sec,25,23,2.025,2.383,0,0
+Latin America and the Caribbean,1945,ter,25,19,0.428,0.513,0,0
+Latin America and the Caribbean,1950,pri,25,24,68.496,67.441,17,16
+Latin America and the Caribbean,1950,sec,25,24,3.541,3.559,0,0
+Latin America and the Caribbean,1950,ter,25,24,0.546,0.581,0,0
+Latin America and the Caribbean,1955,pri,25,24,73.073,72.390,21,20
+Latin America and the Caribbean,1955,sec,25,24,4.715,4.829,0,0
+Latin America and the Caribbean,1955,ter,25,24,0.702,0.711,0,0
+Latin America and the Caribbean,1960,pri,25,24,76.648,71.615,23,22
+Latin America and the Caribbean,1960,sec,25,24,10.000,10.400,0,0
+Latin America and the Caribbean,1960,ter,25,24,1.700,2.050,0,0
+Latin America and the Caribbean,1965,pri,25,24,80.000,78.000,22,21
+Latin America and the Caribbean,1965,sec,25,24,14.000,14.692,0,0
+Latin America and the Caribbean,1965,ter,25,24,3.300,3.350,0,0
+Latin America and the Caribbean,1970,pri,25,24,79.000,79.000,23,22
+Latin America and the Caribbean,1970,sec,25,24,17.692,17.846,1,1
+Latin America and the Caribbean,1970,ter,25,24,5.500,5.600,0,0
+Latin America and the Caribbean,1975,pri,25,24,84.000,83.641,24,23
+Latin America and the Caribbean,1975,sec,25,24,27.600,27.800,2,2
+Latin America and the Caribbean,1975,ter,25,24,10.000,10.250,0,0
+Latin America and the Caribbean,1980,pri,25,24,87.000,86.625,24,23
+Latin America and the Caribbean,1980,sec,25,24,35.400,35.900,4,4
+Latin America and the Caribbean,1980,ter,25,24,13.200,13.600,0,0
+Latin America and the Caribbean,1985,pri,25,24,87.000,87.000,24,23
+Latin America and the Caribbean,1985,sec,25,24,38.125,38.313,8,8
+Latin America and the Caribbean,1985,ter,25,25,15.900,15.900,0,0
+Latin America and the Caribbean,1990,pri,25,25,90.000,90.000,24,24
+Latin America and the Caribbean,1990,sec,25,25,40.457,40.457,9,9
+Latin America and the Caribbean,1990,ter,25,25,17.400,17.400,0,0
+Latin America and the Caribbean,1995,pri,25,25,93.120,93.120,24,24
+Latin America and the Caribbean,1995,sec,25,25,48.060,48.060,12,12
+Latin America and the Caribbean,1995,ter,25,25,17.200,17.200,0,0
+Latin America and the Caribbean,2000,pri,25,25,99.408,99.408,25,25
+Latin America and the Caribbean,2000,sec,25,23,68.486,68.774,22,22
+Latin America and the Caribbean,2000,ter,25,21,21.000,21.000,1,1
+Latin America and the Caribbean,2005,pri,25,24,100.000,100.000,25,24
+Latin America and the Caribbean,2005,sec,25,24,74.800,76.050,23,23
+Latin America and the Caribbean,2005,ter,25,23,25.000,25.000,3,3
+Latin America and the Caribbean,2010,pri,25,22,100.000,100.000,25,22
+Latin America and the Caribbean,2010,sec,25,22,81.219,79.464,24,22
+Latin America and the Caribbean,2010,ter,25,18,39.000,41.000,6,6
+Middle East and North Africa,1820,pri,13,0,0.008,,0,0
+Middle East and North Africa,1820,sec,13,0,0.000,,0,0
+Middle East and North Africa,1820,ter,13,0,0.000,,0,0
+Middle East and North Africa,1825,pri,13,0,0.011,,0,0
+Middle East and North Africa,1825,sec,13,0,0.000,,0,0
+Middle East and North Africa,1825,ter,13,0,0.000,,0,0
+Middle East and North Africa,1830,pri,13,0,0.015,,0,0
+Middle East and North Africa,1830,sec,13,0,0.000,,0,0
+Middle East and North Africa,1830,ter,13,0,0.000,,0,0
+Middle East and North Africa,1835,pri,13,0,0.020,,0,0
+Middle East and North Africa,1835,sec,13,0,0.000,,0,0
+Middle East and North Africa,1835,ter,13,0,0.000,,0,0
+Middle East and North Africa,1840,pri,13,0,0.027,,0,0
+Middle East and North Africa,1840,sec,13,0,0.000,,0,0
+Middle East and North Africa,1840,ter,13,1,0.000,0.110,0,0
+Middle East and North Africa,1845,pri,13,0,0.037,,0,0
+Middle East and North Africa,1845,sec,13,0,0.000,,0,0
+Middle East and North Africa,1845,ter,13,1,0.000,0.220,0,0
+Middle East and North Africa,1850,pri,13,0,0.050,,0,0
+Middle East and North Africa,1850,sec,13,0,0.000,,0,0
+Middle East and North Africa,1850,ter,13,0,0.000,,0,0
+Middle East and North Africa,1855,pri,13,0,0.068,,0,0
+Middle East and North Africa,1855,sec,13,0,0.001,,0,0
+Middle East and North Africa,1855,ter,13,0,0.000,,0,0
+Middle East and North Africa,1860,pri,13,1,0.093,3.608,0,0
+Middle East and North Africa,1860,sec,13,0,0.001,,0,0
+Middle East and North Africa,1860,ter,13,0,0.000,,0,0
+Middle East and North Africa,1865,pri,13,1,0.127,5.718,0,0
+Middle East and North Africa,1865,sec,13,0,0.002,,0,0
+Middle East and North Africa,1865,ter,13,0,0.000,,0,0
+Middle East and North Africa,1870,pri,13,1,0.172,6.112,0,0
+Middle East and North Africa,1870,sec,13,0,0.002,,0,0
+Middle East and North Africa,1870,ter,13,0,0.000,,0,0
+Middle East and North Africa,1875,pri,13,1,0.234,7.642,0,0
+Middle East and North Africa,1875,sec,13,1,0.004,0.345,0,0
+Middle East and North Africa,1875,ter,13,0,0.000,,0,0
+Middle East and North Africa,1880,pri,13,2,0.318,15.903,0,0
+Middle East and North Africa,1880,sec,13,1,0.005,0.429,0,0
+Middle East and North Africa,1880,ter,13,0,0.000,,0,0
+Middle East and North Africa,1885,pri,13,1,0.432,9.465,0,0
+Middle East and North Africa,1885,sec,13,1,0.007,0.383,0,0
+Middle East and North Africa,1885,ter,13,1,0.000,0.085,0,0
+Middle East and North Africa,1890,pri,13,2,0.586,27.921,0,0
+Middle East and North Africa,1890,sec,13,1,0.011,0.401,0,0
+Middle East and North Africa,1890,ter,13,1,0.000,0.056,0,0
+Middle East and North Africa,1895,pri,13,1,0.796,11.869,1,0
+Middle East and North Africa,1895,sec,13,1,0.016,0.418,0,0
+Middle East and North Africa,1895,ter,13,2,0.000,0.004,0,0
+Middle East and North Africa,1900,pri,13,2,1.086,36.070,1,1
+Middle East and North Africa,1900,sec,13,1,0.025,0.448,0,0
+Middle East and North Africa,1900,ter,13,2,0.000,0.046,0,0
+Middle East and North Africa,1905,pri,13,3,1.495,12.978,1,1
+Middle East and North Africa,1905,sec,13,2,0.037,1.042,0,0
+Middle East and North Africa,1905,ter,13,2,0.000,0.053,0,0
+Middle East and North Africa,1910,pri,13,4,4.545,12.529,1,1
+Middle East and North Africa,1910,sec,13,2,0.065,1.368,0,0
+Middle East and North Africa,1910,ter,13,2,0.000,0.078,0,0
+Middle East and North Africa,1915,pri,13,4,6.188,17.144,1,1
+Middle East and North Africa,1915,sec,13,1,0.112,0.027,0,0
+Middle East and North Africa,1915,ter,13,2,0.000,0.021,0,0
+Middle East and North Africa,1920,pri,13,7,8.374,11.852,1,1
+Middle East and North Africa,1920,sec,13,4,0.152,0.422,0,0
+Middle East and North Africa,1920,ter,13,4,0.000,0.125,0,0
+Middle East and North Africa,1925,pri,13,7,8.247,14.265,1,1
+Middle East and North Africa,1925,sec,13,6,0.394,0.647,0,0
+Middle East and North Africa,1925,ter,13,6,0.022,0.096,0,0
+Middle East and North Africa,1930,pri,13,9,8.121,17.508,1,1
+Middle East and North Africa,1930,sec,13,8,0.411,0.715,0,0
+Middle East and North Africa,1930,ter,13,6,0.036,0.108,0,0
+Middle East and North Africa,1935,pri,13,8,9.612,17.263,1,1
+Middle East and North Africa,1935,sec,13,8,0.813,0.942,0,0
+Middle East and North Africa,1935,ter,13,8,0.064,0.082,0,0
+Middle East and North Africa,1940,pri,13,10,13.519,24.524,1,1
+Middle East and North Africa,1940,sec,13,7,0.921,1.133,0,0
+Middle East and North Africa,1940,ter,13,8,0.090,0.175,0,0
+Middle East and North Africa,1945,pri,13,10,16.887,17.803,1,1
+Middle East and North Africa,1945,sec,13,12,1.024,1.075,0,0
+Middle East and North Africa,1945,ter,13,10,0.130,0.149,0,0
+Middle East and North Africa,1950,pri,13,12,24.192,29.333,3,3
+Middle East and North Africa,1950,sec,13,13,2.932,2.932,0,0
+Middle East and North Africa,1950,ter,13,7,0.192,0.267,0,0
+Middle East and North Africa,1955,pri,13,13,30.750,30.750,5,5
+Middle East and North Africa,1955,sec,13,13,4.519,4.519,0,0
+Middle East and North Africa,1955,ter,13,7,0.323,0.335,0,0
+Middle East and North Africa,1960,pri,13,13,50.160,50.160,7,7
+Middle East and North Africa,1960,sec,13,13,10.000,10.000,0,0
+Middle East and North Africa,1960,ter,13,13,0.900,0.900,0,0
+Middle East and North Africa,1965,pri,13,13,58.000,58.000,10,10
+Middle East and North Africa,1965,sec,13,13,17.000,17.000,0,0
+Middle East and North Africa,1965,ter,13,13,1.800,1.800,0,0
+Middle East and North Africa,1970,pri,13,13,67.000,67.000,11,11
+Middle East and North Africa,1970,sec,13,13,21.214,21.214,1,1
+Middle East and North Africa,1970,ter,13,13,3.100,3.100,0,0
+Middle East and North Africa,1975,pri,13,13,77.613,77.613,11,11
+Middle East and North Africa,1975,sec,13,13,34.400,34.400,2,2
+Middle East and North Africa,1975,ter,13,13,6.300,6.300,0,0
+Middle East and North Africa,1980,pri,13,13,83.000,83.000,12,12
+Middle East and North Africa,1980,sec,13,13,40.000,40.000,4,4
+Middle East and North Africa,1980,ter,13,13,6.200,6.200,0,0
+Middle East and North Africa,1985,pri,13,13,86.000,86.000,13,13
+Middle East and North Africa,1985,sec,13,12,45.000,44.500,5,4
+Middle East and North Africa,1985,ter,13,13,8.900,8.900,0,0
+Middle East and North Africa,1990,pri,13,13,94.000,94.000,13,13
+Middle East and North Africa,1990,sec,13,12,47.000,46.500,6,5
+Middle East and North Africa,1990,ter,13,13,13.702,13.702,0,0
+Middle East and North Africa,1995,pri,13,13,92.000,92.000,13,13
+Middle East and North Africa,1995,sec,13,13,53.320,53.320,8,8
+Middle East and North Africa,1995,ter,13,13,17.100,17.100,0,0
+Middle East and North Africa,2000,pri,13,12,97.000,96.277,13,12
+Middle East and North Africa,2000,sec,13,11,70.320,60.186,8,6
+Middle East and North Africa,2000,ter,13,13,19.000,19.000,1,1
+Middle East and North Africa,2005,pri,13,12,100.000,100.000,13,12
+Middle East and North Africa,2005,sec,13,12,77.000,74.449,10,9
+Middle East and North Africa,2005,ter,13,13,23.000,23.000,1,1
+Middle East and North Africa,2010,pri,13,10,100.000,100.000,13,10
+Middle East and North Africa,2010,sec,13,10,76.093,75.273,12,9
+Middle East and North Africa,2010,ter,13,10,33.000,34.500,2,1
+Northern America,1820,pri,2,0,49.123,,1,0
+Northern America,1820,sec,2,0,1.945,,0,0
+Northern America,1820,ter,2,0,0.225,,0,0
+Northern America,1825,pri,2,1,51.231,42.945,1,0
+Northern America,1825,sec,2,0,2.359,,0,0
+Northern America,1825,ter,2,0,0.276,,0,0
+Northern America,1830,pri,2,1,57.771,53.368,2,1
+Northern America,1830,sec,2,0,2.858,,0,0
+Northern America,1830,ter,2,1,0.337,0.674,0,0
+Northern America,1835,pri,2,1,60.073,55.382,2,1
+Northern America,1835,sec,2,0,3.456,,0,0
+Northern America,1835,ter,2,1,0.280,0.561,0,0
+Northern America,1840,pri,2,1,63.501,59.727,2,1
+Northern America,1840,sec,2,0,4.171,,0,0
+Northern America,1840,ter,2,1,0.267,0.534,0,0
+Northern America,1845,pri,2,1,69.848,70.000,2,1
+Northern America,1845,sec,2,0,5.023,,0,0
+Northern America,1845,ter,2,1,0.222,0.444,0,0
+Northern America,1850,pri,2,1,76.071,80.124,2,1
+Northern America,1850,sec,2,1,6.032,10.868,0,0
+Northern America,1850,ter,2,1,0.208,0.416,0,0
+Northern America,1855,pri,2,1,81.132,88.029,2,1
+Northern America,1855,sec,2,0,6.512,,0,0
+Northern America,1855,ter,2,1,0.258,0.516,0,0
+Northern America,1860,pri,2,1,86.902,97.464,2,1
+Northern America,1860,sec,2,0,7.030,,0,0
+Northern America,1860,ter,2,1,0.313,0.626,0,0
+Northern America,1865,pri,2,2,88.204,88.204,2,2
+Northern America,1865,sec,2,1,7.596,2.366,0,0
+Northern America,1865,ter,2,2,0.349,0.349,0,0
+Northern America,1870,pri,2,2,90.936,90.936,2,2
+Northern America,1870,sec,2,2,8.065,8.065,0,0
+Northern America,1870,ter,2,2,0.400,0.400,0,0
+Northern America,1875,pri,2,2,92.292,92.292,2,2
+Northern America,1875,sec,2,2,8.155,8.155,0,0
+Northern America,1875,ter,2,2,0.541,0.541,0,0
+Northern America,1880,pri,2,2,91.818,91.818,2,2
+Northern America,1880,sec,2,2,9.574,9.574,0,0
+Northern America,1880,ter,2,2,0.786,0.786,0,0
+Northern America,1885,pri,2,2,93.639,93.639,2,2
+Northern America,1885,sec,2,2,8.553,8.553,0,0
+Northern America,1885,ter,2,2,1.223,1.223,0,0
+Northern America,1890,pri,2,2,95.274,95.274,2,2
+Northern America,1890,sec,2,2,9.147,9.147,0,0
+Northern America,1890,ter,2,2,1.901,1.901,0,0
+Northern America,1895,pri,2,2,96.215,96.215,2,2
+Northern America,1895,sec,2,2,10.274,10.274,0,0
+Northern America,1895,ter,2,2,2.406,2.406,0,0
+Northern America,1900,pri,2,2,97.918,97.918,2,2
+Northern America,1900,sec,2,2,10.836,10.836,0,0
+Northern America,1900,ter,2,2,2.956,2.956,0,0
+Northern America,1905,pri,2,2,95.198,95.198,2,2
+Northern America,1905,sec,2,2,11.108,11.108,0,0
+Northern America,1905,ter,2,2,2.913,2.913,0,0
+Northern America,1910,pri,2,2,96.190,96.190,2,2
+Northern America,1910,sec,2,2,11.696,11.696,0,0
+Northern America,1910,ter,2,2,3.174,3.174,0,0
+Northern America,1915,pri,2,2,94.089,94.089,2,2
+Northern America,1915,sec,2,2,13.374,13.374,0,0
+Northern America,1915,ter,2,2,3.341,3.341,0,0
+Northern America,1920,pri,2,2,99.187,99.187,2,2
+Northern America,1920,sec,2,2,14.885,14.885,0,0
+Northern America,1920,ter,2,2,4.133,4.133,0,0
+Northern America,1925,pri,2,2,100.000,100.000,2,2
+Northern America,1925,sec,2,2,21.497,21.497,0,0
+Northern America,1925,ter,2,2,5.044,5.044,0,0
+Northern America,1930,pri,2,2,100.000,100.000,2,2
+Northern America,1930,sec,2,2,29.414,29.414,0,0
+Northern America,1930,ter,2,2,5.811,5.811,0,0
+Northern America,1935,pri,2,2,100.000,100.000,2,2
+Northern America,1935,sec,2,2,32.191,32.191,0,0
+Northern America,1935,ter,2,2,5.845,5.845,0,0
+Northern America,1940,pri,2,2,99.487,99.487,2,2
+Northern America,1940,sec,2,2,32.893,32.893,0,0
+Northern America,1940,ter,2,2,6.077,6.077,0,0
+Northern America,1945,pri,2,2,95.012,95.012,2,2
+Northern America,1945,sec,2,2,33.002,33.002,0,0
+Northern America,1945,ter,2,2,8.778,8.778,0,0
+Northern America,1950,pri,2,2,96.526,96.526,2,2
+Northern America,1950,sec,2,2,24.817,24.817,0,0
+Northern America,1950,ter,2,2,11.041,11.041,0,0
+Northern America,1955,pri,2,2,98.146,98.146,2,2
+Northern America,1955,sec,2,2,28.854,28.854,0,0
+Northern America,1955,ter,2,2,8.555,8.555,0,0
+Northern America,1960,pri,2,2,86.500,86.500,2,2
+Northern America,1960,sec,2,2,59.244,59.244,1,1
+Northern America,1960,ter,2,2,24.050,24.050,0,0
+Northern America,1965,pri,2,2,82.459,82.459,2,2
+Northern America,1965,sec,2,2,65.510,65.510,2,2
+Northern America,1965,ter,2,2,33.100,33.100,0,0
+Northern America,1970,pri,2,2,93.959,93.959,2,2
+Northern America,1970,sec,2,2,69.529,69.529,2,2
+Northern America,1970,ter,2,2,42.000,42.000,0,0
+Northern America,1975,pri,2,2,81.302,81.302,2,2
+Northern America,1975,sec,2,2,81.591,81.591,2,2
+Northern America,1975,ter,2,2,48.300,48.300,1,1
+Northern America,1980,pri,2,2,93.895,93.895,2,2
+Northern America,1980,sec,2,2,81.587,81.587,2,2
+Northern America,1980,ter,2,2,49.050,49.050,1,1
+Northern America,1985,pri,2,2,96.500,96.500,2,2
+Northern America,1985,sec,2,2,90.500,90.500,2,2
+Northern America,1985,ter,2,2,64.900,64.900,2,2
+Northern America,1990,pri,2,2,98.000,98.000,2,2
+Northern America,1990,sec,2,2,85.500,85.500,2,2
+Northern America,1990,ter,2,2,84.950,84.950,2,2
+Northern America,1995,pri,2,2,94.768,94.768,2,2
+Northern America,1995,sec,2,2,89.428,89.428,2,2
+Northern America,1995,ter,2,2,86.150,86.150,2,2
+Northern America,2000,pri,2,2,99.500,99.500,2,2
+Northern America,2000,sec,2,1,91.504,87.000,2,1
+Northern America,2000,ter,2,2,63.500,63.500,2,2
+Northern America,2005,pri,2,1,99.602,100.000,2,1
+Northern America,2005,sec,2,1,92.998,89.000,2,1
+Northern America,2005,ter,2,2,71.500,71.500,2,2
+Northern America,2010,pri,2,1,99.194,99.000,2,1
+Northern America,2010,sec,2,1,92.398,87.000,2,1
+Northern America,2010,ter,2,1,80.800,93.000,2,1
+Oceania,1820,pri,3,0,35.160,,1,0
+Oceania,1820,sec,3,0,0.000,,0,0
+Oceania,1820,ter,3,0,0.000,,0,0
+Oceania,1825,pri,3,0,37.718,,1,0
+Oceania,1825,sec,3,0,0.000,,0,0
+Oceania,1825,ter,3,0,0.000,,0,0
+Oceania,1830,pri,3,0,40.348,,1,0
+Oceania,1830,sec,3,0,0.002,,0,0
+Oceania,1830,ter,3,0,0.000,,0,0
+Oceania,1835,pri,3,0,43.037,,1,0
+Oceania,1835,sec,3,0,0.002,,0,0
+Oceania,1835,ter,3,0,0.000,,0,0
+Oceania,1840,pri,3,0,45.770,,1,0
+Oceania,1840,sec,3,0,0.003,,0,0
+Oceania,1840,ter,3,0,0.000,,0,0
+Oceania,1845,pri,3,0,48.531,,1,0
+Oceania,1845,sec,3,0,0.005,,0,0
+Oceania,1845,ter,3,0,0.000,,0,0
+Oceania,1850,pri,3,0,51.304,,2,0
+Oceania,1850,sec,3,0,0.027,,0,0
+Oceania,1850,ter,3,0,0.000,,0,0
+Oceania,1855,pri,3,0,54.072,,2,0
+Oceania,1855,sec,3,0,0.045,,0,0
+Oceania,1855,ter,3,0,0.000,,0,0
+Oceania,1860,pri,3,1,56.818,56.818,2,1
+Oceania,1860,sec,3,0,0.072,,0,0
+Oceania,1860,ter,3,0,0.000,,0,0
+Oceania,1865,pri,3,0,66.644,,2,0
+Oceania,1865,sec,3,0,0.112,,0,0
+Oceania,1865,ter,3,0,0.000,,0,0
+Oceania,1870,pri,3,1,76.469,76.469,2,1
+Oceania,1870,sec,3,0,0.173,,0,0
+Oceania,1870,ter,3,0,0.041,,0,0
+Oceania,1875,pri,3,1,81.637,81.637,2,1
+Oceania,1875,sec,3,0,0.264,,0,0
+Oceania,1875,ter,3,1,0.066,0.324,0,0
+Oceania,1880,pri,3,2,99.698,99.849,2,2
+Oceania,1880,sec,3,1,0.398,2.010,0,0
+Oceania,1880,ter,3,1,0.103,0.279,0,0
+Oceania,1885,pri,3,1,98.389,100.000,2,1
+Oceania,1885,sec,3,1,0.594,2.740,0,0
+Oceania,1885,ter,3,1,0.159,0.493,0,0
+Oceania,1890,pri,3,2,96.778,97.608,2,2
+Oceania,1890,sec,3,1,0.881,1.664,0,0
+Oceania,1890,ter,3,1,0.242,0.568,0,0
+Oceania,1895,pri,3,1,94.695,94.695,2,1
+Oceania,1895,sec,3,1,1.297,1.579,0,0
+Oceania,1895,ter,3,1,0.363,0.564,0,0
+Oceania,1900,pri,3,2,95.661,97.830,2,2
+Oceania,1900,sec,3,1,1.505,1.505,0,0
+Oceania,1900,ter,3,1,0.538,0.554,0,0
+Oceania,1905,pri,3,1,99.270,99.270,2,1
+Oceania,1905,sec,3,1,2.754,3.197,0,0
+Oceania,1905,ter,3,2,0.606,0.698,0,0
+Oceania,1910,pri,3,2,100.000,100.000,2,2
+Oceania,1910,sec,3,1,3.623,3.623,0,0
+Oceania,1910,ter,3,2,0.867,0.876,0,0
+Oceania,1915,pri,3,1,100.000,100.000,2,1
+Oceania,1915,sec,3,1,4.562,4.562,0,0
+Oceania,1915,ter,3,2,0.866,0.977,0,0
+Oceania,1920,pri,3,2,100.000,100.000,2,2
+Oceania,1920,sec,3,1,7.239,7.239,0,0
+Oceania,1920,ter,3,2,1.857,1.907,0,0
+Oceania,1925,pri,3,1,100.000,100.000,2,1
+Oceania,1925,sec,3,1,8.938,8.938,0,0
+Oceania,1925,ter,3,2,1.650,1.785,0,0
+Oceania,1930,pri,3,3,91.850,91.850,2,2
+Oceania,1930,sec,3,2,10.602,12.991,0,0
+Oceania,1930,ter,3,2,1.855,2.137,0,0
+Oceania,1935,pri,3,2,93.416,67.780,2,1
+Oceania,1935,sec,3,2,12.928,14.472,0,0
+Oceania,1935,ter,3,2,2.010,2.050,0,0
+Oceania,1940,pri,3,2,90.383,71.299,3,2
+Oceania,1940,sec,3,2,13.724,17.167,0,0
+Oceania,1940,ter,3,2,2.469,2.663,0,0
+Oceania,1945,pri,3,2,95.164,82.477,3,2
+Oceania,1945,sec,3,2,16.307,21.045,0,0
+Oceania,1945,ter,3,3,3.522,3.522,0,0
+Oceania,1950,pri,3,3,95.396,95.396,3,3
+Oceania,1950,sec,3,3,17.286,17.286,0,0
+Oceania,1950,ter,3,3,4.624,4.624,0,0
+Oceania,1955,pri,3,3,94.432,94.432,3,3
+Oceania,1955,sec,3,3,23.524,23.524,0,0
+Oceania,1955,ter,3,3,4.218,4.218,0,0
+Oceania,1960,pri,3,3,77.000,77.000,3,3
+Oceania,1960,sec,3,3,46.310,46.310,1,1
+Oceania,1960,ter,3,3,13.100,13.100,0,0
+Oceania,1965,pri,3,3,78.000,78.000,3,3
+Oceania,1965,sec,3,3,56.299,56.299,2,2
+Oceania,1965,ter,3,3,14.600,14.600,0,0
+Oceania,1970,pri,3,3,91.304,91.304,3,3
+Oceania,1970,sec,3,3,74.460,74.460,2,2
+Oceania,1970,ter,3,3,16.600,16.600,0,0
+Oceania,1975,pri,3,3,100.000,100.000,3,3
+Oceania,1975,sec,3,3,79.000,79.000,3,3
+Oceania,1975,ter,3,3,24.000,24.000,0,0
+Oceania,1980,pri,3,3,100.000,100.000,3,3
+Oceania,1980,sec,3,3,76.000,76.000,3,3
+Oceania,1980,ter,3,3,25.400,25.400,0,0
+Oceania,1985,pri,3,3,100.000,100.000,3,3
+Oceania,1985,sec,3,3,83.000,83.000,2,2
+Oceania,1985,ter,3,3,27.700,27.700,0,0
+Oceania,1990,pri,3,3,100.000,100.000,3,3
+Oceania,1990,sec,3,3,78.000,78.000,3,3
+Oceania,1990,ter,3,3,35.500,35.500,0,0
+Oceania,1995,pri,3,3,99.849,99.849,3,3
+Oceania,1995,sec,3,3,89.000,89.000,3,3
+Oceania,1995,ter,3,3,58.200,58.200,2,2
+Oceania,2000,pri,3,3,96.030,96.030,3,3
+Oceania,2000,sec,3,3,92.000,92.000,3,3
+Oceania,2000,ter,3,2,65.000,65.500,2,2
+Oceania,2005,pri,3,3,97.000,97.000,3,3
+Oceania,2005,sec,3,2,93.500,94.254,3,2
+Oceania,2005,ter,3,3,71.000,71.000,2,2
+Oceania,2010,pri,3,3,97.970,97.970,3,3
+Oceania,2010,sec,3,3,95.000,95.000,3,3
+Oceania,2010,ter,3,3,80.000,80.000,3,3
+South-eastern Asia,1820,pri,6,0,0.007,,0,0
+South-eastern Asia,1820,sec,6,0,0.000,,0,0
+South-eastern Asia,1820,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1825,pri,6,0,0.042,,0,0
+South-eastern Asia,1825,sec,6,0,0.000,,0,0
+South-eastern Asia,1825,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1830,pri,6,0,0.057,,0,0
+South-eastern Asia,1830,sec,6,0,0.000,,0,0
+South-eastern Asia,1830,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1835,pri,6,0,0.079,,0,0
+South-eastern Asia,1835,sec,6,0,0.000,,0,0
+South-eastern Asia,1835,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1840,pri,6,0,0.109,,0,0
+South-eastern Asia,1840,sec,6,0,0.000,,0,0
+South-eastern Asia,1840,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1845,pri,6,0,0.150,,0,0
+South-eastern Asia,1845,sec,6,0,0.000,,0,0
+South-eastern Asia,1845,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1850,pri,6,0,0.207,,0,0
+South-eastern Asia,1850,sec,6,0,0.000,,0,0
+South-eastern Asia,1850,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1855,pri,6,0,0.284,,0,0
+South-eastern Asia,1855,sec,6,0,0.000,,0,0
+South-eastern Asia,1855,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1860,pri,6,0,0.392,,0,0
+South-eastern Asia,1860,sec,6,0,0.000,,0,0
+South-eastern Asia,1860,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1865,pri,6,0,0.539,,0,0
+South-eastern Asia,1865,sec,6,0,0.001,,0,0
+South-eastern Asia,1865,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1870,pri,6,1,0.741,7.427,0,0
+South-eastern Asia,1870,sec,6,0,0.001,,0,0
+South-eastern Asia,1870,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1875,pri,6,1,1.049,0.472,0,0
+South-eastern Asia,1875,sec,6,1,0.002,0.004,0,0
+South-eastern Asia,1875,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1880,pri,6,2,1.517,9.122,0,0
+South-eastern Asia,1880,sec,6,1,0.003,0.007,0,0
+South-eastern Asia,1880,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1885,pri,6,1,2.195,1.453,0,0
+South-eastern Asia,1885,sec,6,1,0.003,0.006,0,0
+South-eastern Asia,1885,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1890,pri,6,2,3.162,8.780,0,0
+South-eastern Asia,1890,sec,6,1,0.003,0.006,0,0
+South-eastern Asia,1890,ter,6,1,0.000,0.000,0,0
+South-eastern Asia,1895,pri,6,1,4.546,1.912,0,0
+South-eastern Asia,1895,sec,6,1,0.005,0.010,0,0
+South-eastern Asia,1895,ter,6,2,0.000,0.003,0,0
+South-eastern Asia,1900,pri,6,3,6.501,17.880,0,0
+South-eastern Asia,1900,sec,6,1,0.006,0.012,0,0
+South-eastern Asia,1900,ter,6,2,0.000,0.005,0,0
+South-eastern Asia,1905,pri,6,2,9.222,21.813,0,0
+South-eastern Asia,1905,sec,6,3,0.046,0.021,0,0
+South-eastern Asia,1905,ter,6,2,0.005,0.011,0,0
+South-eastern Asia,1910,pri,6,4,12.932,18.793,1,1
+South-eastern Asia,1910,sec,6,4,0.141,0.141,0,0
+South-eastern Asia,1910,ter,6,2,0.000,0.007,0,0
+South-eastern Asia,1915,pri,6,3,15.813,27.192,1,1
+South-eastern Asia,1915,sec,6,4,0.193,0.296,0,0
+South-eastern Asia,1915,ter,6,2,0.013,0.026,0,0
+South-eastern Asia,1920,pri,6,4,19.180,20.511,1,1
+South-eastern Asia,1920,sec,6,4,0.561,0.845,0,0
+South-eastern Asia,1920,ter,6,4,0.018,0.018,0,0
+South-eastern Asia,1925,pri,6,4,24.473,34.591,1,1
+South-eastern Asia,1925,sec,6,3,0.761,0.922,0,0
+South-eastern Asia,1925,ter,6,4,0.034,0.046,0,0
+South-eastern Asia,1930,pri,6,5,30.563,25.587,2,2
+South-eastern Asia,1930,sec,6,5,1.060,1.305,0,0
+South-eastern Asia,1930,ter,6,4,0.050,0.051,0,0
+South-eastern Asia,1935,pri,6,5,30.186,17.117,2,2
+South-eastern Asia,1935,sec,6,5,1.703,2.300,0,0
+South-eastern Asia,1935,ter,6,4,0.093,0.093,0,0
+South-eastern Asia,1940,pri,6,4,38.486,59.765,3,2
+South-eastern Asia,1940,sec,6,4,2.598,2.037,0,0
+South-eastern Asia,1940,ter,6,2,0.166,0.262,0,0
+South-eastern Asia,1945,pri,6,4,46.764,56.525,3,2
+South-eastern Asia,1945,sec,6,4,1.516,1.877,0,0
+South-eastern Asia,1945,ter,6,2,0.277,1.244,0,0
+South-eastern Asia,1950,pri,6,6,54.824,54.824,3,3
+South-eastern Asia,1950,sec,6,6,2.186,2.186,0,0
+South-eastern Asia,1950,ter,6,4,0.419,0.464,0,0
+South-eastern Asia,1955,pri,6,6,56.034,56.034,6,6
+South-eastern Asia,1955,sec,6,6,4.980,4.980,0,0
+South-eastern Asia,1955,ter,6,5,0.607,0.419,0,0
+South-eastern Asia,1960,pri,6,5,71.756,84.071,5,4
+South-eastern Asia,1960,sec,6,5,6.571,7.143,0,0
+South-eastern Asia,1960,ter,6,5,1.350,1.500,0,0
+South-eastern Asia,1965,pri,6,5,65.640,71.000,5,4
+South-eastern Asia,1965,sec,6,5,10.457,10.714,0,0
+South-eastern Asia,1965,ter,6,5,1.750,2.000,0,0
+South-eastern Asia,1970,pri,6,5,71.264,75.551,6,5
+South-eastern Asia,1970,sec,6,5,14.300,15.000,0,0
+South-eastern Asia,1970,ter,6,5,2.500,2.800,0,0
+South-eastern Asia,1975,pri,6,5,73.776,75.551,6,5
+South-eastern Asia,1975,sec,6,5,16.857,17.000,0,0
+South-eastern Asia,1975,ter,6,5,2.750,3.100,0,0
+South-eastern Asia,1980,pri,6,5,89.058,90.115,6,5
+South-eastern Asia,1980,sec,6,5,21.620,24.596,0,0
+South-eastern Asia,1980,ter,6,5,4.700,5.100,0,0
+South-eastern Asia,1985,pri,6,5,91.647,95.000,6,5
+South-eastern Asia,1985,sec,6,5,28.521,37.000,2,2
+South-eastern Asia,1985,ter,6,5,6.200,6.500,0,0
+South-eastern Asia,1990,pri,6,6,95.500,95.500,6,6
+South-eastern Asia,1990,sec,6,6,30.615,30.615,2,2
+South-eastern Asia,1990,ter,6,6,8.200,8.200,0,0
+South-eastern Asia,1995,pri,6,5,87.695,91.000,6,5
+South-eastern Asia,1995,sec,6,5,49.885,52.250,3,3
+South-eastern Asia,1995,ter,6,5,10.850,11.100,0,0
+South-eastern Asia,2000,pri,6,6,97.745,97.745,6,6
+South-eastern Asia,2000,sec,6,6,56.415,56.415,4,4
+South-eastern Asia,2000,ter,6,6,20.500,20.500,0,0
+South-eastern Asia,2005,pri,6,6,100.000,100.000,6,6
+South-eastern Asia,2005,sec,6,6,62.865,62.865,4,4
+South-eastern Asia,2005,ter,6,6,23.000,23.000,0,0
+South-eastern Asia,2010,pri,6,5,100.000,100.000,6,5
+South-eastern Asia,2010,sec,6,6,70.935,70.935,4,4
+South-eastern Asia,2010,ter,6,6,26.500,26.500,1,1
+Southern Asia,1820,pri,6,0,0.024,,0,0
+Southern Asia,1820,sec,6,0,0.000,,0,0
+Southern Asia,1820,ter,6,0,0.000,,0,0
+Southern Asia,1825,pri,6,0,0.032,,0,0
+Southern Asia,1825,sec,6,0,0.000,,0,0
+Southern Asia,1825,ter,6,0,0.000,,0,0
+Southern Asia,1830,pri,6,1,0.042,4.844,0,0
+Southern Asia,1830,sec,6,0,0.000,,0,0
+Southern Asia,1830,ter,6,0,0.000,,0,0
+Southern Asia,1835,pri,6,0,0.056,,0,0
+Southern Asia,1835,sec,6,0,0.000,,0,0
+Southern Asia,1835,ter,6,0,0.000,,0,0
+Southern Asia,1840,pri,6,1,0.074,4.453,0,0
+Southern Asia,1840,sec,6,0,0.000,,0,0
+Southern Asia,1840,ter,6,0,0.000,,0,0
+Southern Asia,1845,pri,6,0,0.098,,0,0
+Southern Asia,1845,sec,6,0,0.000,,0,0
+Southern Asia,1845,ter,6,0,0.000,,0,0
+Southern Asia,1850,pri,6,1,0.129,4.029,0,0
+Southern Asia,1850,sec,6,0,0.000,,0,0
+Southern Asia,1850,ter,6,0,0.000,,0,0
+Southern Asia,1855,pri,6,0,0.171,,0,0
+Southern Asia,1855,sec,6,0,0.000,,0,0
+Southern Asia,1855,ter,6,0,0.000,,0,0
+Southern Asia,1860,pri,6,2,0.225,3.211,0,0
+Southern Asia,1860,sec,6,0,0.001,,0,0
+Southern Asia,1860,ter,6,0,0.000,,0,0
+Southern Asia,1865,pri,6,0,0.297,,0,0
+Southern Asia,1865,sec,6,0,0.003,,0,0
+Southern Asia,1865,ter,6,0,0.000,,0,0
+Southern Asia,1870,pri,6,2,0.393,4.431,0,0
+Southern Asia,1870,sec,6,0,0.006,,0,0
+Southern Asia,1870,ter,6,0,0.000,,0,0
+Southern Asia,1875,pri,6,0,0.518,,0,0
+Southern Asia,1875,sec,6,0,0.010,,0,0
+Southern Asia,1875,ter,6,1,0.000,0.027,0,0
+Southern Asia,1880,pri,6,2,0.683,10.497,0,0
+Southern Asia,1880,sec,6,1,0.025,0.648,0,0
+Southern Asia,1880,ter,6,1,0.000,0.029,0,0
+Southern Asia,1885,pri,6,1,0.901,5.533,0,0
+Southern Asia,1885,sec,6,1,0.050,0.964,0,0
+Southern Asia,1885,ter,6,1,0.000,0.035,0,0
+Southern Asia,1890,pri,6,2,1.186,15.526,0,0
+Southern Asia,1890,sec,6,1,0.092,1.067,0,0
+Southern Asia,1890,ter,6,1,0.000,0.049,0,0
+Southern Asia,1895,pri,6,1,1.560,6.801,0,0
+Southern Asia,1895,sec,6,1,0.163,1.079,0,0
+Southern Asia,1895,ter,6,1,0.000,0.056,0,0
+Southern Asia,1900,pri,6,2,2.048,18.759,0,0
+Southern Asia,1900,sec,6,1,0.280,1.116,0,0
+Southern Asia,1900,ter,6,1,0.000,0.065,0,0
+Southern Asia,1905,pri,6,1,2.684,8.020,0,0
+Southern Asia,1905,sec,6,1,0.468,1.255,0,0
+Southern Asia,1905,ter,6,1,0.001,0.072,0,0
+Southern Asia,1910,pri,6,2,3.508,26.047,0,0
+Southern Asia,1910,sec,6,1,0.770,1.581,0,0
+Southern Asia,1910,ter,6,1,0.001,0.087,0,0
+Southern Asia,1915,pri,6,1,4.568,10.680,0,0
+Southern Asia,1915,sec,6,1,1.247,1.858,0,0
+Southern Asia,1915,ter,6,1,0.001,0.155,0,0
+Southern Asia,1920,pri,6,1,5.923,45.166,0,0
+Southern Asia,1920,sec,6,1,1.813,0.000,0,0
+Southern Asia,1920,ter,6,4,0.002,0.017,0,0
+Southern Asia,1925,pri,6,1,7.636,14.064,0,0
+Southern Asia,1925,sec,6,2,2.362,1.372,0,0
+Southern Asia,1925,ter,6,4,0.003,0.023,0,0
+Southern Asia,1930,pri,6,2,9.774,32.359,0,0
+Southern Asia,1930,sec,6,3,3.178,3.420,0,0
+Southern Asia,1930,ter,6,4,0.006,0.033,0,0
+Southern Asia,1935,pri,6,2,11.424,37.384,1,1
+Southern Asia,1935,sec,6,3,3.857,3.400,0,0
+Southern Asia,1935,ter,6,4,0.011,0.042,0,0
+Southern Asia,1940,pri,6,2,13.264,33.807,0,0
+Southern Asia,1940,sec,6,3,4.944,3.613,0,0
+Southern Asia,1940,ter,6,4,0.017,0.141,0,0
+Southern Asia,1945,pri,6,6,14.100,14.100,1,1
+Southern Asia,1945,sec,6,6,6.225,6.225,0,0
+Southern Asia,1945,ter,6,6,0.027,0.027,0,0
+Southern Asia,1950,pri,6,5,27.226,21.799,1,1
+Southern Asia,1950,sec,6,4,8.606,13.264,0,0
+Southern Asia,1950,ter,6,4,0.365,0.645,0,0
+Southern Asia,1955,pri,6,5,32.213,27.198,1,1
+Southern Asia,1955,sec,6,5,9.283,9.611,0,0
+Southern Asia,1955,ter,6,4,0.443,0.863,0,0
+Southern Asia,1960,pri,6,6,31.454,31.454,1,1
+Southern Asia,1960,sec,6,6,8.412,8.412,0,0
+Southern Asia,1960,ter,6,6,0.600,0.600,0,0
+Southern Asia,1965,pri,6,6,37.824,37.824,2,2
+Southern Asia,1965,sec,6,6,11.314,11.314,0,0
+Southern Asia,1965,ter,6,6,1.300,1.300,0,0
+Southern Asia,1970,pri,6,6,40.000,40.000,2,2
+Southern Asia,1970,sec,6,6,15.215,15.215,0,0
+Southern Asia,1970,ter,6,6,1.900,1.900,0,0
+Southern Asia,1975,pri,6,6,49.475,49.475,3,3
+Southern Asia,1975,sec,6,6,16.067,16.067,0,0
+Southern Asia,1975,ter,6,6,2.100,2.100,0,0
+Southern Asia,1980,pri,6,6,56.320,56.320,4,4
+Southern Asia,1980,sec,6,6,16.560,16.560,0,0
+Southern Asia,1980,ter,6,6,2.900,2.900,0,0
+Southern Asia,1985,pri,6,6,55.000,55.000,4,4
+Southern Asia,1985,sec,6,6,18.000,18.000,1,1
+Southern Asia,1985,ter,6,6,4.050,4.050,0,0
+Southern Asia,1990,pri,6,6,69.589,69.589,4,4
+Southern Asia,1990,sec,6,6,20.504,20.504,1,1
+Southern Asia,1990,ter,6,6,4.500,4.500,0,0
+Southern Asia,1995,pri,6,6,77.950,77.950,5,5
+Southern Asia,1995,sec,6,6,27.850,27.850,1,1
+Southern Asia,1995,ter,6,6,5.050,5.050,0,0
+Southern Asia,2000,pri,6,6,93.346,93.346,5,5
+Southern Asia,2000,sec,6,4,38.901,44.796,1,1
+Southern Asia,2000,ter,6,4,4.500,4.500,0,0
+Southern Asia,2005,pri,6,6,90.567,90.567,6,6
+Southern Asia,2005,sec,6,6,41.780,41.780,2,2
+Southern Asia,2005,ter,6,5,7.000,6.000,0,0
+Southern Asia,2010,pri,6,6,94.658,94.658,6,6
+Southern Asia,2010,sec,6,5,52.409,56.625,3,3
+Southern Asia,2010,ter,6,6,12.000,12.000,0,0
+Sub-Saharan Africa,1820,pri,24,0,0.012,,0,0
+Sub-Saharan Africa,1820,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1820,ter,24,0,0.000,,0,0
+Sub-Saharan Africa,1825,pri,24,0,0.015,,0,0
+Sub-Saharan Africa,1825,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1825,ter,24,0,0.000,,0,0
+Sub-Saharan Africa,1830,pri,24,0,0.023,,0,0
+Sub-Saharan Africa,1830,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1830,ter,24,0,0.000,,0,0
+Sub-Saharan Africa,1835,pri,24,0,0.031,,0,0
+Sub-Saharan Africa,1835,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1835,ter,24,0,0.000,,0,0
+Sub-Saharan Africa,1840,pri,24,0,0.041,,0,0
+Sub-Saharan Africa,1840,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1840,ter,24,0,0.000,,0,0
+Sub-Saharan Africa,1845,pri,24,0,0.054,,0,0
+Sub-Saharan Africa,1845,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1845,ter,24,0,0.000,,0,0
+Sub-Saharan Africa,1850,pri,24,0,0.070,,0,0
+Sub-Saharan Africa,1850,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1850,ter,24,1,0.000,0.000,0,0
+Sub-Saharan Africa,1855,pri,24,0,0.091,,0,0
+Sub-Saharan Africa,1855,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1855,ter,24,1,0.000,0.000,0,0
+Sub-Saharan Africa,1860,pri,24,0,0.118,,0,0
+Sub-Saharan Africa,1860,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1860,ter,24,1,0.000,0.000,0,0
+Sub-Saharan Africa,1865,pri,24,0,0.152,,0,0
+Sub-Saharan Africa,1865,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1865,ter,24,1,0.000,0.000,0,0
+Sub-Saharan Africa,1870,pri,24,2,0.196,17.940,0,0
+Sub-Saharan Africa,1870,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1870,ter,24,1,0.000,0.000,0,0
+Sub-Saharan Africa,1875,pri,24,0,0.253,,0,0
+Sub-Saharan Africa,1875,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1875,ter,24,2,0.000,0.003,0,0
+Sub-Saharan Africa,1880,pri,24,3,0.327,20.864,0,0
+Sub-Saharan Africa,1880,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1880,ter,24,2,0.000,0.006,0,0
+Sub-Saharan Africa,1885,pri,24,0,0.444,,0,0
+Sub-Saharan Africa,1885,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1885,ter,24,2,0.000,0.009,0,0
+Sub-Saharan Africa,1890,pri,24,5,0.653,11.800,0,0
+Sub-Saharan Africa,1890,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1890,ter,24,2,0.000,0.007,0,0
+Sub-Saharan Africa,1895,pri,24,1,0.995,7.784,0,0
+Sub-Saharan Africa,1895,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1895,ter,24,2,0.000,0.016,0,0
+Sub-Saharan Africa,1900,pri,24,8,1.319,13.746,0,0
+Sub-Saharan Africa,1900,sec,24,0,0.000,,0,0
+Sub-Saharan Africa,1900,ter,24,2,0.000,0.000,0,0
+Sub-Saharan Africa,1905,pri,24,1,2.116,15.231,0,0
+Sub-Saharan Africa,1905,sec,24,1,0.000,0.000,0,0
+Sub-Saharan Africa,1905,ter,24,2,0.000,0.000,0,0
+Sub-Saharan Africa,1910,pri,24,11,3.018,9.606,0,0
+Sub-Saharan Africa,1910,sec,24,1,0.000,0.000,0,0
+Sub-Saharan Africa,1910,ter,24,2,0.000,0.064,0,0
+Sub-Saharan Africa,1915,pri,24,3,3.222,14.729,1,0
+Sub-Saharan Africa,1915,sec,24,3,0.000,0.067,0,0
+Sub-Saharan Africa,1915,ter,24,2,0.000,0.062,0,0
+Sub-Saharan Africa,1920,pri,24,11,3.249,10.862,1,1
+Sub-Saharan Africa,1920,sec,24,4,0.005,0.052,0,0
+Sub-Saharan Africa,1920,ter,24,2,0.000,0.145,0,0
+Sub-Saharan Africa,1925,pri,24,5,4.365,6.069,2,1
+Sub-Saharan Africa,1925,sec,24,4,0.008,0.054,0,0
+Sub-Saharan Africa,1925,ter,24,2,0.000,0.232,0,0
+Sub-Saharan Africa,1930,pri,24,17,5.853,7.492,2,2
+Sub-Saharan Africa,1930,sec,24,7,0.028,0.135,0,0
+Sub-Saharan Africa,1930,ter,24,2,0.000,0.427,0,0
+Sub-Saharan Africa,1935,pri,24,13,8.902,4.723,3,1
+Sub-Saharan Africa,1935,sec,24,10,0.060,0.087,0,0
+Sub-Saharan Africa,1935,ter,24,2,0.000,0.422,0,0
+Sub-Saharan Africa,1940,pri,24,19,10.012,10.613,4,4
+Sub-Saharan Africa,1940,sec,24,8,0.132,0.122,0,0
+Sub-Saharan Africa,1940,ter,24,3,0.000,0.004,0,0
+Sub-Saharan Africa,1945,pri,24,14,20.331,23.907,4,2
+Sub-Saharan Africa,1945,sec,24,14,0.286,0.351,0,0
+Sub-Saharan Africa,1945,ter,24,4,0.000,0.014,0,0
+Sub-Saharan Africa,1950,pri,24,22,24.719,28.222,5,5
+Sub-Saharan Africa,1950,sec,24,21,0.642,0.632,0,0
+Sub-Saharan Africa,1950,ter,24,7,0.000,0.032,0,0
+Sub-Saharan Africa,1955,pri,24,22,35.847,38.353,5,5
+Sub-Saharan Africa,1955,sec,24,21,1.232,1.226,0,0
+Sub-Saharan Africa,1955,ter,24,9,0.000,0.061,0,0
+Sub-Saharan Africa,1960,pri,24,23,37.662,39.000,5,5
+Sub-Saharan Africa,1960,sec,24,23,2.000,2.000,0,0
+Sub-Saharan Africa,1960,ter,24,23,0.100,0.100,0,0
+Sub-Saharan Africa,1965,pri,24,23,44.402,47.747,10,10
+Sub-Saharan Africa,1965,sec,24,24,4.368,4.368,0,0
+Sub-Saharan Africa,1965,ter,24,23,0.250,0.200,0,0
+Sub-Saharan Africa,1970,pri,24,23,50.562,51.284,12,12
+Sub-Saharan Africa,1970,sec,24,23,7.000,7.000,0,0
+Sub-Saharan Africa,1970,ter,24,23,0.550,0.500,0,0
+Sub-Saharan Africa,1975,pri,24,23,55.885,56.589,13,13
+Sub-Saharan Africa,1975,sec,24,23,10.307,11.000,0,0
+Sub-Saharan Africa,1975,ter,24,23,1.174,1.200,0,0
+Sub-Saharan Africa,1980,pri,24,23,64.697,66.000,16,16
+Sub-Saharan Africa,1980,sec,24,23,14.300,15.000,1,1
+Sub-Saharan Africa,1980,ter,24,23,1.450,1.300,0,0
+Sub-Saharan Africa,1985,pri,24,22,60.516,60.516,17,16
+Sub-Saharan Africa,1985,sec,24,22,16.658,16.442,2,1
+Sub-Saharan Africa,1985,ter,24,23,1.850,1.800,0,0
+Sub-Saharan Africa,1990,pri,24,23,55.755,55.000,17,16
+Sub-Saharan Africa,1990,sec,24,23,19.798,19.714,2,1
+Sub-Saharan Africa,1990,ter,24,22,2.450,2.200,0,0
+Sub-Saharan Africa,1995,pri,24,23,62.960,62.780,20,19
+Sub-Saharan Africa,1995,sec,24,23,21.334,20.240,3,2
+Sub-Saharan Africa,1995,ter,24,23,2.550,2.500,0,0
+Sub-Saharan Africa,2000,pri,24,22,80.714,80.714,21,19
+Sub-Saharan Africa,2000,sec,24,21,25.693,25.321,3,2
+Sub-Saharan Africa,2000,ter,24,22,3.000,3.000,0,0
+Sub-Saharan Africa,2005,pri,24,22,86.140,86.140,23,21
+Sub-Saharan Africa,2005,sec,24,18,30.059,31.790,3,2
+Sub-Saharan Africa,2005,ter,24,19,5.000,5.000,0,0
+Sub-Saharan Africa,2010,pri,24,21,98.363,98.482,24,21
+Sub-Saharan Africa,2010,sec,24,19,39.973,42.429,8,7
+Sub-Saharan Africa,2010,ter,24,19,7.000,7.000,0,0

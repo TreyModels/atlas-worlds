@@ -1,0 +1,24 @@
+{
+  "commands": ["python history.py RAW_DIRECTORY", "python wealth.py RAW_DIRECTORY", "python figure.py"],
+  "requirements": ["pandas", "numpy", "pymupdf", "matplotlib"],
+  "historical_enrolment": "https://barrolee.github.io/BarroLeeDataSet/LongTermData.html",
+  "historical_source_chart": "https://barrolee.github.io/BarroLeeDataSet/LeeLee/LeeLee_enroll_source.pdf",
+  "historical_adjustments": "https://doi.org/10.1016/j.jdeveco.2016.05.006",
+  "income": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database",
+  "household_quintiles": "https://download.uis.unesco.org/bdds/202611/SDG.zip",
+  "sdg_archive_sha256": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea",
+  "historical_geography": "Custom regional groups with membership in historical_membership.csv. Eastern Asia includes Japan. Small regions such as Northern America (2) and Oceania (3) are thin. Sudan retains its source classification. Territories and historical predecessor populations use the authors' geographic units.",
+  "historical_coverage": "111 units with reconstructed five-year figures. A named source is a source-chart entry other than blank or Estab. Named entries can be retrospective compilations and refer to data near the grid year. They are not necessarily independent censuses. The chart audit uses the both-sex columns. Historical adjusted ratios are not completion. Frequency above a threshold describes these systems, not a proportion of the world population.",
+  "historical_growth": "Non-overlapping ten-year periods beginning 1870–2000. Growth in percentage points. Cut points refer to starting adjusted enrolment. Medians give each system-decade equal weight. Bounded ratios, initial measurement error and the mixing of periods affect observed patterns. Sparse later tertiary bins cannot establish its high-coverage trajectory.",
+  "income_groups": "Within each period, split systems with available baseline GDP and paired schooling estimates into thirds by GDP per head. The group stays fixed to the end of that period and can change between periods. Show corresponding named-source subset and group sizes. System means are unweighted. Modern tertiary gross enrolment and school completion have different coverage.",
+  "wealth_sample": "Pair surveys with all six values present (two wealth quintiles, three stages). Early years 2000–2010, later 2015–2024, at least ten years apart. Choose the pair nearest 2005 and 2020 in total distance. Repeated national samples compare relative household wealth ranks. Survey uncertainty and cross-year revisions are not available in these aggregates. Countries have equal weight. Subthreshold changes are not significance tests.",
+  "wealth_sensitivity": "Repeat with a common identifiable survey family for both endpoints, with three minimum-change rules, and requiring 5, 10 or 20 points of room to reach 100 for both groups. Stage contrast is calculated within system before taking the median. Country bootstrap quantiles describe sensitivity to the composition of this sample and omit survey estimation uncertainty.",
+  "background": {
+    "education_and_saturation": "https://doi.org/10.2307/2112784",
+    "latin_america_and_europe_state_primary": "https://doi.org/10.1017/S0003055420000647",
+    "african_teachers_and_local_school_finance": "https://www.aehnetwork.org/wp-content/uploads/2019/09/AEHN-WP-48-1.pdf",
+    "japanese_school_finance": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317251.htm",
+    "united_states_secondary_expansion": "https://www.nber.org/papers/w10075",
+    "comparative_tertiary_history": "https://doi.org/10.1177/000312240507000602"
+  }
+}

@@ -1,0 +1,1477 @@
+region,code,stage,initial,final,named_both,gdp,income_group,start,end,measure,gain
+Europe,ALB,pri,1.79881,12.20322,False,711.00000,bottom,1870,1910,historical_enrolment,10.40441
+Europe,ALB,sec,0.00000,0.00000,False,711.00000,bottom,1870,1910,historical_enrolment,0.00000
+Europe,ALB,ter,0.00000,0.00000,False,711.00000,bottom,1870,1910,historical_enrolment,0.00000
+Middle East and North Africa,DZA,pri,6.11174,14.27461,True,1140.00000,middle,1870,1910,historical_enrolment,8.16287
+Middle East and North Africa,DZA,sec,0.26660,0.56727,False,1140.00000,middle,1870,1910,historical_enrolment,0.30068
+Middle East and North Africa,DZA,ter,0.01752,0.12176,False,1140.00000,middle,1870,1910,historical_enrolment,0.10424
+Latin America and the Caribbean,ARG,pri,20.91820,50.49519,True,2340.00000,top,1870,1910,historical_enrolment,29.57699
+Latin America and the Caribbean,ARG,sec,0.09206,1.68746,False,2340.00000,top,1870,1910,historical_enrolment,1.59540
+Latin America and the Caribbean,ARG,ter,0.10210,1.03784,False,2340.00000,top,1870,1910,historical_enrolment,0.93574
+Oceania,AUS,pri,76.46925,100.00000,True,5217.00000,top,1870,1910,historical_enrolment,23.53075
+Oceania,AUS,sec,0.17315,3.96856,False,5217.00000,top,1870,1910,historical_enrolment,3.79541
+Oceania,AUS,ter,0.04060,0.86733,False,5217.00000,top,1870,1910,historical_enrolment,0.82673
+Europe,AUT,pri,46.75000,82.28000,True,2970.00000,top,1870,1910,historical_enrolment,35.53000
+Europe,AUT,sec,3.48452,9.05976,False,2970.00000,top,1870,1910,historical_enrolment,5.57524
+Europe,AUT,ter,0.83610,2.15361,True,2970.00000,top,1870,1910,historical_enrolment,1.31751
+Europe,BEL,pri,72.02046,77.68926,True,4291.00000,top,1870,1910,historical_enrolment,5.66880
+Europe,BEL,sec,1.72295,2.26791,True,4291.00000,top,1870,1910,historical_enrolment,0.54496
+Europe,BEL,ter,0.34714,0.68449,True,4291.00000,top,1870,1910,historical_enrolment,0.33735
+Latin America and the Caribbean,BRA,pri,8.20343,17.11595,False,1084.00000,middle,1870,1910,historical_enrolment,8.91251
+Latin America and the Caribbean,BRA,sec,0.16677,0.32573,True,1084.00000,middle,1870,1910,historical_enrolment,0.15896
+Latin America and the Caribbean,BRA,ter,0.03078,0.13939,False,1084.00000,middle,1870,1910,historical_enrolment,0.10861
+Europe,BGR,pri,34.22076,98.08642,False,1339.00000,middle,1870,1910,historical_enrolment,63.86566
+Europe,BGR,sec,0.00000,5.82064,False,1339.00000,middle,1870,1910,historical_enrolment,5.82064
+Europe,BGR,ter,0.00000,0.00023,False,1339.00000,middle,1870,1910,historical_enrolment,0.00023
+Northern America,CAN,pri,81.87154,92.37918,True,2702.00000,top,1870,1910,historical_enrolment,10.50764
+Northern America,CAN,sec,2.65128,5.24460,True,2702.00000,top,1870,1910,historical_enrolment,2.59332
+Northern America,CAN,ter,0.00000,4.08769,True,2702.00000,top,1870,1910,historical_enrolment,4.08769
+Latin America and the Caribbean,CHL,pri,16.88736,62.34831,False,1868.00000,top,1870,1910,historical_enrolment,45.46095
+Latin America and the Caribbean,CHL,sec,0.38727,4.79723,False,1868.00000,top,1870,1910,historical_enrolment,4.40996
+Latin America and the Caribbean,CHL,ter,0.11023,0.42724,False,1868.00000,top,1870,1910,historical_enrolment,0.31701
+Eastern Asia,CHN,pri,0.08418,3.28441,False,945.00000,bottom,1870,1910,historical_enrolment,3.20024
+Eastern Asia,CHN,sec,0.00000,0.11979,False,945.00000,bottom,1870,1910,historical_enrolment,0.11979
+Eastern Asia,CHN,ter,0.00000,0.00390,False,945.00000,bottom,1870,1910,historical_enrolment,0.00390
+Latin America and the Caribbean,COL,pri,17.75377,26.05618,False,1078.00000,bottom,1870,1910,historical_enrolment,8.30241
+Latin America and the Caribbean,COL,sec,0.16097,1.93659,False,1078.00000,bottom,1870,1910,historical_enrolment,1.77562
+Latin America and the Caribbean,COL,ter,0.08521,0.21549,False,1078.00000,bottom,1870,1910,historical_enrolment,0.13028
+Europe,DNK,pri,95.00000,100.00000,True,3193.00000,top,1870,1910,historical_enrolment,5.00000
+Europe,DNK,sec,0.40202,3.89672,False,3193.00000,top,1870,1910,historical_enrolment,3.49470
+Europe,DNK,ter,0.04809,0.17857,False,3193.00000,top,1870,1910,historical_enrolment,0.13048
+Latin America and the Caribbean,ECU,pri,11.91191,34.22587,False,760.00000,bottom,1870,1910,historical_enrolment,22.31396
+Latin America and the Caribbean,ECU,sec,0.00000,0.30410,False,760.00000,bottom,1870,1910,historical_enrolment,0.30410
+Latin America and the Caribbean,ECU,ter,0.02698,0.16027,False,760.00000,bottom,1870,1910,historical_enrolment,0.13329
+Middle East and North Africa,EGY,pri,1.09343,10.78419,False,1195.00000,middle,1870,1910,historical_enrolment,9.69076
+Middle East and North Africa,EGY,sec,0.03686,0.40000,False,1195.00000,middle,1870,1910,historical_enrolment,0.36314
+Middle East and North Africa,EGY,ter,0.00148,0.03340,False,1195.00000,middle,1870,1910,historical_enrolment,0.03192
+Europe,FIN,pri,8.74004,64.93030,False,1817.00000,middle,1870,1910,historical_enrolment,56.19026
+Europe,FIN,sec,0.31986,2.39675,False,1817.00000,middle,1870,1910,historical_enrolment,2.07689
+Europe,FIN,ter,0.17969,0.50436,True,1817.00000,middle,1870,1910,historical_enrolment,0.32467
+Europe,FRA,pri,100.00000,100.00000,True,2990.00000,top,1870,1910,historical_enrolment,0.00000
+Europe,FRA,sec,0.34450,2.54091,False,2990.00000,top,1870,1910,historical_enrolment,2.19642
+Europe,FRA,ter,0.30275,1.17720,True,2990.00000,top,1870,1910,historical_enrolment,0.87444
+Europe,DEU,pri,49.60172,87.30838,False,2931.00000,top,1870,1910,historical_enrolment,37.70666
+Europe,DEU,sec,6.93988,8.09355,True,2931.00000,top,1870,1910,historical_enrolment,1.15367
+Europe,DEU,ter,0.42856,0.91904,True,2931.00000,top,1870,1910,historical_enrolment,0.49048
+Europe,GRC,pri,30.06592,50.19121,True,1938.00000,top,1870,1910,historical_enrolment,20.12529
+Europe,GRC,sec,0.70946,5.68995,True,1938.00000,top,1870,1910,historical_enrolment,4.98049
+Europe,GRC,ter,1.32427,0.18281,True,1938.00000,top,1870,1910,historical_enrolment,-1.14146
+Eastern Asia,HKG,pri,2.57108,13.78585,False,1256.00000,middle,1870,1910,historical_enrolment,11.21477
+Eastern Asia,HKG,sec,0.00567,0.30178,False,1256.00000,middle,1870,1910,historical_enrolment,0.29611
+Eastern Asia,HKG,ter,0.00000,0.05680,False,1256.00000,middle,1870,1910,historical_enrolment,0.05680
+Europe,HUN,pri,39.04295,63.02497,True,1741.00000,middle,1870,1910,historical_enrolment,23.98203
+Europe,HUN,sec,1.60952,2.84618,True,1741.00000,middle,1870,1910,historical_enrolment,1.23666
+Europe,HUN,ter,0.13723,0.55099,True,1741.00000,middle,1870,1910,historical_enrolment,0.41375
+Europe,ISL,pri,29.67377,51.91113,False,1563.40250,middle,1870,1910,historical_enrolment,22.23736
+Europe,ISL,sec,0.42628,2.71295,False,1563.40250,middle,1870,1910,historical_enrolment,2.28667
+Europe,ISL,ter,0.00796,0.20328,False,1563.40250,middle,1870,1910,historical_enrolment,0.19532
+Southern Asia,IND,pri,1.47884,9.32459,True,850.00000,bottom,1870,1910,historical_enrolment,7.84575
+Southern Asia,IND,sec,0.40391,1.58089,False,850.00000,bottom,1870,1910,historical_enrolment,1.17698
+Southern Asia,IND,ter,0.01517,0.08668,False,850.00000,bottom,1870,1910,historical_enrolment,0.07151
+South-eastern Asia,IDN,pri,0.34366,4.28471,False,810.00000,bottom,1870,1910,historical_enrolment,3.94104
+South-eastern Asia,IDN,sec,0.00255,0.02436,False,810.00000,bottom,1870,1910,historical_enrolment,0.02181
+South-eastern Asia,IDN,ter,0.00000,0.00000,False,810.00000,bottom,1870,1910,historical_enrolment,0.00000
+Middle East and North Africa,IRN,pri,0.05140,0.68427,False,956.00000,bottom,1870,1910,historical_enrolment,0.63287
+Middle East and North Africa,IRN,sec,0.00845,0.41125,False,956.00000,bottom,1870,1910,historical_enrolment,0.40280
+Middle East and North Africa,IRN,ter,0.00000,0.00000,False,956.00000,bottom,1870,1910,historical_enrolment,0.00000
+Middle East and North Africa,IRQ,pri,0.17208,1.97846,False,956.00000,bottom,1870,1910,historical_enrolment,1.80638
+Middle East and North Africa,IRQ,sec,0.00751,0.08312,False,956.00000,bottom,1870,1910,historical_enrolment,0.07562
+Middle East and North Africa,IRQ,ter,0.00000,0.00000,False,956.00000,bottom,1870,1910,historical_enrolment,0.00000
+Europe,IRL,pri,32.45118,64.91402,True,2829.00000,top,1870,1910,historical_enrolment,32.46285
+Europe,IRL,sec,0.26536,2.08181,False,2829.00000,top,1870,1910,historical_enrolment,1.81645
+Europe,IRL,ter,0.05888,0.32614,False,2829.00000,top,1870,1910,historical_enrolment,0.26726
+Europe,ITA,pri,49.74751,78.85322,True,2826.36060,top,1870,1910,historical_enrolment,29.10571
+Europe,ITA,sec,0.35807,1.92116,True,2826.36060,top,1870,1910,historical_enrolment,1.56308
+Europe,ITA,ter,0.22129,0.39158,True,2826.36060,top,1870,1910,historical_enrolment,0.17029
+Latin America and the Caribbean,JAM,pri,32.94983,68.91306,True,845.00000,bottom,1870,1910,historical_enrolment,35.96323
+Latin America and the Caribbean,JAM,sec,0.03622,0.32410,False,845.00000,bottom,1870,1910,historical_enrolment,0.28788
+Latin America and the Caribbean,JAM,ter,0.00000,0.00668,False,845.00000,bottom,1870,1910,historical_enrolment,0.00668
+Eastern Asia,JPN,pri,41.41184,96.61423,True,1580.00000,middle,1870,1910,historical_enrolment,55.20238
+Eastern Asia,JPN,sec,0.00000,12.17216,True,1580.00000,middle,1870,1910,historical_enrolment,12.17216
+Eastern Asia,JPN,ter,0.00000,0.81254,True,1580.00000,middle,1870,1910,historical_enrolment,0.81254
+Middle East and North Africa,JOR,pri,0.35005,4.54496,False,1116.00000,middle,1870,1910,historical_enrolment,4.19491
+Middle East and North Africa,JOR,sec,0.00000,0.00000,False,1116.00000,middle,1870,1910,historical_enrolment,0.00000
+Middle East and North Africa,JOR,ter,0.00000,0.00000,False,1116.00000,middle,1870,1910,historical_enrolment,0.00000
+Sub-Saharan Africa,LBR,pri,2.10280,17.57656,False,1558.05910,middle,1870,1910,historical_enrolment,15.47376
+Sub-Saharan Africa,LBR,sec,0.00000,0.00000,False,1558.05910,middle,1870,1910,historical_enrolment,0.00000
+Sub-Saharan Africa,LBR,ter,0.00000,0.00000,True,1558.05910,middle,1870,1910,historical_enrolment,0.00000
+South-eastern Asia,MYS,pri,1.13864,13.15784,False,1055.00000,bottom,1870,1910,historical_enrolment,12.01920
+South-eastern Asia,MYS,sec,0.02026,0.23850,False,1055.00000,bottom,1870,1910,historical_enrolment,0.21824
+South-eastern Asia,MYS,ter,0.00000,0.00454,False,1055.00000,bottom,1870,1910,historical_enrolment,0.00454
+Latin America and the Caribbean,MEX,pri,25.62468,33.40993,True,1046.00000,bottom,1870,1910,historical_enrolment,7.78525
+Latin America and the Caribbean,MEX,sec,0.05025,0.28100,False,1046.00000,bottom,1870,1910,historical_enrolment,0.23076
+Latin America and the Caribbean,MEX,ter,0.10055,0.22053,False,1046.00000,bottom,1870,1910,historical_enrolment,0.11999
+Middle East and North Africa,MAR,pri,0.06630,0.72711,False,897.00000,bottom,1870,1910,historical_enrolment,0.66082
+Middle East and North Africa,MAR,sec,0.00000,0.00964,False,897.00000,bottom,1870,1910,historical_enrolment,0.00964
+Middle East and North Africa,MAR,ter,0.00000,0.00000,False,897.00000,bottom,1870,1910,historical_enrolment,0.00000
+South-eastern Asia,MMR,pri,7.42712,24.87938,True,803.00000,bottom,1870,1910,historical_enrolment,17.45226
+South-eastern Asia,MMR,sec,0.04324,3.12560,False,803.00000,bottom,1870,1910,historical_enrolment,3.08236
+South-eastern Asia,MMR,ter,0.00000,0.00017,False,803.00000,bottom,1870,1910,historical_enrolment,0.00017
+Southern Asia,NPL,pri,0.00000,0.07564,False,641.00000,bottom,1870,1910,historical_enrolment,0.07564
+Southern Asia,NPL,sec,0.00000,0.02118,False,641.00000,bottom,1870,1910,historical_enrolment,0.02118
+Southern Asia,NPL,ter,0.00000,0.00000,False,641.00000,bottom,1870,1910,historical_enrolment,0.00000
+Europe,NLD,pri,80.14106,88.31918,True,4422.00000,top,1870,1910,historical_enrolment,8.17812
+Europe,NLD,sec,0.22398,1.84361,True,4422.00000,top,1870,1910,historical_enrolment,1.61963
+Europe,NLD,ter,0.23040,0.46012,True,4422.00000,top,1870,1910,historical_enrolment,0.22972
+Oceania,NZL,pri,79.85928,100.00000,False,4941.00000,top,1870,1910,historical_enrolment,20.14072
+Oceania,NZL,sec,0.74548,3.62301,False,4941.00000,top,1870,1910,historical_enrolment,2.87752
+Oceania,NZL,ter,0.11866,0.88414,False,4941.00000,top,1870,1910,historical_enrolment,0.76548
+Europe,NOR,pri,74.24342,98.22824,False,2177.00000,top,1870,1910,historical_enrolment,23.98483
+Europe,NOR,sec,3.24230,5.83367,False,2177.00000,top,1870,1910,historical_enrolment,2.59137
+Europe,NOR,ter,0.41364,0.47009,True,2177.00000,top,1870,1910,historical_enrolment,0.05645
+Latin America and the Caribbean,PER,pri,2.33742,21.81699,False,1675.00000,middle,1870,1910,historical_enrolment,19.47957
+Latin America and the Caribbean,PER,sec,0.00000,0.36971,False,1675.00000,middle,1870,1910,historical_enrolment,0.36971
+Latin America and the Caribbean,PER,ter,0.00000,0.19967,True,1675.00000,middle,1870,1910,historical_enrolment,0.19967
+South-eastern Asia,PHL,pri,3.63286,59.33327,False,995.00000,bottom,1870,1910,historical_enrolment,55.70042
+South-eastern Asia,PHL,sec,0.00000,0.21660,False,995.00000,bottom,1870,1910,historical_enrolment,0.21660
+South-eastern Asia,PHL,ter,0.00127,0.01337,False,995.00000,bottom,1870,1910,historical_enrolment,0.01210
+Europe,POL,pri,38.51139,59.62352,False,1575.00000,middle,1870,1910,historical_enrolment,21.11213
+Europe,POL,sec,0.32072,3.12381,False,1575.00000,middle,1870,1910,historical_enrolment,2.80309
+Europe,POL,ter,0.07065,0.49695,False,1575.00000,middle,1870,1910,historical_enrolment,0.42630
+Europe,PRT,pri,26.53967,39.23509,False,1554.00000,middle,1870,1910,historical_enrolment,12.69542
+Europe,PRT,sec,0.74811,0.79679,True,1554.00000,middle,1870,1910,historical_enrolment,0.04867
+Europe,PRT,ter,0.10853,0.11842,True,1554.00000,middle,1870,1910,historical_enrolment,0.00989
+Eastern Asia,KOR,pri,0.00000,2.51134,False,820.35730,bottom,1870,1910,historical_enrolment,2.51134
+Eastern Asia,KOR,sec,0.00000,0.07064,False,820.35730,bottom,1870,1910,historical_enrolment,0.07064
+Eastern Asia,KOR,ter,0.00000,0.00429,False,820.35730,bottom,1870,1910,historical_enrolment,0.00429
+Europe,ROU,pri,7.73339,76.36311,False,828.07983,bottom,1870,1910,historical_enrolment,68.62973
+Europe,ROU,sec,0.11963,1.32023,False,828.07983,bottom,1870,1910,historical_enrolment,1.20061
+Europe,ROU,ter,0.00798,0.21072,False,828.07983,bottom,1870,1910,historical_enrolment,0.20274
+Europe,RUS,pri,9.77970,42.79834,True,788.69520,bottom,1870,1910,historical_enrolment,33.01865
+Europe,RUS,sec,0.58328,2.08050,True,788.69520,bottom,1870,1910,historical_enrolment,1.49723
+Europe,RUS,ter,0.06065,0.33026,True,788.69520,bottom,1870,1910,historical_enrolment,0.26961
+Sub-Saharan Africa,ZAF,pri,23.64787,20.12361,True,1286.00000,middle,1870,1910,historical_enrolment,-3.52427
+Sub-Saharan Africa,ZAF,sec,0.01191,0.28555,False,1286.00000,middle,1870,1910,historical_enrolment,0.27364
+Sub-Saharan Africa,ZAF,ter,0.00471,0.12843,False,1286.00000,middle,1870,1910,historical_enrolment,0.12372
+Europe,ESP,pri,52.46825,41.52501,False,1806.45630,middle,1870,1910,historical_enrolment,-10.94324
+Europe,ESP,sec,0.65299,0.92761,True,1806.45630,middle,1870,1910,historical_enrolment,0.27461
+Europe,ESP,ter,0.34099,0.50460,True,1806.45630,middle,1870,1910,historical_enrolment,0.16361
+Southern Asia,LKA,pri,7.38252,42.76976,True,1356.00000,middle,1870,1910,historical_enrolment,35.38723
+Southern Asia,LKA,sec,0.00000,0.96082,False,1356.00000,middle,1870,1910,historical_enrolment,0.96082
+Southern Asia,LKA,ter,0.00000,0.01082,False,1356.00000,middle,1870,1910,historical_enrolment,0.01082
+Europe,SWE,pri,100.00000,100.00000,True,2144.00000,top,1870,1910,historical_enrolment,0.00000
+Europe,SWE,sec,1.35074,4.34391,False,2144.00000,top,1870,1910,historical_enrolment,2.99317
+Europe,SWE,ter,0.25674,0.72301,True,2144.00000,top,1870,1910,historical_enrolment,0.46627
+Europe,CHE,pri,87.42308,86.65800,False,2954.37650,top,1870,1910,historical_enrolment,-0.76508
+Europe,CHE,sec,2.85741,9.39465,False,2954.37650,top,1870,1910,historical_enrolment,6.53725
+Europe,CHE,ter,0.21355,0.98785,False,2954.37650,top,1870,1910,historical_enrolment,0.77430
+Middle East and North Africa,SYR,pri,0.59224,7.62064,False,1403.00000,middle,1870,1910,historical_enrolment,7.02840
+Middle East and North Africa,SYR,sec,0.01945,0.21560,False,1403.00000,middle,1870,1910,historical_enrolment,0.19615
+Middle East and North Africa,SYR,ter,0.00000,0.00575,False,1403.00000,middle,1870,1910,historical_enrolment,0.00575
+Eastern Asia,TWN,pri,0.00000,7.04652,False,968.00000,bottom,1870,1910,historical_enrolment,7.04652
+Eastern Asia,TWN,sec,0.00000,0.00000,False,968.00000,bottom,1870,1910,historical_enrolment,0.00000
+Eastern Asia,TWN,ter,0.00000,0.06263,False,968.00000,bottom,1870,1910,historical_enrolment,0.06263
+South-eastern Asia,THA,pri,0.31083,12.70660,False,969.00000,bottom,1870,1910,historical_enrolment,12.39577
+South-eastern Asia,THA,sec,0.00000,0.06630,False,969.00000,bottom,1870,1910,historical_enrolment,0.06630
+South-eastern Asia,THA,ter,0.00000,0.00000,False,969.00000,bottom,1870,1910,historical_enrolment,0.00000
+Middle East and North Africa,TUN,pri,0.15679,2.05561,False,1009.00000,bottom,1870,1910,historical_enrolment,1.89882
+Middle East and North Africa,TUN,sec,0.00000,0.06463,False,1009.00000,bottom,1870,1910,historical_enrolment,0.06463
+Middle East and North Africa,TUN,ter,0.00000,0.00494,False,1009.00000,bottom,1870,1910,historical_enrolment,0.00494
+Middle East and North Africa,TUR,pri,0.60106,6.74064,False,1165.00000,middle,1870,1910,historical_enrolment,6.13958
+Middle East and North Africa,TUR,sec,0.00144,0.05594,False,1165.00000,middle,1870,1910,historical_enrolment,0.05449
+Middle East and North Africa,TUR,ter,0.02280,0.11425,False,1165.00000,middle,1870,1910,historical_enrolment,0.09145
+Northern America,USA,pri,100.00000,100.00000,True,4803.00150,top,1870,1910,historical_enrolment,0.00000
+Northern America,USA,sec,13.47848,18.14769,True,4803.00150,top,1870,1910,historical_enrolment,4.66921
+Northern America,USA,ter,0.80062,2.25974,True,4803.00150,top,1870,1910,historical_enrolment,1.45912
+Europe,GBR,pri,39.00420,100.00000,True,5829.00000,top,1870,1910,historical_enrolment,60.99580
+Europe,GBR,sec,0.46797,2.93542,False,5829.00000,top,1870,1910,historical_enrolment,2.46745
+Europe,GBR,ter,0.28187,0.30237,True,5829.00000,top,1870,1910,historical_enrolment,0.02050
+Latin America and the Caribbean,URY,pri,17.67657,49.42893,False,3677.00000,top,1870,1910,historical_enrolment,31.75237
+Latin America and the Caribbean,URY,sec,0.19639,0.63062,False,3677.00000,top,1870,1910,historical_enrolment,0.43423
+Latin America and the Caribbean,URY,ter,0.09016,0.55149,False,3677.00000,top,1870,1910,historical_enrolment,0.46133
+Latin America and the Caribbean,VEN,pri,1.18287,11.68317,False,1769.00000,middle,1870,1910,historical_enrolment,10.50030
+Latin America and the Caribbean,VEN,sec,0.00000,0.14160,False,1769.00000,middle,1870,1910,historical_enrolment,0.14160
+Latin America and the Caribbean,VEN,ter,0.00000,0.00000,True,1769.00000,middle,1870,1910,historical_enrolment,0.00000
+Europe,ALB,pri,12.20322,100.00000,False,1243.00000,bottom,1910,1950,historical_enrolment,87.79678
+Europe,ALB,sec,0.00000,1.71931,False,1243.00000,bottom,1910,1950,historical_enrolment,1.71931
+Europe,ALB,ter,0.00000,0.05303,False,1243.00000,bottom,1910,1950,historical_enrolment,0.05303
+Latin America and the Caribbean,ARG,pri,50.49519,81.30249,True,6092.00000,top,1910,1950,historical_enrolment,30.80730
+Latin America and the Caribbean,ARG,sec,1.68746,13.88180,False,6092.00000,top,1910,1950,historical_enrolment,12.19434
+Latin America and the Caribbean,ARG,ter,1.03784,3.82101,True,6092.00000,top,1910,1950,historical_enrolment,2.78316
+Oceania,AUS,pri,100.00000,98.09434,True,8305.00000,top,1910,1950,historical_enrolment,-1.90566
+Oceania,AUS,sec,3.96856,40.53188,False,8305.00000,top,1910,1950,historical_enrolment,36.56332
+Oceania,AUS,ter,0.86733,8.18899,True,8305.00000,top,1910,1950,historical_enrolment,7.32167
+Europe,AUT,pri,82.28000,100.00000,True,5244.00000,top,1910,1950,historical_enrolment,17.72000
+Europe,AUT,sec,9.05976,14.63500,False,5244.00000,top,1910,1950,historical_enrolment,5.57524
+Europe,AUT,ter,2.15361,6.19973,True,5244.00000,top,1910,1950,historical_enrolment,4.04611
+Europe,BEL,pri,77.68926,91.98663,True,6478.00000,top,1910,1950,historical_enrolment,14.29737
+Europe,BEL,sec,2.26791,26.17384,True,6478.00000,top,1910,1950,historical_enrolment,23.90593
+Europe,BEL,ter,0.68449,1.70547,True,6478.00000,top,1910,1950,historical_enrolment,1.02098
+Latin America and the Caribbean,BOL,pri,21.59714,38.08902,True,1714.00000,middle,1910,1950,historical_enrolment,16.49187
+Latin America and the Caribbean,BOL,sec,0.82685,4.86379,True,1714.00000,middle,1910,1950,historical_enrolment,4.03695
+Latin America and the Caribbean,BOL,ter,0.24201,1.16757,True,1714.00000,middle,1910,1950,historical_enrolment,0.92556
+Latin America and the Caribbean,BRA,pri,17.11595,37.80000,False,990.00000,bottom,1910,1950,historical_enrolment,20.68405
+Latin America and the Caribbean,BRA,sec,0.32573,3.57676,True,990.00000,bottom,1910,1950,historical_enrolment,3.25103
+Latin America and the Caribbean,BRA,ter,0.13939,0.45201,True,990.00000,bottom,1910,1950,historical_enrolment,0.31262
+Europe,BGR,pri,98.08642,100.00000,True,1812.00000,middle,1910,1950,historical_enrolment,1.91358
+Europe,BGR,sec,5.82064,9.48287,True,1812.00000,middle,1910,1950,historical_enrolment,3.66223
+Europe,BGR,ter,0.00023,1.44374,True,1812.00000,middle,1910,1950,historical_enrolment,1.44352
+Northern America,CAN,pri,92.37918,93.05297,True,6481.00000,top,1910,1950,historical_enrolment,0.67379
+Northern America,CAN,sec,5.24460,20.82409,True,6481.00000,top,1910,1950,historical_enrolment,15.57948
+Northern America,CAN,ter,4.08769,11.54964,True,6481.00000,top,1910,1950,historical_enrolment,7.46195
+Latin America and the Caribbean,CHL,pri,62.34831,95.97877,True,4485.00000,top,1910,1950,historical_enrolment,33.63046
+Latin America and the Caribbean,CHL,sec,4.79723,8.82547,True,4485.00000,top,1910,1950,historical_enrolment,4.02824
+Latin America and the Caribbean,CHL,ter,0.42724,1.01992,True,4485.00000,top,1910,1950,historical_enrolment,0.59268
+Latin America and the Caribbean,COL,pri,26.05618,43.14580,True,1242.00000,bottom,1910,1950,historical_enrolment,17.08962
+Latin America and the Caribbean,COL,sec,1.93659,3.36707,True,1242.00000,bottom,1910,1950,historical_enrolment,1.43048
+Latin America and the Caribbean,COL,ter,0.21549,0.61626,False,1242.00000,bottom,1910,1950,historical_enrolment,0.40077
+Latin America and the Caribbean,CUB,pri,38.43298,70.12728,True,2069.00000,middle,1910,1950,historical_enrolment,31.69430
+Latin America and the Caribbean,CUB,sec,1.20975,6.75739,True,2069.00000,middle,1910,1950,historical_enrolment,5.54764
+Latin America and the Caribbean,CUB,ter,0.34909,2.89422,True,2069.00000,middle,1910,1950,historical_enrolment,2.54513
+Europe,DNK,pri,100.00000,100.00000,True,5906.00000,top,1910,1950,historical_enrolment,0.00000
+Europe,DNK,sec,3.89672,30.24142,True,5906.00000,top,1910,1950,historical_enrolment,26.34470
+Europe,DNK,ter,0.17857,3.39579,True,5906.00000,top,1910,1950,historical_enrolment,3.21721
+Latin America and the Caribbean,ECU,pri,34.22587,58.49479,True,1379.00000,bottom,1910,1950,historical_enrolment,24.26892
+Latin America and the Caribbean,ECU,sec,0.30410,4.52621,True,1379.00000,bottom,1910,1950,historical_enrolment,4.22211
+Latin America and the Caribbean,ECU,ter,0.16027,0.80318,True,1379.00000,bottom,1910,1950,historical_enrolment,0.64291
+Europe,FIN,pri,64.93030,100.00000,True,3038.00000,middle,1910,1950,historical_enrolment,35.06970
+Europe,FIN,sec,2.39675,15.83761,False,3038.00000,middle,1910,1950,historical_enrolment,13.44086
+Europe,FIN,ter,0.50436,1.90377,True,3038.00000,middle,1910,1950,historical_enrolment,1.39941
+Europe,FRA,pri,100.00000,100.00000,True,4726.00000,top,1910,1950,historical_enrolment,0.00000
+Europe,FRA,sec,2.54091,16.45212,False,4726.00000,top,1910,1950,historical_enrolment,13.91120
+Europe,FRA,ter,1.17720,3.89542,True,4726.00000,top,1910,1950,historical_enrolment,2.71822
+Europe,DEU,pri,87.30838,98.21250,True,5337.00000,top,1910,1950,historical_enrolment,10.90412
+Europe,DEU,sec,8.09355,50.03833,True,5337.00000,top,1910,1950,historical_enrolment,41.94478
+Europe,DEU,ter,0.91904,1.76512,True,5337.00000,top,1910,1950,historical_enrolment,0.84608
+Sub-Saharan Africa,GHA,pri,5.42811,23.57295,False,1244.58830,bottom,1910,1950,historical_enrolment,18.14485
+Sub-Saharan Africa,GHA,sec,0.04122,4.18441,False,1244.58830,bottom,1910,1950,historical_enrolment,4.14320
+Sub-Saharan Africa,GHA,ter,0.00000,0.01878,False,1244.58830,bottom,1910,1950,historical_enrolment,0.01878
+Europe,GRC,pri,50.19121,86.67767,True,2592.00000,middle,1910,1950,historical_enrolment,36.48646
+Europe,GRC,sec,5.68995,18.25322,True,2592.00000,middle,1910,1950,historical_enrolment,12.56326
+Europe,GRC,ter,0.18281,0.90926,False,2592.00000,middle,1910,1950,historical_enrolment,0.72645
+Europe,HUN,pri,63.02497,99.39250,True,3188.00000,middle,1910,1950,historical_enrolment,36.36753
+Europe,HUN,sec,2.84618,9.81028,True,3188.00000,middle,1910,1950,historical_enrolment,6.96411
+Europe,HUN,ter,0.55099,2.42087,True,3188.00000,middle,1910,1950,historical_enrolment,1.86988
+Europe,ISL,pri,51.91113,95.70000,False,2920.30220,middle,1910,1950,historical_enrolment,43.78887
+Europe,ISL,sec,2.71295,31.54677,False,2920.30220,middle,1910,1950,historical_enrolment,28.83383
+Europe,ISL,ter,0.20328,2.59703,False,2920.30220,middle,1910,1950,historical_enrolment,2.39375
+Southern Asia,IND,pri,9.32459,32.65282,True,1111.00000,bottom,1910,1950,historical_enrolment,23.32823
+Southern Asia,IND,sec,1.58089,7.30134,True,1111.00000,bottom,1910,1950,historical_enrolment,5.72044
+Southern Asia,IND,ter,0.08668,0.78570,True,1111.00000,bottom,1910,1950,historical_enrolment,0.69902
+South-eastern Asia,IDN,pri,4.28471,42.67985,True,1264.00000,bottom,1910,1950,historical_enrolment,38.39515
+South-eastern Asia,IDN,sec,0.02436,1.62676,True,1264.00000,bottom,1910,1950,historical_enrolment,1.60240
+South-eastern Asia,IDN,ter,0.00000,0.05164,False,1264.00000,bottom,1910,1950,historical_enrolment,0.05164
+Europe,ITA,pri,78.85322,98.56473,True,3829.00000,top,1910,1950,historical_enrolment,19.71151
+Europe,ITA,sec,1.92116,11.03127,True,3829.00000,top,1910,1950,historical_enrolment,9.11011
+Europe,ITA,ter,0.39158,1.52847,True,3829.00000,top,1910,1950,historical_enrolment,1.13689
+Eastern Asia,JPN,pri,96.61423,100.00000,True,2316.97580,middle,1910,1950,historical_enrolment,3.38577
+Eastern Asia,JPN,sec,12.17216,58.36575,True,2316.97580,middle,1910,1950,historical_enrolment,46.19359
+Eastern Asia,JPN,ter,0.81254,3.69369,True,2316.97580,middle,1910,1950,historical_enrolment,2.88115
+Sub-Saharan Africa,KEN,pri,3.06575,34.70669,False,733.45624,bottom,1910,1950,historical_enrolment,31.64094
+Sub-Saharan Africa,KEN,sec,0.00000,1.64549,False,733.45624,bottom,1910,1950,historical_enrolment,1.64549
+Sub-Saharan Africa,KEN,ter,0.00000,0.00000,False,733.45624,bottom,1910,1950,historical_enrolment,0.00000
+Sub-Saharan Africa,LBR,pri,17.57656,15.94678,True,1613.28870,bottom,1910,1950,historical_enrolment,-1.62978
+Sub-Saharan Africa,LBR,sec,0.00000,0.48125,True,1613.28870,bottom,1910,1950,historical_enrolment,0.48125
+Sub-Saharan Africa,LBR,ter,0.00000,0.13333,False,1613.28870,bottom,1910,1950,historical_enrolment,0.13333
+Sub-Saharan Africa,MWI,pri,4.51752,59.95758,False,424.89474,bottom,1910,1950,historical_enrolment,55.44006
+Sub-Saharan Africa,MWI,sec,0.00000,0.06329,False,424.89474,bottom,1910,1950,historical_enrolment,0.06329
+Sub-Saharan Africa,MWI,ter,0.00000,0.00000,False,424.89474,bottom,1910,1950,historical_enrolment,0.00000
+South-eastern Asia,MYS,pri,13.15784,66.96766,False,1073.76540,bottom,1910,1950,historical_enrolment,53.80982
+South-eastern Asia,MYS,sec,0.23850,2.74425,False,1073.76540,bottom,1910,1950,historical_enrolment,2.50575
+South-eastern Asia,MYS,ter,0.00454,0.51964,False,1073.76540,bottom,1910,1950,historical_enrolment,0.51510
+Latin America and the Caribbean,MEX,pri,33.40993,62.63818,True,2240.00000,middle,1910,1950,historical_enrolment,29.22825
+Latin America and the Caribbean,MEX,sec,0.28100,1.91626,True,2240.00000,middle,1910,1950,historical_enrolment,1.63525
+Latin America and the Caribbean,MEX,ter,0.22053,0.50352,True,2240.00000,middle,1910,1950,historical_enrolment,0.28299
+Europe,NLD,pri,88.31918,88.59835,True,6030.00000,top,1910,1950,historical_enrolment,0.27917
+Europe,NLD,sec,1.84361,31.56995,True,6030.00000,top,1910,1950,historical_enrolment,29.72634
+Europe,NLD,ter,0.46012,4.22180,True,6030.00000,top,1910,1950,historical_enrolment,3.76168
+Oceania,NZL,pri,100.00000,95.39615,True,8474.00000,top,1910,1950,historical_enrolment,-4.60385
+Oceania,NZL,sec,3.62301,17.28565,True,8474.00000,top,1910,1950,historical_enrolment,13.66265
+Oceania,NZL,ter,0.88414,4.62410,True,8474.00000,top,1910,1950,historical_enrolment,3.73996
+Europe,NOR,pri,98.22824,100.00000,True,3826.00000,top,1910,1950,historical_enrolment,1.77176
+Europe,NOR,sec,5.83367,16.80251,True,3826.00000,top,1910,1950,historical_enrolment,10.96884
+Europe,NOR,ter,0.47009,1.70847,True,3826.00000,top,1910,1950,historical_enrolment,1.23838
+Latin America and the Caribbean,PAN,pri,24.72885,71.99649,True,2837.00000,middle,1910,1950,historical_enrolment,47.26764
+Latin America and the Caribbean,PAN,sec,0.00000,12.42024,True,2837.00000,middle,1910,1950,historical_enrolment,12.42024
+Latin America and the Caribbean,PAN,ter,0.00000,1.12655,True,2837.00000,middle,1910,1950,historical_enrolment,1.12655
+Latin America and the Caribbean,PER,pri,21.81699,68.84043,True,1564.00000,bottom,1910,1950,historical_enrolment,47.02344
+Latin America and the Caribbean,PER,sec,0.36971,4.06814,True,1564.00000,bottom,1910,1950,historical_enrolment,3.69843
+Latin America and the Caribbean,PER,ter,0.19967,1.19826,True,1564.00000,bottom,1910,1950,historical_enrolment,0.99859
+South-eastern Asia,PHL,pri,59.33327,100.00000,True,1393.00000,bottom,1910,1950,historical_enrolment,40.66673
+South-eastern Asia,PHL,sec,0.21660,13.07623,True,1393.00000,bottom,1910,1950,historical_enrolment,12.85962
+South-eastern Asia,PHL,ter,0.01337,7.00186,True,1393.00000,bottom,1910,1950,historical_enrolment,6.98848
+Europe,POL,pri,59.62352,100.00000,False,2694.00000,middle,1910,1950,historical_enrolment,40.37648
+Europe,POL,sec,3.12381,16.22140,False,2694.00000,middle,1910,1950,historical_enrolment,13.09759
+Europe,POL,ter,0.49695,3.70845,False,2694.00000,middle,1910,1950,historical_enrolment,3.21150
+Europe,PRT,pri,39.23509,77.21909,False,1957.00000,middle,1910,1950,historical_enrolment,37.98400
+Europe,PRT,sec,0.79679,5.41282,True,1957.00000,middle,1910,1950,historical_enrolment,4.61604
+Europe,PRT,ter,0.11842,1.16231,True,1957.00000,middle,1910,1950,historical_enrolment,1.04389
+Europe,ROU,pri,76.36311,78.83743,True,1793.41040,middle,1910,1950,historical_enrolment,2.47431
+Europe,ROU,sec,1.32023,8.35557,True,1793.41040,middle,1910,1950,historical_enrolment,7.03534
+Europe,ROU,ter,0.21072,1.47796,True,1793.41040,middle,1910,1950,historical_enrolment,1.26724
+Europe,RUS,pri,42.79834,100.00000,True,1067.63620,bottom,1910,1950,historical_enrolment,57.20166
+Europe,RUS,sec,2.08050,16.47400,True,1067.63620,bottom,1910,1950,historical_enrolment,14.39350
+Europe,RUS,ter,0.33026,7.70439,True,1067.63620,bottom,1910,1950,historical_enrolment,7.37413
+Sub-Saharan Africa,ZAF,pri,20.12361,40.82249,True,1835.00000,middle,1910,1950,historical_enrolment,20.69889
+Sub-Saharan Africa,ZAF,sec,0.28555,6.67008,False,1835.00000,middle,1910,1950,historical_enrolment,6.38452
+Sub-Saharan Africa,ZAF,ter,0.12843,1.47111,True,1835.00000,middle,1910,1950,historical_enrolment,1.34268
+Europe,ESP,pri,41.52501,63.45000,True,2819.26300,middle,1910,1950,historical_enrolment,21.92499
+Europe,ESP,sec,0.92761,7.06077,True,2819.26300,middle,1910,1950,historical_enrolment,6.13317
+Europe,ESP,ter,0.50460,0.98902,True,2819.26300,middle,1910,1950,historical_enrolment,0.48442
+Southern Asia,LKA,pri,42.76976,74.95977,True,1926.00000,middle,1910,1950,historical_enrolment,32.19001
+Southern Asia,LKA,sec,0.96082,19.22652,False,1926.00000,middle,1910,1950,historical_enrolment,18.26570
+Southern Asia,LKA,ter,0.01082,0.50485,False,1926.00000,middle,1910,1950,historical_enrolment,0.49403
+Europe,SWE,pri,100.00000,100.00000,True,4053.00000,top,1910,1950,historical_enrolment,0.00000
+Europe,SWE,sec,4.34391,20.88296,True,4053.00000,top,1910,1950,historical_enrolment,16.53905
+Europe,SWE,ter,0.72301,1.43670,True,4053.00000,top,1910,1950,historical_enrolment,0.71369
+Europe,CHE,pri,86.65800,83.98198,True,8048.35160,top,1910,1950,historical_enrolment,-2.67602
+Europe,CHE,sec,9.39465,24.94536,True,8048.35160,top,1910,1950,historical_enrolment,15.55071
+Europe,CHE,ter,0.98785,2.34187,True,8048.35160,top,1910,1950,historical_enrolment,1.35402
+Eastern Asia,TWN,pri,7.04652,100.00000,True,1345.00000,bottom,1910,1950,historical_enrolment,92.95348
+Eastern Asia,TWN,sec,0.00000,8.95711,False,1345.00000,bottom,1910,1950,historical_enrolment,8.95711
+Eastern Asia,TWN,ter,0.06263,0.58902,False,1345.00000,bottom,1910,1950,historical_enrolment,0.52639
+Northern America,USA,pri,100.00000,100.00000,True,9636.78300,top,1910,1950,historical_enrolment,0.00000
+Northern America,USA,sec,18.14769,28.81020,True,9636.78300,top,1910,1950,historical_enrolment,10.66251
+Northern America,USA,ter,2.25974,10.53324,True,9636.78300,top,1910,1950,historical_enrolment,8.27350
+Sub-Saharan Africa,UGA,pri,0.00000,25.86538,False,723.62445,bottom,1910,1950,historical_enrolment,25.86538
+Sub-Saharan Africa,UGA,sec,0.00269,3.34499,False,723.62445,bottom,1910,1950,historical_enrolment,3.34230
+Sub-Saharan Africa,UGA,ter,0.00000,0.02668,False,723.62445,bottom,1910,1950,historical_enrolment,0.02668
+Europe,GBR,pri,100.00000,100.00000,True,7718.00000,top,1910,1950,historical_enrolment,0.00000
+Europe,GBR,sec,2.93542,31.64276,True,7718.00000,top,1910,1950,historical_enrolment,28.70734
+Europe,GBR,ter,0.30237,1.53453,True,7718.00000,top,1910,1950,historical_enrolment,1.23216
+Latin America and the Caribbean,URY,pri,49.42893,83.13455,True,4500.00000,top,1910,1950,historical_enrolment,33.70562
+Latin America and the Caribbean,URY,sec,0.63062,7.42083,True,4500.00000,top,1910,1950,historical_enrolment,6.79021
+Latin America and the Caribbean,URY,ter,0.55149,3.41965,True,4500.00000,top,1910,1950,historical_enrolment,2.86816
+Latin America and the Caribbean,VEN,pri,11.68317,80.04530,True,1674.00000,middle,1910,1950,historical_enrolment,68.36212
+Latin America and the Caribbean,VEN,sec,0.14160,2.59589,True,1674.00000,middle,1910,1950,historical_enrolment,2.45428
+Latin America and the Caribbean,VEN,ter,0.00000,0.76662,True,1674.00000,middle,1910,1950,historical_enrolment,0.76662
+Sub-Saharan Africa,ZMB,pri,0.00000,43.79583,False,582.01210,bottom,1910,1950,historical_enrolment,43.79583
+Sub-Saharan Africa,ZMB,sec,0.00000,0.40120,False,582.01210,bottom,1910,1950,historical_enrolment,0.40120
+Sub-Saharan Africa,ZMB,ter,0.00000,0.00000,False,582.01210,bottom,1910,1950,historical_enrolment,0.00000
+Southern Asia,AFG,pri,3.50000,29.00000,True,1156.00000,bottom,1950,1980,historical_enrolment,25.50000
+Southern Asia,AFG,sec,0.34119,8.80000,True,1156.00000,bottom,1950,1980,historical_enrolment,8.45881
+Southern Asia,AFG,ter,0.02944,1.20000,True,1156.00000,bottom,1950,1980,historical_enrolment,1.17056
+Europe,ALB,pri,100.00000,100.00000,True,1596.00000,bottom,1950,1980,historical_enrolment,0.00000
+Europe,ALB,sec,1.71931,56.56334,True,1596.00000,bottom,1950,1980,historical_enrolment,54.84403
+Europe,ALB,ter,0.05303,5.40000,True,1596.00000,bottom,1950,1980,historical_enrolment,5.34697
+Middle East and North Africa,DZA,pri,21.41349,81.00000,True,2176.00000,middle,1950,1980,historical_enrolment,59.58651
+Middle East and North Africa,DZA,sec,2.81109,29.41176,True,2176.00000,middle,1950,1980,historical_enrolment,26.60068
+Middle East and North Africa,DZA,ter,0.26744,6.20000,True,2176.00000,middle,1950,1980,historical_enrolment,5.93256
+Latin America and the Caribbean,ARG,pri,81.30249,90.56604,True,7949.00000,top,1950,1980,historical_enrolment,9.26355
+Latin America and the Caribbean,ARG,sec,13.88180,43.94445,True,7949.00000,top,1950,1980,historical_enrolment,30.06265
+Latin America and the Caribbean,ARG,ter,3.82101,21.60000,True,7949.00000,top,1950,1980,historical_enrolment,17.77899
+Oceania,AUS,pri,98.09434,100.00000,True,11815.00000,top,1950,1980,historical_enrolment,1.90566
+Oceania,AUS,sec,40.53188,76.00000,True,11815.00000,top,1950,1980,historical_enrolment,35.46812
+Oceania,AUS,ter,8.18899,25.40000,True,11815.00000,top,1950,1980,historical_enrolment,17.21101
+Europe,AUT,pri,100.00000,87.00000,True,5907.00000,top,1950,1980,historical_enrolment,-13.00000
+Europe,AUT,sec,14.63500,69.31353,True,5907.00000,top,1950,1980,historical_enrolment,54.67853
+Europe,AUT,ter,6.19973,23.20000,True,5907.00000,top,1950,1980,historical_enrolment,17.00027
+Southern Asia,BGD,pri,33.54653,53.80411,False,861.00000,bottom,1950,1980,historical_enrolment,20.25758
+Southern Asia,BGD,sec,9.91005,18.00000,False,861.00000,bottom,1950,1980,historical_enrolment,8.08995
+Southern Asia,BGD,ter,0.22530,3.00000,False,861.00000,bottom,1950,1980,historical_enrolment,2.77470
+Latin America and the Caribbean,BRB,pri,68.76000,96.00000,True,3390.00000,middle,1950,1980,historical_enrolment,27.24000
+Latin America and the Caribbean,BRB,sec,33.35907,86.00000,True,3390.00000,middle,1950,1980,historical_enrolment,52.64093
+Latin America and the Caribbean,BRB,ter,0.23611,15.50000,True,3390.00000,middle,1950,1980,historical_enrolment,15.26389
+Europe,BEL,pri,91.98663,97.00000,True,8706.00000,top,1950,1980,historical_enrolment,5.01337
+Europe,BEL,sec,26.17384,79.75000,True,8706.00000,top,1950,1980,historical_enrolment,53.57616
+Europe,BEL,ter,1.70547,26.30000,True,8706.00000,top,1950,1980,historical_enrolment,24.59453
+Sub-Saharan Africa,BEN,pri,12.80362,50.21539,False,1627.00000,bottom,1950,1980,historical_enrolment,37.41177
+Sub-Saharan Africa,BEN,sec,1.17015,16.00000,False,1627.00000,bottom,1950,1980,historical_enrolment,14.82985
+Sub-Saharan Africa,BEN,ter,0.00000,1.60000,False,1627.00000,bottom,1950,1980,historical_enrolment,1.60000
+Latin America and the Caribbean,BOL,pri,38.08902,77.00000,True,3011.00000,middle,1950,1980,historical_enrolment,38.91098
+Latin America and the Caribbean,BOL,sec,4.86379,16.00000,True,3011.00000,middle,1950,1980,historical_enrolment,11.13621
+Latin America and the Caribbean,BOL,ter,1.16757,12.60000,True,3011.00000,middle,1950,1980,historical_enrolment,11.43243
+Latin America and the Caribbean,BRA,pri,37.80000,81.00000,True,2236.00000,middle,1950,1980,historical_enrolment,43.20000
+Latin America and the Caribbean,BRA,sec,3.57676,14.00000,True,2236.00000,middle,1950,1980,historical_enrolment,10.42324
+Latin America and the Caribbean,BRA,ter,0.45201,11.90000,True,2236.00000,middle,1950,1980,historical_enrolment,11.44799
+Europe,BGR,pri,100.00000,96.00000,True,2632.00000,middle,1950,1980,historical_enrolment,-4.00000
+Europe,BGR,sec,9.48287,69.00000,True,2632.00000,middle,1950,1980,historical_enrolment,59.51713
+Europe,BGR,ter,1.44374,16.10000,True,2632.00000,middle,1950,1980,historical_enrolment,14.65626
+South-eastern Asia,KHM,pri,21.19050,63.54242,False,768.00000,bottom,1950,1980,historical_enrolment,42.35192
+South-eastern Asia,KHM,sec,0.18360,16.85493,False,768.00000,bottom,1950,1980,historical_enrolment,16.67133
+South-eastern Asia,KHM,ter,0.02393,0.72577,False,768.00000,bottom,1950,1980,historical_enrolment,0.70184
+Sub-Saharan Africa,CMR,pri,30.57792,75.40540,True,1070.00000,bottom,1950,1980,historical_enrolment,44.82748
+Sub-Saharan Africa,CMR,sec,0.28563,15.00000,True,1070.00000,bottom,1950,1980,historical_enrolment,14.71437
+Sub-Saharan Africa,CMR,ter,0.00000,1.60000,False,1070.00000,bottom,1950,1980,historical_enrolment,1.60000
+Northern America,CAN,pri,93.05297,93.78934,True,11622.00000,top,1950,1980,historical_enrolment,0.73637
+Northern America,CAN,sec,20.82409,82.17476,True,11622.00000,top,1950,1980,historical_enrolment,61.35067
+Northern America,CAN,ter,11.54964,42.10000,True,11622.00000,top,1950,1980,historical_enrolment,30.55036
+Latin America and the Caribbean,CHL,pri,95.97877,98.08008,True,5880.00000,top,1950,1980,historical_enrolment,2.10131
+Latin America and the Caribbean,CHL,sec,8.82547,38.83446,True,5880.00000,top,1950,1980,historical_enrolment,30.00899
+Latin America and the Caribbean,CHL,ter,1.01992,13.20000,True,5880.00000,top,1950,1980,historical_enrolment,12.18008
+Eastern Asia,CHN,pri,32.90000,80.44355,True,799.00000,bottom,1950,1980,historical_enrolment,47.54355
+Eastern Asia,CHN,sec,1.53063,46.06000,True,799.00000,bottom,1950,1980,historical_enrolment,44.52937
+Eastern Asia,CHN,ter,0.15609,1.30000,True,799.00000,bottom,1950,1980,historical_enrolment,1.14391
+Latin America and the Caribbean,COL,pri,43.14580,82.05128,True,3432.00000,top,1950,1980,historical_enrolment,38.90549
+Latin America and the Caribbean,COL,sec,3.36707,30.40000,True,3432.00000,top,1950,1980,historical_enrolment,27.03293
+Latin America and the Caribbean,COL,ter,0.61626,10.60000,True,3432.00000,top,1950,1980,historical_enrolment,9.98374
+Sub-Saharan Africa,COD,pri,41.19902,66.93750,True,909.00000,bottom,1950,1980,historical_enrolment,25.73848
+Sub-Saharan Africa,COD,sec,0.63158,32.04000,True,909.00000,bottom,1950,1980,historical_enrolment,31.40843
+Sub-Saharan Africa,COD,ter,0.00000,1.20000,False,909.00000,bottom,1950,1980,historical_enrolment,1.20000
+Latin America and the Caribbean,CRI,pri,68.49648,90.00000,True,3129.00000,middle,1950,1980,historical_enrolment,21.50352
+Latin America and the Caribbean,CRI,sec,4.25804,39.00000,True,3129.00000,middle,1950,1980,historical_enrolment,34.74196
+Latin America and the Caribbean,CRI,ter,1.41085,23.30000,True,3129.00000,middle,1950,1980,historical_enrolment,21.88915
+Sub-Saharan Africa,CIV,pri,11.26578,37.33691,False,1659.00000,bottom,1950,1980,historical_enrolment,26.07113
+Sub-Saharan Africa,CIV,sec,0.28470,12.54400,False,1659.00000,bottom,1950,1980,historical_enrolment,12.25930
+Sub-Saharan Africa,CIV,ter,0.00000,1.76548,False,1659.00000,bottom,1950,1980,historical_enrolment,1.76548
+Latin America and the Caribbean,CUB,pri,70.12728,98.00000,True,2638.00000,middle,1950,1980,historical_enrolment,27.87272
+Latin America and the Caribbean,CUB,sec,6.75739,56.15385,True,2638.00000,middle,1950,1980,historical_enrolment,49.39646
+Latin America and the Caribbean,CUB,ter,2.89422,19.50000,True,2638.00000,middle,1950,1980,historical_enrolment,16.60578
+Middle East and North Africa,CYP,pri,100.00000,93.00000,True,2885.00000,middle,1950,1980,historical_enrolment,-7.00000
+Middle East and North Africa,CYP,sec,17.41413,81.00000,True,2885.00000,middle,1950,1980,historical_enrolment,63.58587
+Middle East and North Africa,CYP,ter,0.00000,4.00000,False,2885.00000,middle,1950,1980,historical_enrolment,4.00000
+Europe,DNK,pri,100.00000,96.00000,True,11067.00000,top,1950,1980,historical_enrolment,-4.00000
+Europe,DNK,sec,30.24142,83.00000,True,11067.00000,top,1950,1980,historical_enrolment,52.75858
+Europe,DNK,ter,3.39579,28.60000,True,11067.00000,top,1950,1980,historical_enrolment,25.20422
+Latin America and the Caribbean,DOM,pri,52.00000,62.51613,True,1637.00000,bottom,1950,1980,historical_enrolment,10.51613
+Latin America and the Caribbean,DOM,sec,2.84428,32.54211,True,1637.00000,bottom,1950,1980,historical_enrolment,29.69782
+Latin America and the Caribbean,DOM,ter,0.54587,14.00000,True,1637.00000,bottom,1950,1980,historical_enrolment,13.45413
+Latin America and the Caribbean,ECU,pri,58.49479,86.25000,True,2970.00000,middle,1950,1980,historical_enrolment,27.75521
+Latin America and the Caribbean,ECU,sec,4.52621,36.40000,True,2970.00000,middle,1950,1980,historical_enrolment,31.87379
+Latin America and the Caribbean,ECU,ter,0.80318,36.50000,True,2970.00000,middle,1950,1980,historical_enrolment,35.69682
+Middle East and North Africa,EGY,pri,43.74332,81.86301,True,1450.97240,bottom,1950,1980,historical_enrolment,38.11970
+Middle East and North Africa,EGY,sec,14.87500,40.80000,True,1450.97240,bottom,1950,1980,historical_enrolment,25.92500
+Middle East and North Africa,EGY,ter,2.05368,17.60000,False,1450.97240,bottom,1950,1980,historical_enrolment,15.54632
+Latin America and the Caribbean,SLV,pri,42.54026,66.50633,True,2375.00000,middle,1950,1980,historical_enrolment,23.96607
+Latin America and the Caribbean,SLV,sec,3.41764,13.82323,True,2375.00000,middle,1950,1980,historical_enrolment,10.40559
+Latin America and the Caribbean,SLV,ter,0.43250,3.90000,True,2375.00000,middle,1950,1980,historical_enrolment,3.46750
+Europe,FIN,pri,100.00000,96.00000,True,6779.00000,top,1950,1980,historical_enrolment,-4.00000
+Europe,FIN,sec,15.83761,77.89744,True,6779.00000,top,1950,1980,historical_enrolment,62.05983
+Europe,FIN,ter,1.90377,32.10000,True,6779.00000,top,1950,1980,historical_enrolment,30.19623
+Europe,FRA,pri,100.00000,100.00000,True,8266.00000,top,1950,1980,historical_enrolment,0.00000
+Europe,FRA,sec,16.45212,79.00000,True,8266.00000,top,1950,1980,historical_enrolment,62.54788
+Europe,FRA,ter,3.89542,25.50000,True,8266.00000,top,1950,1980,historical_enrolment,21.60458
+Sub-Saharan Africa,GMB,pri,7.09215,50.00000,True,982.00000,bottom,1950,1980,historical_enrolment,42.90785
+Sub-Saharan Africa,GMB,sec,1.09702,10.07500,True,982.00000,bottom,1950,1980,historical_enrolment,8.97798
+Sub-Saharan Africa,GMB,ter,0.00000,0.00000,False,982.00000,bottom,1950,1980,historical_enrolment,0.00000
+Europe,DEU,pri,98.21250,82.00000,True,6186.00000,top,1950,1980,historical_enrolment,-16.21250
+Europe,DEU,sec,50.03833,70.00000,True,6186.00000,top,1950,1980,historical_enrolment,19.96167
+Europe,DEU,ter,1.76512,26.20000,True,6186.00000,top,1950,1980,historical_enrolment,24.43488
+Sub-Saharan Africa,GHA,pri,23.57295,63.39474,True,1788.00000,middle,1950,1980,historical_enrolment,39.82178
+Sub-Saharan Africa,GHA,sec,4.18441,24.66667,True,1788.00000,middle,1950,1980,historical_enrolment,20.48226
+Sub-Saharan Africa,GHA,ter,0.01878,1.30000,True,1788.00000,middle,1950,1980,historical_enrolment,1.28122
+Europe,GRC,pri,86.67767,96.00000,True,3052.00000,middle,1950,1980,historical_enrolment,9.32233
+Europe,GRC,sec,18.25322,68.27708,True,3052.00000,middle,1950,1980,historical_enrolment,50.02387
+Europe,GRC,ter,0.90926,17.40000,False,3052.00000,middle,1950,1980,historical_enrolment,16.49074
+Latin America and the Caribbean,GTM,pri,29.73666,58.00000,True,3323.00000,middle,1950,1980,historical_enrolment,28.26334
+Latin America and the Caribbean,GTM,sec,3.08775,13.00000,True,3323.00000,middle,1950,1980,historical_enrolment,9.91225
+Latin America and the Caribbean,GTM,ter,0.52376,8.40000,True,3323.00000,middle,1950,1980,historical_enrolment,7.87624
+Latin America and the Caribbean,HTI,pri,30.64563,33.00000,True,1790.00000,middle,1950,1980,historical_enrolment,2.35437
+Latin America and the Caribbean,HTI,sec,1.29132,12.22000,True,1790.00000,middle,1950,1980,historical_enrolment,10.92868
+Latin America and the Caribbean,HTI,ter,0.10037,1.00000,True,1790.00000,middle,1950,1980,historical_enrolment,0.89963
+Latin America and the Caribbean,HND,pri,30.80000,76.00000,True,2018.00000,middle,1950,1980,historical_enrolment,45.20000
+Latin America and the Caribbean,HND,sec,1.07274,16.66667,True,2018.00000,middle,1950,1980,historical_enrolment,15.59393
+Latin America and the Caribbean,HND,ter,0.40391,8.30000,True,2018.00000,middle,1950,1980,historical_enrolment,7.89609
+Eastern Asia,HKG,pri,35.93398,95.00000,True,4082.00000,top,1950,1980,historical_enrolment,59.06602
+Eastern Asia,HKG,sec,8.55902,61.00000,True,4082.00000,top,1950,1980,historical_enrolment,52.44098
+Eastern Asia,HKG,ter,0.51433,10.50000,True,4082.00000,top,1950,1980,historical_enrolment,9.98567
+Europe,HUN,pri,99.39250,95.00000,True,3953.00000,top,1950,1980,historical_enrolment,-4.39250
+Europe,HUN,sec,9.81028,56.20370,True,3953.00000,top,1950,1980,historical_enrolment,46.39342
+Europe,HUN,ter,2.42087,12.90000,True,3953.00000,top,1950,1980,historical_enrolment,10.47913
+Europe,ISL,pri,95.70000,98.01000,True,8498.00000,top,1950,1980,historical_enrolment,2.31001
+Europe,ISL,sec,31.54677,75.74832,True,8498.00000,top,1950,1980,historical_enrolment,44.20155
+Europe,ISL,ter,2.59703,20.90000,True,8498.00000,top,1950,1980,historical_enrolment,18.30297
+Southern Asia,IND,pri,32.65282,63.24657,True,987.00000,bottom,1950,1980,historical_enrolment,30.59375
+Southern Asia,IND,sec,7.30134,23.84615,True,987.00000,bottom,1950,1980,historical_enrolment,16.54482
+Southern Asia,IND,ter,0.78570,8.80000,True,987.00000,bottom,1950,1980,historical_enrolment,8.01431
+South-eastern Asia,IDN,pri,42.67985,88.00000,True,1280.00000,bottom,1950,1980,historical_enrolment,45.32015
+South-eastern Asia,IDN,sec,1.62676,24.59630,True,1280.00000,bottom,1950,1980,historical_enrolment,22.96953
+South-eastern Asia,IDN,ter,0.05164,3.90000,True,1280.00000,bottom,1950,1980,historical_enrolment,3.84836
+Middle East and North Africa,IRN,pri,24.19164,73.70477,True,2742.00000,middle,1950,1980,historical_enrolment,49.51314
+Middle East and North Africa,IRN,sec,2.46069,37.42593,True,2742.00000,middle,1950,1980,historical_enrolment,34.96523
+Middle East and North Africa,IRN,ter,0.19214,4.00000,True,2742.00000,middle,1950,1980,historical_enrolment,3.80786
+Middle East and North Africa,IRQ,pri,20.54274,100.00000,True,2174.00000,middle,1950,1980,historical_enrolment,79.45726
+Middle East and North Africa,IRQ,sec,2.93192,47.00000,True,2174.00000,middle,1950,1980,historical_enrolment,44.06808
+Middle East and North Africa,IRQ,ter,0.71191,9.30000,True,2174.00000,middle,1950,1980,historical_enrolment,8.58809
+Europe,IRL,pri,100.00000,90.00000,True,5504.00000,top,1950,1980,historical_enrolment,-10.00000
+Europe,IRL,sec,13.96080,78.00000,True,5504.00000,top,1950,1980,historical_enrolment,64.03920
+Europe,IRL,ter,0.92364,20.30000,True,5504.00000,top,1950,1980,historical_enrolment,19.37636
+Europe,ITA,pri,98.56473,96.67337,True,5582.00000,top,1950,1980,historical_enrolment,-1.89136
+Europe,ITA,sec,11.03127,67.54285,True,5582.00000,top,1950,1980,historical_enrolment,56.51158
+Europe,ITA,ter,1.52847,27.70000,True,5582.00000,top,1950,1980,historical_enrolment,26.17153
+Latin America and the Caribbean,JAM,pri,100.00000,94.00000,True,2115.00000,middle,1950,1980,historical_enrolment,-6.00000
+Latin America and the Caribbean,JAM,sec,3.36320,57.00000,True,2115.00000,middle,1950,1980,historical_enrolment,53.63680
+Latin America and the Caribbean,JAM,ter,0.19487,6.20000,True,2115.00000,middle,1950,1980,historical_enrolment,6.00513
+Eastern Asia,JPN,pri,100.00000,100.00000,True,3062.00000,middle,1950,1980,historical_enrolment,0.00000
+Eastern Asia,JPN,sec,58.36575,93.00000,True,3062.00000,middle,1950,1980,historical_enrolment,34.63425
+Eastern Asia,JPN,ter,3.69369,30.50000,True,3062.00000,middle,1950,1980,historical_enrolment,26.80631
+Middle East and North Africa,JOR,pri,34.47441,93.00000,True,2651.00000,middle,1950,1980,historical_enrolment,58.52559
+Middle East and North Africa,JOR,sec,5.19878,68.00000,True,2651.00000,middle,1950,1980,historical_enrolment,62.80122
+Middle East and North Africa,JOR,ter,0.00000,26.60000,False,2651.00000,middle,1950,1980,historical_enrolment,26.60000
+Sub-Saharan Africa,KEN,pri,34.70669,86.00000,True,1038.00000,bottom,1950,1980,historical_enrolment,51.29331
+Sub-Saharan Africa,KEN,sec,1.64549,15.23077,True,1038.00000,bottom,1950,1980,historical_enrolment,13.58528
+Sub-Saharan Africa,KEN,ter,0.00000,0.90000,False,1038.00000,bottom,1950,1980,historical_enrolment,0.90000
+Middle East and North Africa,KWT,pri,44.97900,85.00000,True,46031.00000,top,1950,1980,historical_enrolment,40.02100
+Middle East and North Africa,KWT,sec,0.73381,67.36364,True,46031.00000,top,1950,1980,historical_enrolment,66.62983
+Middle East and North Africa,KWT,ter,0.00000,10.90000,False,46031.00000,top,1950,1980,historical_enrolment,10.90000
+Sub-Saharan Africa,LSO,pri,59.00000,66.00000,True,631.00000,bottom,1950,1980,historical_enrolment,7.00000
+Sub-Saharan Africa,LSO,sec,1.09449,13.00000,True,631.00000,bottom,1950,1980,historical_enrolment,11.90551
+Sub-Saharan Africa,LSO,ter,0.04021,1.70000,False,631.00000,bottom,1950,1980,historical_enrolment,1.65979
+Sub-Saharan Africa,LBR,pri,15.94678,67.64000,True,3151.00000,middle,1950,1980,historical_enrolment,51.69322
+Sub-Saharan Africa,LBR,sec,0.48125,21.16000,True,3151.00000,middle,1950,1980,historical_enrolment,20.67875
+Sub-Saharan Africa,LBR,ter,0.13333,2.30000,False,3151.00000,middle,1950,1980,historical_enrolment,2.16667
+Middle East and North Africa,LBY,pri,14.91878,100.00000,True,620.00000,bottom,1950,1980,historical_enrolment,85.08122
+Middle East and North Africa,LBY,sec,0.26130,57.46151,True,620.00000,bottom,1950,1980,historical_enrolment,57.20021
+Middle East and North Africa,LBY,ter,0.00000,8.20000,False,620.00000,bottom,1950,1980,historical_enrolment,8.20000
+Europe,LUX,pri,100.00000,78.33334,True,13378.00000,top,1950,1980,historical_enrolment,-21.66666
+Europe,LUX,sec,12.14744,56.00000,True,13378.00000,top,1950,1980,historical_enrolment,43.85256
+Europe,LUX,ter,0.19444,2.50000,True,13378.00000,top,1950,1980,historical_enrolment,2.30556
+Sub-Saharan Africa,MWI,pri,59.95758,44.00000,True,516.00000,bottom,1950,1980,historical_enrolment,-15.95758
+Sub-Saharan Africa,MWI,sec,0.06329,2.00000,True,516.00000,bottom,1950,1980,historical_enrolment,1.93671
+Sub-Saharan Africa,MWI,ter,0.00000,0.70000,False,516.00000,bottom,1950,1980,historical_enrolment,0.70000
+South-eastern Asia,MYS,pri,66.96766,95.00000,True,2485.00000,middle,1950,1980,historical_enrolment,28.03234
+South-eastern Asia,MYS,sec,2.74425,47.55882,True,2485.00000,middle,1950,1980,historical_enrolment,44.81457
+South-eastern Asia,MYS,ter,0.51964,4.30000,False,2485.00000,middle,1950,1980,historical_enrolment,3.78036
+Sub-Saharan Africa,MLI,pri,3.60290,17.00000,True,728.00000,bottom,1950,1980,historical_enrolment,13.39710
+Sub-Saharan Africa,MLI,sec,0.15896,5.99999,True,728.00000,bottom,1950,1980,historical_enrolment,5.84104
+Sub-Saharan Africa,MLI,ter,0.00000,0.30000,False,728.00000,bottom,1950,1980,historical_enrolment,0.30000
+Europe,MLT,pri,100.00000,87.00000,True,1573.00000,bottom,1950,1980,historical_enrolment,-13.00000
+Europe,MLT,sec,4.25793,62.00000,True,1573.00000,bottom,1950,1980,historical_enrolment,57.74207
+Europe,MLT,ter,0.76641,2.80000,True,1573.00000,bottom,1950,1980,historical_enrolment,2.03359
+Sub-Saharan Africa,MUS,pri,75.48084,93.00000,True,3942.00000,top,1950,1980,historical_enrolment,17.51916
+Sub-Saharan Africa,MUS,sec,3.62560,41.84615,True,3942.00000,top,1950,1980,historical_enrolment,38.22055
+Sub-Saharan Africa,MUS,ter,0.03501,1.00000,True,3942.00000,top,1950,1980,historical_enrolment,0.96499
+Latin America and the Caribbean,MEX,pri,62.63818,99.32776,True,3510.00000,top,1950,1980,historical_enrolment,36.68958
+Latin America and the Caribbean,MEX,sec,1.91626,37.03030,True,3510.00000,top,1950,1980,historical_enrolment,35.11405
+Latin America and the Caribbean,MEX,ter,0.50352,14.40000,True,3510.00000,top,1950,1980,historical_enrolment,13.89648
+Middle East and North Africa,MAR,pri,16.01187,58.00000,True,2319.00000,middle,1950,1980,historical_enrolment,41.98813
+Middle East and North Africa,MAR,sec,0.76666,20.00000,True,2319.00000,middle,1950,1980,historical_enrolment,19.23334
+Middle East and North Africa,MAR,ter,0.06704,6.00000,True,2319.00000,middle,1950,1980,historical_enrolment,5.93296
+Sub-Saharan Africa,MOZ,pri,16.33242,36.00000,True,1806.00000,middle,1950,1980,historical_enrolment,19.66758
+Sub-Saharan Africa,MOZ,sec,1.24896,1.66667,True,1806.00000,middle,1950,1980,historical_enrolment,0.41770
+Sub-Saharan Africa,MOZ,ter,0.00000,0.10000,False,1806.00000,middle,1950,1980,historical_enrolment,0.10000
+South-eastern Asia,MMR,pri,19.94087,72.80000,True,631.00000,bottom,1950,1980,historical_enrolment,52.85914
+South-eastern Asia,MMR,sec,1.47897,15.71429,True,631.00000,bottom,1950,1980,historical_enrolment,14.23532
+South-eastern Asia,MMR,ter,0.31925,5.10000,False,631.00000,bottom,1950,1980,historical_enrolment,4.78074
+Southern Asia,NPL,pri,3.54430,58.83544,True,802.00000,bottom,1950,1980,historical_enrolment,55.29114
+Southern Asia,NPL,sec,0.49829,15.12000,False,802.00000,bottom,1950,1980,historical_enrolment,14.62171
+Southern Asia,NPL,ter,0.00000,3.00000,False,802.00000,bottom,1950,1980,historical_enrolment,3.00000
+Europe,NLD,pri,88.59835,93.00000,True,9558.00000,top,1950,1980,historical_enrolment,4.40165
+Europe,NLD,sec,31.56995,81.00000,True,9558.00000,top,1950,1980,historical_enrolment,49.43005
+Europe,NLD,ter,4.22180,30.00000,True,9558.00000,top,1950,1980,historical_enrolment,25.77820
+Oceania,NZL,pri,95.39615,100.00000,True,13479.00000,top,1950,1980,historical_enrolment,4.60385
+Oceania,NZL,sec,17.28565,80.02295,True,13479.00000,top,1950,1980,historical_enrolment,62.73730
+Oceania,NZL,ter,4.62410,28.60000,True,13479.00000,top,1950,1980,historical_enrolment,23.97590
+Latin America and the Caribbean,NIC,pri,40.60000,74.00000,True,2565.00000,middle,1950,1980,historical_enrolment,33.40000
+Latin America and the Caribbean,NIC,sec,3.54140,23.00000,True,2565.00000,middle,1950,1980,historical_enrolment,19.45860
+Latin America and the Caribbean,NIC,ter,0.44984,14.10000,True,2565.00000,middle,1950,1980,historical_enrolment,13.65016
+Sub-Saharan Africa,NER,pri,1.28000,21.00000,True,983.00000,bottom,1950,1980,historical_enrolment,19.72000
+Sub-Saharan Africa,NER,sec,0.03996,4.00000,True,983.00000,bottom,1950,1980,historical_enrolment,3.96004
+Sub-Saharan Africa,NER,ter,0.00000,0.30000,False,983.00000,bottom,1950,1980,historical_enrolment,0.30000
+Europe,NOR,pri,100.00000,98.00000,True,8655.00000,top,1950,1980,historical_enrolment,-2.00000
+Europe,NOR,sec,16.80251,84.00000,True,8655.00000,top,1950,1980,historical_enrolment,67.19749
+Europe,NOR,ter,1.70847,25.60000,True,8655.00000,top,1950,1980,historical_enrolment,23.89153
+Southern Asia,PAK,pri,21.79938,35.47500,True,1025.00000,bottom,1950,1980,historical_enrolment,13.67562
+Southern Asia,PAK,sec,21.84300,11.65154,True,1025.00000,bottom,1950,1980,historical_enrolment,-10.19146
+Southern Asia,PAK,ter,1.85847,2.50000,True,1025.00000,bottom,1950,1980,historical_enrolment,0.64153
+Latin America and the Caribbean,PAN,pri,71.99649,88.00000,True,2577.00000,middle,1950,1980,historical_enrolment,16.00351
+Latin America and the Caribbean,PAN,sec,12.42024,46.00000,True,2577.00000,middle,1950,1980,historical_enrolment,33.57976
+Latin America and the Caribbean,PAN,ter,1.12655,22.10000,True,2577.00000,middle,1950,1980,historical_enrolment,20.97345
+Latin America and the Caribbean,PRY,pri,66.38499,87.00000,True,2391.00000,middle,1950,1980,historical_enrolment,20.61501
+Latin America and the Caribbean,PRY,sec,3.39843,20.88387,True,2391.00000,middle,1950,1980,historical_enrolment,17.48544
+Latin America and the Caribbean,PRY,ter,0.67368,8.50000,True,2391.00000,middle,1950,1980,historical_enrolment,7.82632
+Latin America and the Caribbean,PER,pri,68.84043,86.00000,True,3679.00000,top,1950,1980,historical_enrolment,17.15957
+Latin America and the Caribbean,PER,sec,4.06814,35.40000,True,3679.00000,top,1950,1980,historical_enrolment,31.33186
+Latin America and the Caribbean,PER,ter,1.19826,19.40000,True,3679.00000,top,1950,1980,historical_enrolment,18.20174
+South-eastern Asia,PHL,pri,100.00000,94.00000,True,1706.00000,bottom,1950,1980,historical_enrolment,-6.00000
+South-eastern Asia,PHL,sec,13.07623,46.00000,True,1706.00000,bottom,1950,1980,historical_enrolment,32.92377
+South-eastern Asia,PHL,ter,7.00186,27.70000,True,1706.00000,bottom,1950,1980,historical_enrolment,20.69814
+Europe,POL,pri,100.00000,98.00000,True,3900.00000,top,1950,1980,historical_enrolment,-2.00000
+Europe,POL,sec,16.22140,70.00000,True,3900.00000,top,1950,1980,historical_enrolment,53.77860
+Europe,POL,ter,3.70845,17.60000,True,3900.00000,top,1950,1980,historical_enrolment,13.89155
+Europe,PRT,pri,77.21909,97.00000,True,3325.00000,middle,1950,1980,historical_enrolment,19.78091
+Europe,PRT,sec,5.41282,23.77358,True,3325.00000,middle,1950,1980,historical_enrolment,18.36076
+Europe,PRT,ter,1.16231,11.20000,True,3325.00000,middle,1950,1980,historical_enrolment,10.03769
+Eastern Asia,KOR,pri,86.91060,100.00000,True,998.08875,bottom,1950,1980,historical_enrolment,13.08940
+Eastern Asia,KOR,sec,12.90439,69.00000,True,998.08875,bottom,1950,1980,historical_enrolment,56.09561
+Eastern Asia,KOR,ter,1.62122,15.80000,True,998.08875,bottom,1950,1980,historical_enrolment,14.17878
+Europe,ROU,pri,78.83743,86.47826,True,1883.97680,middle,1950,1980,historical_enrolment,7.64084
+Europe,ROU,sec,8.35557,55.56522,True,1883.97680,middle,1950,1980,historical_enrolment,47.20964
+Europe,ROU,ter,1.47796,11.00000,True,1883.97680,middle,1950,1980,historical_enrolment,9.52204
+Europe,RUS,pri,100.00000,100.00000,True,3310.83470,middle,1950,1980,historical_enrolment,0.00000
+Europe,RUS,sec,16.47400,94.05000,True,3310.83470,middle,1950,1980,historical_enrolment,77.57600
+Europe,RUS,ter,7.70439,21.20000,True,3310.83470,middle,1950,1980,historical_enrolment,13.49561
+Sub-Saharan Africa,SEN,pri,9.34300,37.00000,True,2007.00000,middle,1950,1980,historical_enrolment,27.65700
+Sub-Saharan Africa,SEN,sec,0.40801,8.93750,True,2007.00000,middle,1950,1980,historical_enrolment,8.52949
+Sub-Saharan Africa,SEN,ter,0.02951,2.80000,True,2007.00000,middle,1950,1980,historical_enrolment,2.77049
+Sub-Saharan Africa,SLE,pri,8.27541,38.25000,True,902.00000,bottom,1950,1980,historical_enrolment,29.97459
+Sub-Saharan Africa,SLE,sec,0.65155,11.76000,True,902.00000,bottom,1950,1980,historical_enrolment,11.10845
+Sub-Saharan Africa,SLE,ter,0.05721,0.70000,True,902.00000,bottom,1950,1980,historical_enrolment,0.64279
+Sub-Saharan Africa,ZAF,pri,40.82249,67.67677,True,4041.00000,top,1950,1980,historical_enrolment,26.85428
+Sub-Saharan Africa,ZAF,sec,6.67008,17.72675,False,4041.00000,top,1950,1980,historical_enrolment,11.05668
+Sub-Saharan Africa,ZAF,ter,1.47111,7.00000,True,4041.00000,top,1950,1980,historical_enrolment,5.52889
+Europe,ESP,pri,63.45000,100.00000,True,3459.44020,top,1950,1980,historical_enrolment,36.55000
+Europe,ESP,sec,7.06077,74.00000,True,3459.44020,top,1950,1980,historical_enrolment,66.93923
+Europe,ESP,ter,0.98902,24.20000,True,3459.44020,top,1950,1980,historical_enrolment,23.21098
+Southern Asia,LKA,pri,74.95977,95.14563,True,1997.00000,middle,1950,1980,historical_enrolment,20.18586
+Southern Asia,LKA,sec,19.22652,46.41000,True,1997.00000,middle,1950,1980,historical_enrolment,27.18348
+Southern Asia,LKA,ter,0.50485,2.80000,True,1997.00000,middle,1950,1980,historical_enrolment,2.29515
+Sub-Saharan Africa,SWZ,pri,36.48204,83.00000,True,604.00000,bottom,1950,1980,historical_enrolment,46.51796
+Sub-Saharan Africa,SWZ,sec,1.14222,25.59375,True,604.00000,bottom,1950,1980,historical_enrolment,24.45153
+Sub-Saharan Africa,SWZ,ter,0.00000,3.90000,False,604.00000,bottom,1950,1980,historical_enrolment,3.90000
+Europe,SWE,pri,100.00000,96.35973,True,10742.00000,top,1950,1980,historical_enrolment,-3.64027
+Europe,SWE,sec,20.88296,83.11111,True,10742.00000,top,1950,1980,historical_enrolment,62.22815
+Europe,SWE,ter,1.43670,30.80000,True,10742.00000,top,1950,1980,historical_enrolment,29.36330
+Europe,CHE,pri,83.98198,92.07921,True,11541.03700,top,1950,1980,historical_enrolment,8.09723
+Europe,CHE,sec,24.94536,68.88626,True,11541.03700,top,1950,1980,historical_enrolment,43.94090
+Europe,CHE,ter,2.34187,18.20000,True,11541.03700,top,1950,1980,historical_enrolment,15.85813
+Middle East and North Africa,SYR,pri,59.99013,91.00000,True,3838.00000,top,1950,1980,historical_enrolment,31.00987
+Middle East and North Africa,SYR,sec,4.72267,40.00000,True,3838.00000,top,1950,1980,historical_enrolment,35.27733
+Middle East and North Africa,SYR,ter,0.44097,17.60000,True,3838.00000,top,1950,1980,historical_enrolment,17.15903
+Eastern Asia,TWN,pri,100.00000,98.00000,True,1460.00000,bottom,1950,1980,historical_enrolment,-2.00000
+Eastern Asia,TWN,sec,8.95711,86.78947,True,1460.00000,bottom,1950,1980,historical_enrolment,77.83236
+Eastern Asia,TWN,ter,0.58902,17.89254,True,1460.00000,bottom,1950,1980,historical_enrolment,17.30352
+South-eastern Asia,THA,pri,100.00000,90.11539,True,1302.00000,bottom,1950,1980,historical_enrolment,-9.88461
+South-eastern Asia,THA,sec,3.99603,18.64286,True,1302.00000,bottom,1950,1980,historical_enrolment,14.64683
+South-eastern Asia,THA,ter,0.87617,13.10000,True,1302.00000,bottom,1950,1980,historical_enrolment,12.22383
+Sub-Saharan Africa,TGO,pri,18.22242,88.43721,True,870.00000,bottom,1950,1980,historical_enrolment,70.21479
+Sub-Saharan Africa,TGO,sec,0.37124,29.14286,True,870.00000,bottom,1950,1980,historical_enrolment,28.77162
+Sub-Saharan Africa,TGO,ter,0.00000,2.20000,False,870.00000,bottom,1950,1980,historical_enrolment,2.20000
+Latin America and the Caribbean,TTO,pri,100.00000,88.00000,True,5856.00000,top,1950,1980,historical_enrolment,-12.00000
+Latin America and the Caribbean,TTO,sec,8.32057,46.23308,True,5856.00000,top,1950,1980,historical_enrolment,37.91251
+Latin America and the Caribbean,TTO,ter,0.21750,5.00000,True,5856.00000,top,1950,1980,historical_enrolment,4.78250
+Middle East and North Africa,TUN,pri,21.94582,83.00000,True,1777.00000,middle,1950,1980,historical_enrolment,61.05418
+Middle East and North Africa,TUN,sec,3.68406,23.00000,True,1777.00000,middle,1950,1980,historical_enrolment,19.31594
+Middle East and North Africa,TUN,ter,0.26202,5.10000,True,1777.00000,middle,1950,1980,historical_enrolment,4.83798
+Middle East and North Africa,TUR,pri,57.52957,70.24138,True,2079.00000,middle,1950,1980,historical_enrolment,12.71181
+Middle East and North Africa,TUR,sec,3.30389,28.67857,True,2079.00000,middle,1950,1980,historical_enrolment,25.37468
+Middle East and North Africa,TUR,ter,0.75409,6.10000,True,2079.00000,middle,1950,1980,historical_enrolment,5.34591
+Northern America,USA,pri,100.00000,94.00000,True,15240.00000,top,1950,1980,historical_enrolment,-6.00000
+Northern America,USA,sec,28.81020,81.00000,True,15240.00000,top,1950,1980,historical_enrolment,52.18980
+Northern America,USA,ter,10.53324,56.00000,True,15240.00000,top,1950,1980,historical_enrolment,45.46676
+Sub-Saharan Africa,UGA,pri,25.86538,39.00000,True,1095.00000,bottom,1950,1980,historical_enrolment,13.13462
+Sub-Saharan Africa,UGA,sec,3.34499,4.90000,True,1095.00000,bottom,1950,1980,historical_enrolment,1.55501
+Sub-Saharan Africa,UGA,ter,0.02668,0.50000,True,1095.00000,bottom,1950,1980,historical_enrolment,0.47332
+Europe,GBR,pri,100.00000,96.00000,True,11061.00000,top,1950,1980,historical_enrolment,-4.00000
+Europe,GBR,sec,31.64276,80.00000,True,11061.00000,top,1950,1980,historical_enrolment,48.35724
+Europe,GBR,ter,1.53453,20.10000,True,11061.00000,top,1950,1980,historical_enrolment,18.56547
+Latin America and the Caribbean,URY,pri,83.13455,87.69091,True,7015.00000,top,1950,1980,historical_enrolment,4.55636
+Latin America and the Caribbean,URY,sec,7.42083,45.40759,True,7015.00000,top,1950,1980,historical_enrolment,37.98676
+Latin America and the Caribbean,URY,ter,3.41965,17.30000,True,7015.00000,top,1950,1980,historical_enrolment,13.88035
+Latin America and the Caribbean,VEN,pri,80.04530,86.00000,True,8462.00000,top,1950,1980,historical_enrolment,5.95470
+Latin America and the Caribbean,VEN,sec,2.59589,34.00000,True,8462.00000,top,1950,1980,historical_enrolment,31.40411
+Latin America and the Caribbean,VEN,ter,0.76662,21.40000,True,8462.00000,top,1950,1980,historical_enrolment,20.63338
+Middle East and North Africa,YEM,pri,11.49406,35.25000,False,1452.00000,bottom,1950,1980,historical_enrolment,23.75594
+Middle East and North Africa,YEM,sec,0.00000,3.75000,True,1452.00000,bottom,1950,1980,historical_enrolment,3.75000
+Middle East and North Africa,YEM,ter,0.00000,1.20000,False,1452.00000,bottom,1950,1980,historical_enrolment,1.20000
+Sub-Saharan Africa,ZMB,pri,43.79583,84.00000,True,1054.00000,bottom,1950,1980,historical_enrolment,40.20417
+Sub-Saharan Africa,ZMB,sec,0.40120,13.60000,True,1054.00000,bottom,1950,1980,historical_enrolment,13.19880
+Sub-Saharan Africa,ZMB,ter,0.00000,1.60000,False,1054.00000,bottom,1950,1980,historical_enrolment,1.60000
+Sub-Saharan Africa,ZWE,pri,65.97532,68.21706,True,1117.00000,bottom,1950,1980,historical_enrolment,2.24174
+Sub-Saharan Africa,ZWE,sec,0.54827,8.00000,True,1117.00000,bottom,1950,1980,historical_enrolment,7.45173
+Sub-Saharan Africa,ZWE,ter,0.00000,1.30000,False,1117.00000,bottom,1950,1980,historical_enrolment,1.30000
+Southern Asia,AFG,pri,29.00000,83.16000,True,1019.00000,bottom,1980,2010,historical_enrolment,54.16000
+Southern Asia,AFG,sec,8.80000,33.30126,False,1019.00000,bottom,1980,2010,historical_enrolment,24.50126
+Southern Asia,AFG,ter,1.20000,4.00000,True,1019.00000,bottom,1980,2010,historical_enrolment,2.80000
+Europe,ALB,pri,100.00000,98.46974,False,3741.00000,middle,1980,2010,historical_enrolment,-1.53026
+Europe,ALB,sec,56.56334,80.80817,True,3741.00000,middle,1980,2010,historical_enrolment,24.24482
+Europe,ALB,ter,5.40000,44.00000,True,3741.00000,middle,1980,2010,historical_enrolment,38.60000
+Middle East and North Africa,DZA,pri,81.00000,100.00000,True,5024.00000,middle,1980,2010,historical_enrolment,19.00000
+Middle East and North Africa,DZA,sec,29.41176,74.45166,True,5024.00000,middle,1980,2010,historical_enrolment,45.03990
+Middle East and North Africa,DZA,ter,6.20000,29.00000,True,5024.00000,middle,1980,2010,historical_enrolment,22.80000
+Latin America and the Caribbean,ARG,pri,90.56604,100.00000,True,13080.00000,top,1980,2010,historical_enrolment,9.43396
+Latin America and the Caribbean,ARG,sec,43.94445,81.21867,True,13080.00000,top,1980,2010,historical_enrolment,37.27422
+Latin America and the Caribbean,ARG,ter,21.60000,75.00000,True,13080.00000,top,1980,2010,historical_enrolment,53.40000
+Oceania,AUS,pri,100.00000,96.00000,True,22972.00000,top,1980,2010,historical_enrolment,-4.00000
+Oceania,AUS,sec,76.00000,100.00000,True,22972.00000,top,1980,2010,historical_enrolment,24.00000
+Oceania,AUS,ter,25.40000,80.00000,True,22972.00000,top,1980,2010,historical_enrolment,54.60000
+Europe,AUT,pri,87.00000,97.53931,True,21932.00000,top,1980,2010,historical_enrolment,10.53931
+Europe,AUT,sec,69.31353,96.38341,True,21932.00000,top,1980,2010,historical_enrolment,27.06988
+Europe,AUT,ter,23.20000,69.00000,True,21932.00000,top,1980,2010,historical_enrolment,45.80000
+Southern Asia,BGD,pri,53.80411,91.04063,True,875.00000,bottom,1980,2010,historical_enrolment,37.23653
+Southern Asia,BGD,sec,18.00000,48.19244,True,875.00000,bottom,1980,2010,historical_enrolment,30.19244
+Southern Asia,BGD,ter,3.00000,10.00000,True,875.00000,bottom,1980,2010,historical_enrolment,7.00000
+Latin America and the Caribbean,BRB,pri,96.00000,96.00000,True,12318.00000,top,1980,2010,historical_enrolment,0.00000
+Latin America and the Caribbean,BRB,sec,86.00000,100.00000,True,12318.00000,top,1980,2010,historical_enrolment,14.00000
+Latin America and the Caribbean,BRB,ter,15.50000,65.00000,True,12318.00000,top,1980,2010,historical_enrolment,49.50000
+Europe,BEL,pri,97.00000,100.00000,True,23060.00000,top,1980,2010,historical_enrolment,3.00000
+Europe,BEL,sec,79.75000,96.88646,True,23060.00000,top,1980,2010,historical_enrolment,17.13646
+Europe,BEL,ter,26.30000,68.00000,True,23060.00000,top,1980,2010,historical_enrolment,41.70000
+Sub-Saharan Africa,BEN,pri,50.21539,100.00000,True,1691.00000,bottom,1980,2010,historical_enrolment,49.78461
+Sub-Saharan Africa,BEN,sec,16.00000,36.75719,True,1691.00000,bottom,1980,2010,historical_enrolment,20.75719
+Sub-Saharan Africa,BEN,ter,1.60000,10.00000,True,1691.00000,bottom,1980,2010,historical_enrolment,8.40000
+Latin America and the Caribbean,BOL,pri,77.00000,92.34363,True,4100.00000,middle,1980,2010,historical_enrolment,15.34363
+Latin America and the Caribbean,BOL,sec,16.00000,73.38069,True,4100.00000,middle,1980,2010,historical_enrolment,57.38069
+Latin America and the Caribbean,BOL,ter,12.60000,45.77838,False,4100.00000,middle,1980,2010,historical_enrolment,33.17838
+Latin America and the Caribbean,BRA,pri,81.00000,100.00000,False,8249.00000,middle,1980,2010,historical_enrolment,19.00000
+Latin America and the Caribbean,BRA,sec,14.00000,86.17673,False,8249.00000,middle,1980,2010,historical_enrolment,72.17673
+Latin America and the Caribbean,BRA,ter,11.90000,29.51292,False,8249.00000,middle,1980,2010,historical_enrolment,17.61292
+Europe,BGR,pri,96.00000,100.00000,True,9634.00000,middle,1980,2010,historical_enrolment,4.00000
+Europe,BGR,sec,69.00000,88.51975,True,9634.00000,middle,1980,2010,historical_enrolment,19.51975
+Europe,BGR,ter,16.10000,58.00000,True,9634.00000,middle,1980,2010,historical_enrolment,41.90000
+South-eastern Asia,KHM,pri,63.54242,100.00000,False,1320.00000,bottom,1980,2010,historical_enrolment,36.45758
+South-eastern Asia,KHM,sec,16.85493,43.92306,False,1320.00000,bottom,1980,2010,historical_enrolment,27.06813
+South-eastern Asia,KHM,ter,0.72577,14.00000,False,1320.00000,bottom,1980,2010,historical_enrolment,13.27423
+Sub-Saharan Africa,CMR,pri,75.40540,92.06680,True,1900.00000,bottom,1980,2010,historical_enrolment,16.66140
+Sub-Saharan Africa,CMR,sec,15.00000,32.56580,True,1900.00000,bottom,1980,2010,historical_enrolment,17.56580
+Sub-Saharan Africa,CMR,ter,1.60000,11.00000,True,1900.00000,bottom,1980,2010,historical_enrolment,9.40000
+Northern America,CAN,pri,93.78934,99.38821,False,25784.00000,top,1980,2010,historical_enrolment,5.59887
+Northern America,CAN,sec,82.17476,97.79681,False,25784.00000,top,1980,2010,historical_enrolment,15.62206
+Northern America,CAN,ter,42.10000,68.59911,False,25784.00000,top,1980,2010,historical_enrolment,26.49911
+Latin America and the Caribbean,CHL,pri,98.08008,97.98904,True,9024.00000,middle,1980,2010,historical_enrolment,-0.09104
+Latin America and the Caribbean,CHL,sec,38.83446,83.40798,True,9024.00000,middle,1980,2010,historical_enrolment,44.57352
+Latin America and the Caribbean,CHL,ter,13.20000,66.00000,True,9024.00000,middle,1980,2010,historical_enrolment,52.80000
+Eastern Asia,CHN,pri,80.44355,100.00000,True,1930.00000,bottom,1980,2010,historical_enrolment,19.55645
+Eastern Asia,CHN,sec,46.06000,83.00000,True,1930.00000,bottom,1980,2010,historical_enrolment,36.94000
+Eastern Asia,CHN,ter,1.30000,23.00000,True,1930.00000,bottom,1980,2010,historical_enrolment,21.70000
+Latin America and the Caribbean,COL,pri,82.05128,100.00000,True,6786.00000,middle,1980,2010,historical_enrolment,17.94872
+Latin America and the Caribbean,COL,sec,30.40000,93.88089,True,6786.00000,middle,1980,2010,historical_enrolment,63.48089
+Latin America and the Caribbean,COL,ter,10.60000,39.00000,True,6786.00000,middle,1980,2010,historical_enrolment,28.40000
+Sub-Saharan Africa,COD,pri,66.93750,88.45846,True,953.00000,bottom,1980,2010,historical_enrolment,21.52096
+Sub-Saharan Africa,COD,sec,32.04000,33.34108,True,953.00000,bottom,1980,2010,historical_enrolment,1.30108
+Sub-Saharan Africa,COD,ter,1.20000,7.00000,True,953.00000,bottom,1980,2010,historical_enrolment,5.80000
+Latin America and the Caribbean,CRI,pri,90.00000,100.00000,True,7828.00000,middle,1980,2010,historical_enrolment,10.00000
+Latin America and the Caribbean,CRI,sec,39.00000,90.06985,True,7828.00000,middle,1980,2010,historical_enrolment,51.06985
+Latin America and the Caribbean,CRI,ter,23.30000,44.00000,True,7828.00000,middle,1980,2010,historical_enrolment,20.70000
+Sub-Saharan Africa,CIV,pri,37.33691,64.96405,False,3253.00000,bottom,1980,2010,historical_enrolment,27.62714
+Sub-Saharan Africa,CIV,sec,12.54400,29.67560,False,3253.00000,bottom,1980,2010,historical_enrolment,17.13160
+Sub-Saharan Africa,CIV,ter,1.76548,8.00000,False,3253.00000,bottom,1980,2010,historical_enrolment,6.23452
+Latin America and the Caribbean,CUB,pri,98.00000,100.00000,True,4106.00000,middle,1980,2010,historical_enrolment,2.00000
+Latin America and the Caribbean,CUB,sec,56.15385,88.48576,True,4106.00000,middle,1980,2010,historical_enrolment,32.33192
+Latin America and the Caribbean,CUB,ter,19.50000,95.00000,True,4106.00000,middle,1980,2010,historical_enrolment,75.50000
+Middle East and North Africa,CYP,pri,93.00000,100.00000,True,9451.00000,middle,1980,2010,historical_enrolment,7.00000
+Middle East and North Africa,CYP,sec,81.00000,90.08733,True,9451.00000,middle,1980,2010,historical_enrolment,9.08733
+Middle East and North Africa,CYP,ter,4.00000,48.00000,True,9451.00000,middle,1980,2010,historical_enrolment,44.00000
+Europe,CZE,pri,90.16000,100.00000,True,12336.00000,top,1980,2010,historical_enrolment,9.84000
+Europe,CZE,sec,38.00000,93.10953,True,12336.00000,top,1980,2010,historical_enrolment,55.10953
+Europe,CZE,ter,17.10000,63.00000,True,12336.00000,top,1980,2010,historical_enrolment,45.90000
+Europe,DNK,pri,96.00000,100.00000,True,24272.00000,top,1980,2010,historical_enrolment,4.00000
+Europe,DNK,sec,83.00000,100.00000,True,24272.00000,top,1980,2010,historical_enrolment,17.00000
+Europe,DNK,ter,28.60000,74.00000,True,24272.00000,top,1980,2010,historical_enrolment,45.40000
+Latin America and the Caribbean,DOM,pri,62.51613,99.21584,True,3781.00000,middle,1980,2010,historical_enrolment,36.69971
+Latin America and the Caribbean,DOM,sec,32.54211,69.67519,True,3781.00000,middle,1980,2010,historical_enrolment,37.13309
+Latin America and the Caribbean,DOM,ter,14.00000,40.93248,False,3781.00000,middle,1980,2010,historical_enrolment,26.93248
+Latin America and the Caribbean,ECU,pri,86.25000,100.00000,True,6582.00000,middle,1980,2010,historical_enrolment,13.75000
+Latin America and the Caribbean,ECU,sec,36.40000,81.70556,True,6582.00000,middle,1980,2010,historical_enrolment,45.30556
+Latin America and the Caribbean,ECU,ter,36.50000,39.00000,True,6582.00000,middle,1980,2010,historical_enrolment,2.50000
+Middle East and North Africa,EGY,pri,81.86301,100.00000,True,3298.00000,bottom,1980,2010,historical_enrolment,18.13699
+Middle East and North Africa,EGY,sec,40.80000,70.20626,True,3298.00000,bottom,1980,2010,historical_enrolment,29.40626
+Middle East and North Africa,EGY,ter,17.60000,33.00000,True,3298.00000,bottom,1980,2010,historical_enrolment,15.40000
+Latin America and the Caribbean,SLV,pri,66.50633,100.00000,True,3781.00000,middle,1980,2010,historical_enrolment,33.49367
+Latin America and the Caribbean,SLV,sec,13.82323,62.10813,True,3781.00000,middle,1980,2010,historical_enrolment,48.28490
+Latin America and the Caribbean,SLV,ter,3.90000,23.00000,True,3781.00000,middle,1980,2010,historical_enrolment,19.10000
+Europe,FIN,pri,96.00000,99.00000,True,20640.00000,top,1980,2010,historical_enrolment,3.00000
+Europe,FIN,sec,77.89744,100.00000,True,20640.00000,top,1980,2010,historical_enrolment,22.10256
+Europe,FIN,ter,32.10000,94.00000,True,20640.00000,top,1980,2010,historical_enrolment,61.90000
+Europe,FRA,pri,100.00000,100.00000,True,23537.00000,top,1980,2010,historical_enrolment,0.00000
+Europe,FRA,sec,79.00000,100.00000,True,23537.00000,top,1980,2010,historical_enrolment,21.00000
+Europe,FRA,ter,25.50000,56.00000,True,23537.00000,top,1980,2010,historical_enrolment,30.50000
+Sub-Saharan Africa,GMB,pri,50.00000,82.45052,True,1325.00000,bottom,1980,2010,historical_enrolment,32.45052
+Sub-Saharan Africa,GMB,sec,10.07500,55.13895,True,1325.00000,bottom,1980,2010,historical_enrolment,45.06395
+Sub-Saharan Africa,GMB,ter,0.00000,4.00000,True,1325.00000,bottom,1980,2010,historical_enrolment,4.00000
+Europe,DEU,pri,82.00000,100.00000,True,22497.00000,top,1980,2010,historical_enrolment,18.00000
+Europe,DEU,sec,70.00000,99.68356,True,22497.00000,top,1980,2010,historical_enrolment,29.68356
+Europe,DEU,ter,26.20000,57.00000,True,22497.00000,top,1980,2010,historical_enrolment,30.80000
+Sub-Saharan Africa,GHA,pri,63.39474,100.00000,True,1844.00000,bottom,1980,2010,historical_enrolment,36.60526
+Sub-Saharan Africa,GHA,sec,24.66667,56.24980,True,1844.00000,bottom,1980,2010,historical_enrolment,31.58313
+Sub-Saharan Africa,GHA,ter,1.30000,9.00000,True,1844.00000,bottom,1980,2010,historical_enrolment,7.70000
+Europe,GRC,pri,96.00000,100.00000,True,14300.00000,top,1980,2010,historical_enrolment,4.00000
+Europe,GRC,sec,68.27708,100.00000,True,14300.00000,top,1980,2010,historical_enrolment,31.72292
+Europe,GRC,ter,17.40000,92.25009,False,14300.00000,top,1980,2010,historical_enrolment,74.85009
+Latin America and the Caribbean,GTM,pri,58.00000,100.00000,True,6384.00000,middle,1980,2010,historical_enrolment,42.00000
+Latin America and the Caribbean,GTM,sec,13.00000,63.32116,True,6384.00000,middle,1980,2010,historical_enrolment,50.32116
+Latin America and the Caribbean,GTM,ter,8.40000,23.36432,False,6384.00000,middle,1980,2010,historical_enrolment,14.96432
+Latin America and the Caribbean,HTI,pri,33.00000,99.11546,False,2063.00000,bottom,1980,2010,historical_enrolment,66.11546
+Latin America and the Caribbean,HTI,sec,12.22000,42.19182,False,2063.00000,bottom,1980,2010,historical_enrolment,29.97182
+Latin America and the Caribbean,HTI,ter,1.00000,2.92786,False,2063.00000,bottom,1980,2010,historical_enrolment,1.92786
+Latin America and the Caribbean,HND,pri,76.00000,100.00000,True,3282.00000,bottom,1980,2010,historical_enrolment,24.00000
+Latin America and the Caribbean,HND,sec,16.66667,69.35000,True,3282.00000,bottom,1980,2010,historical_enrolment,52.68333
+Latin America and the Caribbean,HND,ter,8.30000,21.00000,True,3282.00000,bottom,1980,2010,historical_enrolment,12.70000
+Eastern Asia,HKG,pri,95.00000,97.21105,True,17086.00000,top,1980,2010,historical_enrolment,2.21105
+Eastern Asia,HKG,sec,61.00000,82.56397,True,17086.00000,top,1980,2010,historical_enrolment,21.56397
+Eastern Asia,HKG,ter,10.50000,58.00000,True,17086.00000,top,1980,2010,historical_enrolment,47.50000
+Europe,HUN,pri,95.00000,100.00000,True,10052.00000,top,1980,2010,historical_enrolment,5.00000
+Europe,HUN,sec,56.20370,97.00180,True,10052.00000,top,1980,2010,historical_enrolment,40.79810
+Europe,HUN,ter,12.90000,60.00000,True,10052.00000,top,1980,2010,historical_enrolment,47.10000
+Europe,ISL,pri,98.01000,99.00000,True,24528.00000,top,1980,2010,historical_enrolment,0.99000
+Europe,ISL,sec,75.74832,90.00000,True,24528.00000,top,1980,2010,historical_enrolment,14.25168
+Europe,ISL,ter,20.90000,78.00000,True,24528.00000,top,1980,2010,historical_enrolment,57.10000
+Southern Asia,IND,pri,63.24657,100.00000,True,1495.00000,bottom,1980,2010,historical_enrolment,36.75343
+Southern Asia,IND,sec,23.84615,61.99207,True,1495.00000,bottom,1980,2010,historical_enrolment,38.14591
+Southern Asia,IND,ter,8.80000,18.00000,True,1495.00000,bottom,1980,2010,historical_enrolment,9.20000
+South-eastern Asia,IDN,pri,88.00000,100.00000,True,2981.00000,bottom,1980,2010,historical_enrolment,12.00000
+South-eastern Asia,IDN,sec,24.59630,77.57298,True,2981.00000,bottom,1980,2010,historical_enrolment,52.97669
+South-eastern Asia,IDN,ter,3.90000,25.00000,True,2981.00000,bottom,1980,2010,historical_enrolment,21.10000
+Middle East and North Africa,IRN,pri,73.70477,100.00000,True,6334.00000,middle,1980,2010,historical_enrolment,26.29523
+Middle East and North Africa,IRN,sec,37.42593,76.97712,True,6334.00000,middle,1980,2010,historical_enrolment,39.55119
+Middle East and North Africa,IRN,ter,4.00000,43.00000,True,6334.00000,middle,1980,2010,historical_enrolment,39.00000
+Middle East and North Africa,IRQ,pri,100.00000,97.05457,False,10165.00000,top,1980,2010,historical_enrolment,-2.94543
+Middle East and North Africa,IRQ,sec,47.00000,50.55676,False,10165.00000,top,1980,2010,historical_enrolment,3.55676
+Middle East and North Africa,IRQ,ter,9.30000,20.90566,False,10165.00000,top,1980,2010,historical_enrolment,11.60566
+Europe,IRL,pri,90.00000,100.00000,True,13614.00000,top,1980,2010,historical_enrolment,10.00000
+Europe,IRL,sec,78.00000,100.00000,True,13614.00000,top,1980,2010,historical_enrolment,22.00000
+Europe,IRL,ter,20.30000,71.00000,True,13614.00000,top,1980,2010,historical_enrolment,50.70000
+Europe,ITA,pri,96.67337,100.00000,True,20959.00000,top,1980,2010,historical_enrolment,3.32663
+Europe,ITA,sec,67.54285,95.83675,True,20959.00000,top,1980,2010,historical_enrolment,28.29389
+Europe,ITA,ter,27.70000,64.00000,True,20959.00000,top,1980,2010,historical_enrolment,36.30000
+Latin America and the Caribbean,JAM,pri,94.00000,94.62241,False,4975.00000,middle,1980,2010,historical_enrolment,0.62241
+Latin America and the Caribbean,JAM,sec,57.00000,89.92074,True,4975.00000,middle,1980,2010,historical_enrolment,32.92074
+Latin America and the Caribbean,JAM,ter,6.20000,29.00000,True,4975.00000,middle,1980,2010,historical_enrolment,22.80000
+Eastern Asia,JPN,pri,100.00000,100.00000,True,21404.00000,top,1980,2010,historical_enrolment,0.00000
+Eastern Asia,JPN,sec,93.00000,99.00000,True,21404.00000,top,1980,2010,historical_enrolment,6.00000
+Eastern Asia,JPN,ter,30.50000,58.00000,True,21404.00000,top,1980,2010,historical_enrolment,27.50000
+Middle East and North Africa,JOR,pri,93.00000,98.42065,True,7141.00000,middle,1980,2010,historical_enrolment,5.42065
+Middle East and North Africa,JOR,sec,68.00000,88.81438,True,7141.00000,middle,1980,2010,historical_enrolment,20.81438
+Middle East and North Africa,JOR,ter,26.60000,40.00000,True,7141.00000,middle,1980,2010,historical_enrolment,13.40000
+Sub-Saharan Africa,KEN,pri,86.00000,100.00000,True,1675.00000,bottom,1980,2010,historical_enrolment,14.00000
+Sub-Saharan Africa,KEN,sec,15.23077,50.00000,True,1675.00000,bottom,1980,2010,historical_enrolment,34.76923
+Sub-Saharan Africa,KEN,ter,0.90000,4.00000,True,1675.00000,bottom,1980,2010,historical_enrolment,3.10000
+Middle East and North Africa,KWT,pri,85.00000,100.00000,False,21154.00000,top,1980,2010,historical_enrolment,15.00000
+Middle East and North Africa,KWT,sec,67.36364,100.00000,False,21154.00000,top,1980,2010,historical_enrolment,32.63636
+Middle East and North Africa,KWT,ter,10.90000,26.64172,False,21154.00000,top,1980,2010,historical_enrolment,15.74172
+Sub-Saharan Africa,LSO,pri,66.00000,87.98393,True,1589.00000,bottom,1980,2010,historical_enrolment,21.98393
+Sub-Saharan Africa,LSO,sec,13.00000,43.15530,True,1589.00000,bottom,1980,2010,historical_enrolment,30.15530
+Sub-Saharan Africa,LSO,ter,1.70000,11.00000,True,1589.00000,bottom,1980,2010,historical_enrolment,9.30000
+Sub-Saharan Africa,LBR,pri,67.64000,94.52065,True,4138.00000,middle,1980,2010,historical_enrolment,26.88065
+Sub-Saharan Africa,LBR,sec,21.16000,43.21303,True,4138.00000,middle,1980,2010,historical_enrolment,22.05303
+Sub-Saharan Africa,LBR,ter,2.30000,9.00000,True,4138.00000,middle,1980,2010,historical_enrolment,6.70000
+Middle East and North Africa,LBY,pri,100.00000,98.92823,False,8741.00000,middle,1980,2010,historical_enrolment,-1.07177
+Middle East and North Africa,LBY,sec,57.46151,92.49976,False,8741.00000,middle,1980,2010,historical_enrolment,35.03825
+Middle East and North Africa,LBY,ter,8.20000,67.84101,False,8741.00000,middle,1980,2010,historical_enrolment,59.64101
+Europe,LUX,pri,78.33334,93.29750,True,24951.00000,top,1980,2010,historical_enrolment,14.96416
+Europe,LUX,sec,56.00000,92.64943,True,24951.00000,top,1980,2010,historical_enrolment,36.64943
+Europe,LUX,ter,2.50000,18.00000,True,24951.00000,top,1980,2010,historical_enrolment,15.50000
+Sub-Saharan Africa,MWI,pri,44.00000,100.00000,True,1004.00000,bottom,1980,2010,historical_enrolment,56.00000
+Sub-Saharan Africa,MWI,sec,2.00000,29.62785,True,1004.00000,bottom,1980,2010,historical_enrolment,27.62785
+Sub-Saharan Africa,MWI,ter,0.70000,1.00000,True,1004.00000,bottom,1980,2010,historical_enrolment,0.30000
+South-eastern Asia,MYS,pri,95.00000,100.00000,False,5829.00000,middle,1980,2010,historical_enrolment,5.00000
+South-eastern Asia,MYS,sec,47.55882,67.00000,True,5829.00000,middle,1980,2010,historical_enrolment,19.44118
+South-eastern Asia,MYS,ter,4.30000,37.00000,True,5829.00000,middle,1980,2010,historical_enrolment,32.70000
+Sub-Saharan Africa,MLI,pri,17.00000,78.43013,True,1168.00000,bottom,1980,2010,historical_enrolment,61.43013
+Sub-Saharan Africa,MLI,sec,5.99999,34.81349,True,1168.00000,bottom,1980,2010,historical_enrolment,28.81350
+Sub-Saharan Africa,MLI,ter,0.30000,7.00000,True,1168.00000,bottom,1980,2010,historical_enrolment,6.70000
+Europe,MLT,pri,87.00000,94.17110,True,8920.00000,middle,1980,2010,historical_enrolment,7.17110
+Europe,MLT,sec,62.00000,96.52641,True,8920.00000,middle,1980,2010,historical_enrolment,34.52641
+Europe,MLT,ter,2.80000,36.00000,True,8920.00000,middle,1980,2010,historical_enrolment,33.20000
+Sub-Saharan Africa,MUS,pri,93.00000,100.00000,True,6970.00000,middle,1980,2010,historical_enrolment,7.00000
+Sub-Saharan Africa,MUS,sec,41.84615,81.82088,True,6970.00000,middle,1980,2010,historical_enrolment,39.97472
+Sub-Saharan Africa,MUS,ter,1.00000,34.00000,True,6970.00000,middle,1980,2010,historical_enrolment,33.00000
+Latin America and the Caribbean,MEX,pri,99.32776,100.00000,True,9929.00000,middle,1980,2010,historical_enrolment,0.67224
+Latin America and the Caribbean,MEX,sec,37.03030,82.73052,True,9929.00000,middle,1980,2010,historical_enrolment,45.70022
+Latin America and the Caribbean,MEX,ter,14.40000,27.00000,True,9929.00000,middle,1980,2010,historical_enrolment,12.60000
+Middle East and North Africa,MAR,pri,58.00000,99.96462,True,3622.00000,bottom,1980,2010,historical_enrolment,41.96462
+Middle East and North Africa,MAR,sec,20.00000,52.19427,True,3622.00000,bottom,1980,2010,historical_enrolment,32.19427
+Middle East and North Africa,MAR,ter,6.00000,14.00000,True,3622.00000,bottom,1980,2010,historical_enrolment,8.00000
+Sub-Saharan Africa,MOZ,pri,36.00000,100.00000,True,1945.00000,bottom,1980,2010,historical_enrolment,64.00000
+Sub-Saharan Africa,MOZ,sec,1.66667,21.76642,True,1945.00000,bottom,1980,2010,historical_enrolment,20.09975
+Sub-Saharan Africa,MOZ,ter,0.10000,4.00000,True,1945.00000,bottom,1980,2010,historical_enrolment,3.90000
+South-eastern Asia,MMR,pri,72.80000,100.00000,True,1320.00000,bottom,1980,2010,historical_enrolment,27.20000
+South-eastern Asia,MMR,sec,15.71429,49.39457,True,1320.00000,bottom,1980,2010,historical_enrolment,33.68028
+South-eastern Asia,MMR,ter,5.10000,14.00000,True,1320.00000,bottom,1980,2010,historical_enrolment,8.90000
+Southern Asia,NPL,pri,58.83544,100.00000,True,1057.00000,bottom,1980,2010,historical_enrolment,41.16456
+Southern Asia,NPL,sec,15.12000,56.62516,True,1057.00000,bottom,1980,2010,historical_enrolment,41.50516
+Southern Asia,NPL,ter,3.00000,14.00000,True,1057.00000,bottom,1980,2010,historical_enrolment,11.00000
+Europe,NLD,pri,93.00000,100.00000,True,23438.00000,top,1980,2010,historical_enrolment,7.00000
+Europe,NLD,sec,81.00000,100.00000,True,23438.00000,top,1980,2010,historical_enrolment,19.00000
+Europe,NLD,ter,30.00000,64.00000,True,23438.00000,top,1980,2010,historical_enrolment,34.00000
+Oceania,NZL,pri,100.00000,97.97000,True,19681.00000,top,1980,2010,historical_enrolment,-2.03000
+Oceania,NZL,sec,80.02295,95.00000,True,19681.00000,top,1980,2010,historical_enrolment,14.97705
+Oceania,NZL,ter,28.60000,83.00000,True,19681.00000,top,1980,2010,historical_enrolment,54.40000
+Latin America and the Caribbean,NIC,pri,74.00000,100.00000,True,3414.00000,bottom,1980,2010,historical_enrolment,26.00000
+Latin America and the Caribbean,NIC,sec,23.00000,65.08962,True,3414.00000,bottom,1980,2010,historical_enrolment,42.08962
+Latin America and the Caribbean,NIC,ter,14.10000,23.19543,False,3414.00000,bottom,1980,2010,historical_enrolment,9.09542
+Sub-Saharan Africa,NER,pri,21.00000,62.12856,True,1291.00000,bottom,1980,2010,historical_enrolment,41.12856
+Sub-Saharan Africa,NER,sec,4.00000,11.43680,True,1291.00000,bottom,1980,2010,historical_enrolment,7.43680
+Sub-Saharan Africa,NER,ter,0.30000,1.00000,True,1291.00000,bottom,1980,2010,historical_enrolment,0.70000
+Europe,NOR,pri,98.00000,99.00000,True,24031.00000,top,1980,2010,historical_enrolment,1.00000
+Europe,NOR,sec,84.00000,96.00000,True,24031.00000,top,1980,2010,historical_enrolment,12.00000
+Europe,NOR,ter,25.60000,73.00000,True,24031.00000,top,1980,2010,historical_enrolment,47.40000
+Southern Asia,PAK,pri,35.47500,90.90282,True,1851.00000,bottom,1980,2010,historical_enrolment,55.42783
+Southern Asia,PAK,sec,11.65154,33.00776,True,1851.00000,bottom,1980,2010,historical_enrolment,21.35622
+Southern Asia,PAK,ter,2.50000,7.00000,True,1851.00000,bottom,1980,2010,historical_enrolment,4.50000
+Latin America and the Caribbean,PAN,pri,88.00000,96.35127,True,6849.00000,middle,1980,2010,historical_enrolment,8.35127
+Latin America and the Caribbean,PAN,sec,46.00000,65.77400,True,6849.00000,middle,1980,2010,historical_enrolment,19.77400
+Latin America and the Caribbean,PAN,ter,22.10000,44.00000,True,6849.00000,middle,1980,2010,historical_enrolment,21.90000
+Latin America and the Caribbean,PRY,pri,87.00000,92.35579,True,5113.00000,middle,1980,2010,historical_enrolment,5.35579
+Latin America and the Caribbean,PRY,sec,20.88387,67.31866,True,5113.00000,middle,1980,2010,historical_enrolment,46.43479
+Latin America and the Caribbean,PRY,ter,8.50000,35.00000,True,5113.00000,middle,1980,2010,historical_enrolment,26.50000
+Latin America and the Caribbean,PER,pri,86.00000,100.00000,True,6795.00000,middle,1980,2010,historical_enrolment,14.00000
+Latin America and the Caribbean,PER,sec,35.40000,85.89540,True,6795.00000,middle,1980,2010,historical_enrolment,50.49540
+Latin America and the Caribbean,PER,ter,19.40000,43.00000,True,6795.00000,middle,1980,2010,historical_enrolment,23.60000
+South-eastern Asia,PHL,pri,94.00000,100.00000,True,3787.00000,middle,1980,2010,historical_enrolment,6.00000
+South-eastern Asia,PHL,sec,46.00000,82.51520,True,3787.00000,middle,1980,2010,historical_enrolment,36.51520
+South-eastern Asia,PHL,ter,27.70000,28.00000,True,3787.00000,middle,1980,2010,historical_enrolment,0.30000
+Europe,POL,pri,98.00000,97.23251,True,9149.00000,middle,1980,2010,historical_enrolment,-0.76749
+Europe,POL,sec,70.00000,94.56006,True,9149.00000,middle,1980,2010,historical_enrolment,24.56006
+Europe,POL,ter,17.60000,74.00000,True,9149.00000,middle,1980,2010,historical_enrolment,56.40000
+Europe,PRT,pri,97.00000,100.00000,True,12822.00000,top,1980,2010,historical_enrolment,3.00000
+Europe,PRT,sec,23.77358,100.00000,True,12822.00000,top,1980,2010,historical_enrolment,76.22642
+Europe,PRT,ter,11.20000,66.00000,True,12822.00000,top,1980,2010,historical_enrolment,54.80000
+Eastern Asia,KOR,pri,100.00000,100.00000,True,6064.04000,middle,1980,2010,historical_enrolment,0.00000
+Eastern Asia,KOR,sec,69.00000,97.00000,True,6064.04000,middle,1980,2010,historical_enrolment,28.00000
+Eastern Asia,KOR,ter,15.80000,100.00000,True,6064.04000,middle,1980,2010,historical_enrolment,84.20000
+Europe,ROU,pri,86.47826,95.25162,True,6591.63670,middle,1980,2010,historical_enrolment,8.77335
+Europe,ROU,sec,55.56522,93.13402,True,6591.63670,middle,1980,2010,historical_enrolment,37.56880
+Europe,ROU,ter,11.00000,57.00000,True,6591.63670,middle,1980,2010,historical_enrolment,46.00000
+Europe,RUS,pri,100.00000,98.43703,True,12204.00000,top,1980,2010,historical_enrolment,-1.56297
+Europe,RUS,sec,94.05000,84.45992,True,12204.00000,top,1980,2010,historical_enrolment,-9.59009
+Europe,RUS,ter,21.20000,75.00000,True,12204.00000,top,1980,2010,historical_enrolment,53.80000
+Sub-Saharan Africa,SEN,pri,37.00000,78.74341,True,2021.00000,bottom,1980,2010,historical_enrolment,41.74341
+Sub-Saharan Africa,SEN,sec,8.93750,30.27353,True,2021.00000,bottom,1980,2010,historical_enrolment,21.33603
+Sub-Saharan Africa,SEN,ter,2.80000,8.00000,True,2021.00000,bottom,1980,2010,historical_enrolment,5.20000
+Europe,SRB,pri,80.00000,95.49959,True,10724.00000,top,1980,2010,historical_enrolment,15.49959
+Europe,SRB,sec,76.00000,89.81268,True,10724.00000,top,1980,2010,historical_enrolment,13.81268
+Europe,SRB,ter,21.80000,49.00000,True,10724.00000,top,1980,2010,historical_enrolment,27.20000
+Sub-Saharan Africa,SLE,pri,38.25000,100.00000,True,1584.00000,bottom,1980,2010,historical_enrolment,61.75000
+Sub-Saharan Africa,SLE,sec,11.76000,36.96833,False,1584.00000,bottom,1980,2010,historical_enrolment,25.20833
+Sub-Saharan Africa,SLE,ter,0.70000,3.17542,False,1584.00000,bottom,1980,2010,historical_enrolment,2.47542
+Sub-Saharan Africa,ZAF,pri,67.67677,98.48241,True,6998.00000,middle,1980,2010,historical_enrolment,30.80563
+Sub-Saharan Africa,ZAF,sec,17.72675,80.68801,True,6998.00000,middle,1980,2010,historical_enrolment,62.96126
+Sub-Saharan Africa,ZAF,ter,7.00000,19.25385,False,6998.00000,middle,1980,2010,historical_enrolment,12.25385
+Europe,ESP,pri,100.00000,100.00000,True,14005.93500,top,1980,2010,historical_enrolment,0.00000
+Europe,ESP,sec,74.00000,100.00000,True,14005.93500,top,1980,2010,historical_enrolment,26.00000
+Europe,ESP,ter,24.20000,78.00000,True,14005.93500,top,1980,2010,historical_enrolment,53.80000
+Southern Asia,LKA,pri,95.14563,98.27534,True,2917.00000,bottom,1980,2010,historical_enrolment,3.12971
+Southern Asia,LKA,sec,46.41000,96.36320,True,2917.00000,bottom,1980,2010,historical_enrolment,49.95321
+Southern Asia,LKA,ter,2.80000,16.00000,True,2917.00000,bottom,1980,2010,historical_enrolment,13.20000
+Sub-Saharan Africa,SWZ,pri,83.00000,98.46130,True,2946.00000,bottom,1980,2010,historical_enrolment,15.46130
+Sub-Saharan Africa,SWZ,sec,25.59375,51.84978,True,2946.00000,bottom,1980,2010,historical_enrolment,26.25603
+Sub-Saharan Africa,SWZ,ter,3.90000,6.00000,True,2946.00000,bottom,1980,2010,historical_enrolment,2.10000
+Europe,SWE,pri,96.35973,100.00000,True,23809.00000,top,1980,2010,historical_enrolment,3.64027
+Europe,SWE,sec,83.11111,93.00000,True,23809.00000,top,1980,2010,historical_enrolment,9.88889
+Europe,SWE,ter,30.80000,75.00000,True,23809.00000,top,1980,2010,historical_enrolment,44.20000
+Europe,CHE,pri,92.07921,100.00000,True,27405.73000,top,1980,2010,historical_enrolment,7.92079
+Europe,CHE,sec,68.88626,93.70760,True,27405.73000,top,1980,2010,historical_enrolment,24.82133
+Europe,CHE,ter,18.20000,53.00000,True,27405.73000,top,1980,2010,historical_enrolment,34.80000
+Middle East and North Africa,SYR,pri,91.00000,100.00000,True,10374.00000,top,1980,2010,historical_enrolment,9.00000
+Middle East and North Africa,SYR,sec,40.00000,66.96353,True,10374.00000,top,1980,2010,historical_enrolment,26.96353
+Middle East and North Africa,SYR,ter,17.60000,26.00000,True,10374.00000,top,1980,2010,historical_enrolment,8.40000
+Eastern Asia,TWN,pri,98.00000,99.01633,False,8384.00000,middle,1980,2010,historical_enrolment,1.01633
+Eastern Asia,TWN,sec,86.78947,95.60917,False,8384.00000,middle,1980,2010,historical_enrolment,8.81969
+Eastern Asia,TWN,ter,17.89254,86.80710,False,8384.00000,middle,1980,2010,historical_enrolment,68.91456
+South-eastern Asia,THA,pri,90.11539,88.07045,True,4071.00000,middle,1980,2010,historical_enrolment,-2.04494
+South-eastern Asia,THA,sec,18.64286,74.87084,True,4071.00000,middle,1980,2010,historical_enrolment,56.22799
+South-eastern Asia,THA,ter,13.10000,50.00000,True,4071.00000,middle,1980,2010,historical_enrolment,36.90000
+Sub-Saharan Africa,TGO,pri,88.43721,100.00000,True,1572.00000,bottom,1980,2010,historical_enrolment,11.56279
+Sub-Saharan Africa,TGO,sec,29.14286,42.42943,True,1572.00000,bottom,1980,2010,historical_enrolment,13.28658
+Sub-Saharan Africa,TGO,ter,2.20000,9.00000,True,1572.00000,bottom,1980,2010,historical_enrolment,6.80000
+Latin America and the Caribbean,TTO,pri,88.00000,99.29540,True,19734.00000,top,1980,2010,historical_enrolment,11.29540
+Latin America and the Caribbean,TTO,sec,46.23308,88.50654,False,19734.00000,top,1980,2010,historical_enrolment,42.27346
+Latin America and the Caribbean,TTO,ter,5.00000,15.21181,False,19734.00000,top,1980,2010,historical_enrolment,10.21181
+Middle East and North Africa,TUN,pri,83.00000,100.00000,True,4693.00000,middle,1980,2010,historical_enrolment,17.00000
+Middle East and North Africa,TUN,sec,23.00000,76.09344,True,4693.00000,middle,1980,2010,historical_enrolment,53.09344
+Middle East and North Africa,TUN,ter,5.10000,36.00000,True,4693.00000,middle,1980,2010,historical_enrolment,30.90000
+Middle East and North Africa,TUR,pri,70.24138,100.00000,True,6070.00000,middle,1980,2010,historical_enrolment,29.75862
+Middle East and North Africa,TUR,sec,28.67857,82.13626,True,6070.00000,middle,1980,2010,historical_enrolment,53.45769
+Middle East and North Africa,TUR,ter,6.10000,56.00000,True,6070.00000,middle,1980,2010,historical_enrolment,49.90000
+Northern America,USA,pri,94.00000,99.00000,True,29611.00000,top,1980,2010,historical_enrolment,5.00000
+Northern America,USA,sec,81.00000,87.00000,True,29611.00000,top,1980,2010,historical_enrolment,6.00000
+Northern America,USA,ter,56.00000,93.00000,True,29611.00000,top,1980,2010,historical_enrolment,37.00000
+Sub-Saharan Africa,UGA,pri,39.00000,100.00000,True,912.00000,bottom,1980,2010,historical_enrolment,61.00000
+Sub-Saharan Africa,UGA,sec,4.90000,27.35355,True,912.00000,bottom,1980,2010,historical_enrolment,22.45355
+Sub-Saharan Africa,UGA,ter,0.50000,4.00000,True,912.00000,bottom,1980,2010,historical_enrolment,3.50000
+Europe,GBR,pri,96.00000,100.00000,True,20612.00000,top,1980,2010,historical_enrolment,4.00000
+Europe,GBR,sec,80.00000,99.00000,True,20612.00000,top,1980,2010,historical_enrolment,19.00000
+Europe,GBR,ter,20.10000,61.00000,True,20612.00000,top,1980,2010,historical_enrolment,40.90000
+Latin America and the Caribbean,URY,pri,87.69091,100.00000,True,10546.00000,top,1980,2010,historical_enrolment,12.30909
+Latin America and the Caribbean,URY,sec,45.40759,77.10322,True,10546.00000,top,1980,2010,historical_enrolment,31.69563
+Latin America and the Caribbean,URY,ter,17.30000,63.00000,True,10546.00000,top,1980,2010,historical_enrolment,45.70000
+Latin America and the Caribbean,VEN,pri,86.00000,99.19427,True,16270.00000,top,1980,2010,historical_enrolment,13.19427
+Latin America and the Caribbean,VEN,sec,34.00000,77.70894,True,16270.00000,top,1980,2010,historical_enrolment,43.70894
+Latin America and the Caribbean,VEN,ter,21.40000,78.00000,True,16270.00000,top,1980,2010,historical_enrolment,56.60000
+Middle East and North Africa,YEM,pri,35.25000,85.99950,True,3650.00000,bottom,1980,2010,historical_enrolment,50.74950
+Middle East and North Africa,YEM,sec,3.75000,40.79478,True,3650.00000,bottom,1980,2010,historical_enrolment,37.04478
+Middle East and North Africa,YEM,ter,1.20000,11.00000,True,3650.00000,bottom,1980,2010,historical_enrolment,9.80000
+Sub-Saharan Africa,ZMB,pri,84.00000,100.00000,True,1452.00000,bottom,1980,2010,historical_enrolment,16.00000
+Sub-Saharan Africa,ZMB,sec,13.60000,95.42494,True,1452.00000,bottom,1980,2010,historical_enrolment,81.82494
+Sub-Saharan Africa,ZMB,ter,1.60000,2.94197,False,1452.00000,bottom,1980,2010,historical_enrolment,1.34197
+Sub-Saharan Africa,ZWE,pri,68.21706,98.26566,False,2064.00000,bottom,1980,2010,historical_enrolment,30.04860
+Sub-Saharan Africa,ZWE,sec,8.00000,43.40739,False,2064.00000,bottom,1980,2010,historical_enrolment,35.40739
+Sub-Saharan Africa,ZWE,ter,1.30000,6.00000,True,2064.00000,bottom,1980,2010,historical_enrolment,4.70000
+,AGO,primary_completion,38.02000,59.57000,,2013.63620,bottom,2000,2020,modern_completion,21.55000
+,ALB,primary_completion,96.14000,97.25000,,4808.47950,middle,2000,2020,modern_completion,1.11000
+,ARG,primary_completion,95.50000,96.34000,,14368.94200,top,2000,2020,modern_completion,0.84000
+,ARM,primary_completion,99.30000,99.42000,,5139.82570,middle,2000,2020,modern_completion,0.12000
+,AUS,primary_completion,99.08000,99.43000,,36603.04700,top,2000,2020,modern_completion,0.35000
+,AUT,primary_completion,99.95000,99.94000,,34796.25800,top,2000,2020,modern_completion,-0.01000
+,AZE,primary_completion,97.50000,98.29000,,4214.88870,middle,2000,2020,modern_completion,0.79000
+,BDI,primary_completion,13.09000,51.85000,,739.76090,bottom,2000,2020,modern_completion,38.76000
+,BEL,primary_completion,97.26000,98.75000,,33719.77000,top,2000,2020,modern_completion,1.49000
+,BEN,primary_completion,27.73000,62.46000,,1908.93660,bottom,2000,2020,modern_completion,34.73000
+,BFA,primary_completion,19.79000,62.75000,,1275.48190,bottom,2000,2020,modern_completion,42.96000
+,BGD,primary_completion,56.09000,85.89000,,1485.30920,bottom,2000,2020,modern_completion,29.80000
+,BGR,primary_completion,98.29000,99.02000,,8410.79500,middle,2000,2020,modern_completion,0.73000
+,BIH,primary_completion,99.07000,99.69000,,7082.03500,middle,2000,2020,modern_completion,0.62000
+,BLR,primary_completion,99.80000,99.77000,,9110.97950,middle,2000,2020,modern_completion,-0.03000
+,BOL,primary_completion,78.08000,97.68000,,4173.54930,middle,2000,2020,modern_completion,19.60000
+,BRA,primary_completion,78.18000,91.02000,,9834.42500,middle,2000,2020,modern_completion,12.84000
+,BRB,primary_completion,99.28000,99.40000,,12600.02200,top,2000,2020,modern_completion,0.12000
+,BWA,primary_completion,82.44000,98.01000,,8044.14200,middle,2000,2020,modern_completion,15.57000
+,CAF,primary_completion,21.53000,29.55000,,963.94617,bottom,2000,2020,modern_completion,8.02000
+,CAN,primary_completion,99.63000,99.86000,,36942.56200,top,2000,2020,modern_completion,0.23000
+,CHE,primary_completion,99.72000,99.73000,,43251.10500,top,2000,2020,modern_completion,0.01000
+,CHL,primary_completion,96.96000,97.27000,,15211.62300,top,2000,2020,modern_completion,0.31000
+,CHN,primary_completion,91.95000,98.36000,,4730.35450,middle,2000,2020,modern_completion,6.41000
+,CIV,primary_completion,29.06000,67.76000,,2352.85640,bottom,2000,2020,modern_completion,38.70000
+,CMR,primary_completion,61.90000,75.55000,,1961.08790,bottom,2000,2020,modern_completion,13.65000
+,COD,primary_completion,34.66000,63.17000,,414.04694,bottom,2000,2020,modern_completion,28.51000
+,COG,primary_completion,57.99000,89.20000,,4159.22270,middle,2000,2020,modern_completion,31.21000
+,COL,primary_completion,81.30000,93.85000,,8496.79200,middle,2000,2020,modern_completion,12.55000
+,COM,primary_completion,42.27000,80.66000,,1204.40230,bottom,2000,2020,modern_completion,38.39000
+,CRI,primary_completion,83.70000,97.92000,,9319.76700,middle,2000,2020,modern_completion,14.22000
+,CUB,primary_completion,98.54000,99.36000,,4009.33980,middle,2000,2020,modern_completion,0.82000
+,CYP,primary_completion,98.85000,98.94000,,22326.79900,top,2000,2020,modern_completion,0.09000
+,CZE,primary_completion,99.84000,99.88000,,17056.16000,top,2000,2020,modern_completion,0.04000
+,DEU,primary_completion,99.99000,100.00000,,33367.28500,top,2000,2020,modern_completion,0.01000
+,DJI,primary_completion,64.08000,85.86000,,1880.99880,bottom,2000,2020,modern_completion,21.78000
+,DNK,primary_completion,99.88000,99.89000,,39021.17600,top,2000,2020,modern_completion,0.01000
+,DOM,primary_completion,71.24000,94.14000,,6788.08400,middle,2000,2020,modern_completion,22.90000
+,DZA,primary_completion,83.44000,95.33000,,6834.55370,middle,2000,2020,modern_completion,11.89000
+,ECU,primary_completion,83.31000,98.44000,,6908.24300,middle,2000,2020,modern_completion,15.13000
+,EGY,primary_completion,78.24000,94.70000,,6593.53170,middle,2000,2020,modern_completion,16.46000
+,ESP,primary_completion,98.29000,98.52000,,26994.86000,top,2000,2020,modern_completion,0.23000
+,EST,primary_completion,99.45000,99.48000,,16806.97500,top,2000,2020,modern_completion,0.03000
+,ETH,primary_completion,18.17000,56.73000,,771.73150,bottom,2000,2020,modern_completion,38.56000
+,FIN,primary_completion,99.65000,99.65000,,32689.77000,top,2000,2020,modern_completion,0.00000
+,FRA,primary_completion,99.28000,99.52000,,33409.68000,top,2000,2020,modern_completion,0.24000
+,GAB,primary_completion,56.95000,71.73000,,10637.80000,top,2000,2020,modern_completion,14.78000
+,GBR,primary_completion,99.79000,99.85000,,31946.03700,top,2000,2020,modern_completion,0.06000
+,GEO,primary_completion,99.12000,99.72000,,4891.66400,middle,2000,2020,modern_completion,0.60000
+,GHA,primary_completion,56.58000,75.85000,,2100.29300,bottom,2000,2020,modern_completion,19.27000
+,GIN,primary_completion,20.50000,52.26000,,1046.56700,bottom,2000,2020,modern_completion,31.76000
+,GMB,primary_completion,44.41000,69.76000,,1440.86190,bottom,2000,2020,modern_completion,25.35000
+,GNB,primary_completion,16.49000,27.41000,,1230.64060,bottom,2000,2020,modern_completion,10.92000
+,GNQ,primary_completion,57.84000,70.58000,,12914.85200,top,2000,2020,modern_completion,12.74000
+,GRC,primary_completion,99.06000,99.28000,,20965.33200,top,2000,2020,modern_completion,0.22000
+,GTM,primary_completion,51.45000,83.20000,,5860.27200,middle,2000,2020,modern_completion,31.75000
+,HND,primary_completion,63.36000,86.50000,,3335.71530,middle,2000,2020,modern_completion,23.14000
+,HRV,primary_completion,99.66000,99.72000,,13244.54100,top,2000,2020,modern_completion,0.06000
+,HTI,primary_completion,30.95000,46.00000,,1520.72920,bottom,2000,2020,modern_completion,15.05000
+,HUN,primary_completion,99.06000,99.11000,,13129.27300,top,2000,2020,modern_completion,0.05000
+,IDN,primary_completion,91.09000,98.13000,,5384.38670,middle,2000,2020,modern_completion,7.04000
+,IND,primary_completion,71.30000,94.29000,,2753.08540,bottom,2000,2020,modern_completion,22.99000
+,IRL,primary_completion,99.71000,99.77000,,38806.50000,top,2000,2020,modern_completion,0.06000
+,IRN,primary_completion,92.11000,95.66000,,9104.76300,middle,2000,2020,modern_completion,3.55000
+,IRQ,primary_completion,54.28000,79.16000,,3649.49300,middle,2000,2020,modern_completion,24.88000
+,ISL,primary_completion,97.74000,97.35000,,33108.29000,top,2000,2020,modern_completion,-0.39000
+,ISR,primary_completion,99.39000,99.99000,,26058.84000,top,2000,2020,modern_completion,0.60000
+,ITA,primary_completion,99.74000,99.89000,,32716.98000,top,2000,2020,modern_completion,0.15000
+,JAM,primary_completion,98.77000,99.25000,,6531.28470,middle,2000,2020,modern_completion,0.48000
+,JOR,primary_completion,95.89000,98.16000,,7621.84100,middle,2000,2020,modern_completion,2.27000
+,KAZ,primary_completion,99.46000,99.61000,,9309.42000,middle,2000,2020,modern_completion,0.15000
+,KEN,primary_completion,54.02000,81.32000,,1914.88640,bottom,2000,2020,modern_completion,27.30000
+,KGZ,primary_completion,99.29000,99.33000,,3246.38300,bottom,2000,2020,modern_completion,0.04000
+,KHM,primary_completion,44.35000,78.00000,,1659.08910,bottom,2000,2020,modern_completion,33.65000
+,KOR,primary_completion,99.89000,100.00000,,23108.01800,top,2000,2020,modern_completion,0.11000
+,LAO,primary_completion,48.87000,66.54000,,2262.23560,bottom,2000,2020,modern_completion,17.67000
+,LBR,primary_completion,22.40000,28.59000,,971.93304,bottom,2000,2020,modern_completion,6.19000
+,LCA,primary_completion,98.23000,99.42000,,7191.27500,middle,2000,2020,modern_completion,1.19000
+,LSO,primary_completion,47.28000,73.46000,,1967.43320,bottom,2000,2020,modern_completion,26.18000
+,LTU,primary_completion,99.54000,99.63000,,10806.87400,top,2000,2020,modern_completion,0.09000
+,LUX,primary_completion,98.55000,98.53000,,50063.82400,top,2000,2020,modern_completion,-0.02000
+,LVA,primary_completion,99.50000,99.56000,,11309.74000,top,2000,2020,modern_completion,0.06000
+,MAR,primary_completion,51.16000,79.55000,,4753.63800,middle,2000,2020,modern_completion,28.39000
+,MDA,primary_completion,98.51000,98.78000,,2989.53500,bottom,2000,2020,modern_completion,0.27000
+,MDG,primary_completion,27.12000,51.19000,,1238.77640,bottom,2000,2020,modern_completion,24.07000
+,MEX,primary_completion,90.87000,97.40000,,12613.39600,top,2000,2020,modern_completion,6.53000
+,MKD,primary_completion,97.89000,99.34000,,8083.78960,middle,2000,2020,modern_completion,1.45000
+,MLI,primary_completion,19.09000,47.14000,,1153.04610,bottom,2000,2020,modern_completion,28.05000
+,MLT,primary_completion,98.50000,98.08000,,20434.54900,top,2000,2020,modern_completion,-0.42000
+,MMR,primary_completion,52.64000,85.10000,,1843.49450,bottom,2000,2020,modern_completion,32.46000
+,MNE,primary_completion,98.13000,98.78000,,6046.14200,middle,2000,2020,modern_completion,0.65000
+,MNG,primary_completion,84.52000,99.32000,,2936.06270,bottom,2000,2020,modern_completion,14.80000
+,MOZ,primary_completion,14.59000,41.62000,,1196.01490,bottom,2000,2020,modern_completion,27.03000
+,MRT,primary_completion,31.63000,48.82000,,1934.74210,bottom,2000,2020,modern_completion,17.19000
+,MUS,primary_completion,94.22000,99.77000,,14272.30100,top,2000,2020,modern_completion,5.55000
+,MWI,primary_completion,36.56000,53.38000,,967.08720,bottom,2000,2020,modern_completion,16.82000
+,MYS,primary_completion,93.86000,99.62000,,13474.70100,top,2000,2020,modern_completion,5.76000
+,NAM,primary_completion,67.61000,83.32000,,5971.81500,middle,2000,2020,modern_completion,15.71000
+,NER,primary_completion,13.07000,62.45000,,693.37650,bottom,2000,2020,modern_completion,49.38000
+,NGA,primary_completion,70.32000,75.28000,,2144.82540,bottom,2000,2020,modern_completion,4.96000
+,NIC,primary_completion,56.80000,74.41000,,2858.52690,bottom,2000,2020,modern_completion,17.61000
+,NLD,primary_completion,99.67000,99.76000,,37899.95000,top,2000,2020,modern_completion,0.09000
+,NOR,primary_completion,99.69000,99.75000,,54039.96000,top,2000,2020,modern_completion,0.06000
+,NPL,primary_completion,37.76000,83.80000,,1676.74560,bottom,2000,2020,modern_completion,46.04000
+,PAK,primary_completion,40.18000,55.42000,,3154.51150,bottom,2000,2020,modern_completion,15.24000
+,PAN,primary_completion,89.18000,94.39000,,9898.78800,middle,2000,2020,modern_completion,5.21000
+,PER,primary_completion,84.66000,97.03000,,6038.24460,middle,2000,2020,modern_completion,12.37000
+,PHL,primary_completion,84.07000,94.22000,,4033.56080,middle,2000,2020,modern_completion,10.15000
+,POL,primary_completion,99.55000,99.64000,,12732.16700,top,2000,2020,modern_completion,0.09000
+,PRT,primary_completion,99.07000,99.42000,,23372.04100,top,2000,2020,modern_completion,0.35000
+,PRY,primary_completion,82.08000,93.39000,,4896.42970,middle,2000,2020,modern_completion,11.31000
+,PSE,primary_completion,98.35000,99.45000,,5377.39360,middle,2000,2020,modern_completion,1.10000
+,QAT,primary_completion,93.89000,99.95000,,45788.12000,top,2000,2020,modern_completion,6.06000
+,ROU,primary_completion,98.81000,99.03000,,7089.94630,middle,2000,2020,modern_completion,0.22000
+,RUS,primary_completion,99.72000,99.66000,,10552.88500,top,2000,2020,modern_completion,-0.06000
+,RWA,primary_completion,19.81000,57.42000,,1023.61820,bottom,2000,2020,modern_completion,37.61000
+,SEN,primary_completion,17.93000,54.65000,,1983.52400,bottom,2000,2020,modern_completion,36.72000
+,SLE,primary_completion,23.74000,64.96000,,828.79390,bottom,2000,2020,modern_completion,41.22000
+,SLV,primary_completion,69.59000,91.11000,,5403.71500,middle,2000,2020,modern_completion,21.52000
+,SRB,primary_completion,99.43000,99.63000,,6059.58300,middle,2000,2020,modern_completion,0.20000
+,STP,primary_completion,46.54000,90.14000,,2218.81960,bottom,2000,2020,modern_completion,43.60000
+,SVK,primary_completion,99.73000,99.79000,,13904.98500,top,2000,2020,modern_completion,0.06000
+,SVN,primary_completion,99.45000,99.47000,,21501.33600,top,2000,2020,modern_completion,0.02000
+,SWE,primary_completion,99.94000,99.93000,,34202.60500,top,2000,2020,modern_completion,-0.01000
+,SYR,primary_completion,92.45000,97.53000,,7668.07200,middle,2000,2020,modern_completion,5.08000
+,TCD,primary_completion,15.31000,32.87000,,716.04236,bottom,2000,2020,modern_completion,17.56000
+,TGO,primary_completion,40.71000,82.34000,,1150.36600,bottom,2000,2020,modern_completion,41.63000
+,THA,primary_completion,94.99000,98.76000,,9627.10450,middle,2000,2020,modern_completion,3.77000
+,TJK,primary_completion,95.61000,98.62000,,1723.35630,bottom,2000,2020,modern_completion,3.01000
+,TKM,primary_completion,99.59000,99.77000,,4173.19500,middle,2000,2020,modern_completion,0.18000
+,TTO,primary_completion,95.28000,97.46000,,19179.91800,top,2000,2020,modern_completion,2.18000
+,TUR,primary_completion,84.12000,97.15000,,11904.00800,top,2000,2020,modern_completion,13.03000
+,TZA,primary_completion,65.06000,74.01000,,1148.68020,bottom,2000,2020,modern_completion,8.95000
+,UGA,primary_completion,32.81000,31.01000,,1191.95390,bottom,2000,2020,modern_completion,-1.80000
+,UKR,primary_completion,99.40000,99.53000,,5165.80800,middle,2000,2020,modern_completion,0.13000
+,URY,primary_completion,96.07000,97.64000,,13050.06300,top,2000,2020,modern_completion,1.57000
+,USA,primary_completion,99.25000,99.90000,,45886.47000,top,2000,2020,modern_completion,0.65000
+,UZB,primary_completion,99.69000,99.77000,,4667.26000,middle,2000,2020,modern_completion,0.08000
+,VEN,primary_completion,84.44000,87.41000,,13992.60800,top,2000,2020,modern_completion,2.97000
+,VNM,primary_completion,87.41000,97.35000,,2773.10160,bottom,2000,2020,modern_completion,9.94000
+,YEM,primary_completion,48.43000,70.11000,,4212.10550,middle,2000,2020,modern_completion,21.68000
+,ZAF,primary_completion,87.16000,95.88000,,7582.77830,middle,2000,2020,modern_completion,8.72000
+,ZMB,primary_completion,52.44000,67.36000,,1428.50230,bottom,2000,2020,modern_completion,14.92000
+,ZWE,primary_completion,85.31000,86.43000,,2211.19630,bottom,2000,2020,modern_completion,1.12000
+,AGO,lower_completion,24.46000,39.37000,,2013.63620,bottom,2000,2020,modern_completion,14.91000
+,ALB,lower_completion,94.87000,96.58000,,4808.47950,middle,2000,2020,modern_completion,1.71000
+,ARG,lower_completion,73.32000,77.90000,,14368.94200,top,2000,2020,modern_completion,4.58000
+,ARM,lower_completion,98.30000,98.89000,,5139.82570,middle,2000,2020,modern_completion,0.59000
+,AUS,lower_completion,96.38000,98.51000,,36603.04700,top,2000,2020,modern_completion,2.13000
+,AUT,lower_completion,99.44000,98.34000,,34796.25800,top,2000,2020,modern_completion,-1.10000
+,AZE,lower_completion,89.07000,95.11000,,4214.88870,middle,2000,2020,modern_completion,6.04000
+,BDI,lower_completion,4.36000,26.81000,,739.76090,bottom,2000,2020,modern_completion,22.45000
+,BEL,lower_completion,80.23000,90.31000,,33719.77000,top,2000,2020,modern_completion,10.08000
+,BEN,lower_completion,10.68000,31.51000,,1908.93660,bottom,2000,2020,modern_completion,20.83000
+,BFA,lower_completion,7.51000,34.44000,,1275.48190,bottom,2000,2020,modern_completion,26.93000
+,BGD,lower_completion,35.35000,68.34000,,1485.30920,bottom,2000,2020,modern_completion,32.99000
+,BGR,lower_completion,91.86000,93.90000,,8410.79500,middle,2000,2020,modern_completion,2.04000
+,BIH,lower_completion,96.40000,98.35000,,7082.03500,middle,2000,2020,modern_completion,1.95000
+,BLR,lower_completion,99.12000,98.89000,,9110.97950,middle,2000,2020,modern_completion,-0.23000
+,BOL,lower_completion,70.17000,93.48000,,4173.54930,middle,2000,2020,modern_completion,23.31000
+,BRA,lower_completion,63.65000,86.14000,,9834.42500,middle,2000,2020,modern_completion,22.49000
+,BRB,lower_completion,98.31000,99.38000,,12600.02200,top,2000,2020,modern_completion,1.07000
+,BWA,lower_completion,61.89000,89.67000,,8044.14200,middle,2000,2020,modern_completion,27.78000
+,CAF,lower_completion,8.48000,12.85000,,963.94617,bottom,2000,2020,modern_completion,4.37000
+,CAN,lower_completion,98.09000,99.05000,,36942.56200,top,2000,2020,modern_completion,0.96000
+,CHE,lower_completion,97.39000,98.71000,,43251.10500,top,2000,2020,modern_completion,1.32000
+,CHL,lower_completion,93.14000,97.36000,,15211.62300,top,2000,2020,modern_completion,4.22000
+,CHN,lower_completion,68.76000,92.34000,,4730.35450,middle,2000,2020,modern_completion,23.58000
+,CIV,lower_completion,16.10000,35.72000,,2352.85640,bottom,2000,2020,modern_completion,19.62000
+,CMR,lower_completion,23.14000,45.58000,,1961.08790,bottom,2000,2020,modern_completion,22.44000
+,COD,lower_completion,26.77000,50.64000,,414.04694,bottom,2000,2020,modern_completion,23.87000
+,COG,lower_completion,25.82000,56.54000,,4159.22270,middle,2000,2020,modern_completion,30.72000
+,COL,lower_completion,61.12000,77.60000,,8496.79200,middle,2000,2020,modern_completion,16.48000
+,COM,lower_completion,24.12000,57.30000,,1204.40230,bottom,2000,2020,modern_completion,33.18000
+,CRI,lower_completion,47.06000,71.23000,,9319.76700,middle,2000,2020,modern_completion,24.17000
+,CUB,lower_completion,91.55000,95.34000,,4009.33980,middle,2000,2020,modern_completion,3.79000
+,CYP,lower_completion,94.54000,94.16000,,22326.79900,top,2000,2020,modern_completion,-0.38000
+,CZE,lower_completion,95.96000,95.73000,,17056.16000,top,2000,2020,modern_completion,-0.23000
+,DEU,lower_completion,92.15000,92.17000,,33367.28500,top,2000,2020,modern_completion,0.02000
+,DJI,lower_completion,34.80000,62.16000,,1880.99880,bottom,2000,2020,modern_completion,27.36000
+,DNK,lower_completion,99.56000,99.67000,,39021.17600,top,2000,2020,modern_completion,0.11000
+,DOM,lower_completion,66.52000,86.36000,,6788.08400,middle,2000,2020,modern_completion,19.84000
+,DZA,lower_completion,36.43000,68.36000,,6834.55370,middle,2000,2020,modern_completion,31.93000
+,ECU,lower_completion,54.64000,93.30000,,6908.24300,middle,2000,2020,modern_completion,38.66000
+,EGY,lower_completion,65.44000,85.35000,,6593.53170,middle,2000,2020,modern_completion,19.91000
+,ESP,lower_completion,87.35000,94.44000,,26994.86000,top,2000,2020,modern_completion,7.09000
+,EST,lower_completion,96.15000,96.81000,,16806.97500,top,2000,2020,modern_completion,0.66000
+,ETH,lower_completion,7.95000,25.30000,,771.73150,bottom,2000,2020,modern_completion,17.35000
+,FIN,lower_completion,99.53000,99.61000,,32689.77000,top,2000,2020,modern_completion,0.08000
+,FRA,lower_completion,96.05000,98.17000,,33409.68000,top,2000,2020,modern_completion,2.12000
+,GAB,lower_completion,31.28000,43.89000,,10637.80000,top,2000,2020,modern_completion,12.61000
+,GBR,lower_completion,99.65000,99.82000,,31946.03700,top,2000,2020,modern_completion,0.17000
+,GEO,lower_completion,97.26000,98.53000,,4891.66400,middle,2000,2020,modern_completion,1.27000
+,GHA,lower_completion,43.81000,60.80000,,2100.29300,bottom,2000,2020,modern_completion,16.99000
+,GIN,lower_completion,11.86000,35.51000,,1046.56700,bottom,2000,2020,modern_completion,23.65000
+,GMB,lower_completion,28.77000,52.38000,,1440.86190,bottom,2000,2020,modern_completion,23.61000
+,GNB,lower_completion,8.69000,14.83000,,1230.64060,bottom,2000,2020,modern_completion,6.14000
+,GNQ,lower_completion,23.42000,30.54000,,12914.85200,top,2000,2020,modern_completion,7.12000
+,GRC,lower_completion,90.83000,95.45000,,20965.33200,top,2000,2020,modern_completion,4.62000
+,GTM,lower_completion,27.35000,53.31000,,5860.27200,middle,2000,2020,modern_completion,25.96000
+,HND,lower_completion,23.85000,51.96000,,3335.71530,middle,2000,2020,modern_completion,28.11000
+,HRV,lower_completion,97.50000,98.57000,,13244.54100,top,2000,2020,modern_completion,1.07000
+,HTI,lower_completion,20.96000,35.34000,,1520.72920,bottom,2000,2020,modern_completion,14.38000
+,HUN,lower_completion,95.30000,95.54000,,13129.27300,top,2000,2020,modern_completion,0.24000
+,IDN,lower_completion,62.87000,89.23000,,5384.38670,middle,2000,2020,modern_completion,26.36000
+,IND,lower_completion,54.74000,86.47000,,2753.08540,bottom,2000,2020,modern_completion,31.73000
+,IRL,lower_completion,96.77000,98.51000,,38806.50000,top,2000,2020,modern_completion,1.74000
+,IRN,lower_completion,72.80000,89.02000,,9104.76300,middle,2000,2020,modern_completion,16.22000
+,IRQ,lower_completion,25.58000,49.22000,,3649.49300,middle,2000,2020,modern_completion,23.64000
+,ISL,lower_completion,98.78000,98.94000,,33108.29000,top,2000,2020,modern_completion,0.16000
+,ISR,lower_completion,96.75000,98.36000,,26058.84000,top,2000,2020,modern_completion,1.61000
+,ITA,lower_completion,96.27000,98.97000,,32716.98000,top,2000,2020,modern_completion,2.70000
+,JAM,lower_completion,89.81000,96.50000,,6531.28470,middle,2000,2020,modern_completion,6.69000
+,JOR,lower_completion,80.73000,91.20000,,7621.84100,middle,2000,2020,modern_completion,10.47000
+,KAZ,lower_completion,98.41000,99.48000,,9309.42000,middle,2000,2020,modern_completion,1.07000
+,KEN,lower_completion,38.94000,60.42000,,1914.88640,bottom,2000,2020,modern_completion,21.48000
+,KGZ,lower_completion,97.41000,98.46000,,3246.38300,bottom,2000,2020,modern_completion,1.05000
+,KHM,lower_completion,21.46000,50.27000,,1659.08910,bottom,2000,2020,modern_completion,28.81000
+,KOR,lower_completion,99.89000,100.00000,,23108.01800,top,2000,2020,modern_completion,0.11000
+,LAO,lower_completion,32.26000,51.27000,,2262.23560,bottom,2000,2020,modern_completion,19.01000
+,LBR,lower_completion,14.61000,21.18000,,971.93304,bottom,2000,2020,modern_completion,6.57000
+,LCA,lower_completion,73.92000,96.66000,,7191.27500,middle,2000,2020,modern_completion,22.74000
+,LSO,lower_completion,20.29000,38.72000,,1967.43320,bottom,2000,2020,modern_completion,18.43000
+,LTU,lower_completion,98.66000,99.08000,,10806.87400,top,2000,2020,modern_completion,0.42000
+,LUX,lower_completion,75.57000,87.40000,,50063.82400,top,2000,2020,modern_completion,11.83000
+,LVA,lower_completion,97.83000,98.36000,,11309.74000,top,2000,2020,modern_completion,0.53000
+,MAR,lower_completion,30.71000,44.86000,,4753.63800,middle,2000,2020,modern_completion,14.15000
+,MDA,lower_completion,94.62000,96.27000,,2989.53500,bottom,2000,2020,modern_completion,1.65000
+,MDG,lower_completion,13.10000,27.51000,,1238.77640,bottom,2000,2020,modern_completion,14.41000
+,MEX,lower_completion,70.47000,87.09000,,12613.39600,top,2000,2020,modern_completion,16.62000
+,MKD,lower_completion,90.25000,97.08000,,8083.78960,middle,2000,2020,modern_completion,6.83000
+,MLI,lower_completion,8.69000,22.30000,,1153.04610,bottom,2000,2020,modern_completion,13.61000
+,MLT,lower_completion,97.95000,97.86000,,20434.54900,top,2000,2020,modern_completion,-0.09000
+,MMR,lower_completion,25.23000,49.17000,,1843.49450,bottom,2000,2020,modern_completion,23.94000
+,MNE,lower_completion,95.24000,97.69000,,6046.14200,middle,2000,2020,modern_completion,2.45000
+,MNG,lower_completion,58.11000,96.03000,,2936.06270,bottom,2000,2020,modern_completion,37.92000
+,MOZ,lower_completion,4.89000,14.85000,,1196.01490,bottom,2000,2020,modern_completion,9.96000
+,MRT,lower_completion,21.91000,38.36000,,1934.74210,bottom,2000,2020,modern_completion,16.45000
+,MUS,lower_completion,67.33000,91.06000,,14272.30100,top,2000,2020,modern_completion,23.73000
+,MWI,lower_completion,15.09000,26.09000,,967.08720,bottom,2000,2020,modern_completion,11.00000
+,MYS,lower_completion,77.71000,97.55000,,13474.70100,top,2000,2020,modern_completion,19.84000
+,NAM,lower_completion,37.15000,52.53000,,5971.81500,middle,2000,2020,modern_completion,15.38000
+,NER,lower_completion,5.09000,27.89000,,693.37650,bottom,2000,2020,modern_completion,22.80000
+,NGA,lower_completion,51.89000,63.82000,,2144.82540,bottom,2000,2020,modern_completion,11.93000
+,NIC,lower_completion,33.03000,48.16000,,2858.52690,bottom,2000,2020,modern_completion,15.13000
+,NLD,lower_completion,88.11000,88.48000,,37899.95000,top,2000,2020,modern_completion,0.37000
+,NOR,lower_completion,99.48000,99.71000,,54039.96000,top,2000,2020,modern_completion,0.23000
+,NPL,lower_completion,27.67000,72.74000,,1676.74560,bottom,2000,2020,modern_completion,45.07000
+,PAK,lower_completion,32.72000,51.30000,,3154.51150,bottom,2000,2020,modern_completion,18.58000
+,PAN,lower_completion,64.49000,76.77000,,9898.78800,middle,2000,2020,modern_completion,12.28000
+,PER,lower_completion,69.96000,90.65000,,6038.24460,middle,2000,2020,modern_completion,20.69000
+,PHL,lower_completion,66.15000,79.85000,,4033.56080,middle,2000,2020,modern_completion,13.70000
+,POL,lower_completion,93.55000,98.43000,,12732.16700,top,2000,2020,modern_completion,4.88000
+,PRT,lower_completion,76.94000,91.71000,,23372.04100,top,2000,2020,modern_completion,14.77000
+,PRY,lower_completion,56.72000,78.26000,,4896.42970,middle,2000,2020,modern_completion,21.54000
+,PSE,lower_completion,60.36000,91.65000,,5377.39360,middle,2000,2020,modern_completion,31.29000
+,QAT,lower_completion,79.12000,98.34000,,45788.12000,top,2000,2020,modern_completion,19.22000
+,ROU,lower_completion,92.73000,92.82000,,7089.94630,middle,2000,2020,modern_completion,0.09000
+,RUS,lower_completion,98.34000,99.53000,,10552.88500,top,2000,2020,modern_completion,1.19000
+,RWA,lower_completion,6.30000,28.87000,,1023.61820,bottom,2000,2020,modern_completion,22.57000
+,SEN,lower_completion,8.71000,29.98000,,1983.52400,bottom,2000,2020,modern_completion,21.27000
+,SLE,lower_completion,11.13000,42.67000,,828.79390,bottom,2000,2020,modern_completion,31.54000
+,SLV,lower_completion,49.98000,73.62000,,5403.71500,middle,2000,2020,modern_completion,23.64000
+,SRB,lower_completion,97.90000,98.68000,,6059.58300,middle,2000,2020,modern_completion,0.78000
+,STP,lower_completion,29.47000,81.35000,,2218.81960,bottom,2000,2020,modern_completion,51.88000
+,SVK,lower_completion,98.98000,98.99000,,13904.98500,top,2000,2020,modern_completion,0.01000
+,SVN,lower_completion,98.75000,99.21000,,21501.33600,top,2000,2020,modern_completion,0.46000
+,SWE,lower_completion,97.69000,99.15000,,34202.60500,top,2000,2020,modern_completion,1.46000
+,SYR,lower_completion,28.75000,49.75000,,7668.07200,middle,2000,2020,modern_completion,21.00000
+,TCD,lower_completion,8.39000,17.10000,,716.04236,bottom,2000,2020,modern_completion,8.71000
+,TGO,lower_completion,16.48000,42.58000,,1150.36600,bottom,2000,2020,modern_completion,26.10000
+,THA,lower_completion,76.04000,88.06000,,9627.10450,middle,2000,2020,modern_completion,12.02000
+,TJK,lower_completion,81.68000,95.91000,,1723.35630,bottom,2000,2020,modern_completion,14.23000
+,TKM,lower_completion,99.07000,99.63000,,4173.19500,middle,2000,2020,modern_completion,0.56000
+,TTO,lower_completion,81.79000,93.35000,,19179.91800,top,2000,2020,modern_completion,11.56000
+,TUR,lower_completion,52.26000,94.98000,,11904.00800,top,2000,2020,modern_completion,42.72000
+,TZA,lower_completion,9.54000,28.34000,,1148.68020,bottom,2000,2020,modern_completion,18.80000
+,UGA,lower_completion,13.46000,26.21000,,1191.95390,bottom,2000,2020,modern_completion,12.75000
+,UKR,lower_completion,98.49000,98.77000,,5165.80800,middle,2000,2020,modern_completion,0.28000
+,URY,lower_completion,66.95000,69.45000,,13050.06300,top,2000,2020,modern_completion,2.50000
+,USA,lower_completion,96.31000,98.86000,,45886.47000,top,2000,2020,modern_completion,2.55000
+,UZB,lower_completion,93.96000,98.44000,,4667.26000,middle,2000,2020,modern_completion,4.48000
+,VEN,lower_completion,58.01000,67.62000,,13992.60800,top,2000,2020,modern_completion,9.61000
+,VNM,lower_completion,56.13000,81.48000,,2773.10160,bottom,2000,2020,modern_completion,25.35000
+,YEM,lower_completion,34.32000,52.89000,,4212.10550,middle,2000,2020,modern_completion,18.57000
+,ZAF,lower_completion,78.21000,88.05000,,7582.77830,middle,2000,2020,modern_completion,9.84000
+,ZMB,lower_completion,31.81000,46.27000,,1428.50230,bottom,2000,2020,modern_completion,14.46000
+,ZWE,lower_completion,67.13000,74.57000,,2211.19630,bottom,2000,2020,modern_completion,7.44000
+,AGO,upper_completion,12.46000,21.91000,,2013.63620,bottom,2000,2020,modern_completion,9.45000
+,ALB,upper_completion,42.38000,84.47000,,4808.47950,middle,2000,2020,modern_completion,42.09000
+,ARG,upper_completion,57.33000,66.18000,,14368.94200,top,2000,2020,modern_completion,8.85000
+,ARM,upper_completion,90.09000,93.94000,,5139.82570,middle,2000,2020,modern_completion,3.85000
+,AUS,upper_completion,80.91000,87.78000,,36603.04700,top,2000,2020,modern_completion,6.87000
+,AUT,upper_completion,85.95000,85.19000,,34796.25800,top,2000,2020,modern_completion,-0.76000
+,AZE,upper_completion,63.29000,93.24000,,4214.88870,middle,2000,2020,modern_completion,29.95000
+,BDI,upper_completion,2.59000,8.53000,,739.76090,bottom,2000,2020,modern_completion,5.94000
+,BEL,upper_completion,78.88000,84.80000,,33719.77000,top,2000,2020,modern_completion,5.92000
+,BEN,upper_completion,5.14000,15.47000,,1908.93660,bottom,2000,2020,modern_completion,10.33000
+,BFA,upper_completion,3.23000,12.21000,,1275.48190,bottom,2000,2020,modern_completion,8.98000
+,BGD,upper_completion,10.13000,31.04000,,1485.30920,bottom,2000,2020,modern_completion,20.91000
+,BGR,upper_completion,80.99000,86.24000,,8410.79500,middle,2000,2020,modern_completion,5.25000
+,BIH,upper_completion,48.89000,63.60000,,7082.03500,middle,2000,2020,modern_completion,14.71000
+,BLR,upper_completion,86.84000,93.08000,,9110.97950,middle,2000,2020,modern_completion,6.24000
+,BOL,upper_completion,49.09000,76.50000,,4173.54930,middle,2000,2020,modern_completion,27.41000
+,BRA,upper_completion,44.77000,68.03000,,9834.42500,middle,2000,2020,modern_completion,23.26000
+,BRB,upper_completion,89.22000,94.84000,,12600.02200,top,2000,2020,modern_completion,5.62000
+,BWA,upper_completion,31.90000,59.30000,,8044.14200,middle,2000,2020,modern_completion,27.40000
+,CAF,upper_completion,3.97000,5.09000,,963.94617,bottom,2000,2020,modern_completion,1.12000
+,CAN,upper_completion,86.37000,87.43000,,36942.56200,top,2000,2020,modern_completion,1.06000
+,CHE,upper_completion,86.70000,92.06000,,43251.10500,top,2000,2020,modern_completion,5.36000
+,CHL,upper_completion,69.87000,84.21000,,15211.62300,top,2000,2020,modern_completion,14.34000
+,CHN,upper_completion,28.23000,80.61000,,4730.35450,middle,2000,2020,modern_completion,52.38000
+,CIV,upper_completion,7.24000,14.21000,,2352.85640,bottom,2000,2020,modern_completion,6.97000
+,CMR,upper_completion,9.18000,20.22000,,1961.08790,bottom,2000,2020,modern_completion,11.04000
+,COD,upper_completion,14.27000,23.67000,,414.04694,bottom,2000,2020,modern_completion,9.40000
+,COG,upper_completion,13.60000,28.88000,,4159.22270,middle,2000,2020,modern_completion,15.28000
+,COL,upper_completion,53.84000,64.11000,,8496.79200,middle,2000,2020,modern_completion,10.27000
+,COM,upper_completion,11.25000,31.04000,,1204.40230,bottom,2000,2020,modern_completion,19.79000
+,CRI,upper_completion,37.25000,55.18000,,9319.76700,middle,2000,2020,modern_completion,17.93000
+,CUB,upper_completion,57.57000,71.66000,,4009.33980,middle,2000,2020,modern_completion,14.09000
+,CYP,upper_completion,83.39000,91.90000,,22326.79900,top,2000,2020,modern_completion,8.51000
+,CZE,upper_completion,92.88000,89.78000,,17056.16000,top,2000,2020,modern_completion,-3.10000
+,DEU,upper_completion,78.12000,80.12000,,33367.28500,top,2000,2020,modern_completion,2.00000
+,DJI,upper_completion,13.22000,30.07000,,1880.99880,bottom,2000,2020,modern_completion,16.85000
+,DNK,upper_completion,78.43000,75.37000,,39021.17600,top,2000,2020,modern_completion,-3.06000
+,DOM,upper_completion,35.47000,60.21000,,6788.08400,middle,2000,2020,modern_completion,24.74000
+,DZA,upper_completion,15.79000,43.15000,,6834.55370,middle,2000,2020,modern_completion,27.36000
+,ECU,upper_completion,41.95000,73.65000,,6908.24300,middle,2000,2020,modern_completion,31.70000
+,EGY,upper_completion,60.32000,84.49000,,6593.53170,middle,2000,2020,modern_completion,24.17000
+,ESP,upper_completion,64.49000,72.25000,,26994.86000,top,2000,2020,modern_completion,7.76000
+,EST,upper_completion,80.82000,84.54000,,16806.97500,top,2000,2020,modern_completion,3.72000
+,ETH,upper_completion,5.95000,13.76000,,771.73150,bottom,2000,2020,modern_completion,7.81000
+,FIN,upper_completion,87.68000,89.02000,,32689.77000,top,2000,2020,modern_completion,1.34000
+,FRA,upper_completion,79.81000,85.87000,,33409.68000,top,2000,2020,modern_completion,6.06000
+,GAB,upper_completion,12.38000,20.93000,,10637.80000,top,2000,2020,modern_completion,8.55000
+,GBR,upper_completion,87.38000,89.34000,,31946.03700,top,2000,2020,modern_completion,1.96000
+,GEO,upper_completion,91.55000,91.59000,,4891.66400,middle,2000,2020,modern_completion,0.04000
+,GHA,upper_completion,6.95000,33.90000,,2100.29300,bottom,2000,2020,modern_completion,26.95000
+,GIN,upper_completion,7.16000,21.20000,,1046.56700,bottom,2000,2020,modern_completion,14.04000
+,GMB,upper_completion,16.33000,29.92000,,1440.86190,bottom,2000,2020,modern_completion,13.59000
+,GNB,upper_completion,5.32000,11.10000,,1230.64060,bottom,2000,2020,modern_completion,5.78000
+,GNQ,upper_completion,5.54000,8.20000,,12914.85200,top,2000,2020,modern_completion,2.66000
+,GRC,upper_completion,79.45000,93.56000,,20965.33200,top,2000,2020,modern_completion,14.11000
+,GTM,upper_completion,17.71000,36.81000,,5860.27200,middle,2000,2020,modern_completion,19.10000
+,HND,upper_completion,18.04000,44.04000,,3335.71530,middle,2000,2020,modern_completion,26.00000
+,HRV,upper_completion,85.43000,97.08000,,13244.54100,top,2000,2020,modern_completion,11.65000
+,HTI,upper_completion,6.38000,15.09000,,1520.72920,bottom,2000,2020,modern_completion,8.71000
+,HUN,upper_completion,83.16000,85.22000,,13129.27300,top,2000,2020,modern_completion,2.06000
+,IDN,upper_completion,38.74000,67.51000,,5384.38670,middle,2000,2020,modern_completion,28.77000
+,IND,upper_completion,25.31000,58.36000,,2753.08540,bottom,2000,2020,modern_completion,33.05000
+,IRL,upper_completion,86.00000,93.58000,,38806.50000,top,2000,2020,modern_completion,7.58000
+,IRN,upper_completion,45.01000,69.92000,,9104.76300,middle,2000,2020,modern_completion,24.91000
+,IRQ,upper_completion,14.97000,47.75000,,3649.49300,middle,2000,2020,modern_completion,32.78000
+,ISL,upper_completion,66.42000,64.94000,,33108.29000,top,2000,2020,modern_completion,-1.48000
+,ISR,upper_completion,85.06000,91.77000,,26058.84000,top,2000,2020,modern_completion,6.71000
+,ITA,upper_completion,66.55000,84.52000,,32716.98000,top,2000,2020,modern_completion,17.97000
+,JAM,upper_completion,73.16000,89.69000,,6531.28470,middle,2000,2020,modern_completion,16.53000
+,JOR,upper_completion,49.30000,62.85000,,7621.84100,middle,2000,2020,modern_completion,13.55000
+,KAZ,upper_completion,86.01000,97.15000,,9309.42000,middle,2000,2020,modern_completion,11.14000
+,KEN,upper_completion,23.76000,39.34000,,1914.88640,bottom,2000,2020,modern_completion,15.58000
+,KGZ,upper_completion,86.72000,91.92000,,3246.38300,bottom,2000,2020,modern_completion,5.20000
+,KHM,upper_completion,7.24000,19.74000,,1659.08910,bottom,2000,2020,modern_completion,12.50000
+,KOR,upper_completion,98.19000,99.04000,,23108.01800,top,2000,2020,modern_completion,0.85000
+,LAO,upper_completion,15.59000,32.82000,,2262.23560,bottom,2000,2020,modern_completion,17.23000
+,LBR,upper_completion,9.71000,13.40000,,971.93304,bottom,2000,2020,modern_completion,3.69000
+,LCA,upper_completion,56.32000,90.49000,,7191.27500,middle,2000,2020,modern_completion,34.17000
+,LSO,upper_completion,13.30000,25.71000,,1967.43320,bottom,2000,2020,modern_completion,12.41000
+,LTU,upper_completion,83.02000,90.95000,,10806.87400,top,2000,2020,modern_completion,7.93000
+,LUX,upper_completion,68.18000,79.26000,,50063.82400,top,2000,2020,modern_completion,11.08000
+,LVA,upper_completion,74.29000,85.72000,,11309.74000,top,2000,2020,modern_completion,11.43000
+,MAR,upper_completion,16.14000,25.06000,,4753.63800,middle,2000,2020,modern_completion,8.92000
+,MDA,upper_completion,90.17000,91.92000,,2989.53500,bottom,2000,2020,modern_completion,1.75000
+,MDG,upper_completion,5.75000,13.05000,,1238.77640,bottom,2000,2020,modern_completion,7.30000
+,MEX,upper_completion,35.52000,57.98000,,12613.39600,top,2000,2020,modern_completion,22.46000
+,MKD,upper_completion,53.94000,82.11000,,8083.78960,middle,2000,2020,modern_completion,28.17000
+,MLI,upper_completion,4.60000,10.14000,,1153.04610,bottom,2000,2020,modern_completion,5.54000
+,MLT,upper_completion,49.25000,78.97000,,20434.54900,top,2000,2020,modern_completion,29.72000
+,MMR,upper_completion,11.36000,21.74000,,1843.49450,bottom,2000,2020,modern_completion,10.38000
+,MNE,upper_completion,66.87000,86.76000,,6046.14200,middle,2000,2020,modern_completion,19.89000
+,MNG,upper_completion,31.02000,82.54000,,2936.06270,bottom,2000,2020,modern_completion,51.52000
+,MOZ,upper_completion,2.86000,6.57000,,1196.01490,bottom,2000,2020,modern_completion,3.71000
+,MRT,upper_completion,6.47000,20.15000,,1934.74210,bottom,2000,2020,modern_completion,13.68000
+,MUS,upper_completion,3.06000,43.87000,,14272.30100,top,2000,2020,modern_completion,40.81000
+,MWI,upper_completion,9.27000,15.85000,,967.08720,bottom,2000,2020,modern_completion,6.58000
+,MYS,upper_completion,28.17000,56.81000,,13474.70100,top,2000,2020,modern_completion,28.64000
+,NAM,upper_completion,24.60000,34.75000,,5971.81500,middle,2000,2020,modern_completion,10.15000
+,NER,upper_completion,2.11000,4.45000,,693.37650,bottom,2000,2020,modern_completion,2.34000
+,NGA,upper_completion,43.48000,54.68000,,2144.82540,bottom,2000,2020,modern_completion,11.20000
+,NIC,upper_completion,24.89000,36.90000,,2858.52690,bottom,2000,2020,modern_completion,12.01000
+,NLD,upper_completion,71.15000,78.11000,,37899.95000,top,2000,2020,modern_completion,6.96000
+,NOR,upper_completion,80.03000,79.45000,,54039.96000,top,2000,2020,modern_completion,-0.58000
+,NPL,upper_completion,3.64000,24.35000,,1676.74560,bottom,2000,2020,modern_completion,20.71000
+,PAK,upper_completion,12.48000,33.15000,,3154.51150,bottom,2000,2020,modern_completion,20.67000
+,PAN,upper_completion,47.89000,61.57000,,9898.78800,middle,2000,2020,modern_completion,13.68000
+,PER,upper_completion,62.76000,83.62000,,6038.24460,middle,2000,2020,modern_completion,20.86000
+,PHL,upper_completion,61.55000,71.07000,,4033.56080,middle,2000,2020,modern_completion,9.52000
+,POL,upper_completion,91.21000,91.08000,,12732.16700,top,2000,2020,modern_completion,-0.13000
+,PRT,upper_completion,47.35000,78.08000,,23372.04100,top,2000,2020,modern_completion,30.73000
+,PRY,upper_completion,46.33000,64.78000,,4896.42970,middle,2000,2020,modern_completion,18.45000
+,PSE,upper_completion,37.00000,70.23000,,5377.39360,middle,2000,2020,modern_completion,33.23000
+,QAT,upper_completion,71.84000,86.86000,,45788.12000,top,2000,2020,modern_completion,15.02000
+,ROU,upper_completion,73.08000,80.62000,,7089.94630,middle,2000,2020,modern_completion,7.54000
+,RUS,upper_completion,85.57000,90.31000,,10552.88500,top,2000,2020,modern_completion,4.74000
+,RWA,upper_completion,4.16000,17.70000,,1023.61820,bottom,2000,2020,modern_completion,13.54000
+,SEN,upper_completion,4.31000,12.66000,,1983.52400,bottom,2000,2020,modern_completion,8.35000
+,SLE,upper_completion,6.00000,12.42000,,828.79390,bottom,2000,2020,modern_completion,6.42000
+,SLV,upper_completion,26.66000,33.85000,,5403.71500,middle,2000,2020,modern_completion,7.19000
+,SRB,upper_completion,57.87000,80.13000,,6059.58300,middle,2000,2020,modern_completion,22.26000
+,STP,upper_completion,13.95000,46.93000,,2218.81960,bottom,2000,2020,modern_completion,32.98000
+,SVK,upper_completion,94.10000,92.81000,,13904.98500,top,2000,2020,modern_completion,-1.29000
+,SVN,upper_completion,87.26000,91.87000,,21501.33600,top,2000,2020,modern_completion,4.61000
+,SWE,upper_completion,86.88000,88.39000,,34202.60500,top,2000,2020,modern_completion,1.51000
+,SYR,upper_completion,23.73000,34.76000,,7668.07200,middle,2000,2020,modern_completion,11.03000
+,TCD,upper_completion,4.34000,5.86000,,716.04236,bottom,2000,2020,modern_completion,1.52000
+,TGO,upper_completion,4.95000,18.55000,,1150.36600,bottom,2000,2020,modern_completion,13.60000
+,THA,upper_completion,45.51000,65.77000,,9627.10450,middle,2000,2020,modern_completion,20.26000
+,TJK,upper_completion,53.49000,79.70000,,1723.35630,bottom,2000,2020,modern_completion,26.21000
+,TKM,upper_completion,92.43000,94.90000,,4173.19500,middle,2000,2020,modern_completion,2.47000
+,TTO,upper_completion,74.60000,83.35000,,19179.91800,top,2000,2020,modern_completion,8.75000
+,TUR,upper_completion,40.07000,72.81000,,11904.00800,top,2000,2020,modern_completion,32.74000
+,TZA,upper_completion,3.36000,8.14000,,1148.68020,bottom,2000,2020,modern_completion,4.78000
+,UGA,upper_completion,9.15000,16.08000,,1191.95390,bottom,2000,2020,modern_completion,6.93000
+,UKR,upper_completion,88.91000,96.19000,,5165.80800,middle,2000,2020,modern_completion,7.28000
+,URY,upper_completion,33.57000,40.75000,,13050.06300,top,2000,2020,modern_completion,7.18000
+,USA,upper_completion,88.03000,93.13000,,45886.47000,top,2000,2020,modern_completion,5.10000
+,UZB,upper_completion,57.78000,97.71000,,4667.26000,middle,2000,2020,modern_completion,39.93000
+,VEN,upper_completion,31.87000,41.98000,,13992.60800,top,2000,2020,modern_completion,10.11000
+,VNM,upper_completion,18.51000,46.97000,,2773.10160,bottom,2000,2020,modern_completion,28.46000
+,YEM,upper_completion,22.32000,34.93000,,4212.10550,middle,2000,2020,modern_completion,12.61000
+,ZAF,upper_completion,43.52000,50.69000,,7582.77830,middle,2000,2020,modern_completion,7.17000
+,ZMB,upper_completion,14.94000,26.78000,,1428.50230,bottom,2000,2020,modern_completion,11.84000
+,ZWE,upper_completion,9.65000,7.72000,,2211.19630,bottom,2000,2020,modern_completion,-1.93000
+,ALB,tertiary_GER,15.38670,61.58530,,4808.47950,middle,2000,2020,modern_GER,46.19860
+,ARG,tertiary_GER,54.08440,99.36970,,14368.94200,top,2000,2020,modern_GER,45.28530
+,ARM,tertiary_GER,32.53050,52.33310,,5139.82570,middle,2000,2020,modern_GER,19.80260
+,BDI,tertiary_GER,1.05470,5.06320,,739.76090,bottom,2000,2020,modern_GER,4.00850
+,BEL,tertiary_GER,56.20180,79.49960,,33719.77000,top,2000,2020,modern_GER,23.29780
+,BEN,tertiary_GER,3.49600,10.38080,,1908.93660,bottom,2000,2020,modern_GER,6.88480
+,BGD,tertiary_GER,5.25170,22.69230,,1485.30920,bottom,2000,2020,modern_GER,17.44060
+,BGR,tertiary_GER,42.33980,85.53310,,8410.79500,middle,2000,2020,modern_GER,43.19330
+,BIH,tertiary_GER,15.39450,43.80390,,7082.03500,middle,2000,2020,modern_GER,28.40940
+,BRB,tertiary_GER,41.92540,52.97160,,12600.02200,top,2000,2020,modern_GER,11.04620
+,BWA,tertiary_GER,6.98080,22.40180,,8044.14200,middle,2000,2020,modern_GER,15.42100
+,CAN,tertiary_GER,58.51910,75.23890,,36942.56200,top,2000,2020,modern_GER,16.71980
+,CHE,tertiary_GER,38.11280,68.06760,,43251.10500,top,2000,2020,modern_GER,29.95480
+,CHN,tertiary_GER,7.57780,61.61250,,4730.35450,middle,2000,2020,modern_GER,54.03470
+,CMR,tertiary_GER,4.69010,15.55240,,1961.08790,bottom,2000,2020,modern_GER,10.86230
+,COL,tertiary_GER,25.50970,55.73310,,8496.79200,middle,2000,2020,modern_GER,30.22340
+,CUB,tertiary_GER,22.99570,46.73570,,4009.33980,middle,2000,2020,modern_GER,23.74000
+,CYP,tertiary_GER,19.56230,102.39080,,22326.79900,top,2000,2020,modern_GER,82.82850
+,CZE,tertiary_GER,29.75840,67.18440,,17056.16000,top,2000,2020,modern_GER,37.42600
+,DNK,tertiary_GER,58.36640,82.66430,,39021.17600,top,2000,2020,modern_GER,24.29790
+,ESP,tertiary_GER,58.40750,91.59910,,26994.86000,top,2000,2020,modern_GER,33.19160
+,EST,tertiary_GER,54.40180,72.04440,,16806.97500,top,2000,2020,modern_GER,17.64260
+,FIN,tertiary_GER,82.58750,96.47260,,32689.77000,top,2000,2020,modern_GER,13.88510
+,FRA,tertiary_GER,50.60310,68.87090,,33409.68000,top,2000,2020,modern_GER,18.26780
+,GBR,tertiary_GER,57.36510,69.40770,,31946.03700,top,2000,2020,modern_GER,12.04260
+,GRC,tertiary_GER,52.67260,151.66490,,20965.33200,top,2000,2020,modern_GER,98.99230
+,HND,tertiary_GER,12.86950,22.95200,,3335.71530,middle,2000,2020,modern_GER,10.08250
+,HUN,tertiary_GER,37.82470,58.10410,,13129.27300,top,2000,2020,modern_GER,20.27940
+,IRL,tertiary_GER,49.44980,74.19620,,38806.50000,top,2000,2020,modern_GER,24.74640
+,IRN,tertiary_GER,18.78020,55.63670,,9104.76300,middle,2000,2020,modern_GER,36.85650
+,ISL,tertiary_GER,45.91740,74.59060,,33108.29000,top,2000,2020,modern_GER,28.67320
+,ISR,tertiary_GER,48.26870,56.42720,,26058.84000,top,2000,2020,modern_GER,8.15850
+,ITA,tertiary_GER,50.27290,68.72310,,32716.98000,top,2000,2020,modern_GER,18.45020
+,JOR,tertiary_GER,28.79680,30.28800,,7621.84100,middle,2000,2020,modern_GER,1.49120
+,KAZ,tertiary_GER,30.79930,62.29210,,9309.42000,middle,2000,2020,modern_GER,31.49280
+,KGZ,tertiary_GER,33.69290,45.33280,,3246.38300,bottom,2000,2020,modern_GER,11.63990
+,KHM,tertiary_GER,1.86560,13.87680,,1659.08910,bottom,2000,2020,modern_GER,12.01120
+,KOR,tertiary_GER,74.68990,96.87680,,23108.01800,top,2000,2020,modern_GER,22.18690
+,LAO,tertiary_GER,2.64690,12.56190,,2262.23560,bottom,2000,2020,modern_GER,9.91500
+,LBN,tertiary_GER,28.10950,51.56770,,7405.70700,middle,2000,2020,modern_GER,23.45820
+,LSO,tertiary_GER,2.08550,10.98270,,1967.43320,bottom,2000,2020,modern_GER,8.89720
+,LTU,tertiary_GER,50.89680,73.58930,,10806.87400,top,2000,2020,modern_GER,22.69250
+,LUX,tertiary_GER,9.96280,19.96140,,50063.82400,top,2000,2020,modern_GER,9.99860
+,LVA,tertiary_GER,56.24380,94.51080,,11309.74000,top,2000,2020,modern_GER,38.26700
+,MAR,tertiary_GER,10.14610,39.68580,,4753.63800,middle,2000,2020,modern_GER,29.53970
+,MDG,tertiary_GER,2.02370,5.40650,,1238.77640,bottom,2000,2020,modern_GER,3.38280
+,MEX,tertiary_GER,20.52600,45.16550,,12613.39600,top,2000,2020,modern_GER,24.63950
+,MKD,tertiary_GER,22.40850,43.78220,,8083.78960,middle,2000,2020,modern_GER,21.37370
+,MLT,tertiary_GER,21.90960,62.83580,,20434.54900,top,2000,2020,modern_GER,40.92620
+,MNE,tertiary_GER,18.11130,58.09450,,6046.14200,middle,2000,2020,modern_GER,39.98320
+,MNG,tertiary_GER,29.27600,66.25570,,2936.06270,bottom,2000,2020,modern_GER,36.97970
+,MUS,tertiary_GER,10.67600,45.44970,,14272.30100,top,2000,2020,modern_GER,34.77370
+,MWI,tertiary_GER,0.33150,2.40220,,967.08720,bottom,2000,2020,modern_GER,2.07070
+,MYS,tertiary_GER,27.55230,39.74460,,13474.70100,top,2000,2020,modern_GER,12.19230
+,NLD,tertiary_GER,51.44560,85.33710,,37899.95000,top,2000,2020,modern_GER,33.89150
+,NOR,tertiary_GER,69.87720,87.16850,,54039.96000,top,2000,2020,modern_GER,17.29130
+,NPL,tertiary_GER,4.12190,14.20020,,1676.74560,bottom,2000,2020,modern_GER,10.07830
+,PAN,tertiary_GER,42.53710,44.93730,,9898.78800,middle,2000,2020,modern_GER,2.40020
+,POL,tertiary_GER,50.40360,70.97300,,12732.16700,top,2000,2020,modern_GER,20.56940
+,PSE,tertiary_GER,23.62490,45.38950,,5377.39360,middle,2000,2020,modern_GER,21.76460
+,ROU,tertiary_GER,23.28700,53.49110,,7089.94630,middle,2000,2020,modern_GER,30.20410
+,RWA,tertiary_GER,1.11940,7.74300,,1023.61820,bottom,2000,2020,modern_GER,6.62360
+,SAU,tertiary_GER,28.37590,74.78060,,23904.51600,top,2000,2020,modern_GER,46.40470
+,SLV,tertiary_GER,19.75530,31.13010,,5403.71500,middle,2000,2020,modern_GER,11.37480
+,SVK,tertiary_GER,28.71070,48.37900,,13904.98500,top,2000,2020,modern_GER,19.66830
+,SVN,tertiary_GER,55.37050,75.81670,,21501.33600,top,2000,2020,modern_GER,20.44620
+,SWE,tertiary_GER,67.64480,79.11960,,34202.60500,top,2000,2020,modern_GER,11.47480
+,SYC,tertiary_GER,0.00000,26.93430,,14379.83200,top,2000,2020,modern_GER,26.93430
+,TCD,tertiary_GER,0.79300,4.39670,,716.04236,bottom,2000,2020,modern_GER,3.60370
+,THA,tertiary_GER,35.30390,43.11450,,9627.10450,middle,2000,2020,modern_GER,7.81060
+,TJK,tertiary_GER,17.19970,34.66760,,1723.35630,bottom,2000,2020,modern_GER,17.46790
+,TUN,tertiary_GER,18.24730,32.51820,,7548.43800,middle,2000,2020,modern_GER,14.27090
+,TZA,tertiary_GER,0.64340,7.18190,,1148.68020,bottom,2000,2020,modern_GER,6.53850
+,UKR,tertiary_GER,49.44400,79.17530,,5165.80800,middle,2000,2020,modern_GER,29.73130
+,URY,tertiary_GER,33.84140,64.93320,,13050.06300,top,2000,2020,modern_GER,31.09180

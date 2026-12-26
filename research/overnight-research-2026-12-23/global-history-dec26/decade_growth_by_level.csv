@@ -1,0 +1,35 @@
+sample,stage,initial_band,decades,systems,median_gain,gain_p25,gain_p75
+reconstruction,pri,under 20,480,81,2.004,0.345,5.978
+reconstruction,pri,20-39,195,85,9.300,3.292,16.598
+reconstruction,pri,40-59,170,83,10.011,4.324,19.290
+reconstruction,pri,60-79,181,86,12.128,3.447,19.830
+reconstruction,pri,80-99,348,94,2.000,-0.938,6.553
+reconstruction,pri,100+,180,65,0.000,-3.970,0.000
+reconstruction,sec,under 20,1155,111,0.373,0.005,2.782
+reconstruction,sec,20-39,137,84,13.880,7.275,21.775
+reconstruction,sec,40-59,92,67,15.909,6.596,22.650
+reconstruction,sec,60-79,89,58,12.000,4.079,17.506
+reconstruction,sec,80-99,72,40,3.524,0.000,7.000
+reconstruction,sec,100+,9,9,0.000,0.000,0.000
+reconstruction,ter,under 20,1426,111,0.084,0.000,1.300
+reconstruction,ter,20-39,88,54,12.850,4.191,21.800
+reconstruction,ter,40-59,31,26,17.800,9.600,23.000
+reconstruction,ter,60-79,7,6,15.000,6.000,19.000
+reconstruction,ter,80-99,2,2,-11.850,-23.775,0.075
+named_both,pri,under 20,180,63,4.796,1.961,10.853
+named_both,pri,20-39,156,73,9.543,3.156,18.759
+named_both,pri,40-59,146,79,10.797,4.581,20.355
+named_both,pri,60-79,168,83,12.345,3.467,20.059
+named_both,pri,80-99,330,93,1.990,-1.000,6.700
+named_both,pri,100+,168,62,0.000,-4.000,0.000
+named_both,sec,under 20,615,108,1.705,0.215,6.904
+named_both,sec,20-39,124,78,13.910,7.566,22.532
+named_both,sec,40-59,87,63,15.640,6.397,22.277
+named_both,sec,60-79,83,55,11.000,4.051,17.684
+named_both,sec,80-99,66,37,3.594,-0.038,7.000
+named_both,sec,100+,8,8,0.000,0.000,0.000
+named_both,ter,under 20,843,111,0.600,0.045,3.517
+named_both,ter,20-39,79,51,13.200,3.900,21.900
+named_both,ter,40-59,26,22,17.400,9.700,21.750
+named_both,ter,60-79,7,6,15.000,6.000,19.000
+named_both,ter,80-99,2,2,-11.850,-23.775,0.075
