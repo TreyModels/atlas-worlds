@@ -1,0 +1,13 @@
+stage,phase,role,systems,with_approval,project_approvals
+primary,before,rise,17,7,11
+primary,before,stall,17,10,14
+primary,during,rise,17,8,15
+primary,during,stall,17,7,10
+secondary,before,rise,17,2,2
+secondary,before,stall,17,7,10
+secondary,during,rise,17,7,8
+secondary,during,stall,17,6,7
+tertiary,before,rise,17,6,7
+tertiary,before,stall,17,7,10
+tertiary,during,rise,17,7,12
+tertiary,during,stall,17,5,6

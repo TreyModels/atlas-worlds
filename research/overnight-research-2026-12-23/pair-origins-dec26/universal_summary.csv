@@ -1,0 +1,11 @@
+cutoff,stage,metric,n,early_median,near_median,paired_median
+90,primary,cohort_size,8,-2.18444,1.05728,1.91209
+90,primary,completion,8,3.40500,2.36000,-0.70501
+90,primary,public_spend_per_age,2,99.07932,47.86966,-51.20966
+90,primary,pupils_per_teacher,5,-12.06312,-4.96169,7.10142
+90,primary,teachers_per_100_age,5,14.22631,2.39324,-11.83307
+95,primary,cohort_size,5,-0.11573,5.94956,2.91198
+95,primary,completion,5,2.54000,1.67000,-0.66000
+95,primary,public_spend_per_age,1,39.74870,14.09438,-25.65432
+95,primary,pupils_per_teacher,3,-8.29172,-10.75885,-2.46713
+95,primary,teachers_per_100_age,3,7.20877,12.37432,3.97893

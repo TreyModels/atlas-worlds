@@ -1,0 +1,43 @@
+source,indicator,stage,measure,label
+OPRI,20062,primary,pupils,"Enrolment in primary education, both sexes (number)"
+OPRI,20162,primary,teachers,"Teachers in primary education, both sexes (number)"
+OPRI,X.PPPCONST.1.FSGOV,primary,public_spend,"Government expenditure on primary education, constant PPP$ (millions)"
+OPRI,XGDP.1.FSGOV,primary,spend_share_gdp,Government expenditure on primary education as a percentage of GDP (%)
+OPRI,SAP.1,primary,cohort_size,"School age population, primary education, both sexes (number)"
+OPRI,GER.1,primary,ger,"Gross enrolment ratio, primary, both sexes (%)"
+OPRI,20064,lower,pupils,"Enrolment in lower secondary education, both sexes (number)"
+OPRI,20164,lower,teachers,"Teachers in lower secondary education, both sexes (number)"
+OPRI,X.PPPCONST.2.FSGOV,lower,public_spend,"Government expenditure on lower secondary education, constant PPP$ (millions)"
+OPRI,XGDP.2.FSGOV,lower,spend_share_gdp,Government expenditure on lower secondary education as a percentage of GDP (%)
+OPRI,SAP.2,lower,cohort_size,"School age population, lower secondary education, both sexes (number)"
+OPRI,GER.2,lower,ger,"Gross enrolment ratio, lower secondary, both sexes (%)"
+OPRI,20070,upper,pupils,"Enrolment in upper secondary education, both sexes (number)"
+OPRI,20170,upper,teachers,"Teachers in upper secondary education, both sexes (number)"
+OPRI,X.PPPCONST.3.FSGOV,upper,public_spend,"Government expenditure on upper secondary education, constant PPP$ (millions)"
+OPRI,XGDP.3.FSGOV,upper,spend_share_gdp,Government expenditure on upper secondary education as a percentage of GDP (%)
+OPRI,SAP.3,upper,cohort_size,"School age population, upper secondary education, both sexes (number)"
+OPRI,GER.3,upper,ger,"Gross enrolment ratio, upper secondary, both sexes (%)"
+OPRI,20082,secondary,pupils,"Enrolment in secondary education, both sexes (number)"
+OPRI,20182,secondary,teachers,"Teachers in secondary education, both sexes (number)"
+OPRI,X.PPPCONST.2T3.FSGOV,secondary,public_spend,"Government expenditure on secondary education, constant PPP$ (millions)"
+OPRI,XGDP.2T3.FSGOV,secondary,spend_share_gdp,Government expenditure on secondary education as a percentage of GDP (%)
+OPRI,SAP.2T3,secondary,cohort_size,"School age population, secondary education, both sexes (number)"
+OPRI,GER.2T3,secondary,ger,"Gross enrolment ratio, secondary, both sexes (%)"
+OPRI,25053,tertiary,pupils,"Enrolment in tertiary education, all programmes, both sexes (number)"
+OPRI,25003,tertiary,teachers,"Teachers in tertiary education programmes, both sexes (number)"
+OPRI,X.PPPCONST.5T8.FSGOV,tertiary,public_spend,"Government expenditure on tertiary education, constant PPP$ (millions)"
+OPRI,XGDP.5T8.FSGOV,tertiary,spend_share_gdp,Government expenditure on tertiary education as a percentage of GDP (%)
+OPRI,SAP.5T8,tertiary,cohort_size,"School age population, tertiary education, both sexes (number)"
+OPRI,X.PPPCONST.FSGOV,system,all_education_real_spend,"Government expenditure on education, constant PPP$ (millions)"
+OPRI,299932,system,primary_duration,Theoretical duration of primary education (years)
+OPRI,999976,system,lower_duration,Theoretical duration of lower secondary education (years)
+OPRI,999978,system,upper_duration,Theoretical duration of upper secondary education (years)
+OPRI,SAP.1.GLAST,system,last_grade_population,"School age population, last grade of primary education, both sexes (number)"
+SDG,CR.MOD.1,primary,completion,"Completion rate, primary education, both sexes (modelled data) (%) "
+SDG,CR.1,primary,survey_completion,"Completion rate, primary education, both sexes (%)"
+SDG,CR.MOD.2,lower,completion,"Completion rate, lower secondary education, both sexes (modelled data) (%) "
+SDG,CR.2,lower,survey_completion,"Completion rate, lower secondary education, both sexes (%)"
+SDG,CR.MOD.3,upper,completion,"Completion rate, upper secondary education, both sexes (modelled data) (%) "
+SDG,CR.3,upper,survey_completion,"Completion rate, upper secondary education, both sexes (%)"
+SDG,GER.5T8,tertiary,ger,"Gross enrolment ratio for tertiary education, both sexes (%)"
+SDG,AIR.1.GLAST,system,last_grade_intake,"Gross intake ratio to the last grade of primary education, both sexes (%)"

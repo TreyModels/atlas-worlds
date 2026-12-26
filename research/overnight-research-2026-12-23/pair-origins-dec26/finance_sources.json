@@ -1,0 +1,117 @@
+[
+  {
+    "file": "NY.GDP.MKTP.KD.json",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD?source=2&format=json&date=1985%3A2020&per_page=20000",
+    "sha256": "347ab4b603109c8523e4ec9aedde9b420175751ac7b722b623a198b5b69ca1fa"
+  },
+  {
+    "file": "Primary0.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=0&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "bbd947447ed2e9a9ea475fb24ba2e9e9fcb67be7609950eb0dc4b8ee8553ce37"
+  },
+  {
+    "file": "Primary100.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=100&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "5c1a2682bb388ebefc493d76e1d87bffd727f145ac8c64f8bd06adae1bd4f9c6"
+  },
+  {
+    "file": "Primary200.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=200&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "a892c0ad3023b52a0cfe98eec53905f8a7c0b3ff9739c3abc66ca277095f7350"
+  },
+  {
+    "file": "Primary300.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=300&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "a4f05a01e4ed3b871d9a71d2fed44b47719cc7aef0d75f36bb371002c57244a0"
+  },
+  {
+    "file": "Primary400.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=400&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "84f2342901519b34cfed670df459a8ed1bf517b290c1c2f013c779c78d6b09f7"
+  },
+  {
+    "file": "Primary500.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=500&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "c58902a69c0fa73da774a6db296550d14ade8aec032228a252f67b1e4defd5be"
+  },
+  {
+    "file": "Primary600.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=600&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "e0042de27fcfd963dfcea68c0c32737d7d4252f4f0bc771d193b177ca023451c"
+  },
+  {
+    "file": "Primary700.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Primary+Education&os=700&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "e6b69e4fb0478d283ea30e1132a82e060270ed4564de0cea9b40e1d6d086627c"
+  },
+  {
+    "file": "SE.XPD.SECO.ZS.json",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SE.XPD.SECO.ZS?source=2&format=json&date=1985%3A2020&per_page=20000",
+    "sha256": "fea16cad3ee4a9b2f94b843037e65b398d61c0a71419623f64feac3964a74a6e"
+  },
+  {
+    "file": "SE.XPD.TOTL.GD.ZS.json",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS?source=2&format=json&date=1985%3A2020&per_page=20000",
+    "sha256": "845f26c6ae6c42c70298a3d33d2f3d727a2b33ec0f064f11ba6f0b9d998d5887"
+  },
+  {
+    "file": "Secondary0.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Secondary+Education&os=0&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "76acf2320bf5f5f3e5b8817c6a336778922a21d8bed284025f2a26a5ccea7bad"
+  },
+  {
+    "file": "Secondary100.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Secondary+Education&os=100&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "8b7f06944d09637f96e5660774f338abf64923b9787899fb2e686864d9afb12a"
+  },
+  {
+    "file": "Secondary200.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Secondary+Education&os=200&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "3d200c794a9f22ce579454f3b3554396d11a354380c976fa603ce63730b98cfd"
+  },
+  {
+    "file": "Secondary300.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Secondary+Education&os=300&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "346806cd74fd50e51c969405b13196d8e2b3ef74d0162f333e05c8682c2919ea"
+  },
+  {
+    "file": "Secondary400.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Secondary+Education&os=400&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "0bbf67f5ea3e0773fe8ee00ba76b3d33290c98f3e357430bb6a79ed9e0c10f3f"
+  },
+  {
+    "file": "Secondary500.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Secondary+Education&os=500&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "0dfc278ca42238c730e0a69bfcdfaf60014e5e9bde8bef34746e6dadde113b90"
+  },
+  {
+    "file": "Tertiary0.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Tertiary+Education&os=0&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "73761d191ea3660c0bf095e278fbe9c46df70132c3c56b4eca908d2fd7eed41e"
+  },
+  {
+    "file": "Tertiary100.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Tertiary+Education&os=100&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "b358874132de8c0a7e5ceaa60c94cd4e40d724841d3ba85e38df06aae671414a"
+  },
+  {
+    "file": "Tertiary200.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Tertiary+Education&os=200&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "6af34c649f0133ad3549cadf56ed5cb0e82f34a4d74b83c16cf3f2c413347776"
+  },
+  {
+    "file": "Tertiary300.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Tertiary+Education&os=300&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "83bbf28619c10c20582ae15df34844f26ab6df1e8882c36e4bceb30ebbf55aa6"
+  },
+  {
+    "file": "Tertiary400.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Tertiary+Education&os=400&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "24190eb196029f6f1035d189ea77d766b19ab33be8b51e983ad5b4e4089ebf49"
+  },
+  {
+    "file": "Tertiary500.json",
+    "url": "https://search.worldbank.org/api/v2/projects?format=json&sector_exact=Tertiary+Education&os=500&rows=100&fl=id%2Cproject_name%2Ccountrycode%2Cboardapprovaldate%2Csector_namecode%2Cstatus&srt=id&order=asc",
+    "sha256": "45eb23b69a118f4e286867f942ee99aa056402acd27d2d8f33d45bb45f1208ae"
+  }
+]
