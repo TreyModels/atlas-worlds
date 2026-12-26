@@ -1,0 +1,7 @@
+test,direction,systems,adjacent_minus_separated,low,high
+roll,primary_first,96,0.303969249,0.169198962,0.438739537
+roll,secondary_first,96,0.179058715,0.042853854,0.315263576
+roll,directional_difference,96,0.124910535,-0.0681091215,0.317930191
+staff,primary_first,35,0.0201856298,-0.307908649,0.348279908
+staff,secondary_first,35,-0.0239038906,-0.213280193,0.165472412
+staff,directional_difference,35,0.0440895204,-0.33728984,0.425468881
