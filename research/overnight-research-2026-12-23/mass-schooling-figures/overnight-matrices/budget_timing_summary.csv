@@ -1,0 +1,9 @@
+stage,sample,pairs,countries,after_advantage,after_minus_pre,after_minus_during,widened_after
+all,all,11,21,0.414675,1.408489,-0.465499,3
+all,omit_three,8,15,-0.1435625,0.6016075000000001,-0.872776,2
+primary,all,12,20,-0.627587,-0.701073,-0.148649,6
+primary,omit_three,12,20,-0.627587,-0.701073,-0.148649,6
+secondary,all,3,5,1.410316,1.075041,-0.465499,1
+secondary,omit_three,1,2,0.947161,1.455689,-0.465499,0
+tertiary,all,12,23,-0.8062545,-1.131281,-1.717171,1
+tertiary,omit_three,11,21,-0.782793,-1.051188,-1.7762989999999999,1
