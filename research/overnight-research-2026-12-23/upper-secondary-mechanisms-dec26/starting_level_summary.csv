@@ -1,0 +1,13 @@
+sample,region,caliper,pairs,unmatched_region_mean_difference,matched_mean_difference,matched_median_difference,matched_mean_difference_per_decade
+all,South-Eastern Asia,5,4,-19.478,-13.763,-14.798,-6.795
+all,South-Eastern Asia,10,5,-19.478,-13.887,-14.382,-7.320
+all,South-Eastern Asia,15,7,-19.478,-8.790,-10.919,-4.534
+all,Sub-Saharan Africa,5,5,-25.766,-2.117,-9.434,-1.537
+all,Sub-Saharan Africa,10,6,-25.766,-4.067,-10.007,-3.120
+all,Sub-Saharan Africa,15,7,-25.766,-4.747,-9.434,-3.838
+same_family,South-Eastern Asia,5,4,-16.497,-13.763,-14.798,-6.795
+same_family,South-Eastern Asia,10,5,-16.497,-11.827,-11.241,-6.454
+same_family,South-Eastern Asia,15,5,-16.497,-11.827,-11.241,-6.454
+same_family,Sub-Saharan Africa,5,2,-25.113,-14.540,-14.540,-8.604
+same_family,Sub-Saharan Africa,10,3,-25.113,-17.995,-19.646,-11.950
+same_family,Sub-Saharan Africa,15,3,-25.113,-17.995,-19.646,-11.950

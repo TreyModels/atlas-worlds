@@ -1,0 +1,19 @@
+sample,region,baseline,n,early_rich_median,early_poor_median,mean_upper_poor_gain,mean_upper_rich_gain,mean_lower_gap_change,mean_upper_gap_change,mean_additional_gap_change,median_lower_gap_change,median_upper_gap_change,median_additional_gap_change,countries_narrowing,countries_widening
+all,Latin America and the Caribbean,all,19,77.200,15.100,20.792,10.408,-13.665,-10.384,3.281,-16.700,-13.990,5.600,13,4
+all,Latin America and the Caribbean,rich_start_below_60,4,38.205,1.905,1.735,17.649,8.157,15.914,7.758,9.678,15.831,8.958,0,4
+all,Latin America and the Caribbean,rich_start_60plus,15,78.400,16.700,25.874,8.477,-19.484,-17.397,2.087,-18.100,-17.900,4.500,13,0
+all,South-Eastern Asia,all,7,54.545,5.490,12.314,21.408,-6.588,9.094,15.682,-6.385,11.023,17.166,3,4
+all,South-Eastern Asia,rich_start_below_60,4,32.798,0.772,8.620,29.957,-5.036,21.337,26.373,-3.327,21.929,17.917,0,4
+all,South-Eastern Asia,rich_start_60plus,3,81.810,18.707,17.239,10.009,-8.656,-7.230,1.426,-13.194,-8.797,3.819,3,0
+all,Sub-Saharan Africa,all,32,19.659,0.595,3.142,18.523,11.909,15.382,3.473,12.441,15.010,2.040,3,28
+all,Sub-Saharan Africa,rich_start_below_60,30,18.872,0.537,2.653,18.280,12.658,15.626,2.968,14.145,17.171,1.340,3,26
+all,Sub-Saharan Africa,rich_start_60plus,2,66.280,6.777,10.468,22.183,0.669,11.715,11.046,0.669,11.715,11.046,0,2
+same_family,Latin America and the Caribbean,all,7,81.200,15.400,16.049,5.878,-12.145,-10.171,1.974,-9.969,-15.527,3.044,5,2
+same_family,Latin America and the Caribbean,rich_start_below_60,2,33.382,0.996,3.179,12.692,2.956,9.514,6.558,2.956,9.514,6.558,0,2
+same_family,Latin America and the Caribbean,rich_start_60plus,5,84.300,17.220,21.197,3.152,-18.185,-18.044,0.141,-14.800,-18.670,3.044,5,0
+same_family,South-Eastern Asia,all,6,66.513,7.754,14.250,20.576,-10.505,6.326,16.831,-9.789,3.753,17.287,3,3
+same_family,South-Eastern Asia,rich_start_below_60,3,36.330,0.793,11.261,31.143,-12.353,19.882,32.235,-6.385,18.156,18.425,0,3
+same_family,South-Eastern Asia,rich_start_60plus,3,81.810,18.707,17.239,10.009,-8.656,-7.230,1.426,-13.194,-8.797,3.819,3,0
+same_family,Sub-Saharan Africa,all,28,21.242,0.725,3.553,18.496,11.586,14.943,3.356,13.541,15.658,0.816,4,23
+same_family,Sub-Saharan Africa,rich_start_below_60,26,19.659,0.630,2.911,18.223,12.660,15.312,2.652,15.506,16.256,0.316,4,21
+same_family,Sub-Saharan Africa,rich_start_60plus,2,66.417,5.345,11.900,22.046,-2.366,10.146,12.512,-2.366,10.146,12.512,0,2

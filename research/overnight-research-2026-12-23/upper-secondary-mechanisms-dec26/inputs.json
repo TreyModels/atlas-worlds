@@ -1,0 +1,30 @@
+{
+  "sequence": ["python compare.py RAW_DIRECTORY", "python transition.py RAW_DIRECTORY/upper-secondary-mechanisms-dec26/wide_apr2026.csv", "python household_costs.py RAW_DIRECTORY/upper-secondary-mechanisms-dec26/eclac_5729.json"],
+  "requirements": ["Python", "pandas", "numpy", "scipy"],
+  "sources": {
+    "wealth_endpoints": "../global-history-dec26/wealth_pairs.csv",
+    "comparative-transitions-dec26/sdg202611.zip": "https://download.uis.unesco.org/bdds/202611/SDG.zip",
+    "astra-inputs/OPRI-202602.zip": "https://download.uis.unesco.org/bdds/202602/OPRI.zip",
+    "upper-secondary-mechanisms-dec26/wide_apr2026.csv": "https://www.datocms-assets.com/41369/1779962350-wide_2026_apr_v2.csv",
+    "wide_indicator": "https://www.education-inequalities.org/indicators/trans_lowsec",
+    "upper-secondary-mechanisms-dec26/eclac_5729.json": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/5729/data?lang=en",
+    "household_budget_definition": "https://statistics.cepal.org/portal/cepalstat/dashboard.html?area_id=2667&indicator_id=5729&lang=en"
+  },
+  "hashes": {
+    "OPRI-202602.zip": "7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca",
+    "sdg202611.zip": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea",
+    "wide_apr2026.csv": "0743ca6887a7f4e2e70cb199b4e389e170257817bdca6635cd71c099b6e61798",
+    "eclac_5729.json": "0163ac2046526f7b224a8387d13c536e1bcf549f5314d7ce1f34569760510f94"
+  },
+  "definitions": {
+    "gap": "Richest minus poorest fifth, in percentage points. A positive change signifies widening. The survey sample compares wealth ranks, with equal weight per system. The earlier sample and sensitivity using the same survey family are retained.",
+    "stage_comparison": "Regional means preserve arithmetic differences between stages. Comparing lower and upper completion in the same survey compares different reference age groups. additional_gap_change is an arithmetic contrast, not dropout or the effect of school selection.",
+    "cohort_alignment": "To approximate the same nominal cohort, match both lower-secondary quintiles from one survey within one year of the upper survey year minus upper-cycle duration. This does not follow individuals. Annual structure is screened for observed changes. Very few repeated pairs in two regions.",
+    "baseline_matching": "One-to-one cross-region matching without reuse. Require BOTH initial quintile completion rates within the specified point distance. Maximize eligible matches then minimize total Euclidean distance. This selects comparison systems and does not control policy, survey error or all starting conditions. Regressing changes on baselines can reflect mean reversion and bounds.",
+    "resource_windows": "Primary comparison uses a nominal last-grade year four years before survey. Take the median observed annual value across the upper cycle ending in that year. Record every observation year; there is no interpolation. Survey year only is a separate sensitivity. Two endpoint cost observations cannot recover annual cumulative finance. PPP spending per youth uses the national official upper-age population.",
+    "implied_free_upper_years": "Under the assumption of contiguous free grades from primary entry, subtract official primary and lower-secondary duration from the law's free primary+secondary years, bounded between zero and upper duration. This measures legal coverage rather than actual payments.",
+    "resource_associations": "Residual correlations adjusted for region, both starting completion rates and survey spacing. At least 15 systems, two regions, four distinct changes and eight residual degrees of freedom. This exploratory calculation cannot isolate changes that occurred together. Public-school enrolment is a measure of use, not seats built. Public provision and public financing are distinct.",
+    "wide": "WIDE compares first grade upper-secondary attendance to final grade lower-secondary attendance. It is not an application or admission-offer rate. Full records retain both quintile bases. Region estimates select one survey per system nearest the interval midpoint. Trends use the longest observed interval within the original dates, minimum five years. WIDE completion uses different ages than WIDE transition. The Vietnam MICS effective transition estimate in reform_evidence has a different denominator.",
+    "household_budget": "ECLAC 5729 measures expenditure on all secondary education services divided by total household spending within an income quintile. Quintiles are household income ranks rather than UIS asset-wealth ranks. This is not the household share of total school revenue or a price per eligible pupil. A household that cannot enrol may spend zero. The extract covers a single budget survey per system. The ECLAC API response includes a request timestamp."
+  }
+}

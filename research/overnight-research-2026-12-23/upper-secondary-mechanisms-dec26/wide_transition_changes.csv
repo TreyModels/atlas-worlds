@@ -1,0 +1,25 @@
+code,region,min_n,start,end,start_survey,end_survey,transition_gap_change,upper_completion_gap_change
+BRA,Latin America and the Caribbean,30,2008.000,2014.000,PNAD,PNAD,-7.740,-11.950
+COD,Sub-Saharan Africa,30,2007.000,2013.000,DHS,DHS,-8.290,17.740
+COL,Latin America and the Caribbean,30,2005.000,2015.000,DHS,DHS,-6.140,-15.100
+DOM,Latin America and the Caribbean,30,2007.000,2014.000,DHS,MICS,-3.430,-0.510
+GUY,Latin America and the Caribbean,30,2009.000,2014.000,DHS,MICS,2.930,1.690
+KEN,Sub-Saharan Africa,30,2003.000,2014.000,DHS,DHS,8.810,22.380
+KHM,South-Eastern Asia,30,2005.000,2014.000,DHS,DHS,-24.830,16.170
+LSO,Sub-Saharan Africa,30,2009.000,2014.000,DHS,DHS,-3.940,-10.970
+MWI,Sub-Saharan Africa,30,2004.000,2014.000,DHS,MICS,-10.370,-9.150
+NGA,Sub-Saharan Africa,30,2003.000,2013.000,DHS,DHS,-8.350,15.540
+PHL,South-Eastern Asia,30,2008.000,2013.000,DHS,DHS,0.900,-3.250
+SWZ,Sub-Saharan Africa,30,2006.000,2014.000,DHS,MICS,-3.840,6.880
+ZMB,Sub-Saharan Africa,30,2007.000,2013.000,DHS,DHS,1.170,13.000
+ZWE,Sub-Saharan Africa,30,2005.000,2015.000,DHS,DHS,-7.300,20.500
+BRA,Latin America and the Caribbean,50,2008.000,2014.000,PNAD,PNAD,-7.740,-11.950
+COD,Sub-Saharan Africa,50,2007.000,2013.000,DHS,DHS,-8.290,17.740
+COL,Latin America and the Caribbean,50,2005.000,2015.000,DHS,DHS,-6.140,-15.100
+DOM,Latin America and the Caribbean,50,2007.000,2014.000,DHS,MICS,-3.430,-0.510
+GUY,Latin America and the Caribbean,50,2009.000,2014.000,DHS,MICS,2.930,1.690
+LSO,Sub-Saharan Africa,50,2009.000,2014.000,DHS,DHS,-3.940,-10.970
+MWI,Sub-Saharan Africa,50,2004.000,2014.000,DHS,MICS,-10.370,-9.150
+NGA,Sub-Saharan Africa,50,2003.000,2013.000,DHS,DHS,-8.350,15.540
+PHL,South-Eastern Asia,50,2008.000,2013.000,DHS,DHS,0.900,-3.250
+ZWE,Sub-Saharan Africa,50,2005.000,2015.000,DHS,DHS,-7.300,20.500

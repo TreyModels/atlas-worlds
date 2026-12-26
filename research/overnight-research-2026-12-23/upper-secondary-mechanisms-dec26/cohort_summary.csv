@@ -1,0 +1,13 @@
+sample,region,restriction,n_available,total,mean_lower,mean_upper,mean_additional
+all,Latin America and the Caribbean,all,13,19,-15.885,-15.163,0.722
+all,Latin America and the Caribbean,stable_reported_structure,11,16,-17.710,-19.218,-1.509
+all,South-Eastern Asia,all,1,7,-13.194,-9.376,3.819
+all,South-Eastern Asia,stable_reported_structure,0,5,,,
+all,Sub-Saharan Africa,all,1,32,16.914,33.394,16.480
+all,Sub-Saharan Africa,stable_reported_structure,1,23,16.914,33.394,16.480
+same_family,Latin America and the Caribbean,all,3,7,-15.436,-18.123,-2.687
+same_family,Latin America and the Caribbean,stable_reported_structure,3,6,-15.436,-18.123,-2.687
+same_family,South-Eastern Asia,all,1,6,-13.194,-9.376,3.819
+same_family,South-Eastern Asia,stable_reported_structure,0,4,,,
+same_family,Sub-Saharan Africa,all,2,28,15.542,21.386,5.844
+same_family,Sub-Saharan Africa,stable_reported_structure,2,21,15.542,21.386,5.844

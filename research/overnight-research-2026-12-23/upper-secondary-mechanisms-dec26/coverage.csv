@@ -1,0 +1,145 @@
+sample,timing,indicator,region,available,possible,median_change,distinct_changes
+all,nominal_school_years,household_pct_of_household_plus_gov,Latin America and the Caribbean,2,19,-7.669,2
+all,nominal_school_years,household_pct_of_household_plus_gov,South-Eastern Asia,0,7,,0
+all,nominal_school_years,household_pct_of_household_plus_gov,Sub-Saharan Africa,1,32,28.723,1
+all,nominal_school_years,household_per_secondary_student,Latin America and the Caribbean,2,19,256.638,2
+all,nominal_school_years,household_per_secondary_student,South-Eastern Asia,0,7,,0
+all,nominal_school_years,household_per_secondary_student,Sub-Saharan Africa,1,32,307.428,1
+all,nominal_school_years,implied_free_upper_years,Latin America and the Caribbean,16,19,0.000,3
+all,nominal_school_years,implied_free_upper_years,South-Eastern Asia,3,7,0.000,1
+all,nominal_school_years,implied_free_upper_years,Sub-Saharan Africa,18,32,0.000,2
+all,nominal_school_years,private_pupils_per_100_age,Latin America and the Caribbean,11,19,0.646,11
+all,nominal_school_years,private_pupils_per_100_age,South-Eastern Asia,3,7,7.764,3
+all,nominal_school_years,private_pupils_per_100_age,Sub-Saharan Africa,7,32,2.497,7
+all,nominal_school_years,public_enrolment_share,Latin America and the Caribbean,12,19,0.909,12
+all,nominal_school_years,public_enrolment_share,South-Eastern Asia,3,7,0.678,3
+all,nominal_school_years,public_enrolment_share,Sub-Saharan Africa,7,32,-1.482,7
+all,nominal_school_years,public_per_secondary_student,Latin America and the Caribbean,9,19,825.037,9
+all,nominal_school_years,public_per_secondary_student,South-Eastern Asia,2,7,931.582,2
+all,nominal_school_years,public_per_secondary_student,Sub-Saharan Africa,4,32,-126.489,4
+all,nominal_school_years,public_pupils_per_100_age,Latin America and the Caribbean,11,19,15.846,11
+all,nominal_school_years,public_pupils_per_100_age,South-Eastern Asia,3,7,17.343,3
+all,nominal_school_years,public_pupils_per_100_age,Sub-Saharan Africa,7,32,7.455,7
+all,nominal_school_years,teachers_per_1000_age,Latin America and the Caribbean,6,19,14.443,6
+all,nominal_school_years,teachers_per_1000_age,South-Eastern Asia,3,7,13.330,3
+all,nominal_school_years,teachers_per_1000_age,Sub-Saharan Africa,5,32,6.205,5
+all,nominal_school_years,upper_GER,Latin America and the Caribbean,13,19,20.041,13
+all,nominal_school_years,upper_GER,South-Eastern Asia,4,7,26.119,4
+all,nominal_school_years,upper_GER,Sub-Saharan Africa,17,32,19.169,17
+all,nominal_school_years,upper_outlays_pct_GDP,Latin America and the Caribbean,7,19,0.298,7
+all,nominal_school_years,upper_outlays_pct_GDP,South-Eastern Asia,2,7,-0.086,2
+all,nominal_school_years,upper_outlays_pct_GDP,Sub-Saharan Africa,2,32,0.095,2
+all,nominal_school_years,upper_public_ppp_per_youth,Latin America and the Caribbean,4,19,1592.660,4
+all,nominal_school_years,upper_public_ppp_per_youth,South-Eastern Asia,2,7,386.820,2
+all,nominal_school_years,upper_public_ppp_per_youth,Sub-Saharan Africa,2,32,46.341,2
+all,nominal_school_years,years_free_by_law,Latin America and the Caribbean,16,19,0.000,4
+all,nominal_school_years,years_free_by_law,South-Eastern Asia,3,7,0.000,1
+all,nominal_school_years,years_free_by_law,Sub-Saharan Africa,18,32,0.000,2
+all,survey_years,household_pct_of_household_plus_gov,Latin America and the Caribbean,3,19,-13.885,3
+all,survey_years,household_pct_of_household_plus_gov,South-Eastern Asia,0,7,,0
+all,survey_years,household_pct_of_household_plus_gov,Sub-Saharan Africa,0,32,,0
+all,survey_years,household_per_secondary_student,Latin America and the Caribbean,3,19,-153.108,3
+all,survey_years,household_per_secondary_student,South-Eastern Asia,0,7,,0
+all,survey_years,household_per_secondary_student,Sub-Saharan Africa,0,32,,0
+all,survey_years,implied_free_upper_years,Latin America and the Caribbean,16,19,0.000,2
+all,survey_years,implied_free_upper_years,South-Eastern Asia,6,7,0.000,3
+all,survey_years,implied_free_upper_years,Sub-Saharan Africa,22,32,0.000,3
+all,survey_years,private_pupils_per_100_age,Latin America and the Caribbean,11,19,3.016,11
+all,survey_years,private_pupils_per_100_age,South-Eastern Asia,4,7,2.213,4
+all,survey_years,private_pupils_per_100_age,Sub-Saharan Africa,4,32,7.674,4
+all,survey_years,public_enrolment_share,Latin America and the Caribbean,12,19,3.567,12
+all,survey_years,public_enrolment_share,South-Eastern Asia,4,7,2.254,4
+all,survey_years,public_enrolment_share,Sub-Saharan Africa,4,32,-5.539,4
+all,survey_years,public_per_secondary_student,Latin America and the Caribbean,7,19,1496.711,7
+all,survey_years,public_per_secondary_student,South-Eastern Asia,0,7,,0
+all,survey_years,public_per_secondary_student,Sub-Saharan Africa,2,32,92.272,2
+all,survey_years,public_pupils_per_100_age,Latin America and the Caribbean,11,19,12.557,11
+all,survey_years,public_pupils_per_100_age,South-Eastern Asia,4,7,16.307,4
+all,survey_years,public_pupils_per_100_age,Sub-Saharan Africa,4,32,10.973,4
+all,survey_years,teachers_per_1000_age,Latin America and the Caribbean,3,19,22.867,3
+all,survey_years,teachers_per_1000_age,South-Eastern Asia,3,7,15.908,3
+all,survey_years,teachers_per_1000_age,Sub-Saharan Africa,2,32,7.909,2
+all,survey_years,upper_GER,Latin America and the Caribbean,13,19,16.604,13
+all,survey_years,upper_GER,South-Eastern Asia,5,7,16.685,5
+all,survey_years,upper_GER,Sub-Saharan Africa,9,32,15.459,9
+all,survey_years,upper_outlays_pct_GDP,Latin America and the Caribbean,6,19,0.218,6
+all,survey_years,upper_outlays_pct_GDP,South-Eastern Asia,1,7,0.124,1
+all,survey_years,upper_outlays_pct_GDP,Sub-Saharan Africa,3,32,0.276,3
+all,survey_years,upper_public_ppp_per_youth,Latin America and the Caribbean,5,19,1142.411,5
+all,survey_years,upper_public_ppp_per_youth,South-Eastern Asia,0,7,,0
+all,survey_years,upper_public_ppp_per_youth,Sub-Saharan Africa,2,32,210.650,2
+all,survey_years,years_free_by_law,Latin America and the Caribbean,16,19,0.000,2
+all,survey_years,years_free_by_law,South-Eastern Asia,6,7,0.000,3
+all,survey_years,years_free_by_law,Sub-Saharan Africa,22,32,0.000,4
+same_family,nominal_school_years,household_pct_of_household_plus_gov,Latin America and the Caribbean,0,7,,0
+same_family,nominal_school_years,household_pct_of_household_plus_gov,South-Eastern Asia,0,6,,0
+same_family,nominal_school_years,household_pct_of_household_plus_gov,Sub-Saharan Africa,1,28,28.723,1
+same_family,nominal_school_years,household_per_secondary_student,Latin America and the Caribbean,0,7,,0
+same_family,nominal_school_years,household_per_secondary_student,South-Eastern Asia,0,6,,0
+same_family,nominal_school_years,household_per_secondary_student,Sub-Saharan Africa,1,28,307.428,1
+same_family,nominal_school_years,implied_free_upper_years,Latin America and the Caribbean,6,7,0.000,2
+same_family,nominal_school_years,implied_free_upper_years,South-Eastern Asia,3,6,0.000,1
+same_family,nominal_school_years,implied_free_upper_years,Sub-Saharan Africa,16,28,0.000,2
+same_family,nominal_school_years,private_pupils_per_100_age,Latin America and the Caribbean,3,7,0.646,3
+same_family,nominal_school_years,private_pupils_per_100_age,South-Eastern Asia,3,6,7.764,3
+same_family,nominal_school_years,private_pupils_per_100_age,Sub-Saharan Africa,3,28,3.631,3
+same_family,nominal_school_years,public_enrolment_share,Latin America and the Caribbean,3,7,3.079,3
+same_family,nominal_school_years,public_enrolment_share,South-Eastern Asia,3,6,0.678,3
+same_family,nominal_school_years,public_enrolment_share,Sub-Saharan Africa,3,28,-5.861,3
+same_family,nominal_school_years,public_per_secondary_student,Latin America and the Caribbean,1,7,2643.957,1
+same_family,nominal_school_years,public_per_secondary_student,South-Eastern Asia,2,6,931.582,2
+same_family,nominal_school_years,public_per_secondary_student,Sub-Saharan Africa,2,28,-11.211,2
+same_family,nominal_school_years,public_pupils_per_100_age,Latin America and the Caribbean,3,7,24.080,3
+same_family,nominal_school_years,public_pupils_per_100_age,South-Eastern Asia,3,6,17.343,3
+same_family,nominal_school_years,public_pupils_per_100_age,Sub-Saharan Africa,3,28,4.716,3
+same_family,nominal_school_years,teachers_per_1000_age,Latin America and the Caribbean,2,7,25.789,2
+same_family,nominal_school_years,teachers_per_1000_age,South-Eastern Asia,3,6,13.330,3
+same_family,nominal_school_years,teachers_per_1000_age,Sub-Saharan Africa,4,28,10.293,4
+same_family,nominal_school_years,upper_GER,Latin America and the Caribbean,3,7,22.345,3
+same_family,nominal_school_years,upper_GER,South-Eastern Asia,4,6,26.119,4
+same_family,nominal_school_years,upper_GER,Sub-Saharan Africa,14,28,17.779,14
+same_family,nominal_school_years,upper_outlays_pct_GDP,Latin America and the Caribbean,2,7,0.495,2
+same_family,nominal_school_years,upper_outlays_pct_GDP,South-Eastern Asia,2,6,-0.086,2
+same_family,nominal_school_years,upper_outlays_pct_GDP,Sub-Saharan Africa,2,28,0.080,2
+same_family,nominal_school_years,upper_public_ppp_per_youth,Latin America and the Caribbean,1,7,3533.959,1
+same_family,nominal_school_years,upper_public_ppp_per_youth,South-Eastern Asia,2,6,386.820,2
+same_family,nominal_school_years,upper_public_ppp_per_youth,Sub-Saharan Africa,2,28,39.297,2
+same_family,nominal_school_years,years_free_by_law,Latin America and the Caribbean,6,7,0.000,2
+same_family,nominal_school_years,years_free_by_law,South-Eastern Asia,3,6,0.000,1
+same_family,nominal_school_years,years_free_by_law,Sub-Saharan Africa,16,28,0.000,2
+same_family,survey_years,household_pct_of_household_plus_gov,Latin America and the Caribbean,0,7,,0
+same_family,survey_years,household_pct_of_household_plus_gov,South-Eastern Asia,0,6,,0
+same_family,survey_years,household_pct_of_household_plus_gov,Sub-Saharan Africa,0,28,,0
+same_family,survey_years,household_per_secondary_student,Latin America and the Caribbean,0,7,,0
+same_family,survey_years,household_per_secondary_student,South-Eastern Asia,0,6,,0
+same_family,survey_years,household_per_secondary_student,Sub-Saharan Africa,0,28,,0
+same_family,survey_years,implied_free_upper_years,Latin America and the Caribbean,5,7,0.000,2
+same_family,survey_years,implied_free_upper_years,South-Eastern Asia,5,6,0.000,3
+same_family,survey_years,implied_free_upper_years,Sub-Saharan Africa,22,28,0.000,3
+same_family,survey_years,private_pupils_per_100_age,Latin America and the Caribbean,3,7,1.694,3
+same_family,survey_years,private_pupils_per_100_age,South-Eastern Asia,3,6,0.905,3
+same_family,survey_years,private_pupils_per_100_age,Sub-Saharan Africa,5,28,7.209,5
+same_family,survey_years,public_enrolment_share,Latin America and the Caribbean,4,7,2.181,4
+same_family,survey_years,public_enrolment_share,South-Eastern Asia,3,6,6.077,3
+same_family,survey_years,public_enrolment_share,Sub-Saharan Africa,5,28,-13.323,5
+same_family,survey_years,public_per_secondary_student,Latin America and the Caribbean,2,7,1520.018,2
+same_family,survey_years,public_per_secondary_student,South-Eastern Asia,0,6,,0
+same_family,survey_years,public_per_secondary_student,Sub-Saharan Africa,1,28,230.252,1
+same_family,survey_years,public_pupils_per_100_age,Latin America and the Caribbean,3,7,9.166,3
+same_family,survey_years,public_pupils_per_100_age,South-Eastern Asia,3,6,16.835,3
+same_family,survey_years,public_pupils_per_100_age,Sub-Saharan Africa,5,28,7.432,5
+same_family,survey_years,teachers_per_1000_age,Latin America and the Caribbean,1,7,63.368,1
+same_family,survey_years,teachers_per_1000_age,South-Eastern Asia,2,6,15.463,2
+same_family,survey_years,teachers_per_1000_age,Sub-Saharan Africa,2,28,16.534,2
+same_family,survey_years,upper_GER,Latin America and the Caribbean,3,7,10.860,3
+same_family,survey_years,upper_GER,South-Eastern Asia,4,6,15.974,4
+same_family,survey_years,upper_GER,Sub-Saharan Africa,10,28,16.461,10
+same_family,survey_years,upper_outlays_pct_GDP,Latin America and the Caribbean,2,7,0.589,2
+same_family,survey_years,upper_outlays_pct_GDP,South-Eastern Asia,1,6,0.124,1
+same_family,survey_years,upper_outlays_pct_GDP,Sub-Saharan Africa,3,28,0.353,3
+same_family,survey_years,upper_public_ppp_per_youth,Latin America and the Caribbean,1,7,7074.232,1
+same_family,survey_years,upper_public_ppp_per_youth,South-Eastern Asia,0,6,,0
+same_family,survey_years,upper_public_ppp_per_youth,Sub-Saharan Africa,2,28,244.839,2
+same_family,survey_years,years_free_by_law,Latin America and the Caribbean,5,7,0.000,2
+same_family,survey_years,years_free_by_law,South-Eastern Asia,5,6,0.000,3
+same_family,survey_years,years_free_by_law,Sub-Saharan Africa,22,28,0.000,4

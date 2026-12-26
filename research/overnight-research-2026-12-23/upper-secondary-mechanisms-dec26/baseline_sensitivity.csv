@@ -1,0 +1,49 @@
+sample,region,starting_rich_cut,side,n,widened_over_2,narrowed_over_2,median_gap_change,codes
+all,Latin America and the Caribbean,50,below,4,4,0,15.831,GTM HND HTI SUR
+all,Latin America and the Caribbean,50,at_or_above,15,0,13,-17.900,BOL BRA CHL COL CRI DOM ECU GUY MEX PAN PER PRY SLV TTO URY
+all,Latin America and the Caribbean,60,below,4,4,0,15.831,GTM HND HTI SUR
+all,Latin America and the Caribbean,60,at_or_above,15,0,13,-17.900,BOL BRA CHL COL CRI DOM ECU GUY MEX PAN PER PRY SLV TTO URY
+all,Latin America and the Caribbean,70,below,7,4,2,6.915,CRI GTM HND HTI PRY SUR URY
+all,Latin America and the Caribbean,70,at_or_above,12,0,11,-20.612,BOL BRA CHL COL DOM ECU GUY MEX PAN PER SLV TTO
+all,Latin America and the Caribbean,80,below,12,4,6,-1.650,CRI DOM GTM GUY HND HTI MEX PAN PRY SLV SUR URY
+all,Latin America and the Caribbean,80,at_or_above,7,0,7,-20.900,BOL BRA CHL COL ECU PER TTO
+all,South-Eastern Asia,50,below,3,3,0,25.702,KHM MMR VNM
+all,South-Eastern Asia,50,at_or_above,4,1,3,-6.157,IDN LAO PHL THA
+all,South-Eastern Asia,60,below,4,4,0,21.929,KHM LAO MMR VNM
+all,South-Eastern Asia,60,at_or_above,3,0,3,-8.797,IDN PHL THA
+all,South-Eastern Asia,70,below,4,4,0,21.929,KHM LAO MMR VNM
+all,South-Eastern Asia,70,at_or_above,3,0,3,-8.797,IDN PHL THA
+all,South-Eastern Asia,80,below,5,4,1,18.156,IDN KHM LAO MMR VNM
+all,South-Eastern Asia,80,at_or_above,2,0,2,-6.447,PHL THA
+all,Sub-Saharan Africa,50,below,29,25,3,17.992,BDI BEN BFA CAF CIV CMR COD COG COM ETH GIN GMB KEN LBR LSO MDG MLI MOZ MWI NER RWA SEN SLE SWZ TCD TGO TZA UGA ZWE
+all,Sub-Saharan Africa,50,at_or_above,3,3,0,10.915,GHA NGA ZMB
+all,Sub-Saharan Africa,60,below,30,26,3,17.171,BDI BEN BFA CAF CIV CMR COD COG COM ETH GIN GMB KEN LBR LSO MDG MLI MOZ MWI NER RWA SEN SLE SWZ TCD TGO TZA UGA ZMB ZWE
+all,Sub-Saharan Africa,60,at_or_above,2,2,0,11.715,GHA NGA
+all,Sub-Saharan Africa,70,below,31,27,3,16.349,BDI BEN BFA CAF CIV CMR COD COG COM ETH GHA GIN GMB KEN LBR LSO MDG MLI MOZ MWI NER RWA SEN SLE SWZ TCD TGO TZA UGA ZMB ZWE
+all,Sub-Saharan Africa,70,at_or_above,1,1,0,12.514,NGA
+all,Sub-Saharan Africa,80,below,32,28,3,15.010,BDI BEN BFA CAF CIV CMR COD COG COM ETH GHA GIN GMB KEN LBR LSO MDG MLI MOZ MWI NER NGA RWA SEN SLE SWZ TCD TGO TZA UGA ZMB ZWE
+all,Sub-Saharan Africa,80,at_or_above,0,0,0,,
+same_family,Latin America and the Caribbean,50,below,2,2,0,9.514,HTI SUR
+same_family,Latin America and the Caribbean,50,at_or_above,5,0,5,-18.670,BRA COL CRI GUY TTO
+same_family,Latin America and the Caribbean,60,below,2,2,0,9.514,HTI SUR
+same_family,Latin America and the Caribbean,60,at_or_above,5,0,5,-18.670,BRA COL CRI GUY TTO
+same_family,Latin America and the Caribbean,70,below,2,2,0,9.514,HTI SUR
+same_family,Latin America and the Caribbean,70,at_or_above,5,0,5,-18.670,BRA COL CRI GUY TTO
+same_family,Latin America and the Caribbean,80,below,3,2,1,6.915,GUY HTI SUR
+same_family,Latin America and the Caribbean,80,at_or_above,4,0,4,-19.497,BRA COL CRI TTO
+same_family,South-Eastern Asia,50,below,2,2,0,24.312,KHM VNM
+same_family,South-Eastern Asia,50,at_or_above,4,1,3,-6.157,IDN LAO PHL THA
+same_family,South-Eastern Asia,60,below,3,3,0,18.156,KHM LAO VNM
+same_family,South-Eastern Asia,60,at_or_above,3,0,3,-8.797,IDN PHL THA
+same_family,South-Eastern Asia,70,below,3,3,0,18.156,KHM LAO VNM
+same_family,South-Eastern Asia,70,at_or_above,3,0,3,-8.797,IDN PHL THA
+same_family,South-Eastern Asia,80,below,4,3,1,14.590,IDN KHM LAO VNM
+same_family,South-Eastern Asia,80,at_or_above,2,0,2,-6.447,PHL THA
+same_family,Sub-Saharan Africa,50,below,25,20,4,16.349,BFA CAF CIV CMR COD COM ETH GIN GMB KEN LBR LSO MDG MLI MOZ MWI RWA SEN SLE SWZ TCD TGO TZA UGA ZWE
+same_family,Sub-Saharan Africa,50,at_or_above,3,3,0,9.378,GHA NGA ZMB
+same_family,Sub-Saharan Africa,60,below,26,21,4,16.256,BFA CAF CIV CMR COD COM ETH GIN GMB KEN LBR LSO MDG MLI MOZ MWI RWA SEN SLE SWZ TCD TGO TZA UGA ZMB ZWE
+same_family,Sub-Saharan Africa,60,at_or_above,2,2,0,10.146,GHA NGA
+same_family,Sub-Saharan Africa,70,below,27,22,4,16.163,BFA CAF CIV CMR COD COM ETH GHA GIN GMB KEN LBR LSO MDG MLI MOZ MWI RWA SEN SLE SWZ TCD TGO TZA UGA ZMB ZWE
+same_family,Sub-Saharan Africa,70,at_or_above,1,1,0,9.378,NGA
+same_family,Sub-Saharan Africa,80,below,28,23,4,15.658,BFA CAF CIV CMR COD COM ETH GHA GIN GMB KEN LBR LSO MDG MLI MOZ MWI NGA RWA SEN SLE SWZ TCD TGO TZA UGA ZMB ZWE
+same_family,Sub-Saharan Africa,80,at_or_above,0,0,0,,
