@@ -1,0 +1,13 @@
+goal_year,level,sample,systems_in_roster,classified,before,after,overlaps_target_year,outside_sample
+1990,pri,all bounded,111,103,95,7,1,8
+1990,pri,three named,111,79,74,5,0,32
+1990,sec,all bounded,111,79,50,25,4,32
+1990,sec,three named,111,73,46,23,4,38
+1990,ter,all bounded,111,29,3,26,0,82
+1990,ter,three named,111,28,3,25,0,83
+2000,pri,all bounded,111,103,98,1,4,8
+2000,pri,three named,111,79,76,1,2,32
+2000,sec,all bounded,111,79,64,3,12,32
+2000,sec,three named,111,73,59,2,12,38
+2000,ter,all bounded,111,29,10,8,11,82
+2000,ter,three named,111,28,10,7,11,83
