@@ -1,0 +1,9 @@
+level,method,geography,cases,median
+sec,nearest,global,20,5.42620
+sec,nearest,same region,20,3.96426
+sec,all_mean,global,20,2.81483
+sec,all_mean,same region,20,5.65529
+ter,nearest,global,20,9.97081
+ter,nearest,same region,20,9.00000
+ter,all_mean,global,20,9.16068
+ter,all_mean,same region,20,5.15558

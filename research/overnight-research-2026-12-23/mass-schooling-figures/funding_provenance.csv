@@ -1,0 +1,34 @@
+country,code,funding,last_below,first_above,status,confirmation,sources,named_left,named_right,named_order
+Austria,AUT,1774.0,,,already above at first observation,,,,,
+Belgium,BEL,1831.0,,,already above at first observation,,,,,
+Denmark,DNK,1720.0,,,already above at first observation,,,,,
+England,,1833.0,,,no territorial join,,,,,
+Finland,FIN,1849.0,1885.0,1890.0,before,1895.0,Mitchell / Mitchell / Mitchell,1885.0,1890.0,before
+France,FRA,,,,no dated funding,,,,,
+Greece,GRC,1885.0,1850.0,1855.0,after,1860.0,blank / blank / Banks,,1860.0,unbounded
+Ireland,IRL,1831.0,1845.0,1850.0,before,1855.0,blank / Mitchell / Mitchell,,1850.0,unbounded
+Italy,ITA,,,,no dated funding,,,,,
+Netherlands,NLD,1801.0,,,already above at first observation,,,,,
+Norway,NOR,1739.0,,,already above at first observation,,,,,
+Portugal,PRT,1854.0,1860.0,1865.0,before,1870.0,blank / blank / Mitchell,1850.0,1870.0,inside
+Prussia,,,,,no territorial join,,,,,
+Spain,ESP,,,,no dated funding,,,,,
+Sweden,SWE,1842.0,,,already above at first observation,,,,,
+Switzerland,CHE,1902.0,,,already above at first observation,,,,,
+Argentina,ARG,1871.0,1880.0,1885.0,before,1890.0,Mitchell / Mitchell / Mitchell,1880.0,1885.0,before
+Bolivia,BOL,1826.0,1905.0,1910.0,before,1915.0,Mitchell / Mitchell / blank,1905.0,1910.0,before
+Brazil,BRA,,,,no dated funding,,,,,
+Chile,CHL,1860.0,1885.0,1890.0,before,1895.0,Mitchell / Mitchell / Mitchell,1885.0,1890.0,before
+Colombia,COL,1834.0,1895.0,1900.0,before,1905.0,Mitchell / blank / blank,1895.0,1910.0,before
+Costa Rica,CRI,1825.0,1870.0,1875.0,before,1880.0,blank / blank / blank,,1895.0,unbounded
+Cuba,CUB,1844.0,1880.0,1885.0,before,1890.0,Benavot / blank / Benavot,1880.0,1890.0,before
+Ecuador,ECU,,,,no dated funding,,,,,
+El Salvador,SLV,1871.0,1880.0,1885.0,before,1890.0,blank / Banks / Banks,,1885.0,unbounded
+Guatemala,GTM,,,,no dated funding,,,,,
+Jamaica,JAM,1835.0,1850.0,1855.0,before,1860.0,blank / blank / blank,,1870.0,unbounded
+Mexico,MEX,1842.0,1860.0,1865.0,before,1870.0,blank / blank / Benavot,,1870.0,unbounded
+Paraguay,PRY,1870.0,1900.0,1905.0,before,1910.0,Mitchell / Mitchell / Mitchell,1900.0,1905.0,before
+Peru,PER,1862.0,1900.0,1905.0,before,1910.0,Mitchell / Mitchell / Mitchell,1900.0,1905.0,before
+Trinidad & Tobago,TTO,1835.0,1870.0,1875.0,before,1880.0,Mitchell / Mitchell / Mitchell,1870.0,1875.0,before
+Uruguay,URY,1826.0,1870.0,1875.0,before,1880.0,blank / Mitchell / Mitchell,,1875.0,unbounded
+Venezuela,VEN,1870.0,1920.0,1925.0,before,1930.0,Banks / Mitchell / Mitchell,1920.0,1925.0,before

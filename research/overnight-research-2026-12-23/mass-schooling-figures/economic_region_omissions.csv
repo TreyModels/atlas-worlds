@@ -1,0 +1,17 @@
+outcome,omitted,systems,windows,slope,low,high
+log_real_gdp_pc,None,144,1872,0.151685,0.044314,0.259056
+log_real_gdp_pc,Central and Southern Asia,134,1742,0.135232,0.021251,0.249213
+log_real_gdp_pc,Eastern and South-Eastern Asia,133,1729,0.134595,0.020598,0.248592
+log_real_gdp_pc,Northern Africa and Western Asia,129,1677,0.180320,0.070874,0.289766
+log_real_gdp_pc,Sub-Saharan Africa,102,1326,0.145565,0.020587,0.270542
+log_real_gdp_pc,Europe and Northern America,103,1339,0.176744,0.040821,0.312666
+log_real_gdp_pc,Latin America and the Caribbean,120,1560,0.157036,0.040912,0.273160
+log_real_gdp_pc,Oceania,143,1859,0.151687,0.044077,0.259298
+eci_sitc,None,129,1909,0.097149,0.011324,0.182974
+eci_sitc,Central and Southern Asia,119,1759,0.098613,0.011257,0.185968
+eci_sitc,Eastern and South-Eastern Asia,118,1744,0.110602,0.007624,0.213581
+eci_sitc,Northern Africa and Western Asia,115,1699,0.056595,-0.005867,0.119057
+eci_sitc,Sub-Saharan Africa,96,1429,0.128859,0.017987,0.239732
+eci_sitc,Europe and Northern America,92,1365,0.076100,-0.018173,0.170373
+eci_sitc,Latin America and the Caribbean,107,1579,0.114446,0.017589,0.211303
+eci_sitc,Oceania,127,1879,0.093614,0.008266,0.178962

@@ -93,7 +93,7 @@ def flow():
         labels.append(f"{label}  ({row.systems})")
     ax.set_yticks(range(len(labels)),labels,fontsize=8);ax.invert_yaxis()
     ax.grid(axis="x",alpha=.18); ax.axvline(0,color="#888",lw=.8)
-    ax.set_xlabel("Subsequent growth associated with a 10% increase (%)")
+    ax.set_xlabel("Difference in later growth factor (%)")
     ax.axhline(4.5,color="#cacaca",lw=.65);fig.subplots_adjust(left=.47,right=.99,bottom=.21,top=.96)
     save(fig,"fig3-flow-checks")
 
