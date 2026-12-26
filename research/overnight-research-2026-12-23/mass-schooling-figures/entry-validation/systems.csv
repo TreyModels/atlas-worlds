@@ -1,0 +1,174 @@
+code,country_code,name,region,sub-region,original_29,U2005,U2020,L2005,L2020,N2005,N2020,low,high,stress_low,stress_high,prediction,stress_prediction,main_proxy_status
+ABW,533,Aruba,Americas,Latin America and the Caribbean,False,2.4,2.8,4.4,4.6,5.8,5.4,-2.1,2.7,-2.324,2.924,open,open,no paired register years
+AFG,4,Afghanistan,Asia,Southern Asia,False,238.5,1114,250.5,1170.1,1961.7,3825.7,863,932.1,747.252,1047.848,rise,rise,no paired register years
+AGO,24,Angola,Africa,Sub-Saharan Africa,False,59.4,207.2,342.3,1152.1,1673.6,2801,-135.6,1093.2,-225.092,1182.692,open,open,no paired register years
+ALB,8,Albania,Europe,Southern Europe,False,123.4,168,231.6,224.9,242.1,227,-64.1,102,-73.482,111.382,open,open,no paired register years
+ARE,784,United Arab Emirates,Asia,Western Asia,False,259.4,580.8,340.3,709.5,480.2,780.8,240,450.6,214.78,475.82,rise,rise,no paired register years
+ARG,32,Argentina,Americas,Latin America and the Caribbean,False,1636.7,2102.5,2150.2,2702.2,3249.2,3504.6,-48.2,1066,-183.276,1201.076,open,open,no paired register years
+ARM,51,Armenia,Asia,Western Asia,False,249.3,169.6,263.6,175.3,266,176.6,-94.5,-73.5,-103.352,-64.648,fall,fall,no paired register years
+ATG,28,Antigua and Barbuda,Americas,Latin America and the Caribbean,False,,,,,,,,,,,,,no paired register years
+AUS,36,Australia,Oceania,Australia and New Zealand,False,1352,1703.5,1380.5,1725.9,1397.9,1739.3,322.5,374.4,259.756,437.144,rise,rise,no paired register years
+AUT,40,Austria,Europe,Western Europe,False,425.7,445.6,514.5,509.3,523.7,517.7,-69.4,84.1,-90.228,104.928,open,open,abstention
+AZE,31,Azerbaijan,Asia,Western Asia,False,731.6,690.8,797.7,727.9,803.1,731.4,-107.4,-3.2,-138.09,27.49,fall,open,no paired register years
+BDI,108,Burundi,Africa,Sub-Saharan Africa,False,23.2,50.3,84.2,175.3,773.7,952.7,-34.4,152.6,-68.928,187.128,open,open,no paired register years
+BEL,56,Belgium,Europe,Western Europe,False,515.7,568.4,617,650.1,647.1,672.1,-49.1,134.9,-75.484,161.284,open,open,no paired register years
+BEN,204,Benin,Africa,Sub-Saharan Africa,False,55,228.1,137.6,506.5,719.3,1119.3,90,452,53.228,488.772,rise,rise,no paired register years
+BFA,854,Burkina Faso,Africa,Sub-Saharan Africa,False,24.2,53.5,114.5,263.1,1293,1898.9,-61.5,239.4,-125.338,303.238,open,open,no paired register years
+BGD,50,Bangladesh,Asia,Southern Asia,False,2969.7,5793.9,5412.3,9801,13903.1,15825.4,381.1,6831.8,-213.47,7426.37,rise,open,no paired register years
+BGR,100,Bulgaria,Europe,Eastern Europe,False,431.8,258.6,510.3,283.2,543.2,301.7,-252.2,-148.1,-269.098,-131.202,fall,fall,agreement
+BHR,48,Bahrain,Asia,Western Asia,False,48.4,77.4,65.4,91.9,90.4,102.3,11.5,44,7.646,47.854,rise,rise,no paired register years
+BHS,44,Bahamas,Americas,Latin America and the Caribbean,False,26.6,33.3,27.9,34.2,28.5,34.5,4.9,8.1,3.64,9.36,rise,rise,no paired register years
+BIH,70,Bosnia and Herzegovina,Europe,Southern Europe,False,302.5,200.3,343.2,209.2,349.4,210.3,-143.4,-92.8,-154.594,-81.606,fall,fall,no paired register years
+BLR,112,Belarus,Europe,Eastern Europe,False,767.5,437.7,797.3,453.6,801.7,453.7,-360.1,-313.4,-385.208,-288.292,fall,fall,no paired register years
+BLZ,84,Belize,Americas,Latin America and the Caribbean,False,10.2,21,13.3,25.9,25.9,38.5,7.2,16.2,5.912,17.488,rise,rise,no paired register years
+BOL,68,Bolivia (Plurinational State of),Americas,Latin America and the Caribbean,False,436.2,761.9,617.7,985.1,852.7,1108,143.7,549.4,104.486,588.614,rise,rise,no paired register years
+BRA,76,Brazil,Americas,Latin America and the Caribbean,False,8113.4,10318.7,12389.1,14274.1,17759.5,17166.5,-2070.9,6161.2,-2769.42,6859.72,open,open,no paired register years
+BRN,96,Brunei Darussalam,Asia,South-eastern Asia,False,,,,,,,,,,,,,no paired register years
+BTN,64,Bhutan,Asia,Southern Asia,False,11.2,25.8,27.7,55.2,70.9,74,-2.4,44.5,-5.298,47.398,open,open,no paired register years
+BWA,72,Botswana,Africa,Sub-Saharan Africa,False,98.2,140.1,145.8,197,209.4,220.4,-6.2,99.3,-14.796,107.896,open,open,no paired register years
+CAF,140,Central African Republic,Africa,Sub-Saharan Africa,False,16.1,27,51.1,90.2,380.7,501.9,-24.6,74.6,-42.252,92.252,open,open,no paired register years
+CHE,756,Switzerland,Europe,Western Europe,False,361.8,419.7,424.6,470,441.1,479.5,-5.4,108.7,-23.812,127.112,open,open,no paired register years
+CIV,384,Cote d'Ivoire,Africa,Sub-Saharan Africa,False,167.2,454.5,393,950.1,1758.2,2476,61,783.4,-23.684,868.084,rise,open,no paired register years
+CMR,120,Cameroon,Africa,Sub-Saharan Africa,False,379.2,951.4,618.8,1397.9,1613.9,2353.8,332.1,1019.2,252.746,1098.554,rise,rise,no paired register years
+COD,180,Democratic Republic of the Congo,Africa,Sub-Saharan Africa,False,910.4,2198.9,2451.7,4787.8,4659.5,8025.1,-253.3,3877.9,-506.992,4131.592,open,open,no paired register years
+COG,178,Congo,Africa,Sub-Saharan Africa,False,51.6,95.3,137.4,216.5,342.2,464.4,-42.6,165.4,-58.732,181.532,open,open,no paired register years
+COL,170,Colombia,Americas,Latin America and the Caribbean,False,2105,3234.7,2497,3703,3831.9,4439.2,737.2,1598.5,571.778,1763.922,rise,rise,no paired register years
+COM,174,Comoros,Africa,Sub-Saharan Africa,False,9.2,22.4,19.7,42.5,50.9,73.2,2.2,33.8,-0.282,36.282,rise,open,no paired register years
+CPV,132,Cape Verde,Africa,Sub-Saharan Africa,False,7.8,14.8,24.2,40.6,51.6,57.1,-9.9,33.3,-12.074,35.474,open,open,no paired register years
+CRI,188,Costa Rica,Americas,Latin America and the Caribbean,False,170.2,239.2,220.7,295.5,389.3,403.4,18,125.8,2.146,141.654,rise,rise,no paired register years
+CUW,531,Curaçao,Americas,Latin America and the Caribbean,False,3.4,7.1,8,13.8,9,15.1,-1.4,10.9,-1.882,11.382,open,open,no paired register years
+CYP,196,Cyprus,Asia,Western Asia,False,81.2,70.9,87.9,73.3,91.9,74.7,-17.5,-7.4,-20.832,-4.068,fall,fall,agreement
+CZE,203,Czech Republic,Europe,Eastern Europe,False,637.9,444.1,714.5,485.3,718.8,486.1,-270.9,-152.1,-294.998,-128.002,fall,fall,agreement
+DEU,276,Germany,Europe,Western Europe,False,3610.3,3653.1,4657.4,4559.1,4770.3,4610.7,-1004.8,949.3,-1192.42,1136.92,open,open,abstention
+DJI,262,Djibouti,Africa,Sub-Saharan Africa,False,,,,,,,,,,,,,no paired register years
+DNK,208,Denmark,Europe,Northern Europe,False,199.4,267.9,296.7,379.4,297.3,379.5,-29.3,180.5,-42.836,194.036,open,open,abstention
+DOM,214,Dominican Republic,Americas,Latin America and the Caribbean,False,352.5,563.6,593.1,794.3,854.8,954.6,-30,442.3,-66.188,478.488,open,open,no paired register years
+DZA,12,Algeria,Africa,Northern Africa,False,1537.8,1760.5,2851,2511.8,3696.1,2993.4,-1091,974.5,-1224.79,1108.29,open,open,no paired register years
+ECU,218,Ecuador,Americas,Latin America and the Caribbean,False,571.5,899.9,792.6,1200.8,1273.1,1572.2,106.8,629.8,49.894,686.706,rise,rise,no paired register years
+EGY,818,Egypt,Africa,Northern Africa,False,4765.4,6695.9,5199.3,7190.1,7727.8,8826,1496.1,2425.2,1165.024,2756.276,rise,rise,no paired register years
+ERI,232,Eritrea,Africa,Sub-Saharan Africa,False,,,,,,,,,,,,,no paired register years
+ESH,732,Western Sahara,Africa,Northern Africa,False,,,,,,,,,,,,,no paired register years
+ESP,724,Spain,Europe,Southern Europe,False,1901.2,1700,2709.1,2127.6,2986.7,2352.1,-1009.6,226.9,-1116.376,333.676,open,open,no paired register years
+EST,233,Estonia,Europe,Northern Europe,False,76.3,51.8,97.4,62,99.2,62.9,-46.1,-13.8,-49.342,-10.558,fall,fall,agreement
+ETH,231,Ethiopia,Africa,Sub-Saharan Africa,False,460.4,1174,753.2,2234.6,6426.9,11390.1,420.3,1774.7,63.96,2131.04,rise,rise,no paired register years
+FIN,246,Finland,Europe,Northern Europe,False,280.4,271.2,332.6,312.1,333.4,313.8,-61.9,32.2,-74.844,45.144,open,open,abstention
+FRA,250,France,Europe,Western Europe,False,3285.7,3216.6,3638.7,3456.5,3882.9,3606.5,-422.6,171.3,-572.388,321.088,open,open,no paired register years
+FSM,583,Micronesia (Federated States of),Oceania,Micronesia,False,5,6.4,9.2,9.3,11.2,11.3,-3.3,4.8,-3.75,5.25,open,open,no paired register years
+GAB,266,Gabon,Africa,Sub-Saharan Africa,False,16.6,29.2,62.8,93.7,137.3,191.4,-34.1,77.6,-40.674,84.174,open,open,no paired register years
+GEO,268,Georgia,Asia,Western Asia,False,282.7,210,300.3,218.6,304.6,221.4,-90.8,-63.6,-101.32,-53.08,fall,fall,no paired register years
+GHA,288,Ghana,Africa,Sub-Saharan Africa,False,505.1,880.5,1349.7,1822.5,2301.5,2744.1,-469.7,1317.9,-570.612,1418.812,open,open,no paired register years
+GIN,324,Guinea,Africa,Sub-Saharan Africa,False,60.2,199.3,133,401.5,765.3,1277.5,65.8,341.8,24.944,382.656,rise,rise,no paired register years
+GLP,312,Guadeloupe,Americas,Latin America and the Caribbean,False,15.8,21.2,18.8,25.4,21.7,28.4,1.9,10.1,0.898,11.102,rise,rise,no paired register years
+GMB,270,Gambia,Africa,Sub-Saharan Africa,False,28,66.4,56.4,123.9,148.6,228.8,9.5,96.4,1.952,103.948,rise,rise,no paired register years
+GNB,624,Guinea-Bissau,Africa,Sub-Saharan Africa,False,16.2,22.4,34.5,48.6,135.8,184,-12.6,32.9,-18.996,39.296,open,open,no paired register years
+GNQ,226,Equatorial Guinea,Africa,Sub-Saharan Africa,False,3.8,14.1,18.5,52.6,74.2,128.4,-4.9,49.3,-8.952,53.352,open,open,no paired register years
+GRD,308,Grenada,Americas,Latin America and the Caribbean,False,,,,,,,,,,,,,no paired register years
+GTM,320,Guatemala,Americas,Latin America and the Caribbean,False,220.5,446,452.2,915.3,1251.8,1752.6,-6.7,695.3,-66.788,755.388,open,open,no paired register years
+GUF,254,French Guiana,Americas,Latin America and the Caribbean,False,6,11.7,8.4,16.7,14.3,24.1,2.8,11.2,2.032,11.968,rise,rise,no paired register years
+GUM,316,Guam,Oceania,Micronesia,False,,,,,,,,,,,,,no paired register years
+GUY,328,Guyana,Americas,Latin America and the Caribbean,False,33.7,50.6,54.7,70.6,62.8,76.2,-4.6,37.4,-7.38,40.18,open,open,no paired register years
+HKG,344,Hong Kong Special Administrative Region of China,Asia,Eastern Asia,False,400.4,359.5,466.8,379.3,491.8,387.2,-107.8,-20.6,-125.38,-3.02,fall,fall,no paired register years
+HND,340,Honduras,Americas,Latin America and the Caribbean,False,138.9,298.3,241.2,490.3,748.5,1013.7,56.6,351.9,21.356,387.144,rise,rise,no paired register years
+HRV,191,Croatia,Europe,Southern Europe,False,281.5,230.3,307.1,240.5,309.1,240.5,-77.3,-40.5,-88.292,-29.508,fall,fall,no paired register years
+HTI,332,Haiti,Americas,Latin America and the Caribbean,False,144.4,267,368.8,561.7,878.7,1069.1,-102.3,417.8,-141.256,456.756,open,open,no paired register years
+HUN,348,Hungary,Europe,Eastern Europe,False,573,478.3,680.6,539.6,687.7,541.1,-202.8,-32.9,-227.376,-8.324,fall,fall,agreement
+IND,356,India,Asia,Southern Asia,False,41348.5,75090.9,56936.5,93854.8,105880.5,124742,18153.9,52506.8,13541.45,57119.25,rise,rise,no paired register years
+IRL,372,Ireland,Europe,Northern Europe,False,302.9,285.7,327.9,299.6,336.2,301.7,-42.7,-2.8,-55.458,9.958,fall,open,disagreement
+IRN,364,Iran (Islamic Republic of),Asia,Southern Asia,False,3989.4,3519.4,6173.8,4973,8544.2,5741.6,-2654.9,984.1,-2940.616,1269.816,open,open,no paired register years
+IRQ,368,Iraq,Asia,Western Asia,False,590.8,1372.2,1000.6,2025.5,2592.2,3937.3,371.1,1435.2,240.51,1565.79,rise,rise,no paired register years
+ISR,376,Israel,Asia,Western Asia,False,401.7,488.4,493.7,570.2,551,625.8,-5.8,169,-29.336,192.536,open,open,no paired register years
+ITA,380,Italy,Europe,Southern Europe,False,2287.8,2526.4,3121.6,2953.2,3170.4,2955.9,-595.7,665.9,-718.226,788.426,open,open,abstention
+JOR,400,Jordan,Asia,Western Asia,False,254.8,640.1,336.4,830.1,508,998,303.2,575.8,273.08,605.92,rise,rise,no paired register years
+JPN,392,Japan,Asia,Eastern Asia,False,6684.4,5535.4,7361.6,6018.3,7368.1,6024.6,-1826.7,-665.6,-2094.554,-397.746,fall,fall,no paired register years
+KEN,404,Kenya,Africa,Sub-Saharan Africa,False,1158.9,1650.3,2276.8,3110,3572.1,4804.3,-627,1951.6,-794.528,2119.128,open,open,no paired register years
+KIR,296,Kiribati,Oceania,Micronesia,False,4.2,8.1,6.2,10.3,9,11.8,1.4,6.6,0.984,7.016,rise,rise,no paired register years
+KWT,414,Kuwait,Asia,Western Asia,False,65.4,101.2,153.4,201.2,203.5,229.6,-52.7,136.3,-61.362,144.962,open,open,no paired register years
+LAO,418,Lao People's Democratic Republic,Asia,South-eastern Asia,False,90.1,234.1,162.4,345.4,541,708.9,71.2,255.8,46.202,280.798,rise,rise,no paired register years
+LBN,422,Lebanon,Asia,Western Asia,False,240.7,328,356,394.8,436.4,454.7,-28.5,154.6,-46.322,172.422,open,open,no paired register years
+LBR,430,Liberia,Africa,Sub-Saharan Africa,False,42.5,54.6,90.7,153.7,291.6,443.3,-36.6,111.7,-51.298,126.398,open,open,no paired register years
+LBY,434,Libyan Arab Jamahiriya,Africa,Northern Africa,False,,,,,,,,,,,,,no paired register years
+LKA,144,Sri Lanka,Asia,Southern Asia,False,1020,1136.6,1519.4,1458.1,1797.3,1572.9,-383.3,438.6,-450.704,506.004,open,open,no paired register years
+LSO,426,Lesotho,Africa,Sub-Saharan Africa,False,38.1,63.1,74.4,107,210.1,217.4,-11.8,69.4,-20.35,77.95,open,open,no paired register years
+LTU,440,Lithuania,Europe,Northern Europe,False,200.3,141.7,231,154.2,234.3,155.4,-89.8,-45.6,-97.594,-37.806,fall,fall,no paired register years
+LUX,442,Luxembourg,Europe,Western Europe,False,21.7,33.4,26.1,37.9,27.6,38.4,6.8,16.7,5.48,18.02,rise,rise,agreement
+LVA,428,Latvia,Europe,Northern Europe,False,131.5,70.3,162.4,82.6,165.1,84,-92.6,-48.4,-97.582,-43.418,fall,fall,agreement
+MAC,446,Macao Special Administrative Region of China,Asia,Eastern Asia,False,28.3,39.1,35.8,44,39.5,46.9,2.8,16.2,1.072,17.928,rise,rise,no paired register years
+MDA,498,Republic of Moldova,Europe,Eastern Europe,False,223,138.3,349.7,178.7,360.2,182.2,-211.9,-43.8,-222.748,-32.952,fall,fall,no paired register years
+MDG,450,Madagascar,Africa,Sub-Saharan Africa,False,97.1,337.2,207.6,766.1,1613.1,2684.1,129.1,669.5,43.156,755.444,rise,rise,no paired register years
+MEX,484,Mexico,Americas,Latin America and the Caribbean,False,4191,6243.3,7405,9332.6,9568.8,10557.3,-1162.2,5142.1,-1564.722,5544.622,open,open,no paired register years
+MLI,466,Mali,Africa,Sub-Saharan Africa,False,96.2,281.7,160,539.1,1237.7,1766.6,121.2,443.4,61.114,503.486,rise,rise,no paired register years
+MLT,470,Malta,Europe,Southern Europe,False,17.6,26.1,29.8,32.4,29.8,32.4,-4.2,15.3,-5.444,16.544,open,open,abstention
+MMR,104,Myanmar,Asia,South-eastern Asia,False,823.2,1374.1,1447,2201.1,4601.8,4478.7,-73.4,1378.4,-255.01,1560.01,open,open,no paired register years
+MNE,499,Montenegro,Europe,Southern Europe,False,44.7,38.6,49.8,40.3,51.2,41,-11.7,-3.9,-13.544,-2.056,fall,fall,no paired register years
+MNG,496,Mongolia,Asia,Eastern Asia,False,189.1,197.6,231.2,214.5,262.6,234.4,-34.1,25.9,-44.04,35.84,open,open,no paired register years
+MOZ,508,Mozambique,Africa,Sub-Saharan Africa,False,160.3,335.3,327.2,697.6,1743.8,2848.4,7.6,537.8,-84.244,629.644,rise,open,no paired register years
+MRT,478,Mauritania,Africa,Sub-Saharan Africa,False,,,,,,,,,,,,,no paired register years
+MTQ,474,Martinique,Americas,Latin America and the Caribbean,False,18.5,17.7,21.6,21.2,24,22.9,-4.4,3.2,-5.338,4.138,open,open,no paired register years
+MWI,454,Malawi,Africa,Sub-Saharan Africa,False,195.7,441.5,527.6,1082.3,1241.4,1774.7,-86.6,887.1,-146.922,947.422,open,open,no paired register years
+MYS,458,Malaysia,Asia,South-eastern Asia,False,1914.8,2611.3,2180,2773.3,2400.6,2857.7,430.8,859,325.634,964.166,rise,rise,no paired register years
+MYT,175,Mayotte,Africa,Sub-Saharan Africa,False,,,,,,,,,,,,,no paired register years
+NAM,516,Namibia,Africa,Sub-Saharan Africa,False,57.6,88.9,104.1,141.4,184.2,233.3,-15.7,84.3,-24.05,92.65,open,open,no paired register years
+NCL,540,New Caledonia,Oceania,Melanesia,False,14.8,17.1,17.9,19.2,18.5,19.4,-1.3,4.9,-2.058,5.658,open,open,no paired register years
+NER,562,Niger,Africa,Sub-Saharan Africa,False,20,73.9,71,261.5,1160.9,2039.7,2.4,242,-61.612,306.012,rise,open,no paired register years
+NGA,566,Nigeria,Africa,Sub-Saharan Africa,False,4803.3,8670.3,6409.1,11273.3,12728.3,17909.2,2260.7,6470.5,1647.95,7083.25,rise,rise,no paired register years
+NIC,558,Nicaragua,Americas,Latin America and the Caribbean,False,151,267.7,212.6,355.3,546,648,54.6,204.8,30.72,228.68,rise,rise,no paired register years
+NLD,528,Netherlands,Europe,Western Europe,False,717.5,871.7,916.5,1057.7,961.5,1092.9,-45.3,340.7,-86.388,381.788,open,open,no paired register years
+NOR,578,Norway,Europe,Northern Europe,False,197.5,254.8,272.5,340.7,274,340.9,-18.2,143.7,-30.498,155.998,open,open,no paired register years
+NPL,524,Nepal,Asia,Southern Asia,False,870.8,1850.9,1135.5,2205.7,2353.1,2993.9,714.9,1335.4,607.96,1442.34,rise,rise,no paired register years
+NZL,554,New Zealand,Oceania,Australia and New Zealand,False,253.4,312.9,273.7,329,286.7,338.4,38.7,76.1,26.198,88.602,rise,rise,no paired register years
+OMN,512,Oman,Asia,Western Asia,False,171.6,254.9,204.5,286.1,282.9,332.8,49.9,115,37.586,127.314,rise,rise,no paired register years
+PAK,586,Pakistan,Asia,Southern Asia,False,4400.8,8779.6,6326.8,11364.2,15837.1,21221.1,2452.3,6963.9,1711.136,7705.064,rise,rise,no paired register years
+PAN,591,Panama,Americas,Latin America and the Caribbean,False,152.6,217.5,206.8,276.1,293.9,342.3,10.2,124,-2.524,136.724,rise,open,no paired register years
+PHL,608,Philippines,Asia,South-eastern Asia,False,5202.2,7484.4,5601.3,7868.7,7740.2,10108.3,1882.6,2667,1525.63,3023.97,rise,rise,no paired register years
+PNG,598,Papua New Guinea,Oceania,Melanesia,False,,,,,,,,,,,,,no paired register years
+POL,616,Poland,Europe,Eastern Europe,False,2933.4,1852.8,3285.9,2014.5,3301.2,2032.6,-1433.6,-918.4,-1540.276,-811.724,fall,fall,agreement
+PRI,630,Puerto Rico,Americas,Latin America and the Caribbean,False,227.2,179.1,263.3,200.2,279,206,-84.7,-26.5,-94.4,-16.8,fall,fall,no paired register years
+PRK,408,Democratic People's Republic of Korea,Asia,Eastern Asia,False,1779.3,1926,1780.7,1926.2,1781.3,1926.8,144.8,147.4,70.638,221.562,rise,rise,no paired register years
+PRT,620,Portugal,Europe,Southern Europe,False,396.5,394.2,589.3,511.7,712.4,550.6,-195.6,115.7,-220.86,140.96,open,open,no paired register years
+PRY,600,Paraguay,Americas,Latin America and the Caribbean,False,199.9,337.6,274.4,422.8,516.9,612.7,62.7,223.4,40.108,245.992,rise,rise,no paired register years
+PSE,275,Occupied Palestinian Territory,Asia,Western Asia,False,166.1,305.7,273.4,432.1,325.4,468.6,31.8,266.5,15.92,282.38,rise,rise,no paired register years
+PYF,258,French Polynesia,Oceania,Polynesia,False,16.6,17.7,21.3,20.4,23.1,21,-4.1,4.3,-4.982,5.182,open,open,no paired register years
+QAT,634,Qatar,Asia,Western Asia,False,25.1,96,36,132,64.6,224.9,59.5,107.4,53.71,113.19,rise,rise,no paired register years
+REU,638,Reunion,Africa,Sub-Saharan Africa,False,39,46.5,49.6,59.9,57.7,65.8,-3.6,21.4,-6.07,23.87,open,open,no paired register years
+ROU,642,Romania,Europe,Eastern Europe,False,1115.9,850.8,1493.2,1006.4,1559.2,1022,-642.9,-109,-694.524,-57.376,fall,fall,agreement
+RUS,643,Russian Federation,Europe,Eastern Europe,False,10757.8,6455.1,11944.1,6923.5,12119,7019.7,-5489.5,-3833.8,-5872.274,-3451.026,fall,fall,no paired register years
+RWA,646,Rwanda,Africa,Sub-Saharan Africa,False,66.6,166,127.4,323.6,957.1,1186.1,38.1,257.5,-4.764,300.364,rise,open,no paired register years
+SAU,682,Saudi Arabia,Asia,Western Asia,False,1116.2,2159.9,1489.9,2541.1,1995.2,2787.7,669.5,1425.4,573.842,1521.058,rise,rise,no paired register years
+SDN,729,Sudan,Africa,Northern Africa,False,797.6,1363.8,1089.1,1661,2944.8,4003.8,274.2,863.9,135.228,1002.872,rise,rise,no paired register years
+SEN,686,Senegal,Africa,Sub-Saharan Africa,False,64.1,183.4,183.3,478.6,1053.5,1452.1,-0.4,415,-50.512,465.112,open,open,no paired register years
+SGP,702,Singapore,Asia,South-eastern Asia,False,265.2,397,279.9,410.9,285.4,412.9,116.6,146.2,102.634,160.166,rise,rise,no paired register years
+SLB,90,Solomon Islands,Oceania,Melanesia,False,11.4,21.5,19.8,34,44.2,60.9,1.2,23.1,-0.902,25.202,rise,open,no paired register years
+SLE,694,Sierra Leone,Africa,Sub-Saharan Africa,False,47,158.3,114.9,422.5,494.2,770,42.9,376,17.616,401.284,rise,rise,no paired register years
+SLV,222,El Salvador,Americas,Latin America and the Caribbean,False,179,282.2,302.7,463.7,540.6,664.9,-21,285.2,-45.11,309.31,open,open,no paired register years
+SOM,706,Somalia,Africa,Sub-Saharan Africa,False,55.6,180.7,125.5,363.7,893.5,1461.9,54.7,308.6,7.592,355.708,rise,rise,no paired register years
+SSD,728,South Sudan,Africa,Sub-Saharan Africa,False,107.2,178.3,107.3,192.5,637.8,755.8,70.5,85.8,42.628,113.672,rise,rise,no paired register years
+STP,678,Sao Tome and Principe,Africa,Sub-Saharan Africa,False,1.2,3.9,3.2,8.5,16.8,17.5,0.2,7.8,-0.486,8.486,rise,open,no paired register years
+SUR,740,Suriname,Americas,Latin America and the Caribbean,False,15.2,24.1,35.3,43.9,47.3,51,-11.7,29.2,-13.666,31.166,open,open,no paired register years
+SVK,703,Slovakia,Europe,Eastern Europe,False,406.1,268.9,447.8,289.4,448,292.1,-179.4,-116.2,-194.202,-101.398,fall,fall,agreement
+SVN,705,Slovenia,Europe,Southern Europe,False,127.2,96.8,145.1,106.1,145.8,106.3,-48.8,-20.6,-53.842,-15.558,fall,fall,agreement
+SWE,752,Sweden,Europe,Northern Europe,False,440.1,518,518.9,584.6,528.5,586.8,-1.4,145,-23.706,167.306,open,open,abstention
+SWZ,748,Swaziland,Africa,Sub-Saharan Africa,False,28.4,31.8,49.6,52.7,114.8,107,-18.3,24.8,-22.736,29.236,open,open,no paired register years
+SYR,760,Syrian Arab Republic,Asia,Western Asia,False,402.8,667,686.6,986.4,1855.8,1911,-20.1,584.1,-95.436,659.436,open,open,no paired register years
+TCD,148,Chad,Africa,Sub-Saharan Africa,False,46.7,126.2,122.6,315.3,822.9,1439.5,3.1,269.1,-42.148,314.348,rise,open,no paired register years
+TGO,768,Togo,Africa,Sub-Saharan Africa,False,70.1,193.8,126.9,299.6,524.6,739.1,66.4,230,41.126,255.274,rise,rise,no paired register years
+THA,764,Thailand,Asia,South-eastern Asia,False,2876.9,3573.7,4170.1,4614.3,5371.9,4967.8,-596.9,1737.9,-803.694,1944.694,open,open,no paired register years
+TJK,762,Tajikistan,Asia,Central Asia,False,514.7,717.2,637.6,839,661.4,844.9,79.1,324.8,48.974,354.926,rise,rise,no paired register years
+TKM,795,Turkmenistan,Asia,Central Asia,False,435,493.7,460.2,514.4,461.7,514.5,33,79.9,13.476,99.424,rise,rise,no paired register years
+TLS,626,Timor-Leste,Asia,South-eastern Asia,False,32.6,83.1,43.2,97.8,79.9,130.7,39.4,65.7,35.188,69.912,rise,rise,no paired register years
+TON,776,Tonga,Oceania,Polynesia,False,3.5,4.6,8.8,8.5,9.6,8.8,-4.7,5.5,-5.068,5.868,open,open,no paired register years
+TTO,780,Trinidad and Tobago,Americas,Latin America and the Caribbean,False,95.4,80.6,131.7,96.2,142.6,97.3,-51.6,1.3,-56.398,6.098,open,open,no paired register years
+TUN,788,Tunisia,Africa,Northern Africa,False,381.9,480.6,767.4,802.9,1050.7,831.5,-287.3,421.5,-324.944,459.144,open,open,no paired register years
+TUR,792,Turkey,Asia,Western Asia,False,2803.6,4413.6,4723.8,6590.2,6362.9,6872.2,-310.7,3787.1,-575.402,4051.802,open,open,no paired register years
+TWN,158,Taiwan Province of China,Asia,Eastern Asia,False,1793.2,1526.4,1947.3,1570.7,1965.2,1574.3,-421.4,-222,-492.19,-151.21,fall,fall,no paired register years
+TZA,834,United Republic of Tanzania,Africa,Sub-Saharan Africa,False,168.2,659.8,617.8,1942.1,3636.7,5325.3,41.5,1774.4,-137.74,1953.64,rise,open,no paired register years
+UGA,800,Uganda,Africa,Sub-Saharan Africa,False,297.4,885.4,565.7,1543.5,2373.1,4432.3,319.2,1246.6,183.092,1382.708,rise,rise,no paired register years
+USA,840,United States of America,Americas,Northern America,False,17812.2,19457.1,20192.6,21486.2,20927.5,21847.6,-736,3674.5,-1591.502,4530.002,open,open,no paired register years
+UZB,860,Uzbekistan,Asia,Central Asia,False,,,,,,,,,,,,,no paired register years
+VEN,862,Venezuela (Bolivarian Republic of),Americas,Latin America and the Caribbean,False,1398.5,1505.3,1979.5,1895.9,2433.9,2120.4,-474.7,497.9,-565.786,588.986,open,open,no paired register years
+VIR,850,United States Virgin Islands,Americas,Latin America and the Caribbean,False,,,,,,,,,,,,,no paired register years
+VNM,704,Viet Nam,Asia,South-eastern Asia,False,2305.1,3664.7,4711.2,6094.9,8083.2,7035.2,-1047,3790.3,-1349.368,4092.668,open,open,no paired register years
+VUT,548,Vanuatu,Oceania,Melanesia,False,3.8,8.6,7.9,14.6,19.7,26.2,0.2,11.3,-0.718,12.218,rise,open,no paired register years
+WSM,882,Samoa,Oceania,Polynesia,False,4.8,9.2,11.9,17,14.8,17.6,-3.2,12.7,-3.848,13.348,open,open,no paired register years
+YEM,887,Yemen,Asia,Western Asia,False,529,1991.8,555.6,2151,2038,3146.3,1435.7,1622.5,1332.014,1726.186,rise,rise,no paired register years
+ZMB,894,Zambia,Africa,Sub-Saharan Africa,False,221.8,469.6,479.1,876.1,1110.3,1740.4,-10,654.8,-67.014,711.814,open,open,no paired register years
+ZWE,716,Zimbabwe,Africa,Sub-Saharan Africa,False,858.6,903.9,1048.4,1042.7,1457,1446.8,-145,184.6,-203.076,242.676,open,open,no paired register years

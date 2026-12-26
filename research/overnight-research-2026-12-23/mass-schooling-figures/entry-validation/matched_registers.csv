@@ -1,0 +1,20 @@
+code,name,early_years,late_years,pairs,early_mean,late_mean,change,early_flags,late_flags,definition,prediction,result,stress_prediction,stress_result
+AUT,Austria,1998,2013,1,88754,93426,4672,,,ISCED97 to ISCED11,open,abstention,open,abstention
+BGR,Bulgaria,1998 1999 2000,2013 2014 2015,3,90207.6667,63655,-26552.6667,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+CYP,Cyprus,1999 2000,2014 2015,2,10218,9603,-615,|,|,ISCED97 to ISCED11,fall,agreement,fall,agreement
+CZE,Czech Republic,1998 1999 2000,2013 2014 2015,3,135472,88850.3333,-46621.6667,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+DEU,Germany,1998 1999 2000,2013 2014 2015,3,1103193.33,1000990,-102203.333,||,||,ISCED97 to ISCED11,open,abstention,open,abstention
+DNK,Denmark,1998 1999 2000,2013 2014 2015,3,26475,72900.6667,46425.6667,||,||,ISCED97 to ISCED11,open,abstention,open,abstention
+EST,Estonia,1998 1999 2000,2013 2014 2015,3,19129.6667,14462.3333,-4667.33333,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+FIN,Finland,1998,2013,1,104596,67465,-37131,,,ISCED97 to ISCED11,open,abstention,open,abstention
+HUN,Hungary,1998 1999 2000,2013 2014 2015,3,142318.667,108973,-33345.6667,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+IRL,Ireland,1998 2000,2013 2015,2,62512.5,63431.5,919,|,|,ISCED97 to ISCED11,fall,disagreement,open,abstention
+ITA,Italy,1998 1999,2013 2014,2,737744,540055,-197689,|,|,ISCED97 to ISCED11,open,abstention,open,abstention
+LUX,Luxembourg,1999 2000,2014 2015,2,5555.5,6281,725.5,|,|,ISCED97 to ISCED11,rise,agreement,rise,agreement
+LVA,Latvia,1998 1999 2000,2013 2014 2015,3,34898,21726.3333,-13171.6667,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+MLT,Malta,1999 2000,2014 2015,2,4055,4454.5,399.5,|,|,ISCED97 to ISCED11,open,abstention,open,abstention
+POL,Poland,1999 2000,2014 2015,2,662356,361369.5,-300986.5,|,|,ISCED97 to ISCED11,fall,agreement,fall,agreement
+ROU,Romania,1998 1999 2000,2013 2014 2015,3,244293.333,196769.667,-47523.6667,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+SVK,Slovakia,1998 1999 2000,2013 2014 2015,3,62318.6667,52966,-9352.66667,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+SVN,Slovenia,1998 1999 2000,2013 2014 2015,3,27410,19237.3333,-8172.66667,||,||,ISCED97 to ISCED11,fall,agreement,fall,agreement
+SWE,Sweden,1998 1999 2000,2013 2014 2015,3,281839,108479.333,-173359.667,||,||,ISCED97 to ISCED11,open,abstention,open,abstention

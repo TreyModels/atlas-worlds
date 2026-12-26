@@ -1,0 +1,203 @@
+country_code,name,code,region,sub-region,original_29
+533.0,Aruba,ABW,Americas,Latin America and the Caribbean,False
+4.0,Afghanistan,AFG,Asia,Southern Asia,False
+24.0,Angola,AGO,Africa,Sub-Saharan Africa,False
+8.0,Albania,ALB,Europe,Southern Europe,False
+784.0,United Arab Emirates,ARE,Asia,Western Asia,False
+32.0,Argentina,ARG,Americas,Latin America and the Caribbean,False
+51.0,Armenia,ARM,Asia,Western Asia,False
+28.0,Antigua and Barbuda,ATG,Americas,Latin America and the Caribbean,False
+36.0,Australia,AUS,Oceania,Australia and New Zealand,False
+40.0,Austria,AUT,Europe,Western Europe,False
+31.0,Azerbaijan,AZE,Asia,Western Asia,False
+108.0,Burundi,BDI,Africa,Sub-Saharan Africa,False
+56.0,Belgium,BEL,Europe,Western Europe,False
+204.0,Benin,BEN,Africa,Sub-Saharan Africa,False
+854.0,Burkina Faso,BFA,Africa,Sub-Saharan Africa,False
+50.0,Bangladesh,BGD,Asia,Southern Asia,False
+100.0,Bulgaria,BGR,Europe,Eastern Europe,False
+48.0,Bahrain,BHR,Asia,Western Asia,False
+44.0,Bahamas,BHS,Americas,Latin America and the Caribbean,False
+70.0,Bosnia and Herzegovina,BIH,Europe,Southern Europe,False
+112.0,Belarus,BLR,Europe,Eastern Europe,False
+84.0,Belize,BLZ,Americas,Latin America and the Caribbean,False
+68.0,Bolivia (Plurinational State of),BOL,Americas,Latin America and the Caribbean,False
+76.0,Brazil,BRA,Americas,Latin America and the Caribbean,False
+52.0,Barbados,BRB,Americas,Latin America and the Caribbean,True
+96.0,Brunei Darussalam,BRN,Asia,South-eastern Asia,False
+64.0,Bhutan,BTN,Asia,Southern Asia,False
+72.0,Botswana,BWA,Africa,Sub-Saharan Africa,False
+140.0,Central African Republic,CAF,Africa,Sub-Saharan Africa,False
+124.0,Canada,CAN,Americas,Northern America,True
+756.0,Switzerland,CHE,Europe,Western Europe,False
+152.0,Chile,CHL,Americas,Latin America and the Caribbean,True
+156.0,China,CHN,Asia,Eastern Asia,True
+384.0,Cote d'Ivoire,CIV,Africa,Sub-Saharan Africa,False
+120.0,Cameroon,CMR,Africa,Sub-Saharan Africa,False
+180.0,Democratic Republic of the Congo,COD,Africa,Sub-Saharan Africa,False
+178.0,Congo,COG,Africa,Sub-Saharan Africa,False
+170.0,Colombia,COL,Americas,Latin America and the Caribbean,False
+174.0,Comoros,COM,Africa,Sub-Saharan Africa,False
+132.0,Cape Verde,CPV,Africa,Sub-Saharan Africa,False
+188.0,Costa Rica,CRI,Americas,Latin America and the Caribbean,False
+192.0,Cuba,CUB,Americas,Latin America and the Caribbean,True
+531.0,Curaçao,CUW,Americas,Latin America and the Caribbean,False
+196.0,Cyprus,CYP,Asia,Western Asia,False
+203.0,Czech Republic,CZE,Europe,Eastern Europe,False
+276.0,Germany,DEU,Europe,Western Europe,False
+262.0,Djibouti,DJI,Africa,Sub-Saharan Africa,False
+,Dominica,DMA,,,True
+208.0,Denmark,DNK,Europe,Northern Europe,False
+214.0,Dominican Republic,DOM,Americas,Latin America and the Caribbean,False
+12.0,Algeria,DZA,Africa,Northern Africa,False
+218.0,Ecuador,ECU,Americas,Latin America and the Caribbean,False
+818.0,Egypt,EGY,Africa,Northern Africa,False
+232.0,Eritrea,ERI,Africa,Sub-Saharan Africa,False
+732.0,Western Sahara,ESH,Africa,Northern Africa,False
+724.0,Spain,ESP,Europe,Southern Europe,False
+233.0,Estonia,EST,Europe,Northern Europe,False
+231.0,Ethiopia,ETH,Africa,Sub-Saharan Africa,False
+246.0,Finland,FIN,Europe,Northern Europe,False
+242.0,Fiji,FJI,Oceania,Melanesia,True
+250.0,France,FRA,Europe,Western Europe,False
+583.0,Micronesia (Federated States of),FSM,Oceania,Micronesia,False
+266.0,Gabon,GAB,Africa,Sub-Saharan Africa,False
+826.0,United Kingdom of Great Britain and Northern Ireland,GBR,Europe,Northern Europe,True
+268.0,Georgia,GEO,Asia,Western Asia,False
+288.0,Ghana,GHA,Africa,Sub-Saharan Africa,False
+324.0,Guinea,GIN,Africa,Sub-Saharan Africa,False
+312.0,Guadeloupe,GLP,Americas,Latin America and the Caribbean,False
+270.0,Gambia,GMB,Africa,Sub-Saharan Africa,False
+624.0,Guinea-Bissau,GNB,Africa,Sub-Saharan Africa,False
+226.0,Equatorial Guinea,GNQ,Africa,Sub-Saharan Africa,False
+300.0,Greece,GRC,Europe,Southern Europe,True
+308.0,Grenada,GRD,Americas,Latin America and the Caribbean,False
+320.0,Guatemala,GTM,Americas,Latin America and the Caribbean,False
+254.0,French Guiana,GUF,Americas,Latin America and the Caribbean,False
+316.0,Guam,GUM,Oceania,Micronesia,False
+328.0,Guyana,GUY,Americas,Latin America and the Caribbean,False
+344.0,Hong Kong Special Administrative Region of China,HKG,Asia,Eastern Asia,False
+340.0,Honduras,HND,Americas,Latin America and the Caribbean,False
+191.0,Croatia,HRV,Europe,Southern Europe,False
+332.0,Haiti,HTI,Americas,Latin America and the Caribbean,False
+348.0,Hungary,HUN,Europe,Eastern Europe,False
+360.0,Indonesia,IDN,Asia,South-eastern Asia,True
+356.0,India,IND,Asia,Southern Asia,False
+372.0,Ireland,IRL,Europe,Northern Europe,False
+364.0,Iran (Islamic Republic of),IRN,Asia,Southern Asia,False
+368.0,Iraq,IRQ,Asia,Western Asia,False
+352.0,Iceland,ISL,Europe,Northern Europe,True
+376.0,Israel,ISR,Asia,Western Asia,False
+380.0,Italy,ITA,Europe,Southern Europe,False
+388.0,Jamaica,JAM,Americas,Latin America and the Caribbean,True
+400.0,Jordan,JOR,Asia,Western Asia,False
+392.0,Japan,JPN,Asia,Eastern Asia,False
+398.0,Kazakhstan,KAZ,Asia,Central Asia,True
+404.0,Kenya,KEN,Africa,Sub-Saharan Africa,False
+417.0,Kyrgyzstan,KGZ,Asia,Central Asia,True
+116.0,Cambodia,KHM,Asia,South-eastern Asia,True
+296.0,Kiribati,KIR,Oceania,Micronesia,False
+,St. Kitts and Nevis,KNA,,,True
+410.0,Republic of Korea,KOR,Asia,Eastern Asia,True
+414.0,Kuwait,KWT,Asia,Western Asia,False
+418.0,Lao People's Democratic Republic,LAO,Asia,South-eastern Asia,False
+422.0,Lebanon,LBN,Asia,Western Asia,False
+430.0,Liberia,LBR,Africa,Sub-Saharan Africa,False
+434.0,Libyan Arab Jamahiriya,LBY,Africa,Northern Africa,False
+662.0,Saint Lucia,LCA,Americas,Latin America and the Caribbean,True
+144.0,Sri Lanka,LKA,Asia,Southern Asia,False
+426.0,Lesotho,LSO,Africa,Sub-Saharan Africa,False
+440.0,Lithuania,LTU,Europe,Northern Europe,False
+442.0,Luxembourg,LUX,Europe,Western Europe,False
+428.0,Latvia,LVA,Europe,Northern Europe,False
+446.0,Macao Special Administrative Region of China,MAC,Asia,Eastern Asia,False
+504.0,Morocco,MAR,Africa,Northern Africa,True
+498.0,Republic of Moldova,MDA,Europe,Eastern Europe,False
+450.0,Madagascar,MDG,Africa,Sub-Saharan Africa,False
+462.0,Maldives,MDV,Asia,Southern Asia,True
+484.0,Mexico,MEX,Americas,Latin America and the Caribbean,False
+807.0,The former Yugoslav Republic of Macedonia,MKD,Europe,Southern Europe,True
+466.0,Mali,MLI,Africa,Sub-Saharan Africa,False
+470.0,Malta,MLT,Europe,Southern Europe,False
+104.0,Myanmar,MMR,Asia,South-eastern Asia,False
+499.0,Montenegro,MNE,Europe,Southern Europe,False
+496.0,Mongolia,MNG,Asia,Eastern Asia,False
+508.0,Mozambique,MOZ,Africa,Sub-Saharan Africa,False
+478.0,Mauritania,MRT,Africa,Sub-Saharan Africa,False
+474.0,Martinique,MTQ,Americas,Latin America and the Caribbean,False
+480.0,Mauritius,MUS,Africa,Sub-Saharan Africa,True
+454.0,Malawi,MWI,Africa,Sub-Saharan Africa,False
+458.0,Malaysia,MYS,Asia,South-eastern Asia,False
+175.0,Mayotte,MYT,Africa,Sub-Saharan Africa,False
+516.0,Namibia,NAM,Africa,Sub-Saharan Africa,False
+540.0,New Caledonia,NCL,Oceania,Melanesia,False
+562.0,Niger,NER,Africa,Sub-Saharan Africa,False
+566.0,Nigeria,NGA,Africa,Sub-Saharan Africa,False
+558.0,Nicaragua,NIC,Americas,Latin America and the Caribbean,False
+528.0,Netherlands,NLD,Europe,Western Europe,False
+578.0,Norway,NOR,Europe,Northern Europe,False
+524.0,Nepal,NPL,Asia,Southern Asia,False
+554.0,New Zealand,NZL,Oceania,Australia and New Zealand,False
+512.0,Oman,OMN,Asia,Western Asia,False
+586.0,Pakistan,PAK,Asia,Southern Asia,False
+591.0,Panama,PAN,Americas,Latin America and the Caribbean,False
+604.0,Peru,PER,Americas,Latin America and the Caribbean,True
+608.0,Philippines,PHL,Asia,South-eastern Asia,False
+598.0,Papua New Guinea,PNG,Oceania,Melanesia,False
+616.0,Poland,POL,Europe,Eastern Europe,False
+630.0,Puerto Rico,PRI,Americas,Latin America and the Caribbean,False
+408.0,Democratic People's Republic of Korea,PRK,Asia,Eastern Asia,False
+620.0,Portugal,PRT,Europe,Southern Europe,False
+600.0,Paraguay,PRY,Americas,Latin America and the Caribbean,False
+275.0,Occupied Palestinian Territory,PSE,Asia,Western Asia,False
+258.0,French Polynesia,PYF,Oceania,Polynesia,False
+634.0,Qatar,QAT,Asia,Western Asia,False
+638.0,Reunion,REU,Africa,Sub-Saharan Africa,False
+642.0,Romania,ROU,Europe,Eastern Europe,False
+643.0,Russian Federation,RUS,Europe,Eastern Europe,False
+646.0,Rwanda,RWA,Africa,Sub-Saharan Africa,False
+682.0,Saudi Arabia,SAU,Asia,Western Asia,False
+729.0,Sudan,SDN,Africa,Northern Africa,False
+686.0,Senegal,SEN,Africa,Sub-Saharan Africa,False
+702.0,Singapore,SGP,Asia,South-eastern Asia,False
+90.0,Solomon Islands,SLB,Oceania,Melanesia,False
+694.0,Sierra Leone,SLE,Africa,Sub-Saharan Africa,False
+222.0,El Salvador,SLV,Americas,Latin America and the Caribbean,False
+706.0,Somalia,SOM,Africa,Sub-Saharan Africa,False
+688.0,Serbia,SRB,Europe,Southern Europe,True
+728.0,South Sudan,SSD,Africa,Sub-Saharan Africa,False
+678.0,Sao Tome and Principe,STP,Africa,Sub-Saharan Africa,False
+740.0,Suriname,SUR,Americas,Latin America and the Caribbean,False
+703.0,Slovakia,SVK,Europe,Eastern Europe,False
+705.0,Slovenia,SVN,Europe,Southern Europe,False
+752.0,Sweden,SWE,Europe,Northern Europe,False
+748.0,Swaziland,SWZ,Africa,Sub-Saharan Africa,False
+690.0,Seychelles,SYC,Africa,Sub-Saharan Africa,True
+760.0,Syrian Arab Republic,SYR,Asia,Western Asia,False
+148.0,Chad,TCD,Africa,Sub-Saharan Africa,False
+768.0,Togo,TGO,Africa,Sub-Saharan Africa,False
+764.0,Thailand,THA,Asia,South-eastern Asia,False
+762.0,Tajikistan,TJK,Asia,Central Asia,False
+795.0,Turkmenistan,TKM,Asia,Central Asia,False
+626.0,Timor-Leste,TLS,Asia,South-eastern Asia,False
+776.0,Tonga,TON,Oceania,Polynesia,False
+780.0,Trinidad and Tobago,TTO,Americas,Latin America and the Caribbean,False
+788.0,Tunisia,TUN,Africa,Northern Africa,False
+792.0,Turkey,TUR,Asia,Western Asia,False
+158.0,Taiwan Province of China,TWN,Asia,Eastern Asia,False
+834.0,United Republic of Tanzania,TZA,Africa,Sub-Saharan Africa,False
+800.0,Uganda,UGA,Africa,Sub-Saharan Africa,False
+804.0,Ukraine,UKR,Europe,Eastern Europe,True
+858.0,Uruguay,URY,Americas,Latin America and the Caribbean,True
+840.0,United States of America,USA,Americas,Northern America,False
+860.0,Uzbekistan,UZB,Asia,Central Asia,False
+670.0,Saint Vincent and the Grenadines,VCT,Americas,Latin America and the Caribbean,True
+862.0,Venezuela (Bolivarian Republic of),VEN,Americas,Latin America and the Caribbean,False
+850.0,United States Virgin Islands,VIR,Americas,Latin America and the Caribbean,False
+704.0,Viet Nam,VNM,Asia,South-eastern Asia,False
+548.0,Vanuatu,VUT,Oceania,Melanesia,False
+882.0,Samoa,WSM,Oceania,Polynesia,False
+887.0,Yemen,YEM,Asia,Western Asia,False
+710.0,South Africa,ZAF,Africa,Sub-Saharan Africa,True
+894.0,Zambia,ZMB,Africa,Sub-Saharan Africa,False
+716.0,Zimbabwe,ZWE,Africa,Sub-Saharan Africa,False

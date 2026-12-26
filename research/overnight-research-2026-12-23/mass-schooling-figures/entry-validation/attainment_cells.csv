@@ -1,0 +1,4621 @@
+code,year,sex,education,epop
+ABW,2005,Female,Incomplete Primary,0.0
+ABW,2005,Female,Lower Secondary,0.9
+ABW,2005,Female,No Education,0.1
+ABW,2005,Female,Post Secondary,0.3
+ABW,2005,Female,Primary,0.5
+ABW,2005,Female,Upper Secondary,1.1
+ABW,2005,Male,Incomplete Primary,0.1
+ABW,2005,Male,Lower Secondary,1.1
+ABW,2005,Male,No Education,0.1
+ABW,2005,Male,Post Secondary,0.2
+ABW,2005,Male,Primary,0.6
+ABW,2005,Male,Upper Secondary,0.8
+ABW,2020,Female,Incomplete Primary,0.0
+ABW,2020,Female,Lower Secondary,0.7
+ABW,2020,Female,No Education,0.0
+ABW,2020,Female,Post Secondary,0.3
+ABW,2020,Female,Primary,0.3
+ABW,2020,Female,Upper Secondary,1.3
+ABW,2020,Male,Incomplete Primary,0.0
+ABW,2020,Male,Lower Secondary,1.1
+ABW,2020,Male,No Education,0.0
+ABW,2020,Male,Post Secondary,0.2
+ABW,2020,Male,Primary,0.5
+ABW,2020,Male,Upper Secondary,1.0
+AFG,2005,Female,Incomplete Primary,0.0
+AFG,2005,Female,Lower Secondary,2.7
+AFG,2005,Female,No Education,834.7
+AFG,2005,Female,Post Secondary,12.7
+AFG,2005,Female,Primary,72.2
+AFG,2005,Female,Upper Secondary,40.2
+AFG,2005,Male,Incomplete Primary,0.0
+AFG,2005,Male,Lower Secondary,9.3
+AFG,2005,Male,No Education,581.1
+AFG,2005,Male,Post Secondary,31.2
+AFG,2005,Male,Primary,223.2
+AFG,2005,Male,Upper Secondary,154.4
+AFG,2020,Female,Incomplete Primary,0.0
+AFG,2020,Female,Lower Secondary,19.5
+AFG,2020,Female,No Education,1097.2
+AFG,2020,Female,Post Secondary,66.6
+AFG,2020,Female,Primary,381.0
+AFG,2020,Female,Upper Secondary,314.1
+AFG,2020,Male,Incomplete Primary,0.0
+AFG,2020,Male,Lower Secondary,36.6
+AFG,2020,Male,No Education,581.1
+AFG,2020,Male,Post Secondary,129.5
+AFG,2020,Male,Primary,596.3
+AFG,2020,Male,Upper Secondary,603.8
+AGO,2005,Female,Incomplete Primary,87.2
+AGO,2005,Female,Lower Secondary,101.1
+AGO,2005,Female,No Education,483.1
+AGO,2005,Female,Post Secondary,0.0
+AGO,2005,Female,Primary,154.9
+AGO,2005,Female,Upper Secondary,18.7
+AGO,2005,Male,Incomplete Primary,71.1
+AGO,2005,Male,Lower Secondary,181.8
+AGO,2005,Male,No Education,245.8
+AGO,2005,Male,Post Secondary,0.1
+AGO,2005,Male,Primary,289.2
+AGO,2005,Male,Upper Secondary,40.6
+AGO,2020,Female,Incomplete Primary,99.2
+AGO,2020,Female,Lower Secondary,405.3
+AGO,2020,Female,No Education,381.7
+AGO,2020,Female,Post Secondary,0.0
+AGO,2020,Female,Primary,446.8
+AGO,2020,Female,Upper Secondary,76.5
+AGO,2020,Male,Incomplete Primary,78.9
+AGO,2020,Male,Lower Secondary,539.6
+AGO,2020,Male,No Education,204.1
+AGO,2020,Male,Post Secondary,0.4
+AGO,2020,Male,Primary,438.2
+AGO,2020,Male,Upper Secondary,130.3
+ALB,2005,Female,Incomplete Primary,0.4
+ALB,2005,Female,Lower Secondary,55.6
+ALB,2005,Female,No Education,2.8
+ALB,2005,Female,Post Secondary,25.1
+ALB,2005,Female,Primary,1.5
+ALB,2005,Female,Upper Secondary,37.1
+ALB,2005,Male,Incomplete Primary,0.5
+ALB,2005,Male,Lower Secondary,52.6
+ALB,2005,Male,No Education,3.4
+ALB,2005,Male,Post Secondary,15.1
+ALB,2005,Male,Primary,1.9
+ALB,2005,Male,Upper Secondary,46.1
+ALB,2020,Female,Incomplete Primary,0.0
+ALB,2020,Female,Lower Secondary,26.0
+ALB,2020,Female,No Education,0.6
+ALB,2020,Female,Post Secondary,37.4
+ALB,2020,Female,Primary,0.4
+ALB,2020,Female,Upper Secondary,49.2
+ALB,2020,Male,Incomplete Primary,0.0
+ALB,2020,Male,Lower Secondary,30.9
+ALB,2020,Male,No Education,0.7
+ALB,2020,Male,Post Secondary,20.4
+ALB,2020,Male,Primary,0.4
+ALB,2020,Male,Upper Secondary,61.0
+ARE,2005,Female,Incomplete Primary,14.4
+ARE,2005,Female,Lower Secondary,21.4
+ARE,2005,Female,No Education,6.6
+ARE,2005,Female,Post Secondary,29.9
+ARE,2005,Female,Primary,10.9
+ARE,2005,Female,Upper Secondary,84.1
+ARE,2005,Male,Incomplete Primary,40.0
+ARE,2005,Male,Lower Secondary,59.5
+ARE,2005,Male,No Education,26.7
+ARE,2005,Male,Post Secondary,29.1
+ARE,2005,Male,Primary,41.3
+ARE,2005,Male,Upper Secondary,116.3
+ARE,2020,Female,Incomplete Primary,3.8
+ARE,2020,Female,Lower Secondary,14.8
+ARE,2020,Female,No Education,1.8
+ARE,2020,Female,Post Secondary,41.7
+ARE,2020,Female,Primary,9.1
+ARE,2020,Female,Upper Secondary,100.8
+ARE,2020,Male,Incomplete Primary,11.9
+ARE,2020,Male,Lower Secondary,113.9
+ARE,2020,Male,No Education,7.8
+ARE,2020,Male,Post Secondary,81.5
+ARE,2020,Male,Primary,36.9
+ARE,2020,Male,Upper Secondary,356.8
+ARG,2005,Female,Incomplete Primary,111.5
+ARG,2005,Female,Lower Secondary,240.7
+ARG,2005,Female,No Education,9.1
+ARG,2005,Female,Post Secondary,347.9
+ARG,2005,Female,Primary,347.2
+ARG,2005,Female,Upper Secondary,540.7
+ARG,2005,Male,Incomplete Primary,147.7
+ARG,2005,Male,Lower Secondary,272.8
+ARG,2005,Male,No Education,12.6
+ARG,2005,Male,Post Secondary,250.0
+ARG,2005,Male,Primary,470.9
+ARG,2005,Male,Upper Secondary,498.1
+ARG,2020,Female,Incomplete Primary,128.4
+ARG,2020,Female,Lower Secondary,276.2
+ARG,2020,Female,No Education,4.4
+ARG,2020,Female,Post Secondary,467.3
+ARG,2020,Female,Primary,159.2
+ARG,2020,Female,Upper Secondary,677.4
+ARG,2020,Male,Incomplete Primary,197.8
+ARG,2020,Male,Lower Secondary,323.5
+ARG,2020,Male,No Education,6.6
+ARG,2020,Male,Post Secondary,336.1
+ARG,2020,Male,Primary,306.0
+ARG,2020,Male,Upper Secondary,621.7
+ARM,2005,Female,Incomplete Primary,0.0
+ARM,2005,Female,Lower Secondary,5.2
+ARM,2005,Female,No Education,0.3
+ARM,2005,Female,Post Secondary,36.8
+ARM,2005,Female,Primary,0.7
+ARM,2005,Female,Upper Secondary,96.3
+ARM,2005,Male,Incomplete Primary,0.0
+ARM,2005,Male,Lower Secondary,9.1
+ARM,2005,Male,No Education,0.4
+ARM,2005,Male,Post Secondary,25.8
+ARM,2005,Male,Primary,1.0
+ARM,2005,Male,Upper Secondary,90.4
+ARM,2020,Female,Incomplete Primary,0.0
+ARM,2020,Female,Lower Secondary,1.8
+ARM,2020,Female,No Education,0.2
+ARM,2020,Female,Post Secondary,31.1
+ARM,2020,Female,Primary,0.3
+ARM,2020,Female,Upper Secondary,55.7
+ARM,2020,Male,Incomplete Primary,0.0
+ARM,2020,Male,Lower Secondary,3.9
+ARM,2020,Male,No Education,0.3
+ARM,2020,Male,Post Secondary,22.1
+ARM,2020,Male,Primary,0.5
+ARM,2020,Male,Upper Secondary,60.7
+ATG,2020,Female,Incomplete Primary,0.1
+ATG,2020,Female,Lower Secondary,0.4
+ATG,2020,Female,No Education,0.1
+ATG,2020,Female,Post Secondary,0.6
+ATG,2020,Female,Primary,0.6
+ATG,2020,Female,Upper Secondary,1.8
+ATG,2020,Male,Incomplete Primary,0.0
+ATG,2020,Male,Lower Secondary,0.4
+ATG,2020,Male,No Education,0.1
+ATG,2020,Male,Post Secondary,0.9
+ATG,2020,Male,Primary,0.4
+ATG,2020,Male,Upper Secondary,1.9
+AUS,2005,Female,Incomplete Primary,0.0
+AUS,2005,Female,Lower Secondary,12.4
+AUS,2005,Female,No Education,1.8
+AUS,2005,Female,Post Secondary,200.8
+AUS,2005,Female,Primary,5.8
+AUS,2005,Female,Upper Secondary,465.3
+AUS,2005,Male,Incomplete Primary,0.0
+AUS,2005,Male,Lower Secondary,16.1
+AUS,2005,Male,No Education,2.1
+AUS,2005,Male,Post Secondary,135.3
+AUS,2005,Male,Primary,7.7
+AUS,2005,Male,Upper Secondary,550.6
+AUS,2020,Female,Incomplete Primary,0.1
+AUS,2020,Female,Lower Secondary,9.6
+AUS,2020,Female,No Education,0.7
+AUS,2020,Female,Post Secondary,282.0
+AUS,2020,Female,Primary,4.0
+AUS,2020,Female,Upper Secondary,551.8
+AUS,2020,Male,Incomplete Primary,0.1
+AUS,2020,Male,Lower Secondary,12.8
+AUS,2020,Male,No Education,1.1
+AUS,2020,Male,Post Secondary,204.1
+AUS,2020,Male,Primary,7.4
+AUS,2020,Male,Upper Secondary,665.6
+AUT,2005,Female,Incomplete Primary,0.0
+AUT,2005,Female,Lower Secondary,44.1
+AUT,2005,Female,No Education,0.0
+AUT,2005,Female,Post Secondary,79.5
+AUT,2005,Female,Primary,3.9
+AUT,2005,Female,Upper Secondary,131.7
+AUT,2005,Male,Incomplete Primary,0.0
+AUT,2005,Male,Lower Secondary,44.7
+AUT,2005,Male,No Education,0.0
+AUT,2005,Male,Post Secondary,54.1
+AUT,2005,Male,Primary,5.3
+AUT,2005,Male,Upper Secondary,160.4
+AUT,2020,Female,Incomplete Primary,0.0
+AUT,2020,Female,Lower Secondary,27.4
+AUT,2020,Female,No Education,0.0
+AUT,2020,Female,Post Secondary,93.9
+AUT,2020,Female,Primary,1.3
+AUT,2020,Female,Upper Secondary,128.9
+AUT,2020,Male,Incomplete Primary,0.0
+AUT,2020,Male,Lower Secondary,36.3
+AUT,2020,Male,No Education,0.0
+AUT,2020,Male,Post Secondary,64.7
+AUT,2020,Male,Primary,7.1
+AUT,2020,Male,Upper Secondary,158.1
+AZE,2005,Female,Incomplete Primary,0.2
+AZE,2005,Female,Lower Secondary,32.4
+AZE,2005,Female,No Education,0.3
+AZE,2005,Female,Post Secondary,74.4
+AZE,2005,Female,Primary,2.6
+AZE,2005,Female,Upper Secondary,295.5
+AZE,2005,Male,Incomplete Primary,0.2
+AZE,2005,Male,Lower Secondary,33.7
+AZE,2005,Male,No Education,0.2
+AZE,2005,Male,Post Secondary,89.4
+AZE,2005,Male,Primary,1.9
+AZE,2005,Male,Upper Secondary,272.3
+AZE,2020,Female,Incomplete Primary,0.1
+AZE,2020,Female,Lower Secondary,17.9
+AZE,2020,Female,No Education,0.1
+AZE,2020,Female,Post Secondary,42.2
+AZE,2020,Female,Primary,1.7
+AZE,2020,Female,Upper Secondary,293.9
+AZE,2020,Male,Incomplete Primary,0.1
+AZE,2020,Male,Lower Secondary,19.2
+AZE,2020,Male,No Education,0.1
+AZE,2020,Male,Post Secondary,45.0
+AZE,2020,Male,Primary,1.4
+AZE,2020,Male,Upper Secondary,309.7
+BDI,2005,Female,Incomplete Primary,121.1
+BDI,2005,Female,Lower Secondary,24.2
+BDI,2005,Female,No Education,139.2
+BDI,2005,Female,Post Secondary,1.3
+BDI,2005,Female,Primary,95.6
+BDI,2005,Female,Upper Secondary,7.5
+BDI,2005,Male,Incomplete Primary,130.6
+BDI,2005,Male,Lower Secondary,36.8
+BDI,2005,Male,No Education,86.2
+BDI,2005,Male,Post Secondary,2.2
+BDI,2005,Male,Primary,116.8
+BDI,2005,Male,Upper Secondary,12.2
+BDI,2020,Female,Incomplete Primary,191.7
+BDI,2020,Female,Lower Secondary,56.9
+BDI,2020,Female,No Education,93.7
+BDI,2020,Female,Post Secondary,3.9
+BDI,2020,Female,Primary,110.0
+BDI,2020,Female,Upper Secondary,20.5
+BDI,2020,Male,Incomplete Primary,213.6
+BDI,2020,Male,Lower Secondary,68.1
+BDI,2020,Male,No Education,41.3
+BDI,2020,Male,Post Secondary,3.6
+BDI,2020,Male,Primary,127.1
+BDI,2020,Male,Upper Secondary,22.3
+BEL,2005,Female,Incomplete Primary,0.0
+BEL,2005,Female,Lower Secondary,55.2
+BEL,2005,Female,No Education,0.2
+BEL,2005,Female,Post Secondary,54.5
+BEL,2005,Female,Primary,15.9
+BEL,2005,Female,Upper Secondary,196.1
+BEL,2005,Male,Incomplete Primary,0.0
+BEL,2005,Male,Lower Secondary,46.1
+BEL,2005,Male,No Education,0.2
+BEL,2005,Male,Post Secondary,73.1
+BEL,2005,Male,Primary,13.8
+BEL,2005,Male,Upper Secondary,192.0
+BEL,2020,Female,Incomplete Primary,0.0
+BEL,2020,Female,Lower Secondary,42.3
+BEL,2020,Female,No Education,0.0
+BEL,2020,Female,Post Secondary,69.7
+BEL,2020,Female,Primary,11.8
+BEL,2020,Female,Upper Secondary,205.5
+BEL,2020,Male,Incomplete Primary,0.0
+BEL,2020,Male,Lower Secondary,39.4
+BEL,2020,Male,No Education,0.0
+BEL,2020,Male,Post Secondary,90.5
+BEL,2020,Male,Primary,10.2
+BEL,2020,Male,Upper Secondary,202.7
+BEN,2005,Female,Incomplete Primary,53.3
+BEN,2005,Female,Lower Secondary,24.4
+BEN,2005,Female,No Education,218.3
+BEN,2005,Female,Post Secondary,3.2
+BEN,2005,Female,Primary,48.1
+BEN,2005,Female,Upper Secondary,12.5
+BEN,2005,Male,Incomplete Primary,71.2
+BEN,2005,Male,Lower Secondary,58.2
+BEN,2005,Male,No Education,121.3
+BEN,2005,Male,Post Secondary,9.0
+BEN,2005,Male,Primary,69.5
+BEN,2005,Male,Upper Secondary,30.3
+BEN,2020,Female,Incomplete Primary,89.6
+BEN,2020,Female,Lower Secondary,114.6
+BEN,2020,Female,No Education,129.1
+BEN,2020,Female,Post Secondary,12.8
+BEN,2020,Female,Primary,128.4
+BEN,2020,Female,Upper Secondary,77.2
+BEN,2020,Male,Incomplete Primary,74.6
+BEN,2020,Male,Lower Secondary,163.8
+BEN,2020,Male,No Education,90.0
+BEN,2020,Male,Post Secondary,28.7
+BEN,2020,Male,Primary,101.1
+BEN,2020,Male,Upper Secondary,109.4
+BFA,2005,Female,Incomplete Primary,58.0
+BFA,2005,Female,Lower Secondary,34.9
+BFA,2005,Female,No Education,505.6
+BFA,2005,Female,Post Secondary,1.1
+BFA,2005,Female,Primary,32.8
+BFA,2005,Female,Upper Secondary,6.1
+BFA,2005,Male,Incomplete Primary,99.5
+BFA,2005,Male,Lower Secondary,55.4
+BFA,2005,Male,No Education,426.9
+BFA,2005,Male,Post Secondary,2.6
+BFA,2005,Male,Primary,55.7
+BFA,2005,Male,Upper Secondary,14.4
+BFA,2020,Female,Incomplete Primary,180.8
+BFA,2020,Female,Lower Secondary,101.3
+BFA,2020,Female,No Education,557.0
+BFA,2020,Female,Post Secondary,1.8
+BFA,2020,Female,Primary,81.3
+BFA,2020,Female,Upper Secondary,19.8
+BFA,2020,Male,Incomplete Primary,240.1
+BFA,2020,Male,Lower Secondary,108.3
+BFA,2020,Male,No Education,496.8
+BFA,2020,Male,Post Secondary,3.5
+BFA,2020,Male,Primary,79.8
+BFA,2020,Male,Upper Secondary,28.4
+BGD,2005,Female,Incomplete Primary,743.0
+BGD,2005,Female,Lower Secondary,1359.3
+BGD,2005,Female,No Education,2097.2
+BGD,2005,Female,Post Secondary,109.0
+BGD,2005,Female,Primary,1630.4
+BGD,2005,Female,Upper Secondary,1046.0
+BGD,2005,Male,Incomplete Primary,750.6
+BGD,2005,Male,Lower Secondary,1083.3
+BGD,2005,Male,No Education,1837.3
+BGD,2005,Male,Post Secondary,228.5
+BGD,2005,Male,Primary,1432.3
+BGD,2005,Male,Upper Secondary,1586.2
+BGD,2020,Female,Incomplete Primary,479.9
+BGD,2020,Female,Lower Secondary,2438.9
+BGD,2020,Female,No Education,685.9
+BGD,2020,Female,Post Secondary,241.5
+BGD,2020,Female,Primary,1616.2
+BGD,2020,Female,Upper Secondary,2382.8
+BGD,2020,Male,Incomplete Primary,773.3
+BGD,2020,Male,Lower Secondary,1568.2
+BGD,2020,Male,No Education,906.4
+BGD,2020,Male,Post Secondary,386.9
+BGD,2020,Male,Primary,1562.7
+BGD,2020,Male,Upper Secondary,2782.7
+BGR,2005,Female,Incomplete Primary,3.5
+BGR,2005,Female,Lower Secondary,33.7
+BGR,2005,Female,No Education,3.2
+BGR,2005,Female,Post Secondary,37.6
+BGR,2005,Female,Primary,10.6
+BGR,2005,Female,Upper Secondary,176.6
+BGR,2005,Male,Incomplete Primary,3.1
+BGR,2005,Male,Lower Secondary,44.8
+BGR,2005,Male,No Education,2.8
+BGR,2005,Male,Post Secondary,22.1
+BGR,2005,Male,Primary,9.7
+BGR,2005,Male,Upper Secondary,195.5
+BGR,2020,Female,Incomplete Primary,2.5
+BGR,2020,Female,Lower Secondary,10.2
+BGR,2020,Female,No Education,1.6
+BGR,2020,Female,Post Secondary,22.6
+BGR,2020,Female,Primary,5.6
+BGR,2020,Female,Upper Secondary,103.2
+BGR,2020,Male,Incomplete Primary,2.3
+BGR,2020,Male,Lower Secondary,14.4
+BGR,2020,Male,No Education,1.5
+BGR,2020,Male,Post Secondary,15.2
+BGR,2020,Male,Primary,5.0
+BGR,2020,Male,Upper Secondary,117.6
+BHR,2005,Female,Incomplete Primary,4.1
+BHR,2005,Female,Lower Secondary,5.6
+BHR,2005,Female,No Education,0.8
+BHR,2005,Female,Post Secondary,4.4
+BHR,2005,Female,Primary,2.4
+BHR,2005,Female,Upper Secondary,17.6
+BHR,2005,Male,Incomplete Primary,6.8
+BHR,2005,Male,Lower Secondary,11.4
+BHR,2005,Male,No Education,0.9
+BHR,2005,Male,Post Secondary,4.9
+BHR,2005,Male,Primary,10.0
+BHR,2005,Male,Upper Secondary,21.5
+BHR,2020,Female,Incomplete Primary,0.7
+BHR,2020,Female,Lower Secondary,4.2
+BHR,2020,Female,No Education,0.3
+BHR,2020,Female,Post Secondary,7.9
+BHR,2020,Female,Primary,1.3
+BHR,2020,Female,Upper Secondary,27.1
+BHR,2020,Male,Incomplete Primary,2.3
+BHR,2020,Male,Lower Secondary,10.3
+BHR,2020,Male,No Education,0.2
+BHR,2020,Male,Post Secondary,8.4
+BHR,2020,Male,Primary,5.6
+BHR,2020,Male,Upper Secondary,34.0
+BHS,2005,Female,Incomplete Primary,0.0
+BHS,2005,Female,Lower Secondary,0.6
+BHS,2005,Female,No Education,0.1
+BHS,2005,Female,Post Secondary,4.2
+BHS,2005,Female,Primary,0.2
+BHS,2005,Female,Upper Secondary,9.4
+BHS,2005,Male,Incomplete Primary,0.0
+BHS,2005,Male,Lower Secondary,0.7
+BHS,2005,Male,No Education,0.1
+BHS,2005,Male,Post Secondary,2.6
+BHS,2005,Male,Primary,0.2
+BHS,2005,Male,Upper Secondary,10.4
+BHS,2020,Female,Incomplete Primary,0.0
+BHS,2020,Female,Lower Secondary,0.4
+BHS,2020,Female,No Education,0.0
+BHS,2020,Female,Post Secondary,6.1
+BHS,2020,Female,Primary,0.1
+BHS,2020,Female,Upper Secondary,11.0
+BHS,2020,Male,Incomplete Primary,0.0
+BHS,2020,Male,Lower Secondary,0.5
+BHS,2020,Male,No Education,0.1
+BHS,2020,Male,Post Secondary,3.9
+BHS,2020,Male,Primary,0.1
+BHS,2020,Male,Upper Secondary,12.3
+BIH,2005,Female,Incomplete Primary,0.2
+BIH,2005,Female,Lower Secondary,23.2
+BIH,2005,Female,No Education,1.2
+BIH,2005,Female,Post Secondary,23.2
+BIH,2005,Female,Primary,2.3
+BIH,2005,Female,Upper Secondary,122.3
+BIH,2005,Male,Incomplete Primary,0.2
+BIH,2005,Male,Lower Secondary,17.5
+BIH,2005,Male,No Education,1.1
+BIH,2005,Male,Post Secondary,15.1
+BIH,2005,Male,Primary,1.2
+BIH,2005,Male,Upper Secondary,141.9
+BIH,2020,Female,Incomplete Primary,0.0
+BIH,2020,Female,Lower Secondary,4.9
+BIH,2020,Female,No Education,0.3
+BIH,2020,Female,Post Secondary,17.6
+BIH,2020,Female,Primary,0.4
+BIH,2020,Female,Upper Secondary,78.5
+BIH,2020,Male,Incomplete Primary,0.0
+BIH,2020,Male,Lower Secondary,4.0
+BIH,2020,Male,No Education,0.3
+BIH,2020,Male,Post Secondary,11.7
+BIH,2020,Male,Primary,0.1
+BIH,2020,Male,Upper Secondary,92.5
+BLR,2005,Female,Incomplete Primary,0.2
+BLR,2005,Female,Lower Secondary,9.9
+BLR,2005,Female,No Education,0.7
+BLR,2005,Female,Post Secondary,162.7
+BLR,2005,Female,Primary,0.8
+BLR,2005,Female,Upper Secondary,221.9
+BLR,2005,Male,Incomplete Primary,0.2
+BLR,2005,Male,Lower Secondary,19.9
+BLR,2005,Male,No Education,0.9
+BLR,2005,Male,Post Secondary,110.5
+BLR,2005,Male,Primary,1.6
+BLR,2005,Male,Upper Secondary,272.4
+BLR,2020,Female,Incomplete Primary,0.0
+BLR,2020,Female,Lower Secondary,5.6
+BLR,2020,Female,No Education,0.1
+BLR,2020,Female,Post Secondary,39.9
+BLR,2020,Female,Primary,0.0
+BLR,2020,Female,Upper Secondary,177.9
+BLR,2020,Male,Incomplete Primary,0.0
+BLR,2020,Male,Lower Secondary,10.3
+BLR,2020,Male,No Education,0.0
+BLR,2020,Male,Post Secondary,24.4
+BLR,2020,Male,Primary,0.0
+BLR,2020,Male,Upper Secondary,195.5
+BLZ,2005,Female,Incomplete Primary,2.4
+BLZ,2005,Female,Lower Secondary,1.5
+BLZ,2005,Female,No Education,0.3
+BLZ,2005,Female,Post Secondary,2.3
+BLZ,2005,Female,Primary,3.5
+BLZ,2005,Female,Upper Secondary,3.2
+BLZ,2005,Male,Incomplete Primary,2.3
+BLZ,2005,Male,Lower Secondary,1.6
+BLZ,2005,Male,No Education,0.3
+BLZ,2005,Male,Post Secondary,1.5
+BLZ,2005,Male,Primary,3.8
+BLZ,2005,Male,Upper Secondary,3.2
+BLZ,2020,Female,Incomplete Primary,2.0
+BLZ,2020,Female,Lower Secondary,2.2
+BLZ,2020,Female,No Education,0.1
+BLZ,2020,Female,Post Secondary,4.7
+BLZ,2020,Female,Primary,3.3
+BLZ,2020,Female,Upper Secondary,6.6
+BLZ,2020,Male,Incomplete Primary,3.0
+BLZ,2020,Male,Lower Secondary,2.7
+BLZ,2020,Male,No Education,0.1
+BLZ,2020,Male,Post Secondary,3.0
+BLZ,2020,Male,Primary,4.1
+BLZ,2020,Male,Upper Secondary,6.7
+BOL,2005,Female,Incomplete Primary,49.4
+BOL,2005,Female,Lower Secondary,83.8
+BOL,2005,Female,No Education,13.3
+BOL,2005,Female,Post Secondary,70.6
+BOL,2005,Female,Primary,66.2
+BOL,2005,Female,Upper Secondary,136.4
+BOL,2005,Male,Incomplete Primary,34.1
+BOL,2005,Male,Lower Secondary,97.7
+BOL,2005,Male,No Education,7.7
+BOL,2005,Male,Post Secondary,60.1
+BOL,2005,Male,Primary,64.3
+BOL,2005,Male,Upper Secondary,169.1
+BOL,2020,Female,Incomplete Primary,13.3
+BOL,2020,Female,Lower Secondary,107.0
+BOL,2020,Female,No Education,4.4
+BOL,2020,Female,Post Secondary,124.4
+BOL,2020,Female,Primary,45.3
+BOL,2020,Female,Upper Secondary,251.9
+BOL,2020,Male,Incomplete Primary,10.9
+BOL,2020,Male,Lower Secondary,116.2
+BOL,2020,Male,No Education,3.5
+BOL,2020,Male,Post Secondary,96.1
+BOL,2020,Male,Primary,45.5
+BOL,2020,Male,Upper Secondary,289.5
+BRA,2005,Female,Incomplete Primary,564.4
+BRA,2005,Female,Lower Secondary,2084.2
+BRA,2005,Female,No Education,314.4
+BRA,2005,Female,Post Secondary,591.2
+BRA,2005,Female,Primary,1435.0
+BRA,2005,Female,Upper Secondary,3836.3
+BRA,2005,Male,Incomplete Primary,795.8
+BRA,2005,Male,Lower Secondary,2191.5
+BRA,2005,Male,No Education,443.5
+BRA,2005,Male,Post Secondary,370.8
+BRA,2005,Male,Primary,1817.3
+BRA,2005,Male,Upper Secondary,3315.1
+BRA,2020,Female,Incomplete Primary,151.4
+BRA,2020,Female,Lower Secondary,1828.1
+BRA,2020,Female,No Education,149.2
+BRA,2020,Female,Post Secondary,781.1
+BRA,2020,Female,Primary,731.5
+BRA,2020,Female,Upper Secondary,4825.6
+BRA,2020,Male,Incomplete Primary,266.8
+BRA,2020,Male,Lower Secondary,2127.3
+BRA,2020,Male,No Education,209.9
+BRA,2020,Male,Post Secondary,468.4
+BRA,2020,Male,Primary,1383.6
+BRA,2020,Male,Upper Secondary,4243.6
+BRB,2020,Female,Incomplete Primary,0.1
+BRB,2020,Female,Lower Secondary,0.9
+BRB,2020,Female,No Education,0.2
+BRB,2020,Female,Post Secondary,1.6
+BRB,2020,Female,Primary,1.6
+BRB,2020,Female,Upper Secondary,4.6
+BRB,2020,Male,Incomplete Primary,0.1
+BRB,2020,Male,Lower Secondary,0.9
+BRB,2020,Male,No Education,0.1
+BRB,2020,Male,Post Secondary,2.3
+BRB,2020,Male,Primary,1.0
+BRB,2020,Male,Upper Secondary,4.7
+BRN,2020,Female,Incomplete Primary,0.6
+BRN,2020,Female,Lower Secondary,2.5
+BRN,2020,Female,No Education,0.2
+BRN,2020,Female,Post Secondary,1.1
+BRN,2020,Female,Primary,2.5
+BRN,2020,Female,Upper Secondary,9.6
+BRN,2020,Male,Incomplete Primary,0.5
+BRN,2020,Male,Lower Secondary,2.9
+BRN,2020,Male,No Education,0.2
+BRN,2020,Male,Post Secondary,1.8
+BRN,2020,Male,Primary,2.8
+BRN,2020,Male,Upper Secondary,9.6
+BTN,2005,Female,Incomplete Primary,4.8
+BTN,2005,Female,Lower Secondary,6.6
+BTN,2005,Female,No Education,15.0
+BTN,2005,Female,Post Secondary,1.9
+BTN,2005,Female,Primary,0.4
+BTN,2005,Female,Upper Secondary,2.5
+BTN,2005,Male,Incomplete Primary,9.6
+BTN,2005,Male,Lower Secondary,9.9
+BTN,2005,Male,No Education,12.4
+BTN,2005,Male,Post Secondary,2.7
+BTN,2005,Male,Primary,1.0
+BTN,2005,Male,Upper Secondary,4.1
+BTN,2020,Female,Incomplete Primary,2.6
+BTN,2020,Female,Lower Secondary,13.9
+BTN,2020,Female,No Education,5.3
+BTN,2020,Female,Post Secondary,5.6
+BTN,2020,Female,Primary,0.6
+BTN,2020,Female,Upper Secondary,6.4
+BTN,2020,Male,Incomplete Primary,3.0
+BTN,2020,Male,Lower Secondary,15.5
+BTN,2020,Male,No Education,6.3
+BTN,2020,Male,Post Secondary,5.5
+BTN,2020,Male,Primary,1.0
+BTN,2020,Male,Upper Secondary,8.3
+BWA,2005,Female,Incomplete Primary,4.7
+BWA,2005,Female,Lower Secondary,23.3
+BWA,2005,Female,No Education,3.4
+BWA,2005,Female,Post Secondary,18.6
+BWA,2005,Female,Primary,24.8
+BWA,2005,Female,Upper Secondary,32.7
+BWA,2005,Male,Incomplete Primary,7.1
+BWA,2005,Male,Lower Secondary,24.3
+BWA,2005,Male,No Education,5.1
+BWA,2005,Male,Post Secondary,14.6
+BWA,2005,Male,Primary,18.5
+BWA,2005,Male,Upper Secondary,32.3
+BWA,2020,Female,Incomplete Primary,3.0
+BWA,2020,Female,Lower Secondary,26.8
+BWA,2020,Female,No Education,1.5
+BWA,2020,Female,Post Secondary,25.4
+BWA,2020,Female,Primary,5.3
+BWA,2020,Female,Upper Secondary,47.5
+BWA,2020,Male,Incomplete Primary,6.1
+BWA,2020,Male,Lower Secondary,30.1
+BWA,2020,Male,No Education,1.8
+BWA,2020,Male,Post Secondary,21.0
+BWA,2020,Male,Primary,5.7
+BWA,2020,Male,Upper Secondary,46.2
+CAF,2005,Female,Incomplete Primary,62.7
+CAF,2005,Female,Lower Secondary,9.9
+CAF,2005,Female,No Education,88.7
+CAF,2005,Female,Post Secondary,1.6
+CAF,2005,Female,Primary,22.2
+CAF,2005,Female,Upper Secondary,2.9
+CAF,2005,Male,Incomplete Primary,73.5
+CAF,2005,Male,Lower Secondary,25.1
+CAF,2005,Male,No Education,34.0
+CAF,2005,Male,Post Secondary,2.2
+CAF,2005,Male,Primary,48.5
+CAF,2005,Male,Upper Secondary,9.4
+CAF,2020,Female,Incomplete Primary,93.0
+CAF,2020,Female,Lower Secondary,22.7
+CAF,2020,Female,No Education,75.6
+CAF,2020,Female,Post Secondary,2.7
+CAF,2020,Female,Primary,47.2
+CAF,2020,Female,Upper Secondary,7.0
+CAF,2020,Male,Incomplete Primary,87.4
+CAF,2020,Male,Lower Secondary,40.5
+CAF,2020,Male,No Education,21.5
+CAF,2020,Male,Post Secondary,3.2
+CAF,2020,Male,Primary,87.0
+CAF,2020,Male,Upper Secondary,14.1
+CAN,2005,Female,Incomplete Primary,6.5
+CAN,2005,Female,Lower Secondary,86.2
+CAN,2005,Female,No Education,0.0
+CAN,2005,Female,Post Secondary,548.3
+CAN,2005,Female,Primary,8.8
+CAN,2005,Female,Upper Secondary,436.5
+CAN,2005,Male,Incomplete Primary,8.9
+CAN,2005,Male,Lower Secondary,119.2
+CAN,2005,Male,No Education,0.0
+CAN,2005,Male,Post Secondary,475.8
+CAN,2005,Male,Primary,16.8
+CAN,2005,Male,Upper Secondary,515.7
+CAN,2020,Female,Incomplete Primary,5.8
+CAN,2020,Female,Lower Secondary,79.2
+CAN,2020,Female,No Education,0.1
+CAN,2020,Female,Post Secondary,629.3
+CAN,2020,Female,Primary,2.0
+CAN,2020,Female,Upper Secondary,467.7
+CAN,2020,Male,Incomplete Primary,3.1
+CAN,2020,Male,Lower Secondary,128.0
+CAN,2020,Male,No Education,0.1
+CAN,2020,Male,Post Secondary,570.4
+CAN,2020,Male,Primary,6.8
+CAN,2020,Male,Upper Secondary,584.4
+CHE,2005,Female,Incomplete Primary,0.0
+CHE,2005,Female,Lower Secondary,31.5
+CHE,2005,Female,No Education,2.5
+CHE,2005,Female,Post Secondary,27.7
+CHE,2005,Female,Primary,6.0
+CHE,2005,Female,Upper Secondary,151.3
+CHE,2005,Male,Incomplete Primary,0.0
+CHE,2005,Male,Lower Secondary,31.3
+CHE,2005,Male,No Education,2.0
+CHE,2005,Male,Post Secondary,23.0
+CHE,2005,Male,Primary,6.0
+CHE,2005,Male,Upper Secondary,159.8
+CHE,2020,Female,Incomplete Primary,0.0
+CHE,2020,Female,Lower Secondary,23.1
+CHE,2020,Female,No Education,2.1
+CHE,2020,Female,Post Secondary,37.6
+CHE,2020,Female,Primary,2.5
+CHE,2020,Female,Upper Secondary,167.0
+CHE,2020,Male,Incomplete Primary,0.1
+CHE,2020,Male,Lower Secondary,27.2
+CHE,2020,Male,No Education,2.2
+CHE,2020,Male,Post Secondary,29.0
+CHE,2020,Male,Primary,2.6
+CHE,2020,Male,Upper Secondary,186.1
+CHL,2005,Female,Incomplete Primary,11.4
+CHL,2005,Female,Lower Secondary,100.5
+CHL,2005,Female,No Education,4.4
+CHL,2005,Female,Post Secondary,135.0
+CHL,2005,Female,Primary,19.1
+CHL,2005,Female,Upper Secondary,370.7
+CHL,2005,Male,Incomplete Primary,14.8
+CHL,2005,Male,Lower Secondary,121.4
+CHL,2005,Male,No Education,5.6
+CHL,2005,Male,Post Secondary,118.8
+CHL,2005,Male,Primary,18.6
+CHL,2005,Male,Upper Secondary,382.2
+CHL,2020,Female,Incomplete Primary,10.7
+CHL,2020,Female,Lower Secondary,72.2
+CHL,2020,Female,No Education,2.6
+CHL,2020,Female,Post Secondary,191.9
+CHL,2020,Female,Primary,8.9
+CHL,2020,Female,Upper Secondary,435.6
+CHL,2020,Male,Incomplete Primary,14.0
+CHL,2020,Male,Lower Secondary,101.0
+CHL,2020,Male,No Education,3.4
+CHL,2020,Male,Post Secondary,155.0
+CHL,2020,Male,Primary,12.4
+CHL,2020,Male,Upper Secondary,456.2
+CHN,2005,Female,Incomplete Primary,2046.0
+CHN,2005,Female,Lower Secondary,26229.5
+CHN,2005,Female,No Education,494.1
+CHN,2005,Female,Post Secondary,8821.3
+CHN,2005,Female,Primary,3381.5
+CHN,2005,Female,Upper Secondary,9925.9
+CHN,2005,Male,Incomplete Primary,1416.4
+CHN,2005,Male,Lower Secondary,27932.4
+CHN,2005,Male,No Education,351.5
+CHN,2005,Male,Post Secondary,9630.8
+CHN,2005,Male,Primary,3018.3
+CHN,2005,Male,Upper Secondary,11938.3
+CHN,2020,Female,Incomplete Primary,399.4
+CHN,2020,Female,Lower Secondary,12062.6
+CHN,2020,Female,No Education,123.8
+CHN,2020,Female,Post Secondary,16522.5
+CHN,2020,Female,Primary,882.1
+CHN,2020,Female,Upper Secondary,8565.4
+CHN,2020,Male,Incomplete Primary,433.0
+CHN,2020,Male,Lower Secondary,13900.5
+CHN,2020,Male,No Education,147.7
+CHN,2020,Male,Post Secondary,17405.1
+CHN,2020,Male,Primary,1047.9
+CHN,2020,Male,Upper Secondary,11505.2
+CIV,2005,Female,Incomplete Primary,140.2
+CIV,2005,Female,Lower Secondary,70.5
+CIV,2005,Female,No Education,484.2
+CIV,2005,Female,Post Secondary,14.8
+CIV,2005,Female,Primary,131.1
+CIV,2005,Female,Upper Secondary,47.0
+CIV,2005,Male,Incomplete Primary,136.2
+CIV,2005,Male,Lower Secondary,155.3
+CIV,2005,Male,No Education,315.6
+CIV,2005,Male,Post Secondary,12.6
+CIV,2005,Male,Primary,157.9
+CIV,2005,Male,Upper Secondary,92.8
+CIV,2020,Female,Incomplete Primary,247.6
+CIV,2020,Female,Lower Secondary,169.8
+CIV,2020,Female,No Education,460.0
+CIV,2020,Female,Post Secondary,33.2
+CIV,2020,Female,Primary,169.0
+CIV,2020,Female,Upper Secondary,148.6
+CIV,2020,Male,Incomplete Primary,246.1
+CIV,2020,Male,Lower Secondary,325.8
+CIV,2020,Male,No Education,232.8
+CIV,2020,Male,Post Secondary,32.3
+CIV,2020,Male,Primary,170.4
+CIV,2020,Male,Upper Secondary,240.4
+CMR,2005,Female,Incomplete Primary,43.8
+CMR,2005,Female,Lower Secondary,111.6
+CMR,2005,Female,No Education,230.5
+CMR,2005,Female,Post Secondary,20.3
+CMR,2005,Female,Primary,262.1
+CMR,2005,Female,Upper Secondary,138.5
+CMR,2005,Male,Incomplete Primary,40.9
+CMR,2005,Male,Lower Secondary,128.0
+CMR,2005,Male,No Education,162.2
+CMR,2005,Male,Post Secondary,28.8
+CMR,2005,Male,Primary,255.6
+CMR,2005,Male,Upper Secondary,191.6
+CMR,2020,Female,Incomplete Primary,64.4
+CMR,2020,Female,Lower Secondary,214.6
+CMR,2020,Female,No Education,213.4
+CMR,2020,Female,Post Secondary,50.5
+CMR,2020,Female,Primary,240.1
+CMR,2020,Female,Upper Secondary,394.6
+CMR,2020,Male,Incomplete Primary,61.5
+CMR,2020,Male,Lower Secondary,231.9
+CMR,2020,Male,No Education,128.3
+CMR,2020,Male,Post Secondary,68.6
+CMR,2020,Male,Primary,248.2
+CMR,2020,Male,Upper Secondary,437.7
+COD,2005,Female,Incomplete Primary,610.7
+COD,2005,Female,Lower Secondary,617.1
+COD,2005,Female,No Education,366.5
+COD,2005,Female,Post Secondary,65.8
+COD,2005,Female,Primary,411.1
+COD,2005,Female,Upper Secondary,264.4
+COD,2005,Male,Incomplete Primary,352.8
+COD,2005,Male,Lower Secondary,924.2
+COD,2005,Male,No Education,112.1
+COD,2005,Male,Post Secondary,65.5
+COD,2005,Male,Primary,354.6
+COD,2005,Male,Upper Secondary,514.7
+COD,2020,Female,Incomplete Primary,970.4
+COD,2020,Female,Lower Secondary,1142.2
+COD,2020,Female,No Education,324.2
+COD,2020,Female,Post Secondary,146.9
+COD,2020,Female,Primary,651.7
+COD,2020,Female,Upper Secondary,785.6
+COD,2020,Male,Incomplete Primary,859.2
+COD,2020,Male,Lower Secondary,1446.7
+COD,2020,Male,No Education,113.8
+COD,2020,Male,Post Secondary,145.1
+COD,2020,Male,Primary,318.0
+COD,2020,Male,Upper Secondary,1121.3
+COG,2005,Female,Incomplete Primary,29.0
+COG,2005,Female,Lower Secondary,35.9
+COG,2005,Female,No Education,9.2
+COG,2005,Female,Post Secondary,5.8
+COG,2005,Female,Primary,76.6
+COG,2005,Female,Upper Secondary,13.9
+COG,2005,Male,Incomplete Primary,21.7
+COG,2005,Male,Lower Secondary,49.9
+COG,2005,Male,No Education,5.0
+COG,2005,Male,Post Secondary,9.4
+COG,2005,Male,Primary,63.3
+COG,2005,Male,Upper Secondary,22.5
+COG,2020,Female,Incomplete Primary,34.4
+COG,2020,Female,Lower Secondary,54.9
+COG,2020,Female,No Education,8.2
+COG,2020,Female,Post Secondary,11.4
+COG,2020,Female,Primary,93.5
+COG,2020,Female,Upper Secondary,29.0
+COG,2020,Male,Incomplete Primary,31.9
+COG,2020,Male,Lower Secondary,66.3
+COG,2020,Male,No Education,5.7
+COG,2020,Male,Post Secondary,15.0
+COG,2020,Male,Primary,74.2
+COG,2020,Male,Upper Secondary,39.9
+COL,2005,Female,Incomplete Primary,145.0
+COL,2005,Female,Lower Secondary,195.1
+COL,2005,Female,No Education,55.1
+COL,2005,Female,Post Secondary,355.1
+COL,2005,Female,Primary,409.6
+COL,2005,Female,Upper Secondary,743.3
+COL,2005,Male,Incomplete Primary,184.3
+COL,2005,Male,Lower Secondary,196.9
+COL,2005,Male,No Education,78.3
+COL,2005,Male,Post Secondary,264.6
+COL,2005,Male,Primary,462.6
+COL,2005,Male,Upper Secondary,742.0
+COL,2020,Female,Incomplete Primary,86.6
+COL,2020,Female,Lower Secondary,221.0
+COL,2020,Female,No Education,36.6
+COL,2020,Female,Post Secondary,578.5
+COL,2020,Female,Primary,208.9
+COL,2020,Female,Upper Secondary,1068.8
+COL,2020,Male,Incomplete Primary,147.1
+COL,2020,Male,Lower Secondary,247.3
+COL,2020,Male,No Education,59.9
+COL,2020,Male,Post Secondary,434.4
+COL,2020,Male,Primary,197.1
+COL,2020,Male,Upper Secondary,1153.0
+COM,2005,Female,Incomplete Primary,4.0
+COM,2005,Female,Lower Secondary,4.6
+COM,2005,Female,No Education,7.7
+COM,2005,Female,Post Secondary,1.7
+COM,2005,Female,Primary,5.6
+COM,2005,Female,Upper Secondary,3.2
+COM,2005,Male,Incomplete Primary,3.8
+COM,2005,Male,Lower Secondary,5.9
+COM,2005,Male,No Education,4.4
+COM,2005,Male,Post Secondary,1.0
+COM,2005,Male,Primary,5.7
+COM,2005,Male,Upper Secondary,3.3
+COM,2020,Female,Incomplete Primary,3.7
+COM,2020,Female,Lower Secondary,9.3
+COM,2020,Female,No Education,3.2
+COM,2020,Female,Post Secondary,3.8
+COM,2020,Female,Primary,7.5
+COM,2020,Female,Upper Secondary,9.1
+COM,2020,Male,Incomplete Primary,5.6
+COM,2020,Male,Lower Secondary,10.8
+COM,2020,Male,No Education,1.9
+COM,2020,Male,Post Secondary,1.9
+COM,2020,Male,Primary,8.8
+COM,2020,Male,Upper Secondary,7.6
+CPV,2005,Female,Incomplete Primary,6.9
+CPV,2005,Female,Lower Secondary,8.4
+CPV,2005,Female,No Education,0.4
+CPV,2005,Female,Post Secondary,0.7
+CPV,2005,Female,Primary,5.5
+CPV,2005,Female,Upper Secondary,3.0
+CPV,2005,Male,Incomplete Primary,8.1
+CPV,2005,Male,Lower Secondary,8.0
+CPV,2005,Male,No Education,0.5
+CPV,2005,Male,Post Secondary,0.7
+CPV,2005,Male,Primary,6.0
+CPV,2005,Male,Upper Secondary,3.4
+CPV,2020,Female,Incomplete Primary,2.7
+CPV,2020,Female,Lower Secondary,13.5
+CPV,2020,Female,No Education,0.1
+CPV,2020,Female,Post Secondary,1.2
+CPV,2020,Female,Primary,4.9
+CPV,2020,Female,Upper Secondary,5.8
+CPV,2020,Male,Incomplete Primary,3.3
+CPV,2020,Male,Lower Secondary,12.3
+CPV,2020,Male,No Education,0.2
+CPV,2020,Male,Post Secondary,1.2
+CPV,2020,Male,Primary,5.3
+CPV,2020,Male,Upper Secondary,6.6
+CRI,2005,Female,Incomplete Primary,16.1
+CRI,2005,Female,Lower Secondary,24.1
+CRI,2005,Female,No Education,3.2
+CRI,2005,Female,Post Secondary,33.9
+CRI,2005,Female,Primary,58.4
+CRI,2005,Female,Upper Secondary,55.5
+CRI,2005,Male,Incomplete Primary,18.2
+CRI,2005,Male,Lower Secondary,26.4
+CRI,2005,Male,No Education,4.3
+CRI,2005,Male,Post Secondary,27.2
+CRI,2005,Male,Primary,68.4
+CRI,2005,Male,Upper Secondary,53.6
+CRI,2020,Female,Incomplete Primary,6.9
+CRI,2020,Female,Lower Secondary,26.1
+CRI,2020,Female,No Education,1.4
+CRI,2020,Female,Post Secondary,48.6
+CRI,2020,Female,Primary,33.7
+CRI,2020,Female,Upper Secondary,80.8
+CRI,2020,Male,Incomplete Primary,9.0
+CRI,2020,Male,Lower Secondary,30.2
+CRI,2020,Male,No Education,1.9
+CRI,2020,Male,Post Secondary,34.7
+CRI,2020,Male,Primary,55.0
+CRI,2020,Male,Upper Secondary,75.1
+CUB,2005,Female,Incomplete Primary,2.0
+CUB,2005,Female,Lower Secondary,79.0
+CUB,2005,Female,No Education,2.4
+CUB,2005,Female,Post Secondary,50.6
+CUB,2005,Female,Primary,12.1
+CUB,2005,Female,Upper Secondary,201.9
+CUB,2005,Male,Incomplete Primary,3.5
+CUB,2005,Male,Lower Secondary,110.3
+CUB,2005,Male,No Education,3.4
+CUB,2005,Male,Post Secondary,34.2
+CUB,2005,Male,Primary,20.0
+CUB,2005,Male,Upper Secondary,196.8
+CUB,2020,Female,Incomplete Primary,0.9
+CUB,2020,Female,Lower Secondary,43.2
+CUB,2020,Female,No Education,1.7
+CUB,2020,Female,Post Secondary,69.2
+CUB,2020,Female,Primary,4.7
+CUB,2020,Female,Upper Secondary,222.6
+CUB,2020,Male,Incomplete Primary,1.7
+CUB,2020,Male,Lower Secondary,65.4
+CUB,2020,Male,No Education,0.5
+CUB,2020,Male,Post Secondary,50.9
+CUB,2020,Male,Primary,8.9
+CUB,2020,Male,Upper Secondary,236.0
+CUW,2005,Female,Incomplete Primary,0.0
+CUW,2005,Female,Lower Secondary,2.2
+CUW,2005,Female,No Education,0.0
+CUW,2005,Female,Post Secondary,0.3
+CUW,2005,Female,Primary,0.4
+CUW,2005,Female,Upper Secondary,1.7
+CUW,2005,Male,Incomplete Primary,0.1
+CUW,2005,Male,Lower Secondary,2.4
+CUW,2005,Male,No Education,0.0
+CUW,2005,Male,Post Secondary,0.1
+CUW,2005,Male,Primary,0.5
+CUW,2005,Male,Upper Secondary,1.3
+CUW,2020,Female,Incomplete Primary,0.0
+CUW,2020,Female,Lower Secondary,2.6
+CUW,2020,Female,No Education,0.0
+CUW,2020,Female,Post Secondary,0.6
+CUW,2020,Female,Primary,0.6
+CUW,2020,Female,Upper Secondary,3.1
+CUW,2020,Male,Incomplete Primary,0.0
+CUW,2020,Male,Lower Secondary,4.1
+CUW,2020,Male,No Education,0.0
+CUW,2020,Male,Post Secondary,0.3
+CUW,2020,Male,Primary,0.7
+CUW,2020,Male,Upper Secondary,3.1
+CYP,2005,Female,Incomplete Primary,0.0
+CYP,2005,Female,Lower Secondary,2.9
+CYP,2005,Female,No Education,0.2
+CYP,2005,Female,Post Secondary,16.9
+CYP,2005,Female,Primary,1.5
+CYP,2005,Female,Upper Secondary,22.3
+CYP,2005,Male,Incomplete Primary,0.0
+CYP,2005,Male,Lower Secondary,3.8
+CYP,2005,Male,No Education,0.3
+CYP,2005,Male,Post Secondary,7.4
+CYP,2005,Male,Primary,2.0
+CYP,2005,Male,Upper Secondary,34.6
+CYP,2020,Female,Incomplete Primary,0.0
+CYP,2020,Female,Lower Secondary,0.9
+CYP,2020,Female,No Education,0.0
+CYP,2020,Female,Post Secondary,17.1
+CYP,2020,Female,Primary,0.4
+CYP,2020,Female,Upper Secondary,18.1
+CYP,2020,Male,Incomplete Primary,0.0
+CYP,2020,Male,Lower Secondary,1.5
+CYP,2020,Male,No Education,0.0
+CYP,2020,Male,Post Secondary,7.1
+CYP,2020,Male,Primary,1.0
+CYP,2020,Male,Upper Secondary,28.6
+CZE,2005,Female,Incomplete Primary,0.0
+CZE,2005,Female,Lower Secondary,32.3
+CZE,2005,Female,No Education,1.3
+CZE,2005,Female,Post Secondary,47.8
+CZE,2005,Female,Primary,0.2
+CZE,2005,Female,Upper Secondary,268.5
+CZE,2005,Male,Incomplete Primary,0.0
+CZE,2005,Male,Lower Secondary,44.3
+CZE,2005,Male,No Education,1.9
+CZE,2005,Male,Post Secondary,29.6
+CZE,2005,Male,Primary,0.9
+CZE,2005,Male,Upper Secondary,292.0
+CZE,2020,Female,Incomplete Primary,0.0
+CZE,2020,Female,Lower Secondary,16.5
+CZE,2020,Female,No Education,0.1
+CZE,2020,Female,Post Secondary,41.4
+CZE,2020,Female,Primary,0.0
+CZE,2020,Female,Upper Secondary,178.3
+CZE,2020,Male,Incomplete Primary,0.0
+CZE,2020,Male,Lower Secondary,24.7
+CZE,2020,Male,No Education,0.1
+CZE,2020,Male,Post Secondary,25.1
+CZE,2020,Male,Primary,0.6
+CZE,2020,Male,Upper Secondary,199.3
+DEU,2005,Female,Incomplete Primary,0.1
+DEU,2005,Female,Lower Secondary,493.2
+DEU,2005,Female,No Education,0.0
+DEU,2005,Female,Post Secondary,411.8
+DEU,2005,Female,Primary,54.0
+DEU,2005,Female,Upper Secondary,1403.7
+DEU,2005,Male,Incomplete Primary,0.1
+DEU,2005,Male,Lower Secondary,553.9
+DEU,2005,Male,No Education,0.0
+DEU,2005,Male,Post Secondary,278.3
+DEU,2005,Male,Primary,58.7
+DEU,2005,Male,Upper Secondary,1516.5
+DEU,2020,Female,Incomplete Primary,0.2
+DEU,2020,Female,Lower Secondary,389.6
+DEU,2020,Female,No Education,0.2
+DEU,2020,Female,Post Secondary,458.4
+DEU,2020,Female,Primary,19.5
+DEU,2020,Female,Upper Secondary,1317.8
+DEU,2020,Male,Incomplete Primary,0.2
+DEU,2020,Male,Lower Secondary,516.4
+DEU,2020,Male,No Education,0.3
+DEU,2020,Male,Post Secondary,320.3
+DEU,2020,Male,Primary,31.2
+DEU,2020,Male,Upper Secondary,1556.6
+DJI,2020,Female,Incomplete Primary,15.0
+DJI,2020,Female,Lower Secondary,4.3
+DJI,2020,Female,No Education,17.7
+DJI,2020,Female,Post Secondary,1.9
+DJI,2020,Female,Primary,3.8
+DJI,2020,Female,Upper Secondary,7.0
+DJI,2020,Male,Incomplete Primary,15.7
+DJI,2020,Male,Lower Secondary,5.5
+DJI,2020,Male,No Education,14.7
+DJI,2020,Male,Post Secondary,2.2
+DJI,2020,Male,Primary,4.4
+DJI,2020,Male,Upper Secondary,7.7
+DNK,2005,Female,Incomplete Primary,0.0
+DNK,2005,Female,Lower Secondary,41.0
+DNK,2005,Female,No Education,0.1
+DNK,2005,Female,Post Secondary,11.1
+DNK,2005,Female,Primary,0.3
+DNK,2005,Female,Upper Secondary,94.4
+DNK,2005,Male,Incomplete Primary,0.0
+DNK,2005,Male,Lower Secondary,56.3
+DNK,2005,Male,No Education,0.0
+DNK,2005,Male,Post Secondary,7.3
+DNK,2005,Male,Primary,0.2
+DNK,2005,Male,Upper Secondary,86.6
+DNK,2020,Female,Incomplete Primary,0.0
+DNK,2020,Female,Lower Secondary,44.8
+DNK,2020,Female,No Education,0.0
+DNK,2020,Female,Post Secondary,16.3
+DNK,2020,Female,Primary,0.0
+DNK,2020,Female,Upper Secondary,124.5
+DNK,2020,Male,Incomplete Primary,0.0
+DNK,2020,Male,Lower Secondary,66.7
+DNK,2020,Male,No Education,0.0
+DNK,2020,Male,Post Secondary,11.0
+DNK,2020,Male,Primary,0.1
+DNK,2020,Male,Upper Secondary,116.1
+DOM,2005,Female,Incomplete Primary,43.5
+DOM,2005,Female,Lower Secondary,112.4
+DOM,2005,Female,No Education,26.7
+DOM,2005,Female,Post Secondary,79.7
+DOM,2005,Female,Primary,36.0
+DOM,2005,Female,Upper Secondary,123.7
+DOM,2005,Male,Incomplete Primary,65.3
+DOM,2005,Male,Lower Secondary,128.2
+DOM,2005,Male,No Education,42.3
+DOM,2005,Male,Post Secondary,45.0
+DOM,2005,Male,Primary,47.9
+DOM,2005,Male,Upper Secondary,104.1
+DOM,2020,Female,Incomplete Primary,23.5
+DOM,2020,Female,Lower Secondary,97.7
+DOM,2020,Female,No Education,12.1
+DOM,2020,Female,Post Secondary,124.7
+DOM,2020,Female,Primary,18.6
+DOM,2020,Female,Upper Secondary,191.1
+DOM,2020,Male,Incomplete Primary,47.3
+DOM,2020,Male,Lower Secondary,133.0
+DOM,2020,Male,No Education,21.1
+DOM,2020,Male,Post Secondary,71.4
+DOM,2020,Male,Primary,37.7
+DOM,2020,Male,Upper Secondary,176.4
+DZA,2005,Female,Incomplete Primary,86.6
+DZA,2005,Female,Lower Secondary,495.3
+DZA,2005,Female,No Education,235.8
+DZA,2005,Female,Post Secondary,310.2
+DZA,2005,Female,Primary,161.8
+DZA,2005,Female,Upper Secondary,508.1
+DZA,2005,Male,Incomplete Primary,86.8
+DZA,2005,Male,Lower Secondary,817.9
+DZA,2005,Male,No Education,102.4
+DZA,2005,Male,Post Secondary,274.4
+DZA,2005,Male,Primary,171.7
+DZA,2005,Male,Upper Secondary,445.1
+DZA,2020,Female,Incomplete Primary,54.7
+DZA,2020,Female,Lower Secondary,257.8
+DZA,2020,Female,No Education,130.3
+DZA,2020,Female,Post Secondary,457.2
+DZA,2020,Female,Primary,90.4
+DZA,2020,Female,Upper Secondary,467.9
+DZA,2020,Male,Incomplete Primary,58.6
+DZA,2020,Male,Lower Secondary,493.5
+DZA,2020,Male,No Education,58.7
+DZA,2020,Male,Post Secondary,415.7
+DZA,2020,Male,Primary,88.9
+DZA,2020,Male,Upper Secondary,419.7
+ECU,2005,Female,Incomplete Primary,65.0
+ECU,2005,Female,Lower Secondary,107.9
+ECU,2005,Female,No Education,22.3
+ECU,2005,Female,Post Secondary,127.4
+ECU,2005,Female,Primary,136.5
+ECU,2005,Female,Upper Secondary,169.5
+ECU,2005,Male,Incomplete Primary,67.9
+ECU,2005,Male,Lower Secondary,113.2
+ECU,2005,Male,No Education,24.4
+ECU,2005,Male,Post Secondary,106.2
+ECU,2005,Male,Primary,164.4
+ECU,2005,Male,Upper Secondary,168.4
+ECU,2020,Female,Incomplete Primary,49.9
+ECU,2020,Female,Lower Secondary,148.4
+ECU,2020,Female,No Education,16.7
+ECU,2020,Female,Post Secondary,207.5
+ECU,2020,Female,Primary,87.9
+ECU,2020,Female,Upper Secondary,264.3
+ECU,2020,Male,Incomplete Primary,57.3
+ECU,2020,Male,Lower Secondary,152.5
+ECU,2020,Male,No Education,18.9
+ECU,2020,Male,Post Secondary,160.5
+ECU,2020,Male,Primary,140.7
+ECU,2020,Male,Upper Secondary,267.6
+EGY,2005,Female,Incomplete Primary,284.9
+EGY,2005,Female,Lower Secondary,218.8
+EGY,2005,Female,No Education,1005.6
+EGY,2005,Female,Post Secondary,557.9
+EGY,2005,Female,Primary,106.1
+EGY,2005,Female,Upper Secondary,1577.9
+EGY,2005,Male,Incomplete Primary,398.8
+EGY,2005,Male,Lower Secondary,215.1
+EGY,2005,Male,No Education,606.3
+EGY,2005,Male,Post Secondary,607.4
+EGY,2005,Male,Primary,126.8
+EGY,2005,Male,Upper Secondary,2022.2
+EGY,2020,Female,Incomplete Primary,240.5
+EGY,2020,Female,Lower Secondary,269.9
+EGY,2020,Female,No Education,432.3
+EGY,2020,Female,Post Secondary,1039.1
+EGY,2020,Female,Primary,147.7
+EGY,2020,Female,Upper Secondary,2168.3
+EGY,2020,Male,Incomplete Primary,429.5
+EGY,2020,Male,Lower Secondary,224.3
+EGY,2020,Male,No Education,236.3
+EGY,2020,Male,Post Secondary,975.6
+EGY,2020,Male,Primary,149.6
+EGY,2020,Male,Upper Secondary,2512.9
+ERI,2020,Female,Incomplete Primary,51.4
+ERI,2020,Female,Lower Secondary,14.7
+ERI,2020,Female,No Education,60.6
+ERI,2020,Female,Post Secondary,6.4
+ERI,2020,Female,Primary,13.0
+ERI,2020,Female,Upper Secondary,24.1
+ERI,2020,Male,Incomplete Primary,54.1
+ERI,2020,Male,Lower Secondary,18.7
+ERI,2020,Male,No Education,50.6
+ERI,2020,Male,Post Secondary,7.7
+ERI,2020,Male,Primary,15.0
+ERI,2020,Male,Upper Secondary,26.6
+ESH,2020,Female,Incomplete Primary,1.7
+ESH,2020,Female,Lower Secondary,3.4
+ESH,2020,Female,No Education,8.0
+ESH,2020,Female,Post Secondary,0.6
+ESH,2020,Female,Primary,3.1
+ESH,2020,Female,Upper Secondary,1.5
+ESH,2020,Male,Incomplete Primary,2.0
+ESH,2020,Male,Lower Secondary,4.6
+ESH,2020,Male,No Education,8.8
+ESH,2020,Male,Post Secondary,0.8
+ESH,2020,Male,Primary,2.8
+ESH,2020,Male,Upper Secondary,2.2
+ESP,2005,Female,Incomplete Primary,22.2
+ESP,2005,Female,Lower Secondary,330.2
+ESP,2005,Female,No Education,9.1
+ESP,2005,Female,Post Secondary,448.6
+ESP,2005,Female,Primary,85.0
+ESP,2005,Female,Upper Secondary,560.7
+ESP,2005,Male,Incomplete Primary,26.7
+ESP,2005,Male,Lower Secondary,477.7
+ESP,2005,Male,No Education,9.5
+ESP,2005,Male,Post Secondary,311.3
+ESP,2005,Male,Primary,125.1
+ESP,2005,Male,Upper Secondary,580.6
+ESP,2020,Female,Incomplete Primary,19.5
+ESP,2020,Female,Lower Secondary,161.2
+ESP,2020,Female,No Education,5.0
+ESP,2020,Female,Post Secondary,409.0
+ESP,2020,Female,Primary,79.4
+ESP,2020,Female,Upper Secondary,474.1
+ESP,2020,Male,Incomplete Primary,22.0
+ESP,2020,Male,Lower Secondary,266.4
+ESP,2020,Male,No Education,5.7
+ESP,2020,Male,Post Secondary,282.8
+ESP,2020,Male,Primary,92.9
+ESP,2020,Male,Upper Secondary,534.1
+EST,2005,Female,Incomplete Primary,0.0
+EST,2005,Female,Lower Secondary,7.6
+EST,2005,Female,No Education,0.1
+EST,2005,Female,Post Secondary,13.1
+EST,2005,Female,Primary,0.4
+EST,2005,Female,Upper Secondary,27.1
+EST,2005,Male,Incomplete Primary,0.0
+EST,2005,Male,Lower Secondary,13.5
+EST,2005,Male,No Education,0.2
+EST,2005,Male,Post Secondary,6.7
+EST,2005,Male,Primary,1.1
+EST,2005,Male,Upper Secondary,29.4
+EST,2020,Female,Incomplete Primary,0.0
+EST,2020,Female,Lower Secondary,3.5
+EST,2020,Female,No Education,0.0
+EST,2020,Female,Post Secondary,9.2
+EST,2020,Female,Primary,0.3
+EST,2020,Female,Upper Secondary,17.6
+EST,2020,Male,Incomplete Primary,0.0
+EST,2020,Male,Lower Secondary,6.7
+EST,2020,Male,No Education,0.1
+EST,2020,Male,Post Secondary,4.9
+EST,2020,Male,Primary,0.5
+EST,2020,Male,Upper Secondary,20.1
+ETH,2005,Female,Incomplete Primary,424.0
+ETH,2005,Female,Lower Secondary,106.9
+ETH,2005,Female,No Education,2126.0
+ETH,2005,Female,Post Secondary,41.6
+ETH,2005,Female,Primary,335.5
+ETH,2005,Female,Upper Secondary,132.2
+ETH,2005,Male,Incomplete Primary,670.4
+ETH,2005,Male,Lower Secondary,185.9
+ETH,2005,Male,No Education,1536.8
+ETH,2005,Male,Post Secondary,104.8
+ETH,2005,Male,Primary,581.0
+ETH,2005,Male,Upper Secondary,181.8
+ETH,2020,Female,Incomplete Primary,1527.7
+ETH,2020,Female,Lower Secondary,511.8
+ETH,2020,Female,No Education,2104.9
+ETH,2020,Female,Post Secondary,85.7
+ETH,2020,Female,Primary,865.8
+ETH,2020,Female,Upper Secondary,534.2
+ETH,2020,Male,Incomplete Primary,1686.0
+ETH,2020,Male,Lower Secondary,548.8
+ETH,2020,Male,No Education,1888.4
+ETH,2020,Male,Post Secondary,130.8
+ETH,2020,Male,Primary,1082.7
+ETH,2020,Male,Upper Secondary,423.3
+FIN,2005,Female,Incomplete Primary,0.0
+FIN,2005,Female,Lower Secondary,22.4
+FIN,2005,Female,No Education,0.0
+FIN,2005,Female,Post Secondary,11.6
+FIN,2005,Female,Primary,0.0
+FIN,2005,Female,Upper Secondary,128.9
+FIN,2005,Male,Incomplete Primary,0.0
+FIN,2005,Male,Lower Secondary,29.8
+FIN,2005,Male,No Education,0.0
+FIN,2005,Male,Post Secondary,2.1
+FIN,2005,Male,Primary,0.8
+FIN,2005,Male,Upper Secondary,137.8
+FIN,2020,Female,Incomplete Primary,0.0
+FIN,2020,Female,Lower Secondary,17.8
+FIN,2020,Female,No Education,0.0
+FIN,2020,Female,Post Secondary,11.6
+FIN,2020,Female,Primary,0.0
+FIN,2020,Female,Upper Secondary,122.8
+FIN,2020,Male,Incomplete Primary,0.0
+FIN,2020,Male,Lower Secondary,23.1
+FIN,2020,Male,No Education,0.0
+FIN,2020,Male,Post Secondary,2.1
+FIN,2020,Male,Primary,1.7
+FIN,2020,Male,Upper Secondary,134.7
+FJI,2005,Female,Incomplete Primary,0.7
+FJI,2005,Female,Lower Secondary,10.1
+FJI,2005,Female,No Education,0.0
+FJI,2005,Female,Post Secondary,10.9
+FJI,2005,Female,Primary,4.9
+FJI,2005,Female,Upper Secondary,16.0
+FJI,2005,Male,Incomplete Primary,1.1
+FJI,2005,Male,Lower Secondary,11.1
+FJI,2005,Male,No Education,0.0
+FJI,2005,Male,Post Secondary,11.9
+FJI,2005,Male,Primary,7.1
+FJI,2005,Male,Upper Secondary,13.3
+FJI,2020,Female,Incomplete Primary,0.2
+FJI,2020,Female,Lower Secondary,5.4
+FJI,2020,Female,No Education,0.0
+FJI,2020,Female,Post Secondary,13.1
+FJI,2020,Female,Primary,2.7
+FJI,2020,Female,Upper Secondary,15.8
+FJI,2020,Male,Incomplete Primary,0.3
+FJI,2020,Male,Lower Secondary,7.3
+FJI,2020,Male,No Education,0.0
+FJI,2020,Male,Post Secondary,10.8
+FJI,2020,Male,Primary,4.6
+FJI,2020,Male,Upper Secondary,14.8
+FRA,2005,Female,Incomplete Primary,0.1
+FRA,2005,Female,Lower Secondary,155.7
+FRA,2005,Female,No Education,13.8
+FRA,2005,Female,Post Secondary,634.3
+FRA,2005,Female,Primary,97.5
+FRA,2005,Female,Upper Secondary,1030.0
+FRA,2005,Male,Incomplete Primary,0.1
+FRA,2005,Male,Lower Secondary,197.3
+FRA,2005,Male,No Education,15.5
+FRA,2005,Male,Post Secondary,478.9
+FRA,2005,Male,Primary,117.2
+FRA,2005,Male,Upper Secondary,1142.5
+FRA,2020,Female,Incomplete Primary,0.2
+FRA,2020,Female,Lower Secondary,97.3
+FRA,2020,Female,No Education,4.8
+FRA,2020,Female,Post Secondary,694.3
+FRA,2020,Female,Primary,55.9
+FRA,2020,Female,Upper Secondary,924.9
+FRA,2020,Male,Incomplete Primary,0.2
+FRA,2020,Male,Lower Secondary,142.6
+FRA,2020,Male,No Education,7.1
+FRA,2020,Male,Post Secondary,545.8
+FRA,2020,Male,Primary,81.8
+FRA,2020,Male,Upper Secondary,1051.6
+FSM,2005,Female,Incomplete Primary,0.1
+FSM,2005,Female,Lower Secondary,2.3
+FSM,2005,Female,No Education,0.3
+FSM,2005,Female,Post Secondary,0.5
+FSM,2005,Female,Primary,0.5
+FSM,2005,Female,Upper Secondary,1.9
+FSM,2005,Male,Incomplete Primary,0.1
+FSM,2005,Male,Lower Secondary,1.9
+FSM,2005,Male,No Education,0.4
+FSM,2005,Male,Post Secondary,0.4
+FSM,2005,Male,Primary,0.6
+FSM,2005,Male,Upper Secondary,2.2
+FSM,2020,Female,Incomplete Primary,0.0
+FSM,2020,Female,Lower Secondary,1.5
+FSM,2020,Female,No Education,0.2
+FSM,2020,Female,Post Secondary,0.7
+FSM,2020,Female,Primary,0.6
+FSM,2020,Female,Upper Secondary,2.5
+FSM,2020,Male,Incomplete Primary,0.1
+FSM,2020,Male,Lower Secondary,1.4
+FSM,2020,Male,No Education,0.3
+FSM,2020,Male,Post Secondary,0.5
+FSM,2020,Male,Primary,0.8
+FSM,2020,Male,Upper Secondary,2.7
+GAB,2005,Female,Incomplete Primary,9.7
+GAB,2005,Female,Lower Secondary,20.9
+GAB,2005,Female,No Education,3.1
+GAB,2005,Female,Post Secondary,1.6
+GAB,2005,Female,Primary,28.0
+GAB,2005,Female,Upper Secondary,4.8
+GAB,2005,Male,Incomplete Primary,6.7
+GAB,2005,Male,Lower Secondary,25.3
+GAB,2005,Male,No Education,4.7
+GAB,2005,Male,Post Secondary,2.6
+GAB,2005,Male,Primary,22.3
+GAB,2005,Male,Upper Secondary,7.6
+GAB,2020,Female,Incomplete Primary,10.9
+GAB,2020,Female,Lower Secondary,31.2
+GAB,2020,Female,No Education,1.7
+GAB,2020,Female,Post Secondary,2.9
+GAB,2020,Female,Primary,36.4
+GAB,2020,Female,Upper Secondary,11.3
+GAB,2020,Male,Incomplete Primary,15.8
+GAB,2020,Male,Lower Secondary,33.3
+GAB,2020,Male,No Education,2.5
+GAB,2020,Male,Post Secondary,3.1
+GAB,2020,Male,Primary,30.4
+GAB,2020,Male,Upper Secondary,11.9
+GBR,2005,Female,Incomplete Primary,0.3
+GBR,2005,Female,Lower Secondary,422.6
+GBR,2005,Female,No Education,0.1
+GBR,2005,Female,Post Secondary,518.7
+GBR,2005,Female,Primary,1.4
+GBR,2005,Female,Upper Secondary,1001.6
+GBR,2005,Male,Incomplete Primary,0.3
+GBR,2005,Male,Lower Secondary,478.1
+GBR,2005,Male,No Education,0.1
+GBR,2005,Male,Post Secondary,446.2
+GBR,2005,Male,Primary,1.5
+GBR,2005,Male,Upper Secondary,1016.0
+GBR,2020,Female,Incomplete Primary,0.2
+GBR,2020,Female,Lower Secondary,289.7
+GBR,2020,Female,No Education,0.2
+GBR,2020,Female,Post Secondary,632.9
+GBR,2020,Female,Primary,0.2
+GBR,2020,Female,Upper Secondary,1080.1
+GBR,2020,Male,Incomplete Primary,0.2
+GBR,2020,Male,Lower Secondary,387.1
+GBR,2020,Male,No Education,0.2
+GBR,2020,Male,Post Secondary,557.8
+GBR,2020,Male,Primary,0.2
+GBR,2020,Male,Upper Secondary,1178.8
+GEO,2005,Female,Incomplete Primary,0.3
+GEO,2005,Female,Lower Secondary,8.2
+GEO,2005,Female,No Education,0.4
+GEO,2005,Female,Post Secondary,52.1
+GEO,2005,Female,Primary,1.4
+GEO,2005,Female,Upper Secondary,96.0
+GEO,2005,Male,Incomplete Primary,0.3
+GEO,2005,Male,Lower Secondary,9.4
+GEO,2005,Male,No Education,0.5
+GEO,2005,Male,Post Secondary,31.6
+GEO,2005,Male,Primary,1.4
+GEO,2005,Male,Upper Secondary,103.0
+GEO,2020,Female,Incomplete Primary,0.2
+GEO,2020,Female,Lower Secondary,3.5
+GEO,2020,Female,No Education,0.2
+GEO,2020,Female,Post Secondary,38.5
+GEO,2020,Female,Primary,0.9
+GEO,2020,Female,Upper Secondary,63.3
+GEO,2020,Male,Incomplete Primary,0.2
+GEO,2020,Male,Lower Secondary,5.1
+GEO,2020,Male,No Education,0.3
+GEO,2020,Male,Post Secondary,28.6
+GEO,2020,Male,Primary,1.0
+GEO,2020,Male,Upper Secondary,79.6
+GHA,2005,Female,Incomplete Primary,138.9
+GHA,2005,Female,Lower Secondary,385.5
+GHA,2005,Female,No Education,287.7
+GHA,2005,Female,Post Secondary,26.8
+GHA,2005,Female,Primary,117.5
+GHA,2005,Female,Upper Secondary,179.8
+GHA,2005,Male,Incomplete Primary,113.3
+GHA,2005,Male,Lower Secondary,459.1
+GHA,2005,Male,No Education,196.7
+GHA,2005,Male,Post Secondary,37.2
+GHA,2005,Male,Primary,97.7
+GHA,2005,Male,Upper Secondary,261.3
+GHA,2020,Female,Incomplete Primary,191.4
+GHA,2020,Female,Lower Secondary,463.7
+GHA,2020,Female,No Education,117.6
+GHA,2020,Female,Post Secondary,49.3
+GHA,2020,Female,Primary,165.7
+GHA,2020,Female,Upper Secondary,373.6
+GHA,2020,Male,Incomplete Primary,201.5
+GHA,2020,Male,Lower Secondary,478.3
+GHA,2020,Male,No Education,98.3
+GHA,2020,Male,Post Secondary,52.8
+GHA,2020,Male,Primary,147.1
+GHA,2020,Male,Upper Secondary,404.8
+GIN,2005,Female,Incomplete Primary,21.6
+GIN,2005,Female,Lower Secondary,19.7
+GIN,2005,Female,No Education,303.3
+GIN,2005,Female,Post Secondary,5.9
+GIN,2005,Female,Primary,26.8
+GIN,2005,Female,Upper Secondary,9.3
+GIN,2005,Male,Incomplete Primary,24.9
+GIN,2005,Male,Lower Secondary,53.1
+GIN,2005,Male,No Education,211.9
+GIN,2005,Male,Post Secondary,16.5
+GIN,2005,Male,Primary,43.8
+GIN,2005,Male,Upper Secondary,28.5
+GIN,2020,Female,Incomplete Primary,73.1
+GIN,2020,Female,Lower Secondary,77.9
+GIN,2020,Female,No Education,327.6
+GIN,2020,Female,Post Secondary,28.3
+GIN,2020,Female,Primary,76.2
+GIN,2020,Female,Upper Secondary,47.7
+GIN,2020,Male,Incomplete Primary,85.3
+GIN,2020,Male,Lower Secondary,124.3
+GIN,2020,Male,No Education,230.5
+GIN,2020,Male,Post Secondary,40.4
+GIN,2020,Male,Primary,83.3
+GIN,2020,Male,Upper Secondary,82.9
+GLP,2005,Female,Incomplete Primary,0.1
+GLP,2005,Female,Lower Secondary,1.4
+GLP,2005,Female,No Education,0.1
+GLP,2005,Female,Post Secondary,3.0
+GLP,2005,Female,Primary,0.9
+GLP,2005,Female,Upper Secondary,5.5
+GLP,2005,Male,Incomplete Primary,0.2
+GLP,2005,Male,Lower Secondary,1.6
+GLP,2005,Male,No Education,0.1
+GLP,2005,Male,Post Secondary,1.8
+GLP,2005,Male,Primary,1.5
+GLP,2005,Male,Upper Secondary,5.5
+GLP,2020,Female,Incomplete Primary,0.0
+GLP,2020,Female,Lower Secondary,1.9
+GLP,2020,Female,No Education,0.1
+GLP,2020,Female,Post Secondary,2.7
+GLP,2020,Female,Primary,0.9
+GLP,2020,Female,Upper Secondary,8.8
+GLP,2020,Male,Incomplete Primary,0.1
+GLP,2020,Male,Lower Secondary,2.3
+GLP,2020,Male,No Education,0.2
+GLP,2020,Male,Post Secondary,1.5
+GLP,2020,Male,Primary,1.7
+GLP,2020,Male,Upper Secondary,8.2
+GMB,2005,Female,Incomplete Primary,5.3
+GMB,2005,Female,Lower Secondary,11.2
+GMB,2005,Female,No Education,39.9
+GMB,2005,Female,Post Secondary,2.0
+GMB,2005,Female,Primary,8.0
+GMB,2005,Female,Upper Secondary,9.8
+GMB,2005,Male,Incomplete Primary,4.7
+GMB,2005,Male,Lower Secondary,17.2
+GMB,2005,Male,No Education,26.0
+GMB,2005,Male,Post Secondary,2.4
+GMB,2005,Male,Primary,8.3
+GMB,2005,Male,Upper Secondary,13.8
+GMB,2020,Female,Incomplete Primary,14.3
+GMB,2020,Female,Lower Secondary,27.4
+GMB,2020,Female,No Education,25.8
+GMB,2020,Female,Post Secondary,4.9
+GMB,2020,Female,Primary,12.9
+GMB,2020,Female,Upper Secondary,28.3
+GMB,2020,Male,Incomplete Primary,17.6
+GMB,2020,Male,Lower Secondary,30.1
+GMB,2020,Male,No Education,21.5
+GMB,2020,Male,Post Secondary,5.4
+GMB,2020,Male,Primary,12.8
+GMB,2020,Male,Upper Secondary,27.8
+GNB,2005,Female,Incomplete Primary,14.6
+GNB,2005,Female,Lower Secondary,6.8
+GNB,2005,Female,No Education,32.8
+GNB,2005,Female,Post Secondary,0.2
+GNB,2005,Female,Primary,7.9
+GNB,2005,Female,Upper Secondary,5.2
+GNB,2005,Male,Incomplete Primary,18.0
+GNB,2005,Male,Lower Secondary,11.5
+GNB,2005,Male,No Education,13.9
+GNB,2005,Male,Post Secondary,0.2
+GNB,2005,Male,Primary,14.1
+GNB,2005,Male,Upper Secondary,10.6
+GNB,2020,Female,Incomplete Primary,34.1
+GNB,2020,Female,Lower Secondary,13.3
+GNB,2020,Female,No Education,13.8
+GNB,2020,Female,Post Secondary,0.4
+GNB,2020,Female,Primary,20.1
+GNB,2020,Female,Upper Secondary,10.0
+GNB,2020,Male,Incomplete Primary,42.7
+GNB,2020,Male,Lower Secondary,12.9
+GNB,2020,Male,No Education,8.7
+GNB,2020,Male,Post Secondary,0.3
+GNB,2020,Male,Primary,16.0
+GNB,2020,Male,Upper Secondary,11.7
+GNQ,2005,Female,Incomplete Primary,11.0
+GNQ,2005,Female,Lower Secondary,4.4
+GNQ,2005,Female,No Education,1.5
+GNQ,2005,Female,Post Secondary,0.2
+GNQ,2005,Female,Primary,16.1
+GNQ,2005,Female,Upper Secondary,0.7
+GNQ,2005,Male,Incomplete Primary,12.5
+GNQ,2005,Male,Lower Secondary,10.3
+GNQ,2005,Male,No Education,1.9
+GNQ,2005,Male,Post Secondary,0.7
+GNQ,2005,Male,Primary,12.7
+GNQ,2005,Male,Upper Secondary,2.2
+GNQ,2020,Female,Incomplete Primary,10.2
+GNQ,2020,Female,Lower Secondary,15.3
+GNQ,2020,Female,No Education,0.9
+GNQ,2020,Female,Post Secondary,0.8
+GNQ,2020,Female,Primary,30.0
+GNQ,2020,Female,Upper Secondary,3.5
+GNQ,2020,Male,Incomplete Primary,11.0
+GNQ,2020,Male,Lower Secondary,23.2
+GNQ,2020,Male,No Education,2.3
+GNQ,2020,Male,Post Secondary,2.4
+GNQ,2020,Male,Primary,21.4
+GNQ,2020,Male,Upper Secondary,7.4
+GRC,2005,Female,Incomplete Primary,2.1
+GRC,2005,Female,Lower Secondary,27.8
+GRC,2005,Female,No Education,4.0
+GRC,2005,Female,Post Secondary,102.3
+GRC,2005,Female,Primary,21.9
+GRC,2005,Female,Upper Secondary,221.2
+GRC,2005,Male,Incomplete Primary,3.7
+GRC,2005,Male,Lower Secondary,44.4
+GRC,2005,Male,No Education,5.9
+GRC,2005,Male,Post Secondary,76.6
+GRC,2005,Male,Primary,36.5
+GRC,2005,Male,Upper Secondary,249.6
+GRC,2020,Female,Incomplete Primary,1.2
+GRC,2020,Female,Lower Secondary,8.3
+GRC,2020,Female,No Education,2.5
+GRC,2020,Female,Post Secondary,87.2
+GRC,2020,Female,Primary,9.4
+GRC,2020,Female,Upper Secondary,155.0
+GRC,2020,Male,Incomplete Primary,1.5
+GRC,2020,Male,Lower Secondary,15.0
+GRC,2020,Male,No Education,2.4
+GRC,2020,Male,Post Secondary,64.9
+GRC,2020,Male,Primary,16.6
+GRC,2020,Male,Upper Secondary,189.4
+GRD,2020,Female,Incomplete Primary,0.1
+GRD,2020,Female,Lower Secondary,0.5
+GRD,2020,Female,No Education,0.1
+GRD,2020,Female,Post Secondary,0.8
+GRD,2020,Female,Primary,0.8
+GRD,2020,Female,Upper Secondary,2.3
+GRD,2020,Male,Incomplete Primary,0.0
+GRD,2020,Male,Lower Secondary,0.5
+GRD,2020,Male,No Education,0.1
+GRD,2020,Male,Post Secondary,1.2
+GRD,2020,Male,Primary,0.5
+GRD,2020,Male,Upper Secondary,2.5
+GTM,2005,Female,Incomplete Primary,156.3
+GTM,2005,Female,Lower Secondary,98.0
+GTM,2005,Female,No Education,143.5
+GTM,2005,Female,Post Secondary,11.9
+GTM,2005,Female,Primary,117.1
+GTM,2005,Female,Upper Secondary,93.6
+GTM,2005,Male,Incomplete Primary,142.1
+GTM,2005,Male,Lower Secondary,133.7
+GTM,2005,Male,No Education,91.1
+GTM,2005,Male,Post Secondary,12.1
+GTM,2005,Male,Primary,149.5
+GTM,2005,Male,Upper Secondary,102.9
+GTM,2020,Female,Incomplete Primary,151.8
+GTM,2020,Female,Lower Secondary,208.3
+GTM,2020,Female,No Education,51.6
+GTM,2020,Female,Post Secondary,26.7
+GTM,2020,Female,Primary,233.3
+GTM,2020,Female,Upper Secondary,196.7
+GTM,2020,Male,Incomplete Primary,130.0
+GTM,2020,Male,Lower Secondary,261.0
+GTM,2020,Male,No Education,40.7
+GTM,2020,Male,Post Secondary,22.5
+GTM,2020,Male,Primary,229.9
+GTM,2020,Male,Upper Secondary,200.1
+GUF,2005,Female,Incomplete Primary,0.2
+GUF,2005,Female,Lower Secondary,1.2
+GUF,2005,Female,No Education,1.1
+GUF,2005,Female,Post Secondary,1.1
+GUF,2005,Female,Primary,1.9
+GUF,2005,Female,Upper Secondary,2.0
+GUF,2005,Male,Incomplete Primary,0.2
+GUF,2005,Male,Lower Secondary,1.2
+GUF,2005,Male,No Education,0.9
+GUF,2005,Male,Post Secondary,0.7
+GUF,2005,Male,Primary,1.6
+GUF,2005,Male,Upper Secondary,2.2
+GUF,2020,Female,Incomplete Primary,0.0
+GUF,2020,Female,Lower Secondary,2.3
+GUF,2020,Female,No Education,1.8
+GUF,2020,Female,Post Secondary,1.2
+GUF,2020,Female,Primary,2.5
+GUF,2020,Female,Upper Secondary,4.1
+GUF,2020,Male,Incomplete Primary,0.1
+GUF,2020,Male,Lower Secondary,2.7
+GUF,2020,Male,No Education,0.7
+GUF,2020,Male,Post Secondary,0.9
+GUF,2020,Male,Primary,2.3
+GUF,2020,Male,Upper Secondary,5.5
+GUM,2020,Female,Incomplete Primary,0.0
+GUM,2020,Female,Lower Secondary,0.9
+GUM,2020,Female,No Education,0.0
+GUM,2020,Female,Post Secondary,2.2
+GUM,2020,Female,Primary,0.5
+GUM,2020,Female,Upper Secondary,2.7
+GUM,2020,Male,Incomplete Primary,0.1
+GUM,2020,Male,Lower Secondary,1.3
+GUM,2020,Male,No Education,0.0
+GUM,2020,Male,Post Secondary,1.9
+GUM,2020,Male,Primary,0.8
+GUM,2020,Male,Upper Secondary,2.6
+GUY,2005,Female,Incomplete Primary,0.6
+GUY,2005,Female,Lower Secondary,9.9
+GUY,2005,Female,No Education,0.3
+GUY,2005,Female,Post Secondary,2.8
+GUY,2005,Female,Primary,2.2
+GUY,2005,Female,Upper Secondary,15.7
+GUY,2005,Male,Incomplete Primary,0.6
+GUY,2005,Male,Lower Secondary,11.1
+GUY,2005,Male,No Education,0.6
+GUY,2005,Male,Post Secondary,3.3
+GUY,2005,Male,Primary,3.8
+GUY,2005,Male,Upper Secondary,11.9
+GUY,2020,Female,Incomplete Primary,1.4
+GUY,2020,Female,Lower Secondary,8.6
+GUY,2020,Female,No Education,0.2
+GUY,2020,Female,Post Secondary,4.4
+GUY,2020,Female,Primary,1.7
+GUY,2020,Female,Upper Secondary,21.9
+GUY,2020,Male,Incomplete Primary,0.3
+GUY,2020,Male,Lower Secondary,11.4
+GUY,2020,Male,No Education,0.3
+GUY,2020,Male,Post Secondary,4.5
+GUY,2020,Male,Primary,1.7
+GUY,2020,Male,Upper Secondary,19.8
+HKG,2005,Female,Incomplete Primary,1.6
+HKG,2005,Female,Lower Secondary,33.7
+HKG,2005,Female,No Education,0.6
+HKG,2005,Female,Post Secondary,86.4
+HKG,2005,Female,Primary,11.4
+HKG,2005,Female,Upper Secondary,124.1
+HKG,2005,Male,Incomplete Primary,1.0
+HKG,2005,Male,Lower Secondary,32.7
+HKG,2005,Male,No Education,0.5
+HKG,2005,Male,Post Secondary,71.3
+HKG,2005,Male,Primary,9.9
+HKG,2005,Male,Upper Secondary,118.6
+HKG,2020,Female,Incomplete Primary,0.2
+HKG,2020,Female,Lower Secondary,8.0
+HKG,2020,Female,No Education,0.1
+HKG,2020,Female,Post Secondary,86.0
+HKG,2020,Female,Primary,3.0
+HKG,2020,Female,Upper Secondary,92.3
+HKG,2020,Male,Incomplete Primary,0.3
+HKG,2020,Male,Lower Secondary,11.8
+HKG,2020,Male,No Education,0.1
+HKG,2020,Male,Post Secondary,74.8
+HKG,2020,Male,Primary,4.2
+HKG,2020,Male,Upper Secondary,106.4
+HND,2005,Female,Incomplete Primary,81.4
+HND,2005,Female,Lower Secondary,52.8
+HND,2005,Female,No Education,36.9
+HND,2005,Female,Post Secondary,12.0
+HND,2005,Female,Primary,120.1
+HND,2005,Female,Upper Secondary,63.9
+HND,2005,Male,Incomplete Primary,92.1
+HND,2005,Male,Lower Secondary,49.5
+HND,2005,Male,No Education,46.7
+HND,2005,Male,Post Secondary,11.0
+HND,2005,Male,Primary,130.1
+HND,2005,Male,Upper Secondary,52.0
+HND,2020,Female,Incomplete Primary,87.3
+HND,2020,Female,Lower Secondary,99.5
+HND,2020,Female,No Education,26.9
+HND,2020,Female,Post Secondary,26.9
+HND,2020,Female,Primary,117.8
+HND,2020,Female,Upper Secondary,138.3
+HND,2020,Male,Incomplete Primary,106.4
+HND,2020,Male,Lower Secondary,92.5
+HND,2020,Male,No Education,39.6
+HND,2020,Male,Post Secondary,21.6
+HND,2020,Male,Primary,145.4
+HND,2020,Male,Upper Secondary,111.5
+HRV,2005,Female,Incomplete Primary,0.1
+HRV,2005,Female,Lower Secondary,10.6
+HRV,2005,Female,No Education,0.6
+HRV,2005,Female,Post Secondary,16.5
+HRV,2005,Female,Primary,0.2
+HRV,2005,Female,Upper Secondary,123.6
+HRV,2005,Male,Incomplete Primary,0.1
+HRV,2005,Male,Lower Secondary,15.0
+HRV,2005,Male,No Education,0.6
+HRV,2005,Male,Post Secondary,9.6
+HRV,2005,Male,Primary,0.4
+HRV,2005,Male,Upper Secondary,131.8
+HRV,2020,Female,Incomplete Primary,0.0
+HRV,2020,Female,Lower Secondary,3.6
+HRV,2020,Female,No Education,0.0
+HRV,2020,Female,Post Secondary,15.8
+HRV,2020,Female,Primary,0.0
+HRV,2020,Female,Upper Secondary,96.1
+HRV,2020,Male,Incomplete Primary,0.0
+HRV,2020,Male,Lower Secondary,6.6
+HRV,2020,Male,No Education,0.0
+HRV,2020,Male,Post Secondary,9.5
+HRV,2020,Male,Primary,0.0
+HRV,2020,Male,Upper Secondary,108.9
+HTI,2005,Female,Incomplete Primary,88.6
+HTI,2005,Female,Lower Secondary,104.0
+HTI,2005,Female,No Education,91.5
+HTI,2005,Female,Post Secondary,0.9
+HTI,2005,Female,Primary,81.1
+HTI,2005,Female,Upper Secondary,72.0
+HTI,2005,Male,Incomplete Primary,88.3
+HTI,2005,Male,Lower Secondary,120.4
+HTI,2005,Male,No Education,81.9
+HTI,2005,Male,Post Secondary,1.2
+HTI,2005,Male,Primary,78.5
+HTI,2005,Male,Upper Secondary,70.3
+HTI,2020,Female,Incomplete Primary,150.8
+HTI,2020,Female,Lower Secondary,136.5
+HTI,2020,Female,No Education,38.1
+HTI,2020,Female,Post Secondary,1.7
+HTI,2020,Female,Primary,68.0
+HTI,2020,Female,Upper Secondary,138.8
+HTI,2020,Male,Incomplete Primary,165.2
+HTI,2020,Male,Lower Secondary,158.2
+HTI,2020,Male,No Education,41.8
+HTI,2020,Male,Post Secondary,1.9
+HTI,2020,Male,Primary,43.5
+HTI,2020,Male,Upper Secondary,124.6
+HUN,2005,Female,Incomplete Primary,0.0
+HUN,2005,Female,Lower Secondary,46.2
+HUN,2005,Female,No Education,1.1
+HUN,2005,Female,Post Secondary,96.2
+HUN,2005,Female,Primary,1.7
+HUN,2005,Female,Upper Secondary,191.6
+HUN,2005,Male,Incomplete Primary,0.0
+HUN,2005,Male,Lower Secondary,61.4
+HUN,2005,Male,No Education,1.5
+HUN,2005,Male,Post Secondary,76.4
+HUN,2005,Male,Primary,2.8
+HUN,2005,Male,Upper Secondary,208.8
+HUN,2020,Female,Incomplete Primary,0.0
+HUN,2020,Female,Lower Secondary,25.4
+HUN,2020,Female,No Education,0.2
+HUN,2020,Female,Post Secondary,93.4
+HUN,2020,Female,Primary,0.1
+HUN,2020,Female,Upper Secondary,142.8
+HUN,2020,Male,Incomplete Primary,0.0
+HUN,2020,Male,Lower Secondary,35.9
+HUN,2020,Male,No Education,0.1
+HUN,2020,Male,Post Secondary,75.3
+HUN,2020,Male,Primary,1.1
+HUN,2020,Male,Upper Secondary,166.8
+IDN,2005,Female,Incomplete Primary,380.0
+IDN,2005,Female,Lower Secondary,2371.6
+IDN,2005,Female,No Education,257.2
+IDN,2005,Female,Post Secondary,612.6
+IDN,2005,Female,Primary,3095.8
+IDN,2005,Female,Upper Secondary,3888.0
+IDN,2005,Male,Incomplete Primary,426.7
+IDN,2005,Male,Lower Secondary,2483.8
+IDN,2005,Male,No Education,228.4
+IDN,2005,Male,Post Secondary,407.5
+IDN,2005,Male,Primary,2879.5
+IDN,2005,Male,Upper Secondary,4659.4
+IDN,2020,Female,Incomplete Primary,219.8
+IDN,2020,Female,Lower Secondary,1678.2
+IDN,2020,Female,No Education,106.3
+IDN,2020,Female,Post Secondary,1085.9
+IDN,2020,Female,Primary,1670.0
+IDN,2020,Female,Upper Secondary,5901.7
+IDN,2020,Male,Incomplete Primary,400.4
+IDN,2020,Male,Lower Secondary,1798.5
+IDN,2020,Male,No Education,148.8
+IDN,2020,Male,Post Secondary,680.8
+IDN,2020,Male,Primary,1708.7
+IDN,2020,Male,Upper Secondary,6475.4
+IND,2005,Female,Incomplete Primary,2969.0
+IND,2005,Female,Lower Secondary,6560.0
+IND,2005,Female,No Education,16985.9
+IND,2005,Female,Post Secondary,5091.2
+IND,2005,Female,Primary,7363.0
+IND,2005,Female,Upper Secondary,11739.8
+IND,2005,Male,Incomplete Primary,3111.0
+IND,2005,Male,Lower Secondary,9028.0
+IND,2005,Male,No Education,10447.3
+IND,2005,Male,Post Secondary,7308.4
+IND,2005,Male,Primary,8067.8
+IND,2005,Male,Upper Secondary,17209.1
+IND,2020,Female,Incomplete Primary,2220.3
+IND,2020,Female,Lower Secondary,8347.9
+IND,2020,Female,No Education,7389.8
+IND,2020,Female,Post Secondary,11044.1
+IND,2020,Female,Primary,6474.4
+IND,2020,Female,Upper Secondary,23767.1
+IND,2020,Male,Incomplete Primary,2572.1
+IND,2020,Male,Lower Secondary,10416.0
+IND,2020,Male,No Education,5560.3
+IND,2020,Male,Post Secondary,12978.2
+IND,2020,Male,Primary,6670.3
+IND,2020,Male,Upper Secondary,27301.5
+IRL,2005,Female,Incomplete Primary,0.6
+IRL,2005,Female,Lower Secondary,10.0
+IRL,2005,Female,No Education,0.0
+IRL,2005,Female,Post Secondary,67.0
+IRL,2005,Female,Primary,3.2
+IRL,2005,Female,Upper Secondary,87.2
+IRL,2005,Male,Incomplete Primary,0.9
+IRL,2005,Male,Lower Secondary,15.0
+IRL,2005,Male,No Education,0.0
+IRL,2005,Male,Post Secondary,48.7
+IRL,2005,Male,Primary,3.6
+IRL,2005,Male,Upper Secondary,100.0
+IRL,2020,Female,Incomplete Primary,0.1
+IRL,2020,Female,Lower Secondary,5.6
+IRL,2020,Female,No Education,0.0
+IRL,2020,Female,Post Secondary,63.9
+IRL,2020,Female,Primary,0.9
+IRL,2020,Female,Upper Secondary,77.9
+IRL,2020,Male,Incomplete Primary,0.2
+IRL,2020,Male,Lower Secondary,8.3
+IRL,2020,Male,No Education,0.0
+IRL,2020,Male,Post Secondary,48.7
+IRL,2020,Male,Primary,0.9
+IRL,2020,Male,Upper Secondary,95.2
+IRN,2005,Female,Incomplete Primary,235.3
+IRN,2005,Female,Lower Secondary,977.1
+IRN,2005,Female,No Education,291.7
+IRN,2005,Female,Post Secondary,555.8
+IRN,2005,Female,Primary,743.0
+IRN,2005,Female,Upper Secondary,1443.8
+IRN,2005,Male,Incomplete Primary,145.3
+IRN,2005,Male,Lower Secondary,1207.3
+IRN,2005,Male,No Education,196.3
+IRN,2005,Male,Post Secondary,629.6
+IRN,2005,Male,Primary,758.8
+IRN,2005,Male,Upper Secondary,1360.2
+IRN,2020,Female,Incomplete Primary,86.6
+IRN,2020,Female,Lower Secondary,637.8
+IRN,2020,Female,No Education,85.6
+IRN,2020,Female,Post Secondary,578.3
+IRN,2020,Female,Primary,214.8
+IRN,2020,Female,Upper Secondary,1231.0
+IRN,2020,Male,Incomplete Primary,51.6
+IRN,2020,Male,Lower Secondary,815.8
+IRN,2020,Male,No Education,83.1
+IRN,2020,Male,Post Secondary,608.3
+IRN,2020,Male,Primary,246.9
+IRN,2020,Male,Upper Secondary,1101.8
+IRQ,2005,Female,Incomplete Primary,316.5
+IRQ,2005,Female,Lower Secondary,146.3
+IRQ,2005,Female,No Education,187.2
+IRQ,2005,Female,Post Secondary,111.4
+IRQ,2005,Female,Primary,358.7
+IRQ,2005,Female,Upper Secondary,159.2
+IRQ,2005,Male,Incomplete Primary,253.2
+IRQ,2005,Male,Lower Secondary,263.5
+IRQ,2005,Male,No Education,88.2
+IRQ,2005,Male,Post Secondary,98.5
+IRQ,2005,Male,Primary,387.8
+IRQ,2005,Male,Upper Secondary,221.7
+IRQ,2020,Female,Incomplete Primary,476.5
+IRQ,2020,Female,Lower Secondary,249.4
+IRQ,2020,Female,No Education,188.2
+IRQ,2020,Female,Post Secondary,269.5
+IRQ,2020,Female,Primary,277.0
+IRQ,2020,Female,Upper Secondary,477.3
+IRQ,2020,Male,Incomplete Primary,442.2
+IRQ,2020,Male,Lower Secondary,403.9
+IRQ,2020,Male,No Education,113.1
+IRQ,2020,Male,Post Secondary,176.5
+IRQ,2020,Male,Primary,414.8
+IRQ,2020,Male,Upper Secondary,448.9
+ISL,2005,Female,Incomplete Primary,0.0
+ISL,2005,Female,Lower Secondary,3.8
+ISL,2005,Female,No Education,0.0
+ISL,2005,Female,Post Secondary,0.8
+ISL,2005,Female,Primary,0.0
+ISL,2005,Female,Upper Secondary,6.0
+ISL,2005,Male,Incomplete Primary,0.0
+ISL,2005,Male,Lower Secondary,5.1
+ISL,2005,Male,No Education,0.0
+ISL,2005,Male,Post Secondary,0.7
+ISL,2005,Male,Primary,0.0
+ISL,2005,Male,Upper Secondary,5.3
+ISL,2020,Female,Incomplete Primary,0.0
+ISL,2020,Female,Lower Secondary,3.6
+ISL,2020,Female,No Education,0.0
+ISL,2020,Female,Post Secondary,1.1
+ISL,2020,Female,Primary,0.0
+ISL,2020,Female,Upper Secondary,7.8
+ISL,2020,Male,Incomplete Primary,0.0
+ISL,2020,Male,Lower Secondary,5.7
+ISL,2020,Male,No Education,0.0
+ISL,2020,Male,Post Secondary,0.9
+ISL,2020,Male,Primary,0.0
+ISL,2020,Male,Upper Secondary,6.7
+ISR,2005,Female,Incomplete Primary,4.2
+ISR,2005,Female,Lower Secondary,34.0
+ISR,2005,Female,No Education,2.3
+ISR,2005,Female,Post Secondary,98.0
+ISR,2005,Female,Primary,10.8
+ISR,2005,Female,Upper Secondary,120.7
+ISR,2005,Male,Incomplete Primary,12.9
+ISR,2005,Male,Lower Secondary,58.0
+ISR,2005,Male,No Education,1.8
+ISR,2005,Male,Post Secondary,57.4
+ISR,2005,Male,Primary,25.3
+ISR,2005,Male,Upper Secondary,125.6
+ISR,2020,Female,Incomplete Primary,9.4
+ISR,2020,Female,Lower Secondary,26.7
+ISR,2020,Female,No Education,0.9
+ISR,2020,Female,Post Secondary,50.6
+ISR,2020,Female,Primary,9.1
+ISR,2020,Female,Upper Secondary,210.2
+ISR,2020,Male,Incomplete Primary,8.9
+ISR,2020,Male,Lower Secondary,55.1
+ISR,2020,Male,No Education,1.4
+ISR,2020,Male,Post Secondary,32.3
+ISR,2020,Male,Primary,25.9
+ISR,2020,Male,Upper Secondary,195.3
+ITA,2005,Female,Incomplete Primary,7.6
+ITA,2005,Female,Lower Secondary,336.7
+ITA,2005,Female,No Education,2.8
+ITA,2005,Female,Post Secondary,143.8
+ITA,2005,Female,Primary,11.0
+ITA,2005,Female,Upper Secondary,1052.4
+ITA,2005,Male,Incomplete Primary,8.6
+ITA,2005,Male,Lower Secondary,497.1
+ITA,2005,Male,No Education,3.7
+ITA,2005,Male,Post Secondary,82.2
+ITA,2005,Male,Primary,15.1
+ITA,2005,Male,Upper Secondary,1009.4
+ITA,2020,Female,Incomplete Primary,0.4
+ITA,2020,Female,Lower Secondary,151.9
+ITA,2020,Female,No Education,0.1
+ITA,2020,Female,Post Secondary,178.5
+ITA,2020,Female,Primary,0.5
+ITA,2020,Female,Upper Secondary,1075.5
+ITA,2020,Male,Incomplete Primary,0.4
+ITA,2020,Male,Lower Secondary,274.9
+ITA,2020,Male,No Education,0.8
+ITA,2020,Male,Post Secondary,110.2
+ITA,2020,Male,Primary,0.5
+ITA,2020,Male,Upper Secondary,1162.2
+JAM,2005,Female,Incomplete Primary,0.5
+JAM,2005,Female,Lower Secondary,68.1
+JAM,2005,Female,No Education,0.3
+JAM,2005,Female,Post Secondary,33.5
+JAM,2005,Female,Primary,4.8
+JAM,2005,Female,Upper Secondary,22.3
+JAM,2005,Male,Incomplete Primary,1.4
+JAM,2005,Male,Lower Secondary,87.4
+JAM,2005,Male,No Education,0.5
+JAM,2005,Male,Post Secondary,19.1
+JAM,2005,Male,Primary,10.7
+JAM,2005,Male,Upper Secondary,14.0
+JAM,2020,Female,Incomplete Primary,0.2
+JAM,2020,Female,Lower Secondary,44.3
+JAM,2020,Female,No Education,0.2
+JAM,2020,Female,Post Secondary,46.9
+JAM,2020,Female,Primary,2.6
+JAM,2020,Female,Upper Secondary,34.6
+JAM,2020,Male,Incomplete Primary,0.7
+JAM,2020,Male,Lower Secondary,73.2
+JAM,2020,Male,No Education,0.4
+JAM,2020,Male,Post Secondary,26.0
+JAM,2020,Male,Primary,6.8
+JAM,2020,Male,Upper Secondary,26.3
+JOR,2005,Female,Incomplete Primary,23.3
+JOR,2005,Female,Lower Secondary,40.1
+JOR,2005,Female,No Education,21.7
+JOR,2005,Female,Post Secondary,35.2
+JOR,2005,Female,Primary,39.4
+JOR,2005,Female,Upper Secondary,90.1
+JOR,2005,Male,Incomplete Primary,24.1
+JOR,2005,Male,Lower Secondary,41.5
+JOR,2005,Male,No Education,22.4
+JOR,2005,Male,Post Secondary,37.2
+JOR,2005,Male,Primary,40.7
+JOR,2005,Male,Upper Secondary,92.3
+JOR,2020,Female,Incomplete Primary,20.1
+JOR,2020,Female,Lower Secondary,91.5
+JOR,2020,Female,No Education,17.1
+JOR,2020,Female,Post Secondary,86.6
+JOR,2020,Female,Primary,43.3
+JOR,2020,Female,Upper Secondary,221.6
+JOR,2020,Male,Incomplete Primary,21.7
+JOR,2020,Male,Lower Secondary,98.5
+JOR,2020,Male,No Education,18.4
+JOR,2020,Male,Post Secondary,91.7
+JOR,2020,Male,Primary,47.3
+JOR,2020,Male,Upper Secondary,240.2
+JPN,2005,Female,Incomplete Primary,0.0
+JPN,2005,Female,Lower Secondary,317.7
+JPN,2005,Female,No Education,2.6
+JPN,2005,Female,Post Secondary,1188.0
+JPN,2005,Female,Primary,0.5
+JPN,2005,Female,Upper Secondary,2093.6
+JPN,2005,Male,Incomplete Primary,0.0
+JPN,2005,Male,Lower Secondary,359.5
+JPN,2005,Male,No Education,2.9
+JPN,2005,Male,Post Secondary,907.9
+JPN,2005,Male,Primary,0.5
+JPN,2005,Male,Upper Secondary,2494.9
+JPN,2020,Female,Incomplete Primary,0.3
+JPN,2020,Female,Lower Secondary,233.6
+JPN,2020,Female,No Education,2.5
+JPN,2020,Female,Post Secondary,1143.2
+JPN,2020,Female,Primary,0.3
+JPN,2020,Female,Upper Secondary,1566.2
+JPN,2020,Male,Incomplete Primary,0.3
+JPN,2020,Male,Lower Secondary,249.3
+JPN,2020,Male,No Education,2.6
+JPN,2020,Male,Post Secondary,809.7
+JPN,2020,Male,Primary,0.3
+JPN,2020,Male,Upper Secondary,2016.3
+KAZ,2005,Female,Incomplete Primary,1.3
+KAZ,2005,Female,Lower Secondary,41.8
+KAZ,2005,Female,No Education,1.2
+KAZ,2005,Female,Post Secondary,298.9
+KAZ,2005,Female,Primary,2.7
+KAZ,2005,Female,Upper Secondary,351.2
+KAZ,2005,Male,Incomplete Primary,1.9
+KAZ,2005,Male,Lower Secondary,56.3
+KAZ,2005,Male,No Education,1.6
+KAZ,2005,Male,Post Secondary,221.4
+KAZ,2005,Male,Primary,4.4
+KAZ,2005,Male,Upper Secondary,399.5
+KAZ,2020,Female,Incomplete Primary,1.3
+KAZ,2020,Female,Lower Secondary,18.6
+KAZ,2020,Female,No Education,1.2
+KAZ,2020,Female,Post Secondary,151.7
+KAZ,2020,Female,Primary,1.6
+KAZ,2020,Female,Upper Secondary,401.9
+KAZ,2020,Male,Incomplete Primary,2.9
+KAZ,2020,Male,Lower Secondary,27.7
+KAZ,2020,Male,No Education,1.4
+KAZ,2020,Male,Post Secondary,117.5
+KAZ,2020,Male,Primary,2.6
+KAZ,2020,Male,Upper Secondary,437.5
+KEN,2005,Female,Incomplete Primary,195.2
+KEN,2005,Female,Lower Secondary,576.6
+KEN,2005,Female,No Education,219.9
+KEN,2005,Female,Post Secondary,152.0
+KEN,2005,Female,Primary,260.3
+KEN,2005,Female,Upper Secondary,383.8
+KEN,2005,Male,Incomplete Primary,216.2
+KEN,2005,Male,Lower Secondary,541.3
+KEN,2005,Male,No Education,173.7
+KEN,2005,Male,Post Secondary,158.9
+KEN,2005,Male,Primary,230.0
+KEN,2005,Male,Upper Secondary,464.2
+KEN,2020,Female,Incomplete Primary,368.0
+KEN,2020,Female,Lower Secondary,748.9
+KEN,2020,Female,No Education,225.0
+KEN,2020,Female,Post Secondary,145.7
+KEN,2020,Female,Primary,282.3
+KEN,2020,Female,Upper Secondary,680.7
+KEN,2020,Male,Incomplete Primary,362.6
+KEN,2020,Male,Lower Secondary,710.8
+KEN,2020,Male,No Education,225.4
+KEN,2020,Male,Post Secondary,124.0
+KEN,2020,Male,Primary,231.0
+KEN,2020,Male,Upper Secondary,699.9
+KGZ,2005,Female,Incomplete Primary,0.3
+KGZ,2005,Female,Lower Secondary,20.6
+KGZ,2005,Female,No Education,0.5
+KGZ,2005,Female,Post Secondary,62.3
+KGZ,2005,Female,Primary,1.6
+KGZ,2005,Female,Upper Secondary,170.8
+KGZ,2005,Male,Incomplete Primary,0.3
+KGZ,2005,Male,Lower Secondary,29.1
+KGZ,2005,Male,No Education,0.6
+KGZ,2005,Male,Post Secondary,44.3
+KGZ,2005,Male,Primary,2.4
+KGZ,2005,Male,Upper Secondary,171.4
+KGZ,2020,Female,Incomplete Primary,0.6
+KGZ,2020,Female,Lower Secondary,13.7
+KGZ,2020,Female,No Education,0.4
+KGZ,2020,Female,Post Secondary,25.8
+KGZ,2020,Female,Primary,1.8
+KGZ,2020,Female,Upper Secondary,223.5
+KGZ,2020,Male,Incomplete Primary,0.6
+KGZ,2020,Male,Lower Secondary,19.2
+KGZ,2020,Male,No Education,0.7
+KGZ,2020,Male,Post Secondary,17.9
+KGZ,2020,Male,Primary,2.2
+KGZ,2020,Male,Upper Secondary,232.4
+KHM,2005,Female,Incomplete Primary,164.7
+KHM,2005,Female,Lower Secondary,90.0
+KHM,2005,Female,No Education,157.7
+KHM,2005,Female,Post Secondary,15.2
+KHM,2005,Female,Primary,191.1
+KHM,2005,Female,Upper Secondary,49.5
+KHM,2005,Male,Incomplete Primary,138.0
+KHM,2005,Male,Lower Secondary,131.5
+KHM,2005,Male,No Education,101.8
+KHM,2005,Male,Post Secondary,37.3
+KHM,2005,Male,Primary,184.1
+KHM,2005,Male,Upper Secondary,90.0
+KHM,2020,Female,Incomplete Primary,150.4
+KHM,2020,Female,Lower Secondary,117.9
+KHM,2020,Female,No Education,65.8
+KHM,2020,Female,Post Secondary,19.9
+KHM,2020,Female,Primary,179.2
+KHM,2020,Female,Upper Secondary,129.9
+KHM,2020,Male,Incomplete Primary,142.1
+KHM,2020,Male,Lower Secondary,132.6
+KHM,2020,Male,No Education,57.9
+KHM,2020,Male,Post Secondary,42.4
+KHM,2020,Male,Primary,129.2
+KHM,2020,Male,Upper Secondary,129.1
+KIR,2005,Female,Incomplete Primary,0.4
+KIR,2005,Female,Lower Secondary,1.0
+KIR,2005,Female,No Education,0.3
+KIR,2005,Female,Post Secondary,0.0
+KIR,2005,Female,Primary,0.6
+KIR,2005,Female,Upper Secondary,2.3
+KIR,2005,Male,Incomplete Primary,0.4
+KIR,2005,Male,Lower Secondary,1.0
+KIR,2005,Male,No Education,0.4
+KIR,2005,Male,Post Secondary,0.0
+KIR,2005,Male,Primary,0.7
+KIR,2005,Male,Upper Secondary,1.9
+KIR,2020,Female,Incomplete Primary,0.2
+KIR,2020,Female,Lower Secondary,1.0
+KIR,2020,Female,No Education,0.1
+KIR,2020,Female,Post Secondary,0.1
+KIR,2020,Female,Primary,0.2
+KIR,2020,Female,Upper Secondary,4.4
+KIR,2020,Male,Incomplete Primary,0.4
+KIR,2020,Male,Lower Secondary,1.2
+KIR,2020,Male,No Education,0.3
+KIR,2020,Male,Post Secondary,0.1
+KIR,2020,Male,Primary,0.3
+KIR,2020,Male,Upper Secondary,3.5
+KOR,2005,Female,Incomplete Primary,0.3
+KOR,2005,Female,Lower Secondary,83.5
+KOR,2005,Female,No Education,1.8
+KOR,2005,Female,Post Secondary,646.2
+KOR,2005,Female,Primary,3.6
+KOR,2005,Female,Upper Secondary,1154.6
+KOR,2005,Male,Incomplete Primary,0.4
+KOR,2005,Male,Lower Secondary,99.3
+KOR,2005,Male,No Education,2.3
+KOR,2005,Male,Post Secondary,269.9
+KOR,2005,Male,Primary,5.3
+KOR,2005,Male,Upper Secondary,1672.8
+KOR,2020,Female,Incomplete Primary,0.1
+KOR,2020,Female,Lower Secondary,69.4
+KOR,2020,Female,No Education,0.6
+KOR,2020,Female,Post Secondary,643.7
+KOR,2020,Female,Primary,0.7
+KOR,2020,Female,Upper Secondary,900.4
+KOR,2020,Male,Incomplete Primary,0.2
+KOR,2020,Male,Lower Secondary,83.2
+KOR,2020,Male,No Education,0.8
+KOR,2020,Male,Post Secondary,266.0
+KOR,2020,Male,Primary,0.9
+KOR,2020,Male,Upper Secondary,1440.0
+KWT,2005,Female,Incomplete Primary,13.7
+KWT,2005,Female,Lower Secondary,34.2
+KWT,2005,Female,No Education,0.9
+KWT,2005,Female,Post Secondary,6.3
+KWT,2005,Female,Primary,5.3
+KWT,2005,Female,Upper Secondary,26.8
+KWT,2005,Male,Incomplete Primary,20.4
+KWT,2005,Male,Lower Secondary,53.8
+KWT,2005,Male,No Education,1.1
+KWT,2005,Male,Post Secondary,6.4
+KWT,2005,Male,Primary,8.7
+KWT,2005,Male,Upper Secondary,25.9
+KWT,2020,Female,Incomplete Primary,3.4
+KWT,2020,Female,Lower Secondary,39.4
+KWT,2020,Female,No Education,0.2
+KWT,2020,Female,Post Secondary,10.4
+KWT,2020,Female,Primary,5.6
+KWT,2020,Female,Upper Secondary,43.8
+KWT,2020,Male,Incomplete Primary,4.4
+KWT,2020,Male,Lower Secondary,60.6
+KWT,2020,Male,No Education,0.2
+KWT,2020,Male,Post Secondary,8.3
+KWT,2020,Male,Primary,14.6
+KWT,2020,Male,Upper Secondary,38.7
+LAO,2005,Female,Incomplete Primary,44.6
+LAO,2005,Female,Lower Secondary,29.2
+LAO,2005,Female,No Education,46.7
+LAO,2005,Female,Post Secondary,17.8
+LAO,2005,Female,Primary,116.6
+LAO,2005,Female,Upper Secondary,16.4
+LAO,2005,Male,Incomplete Primary,34.2
+LAO,2005,Male,Lower Secondary,43.1
+LAO,2005,Male,No Education,22.4
+LAO,2005,Male,Post Secondary,17.1
+LAO,2005,Male,Primary,114.1
+LAO,2005,Male,Upper Secondary,38.8
+LAO,2020,Female,Incomplete Primary,39.6
+LAO,2020,Female,Lower Secondary,51.4
+LAO,2020,Female,No Education,27.4
+LAO,2020,Female,Post Secondary,40.3
+LAO,2020,Female,Primary,120.0
+LAO,2020,Female,Upper Secondary,70.5
+LAO,2020,Male,Incomplete Primary,40.5
+LAO,2020,Male,Lower Secondary,59.9
+LAO,2020,Male,No Education,17.1
+LAO,2020,Male,Post Secondary,29.8
+LAO,2020,Male,Primary,118.9
+LAO,2020,Male,Upper Secondary,93.5
+LBN,2005,Female,Incomplete Primary,1.1
+LBN,2005,Female,Lower Secondary,56.0
+LBN,2005,Female,No Education,3.0
+LBN,2005,Female,Post Secondary,76.7
+LBN,2005,Female,Primary,27.8
+LBN,2005,Female,Upper Secondary,48.8
+LBN,2005,Male,Incomplete Primary,1.6
+LBN,2005,Male,Lower Secondary,59.3
+LBN,2005,Male,No Education,5.0
+LBN,2005,Male,Post Secondary,66.9
+LBN,2005,Male,Primary,41.9
+LBN,2005,Male,Upper Secondary,48.3
+LBN,2020,Female,Incomplete Primary,1.3
+LBN,2020,Female,Lower Secondary,27.6
+LBN,2020,Female,No Education,2.9
+LBN,2020,Female,Post Secondary,98.8
+LBN,2020,Female,Primary,19.4
+LBN,2020,Female,Upper Secondary,76.2
+LBN,2020,Male,Incomplete Primary,2.9
+LBN,2020,Male,Lower Secondary,39.2
+LBN,2020,Male,No Education,2.7
+LBN,2020,Male,Post Secondary,71.0
+LBN,2020,Male,Primary,30.7
+LBN,2020,Male,Upper Secondary,82.0
+LBR,2005,Female,Incomplete Primary,17.1
+LBR,2005,Female,Lower Secondary,18.3
+LBR,2005,Female,No Education,75.9
+LBR,2005,Female,Post Secondary,0.7
+LBR,2005,Female,Primary,19.9
+LBR,2005,Female,Upper Secondary,14.9
+LBR,2005,Male,Incomplete Primary,16.5
+LBR,2005,Male,Lower Secondary,29.9
+LBR,2005,Male,No Education,44.3
+LBR,2005,Male,Post Secondary,0.9
+LBR,2005,Male,Primary,27.2
+LBR,2005,Male,Upper Secondary,26.0
+LBR,2020,Female,Incomplete Primary,46.7
+LBR,2020,Female,Lower Secondary,49.9
+LBR,2020,Female,No Education,48.6
+LBR,2020,Female,Post Secondary,0.6
+LBR,2020,Female,Primary,49.0
+LBR,2020,Female,Upper Secondary,26.1
+LBR,2020,Male,Incomplete Primary,63.2
+LBR,2020,Male,Lower Secondary,49.2
+LBR,2020,Male,No Education,44.6
+LBR,2020,Male,Post Secondary,0.7
+LBR,2020,Male,Primary,37.5
+LBR,2020,Male,Upper Secondary,27.2
+LBY,2020,Female,Incomplete Primary,17.3
+LBY,2020,Female,Lower Secondary,59.6
+LBY,2020,Female,No Education,14.3
+LBY,2020,Female,Post Secondary,54.2
+LBY,2020,Female,Primary,18.9
+LBY,2020,Female,Upper Secondary,102.0
+LBY,2020,Male,Incomplete Primary,19.5
+LBY,2020,Male,Lower Secondary,59.2
+LBY,2020,Male,No Education,7.6
+LBY,2020,Male,Post Secondary,56.7
+LBY,2020,Male,Primary,21.1
+LBY,2020,Male,Upper Secondary,111.9
+LCA,2005,Female,Incomplete Primary,0.1
+LCA,2005,Female,Lower Secondary,0.9
+LCA,2005,Female,No Education,0.1
+LCA,2005,Female,Post Secondary,1.6
+LCA,2005,Female,Primary,1.2
+LCA,2005,Female,Upper Secondary,3.8
+LCA,2005,Male,Incomplete Primary,0.1
+LCA,2005,Male,Lower Secondary,1.0
+LCA,2005,Male,No Education,0.2
+LCA,2005,Male,Post Secondary,1.0
+LCA,2005,Male,Primary,2.1
+LCA,2005,Male,Upper Secondary,3.2
+LCA,2020,Female,Incomplete Primary,0.0
+LCA,2020,Female,Lower Secondary,0.6
+LCA,2020,Female,No Education,0.1
+LCA,2020,Female,Post Secondary,2.2
+LCA,2020,Female,Primary,0.4
+LCA,2020,Female,Upper Secondary,4.3
+LCA,2020,Male,Incomplete Primary,0.0
+LCA,2020,Male,Lower Secondary,0.9
+LCA,2020,Male,No Education,0.2
+LCA,2020,Male,Post Secondary,1.4
+LCA,2020,Male,Primary,1.0
+LCA,2020,Male,Upper Secondary,4.3
+LKA,2005,Female,Incomplete Primary,13.0
+LKA,2005,Female,Lower Secondary,235.2
+LKA,2005,Female,No Education,51.6
+LKA,2005,Female,Post Secondary,255.6
+LKA,2005,Female,Primary,50.0
+LKA,2005,Female,Upper Secondary,290.8
+LKA,2005,Male,Incomplete Primary,17.3
+LKA,2005,Male,Lower Secondary,264.2
+LKA,2005,Male,No Education,63.9
+LKA,2005,Male,Post Secondary,190.7
+LKA,2005,Male,Primary,82.1
+LKA,2005,Male,Upper Secondary,282.9
+LKA,2020,Female,Incomplete Primary,5.8
+LKA,2020,Female,Lower Secondary,139.6
+LKA,2020,Female,No Education,14.4
+LKA,2020,Female,Post Secondary,308.2
+LKA,2020,Female,Primary,17.2
+LKA,2020,Female,Upper Secondary,292.8
+LKA,2020,Male,Incomplete Primary,7.1
+LKA,2020,Male,Lower Secondary,181.9
+LKA,2020,Male,No Education,20.9
+LKA,2020,Male,Post Secondary,224.8
+LKA,2020,Male,Primary,49.4
+LKA,2020,Male,Upper Secondary,310.8
+LSO,2005,Female,Incomplete Primary,16.9
+LSO,2005,Female,Lower Secondary,22.6
+LSO,2005,Female,No Education,1.8
+LSO,2005,Female,Post Secondary,5.1
+LSO,2005,Female,Primary,44.7
+LSO,2005,Female,Upper Secondary,15.6
+LSO,2005,Male,Incomplete Primary,33.2
+LSO,2005,Male,Lower Secondary,13.7
+LSO,2005,Male,No Education,13.2
+LSO,2005,Male,Post Secondary,4.3
+LSO,2005,Male,Primary,25.9
+LSO,2005,Male,Upper Secondary,13.1
+LSO,2020,Female,Incomplete Primary,15.1
+LSO,2020,Female,Lower Secondary,27.3
+LSO,2020,Female,No Education,0.8
+LSO,2020,Female,Post Secondary,8.7
+LSO,2020,Female,Primary,28.6
+LSO,2020,Female,Upper Secondary,28.4
+LSO,2020,Male,Incomplete Primary,30.5
+LSO,2020,Male,Lower Secondary,16.6
+LSO,2020,Male,No Education,4.1
+LSO,2020,Male,Post Secondary,5.9
+LSO,2020,Male,Primary,31.3
+LSO,2020,Male,Upper Secondary,20.1
+LTU,2005,Female,Incomplete Primary,0.6
+LTU,2005,Female,Lower Secondary,10.9
+LTU,2005,Female,No Education,0.3
+LTU,2005,Female,Post Secondary,31.7
+LTU,2005,Female,Primary,0.8
+LTU,2005,Female,Upper Secondary,72.8
+LTU,2005,Male,Incomplete Primary,0.9
+LTU,2005,Male,Lower Secondary,19.8
+LTU,2005,Male,No Education,0.4
+LTU,2005,Male,Post Secondary,23.1
+LTU,2005,Male,Primary,0.3
+LTU,2005,Male,Upper Secondary,72.7
+LTU,2020,Female,Incomplete Primary,0.3
+LTU,2020,Female,Lower Secondary,3.4
+LTU,2020,Female,No Education,0.1
+LTU,2020,Female,Post Secondary,22.9
+LTU,2020,Female,Primary,0.7
+LTU,2020,Female,Upper Secondary,47.3
+LTU,2020,Male,Incomplete Primary,0.0
+LTU,2020,Male,Lower Secondary,9.1
+LTU,2020,Male,No Education,0.1
+LTU,2020,Male,Post Secondary,18.5
+LTU,2020,Male,Primary,0.0
+LTU,2020,Male,Upper Secondary,53.0
+LUX,2005,Female,Incomplete Primary,0.0
+LUX,2005,Female,Lower Secondary,1.7
+LUX,2005,Female,No Education,0.0
+LUX,2005,Female,Post Secondary,2.7
+LUX,2005,Female,Primary,0.7
+LUX,2005,Female,Upper Secondary,8.4
+LUX,2005,Male,Incomplete Primary,0.0
+LUX,2005,Male,Lower Secondary,2.7
+LUX,2005,Male,No Education,0.0
+LUX,2005,Male,Post Secondary,2.0
+LUX,2005,Male,Primary,0.8
+LUX,2005,Male,Upper Secondary,8.6
+LUX,2020,Female,Incomplete Primary,0.0
+LUX,2020,Female,Lower Secondary,1.5
+LUX,2020,Female,No Education,0.0
+LUX,2020,Female,Post Secondary,4.7
+LUX,2020,Female,Primary,0.2
+LUX,2020,Female,Upper Secondary,12.3
+LUX,2020,Male,Incomplete Primary,0.0
+LUX,2020,Male,Lower Secondary,3.0
+LUX,2020,Male,No Education,0.0
+LUX,2020,Male,Post Secondary,3.2
+LUX,2020,Male,Primary,0.3
+LUX,2020,Male,Upper Secondary,13.2
+LVA,2005,Female,Incomplete Primary,0.3
+LVA,2005,Female,Lower Secondary,11.2
+LVA,2005,Female,No Education,0.1
+LVA,2005,Female,Post Secondary,16.8
+LVA,2005,Female,Primary,0.6
+LVA,2005,Female,Upper Secondary,52.6
+LVA,2005,Male,Incomplete Primary,0.4
+LVA,2005,Male,Lower Secondary,19.7
+LVA,2005,Male,No Education,0.1
+LVA,2005,Male,Post Secondary,8.1
+LVA,2005,Male,Primary,1.2
+LVA,2005,Male,Upper Secondary,54.0
+LVA,2020,Female,Incomplete Primary,0.2
+LVA,2020,Female,Lower Secondary,3.9
+LVA,2020,Female,No Education,0.0
+LVA,2020,Female,Post Secondary,9.9
+LVA,2020,Female,Primary,0.5
+LVA,2020,Female,Upper Secondary,25.7
+LVA,2020,Male,Incomplete Primary,0.2
+LVA,2020,Male,Lower Secondary,8.4
+LVA,2020,Male,No Education,0.1
+LVA,2020,Male,Post Secondary,5.2
+LVA,2020,Male,Primary,0.4
+LVA,2020,Male,Upper Secondary,29.5
+MAC,2005,Female,Incomplete Primary,0.3
+MAC,2005,Female,Lower Secondary,4.4
+MAC,2005,Female,No Education,0.1
+MAC,2005,Female,Post Secondary,3.7
+MAC,2005,Female,Primary,1.7
+MAC,2005,Female,Upper Secondary,10.4
+MAC,2005,Male,Incomplete Primary,0.2
+MAC,2005,Male,Lower Secondary,3.1
+MAC,2005,Male,No Education,0.1
+MAC,2005,Male,Post Secondary,4.0
+MAC,2005,Male,Primary,1.3
+MAC,2005,Male,Upper Secondary,10.2
+MAC,2020,Female,Incomplete Primary,0.2
+MAC,2020,Female,Lower Secondary,3.2
+MAC,2020,Female,No Education,0.1
+MAC,2020,Female,Post Secondary,5.9
+MAC,2020,Female,Primary,1.6
+MAC,2020,Female,Upper Secondary,13.3
+MAC,2020,Male,Incomplete Primary,0.1
+MAC,2020,Male,Lower Secondary,1.7
+MAC,2020,Male,No Education,0.1
+MAC,2020,Male,Post Secondary,6.8
+MAC,2020,Male,Primary,0.8
+MAC,2020,Male,Upper Secondary,13.1
+MAR,2005,Female,Incomplete Primary,200.6
+MAR,2005,Female,Lower Secondary,240.3
+MAR,2005,Female,No Education,561.5
+MAR,2005,Female,Post Secondary,132.0
+MAR,2005,Female,Primary,239.0
+MAR,2005,Female,Upper Secondary,147.7
+MAR,2005,Male,Incomplete Primary,241.2
+MAR,2005,Male,Lower Secondary,312.2
+MAR,2005,Male,No Education,285.0
+MAR,2005,Male,Post Secondary,134.1
+MAR,2005,Male,Primary,347.9
+MAR,2005,Male,Upper Secondary,185.0
+MAR,2020,Female,Incomplete Primary,196.8
+MAR,2020,Female,Lower Secondary,263.4
+MAR,2020,Female,No Education,71.8
+MAR,2020,Female,Post Secondary,294.2
+MAR,2020,Female,Primary,224.9
+MAR,2020,Female,Upper Secondary,377.1
+MAR,2020,Male,Incomplete Primary,171.1
+MAR,2020,Male,Lower Secondary,352.6
+MAR,2020,Male,No Education,39.9
+MAR,2020,Male,Post Secondary,251.4
+MAR,2020,Male,Primary,256.2
+MAR,2020,Male,Upper Secondary,393.2
+MDA,2005,Female,Incomplete Primary,0.8
+MDA,2005,Female,Lower Secondary,55.2
+MDA,2005,Female,No Education,0.2
+MDA,2005,Female,Post Secondary,22.2
+MDA,2005,Female,Primary,3.7
+MDA,2005,Female,Upper Secondary,97.5
+MDA,2005,Male,Incomplete Primary,1.1
+MDA,2005,Male,Lower Secondary,71.5
+MDA,2005,Male,No Education,0.2
+MDA,2005,Male,Post Secondary,14.7
+MDA,2005,Male,Primary,4.5
+MDA,2005,Male,Upper Secondary,88.6
+MDA,2020,Female,Incomplete Primary,0.0
+MDA,2020,Female,Lower Secondary,16.2
+MDA,2020,Female,No Education,0.1
+MDA,2020,Female,Post Secondary,14.3
+MDA,2020,Female,Primary,1.5
+MDA,2020,Female,Upper Secondary,58.2
+MDA,2020,Male,Incomplete Primary,0.0
+MDA,2020,Male,Lower Secondary,24.2
+MDA,2020,Male,No Education,0.1
+MDA,2020,Male,Post Secondary,8.9
+MDA,2020,Male,Primary,1.8
+MDA,2020,Male,Upper Secondary,56.9
+MDG,2005,Female,Incomplete Primary,351.6
+MDG,2005,Female,Lower Secondary,41.9
+MDG,2005,Female,No Education,181.7
+MDG,2005,Female,Post Secondary,16.9
+MDG,2005,Female,Primary,181.8
+MDG,2005,Female,Upper Secondary,25.7
+MDG,2005,Male,Incomplete Primary,371.6
+MDG,2005,Male,Lower Secondary,68.6
+MDG,2005,Male,No Education,161.0
+MDG,2005,Male,Post Secondary,20.2
+MDG,2005,Male,Primary,157.8
+MDG,2005,Male,Upper Secondary,34.3
+MDG,2020,Female,Incomplete Primary,459.9
+MDG,2020,Female,Lower Secondary,198.8
+MDG,2020,Female,No Education,164.1
+MDG,2020,Female,Post Secondary,39.8
+MDG,2020,Female,Primary,317.0
+MDG,2020,Female,Upper Secondary,153.9
+MDG,2020,Male,Incomplete Primary,490.2
+MDG,2020,Male,Lower Secondary,230.1
+MDG,2020,Male,No Education,166.8
+MDG,2020,Male,Post Secondary,32.7
+MDG,2020,Male,Primary,320.0
+MDG,2020,Male,Upper Secondary,110.8
+MDV,2005,Female,Incomplete Primary,0.5
+MDV,2005,Female,Lower Secondary,7.3
+MDV,2005,Female,No Education,0.3
+MDV,2005,Female,Post Secondary,1.9
+MDV,2005,Female,Primary,4.7
+MDV,2005,Female,Upper Secondary,2.3
+MDV,2005,Male,Incomplete Primary,0.6
+MDV,2005,Male,Lower Secondary,6.9
+MDV,2005,Male,No Education,0.4
+MDV,2005,Male,Post Secondary,1.5
+MDV,2005,Male,Primary,4.4
+MDV,2005,Male,Upper Secondary,3.4
+MDV,2020,Female,Incomplete Primary,0.2
+MDV,2020,Female,Lower Secondary,9.5
+MDV,2020,Female,No Education,0.1
+MDV,2020,Female,Post Secondary,3.8
+MDV,2020,Female,Primary,0.7
+MDV,2020,Female,Upper Secondary,4.9
+MDV,2020,Male,Incomplete Primary,0.5
+MDV,2020,Male,Lower Secondary,12.8
+MDV,2020,Male,No Education,0.1
+MDV,2020,Male,Post Secondary,2.8
+MDV,2020,Male,Primary,2.7
+MDV,2020,Male,Upper Secondary,5.8
+MEX,2005,Female,Incomplete Primary,246.7
+MEX,2005,Female,Lower Secondary,1669.1
+MEX,2005,Female,No Education,127.5
+MEX,2005,Female,Post Secondary,488.4
+MEX,2005,Female,Primary,716.9
+MEX,2005,Female,Upper Secondary,1679.9
+MEX,2005,Male,Incomplete Primary,255.3
+MEX,2005,Male,Lower Secondary,1544.9
+MEX,2005,Male,No Education,118.3
+MEX,2005,Male,Post Secondary,390.5
+MEX,2005,Male,Primary,699.1
+MEX,2005,Male,Upper Secondary,1632.2
+MEX,2020,Female,Incomplete Primary,82.1
+MEX,2020,Female,Lower Secondary,1526.3
+MEX,2020,Female,No Education,52.2
+MEX,2020,Female,Post Secondary,725.8
+MEX,2020,Female,Primary,432.2
+MEX,2020,Female,Upper Secondary,2482.8
+MEX,2020,Male,Incomplete Primary,109.3
+MEX,2020,Male,Lower Secondary,1563.0
+MEX,2020,Male,No Education,61.0
+MEX,2020,Male,Post Secondary,598.0
+MEX,2020,Male,Primary,487.9
+MEX,2020,Male,Upper Secondary,2436.7
+MKD,2005,Female,Incomplete Primary,2.1
+MKD,2005,Female,Lower Secondary,14.0
+MKD,2005,Female,No Education,1.2
+MKD,2005,Female,Post Secondary,19.9
+MKD,2005,Female,Primary,2.1
+MKD,2005,Female,Upper Secondary,43.6
+MKD,2005,Male,Incomplete Primary,1.8
+MKD,2005,Male,Lower Secondary,12.6
+MKD,2005,Male,No Education,0.6
+MKD,2005,Male,Post Secondary,9.4
+MKD,2005,Male,Primary,1.8
+MKD,2005,Male,Upper Secondary,60.2
+MKD,2020,Female,Incomplete Primary,1.8
+MKD,2020,Female,Lower Secondary,5.9
+MKD,2020,Female,No Education,0.3
+MKD,2020,Female,Post Secondary,6.6
+MKD,2020,Female,Primary,0.8
+MKD,2020,Female,Upper Secondary,52.9
+MKD,2020,Male,Incomplete Primary,0.4
+MKD,2020,Male,Lower Secondary,5.1
+MKD,2020,Male,No Education,0.2
+MKD,2020,Male,Post Secondary,2.9
+MKD,2020,Male,Primary,0.9
+MKD,2020,Male,Upper Secondary,64.5
+MLI,2005,Female,Incomplete Primary,56.8
+MLI,2005,Female,Lower Secondary,21.1
+MLI,2005,Female,No Education,470.6
+MLI,2005,Female,Post Secondary,10.5
+MLI,2005,Female,Primary,30.6
+MLI,2005,Female,Upper Secondary,18.6
+MLI,2005,Male,Incomplete Primary,69.7
+MLI,2005,Male,Lower Secondary,42.7
+MLI,2005,Male,No Education,405.1
+MLI,2005,Male,Post Secondary,32.2
+MLI,2005,Male,Primary,44.9
+MLI,2005,Male,Upper Secondary,34.9
+MLI,2020,Female,Incomplete Primary,130.1
+MLI,2020,Female,Lower Secondary,101.1
+MLI,2020,Female,No Education,451.7
+MLI,2020,Female,Post Secondary,27.1
+MLI,2020,Female,Primary,77.2
+MLI,2020,Female,Upper Secondary,83.2
+MLI,2020,Male,Incomplete Primary,150.1
+MLI,2020,Male,Lower Secondary,156.3
+MLI,2020,Male,No Education,331.2
+MLI,2020,Male,Post Secondary,62.2
+MLI,2020,Male,Primary,87.2
+MLI,2020,Male,Upper Secondary,109.2
+MLT,2005,Female,Incomplete Primary,0.0
+MLT,2005,Female,Lower Secondary,5.3
+MLT,2005,Female,No Education,0.0
+MLT,2005,Female,Post Secondary,4.1
+MLT,2005,Female,Primary,0.0
+MLT,2005,Female,Upper Secondary,5.1
+MLT,2005,Male,Incomplete Primary,0.0
+MLT,2005,Male,Lower Secondary,6.9
+MLT,2005,Male,No Education,0.0
+MLT,2005,Male,Post Secondary,3.5
+MLT,2005,Male,Primary,0.0
+MLT,2005,Male,Upper Secondary,4.9
+MLT,2020,Female,Incomplete Primary,0.0
+MLT,2020,Female,Lower Secondary,2.0
+MLT,2020,Female,No Education,0.0
+MLT,2020,Female,Post Secondary,5.8
+MLT,2020,Female,Primary,0.0
+MLT,2020,Female,Upper Secondary,6.9
+MLT,2020,Male,Incomplete Primary,0.0
+MLT,2020,Male,Lower Secondary,4.3
+MLT,2020,Male,No Education,0.0
+MLT,2020,Male,Post Secondary,5.7
+MLT,2020,Male,Primary,0.0
+MLT,2020,Male,Upper Secondary,7.7
+MMR,2005,Female,Incomplete Primary,518.6
+MMR,2005,Female,Lower Secondary,265.1
+MMR,2005,Female,No Education,240.4
+MMR,2005,Female,Post Secondary,206.1
+MMR,2005,Female,Primary,811.9
+MMR,2005,Female,Upper Secondary,222.8
+MMR,2005,Male,Incomplete Primary,458.5
+MMR,2005,Male,Lower Secondary,358.7
+MMR,2005,Male,No Education,210.5
+MMR,2005,Male,Post Secondary,117.6
+MMR,2005,Male,Primary,914.9
+MMR,2005,Male,Upper Secondary,276.7
+MMR,2020,Female,Incomplete Primary,297.2
+MMR,2020,Female,Lower Secondary,362.1
+MMR,2020,Female,No Education,133.0
+MMR,2020,Female,Post Secondary,328.3
+MMR,2020,Female,Primary,692.6
+MMR,2020,Female,Upper Secondary,386.0
+MMR,2020,Male,Incomplete Primary,311.3
+MMR,2020,Male,Lower Secondary,464.9
+MMR,2020,Male,No Education,141.1
+MMR,2020,Male,Post Secondary,203.1
+MMR,2020,Male,Primary,702.4
+MMR,2020,Male,Upper Secondary,456.7
+MNE,2005,Female,Incomplete Primary,0.3
+MNE,2005,Female,Lower Secondary,2.6
+MNE,2005,Female,No Education,0.1
+MNE,2005,Female,Post Secondary,3.3
+MNE,2005,Female,Primary,0.4
+MNE,2005,Female,Upper Secondary,18.9
+MNE,2005,Male,Incomplete Primary,0.2
+MNE,2005,Male,Lower Secondary,2.5
+MNE,2005,Male,No Education,0.1
+MNE,2005,Male,Post Secondary,2.0
+MNE,2005,Male,Primary,0.3
+MNE,2005,Male,Upper Secondary,20.5
+MNE,2020,Female,Incomplete Primary,0.0
+MNE,2020,Female,Lower Secondary,0.8
+MNE,2020,Female,No Education,0.1
+MNE,2020,Female,Post Secondary,3.6
+MNE,2020,Female,Primary,0.2
+MNE,2020,Female,Upper Secondary,15.3
+MNE,2020,Male,Incomplete Primary,0.0
+MNE,2020,Male,Lower Secondary,0.9
+MNE,2020,Male,No Education,0.2
+MNE,2020,Male,Post Secondary,2.0
+MNE,2020,Male,Primary,0.2
+MNE,2020,Male,Upper Secondary,17.7
+MNG,2005,Female,Incomplete Primary,1.2
+MNG,2005,Female,Lower Secondary,17.4
+MNG,2005,Female,No Education,2.2
+MNG,2005,Female,Post Secondary,36.1
+MNG,2005,Female,Primary,7.5
+MNG,2005,Female,Upper Secondary,65.5
+MNG,2005,Male,Incomplete Primary,2.6
+MNG,2005,Male,Lower Secondary,24.7
+MNG,2005,Male,No Education,3.6
+MNG,2005,Male,Post Secondary,20.3
+MNG,2005,Male,Primary,14.3
+MNG,2005,Male,Upper Secondary,67.2
+MNG,2020,Female,Incomplete Primary,0.6
+MNG,2020,Female,Lower Secondary,6.3
+MNG,2020,Female,No Education,1.7
+MNG,2020,Female,Post Secondary,42.5
+MNG,2020,Female,Primary,4.5
+MNG,2020,Female,Upper Secondary,59.9
+MNG,2020,Male,Incomplete Primary,1.8
+MNG,2020,Male,Lower Secondary,10.6
+MNG,2020,Male,No Education,3.0
+MNG,2020,Male,Post Secondary,23.0
+MNG,2020,Male,Primary,8.3
+MNG,2020,Male,Upper Secondary,72.2
+MOZ,2005,Female,Incomplete Primary,148.0
+MOZ,2005,Female,Lower Secondary,60.3
+MOZ,2005,Female,No Education,538.7
+MOZ,2005,Female,Post Secondary,8.7
+MOZ,2005,Female,Primary,81.6
+MOZ,2005,Female,Upper Secondary,48.3
+MOZ,2005,Male,Incomplete Primary,176.0
+MOZ,2005,Male,Lower Secondary,106.6
+MOZ,2005,Male,No Education,329.0
+MOZ,2005,Male,Post Secondary,15.1
+MOZ,2005,Male,Primary,143.3
+MOZ,2005,Male,Upper Secondary,88.2
+MOZ,2020,Female,Incomplete Primary,303.6
+MOZ,2020,Female,Lower Secondary,160.9
+MOZ,2020,Female,No Education,583.0
+MOZ,2020,Female,Post Secondary,14.2
+MOZ,2020,Female,Primary,239.3
+MOZ,2020,Female,Upper Secondary,130.1
+MOZ,2020,Male,Incomplete Primary,303.9
+MOZ,2020,Male,Lower Secondary,201.4
+MOZ,2020,Male,No Education,452.3
+MOZ,2020,Male,Post Secondary,17.1
+MOZ,2020,Male,Primary,268.7
+MOZ,2020,Male,Upper Secondary,173.9
+MRT,2020,Female,Incomplete Primary,19.4
+MRT,2020,Female,Lower Secondary,38.6
+MRT,2020,Female,No Education,90.2
+MRT,2020,Female,Post Secondary,6.6
+MRT,2020,Female,Primary,34.4
+MRT,2020,Female,Upper Secondary,16.5
+MRT,2020,Male,Incomplete Primary,18.3
+MRT,2020,Male,Lower Secondary,42.0
+MRT,2020,Male,No Education,79.4
+MRT,2020,Male,Post Secondary,7.0
+MRT,2020,Male,Primary,25.4
+MRT,2020,Male,Upper Secondary,19.9
+MTQ,2005,Female,Incomplete Primary,0.1
+MTQ,2005,Female,Lower Secondary,1.3
+MTQ,2005,Female,No Education,0.1
+MTQ,2005,Female,Post Secondary,3.8
+MTQ,2005,Female,Primary,0.7
+MTQ,2005,Female,Upper Secondary,6.0
+MTQ,2005,Male,Incomplete Primary,0.2
+MTQ,2005,Male,Lower Secondary,1.8
+MTQ,2005,Male,No Education,0.1
+MTQ,2005,Male,Post Secondary,2.1
+MTQ,2005,Male,Primary,1.2
+MTQ,2005,Male,Upper Secondary,6.6
+MTQ,2020,Female,Incomplete Primary,0.0
+MTQ,2020,Female,Lower Secondary,1.6
+MTQ,2020,Female,No Education,0.0
+MTQ,2020,Female,Post Secondary,2.2
+MTQ,2020,Female,Primary,0.6
+MTQ,2020,Female,Upper Secondary,6.7
+MTQ,2020,Male,Incomplete Primary,0.0
+MTQ,2020,Male,Lower Secondary,1.9
+MTQ,2020,Male,No Education,0.0
+MTQ,2020,Male,Post Secondary,1.2
+MTQ,2020,Male,Primary,1.1
+MTQ,2020,Male,Upper Secondary,7.6
+MUS,2005,Female,Incomplete Primary,5.8
+MUS,2005,Female,Lower Secondary,8.2
+MUS,2005,Female,No Education,0.3
+MUS,2005,Female,Post Secondary,2.3
+MUS,2005,Female,Primary,10.5
+MUS,2005,Female,Upper Secondary,25.4
+MUS,2005,Male,Incomplete Primary,8.0
+MUS,2005,Male,Lower Secondary,8.7
+MUS,2005,Male,No Education,0.3
+MUS,2005,Male,Post Secondary,1.6
+MUS,2005,Male,Primary,11.8
+MUS,2005,Male,Upper Secondary,23.0
+MUS,2020,Female,Incomplete Primary,0.8
+MUS,2020,Female,Lower Secondary,5.0
+MUS,2020,Female,No Education,0.1
+MUS,2020,Female,Post Secondary,4.2
+MUS,2020,Female,Primary,4.3
+MUS,2020,Female,Upper Secondary,33.2
+MUS,2020,Male,Incomplete Primary,1.4
+MUS,2020,Male,Lower Secondary,7.0
+MUS,2020,Male,No Education,0.1
+MUS,2020,Male,Post Secondary,2.5
+MUS,2020,Male,Primary,7.0
+MUS,2020,Male,Upper Secondary,29.9
+MWI,2005,Female,Incomplete Primary,163.2
+MWI,2005,Female,Lower Secondary,153.8
+MWI,2005,Female,No Education,146.2
+MWI,2005,Female,Post Secondary,5.1
+MWI,2005,Female,Primary,122.7
+MWI,2005,Female,Upper Secondary,68.0
+MWI,2005,Male,Incomplete Primary,117.5
+MWI,2005,Male,Lower Secondary,178.1
+MWI,2005,Male,No Education,77.3
+MWI,2005,Male,Post Secondary,11.4
+MWI,2005,Male,Primary,86.9
+MWI,2005,Male,Upper Secondary,111.2
+MWI,2020,Female,Incomplete Primary,215.4
+MWI,2020,Female,Lower Secondary,298.7
+MWI,2020,Female,No Education,68.6
+MWI,2020,Female,Post Secondary,11.3
+MWI,2020,Female,Primary,163.4
+MWI,2020,Female,Upper Secondary,151.6
+MWI,2020,Male,Incomplete Primary,101.3
+MWI,2020,Male,Lower Secondary,342.1
+MWI,2020,Male,No Education,62.1
+MWI,2020,Male,Post Secondary,19.2
+MWI,2020,Male,Primary,81.6
+MWI,2020,Male,Upper Secondary,259.4
+MYS,2005,Female,Incomplete Primary,22.6
+MYS,2005,Female,Lower Secondary,114.3
+MYS,2005,Female,No Education,35.6
+MYS,2005,Female,Post Secondary,294.2
+MYS,2005,Female,Primary,38.7
+MYS,2005,Female,Upper Secondary,643.1
+MYS,2005,Male,Incomplete Primary,27.7
+MYS,2005,Male,Lower Secondary,150.9
+MYS,2005,Male,No Education,46.9
+MYS,2005,Male,Post Secondary,282.5
+MYS,2005,Male,Primary,49.1
+MYS,2005,Male,Upper Secondary,695.0
+MYS,2020,Female,Incomplete Primary,8.3
+MYS,2020,Female,Lower Secondary,68.8
+MYS,2020,Female,No Education,17.7
+MYS,2020,Female,Post Secondary,484.4
+MYS,2020,Female,Primary,11.9
+MYS,2020,Female,Upper Secondary,800.6
+MYS,2020,Male,Incomplete Primary,10.9
+MYS,2020,Male,Lower Secondary,93.2
+MYS,2020,Male,No Education,20.7
+MYS,2020,Male,Post Secondary,450.4
+MYS,2020,Male,Primary,14.9
+MYS,2020,Male,Upper Secondary,875.9
+MYT,2020,Female,Incomplete Primary,0.0
+MYT,2020,Female,Lower Secondary,2.4
+MYT,2020,Female,No Education,0.1
+MYT,2020,Female,Post Secondary,2.0
+MYT,2020,Female,Primary,0.6
+MYT,2020,Female,Upper Secondary,6.4
+MYT,2020,Male,Incomplete Primary,0.0
+MYT,2020,Male,Lower Secondary,1.7
+MYT,2020,Male,No Education,0.0
+MYT,2020,Male,Post Secondary,0.8
+MYT,2020,Male,Primary,0.9
+MYT,2020,Male,Upper Secondary,4.9
+NAM,2005,Female,Incomplete Primary,10.8
+NAM,2005,Female,Lower Secondary,24.1
+NAM,2005,Female,No Education,4.7
+NAM,2005,Female,Post Secondary,4.0
+NAM,2005,Female,Primary,22.7
+NAM,2005,Female,Upper Secondary,26.9
+NAM,2005,Male,Incomplete Primary,14.6
+NAM,2005,Male,Lower Secondary,22.4
+NAM,2005,Male,No Education,7.3
+NAM,2005,Male,Post Secondary,2.9
+NAM,2005,Male,Primary,20.0
+NAM,2005,Male,Upper Secondary,23.8
+NAM,2020,Female,Incomplete Primary,17.1
+NAM,2020,Female,Lower Secondary,26.3
+NAM,2020,Female,No Education,2.2
+NAM,2020,Female,Post Secondary,6.4
+NAM,2020,Female,Primary,23.5
+NAM,2020,Female,Upper Secondary,42.8
+NAM,2020,Male,Incomplete Primary,17.5
+NAM,2020,Male,Lower Secondary,26.2
+NAM,2020,Male,No Education,3.2
+NAM,2020,Male,Post Secondary,4.2
+NAM,2020,Male,Primary,28.4
+NAM,2020,Male,Upper Secondary,35.5
+NCL,2005,Female,Incomplete Primary,0.0
+NCL,2005,Female,Lower Secondary,1.2
+NCL,2005,Female,No Education,0.1
+NCL,2005,Female,Post Secondary,3.5
+NCL,2005,Female,Primary,0.1
+NCL,2005,Female,Upper Secondary,4.3
+NCL,2005,Male,Incomplete Primary,0.0
+NCL,2005,Male,Lower Secondary,1.9
+NCL,2005,Male,No Education,0.2
+NCL,2005,Male,Post Secondary,2.6
+NCL,2005,Male,Primary,0.2
+NCL,2005,Male,Upper Secondary,4.4
+NCL,2020,Female,Incomplete Primary,0.0
+NCL,2020,Female,Lower Secondary,0.7
+NCL,2020,Female,No Education,0.1
+NCL,2020,Female,Post Secondary,3.7
+NCL,2020,Female,Primary,0.0
+NCL,2020,Female,Upper Secondary,5.1
+NCL,2020,Male,Incomplete Primary,0.0
+NCL,2020,Male,Lower Secondary,1.4
+NCL,2020,Male,No Education,0.1
+NCL,2020,Male,Post Secondary,2.7
+NCL,2020,Male,Primary,0.0
+NCL,2020,Male,Upper Secondary,5.6
+NER,2005,Female,Incomplete Primary,51.6
+NER,2005,Female,Lower Secondary,17.6
+NER,2005,Female,No Education,456.3
+NER,2005,Female,Post Secondary,1.7
+NER,2005,Female,Primary,37.5
+NER,2005,Female,Upper Secondary,1.6
+NER,2005,Male,Incomplete Primary,92.1
+NER,2005,Male,Lower Secondary,33.4
+NER,2005,Male,No Education,382.6
+NER,2005,Male,Post Secondary,6.9
+NER,2005,Male,Primary,69.8
+NER,2005,Male,Upper Secondary,9.8
+NER,2020,Female,Incomplete Primary,136.8
+NER,2020,Female,Lower Secondary,78.3
+NER,2020,Female,No Education,599.5
+NER,2020,Female,Post Secondary,7.9
+NER,2020,Female,Primary,161.2
+NER,2020,Female,Upper Secondary,16.9
+NER,2020,Male,Incomplete Primary,231.6
+NER,2020,Male,Lower Secondary,109.3
+NER,2020,Male,No Education,396.5
+NER,2020,Male,Post Secondary,16.1
+NER,2020,Male,Primary,252.6
+NER,2020,Male,Upper Secondary,33.0
+NGA,2005,Female,Incomplete Primary,285.7
+NGA,2005,Female,Lower Secondary,640.4
+NGA,2005,Female,No Education,2347.9
+NGA,2005,Female,Post Secondary,306.6
+NGA,2005,Female,Primary,1104.6
+NGA,2005,Female,Upper Secondary,1623.1
+NGA,2005,Male,Incomplete Primary,215.0
+NGA,2005,Male,Lower Secondary,965.4
+NGA,2005,Male,No Education,1413.2
+NGA,2005,Male,Post Secondary,468.9
+NGA,2005,Male,Primary,952.8
+NGA,2005,Male,Upper Secondary,2404.7
+NGA,2020,Female,Incomplete Primary,513.1
+NGA,2020,Female,Lower Secondary,1127.5
+NGA,2020,Female,No Education,2319.8
+NGA,2020,Female,Post Secondary,563.2
+NGA,2020,Female,Primary,1056.9
+NGA,2020,Female,Upper Secondary,3229.2
+NGA,2020,Male,Incomplete Primary,626.9
+NGA,2020,Male,Lower Secondary,1475.5
+NGA,2020,Male,No Education,1492.7
+NGA,2020,Male,Post Secondary,838.2
+NGA,2020,Male,Primary,626.5
+NGA,2020,Male,Upper Secondary,4039.7
+NIC,2005,Female,Incomplete Primary,57.5
+NIC,2005,Female,Lower Secondary,32.0
+NIC,2005,Female,No Education,35.3
+NIC,2005,Female,Post Secondary,27.8
+NIC,2005,Female,Primary,68.4
+NIC,2005,Female,Upper Secondary,58.3
+NIC,2005,Male,Incomplete Primary,61.9
+NIC,2005,Male,Lower Secondary,29.6
+NIC,2005,Male,No Education,42.4
+NIC,2005,Male,Post Secondary,19.1
+NIC,2005,Male,Primary,67.9
+NIC,2005,Male,Upper Secondary,45.8
+NIC,2020,Female,Incomplete Primary,51.2
+NIC,2020,Female,Lower Secondary,43.3
+NIC,2020,Female,No Education,17.3
+NIC,2020,Female,Post Secondary,52.8
+NIC,2020,Female,Primary,55.9
+NIC,2020,Female,Upper Secondary,100.6
+NIC,2020,Male,Incomplete Primary,59.7
+NIC,2020,Male,Lower Secondary,44.3
+NIC,2020,Male,No Education,32.0
+NIC,2020,Male,Post Secondary,31.7
+NIC,2020,Male,Primary,76.6
+NIC,2020,Male,Upper Secondary,82.6
+NLD,2005,Female,Incomplete Primary,7.9
+NLD,2005,Female,Lower Secondary,85.3
+NLD,2005,Female,No Education,0.0
+NLD,2005,Female,Post Secondary,94.6
+NLD,2005,Female,Primary,13.2
+NLD,2005,Female,Upper Secondary,273.9
+NLD,2005,Male,Incomplete Primary,4.0
+NLD,2005,Male,Lower Secondary,113.7
+NLD,2005,Male,No Education,0.0
+NLD,2005,Male,Post Secondary,64.6
+NLD,2005,Male,Primary,19.9
+NLD,2005,Male,Upper Secondary,284.4
+NLD,2020,Female,Incomplete Primary,2.2
+NLD,2020,Female,Lower Secondary,73.9
+NLD,2020,Female,No Education,0.0
+NLD,2020,Female,Post Secondary,141.6
+NLD,2020,Female,Primary,9.9
+NLD,2020,Female,Upper Secondary,310.5
+NLD,2020,Male,Incomplete Primary,2.1
+NLD,2020,Male,Lower Secondary,112.1
+NLD,2020,Male,No Education,0.0
+NLD,2020,Male,Post Secondary,87.9
+NLD,2020,Male,Primary,21.0
+NLD,2020,Male,Upper Secondary,331.7
+NOR,2005,Female,Incomplete Primary,0.0
+NOR,2005,Female,Lower Secondary,31.7
+NOR,2005,Female,No Education,0.3
+NOR,2005,Female,Post Secondary,36.4
+NOR,2005,Female,Primary,0.5
+NOR,2005,Female,Upper Secondary,66.0
+NOR,2005,Male,Incomplete Primary,0.0
+NOR,2005,Male,Lower Secondary,43.3
+NOR,2005,Male,No Education,0.2
+NOR,2005,Male,Post Secondary,21.7
+NOR,2005,Male,Primary,0.5
+NOR,2005,Male,Upper Secondary,73.4
+NOR,2020,Female,Incomplete Primary,0.0
+NOR,2020,Female,Lower Secondary,33.3
+NOR,2020,Female,No Education,0.0
+NOR,2020,Female,Post Secondary,49.5
+NOR,2020,Female,Primary,0.1
+NOR,2020,Female,Upper Secondary,81.5
+NOR,2020,Male,Incomplete Primary,0.0
+NOR,2020,Male,Lower Secondary,52.6
+NOR,2020,Male,No Education,0.0
+NOR,2020,Male,Post Secondary,31.1
+NOR,2020,Male,Primary,0.1
+NOR,2020,Male,Upper Secondary,92.7
+NPL,2005,Female,Incomplete Primary,94.3
+NPL,2005,Female,Lower Secondary,118.1
+NPL,2005,Female,No Education,465.8
+NPL,2005,Female,Post Secondary,13.1
+NPL,2005,Female,Primary,167.9
+NPL,2005,Female,Upper Secondary,338.6
+NPL,2005,Male,Incomplete Primary,100.1
+NPL,2005,Male,Lower Secondary,146.6
+NPL,2005,Male,No Education,203.4
+NPL,2005,Male,Post Secondary,20.1
+NPL,2005,Male,Primary,186.1
+NPL,2005,Male,Upper Secondary,499.0
+NPL,2020,Female,Incomplete Primary,116.7
+NPL,2020,Female,Lower Secondary,184.6
+NPL,2020,Female,No Education,165.9
+NPL,2020,Female,Post Secondary,38.9
+NPL,2020,Female,Primary,180.5
+NPL,2020,Female,Upper Secondary,901.7
+NPL,2020,Male,Incomplete Primary,109.6
+NPL,2020,Male,Lower Secondary,170.2
+NPL,2020,Male,No Education,80.8
+NPL,2020,Male,Post Secondary,37.9
+NPL,2020,Male,Primary,134.7
+NPL,2020,Male,Upper Secondary,872.4
+NZL,2005,Female,Incomplete Primary,0.0
+NZL,2005,Female,Lower Secondary,8.6
+NZL,2005,Female,No Education,1.3
+NZL,2005,Female,Post Secondary,48.9
+NZL,2005,Female,Primary,4.2
+NZL,2005,Female,Upper Secondary,79.2
+NZL,2005,Male,Incomplete Primary,0.0
+NZL,2005,Male,Lower Secondary,11.7
+NZL,2005,Male,No Education,1.6
+NZL,2005,Male,Post Secondary,43.5
+NZL,2005,Male,Primary,5.9
+NZL,2005,Male,Upper Secondary,81.8
+NZL,2020,Female,Incomplete Primary,0.0
+NZL,2020,Female,Lower Secondary,6.8
+NZL,2020,Female,No Education,0.2
+NZL,2020,Female,Post Secondary,62.2
+NZL,2020,Female,Primary,3.6
+NZL,2020,Female,Upper Secondary,90.8
+NZL,2020,Male,Incomplete Primary,0.0
+NZL,2020,Male,Lower Secondary,9.3
+NZL,2020,Male,No Education,0.2
+NZL,2020,Male,Post Secondary,58.4
+NZL,2020,Male,Primary,5.4
+NZL,2020,Male,Upper Secondary,101.5
+OMN,2005,Female,Incomplete Primary,7.1
+OMN,2005,Female,Lower Secondary,10.8
+OMN,2005,Female,No Education,5.6
+OMN,2005,Female,Post Secondary,12.9
+OMN,2005,Female,Primary,16.7
+OMN,2005,Female,Upper Secondary,72.3
+OMN,2005,Male,Incomplete Primary,10.8
+OMN,2005,Male,Lower Secondary,22.1
+OMN,2005,Male,No Education,3.5
+OMN,2005,Male,Post Secondary,12.5
+OMN,2005,Male,Primary,34.7
+OMN,2005,Male,Upper Secondary,73.9
+OMN,2020,Female,Incomplete Primary,2.2
+OMN,2020,Female,Lower Secondary,7.3
+OMN,2020,Female,No Education,1.6
+OMN,2020,Female,Post Secondary,22.2
+OMN,2020,Female,Primary,6.8
+OMN,2020,Female,Upper Secondary,93.2
+OMN,2020,Male,Incomplete Primary,3.8
+OMN,2020,Male,Lower Secondary,23.9
+OMN,2020,Male,No Education,0.9
+OMN,2020,Male,Post Secondary,20.5
+OMN,2020,Male,Primary,31.4
+OMN,2020,Male,Upper Secondary,119.0
+PAK,2005,Female,Incomplete Primary,283.9
+PAK,2005,Female,Lower Secondary,633.1
+PAK,2005,Female,No Education,4224.1
+PAK,2005,Female,Post Secondary,624.9
+PAK,2005,Female,Primary,790.3
+PAK,2005,Female,Upper Secondary,1145.7
+PAK,2005,Male,Incomplete Primary,430.9
+PAK,2005,Male,Lower Secondary,1292.9
+PAK,2005,Male,No Education,2690.2
+PAK,2005,Male,Post Secondary,595.7
+PAK,2005,Male,Primary,1090.9
+PAK,2005,Male,Upper Secondary,2034.5
+PAK,2020,Female,Incomplete Primary,434.3
+PAK,2020,Female,Lower Secondary,965.0
+PAK,2020,Female,No Education,4005.0
+PAK,2020,Female,Post Secondary,1091.0
+PAK,2020,Female,Primary,1058.8
+PAK,2020,Female,Upper Secondary,2897.7
+PAK,2020,Male,Incomplete Primary,559.6
+PAK,2020,Male,Lower Secondary,1619.6
+PAK,2020,Male,No Education,2702.6
+PAK,2020,Male,Post Secondary,1106.8
+PAK,2020,Male,Primary,1096.6
+PAK,2020,Male,Upper Secondary,3684.1
+PAN,2005,Female,Incomplete Primary,7.4
+PAN,2005,Female,Lower Secondary,24.6
+PAN,2005,Female,No Education,4.9
+PAN,2005,Female,Post Secondary,23.4
+PAN,2005,Female,Primary,25.8
+PAN,2005,Female,Upper Secondary,58.6
+PAN,2005,Male,Incomplete Primary,9.2
+PAN,2005,Male,Lower Secondary,29.6
+PAN,2005,Male,No Education,3.7
+PAN,2005,Male,Post Secondary,14.8
+PAN,2005,Male,Primary,36.1
+PAN,2005,Male,Upper Secondary,55.8
+PAN,2020,Female,Incomplete Primary,6.1
+PAN,2020,Female,Lower Secondary,26.1
+PAN,2020,Female,No Education,2.6
+PAN,2020,Female,Post Secondary,36.6
+PAN,2020,Female,Primary,16.4
+PAN,2020,Female,Upper Secondary,80.7
+PAN,2020,Male,Incomplete Primary,7.3
+PAN,2020,Male,Lower Secondary,32.5
+PAN,2020,Male,No Education,2.2
+PAN,2020,Male,Post Secondary,22.9
+PAN,2020,Male,Primary,31.6
+PAN,2020,Male,Upper Secondary,77.3
+PER,2005,Female,Incomplete Primary,120.8
+PER,2005,Female,Lower Secondary,103.5
+PER,2005,Female,No Education,38.4
+PER,2005,Female,Post Secondary,198.0
+PER,2005,Female,Primary,175.1
+PER,2005,Female,Upper Secondary,682.6
+PER,2005,Male,Incomplete Primary,79.3
+PER,2005,Male,Lower Secondary,104.6
+PER,2005,Male,No Education,19.1
+PER,2005,Male,Post Secondary,184.5
+PER,2005,Male,Primary,148.3
+PER,2005,Male,Upper Secondary,791.8
+PER,2020,Female,Incomplete Primary,42.4
+PER,2020,Female,Lower Secondary,86.8
+PER,2020,Female,No Education,11.4
+PER,2020,Female,Post Secondary,267.2
+PER,2020,Female,Primary,113.2
+PER,2020,Female,Upper Secondary,872.4
+PER,2020,Male,Incomplete Primary,38.3
+PER,2020,Male,Lower Secondary,83.8
+PER,2020,Male,No Education,10.4
+PER,2020,Male,Post Secondary,221.7
+PER,2020,Male,Primary,92.1
+PER,2020,Male,Upper Secondary,917.9
+PHL,2005,Female,Incomplete Primary,279.9
+PHL,2005,Female,Lower Secondary,190.9
+PHL,2005,Female,No Education,50.6
+PHL,2005,Female,Post Secondary,770.5
+PHL,2005,Female,Primary,549.9
+PHL,2005,Female,Upper Secondary,1978.8
+PHL,2005,Male,Incomplete Primary,499.1
+PHL,2005,Male,Lower Secondary,208.2
+PHL,2005,Male,No Education,59.1
+PHL,2005,Male,Post Secondary,620.8
+PHL,2005,Male,Primary,700.3
+PHL,2005,Male,Upper Secondary,1832.1
+PHL,2020,Female,Incomplete Primary,291.5
+PHL,2020,Female,Lower Secondary,177.0
+PHL,2020,Female,No Education,42.2
+PHL,2020,Female,Post Secondary,1366.9
+PHL,2020,Female,Primary,483.1
+PHL,2020,Female,Upper Secondary,2588.0
+PHL,2020,Male,Incomplete Primary,627.0
+PHL,2020,Male,Lower Secondary,207.3
+PHL,2020,Male,No Education,57.7
+PHL,2020,Male,Post Secondary,1066.9
+PHL,2020,Male,Primary,738.1
+PHL,2020,Male,Upper Secondary,2462.6
+PNG,2020,Female,Incomplete Primary,92.2
+PNG,2020,Female,Lower Secondary,89.8
+PNG,2020,Female,No Education,31.3
+PNG,2020,Female,Post Secondary,27.7
+PNG,2020,Female,Primary,61.3
+PNG,2020,Female,Upper Secondary,130.0
+PNG,2020,Male,Incomplete Primary,136.7
+PNG,2020,Male,Lower Secondary,95.1
+PNG,2020,Male,No Education,29.6
+PNG,2020,Male,Post Secondary,32.7
+PNG,2020,Male,Primary,48.7
+PNG,2020,Male,Upper Secondary,127.7
+POL,2005,Female,Incomplete Primary,0.0
+POL,2005,Female,Lower Secondary,118.1
+POL,2005,Female,No Education,0.0
+POL,2005,Female,Post Secondary,343.7
+POL,2005,Female,Primary,6.0
+POL,2005,Female,Upper Secondary,1155.6
+POL,2005,Male,Incomplete Primary,0.0
+POL,2005,Male,Lower Secondary,234.4
+POL,2005,Male,No Education,0.0
+POL,2005,Male,Post Secondary,175.4
+POL,2005,Male,Primary,9.3
+POL,2005,Male,Upper Secondary,1258.7
+POL,2020,Female,Incomplete Primary,0.1
+POL,2020,Female,Lower Secondary,50.6
+POL,2020,Female,No Education,0.1
+POL,2020,Female,Post Secondary,249.3
+POL,2020,Female,Primary,7.0
+POL,2020,Female,Upper Secondary,686.7
+POL,2020,Male,Incomplete Primary,0.1
+POL,2020,Male,Lower Secondary,111.1
+POL,2020,Male,No Education,0.1
+POL,2020,Male,Post Secondary,135.5
+POL,2020,Male,Primary,10.7
+POL,2020,Male,Upper Secondary,781.3
+PRI,2005,Female,Incomplete Primary,0.5
+PRI,2005,Female,Lower Secondary,15.6
+PRI,2005,Female,No Education,1.3
+PRI,2005,Female,Post Secondary,28.1
+PRI,2005,Female,Primary,3.6
+PRI,2005,Female,Upper Secondary,89.5
+PRI,2005,Male,Incomplete Primary,2.3
+PRI,2005,Male,Lower Secondary,20.5
+PRI,2005,Male,No Education,1.5
+PRI,2005,Male,Post Secondary,19.3
+PRI,2005,Male,Primary,6.5
+PRI,2005,Male,Upper Secondary,90.3
+PRI,2020,Female,Incomplete Primary,0.1
+PRI,2020,Female,Lower Secondary,9.5
+PRI,2020,Female,No Education,0.5
+PRI,2020,Female,Post Secondary,25.0
+PRI,2020,Female,Primary,2.2
+PRI,2020,Female,Upper Secondary,67.8
+PRI,2020,Male,Incomplete Primary,0.3
+PRI,2020,Male,Lower Secondary,11.6
+PRI,2020,Male,No Education,0.4
+PRI,2020,Male,Post Secondary,16.7
+PRI,2020,Male,Primary,2.3
+PRI,2020,Male,Upper Secondary,69.6
+PRK,2005,Female,Incomplete Primary,0.1
+PRK,2005,Female,Lower Secondary,0.7
+PRK,2005,Female,No Education,0.1
+PRK,2005,Female,Post Secondary,126.3
+PRK,2005,Female,Primary,0.1
+PRK,2005,Female,Upper Secondary,743.1
+PRK,2005,Male,Incomplete Primary,0.1
+PRK,2005,Male,Lower Secondary,0.7
+PRK,2005,Male,No Education,0.1
+PRK,2005,Male,Post Secondary,182.3
+PRK,2005,Male,Primary,0.1
+PRK,2005,Male,Upper Secondary,727.6
+PRK,2020,Female,Incomplete Primary,0.1
+PRK,2020,Female,Lower Secondary,0.1
+PRK,2020,Female,No Education,0.1
+PRK,2020,Female,Post Secondary,136.4
+PRK,2020,Female,Primary,0.1
+PRK,2020,Female,Upper Secondary,805.5
+PRK,2020,Male,Incomplete Primary,0.1
+PRK,2020,Male,Lower Secondary,0.1
+PRK,2020,Male,No Education,0.1
+PRK,2020,Male,Post Secondary,177.1
+PRK,2020,Male,Primary,0.1
+PRK,2020,Male,Upper Secondary,807.0
+PRT,2005,Female,Incomplete Primary,11.8
+PRT,2005,Female,Lower Secondary,83.7
+PRT,2005,Female,No Education,6.0
+PRT,2005,Female,Post Secondary,68.4
+PRT,2005,Female,Primary,31.4
+PRT,2005,Female,Upper Secondary,151.1
+PRT,2005,Male,Incomplete Primary,16.5
+PRT,2005,Male,Lower Secondary,109.1
+PRT,2005,Male,No Education,7.1
+PRT,2005,Male,Post Secondary,39.4
+PRT,2005,Male,Primary,50.3
+PRT,2005,Male,Upper Secondary,137.6
+PRT,2020,Female,Incomplete Primary,4.3
+PRT,2020,Female,Lower Secondary,46.5
+PRT,2020,Female,No Education,2.0
+PRT,2020,Female,Post Secondary,68.1
+PRT,2020,Female,Primary,7.6
+PRT,2020,Female,Upper Secondary,143.2
+PRT,2020,Male,Incomplete Primary,7.3
+PRT,2020,Male,Lower Secondary,71.0
+PRT,2020,Male,No Education,2.3
+PRT,2020,Male,Post Secondary,40.9
+PRT,2020,Male,Primary,15.4
+PRT,2020,Male,Upper Secondary,142.0
+PRY,2005,Female,Incomplete Primary,40.6
+PRY,2005,Female,Lower Secondary,32.6
+PRY,2005,Female,No Education,5.0
+PRY,2005,Female,Post Secondary,40.6
+PRY,2005,Female,Primary,70.1
+PRY,2005,Female,Upper Secondary,65.4
+PRY,2005,Male,Incomplete Primary,45.1
+PRY,2005,Male,Lower Secondary,41.9
+PRY,2005,Male,No Education,4.6
+PRY,2005,Male,Post Secondary,26.9
+PRY,2005,Male,Primary,77.1
+PRY,2005,Male,Upper Secondary,67.0
+PRY,2020,Female,Incomplete Primary,31.4
+PRY,2020,Female,Lower Secondary,34.3
+PRY,2020,Female,No Education,2.7
+PRY,2020,Female,Post Secondary,72.5
+PRY,2020,Female,Primary,53.5
+PRY,2020,Female,Upper Secondary,106.3
+PRY,2020,Male,Incomplete Primary,38.4
+PRY,2020,Male,Lower Secondary,50.9
+PRY,2020,Male,No Education,2.6
+PRY,2020,Male,Post Secondary,47.4
+PRY,2020,Male,Primary,61.3
+PRY,2020,Male,Upper Secondary,111.4
+PSE,2005,Female,Incomplete Primary,4.6
+PSE,2005,Female,Lower Secondary,48.5
+PSE,2005,Female,No Education,1.8
+PSE,2005,Female,Post Secondary,33.6
+PSE,2005,Female,Primary,15.3
+PSE,2005,Female,Upper Secondary,57.8
+PSE,2005,Male,Incomplete Primary,7.1
+PSE,2005,Male,Lower Secondary,58.8
+PSE,2005,Male,No Education,1.7
+PSE,2005,Male,Post Secondary,24.6
+PSE,2005,Male,Primary,21.5
+PSE,2005,Male,Upper Secondary,50.1
+PSE,2020,Female,Incomplete Primary,1.5
+PSE,2020,Female,Lower Secondary,46.5
+PSE,2020,Female,No Education,1.1
+PSE,2020,Female,Post Secondary,69.7
+PSE,2020,Female,Primary,5.8
+PSE,2020,Female,Upper Secondary,108.8
+PSE,2020,Male,Incomplete Primary,5.8
+PSE,2020,Male,Lower Secondary,79.9
+PSE,2020,Male,No Education,1.6
+PSE,2020,Male,Post Secondary,42.0
+PSE,2020,Male,Primary,20.7
+PSE,2020,Male,Upper Secondary,85.2
+PYF,2005,Female,Incomplete Primary,0.0
+PYF,2005,Female,Lower Secondary,1.9
+PYF,2005,Female,No Education,0.1
+PYF,2005,Female,Post Secondary,3.2
+PYF,2005,Female,Primary,0.4
+PYF,2005,Female,Upper Secondary,5.8
+PYF,2005,Male,Incomplete Primary,0.1
+PYF,2005,Male,Lower Secondary,2.8
+PYF,2005,Male,No Education,0.2
+PYF,2005,Male,Post Secondary,2.2
+PYF,2005,Male,Primary,1.0
+PYF,2005,Male,Upper Secondary,5.4
+PYF,2020,Female,Incomplete Primary,0.0
+PYF,2020,Female,Lower Secondary,0.9
+PYF,2020,Female,No Education,0.0
+PYF,2020,Female,Post Secondary,3.3
+PYF,2020,Female,Primary,0.1
+PYF,2020,Female,Upper Secondary,6.0
+PYF,2020,Male,Incomplete Primary,0.0
+PYF,2020,Male,Lower Secondary,1.8
+PYF,2020,Male,No Education,0.1
+PYF,2020,Male,Post Secondary,2.2
+PYF,2020,Male,Primary,0.4
+PYF,2020,Male,Upper Secondary,6.2
+QAT,2005,Female,Incomplete Primary,3.0
+QAT,2005,Female,Lower Secondary,4.4
+QAT,2005,Female,No Education,0.5
+QAT,2005,Female,Post Secondary,3.8
+QAT,2005,Female,Primary,2.1
+QAT,2005,Female,Upper Secondary,7.3
+QAT,2005,Male,Incomplete Primary,11.1
+QAT,2005,Male,Lower Secondary,6.5
+QAT,2005,Male,No Education,1.5
+QAT,2005,Male,Post Secondary,3.8
+QAT,2005,Male,Primary,10.4
+QAT,2005,Male,Upper Secondary,10.2
+QAT,2020,Female,Incomplete Primary,3.7
+QAT,2020,Female,Lower Secondary,9.6
+QAT,2020,Female,No Education,0.6
+QAT,2020,Female,Post Secondary,11.3
+QAT,2020,Female,Primary,2.3
+QAT,2020,Female,Upper Secondary,18.4
+QAT,2020,Male,Incomplete Primary,42.3
+QAT,2020,Male,Lower Secondary,26.4
+QAT,2020,Male,No Education,5.9
+QAT,2020,Male,Post Secondary,16.8
+QAT,2020,Male,Primary,38.1
+QAT,2020,Male,Upper Secondary,49.5
+REU,2005,Female,Incomplete Primary,0.3
+REU,2005,Female,Lower Secondary,5.4
+REU,2005,Female,No Education,0.2
+REU,2005,Female,Post Secondary,7.3
+REU,2005,Female,Primary,3.2
+REU,2005,Female,Upper Secondary,13.6
+REU,2005,Male,Incomplete Primary,0.5
+REU,2005,Male,Lower Secondary,5.2
+REU,2005,Male,No Education,0.2
+REU,2005,Male,Post Secondary,4.7
+REU,2005,Male,Primary,3.7
+REU,2005,Male,Upper Secondary,13.4
+REU,2020,Female,Incomplete Primary,0.1
+REU,2020,Female,Lower Secondary,6.7
+REU,2020,Female,No Education,0.2
+REU,2020,Female,Post Secondary,5.7
+REU,2020,Female,Primary,1.7
+REU,2020,Female,Upper Secondary,17.9
+REU,2020,Male,Incomplete Primary,0.2
+REU,2020,Male,Lower Secondary,6.7
+REU,2020,Male,No Education,0.2
+REU,2020,Male,Post Secondary,3.3
+REU,2020,Male,Primary,3.5
+REU,2020,Male,Upper Secondary,19.6
+ROU,2005,Female,Incomplete Primary,0.0
+ROU,2005,Female,Lower Secondary,175.8
+ROU,2005,Female,No Education,11.3
+ROU,2005,Female,Post Secondary,164.3
+ROU,2005,Female,Primary,19.0
+ROU,2005,Female,Upper Secondary,398.6
+ROU,2005,Male,Incomplete Primary,0.0
+ROU,2005,Male,Lower Secondary,201.5
+ROU,2005,Male,No Education,10.7
+ROU,2005,Male,Post Secondary,88.3
+ROU,2005,Male,Primary,25.0
+ROU,2005,Male,Upper Secondary,464.7
+ROU,2020,Female,Incomplete Primary,0.0
+ROU,2020,Female,Lower Secondary,65.7
+ROU,2020,Female,No Education,3.9
+ROU,2020,Female,Post Secondary,133.3
+ROU,2020,Female,Primary,3.0
+ROU,2020,Female,Upper Secondary,294.2
+ROU,2020,Male,Incomplete Primary,0.0
+ROU,2020,Male,Lower Secondary,89.9
+ROU,2020,Male,No Education,4.1
+ROU,2020,Male,Post Secondary,72.9
+ROU,2020,Male,Primary,4.6
+ROU,2020,Male,Upper Secondary,350.4
+RUS,2005,Female,Incomplete Primary,8.2
+RUS,2005,Female,Lower Secondary,466.9
+RUS,2005,Female,No Education,13.6
+RUS,2005,Female,Post Secondary,1371.1
+RUS,2005,Female,Primary,41.6
+RUS,2005,Female,Upper Secondary,4101.6
+RUS,2005,Male,Incomplete Primary,10.3
+RUS,2005,Male,Lower Secondary,719.4
+RUS,2005,Male,No Education,18.6
+RUS,2005,Male,Post Secondary,906.0
+RUS,2005,Male,Primary,82.6
+RUS,2005,Male,Upper Secondary,4379.1
+RUS,2020,Female,Incomplete Primary,5.5
+RUS,2020,Female,Lower Secondary,190.0
+RUS,2020,Female,No Education,7.4
+RUS,2020,Female,Post Secondary,894.3
+RUS,2020,Female,Primary,21.8
+RUS,2020,Female,Upper Secondary,2321.0
+RUS,2020,Male,Incomplete Primary,6.6
+RUS,2020,Male,Lower Secondary,278.4
+RUS,2020,Male,No Education,10.4
+RUS,2020,Male,Post Secondary,617.7
+RUS,2020,Male,Primary,44.5
+RUS,2020,Male,Upper Secondary,2622.1
+RWA,2005,Female,Incomplete Primary,291.0
+RWA,2005,Female,Lower Secondary,26.6
+RWA,2005,Female,No Education,80.7
+RWA,2005,Female,Post Secondary,7.9
+RWA,2005,Female,Primary,63.6
+RWA,2005,Female,Upper Secondary,21.9
+RWA,2005,Male,Incomplete Primary,221.9
+RWA,2005,Male,Lower Secondary,34.2
+RWA,2005,Male,No Education,64.6
+RWA,2005,Male,Post Secondary,13.2
+RWA,2005,Male,Primary,107.9
+RWA,2005,Male,Upper Secondary,23.6
+RWA,2020,Female,Incomplete Primary,347.3
+RWA,2020,Female,Lower Secondary,71.6
+RWA,2020,Female,No Education,26.8
+RWA,2020,Female,Post Secondary,17.9
+RWA,2020,Female,Primary,77.9
+RWA,2020,Female,Upper Secondary,59.8
+RWA,2020,Male,Incomplete Primary,195.2
+RWA,2020,Male,Lower Secondary,86.0
+RWA,2020,Male,No Education,30.7
+RWA,2020,Male,Post Secondary,26.7
+RWA,2020,Male,Primary,184.6
+RWA,2020,Male,Upper Secondary,61.6
+SAU,2005,Female,Incomplete Primary,77.4
+SAU,2005,Female,Lower Secondary,171.6
+SAU,2005,Female,No Education,57.8
+SAU,2005,Female,Post Secondary,77.9
+SAU,2005,Female,Primary,104.5
+SAU,2005,Female,Upper Secondary,413.8
+SAU,2005,Male,Incomplete Primary,86.1
+SAU,2005,Male,Lower Secondary,202.1
+SAU,2005,Male,No Education,40.2
+SAU,2005,Male,Post Secondary,95.3
+SAU,2005,Male,Primary,139.3
+SAU,2005,Male,Upper Secondary,529.2
+SAU,2020,Female,Incomplete Primary,51.3
+SAU,2020,Female,Lower Secondary,208.5
+SAU,2020,Female,No Education,21.4
+SAU,2020,Female,Post Secondary,164.6
+SAU,2020,Female,Primary,64.9
+SAU,2020,Female,Upper Secondary,789.1
+SAU,2020,Male,Incomplete Primary,30.2
+SAU,2020,Male,Lower Secondary,172.7
+SAU,2020,Male,No Education,11.5
+SAU,2020,Male,Post Secondary,193.5
+SAU,2020,Male,Primary,67.3
+SAU,2020,Male,Upper Secondary,1012.7
+SDN,2005,Female,Incomplete Primary,263.2
+SDN,2005,Female,Lower Secondary,118.9
+SDN,2005,Female,No Education,633.3
+SDN,2005,Female,Post Secondary,136.4
+SDN,2005,Female,Primary,34.9
+SDN,2005,Female,Upper Secondary,216.2
+SDN,2005,Male,Incomplete Primary,338.5
+SDN,2005,Male,Lower Secondary,172.6
+SDN,2005,Male,No Education,540.7
+SDN,2005,Male,Post Secondary,148.8
+SDN,2005,Male,Primary,45.1
+SDN,2005,Male,Upper Secondary,296.2
+SDN,2020,Female,Incomplete Primary,561.7
+SDN,2020,Female,Lower Secondary,116.9
+SDN,2020,Female,No Education,601.3
+SDN,2020,Female,Post Secondary,180.4
+SDN,2020,Female,Primary,19.9
+SDN,2020,Female,Upper Secondary,511.2
+SDN,2020,Male,Incomplete Primary,602.5
+SDN,2020,Male,Lower Secondary,180.3
+SDN,2020,Male,No Education,535.8
+SDN,2020,Male,Post Secondary,143.3
+SDN,2020,Male,Primary,21.6
+SDN,2020,Male,Upper Secondary,528.9
+SEN,2005,Female,Incomplete Primary,42.9
+SEN,2005,Female,Lower Secondary,48.7
+SEN,2005,Female,No Education,331.8
+SEN,2005,Female,Post Secondary,6.8
+SEN,2005,Female,Primary,83.8
+SEN,2005,Female,Upper Secondary,17.1
+SEN,2005,Male,Incomplete Primary,40.5
+SEN,2005,Male,Lower Secondary,70.5
+SEN,2005,Male,No Education,283.9
+SEN,2005,Male,Post Secondary,10.1
+SEN,2005,Male,Primary,87.3
+SEN,2005,Male,Upper Secondary,30.1
+SEN,2020,Female,Incomplete Primary,68.3
+SEN,2020,Female,Lower Secondary,136.2
+SEN,2020,Female,No Education,318.0
+SEN,2020,Female,Post Secondary,23.2
+SEN,2020,Female,Primary,121.1
+SEN,2020,Female,Upper Secondary,58.1
+SEN,2020,Male,Incomplete Primary,69.2
+SEN,2020,Male,Lower Secondary,159.0
+SEN,2020,Male,No Education,300.6
+SEN,2020,Male,Post Secondary,26.7
+SEN,2020,Male,Primary,96.3
+SEN,2020,Male,Upper Secondary,75.4
+SGP,2005,Female,Incomplete Primary,1.3
+SGP,2005,Female,Lower Secondary,7.6
+SGP,2005,Female,No Education,0.2
+SGP,2005,Female,Post Secondary,96.5
+SGP,2005,Female,Primary,1.4
+SGP,2005,Female,Upper Secondary,31.2
+SGP,2005,Male,Incomplete Primary,1.1
+SGP,2005,Male,Lower Secondary,7.1
+SGP,2005,Male,No Education,0.2
+SGP,2005,Male,Post Secondary,103.3
+SGP,2005,Male,Primary,1.3
+SGP,2005,Male,Upper Secondary,34.2
+SGP,2020,Female,Incomplete Primary,0.4
+SGP,2020,Female,Lower Secondary,6.0
+SGP,2020,Female,No Education,0.1
+SGP,2020,Female,Post Secondary,136.4
+SGP,2020,Female,Primary,0.4
+SGP,2020,Female,Upper Secondary,41.4
+SGP,2020,Male,Incomplete Primary,0.6
+SGP,2020,Male,Lower Secondary,7.9
+SGP,2020,Male,No Education,0.1
+SGP,2020,Male,Post Secondary,166.6
+SGP,2020,Male,Primary,0.4
+SGP,2020,Male,Upper Secondary,52.6
+SLB,2005,Female,Incomplete Primary,3.8
+SLB,2005,Female,Lower Secondary,4.3
+SLB,2005,Female,No Education,3.2
+SLB,2005,Female,Post Secondary,1.2
+SLB,2005,Female,Primary,6.6
+SLB,2005,Female,Upper Secondary,3.2
+SLB,2005,Male,Incomplete Primary,3.2
+SLB,2005,Male,Lower Secondary,4.1
+SLB,2005,Male,No Education,2.0
+SLB,2005,Male,Post Secondary,1.9
+SLB,2005,Male,Primary,5.6
+SLB,2005,Male,Upper Secondary,5.1
+SLB,2020,Female,Incomplete Primary,6.3
+SLB,2020,Female,Lower Secondary,6.2
+SLB,2020,Female,No Education,2.1
+SLB,2020,Female,Post Secondary,1.9
+SLB,2020,Female,Primary,4.2
+SLB,2020,Female,Upper Secondary,8.9
+SLB,2020,Male,Incomplete Primary,9.1
+SLB,2020,Male,Lower Secondary,6.3
+SLB,2020,Male,No Education,2.0
+SLB,2020,Male,Post Secondary,2.2
+SLB,2020,Male,Primary,3.2
+SLB,2020,Male,Upper Secondary,8.5
+SLE,2005,Female,Incomplete Primary,25.2
+SLE,2005,Female,Lower Secondary,18.1
+SLE,2005,Female,No Education,170.2
+SLE,2005,Female,Post Secondary,2.7
+SLE,2005,Female,Primary,20.1
+SLE,2005,Female,Upper Secondary,8.9
+SLE,2005,Male,Incomplete Primary,22.9
+SLE,2005,Male,Lower Secondary,49.8
+SLE,2005,Male,No Education,108.8
+SLE,2005,Male,Post Secondary,4.9
+SLE,2005,Male,Primary,32.1
+SLE,2005,Male,Upper Secondary,30.5
+SLE,2020,Female,Incomplete Primary,39.0
+SLE,2020,Female,Lower Secondary,117.8
+SLE,2020,Female,No Education,72.9
+SLE,2020,Female,Post Secondary,8.8
+SLE,2020,Female,Primary,83.3
+SLE,2020,Female,Upper Secondary,59.5
+SLE,2020,Male,Incomplete Primary,27.1
+SLE,2020,Male,Lower Secondary,146.4
+SLE,2020,Male,No Education,62.9
+SLE,2020,Male,Post Secondary,9.0
+SLE,2020,Male,Primary,62.3
+SLE,2020,Male,Upper Secondary,81.0
+SLV,2005,Female,Incomplete Primary,56.7
+SLV,2005,Female,Lower Secondary,59.4
+SLV,2005,Female,No Education,27.3
+SLV,2005,Female,Post Secondary,35.4
+SLV,2005,Female,Primary,44.6
+SLV,2005,Female,Upper Secondary,59.1
+SLV,2005,Male,Incomplete Primary,46.0
+SLV,2005,Male,Lower Secondary,64.3
+SLV,2005,Male,No Education,25.0
+SLV,2005,Male,Post Secondary,29.7
+SLV,2005,Male,Primary,38.3
+SLV,2005,Male,Upper Secondary,54.8
+SLV,2020,Female,Incomplete Primary,40.2
+SLV,2020,Female,Lower Secondary,83.0
+SLV,2020,Female,No Education,11.3
+SLV,2020,Female,Post Secondary,44.2
+SLV,2020,Female,Primary,45.0
+SLV,2020,Female,Upper Secondary,101.4
+SLV,2020,Male,Incomplete Primary,47.5
+SLV,2020,Male,Lower Secondary,98.5
+SLV,2020,Male,No Education,13.7
+SLV,2020,Male,Post Secondary,37.1
+SLV,2020,Male,Primary,43.5
+SLV,2020,Male,Upper Secondary,99.5
+SOM,2005,Female,Incomplete Primary,102.7
+SOM,2005,Female,Lower Secondary,22.5
+SOM,2005,Female,No Education,289.5
+SOM,2005,Female,Post Secondary,5.0
+SOM,2005,Female,Primary,15.1
+SOM,2005,Female,Upper Secondary,8.2
+SOM,2005,Male,Incomplete Primary,138.2
+SOM,2005,Male,Lower Secondary,47.4
+SOM,2005,Male,No Education,195.1
+SOM,2005,Male,Post Secondary,10.7
+SOM,2005,Male,Primary,27.4
+SOM,2005,Male,Upper Secondary,31.7
+SOM,2020,Female,Incomplete Primary,255.2
+SOM,2020,Female,Lower Secondary,79.3
+SOM,2020,Female,No Education,283.6
+SOM,2020,Female,Post Secondary,5.2
+SOM,2020,Female,Primary,47.9
+SOM,2020,Female,Upper Secondary,53.1
+SOM,2020,Male,Incomplete Primary,256.0
+SOM,2020,Male,Lower Secondary,103.7
+SOM,2020,Male,No Education,209.7
+SOM,2020,Male,Post Secondary,29.4
+SOM,2020,Male,Primary,45.8
+SOM,2020,Male,Upper Secondary,93.0
+SRB,2005,Female,Incomplete Primary,0.9
+SRB,2005,Female,Lower Secondary,27.8
+SRB,2005,Female,No Education,3.0
+SRB,2005,Female,Post Secondary,25.7
+SRB,2005,Female,Primary,1.0
+SRB,2005,Female,Upper Secondary,199.5
+SRB,2005,Male,Incomplete Primary,1.0
+SRB,2005,Male,Lower Secondary,34.6
+SRB,2005,Male,No Education,2.9
+SRB,2005,Male,Post Secondary,15.0
+SRB,2005,Male,Primary,1.1
+SRB,2005,Male,Upper Secondary,215.1
+SRB,2020,Female,Incomplete Primary,0.5
+SRB,2020,Female,Lower Secondary,9.6
+SRB,2020,Female,No Education,0.5
+SRB,2020,Female,Post Secondary,24.4
+SRB,2020,Female,Primary,0.0
+SRB,2020,Female,Upper Secondary,154.4
+SRB,2020,Male,Incomplete Primary,0.0
+SRB,2020,Male,Lower Secondary,13.9
+SRB,2020,Male,No Education,1.1
+SRB,2020,Male,Post Secondary,13.3
+SRB,2020,Male,Primary,0.0
+SRB,2020,Male,Upper Secondary,171.5
+SSD,2005,Female,Incomplete Primary,0.0
+SSD,2005,Female,Lower Secondary,0.0
+SSD,2005,Female,No Education,258.8
+SSD,2005,Female,Post Secondary,4.0
+SSD,2005,Female,Primary,34.9
+SSD,2005,Female,Upper Secondary,29.6
+SSD,2005,Male,Incomplete Primary,0.0
+SSD,2005,Male,Lower Secondary,0.1
+SSD,2005,Male,No Education,183.7
+SSD,2005,Male,Post Secondary,10.8
+SSD,2005,Male,Primary,53.1
+SSD,2005,Male,Upper Secondary,62.8
+SSD,2020,Female,Incomplete Primary,0.0
+SSD,2020,Female,Lower Secondary,4.2
+SSD,2020,Female,No Education,216.0
+SSD,2020,Female,Post Secondary,5.4
+SSD,2020,Female,Primary,73.4
+SSD,2020,Female,Upper Secondary,68.7
+SSD,2020,Male,Incomplete Primary,0.8
+SSD,2020,Male,Lower Secondary,10.0
+SSD,2020,Male,No Education,193.6
+SSD,2020,Male,Post Secondary,10.1
+SSD,2020,Male,Primary,79.5
+SSD,2020,Male,Upper Secondary,94.1
+STP,2005,Female,Incomplete Primary,3.9
+STP,2005,Female,Lower Secondary,1.0
+STP,2005,Female,No Education,0.3
+STP,2005,Female,Post Secondary,0.0
+STP,2005,Female,Primary,2.8
+STP,2005,Female,Upper Secondary,0.3
+STP,2005,Male,Incomplete Primary,3.7
+STP,2005,Male,Lower Secondary,1.0
+STP,2005,Male,No Education,0.3
+STP,2005,Male,Post Secondary,0.0
+STP,2005,Male,Primary,2.6
+STP,2005,Male,Upper Secondary,0.9
+STP,2020,Female,Incomplete Primary,1.5
+STP,2020,Female,Lower Secondary,2.7
+STP,2020,Female,No Education,0.2
+STP,2020,Female,Post Secondary,0.0
+STP,2020,Female,Primary,2.8
+STP,2020,Female,Upper Secondary,1.7
+STP,2020,Male,Incomplete Primary,2.8
+STP,2020,Male,Lower Secondary,1.9
+STP,2020,Male,No Education,0.1
+STP,2020,Male,Post Secondary,0.1
+STP,2020,Male,Primary,1.6
+STP,2020,Male,Upper Secondary,2.1
+SUR,2005,Female,Incomplete Primary,0.0
+SUR,2005,Female,Lower Secondary,8.7
+SUR,2005,Female,No Education,1.1
+SUR,2005,Female,Post Secondary,2.9
+SUR,2005,Female,Primary,4.1
+SUR,2005,Female,Upper Secondary,5.7
+SUR,2005,Male,Incomplete Primary,0.0
+SUR,2005,Male,Lower Secondary,11.4
+SUR,2005,Male,No Education,1.0
+SUR,2005,Male,Post Secondary,1.3
+SUR,2005,Male,Primary,5.8
+SUR,2005,Male,Upper Secondary,5.3
+SUR,2020,Female,Incomplete Primary,0.0
+SUR,2020,Female,Lower Secondary,8.2
+SUR,2020,Female,No Education,0.1
+SUR,2020,Female,Post Secondary,3.6
+SUR,2020,Female,Primary,3.0
+SUR,2020,Female,Upper Secondary,10.6
+SUR,2020,Male,Incomplete Primary,0.0
+SUR,2020,Male,Lower Secondary,11.6
+SUR,2020,Male,No Education,0.2
+SUR,2020,Male,Post Secondary,1.4
+SUR,2020,Male,Primary,3.8
+SUR,2020,Male,Upper Secondary,8.5
+SVK,2005,Female,Incomplete Primary,0.0
+SVK,2005,Female,Lower Secondary,18.3
+SVK,2005,Female,No Education,0.0
+SVK,2005,Female,Post Secondary,38.8
+SVK,2005,Female,Primary,0.1
+SVK,2005,Female,Upper Secondary,161.5
+SVK,2005,Male,Incomplete Primary,0.0
+SVK,2005,Male,Lower Secondary,23.4
+SVK,2005,Male,No Education,0.0
+SVK,2005,Male,Post Secondary,23.8
+SVK,2005,Male,Primary,0.1
+SVK,2005,Male,Upper Secondary,182.0
+SVK,2020,Female,Incomplete Primary,0.0
+SVK,2020,Female,Lower Secondary,8.9
+SVK,2020,Female,No Education,1.1
+SVK,2020,Female,Post Secondary,31.4
+SVK,2020,Female,Primary,0.0
+SVK,2020,Female,Upper Secondary,101.0
+SVK,2020,Male,Incomplete Primary,0.0
+SVK,2020,Male,Lower Secondary,11.6
+SVK,2020,Male,No Education,1.6
+SVK,2020,Male,Post Secondary,19.2
+SVK,2020,Male,Primary,0.0
+SVK,2020,Male,Upper Secondary,117.3
+SVN,2005,Female,Incomplete Primary,0.0
+SVN,2005,Female,Lower Secondary,7.1
+SVN,2005,Female,No Education,0.1
+SVN,2005,Female,Post Secondary,10.5
+SVN,2005,Female,Primary,0.2
+SVN,2005,Female,Upper Secondary,52.9
+SVN,2005,Male,Incomplete Primary,0.0
+SVN,2005,Male,Lower Secondary,10.8
+SVN,2005,Male,No Education,0.2
+SVN,2005,Male,Post Secondary,5.5
+SVN,2005,Male,Primary,0.2
+SVN,2005,Male,Upper Secondary,58.3
+SVN,2020,Female,Incomplete Primary,0.0
+SVN,2020,Female,Lower Secondary,3.4
+SVN,2020,Female,No Education,0.0
+SVN,2020,Female,Post Secondary,8.4
+SVN,2020,Female,Primary,0.2
+SVN,2020,Female,Upper Secondary,37.6
+SVN,2020,Male,Incomplete Primary,0.0
+SVN,2020,Male,Lower Secondary,5.9
+SVN,2020,Male,No Education,0.0
+SVN,2020,Male,Post Secondary,5.3
+SVN,2020,Male,Primary,0.0
+SVN,2020,Male,Upper Secondary,45.5
+SWE,2005,Female,Incomplete Primary,0.0
+SWE,2005,Female,Lower Secondary,33.4
+SWE,2005,Female,No Education,0.0
+SWE,2005,Female,Post Secondary,78.7
+SWE,2005,Female,Primary,4.7
+SWE,2005,Female,Upper Secondary,141.0
+SWE,2005,Male,Incomplete Primary,0.0
+SWE,2005,Male,Lower Secondary,45.4
+SWE,2005,Male,No Education,0.0
+SWE,2005,Male,Post Secondary,54.5
+SWE,2005,Male,Primary,4.9
+SWE,2005,Male,Upper Secondary,165.9
+SWE,2020,Female,Incomplete Primary,0.0
+SWE,2020,Female,Lower Secondary,26.8
+SWE,2020,Female,No Education,0.0
+SWE,2020,Female,Post Secondary,93.3
+SWE,2020,Female,Primary,0.8
+SWE,2020,Female,Upper Secondary,156.1
+SWE,2020,Male,Incomplete Primary,0.0
+SWE,2020,Male,Lower Secondary,39.8
+SWE,2020,Male,No Education,0.0
+SWE,2020,Male,Post Secondary,72.9
+SWE,2020,Male,Primary,1.4
+SWE,2020,Male,Upper Secondary,195.7
+SWZ,2005,Female,Incomplete Primary,9.9
+SWZ,2005,Female,Lower Secondary,11.7
+SWZ,2005,Female,No Education,3.8
+SWZ,2005,Female,Post Secondary,3.2
+SWZ,2005,Female,Primary,19.6
+SWZ,2005,Female,Upper Secondary,11.8
+SWZ,2005,Male,Incomplete Primary,11.2
+SWZ,2005,Male,Lower Secondary,9.5
+SWZ,2005,Male,No Education,3.1
+SWZ,2005,Male,Post Secondary,2.8
+SWZ,2005,Male,Primary,17.6
+SWZ,2005,Male,Upper Secondary,10.6
+SWZ,2020,Female,Incomplete Primary,13.2
+SWZ,2020,Female,Lower Secondary,11.1
+SWZ,2020,Female,No Education,1.1
+SWZ,2020,Female,Post Secondary,2.4
+SWZ,2020,Female,Primary,13.6
+SWZ,2020,Female,Upper Secondary,11.7
+SWZ,2020,Male,Incomplete Primary,12.6
+SWZ,2020,Male,Lower Secondary,9.8
+SWZ,2020,Male,No Education,1.3
+SWZ,2020,Male,Post Secondary,2.5
+SWZ,2020,Male,Primary,12.5
+SWZ,2020,Male,Upper Secondary,15.2
+SYC,2020,Female,Incomplete Primary,0.0
+SYC,2020,Female,Lower Secondary,0.7
+SYC,2020,Female,No Education,0.0
+SYC,2020,Female,Post Secondary,0.6
+SYC,2020,Female,Primary,0.2
+SYC,2020,Female,Upper Secondary,1.9
+SYC,2020,Male,Incomplete Primary,0.0
+SYC,2020,Male,Lower Secondary,0.8
+SYC,2020,Male,No Education,0.0
+SYC,2020,Male,Post Secondary,0.4
+SYC,2020,Male,Primary,0.4
+SYC,2020,Male,Upper Secondary,2.4
+SYR,2005,Female,Incomplete Primary,283.1
+SYR,2005,Female,Lower Secondary,131.6
+SYR,2005,Female,No Education,101.7
+SYR,2005,Female,Post Secondary,57.6
+SYR,2005,Female,Primary,195.0
+SYR,2005,Female,Upper Secondary,145.1
+SYR,2005,Male,Incomplete Primary,303.7
+SYR,2005,Male,Lower Secondary,152.2
+SYR,2005,Male,No Education,60.1
+SYR,2005,Male,Post Secondary,42.4
+SYR,2005,Male,Primary,225.6
+SYR,2005,Male,Upper Secondary,157.7
+SYR,2020,Female,Incomplete Primary,238.0
+SYR,2020,Female,Lower Secondary,139.3
+SYR,2020,Female,No Education,61.2
+SYR,2020,Female,Post Secondary,97.4
+SYR,2020,Female,Primary,150.4
+SYR,2020,Female,Upper Secondary,244.2
+SYR,2020,Male,Incomplete Primary,260.8
+SYR,2020,Male,Lower Secondary,180.1
+SYR,2020,Male,No Education,34.0
+SYR,2020,Male,Post Secondary,65.8
+SYR,2020,Male,Primary,180.2
+SYR,2020,Male,Upper Secondary,259.6
+TCD,2005,Female,Incomplete Primary,69.4
+TCD,2005,Female,Lower Secondary,18.9
+TCD,2005,Female,No Education,277.6
+TCD,2005,Female,Post Secondary,2.1
+TCD,2005,Female,Primary,36.1
+TCD,2005,Female,Upper Secondary,6.9
+TCD,2005,Male,Incomplete Primary,66.9
+TCD,2005,Male,Lower Secondary,57.0
+TCD,2005,Male,No Education,177.0
+TCD,2005,Male,Post Secondary,5.9
+TCD,2005,Male,Primary,73.3
+TCD,2005,Male,Upper Secondary,31.8
+TCD,2020,Female,Incomplete Primary,169.9
+TCD,2020,Female,Lower Secondary,69.0
+TCD,2020,Female,No Education,302.9
+TCD,2020,Female,Post Secondary,8.0
+TCD,2020,Female,Primary,125.0
+TCD,2020,Female,Upper Secondary,38.6
+TCD,2020,Male,Incomplete Primary,188.5
+TCD,2020,Male,Lower Secondary,120.1
+TCD,2020,Male,No Education,219.8
+TCD,2020,Male,Post Secondary,10.8
+TCD,2020,Male,Primary,118.1
+TCD,2020,Male,Upper Secondary,68.8
+TGO,2005,Female,Incomplete Primary,69.0
+TGO,2005,Female,Lower Secondary,17.0
+TGO,2005,Female,No Education,88.3
+TGO,2005,Female,Post Secondary,4.9
+TGO,2005,Female,Primary,68.1
+TGO,2005,Female,Upper Secondary,13.7
+TGO,2005,Male,Incomplete Primary,54.1
+TGO,2005,Male,Lower Secondary,39.8
+TGO,2005,Male,No Education,34.7
+TGO,2005,Male,Post Secondary,10.5
+TGO,2005,Male,Primary,83.5
+TGO,2005,Male,Upper Secondary,41.0
+TGO,2020,Female,Incomplete Primary,84.1
+TGO,2020,Female,Lower Secondary,42.3
+TGO,2020,Female,No Education,39.4
+TGO,2020,Female,Post Secondary,13.7
+TGO,2020,Female,Primary,123.8
+TGO,2020,Female,Upper Secondary,62.0
+TGO,2020,Male,Incomplete Primary,65.9
+TGO,2020,Male,Lower Secondary,63.5
+TGO,2020,Male,No Education,19.3
+TGO,2020,Male,Post Secondary,24.2
+TGO,2020,Male,Primary,107.0
+TGO,2020,Male,Upper Secondary,93.9
+THA,2005,Female,Incomplete Primary,68.1
+THA,2005,Female,Lower Secondary,578.6
+THA,2005,Female,No Education,50.4
+THA,2005,Female,Post Secondary,476.5
+THA,2005,Female,Primary,403.6
+THA,2005,Female,Upper Secondary,1071.2
+THA,2005,Male,Incomplete Primary,79.8
+THA,2005,Male,Lower Secondary,714.6
+THA,2005,Male,No Education,64.2
+THA,2005,Male,Post Secondary,391.9
+THA,2005,Male,Primary,535.7
+THA,2005,Male,Upper Secondary,937.3
+THA,2020,Female,Incomplete Primary,15.3
+THA,2020,Female,Lower Secondary,432.2
+THA,2020,Female,No Education,33.3
+THA,2020,Female,Post Secondary,641.5
+THA,2020,Female,Primary,73.0
+THA,2020,Female,Upper Secondary,1228.4
+THA,2020,Male,Incomplete Primary,23.7
+THA,2020,Male,Lower Secondary,608.4
+THA,2020,Male,No Education,29.5
+THA,2020,Male,Post Secondary,546.9
+THA,2020,Male,Primary,178.7
+THA,2020,Male,Upper Secondary,1156.9
+TJK,2005,Female,Incomplete Primary,0.0
+TJK,2005,Female,Lower Secondary,72.6
+TJK,2005,Female,No Education,4.2
+TJK,2005,Female,Post Secondary,32.4
+TJK,2005,Female,Primary,6.2
+TJK,2005,Female,Upper Secondary,219.5
+TJK,2005,Male,Incomplete Primary,0.0
+TJK,2005,Male,Lower Secondary,50.3
+TJK,2005,Male,No Education,4.8
+TJK,2005,Male,Post Secondary,107.3
+TJK,2005,Male,Primary,8.6
+TJK,2005,Male,Upper Secondary,155.5
+TJK,2020,Female,Incomplete Primary,0.0
+TJK,2020,Female,Lower Secondary,74.5
+TJK,2020,Female,No Education,0.0
+TJK,2020,Female,Post Secondary,53.5
+TJK,2020,Female,Primary,1.9
+TJK,2020,Female,Upper Secondary,291.5
+TJK,2020,Male,Incomplete Primary,0.0
+TJK,2020,Male,Lower Secondary,47.3
+TJK,2020,Male,No Education,0.0
+TJK,2020,Male,Post Secondary,161.5
+TJK,2020,Male,Primary,4.0
+TJK,2020,Male,Upper Secondary,210.7
+TKM,2005,Female,Incomplete Primary,0.3
+TKM,2005,Female,Lower Secondary,10.6
+TKM,2005,Female,No Education,0.2
+TKM,2005,Female,Post Secondary,10.9
+TKM,2005,Female,Primary,0.2
+TKM,2005,Female,Upper Secondary,210.2
+TKM,2005,Male,Incomplete Primary,0.3
+TKM,2005,Male,Lower Secondary,14.6
+TKM,2005,Male,No Education,0.3
+TKM,2005,Male,Post Secondary,9.7
+TKM,2005,Male,Primary,0.2
+TKM,2005,Male,Upper Secondary,204.2
+TKM,2020,Female,Incomplete Primary,0.0
+TKM,2020,Female,Lower Secondary,8.0
+TKM,2020,Female,No Education,0.0
+TKM,2020,Female,Post Secondary,13.6
+TKM,2020,Female,Primary,0.0
+TKM,2020,Female,Upper Secondary,230.2
+TKM,2020,Male,Incomplete Primary,0.0
+TKM,2020,Male,Lower Secondary,12.7
+TKM,2020,Male,No Education,0.1
+TKM,2020,Male,Post Secondary,11.8
+TKM,2020,Male,Primary,0.0
+TKM,2020,Male,Upper Secondary,238.1
+TLS,2005,Female,Incomplete Primary,5.2
+TLS,2005,Female,Lower Secondary,5.3
+TLS,2005,Female,No Education,11.9
+TLS,2005,Female,Post Secondary,3.0
+TLS,2005,Female,Primary,2.5
+TLS,2005,Female,Upper Secondary,11.7
+TLS,2005,Male,Incomplete Primary,4.7
+TLS,2005,Male,Lower Secondary,5.3
+TLS,2005,Male,No Education,9.3
+TLS,2005,Male,Post Secondary,3.8
+TLS,2005,Male,Primary,3.1
+TLS,2005,Male,Upper Secondary,14.1
+TLS,2020,Female,Incomplete Primary,4.4
+TLS,2020,Female,Lower Secondary,7.0
+TLS,2020,Female,No Education,8.5
+TLS,2020,Female,Post Secondary,9.6
+TLS,2020,Female,Primary,2.9
+TLS,2020,Female,Upper Secondary,31.5
+TLS,2020,Male,Incomplete Primary,4.8
+TLS,2020,Male,Lower Secondary,7.7
+TLS,2020,Male,No Education,9.4
+TLS,2020,Male,Post Secondary,10.0
+TLS,2020,Male,Primary,2.9
+TLS,2020,Male,Upper Secondary,32.0
+TON,2005,Female,Incomplete Primary,0.0
+TON,2005,Female,Lower Secondary,2.5
+TON,2005,Female,No Education,0.0
+TON,2005,Female,Post Secondary,0.8
+TON,2005,Female,Primary,0.3
+TON,2005,Female,Upper Secondary,1.1
+TON,2005,Male,Incomplete Primary,0.0
+TON,2005,Male,Lower Secondary,2.8
+TON,2005,Male,No Education,0.0
+TON,2005,Male,Post Secondary,0.6
+TON,2005,Male,Primary,0.5
+TON,2005,Male,Upper Secondary,1.0
+TON,2020,Female,Incomplete Primary,0.0
+TON,2020,Female,Lower Secondary,1.7
+TON,2020,Female,No Education,0.0
+TON,2020,Female,Post Secondary,1.0
+TON,2020,Female,Primary,0.1
+TON,2020,Female,Upper Secondary,1.6
+TON,2020,Male,Incomplete Primary,0.0
+TON,2020,Male,Lower Secondary,2.2
+TON,2020,Male,No Education,0.0
+TON,2020,Male,Post Secondary,0.6
+TON,2020,Male,Primary,0.2
+TON,2020,Male,Upper Secondary,1.4
+TTO,2005,Female,Incomplete Primary,0.4
+TTO,2005,Female,Lower Secondary,15.1
+TTO,2005,Female,No Education,0.5
+TTO,2005,Female,Post Secondary,25.7
+TTO,2005,Female,Primary,3.5
+TTO,2005,Female,Upper Secondary,25.2
+TTO,2005,Male,Incomplete Primary,0.8
+TTO,2005,Male,Lower Secondary,21.2
+TTO,2005,Male,No Education,0.7
+TTO,2005,Male,Post Secondary,18.5
+TTO,2005,Male,Primary,5.0
+TTO,2005,Male,Upper Secondary,26.0
+TTO,2020,Female,Incomplete Primary,0.0
+TTO,2020,Female,Lower Secondary,5.5
+TTO,2020,Female,No Education,0.1
+TTO,2020,Female,Post Secondary,21.6
+TTO,2020,Female,Primary,0.3
+TTO,2020,Female,Upper Secondary,20.0
+TTO,2020,Male,Incomplete Primary,0.0
+TTO,2020,Male,Lower Secondary,10.1
+TTO,2020,Male,No Education,0.0
+TTO,2020,Male,Post Secondary,16.5
+TTO,2020,Male,Primary,0.7
+TTO,2020,Male,Upper Secondary,22.5
+TUN,2005,Female,Incomplete Primary,0.5
+TUN,2005,Female,Lower Secondary,168.0
+TUN,2005,Female,No Education,48.3
+TUN,2005,Female,Post Secondary,65.5
+TUN,2005,Female,Primary,109.7
+TUN,2005,Female,Upper Secondary,133.7
+TUN,2005,Male,Incomplete Primary,0.8
+TUN,2005,Male,Lower Secondary,217.5
+TUN,2005,Male,No Education,16.4
+TUN,2005,Male,Post Secondary,50.5
+TUN,2005,Male,Primary,107.6
+TUN,2005,Male,Upper Secondary,132.2
+TUN,2020,Female,Incomplete Primary,0.3
+TUN,2020,Female,Lower Secondary,142.4
+TUN,2020,Female,No Education,6.8
+TUN,2020,Female,Post Secondary,97.0
+TUN,2020,Female,Primary,7.7
+TUN,2020,Female,Upper Secondary,162.8
+TUN,2020,Male,Incomplete Primary,0.6
+TUN,2020,Male,Lower Secondary,179.9
+TUN,2020,Male,No Education,4.3
+TUN,2020,Male,Post Secondary,61.2
+TUN,2020,Male,Primary,8.9
+TUN,2020,Male,Upper Secondary,159.6
+TUR,2005,Female,Incomplete Primary,126.2
+TUR,2005,Female,Lower Secondary,777.1
+TUR,2005,Female,No Education,80.9
+TUR,2005,Female,Post Secondary,455.7
+TUR,2005,Female,Primary,867.8
+TUR,2005,Female,Upper Secondary,811.1
+TUR,2005,Male,Incomplete Primary,71.0
+TUR,2005,Male,Lower Secondary,1143.1
+TUR,2005,Male,No Education,24.6
+TUR,2005,Male,Post Secondary,427.0
+TUR,2005,Male,Primary,468.6
+TUR,2005,Male,Upper Secondary,1109.8
+TUR,2020,Female,Incomplete Primary,158.4
+TUR,2020,Female,Lower Secondary,974.0
+TUR,2020,Female,No Education,7.7
+TUR,2020,Female,Post Secondary,795.8
+TUR,2020,Female,Primary,16.6
+TUR,2020,Female,Upper Secondary,1401.3
+TUR,2020,Male,Incomplete Primary,83.4
+TUR,2020,Male,Lower Secondary,1202.6
+TUR,2020,Male,No Education,2.0
+TUR,2020,Male,Post Secondary,641.0
+TUR,2020,Male,Primary,13.9
+TUR,2020,Male,Upper Secondary,1575.5
+TWN,2005,Female,Incomplete Primary,0.7
+TWN,2005,Female,Lower Secondary,61.3
+TWN,2005,Female,No Education,0.4
+TWN,2005,Female,Post Secondary,311.3
+TWN,2005,Female,Primary,9.2
+TWN,2005,Female,Upper Secondary,583.8
+TWN,2005,Male,Incomplete Primary,0.3
+TWN,2005,Male,Lower Secondary,92.8
+TWN,2005,Male,No Education,0.3
+TWN,2005,Male,Post Secondary,259.5
+TWN,2005,Male,Primary,7.0
+TWN,2005,Male,Upper Secondary,638.6
+TWN,2020,Female,Incomplete Primary,0.1
+TWN,2020,Female,Lower Secondary,15.7
+TWN,2020,Female,No Education,0.1
+TWN,2020,Female,Post Secondary,313.2
+TWN,2020,Female,Primary,1.9
+TWN,2020,Female,Upper Secondary,428.0
+TWN,2020,Male,Incomplete Primary,0.1
+TWN,2020,Male,Lower Secondary,28.6
+TWN,2020,Male,No Education,0.1
+TWN,2020,Male,Post Secondary,260.3
+TWN,2020,Male,Primary,1.3
+TWN,2020,Male,Upper Secondary,524.9
+TZA,2005,Female,Incomplete Primary,163.2
+TZA,2005,Female,Lower Secondary,203.4
+TZA,2005,Female,No Education,344.5
+TZA,2005,Female,Post Secondary,42.1
+TZA,2005,Female,Primary,1101.9
+TZA,2005,Female,Upper Secondary,27.6
+TZA,2005,Male,Incomplete Primary,183.8
+TZA,2005,Male,Lower Secondary,246.2
+TZA,2005,Male,No Education,225.8
+TZA,2005,Male,Post Secondary,49.2
+TZA,2005,Male,Primary,999.7
+TZA,2005,Male,Upper Secondary,49.3
+TZA,2020,Female,Incomplete Primary,285.5
+TZA,2020,Female,Lower Secondary,615.6
+TZA,2020,Female,No Education,265.1
+TZA,2020,Female,Post Secondary,131.1
+TZA,2020,Female,Primary,1230.6
+TZA,2020,Female,Upper Secondary,163.7
+TZA,2020,Male,Incomplete Primary,328.6
+TZA,2020,Male,Lower Secondary,666.7
+TZA,2020,Male,No Education,239.5
+TZA,2020,Male,Post Secondary,159.3
+TZA,2020,Male,Primary,1033.9
+TZA,2020,Male,Upper Secondary,205.7
+UGA,2005,Female,Incomplete Primary,485.8
+UGA,2005,Female,Lower Secondary,108.4
+UGA,2005,Female,No Education,198.4
+UGA,2005,Female,Post Secondary,63.7
+UGA,2005,Female,Primary,288.4
+UGA,2005,Female,Upper Secondary,54.8
+UGA,2005,Male,Incomplete Primary,407.2
+UGA,2005,Male,Lower Secondary,159.9
+UGA,2005,Male,No Education,108.4
+UGA,2005,Male,Post Secondary,63.1
+UGA,2005,Male,Primary,319.2
+UGA,2005,Male,Upper Secondary,115.8
+UGA,2020,Female,Incomplete Primary,746.4
+UGA,2020,Female,Lower Secondary,337.9
+UGA,2020,Female,No Education,117.7
+UGA,2020,Female,Post Secondary,187.0
+UGA,2020,Female,Primary,601.8
+UGA,2020,Female,Upper Secondary,237.9
+UGA,2020,Male,Incomplete Primary,858.2
+UGA,2020,Male,Lower Secondary,320.2
+UGA,2020,Male,No Education,101.4
+UGA,2020,Male,Post Secondary,140.0
+UGA,2020,Male,Primary,463.3
+UGA,2020,Male,Upper Secondary,320.5
+UKR,2005,Female,Incomplete Primary,3.3
+UKR,2005,Female,Lower Secondary,187.4
+UKR,2005,Female,No Education,3.1
+UKR,2005,Female,Post Secondary,229.0
+UKR,2005,Female,Primary,0.2
+UKR,2005,Female,Upper Secondary,1418.8
+UKR,2005,Male,Incomplete Primary,4.5
+UKR,2005,Male,Lower Secondary,254.7
+UKR,2005,Male,No Education,4.4
+UKR,2005,Male,Post Secondary,186.3
+UKR,2005,Male,Primary,3.0
+UKR,2005,Male,Upper Secondary,1461.2
+UKR,2020,Female,Incomplete Primary,0.1
+UKR,2020,Female,Lower Secondary,91.4
+UKR,2020,Female,No Education,0.1
+UKR,2020,Female,Post Secondary,166.1
+UKR,2020,Female,Primary,0.1
+UKR,2020,Female,Upper Secondary,813.4
+UKR,2020,Male,Incomplete Primary,0.1
+UKR,2020,Male,Lower Secondary,123.2
+UKR,2020,Male,No Education,0.1
+UKR,2020,Male,Post Secondary,128.9
+UKR,2020,Male,Primary,0.1
+UKR,2020,Male,Upper Secondary,881.1
+URY,2005,Female,Incomplete Primary,2.3
+URY,2005,Female,Lower Secondary,40.8
+URY,2005,Female,No Education,0.3
+URY,2005,Female,Post Secondary,3.6
+URY,2005,Female,Primary,30.8
+URY,2005,Female,Upper Secondary,41.6
+URY,2005,Male,Incomplete Primary,3.8
+URY,2005,Male,Lower Secondary,43.6
+URY,2005,Male,No Education,0.4
+URY,2005,Male,Post Secondary,2.0
+URY,2005,Male,Primary,40.8
+URY,2005,Male,Upper Secondary,30.1
+URY,2020,Female,Incomplete Primary,0.4
+URY,2020,Female,Lower Secondary,38.7
+URY,2020,Female,No Education,0.0
+URY,2020,Female,Post Secondary,4.6
+URY,2020,Female,Primary,23.6
+URY,2020,Female,Upper Secondary,59.4
+URY,2020,Male,Incomplete Primary,3.2
+URY,2020,Male,Lower Secondary,47.2
+URY,2020,Male,No Education,0.0
+URY,2020,Male,Post Secondary,2.5
+URY,2020,Male,Primary,35.1
+URY,2020,Male,Upper Secondary,43.3
+USA,2005,Female,Incomplete Primary,32.4
+USA,2005,Female,Lower Secondary,1035.4
+USA,2005,Female,No Education,49.8
+USA,2005,Female,Post Secondary,2261.8
+USA,2005,Female,Primary,216.9
+USA,2005,Female,Upper Secondary,6618.1
+USA,2005,Male,Incomplete Primary,55.1
+USA,2005,Male,Lower Secondary,1345.0
+USA,2005,Male,No Education,66.8
+USA,2005,Male,Post Secondary,1652.2
+USA,2005,Male,Primary,313.9
+USA,2005,Male,Upper Secondary,7280.1
+USA,2020,Female,Incomplete Primary,6.5
+USA,2020,Female,Lower Secondary,869.0
+USA,2020,Female,No Education,20.3
+USA,2020,Female,Post Secondary,2767.4
+USA,2020,Female,Primary,108.4
+USA,2020,Female,Upper Secondary,6937.7
+USA,2020,Male,Incomplete Primary,15.2
+USA,2020,Male,Lower Secondary,1160.1
+USA,2020,Male,No Education,31.4
+USA,2020,Male,Post Secondary,2024.9
+USA,2020,Male,Primary,179.6
+USA,2020,Male,Upper Secondary,7727.1
+UZB,2020,Female,Incomplete Primary,2.2
+UZB,2020,Female,Lower Secondary,119.7
+UZB,2020,Female,No Education,1.7
+UZB,2020,Female,Post Secondary,223.7
+UZB,2020,Female,Primary,6.5
+UZB,2020,Female,Upper Secondary,1023.5
+UZB,2020,Male,Incomplete Primary,3.4
+UZB,2020,Male,Lower Secondary,109.0
+UZB,2020,Male,No Education,2.4
+UZB,2020,Male,Post Secondary,307.4
+UZB,2020,Male,Primary,10.5
+UZB,2020,Male,Upper Secondary,994.7
+VCT,2005,Female,Incomplete Primary,0.1
+VCT,2005,Female,Lower Secondary,1.0
+VCT,2005,Female,No Education,0.0
+VCT,2005,Female,Post Secondary,1.0
+VCT,2005,Female,Primary,1.4
+VCT,2005,Female,Upper Secondary,1.8
+VCT,2005,Male,Incomplete Primary,0.1
+VCT,2005,Male,Lower Secondary,0.9
+VCT,2005,Male,No Education,0.0
+VCT,2005,Male,Post Secondary,0.6
+VCT,2005,Male,Primary,2.4
+VCT,2005,Male,Upper Secondary,1.3
+VCT,2020,Female,Incomplete Primary,0.0
+VCT,2020,Female,Lower Secondary,0.5
+VCT,2020,Female,No Education,0.0
+VCT,2020,Female,Post Secondary,1.0
+VCT,2020,Female,Primary,0.5
+VCT,2020,Female,Upper Secondary,1.8
+VCT,2020,Male,Incomplete Primary,0.0
+VCT,2020,Male,Lower Secondary,0.7
+VCT,2020,Male,No Education,0.0
+VCT,2020,Male,Post Secondary,0.6
+VCT,2020,Male,Primary,1.3
+VCT,2020,Male,Upper Secondary,1.6
+VEN,2005,Female,Incomplete Primary,55.0
+VEN,2005,Female,Lower Secondary,276.2
+VEN,2005,Female,No Education,23.9
+VEN,2005,Female,Post Secondary,384.1
+VEN,2005,Female,Primary,89.0
+VEN,2005,Female,Upper Secondary,378.1
+VEN,2005,Male,Incomplete Primary,94.4
+VEN,2005,Male,Lower Secondary,304.8
+VEN,2005,Male,No Education,41.9
+VEN,2005,Male,Post Secondary,229.1
+VEN,2005,Male,Primary,150.2
+VEN,2005,Male,Upper Secondary,407.2
+VEN,2020,Female,Incomplete Primary,34.0
+VEN,2020,Female,Lower Secondary,165.4
+VEN,2020,Female,No Education,12.9
+VEN,2020,Female,Post Secondary,415.9
+VEN,2020,Female,Primary,29.4
+VEN,2020,Female,Upper Secondary,363.2
+VEN,2020,Male,Incomplete Primary,65.6
+VEN,2020,Male,Lower Secondary,225.2
+VEN,2020,Male,No Education,22.0
+VEN,2020,Male,Post Secondary,297.3
+VEN,2020,Male,Primary,60.6
+VEN,2020,Male,Upper Secondary,428.9
+VIR,2020,Female,Incomplete Primary,0.0
+VIR,2020,Female,Lower Secondary,0.3
+VIR,2020,Female,No Education,0.1
+VIR,2020,Female,Post Secondary,0.4
+VIR,2020,Female,Primary,0.4
+VIR,2020,Female,Upper Secondary,1.2
+VIR,2020,Male,Incomplete Primary,0.0
+VIR,2020,Male,Lower Secondary,0.2
+VIR,2020,Male,No Education,0.0
+VIR,2020,Male,Post Secondary,0.6
+VIR,2020,Male,Primary,0.3
+VIR,2020,Male,Upper Secondary,1.2
+VNM,2005,Female,Incomplete Primary,380.2
+VNM,2005,Female,Lower Secondary,1188.9
+VNM,2005,Female,No Education,188.2
+VNM,2005,Female,Post Secondary,517.8
+VNM,2005,Female,Primary,1132.5
+VNM,2005,Female,Upper Secondary,620.7
+VNM,2005,Male,Incomplete Primary,388.6
+VNM,2005,Male,Lower Secondary,1217.2
+VNM,2005,Male,No Education,132.7
+VNM,2005,Male,Post Secondary,480.0
+VNM,2005,Male,Primary,1149.8
+VNM,2005,Male,Upper Secondary,686.6
+VNM,2020,Female,Incomplete Primary,98.9
+VNM,2020,Female,Lower Secondary,1152.1
+VNM,2020,Female,No Education,57.2
+VNM,2020,Female,Post Secondary,508.3
+VNM,2020,Female,Primary,258.7
+VNM,2020,Female,Upper Secondary,1385.1
+VNM,2020,Male,Incomplete Primary,98.8
+VNM,2020,Male,Lower Secondary,1278.1
+VNM,2020,Male,No Education,46.0
+VNM,2020,Male,Post Secondary,377.3
+VNM,2020,Male,Primary,380.7
+VNM,2020,Male,Upper Secondary,1394.0
+VUT,2005,Female,Incomplete Primary,1.9
+VUT,2005,Female,Lower Secondary,2.2
+VUT,2005,Female,No Education,1.1
+VUT,2005,Female,Post Secondary,0.3
+VUT,2005,Female,Primary,3.0
+VUT,2005,Female,Upper Secondary,1.4
+VUT,2005,Male,Incomplete Primary,1.9
+VUT,2005,Male,Lower Secondary,1.9
+VUT,2005,Male,No Education,1.1
+VUT,2005,Male,Post Secondary,0.4
+VUT,2005,Male,Primary,2.8
+VUT,2005,Male,Upper Secondary,1.7
+VUT,2020,Female,Incomplete Primary,2.5
+VUT,2020,Female,Lower Secondary,3.3
+VUT,2020,Female,No Education,1.2
+VUT,2020,Female,Post Secondary,0.5
+VUT,2020,Female,Primary,2.0
+VUT,2020,Female,Upper Secondary,4.1
+VUT,2020,Male,Incomplete Primary,2.8
+VUT,2020,Male,Lower Secondary,2.7
+VUT,2020,Male,No Education,1.2
+VUT,2020,Male,Post Secondary,0.5
+VUT,2020,Male,Primary,1.9
+VUT,2020,Male,Upper Secondary,3.5
+WSM,2005,Female,Incomplete Primary,0.1
+WSM,2005,Female,Lower Secondary,3.5
+WSM,2005,Female,No Education,0.0
+WSM,2005,Female,Post Secondary,0.8
+WSM,2005,Female,Primary,1.0
+WSM,2005,Female,Upper Secondary,1.6
+WSM,2005,Male,Incomplete Primary,0.1
+WSM,2005,Male,Lower Secondary,3.6
+WSM,2005,Male,No Education,0.1
+WSM,2005,Male,Post Secondary,1.0
+WSM,2005,Male,Primary,1.6
+WSM,2005,Male,Upper Secondary,1.4
+WSM,2020,Female,Incomplete Primary,0.0
+WSM,2020,Female,Lower Secondary,3.8
+WSM,2020,Female,No Education,0.0
+WSM,2020,Female,Post Secondary,1.5
+WSM,2020,Female,Primary,0.2
+WSM,2020,Female,Upper Secondary,3.2
+WSM,2020,Male,Incomplete Primary,0.0
+WSM,2020,Male,Lower Secondary,4.0
+WSM,2020,Male,No Education,0.0
+WSM,2020,Male,Post Secondary,1.6
+WSM,2020,Male,Primary,0.4
+WSM,2020,Male,Upper Secondary,2.9
+YEM,2005,Female,Incomplete Primary,0.0
+YEM,2005,Female,Lower Secondary,12.8
+YEM,2005,Female,No Education,910.4
+YEM,2005,Female,Post Secondary,0.0
+YEM,2005,Female,Primary,6.5
+YEM,2005,Female,Upper Secondary,66.9
+YEM,2005,Male,Incomplete Primary,0.0
+YEM,2005,Male,Lower Secondary,13.8
+YEM,2005,Male,No Education,564.6
+YEM,2005,Male,Post Secondary,0.0
+YEM,2005,Male,Primary,0.9
+YEM,2005,Male,Upper Secondary,462.1
+YEM,2020,Female,Incomplete Primary,0.1
+YEM,2020,Female,Lower Secondary,118.8
+YEM,2020,Female,No Education,765.0
+YEM,2020,Female,Post Secondary,0.0
+YEM,2020,Female,Primary,39.2
+YEM,2020,Female,Upper Secondary,624.3
+YEM,2020,Male,Incomplete Primary,0.1
+YEM,2020,Male,Lower Secondary,40.4
+YEM,2020,Male,No Education,106.3
+YEM,2020,Male,Post Secondary,0.0
+YEM,2020,Male,Primary,84.6
+YEM,2020,Male,Upper Secondary,1367.5
+ZAF,2005,Female,Incomplete Primary,137.9
+ZAF,2005,Female,Lower Secondary,889.4
+ZAF,2005,Female,No Education,67.1
+ZAF,2005,Female,Post Secondary,101.7
+ZAF,2005,Female,Primary,187.0
+ZAF,2005,Female,Upper Secondary,1152.8
+ZAF,2005,Male,Incomplete Primary,195.5
+ZAF,2005,Male,Lower Secondary,928.1
+ZAF,2005,Male,No Education,72.1
+ZAF,2005,Male,Post Secondary,77.7
+ZAF,2005,Male,Primary,224.5
+ZAF,2005,Male,Upper Secondary,1056.3
+ZAF,2020,Female,Incomplete Primary,42.7
+ZAF,2020,Female,Lower Secondary,667.9
+ZAF,2020,Female,No Education,19.8
+ZAF,2020,Female,Post Secondary,135.4
+ZAF,2020,Female,Primary,98.8
+ZAF,2020,Female,Upper Secondary,1444.7
+ZAF,2020,Male,Incomplete Primary,73.9
+ZAF,2020,Male,Lower Secondary,784.6
+ZAF,2020,Male,No Education,22.6
+ZAF,2020,Male,Post Secondary,102.1
+ZAF,2020,Male,Primary,162.1
+ZAF,2020,Male,Upper Secondary,1319.7
+ZMB,2005,Female,Incomplete Primary,148.0
+ZMB,2005,Female,Lower Secondary,113.5
+ZMB,2005,Female,No Education,84.2
+ZMB,2005,Female,Post Secondary,27.2
+ZMB,2005,Female,Primary,122.7
+ZMB,2005,Female,Upper Secondary,65.4
+ZMB,2005,Male,Incomplete Primary,113.1
+ZMB,2005,Male,Lower Secondary,143.8
+ZMB,2005,Male,No Education,53.0
+ZMB,2005,Male,Post Secondary,28.6
+ZMB,2005,Male,Primary,110.2
+ZMB,2005,Male,Upper Secondary,100.6
+ZMB,2020,Female,Incomplete Primary,205.2
+ZMB,2020,Female,Lower Secondary,199.8
+ZMB,2020,Female,No Education,73.3
+ZMB,2020,Female,Post Secondary,57.0
+ZMB,2020,Female,Primary,163.5
+ZMB,2020,Female,Upper Secondary,179.4
+ZMB,2020,Male,Incomplete Primary,229.1
+ZMB,2020,Male,Lower Secondary,206.7
+ZMB,2020,Male,No Education,54.7
+ZMB,2020,Male,Post Secondary,49.7
+ZMB,2020,Male,Primary,138.5
+ZMB,2020,Male,Upper Secondary,183.5
+ZWE,2005,Female,Incomplete Primary,55.1
+ZWE,2005,Female,Lower Secondary,110.9
+ZWE,2005,Female,No Education,47.1
+ZWE,2005,Female,Post Secondary,31.8
+ZWE,2005,Female,Primary,137.8
+ZWE,2005,Female,Upper Secondary,412.7
+ZWE,2005,Male,Incomplete Primary,36.5
+ZWE,2005,Male,Lower Secondary,78.9
+ZWE,2005,Male,No Education,42.5
+ZWE,2005,Male,Post Secondary,31.3
+ZWE,2005,Male,Primary,89.6
+ZWE,2005,Male,Upper Secondary,382.8
+ZWE,2020,Female,Incomplete Primary,51.4
+ZWE,2020,Female,Lower Secondary,75.5
+ZWE,2020,Female,No Education,62.1
+ZWE,2020,Female,Post Secondary,36.2
+ZWE,2020,Female,Primary,101.1
+ZWE,2020,Female,Upper Secondary,436.5
+ZWE,2020,Male,Incomplete Primary,55.4
+ZWE,2020,Male,Lower Secondary,63.3
+ZWE,2020,Male,No Education,53.3
+ZWE,2020,Male,Post Secondary,35.4
+ZWE,2020,Male,Primary,80.8
+ZWE,2020,Male,Upper Secondary,395.8

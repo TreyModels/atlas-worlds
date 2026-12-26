@@ -1,0 +1,161 @@
+code,name,region,prediction,size_change,size_direction,share_low_pp,share_high_pp,share_call,share_call_stress
+ABW,Aruba,Americas,open,-0.4,fall,-34.6059113,54.0740741,open,open
+AFG,Afghanistan,Asia,rise,1864,rise,16.3272749,18.4467054,rise,rise
+AGO,Angola,Africa,open,1127.4,rise,-13.0811512,37.6055869,open,open
+ALB,Albania,Europe,open,-15.1,fall,-21.9312311,48.3609899,open,open
+ARE,United Arab Emirates,Asia,rise,300.6,rise,3.41180931,36.9517248,rise,open
+ARG,Argentina,Americas,open,255.4,rise,-6.20207132,26.7497933,open,open
+ARM,Armenia,Asia,fall,-89.4,fall,-3.39604668,5.85749013,open,open
+AUS,Australia,Oceania,rise,341.4,rise,-0.857794309,2.55846066,open,open
+AUT,Austria,Europe,open,-6,fall,-12.2993952,17.2175976,open,open
+AZE,Azerbaijan,Asia,fall,-71.7,fall,-4.96911605,8.51306177,open,open
+BDI,Burundi,Africa,open,179,rise,-5.66391123,15.4598651,open,open
+BEL,Belgium,Europe,open,25,rise,-10.8789974,17.1328154,open,open
+BEN,Benin,Africa,rise,400,rise,1.18588571,37.6618987,rise,open
+BFA,Burkina Faso,Africa,open,605.9,rise,-6.07198436,12.0153272,open,open
+BGD,Bangladesh,Asia,rise,1922.3,rise,-2.32121551,40.5757409,open,open
+BGR,Bulgaria,Europe,fall,-241.5,fall,-8.40727186,14.5416801,open,open
+BHR,Bahrain,Asia,rise,11.9,rise,2.64008202,36.9261942,rise,open
+BHS,Bahamas,Americas,rise,6,rise,-3.55831943,8.01393728,open,open
+BIH,Bosnia and Herzegovina,Europe,fall,-139.1,fall,-3.25200853,13.1493393,open,open
+BLR,Belarus,Europe,fall,-348,fall,-3.1017174,4.31475246,open,open
+BLZ,Belize,Americas,rise,12.6,rise,1.23711752,29.7377718,rise,open
+BOL,Bolivia (Plurinational State of),Americas,rise,255.3,rise,-3.74258486,37.8153088,open,open
+BRA,Brazil,Americas,open,-593,fall,-9.65444888,37.4694479,open,open
+BTN,Bhutan,Asia,open,3.1,rise,-4.99089489,59.5288326,open,open
+BWA,Botswana,Africa,open,11,rise,-6.3528226,42.7633311,open,open
+CAF,Central African Republic,Africa,open,121.2,rise,-8.16386255,13.8571564,open,open
+CHE,Switzerland,Europe,open,38.4,rise,-8.87687352,16.1416112,open,open
+CIV,Cote d'Ivoire,Africa,rise,717.8,rise,-4.02280857,28.8872209,open,open
+CMR,Cameroon,Africa,rise,739.9,rise,2.04732327,35.9212409,rise,open
+COD,Democratic Republic of the Congo,Africa,open,3365.6,rise,-25.2265654,40.1306077,open,open
+COG,Congo,Africa,open,122.2,rise,-19.7704051,31.672211,open,open
+COL,Colombia,Americas,rise,607.3,rise,7.68761997,28.497191,rise,rise
+COM,Comoros,Africa,rise,22.3,rise,-9.04749924,40.8574209,open,open
+CPV,Cape Verde,Africa,open,5.5,rise,-22.00069,56.9569069,open,open
+CRI,Costa Rica,Americas,rise,14.1,rise,2.44848763,29.6810232,rise,open
+CUW,Curaçao,Americas,open,6.1,rise,-47.124183,58.5948747,open,open
+CYP,Cyprus,Asia,fall,-17.2,fall,-1.58136129,10.5795604,open,open
+CZE,Czech Republic,Europe,fall,-232.7,fall,-8.16241477,11.2045119,open,open
+DEU,Germany,Europe,open,-159.6,fall,-18.4164163,23.211865,open,open
+DNK,Denmark,Europe,open,82.2,rise,-29.3960631,33.0420168,open,open
+DOM,Dominican Republic,Americas,open,99.8,rise,-10.4126254,42.0343746,open,open
+DZA,Algeria,Africa,open,-702.7,fall,-18.3413644,42.3229384,open,open
+ECU,Ecuador,Americas,rise,299.1,rise,-5.06278119,31.5284661,open,open
+EGY,Egypt,Africa,rise,1098.2,rise,8.5772892,19.8068982,rise,rise
+ESP,Spain,Europe,open,-634.6,fall,-18.4543142,26.823511,open,open
+EST,Estonia,Europe,fall,-36.3,fall,-16.7129428,22.4867488,open,open
+ETH,Ethiopia,Africa,rise,4963.2,rise,-1.41889965,12.46112,open,open
+FIN,Finland,Europe,open,-19.6,fall,-13.5442975,15.5610502,open,open
+FRA,France,Europe,open,-276.4,fall,-4.54013898,11.2389271,open,open
+FSM,Micronesia (Federated States of),Oceania,open,0.1,rise,-30.9083851,42.8504891,open,open
+GAB,Gabon,Africa,open,54.1,rise,-30.8220574,37.184535,open,open
+GEO,Georgia,Asia,fall,-83.2,fall,-4.01171211,6.18709501,open,open
+GHA,Ghana,Africa,open,442.6,rise,-26.5800006,44.4901903,open,open
+GIN,Guinea,Africa,rise,512.2,rise,-1.83531837,23.6140404,open,open
+GLP,Guadeloupe,Americas,rise,6.7,rise,-14.5918598,19.260081,open,open
+GMB,Gambia,Africa,rise,80.2,rise,-9.24782688,35.6004211,open,open
+GNB,Guinea-Bissau,Africa,open,48.2,rise,-13.5738032,14.8113811,open,open
+GNQ,Equatorial Guinea,Africa,open,54.2,rise,-14.528218,36.3606673,open,open
+GTM,Guatemala,Americas,open,500.8,rise,-10.714355,34.6465361,open,open
+GUF,French Guiana,Americas,rise,9.8,rise,-13.514058,30.5394191,open,open
+GUY,Guyana,Americas,open,13.4,rise,-21.6110314,39.8700162,open,open
+HKG,Hong Kong Special Administrative Region of China,Asia,fall,-104.6,fall,-2.23111795,16.6957267,open,open
+HND,Honduras,Americas,rise,265.2,rise,-2.86320743,29.8715175,open,open
+HRV,Croatia,Europe,fall,-68.6,fall,-3.85383836,9.05269964,open,open
+HTI,Haiti,Americas,open,190.4,rise,-17.0543325,36.160708,open,open
+HUN,Hungary,Europe,fall,-146.6,fall,-10.6867925,16.5103127,open,open
+IND,India,Asia,rise,18861.5,rise,6.42212419,36.1875922,rise,rise
+IRL,Ireland,Europe,fall,-34.5,fall,-3.05272635,9.42121675,open,open
+IRN,Iran (Islamic Republic of),Asia,open,-2802.6,fall,-10.9698305,39.9308234,open,open
+IRQ,Iraq,Asia,rise,1345.1,rise,-3.76754537,28.6695242,open,open
+ISR,Israel,Asia,open,74.8,rise,-11.667952,18.3222369,open,open
+ITA,Italy,Europe,open,-214.5,fall,-13.0130344,27.7684248,open,open
+JOR,Jordan,Asia,rise,490,rise,-2.17413786,33.1080264,open,open
+JPN,Japan,Asia,fall,-1343.5,fall,-8.04226431,9.18477514,open,open
+KEN,Kenya,Africa,open,1232.2,rise,-29.4019306,32.3042348,open,open
+KIR,Kiribati,Oceania,rise,2.8,rise,-6.38888889,46.3522476,open,open
+KWT,Kuwait,Asia,open,26.1,rise,-31.5769936,55.7534694,open,open
+LAO,Lao People's Democratic Republic,Asia,rise,167.9,rise,2.91153739,32.154459,rise,open
+LBN,Lebanon,Asia,open,18.3,rise,-9.5854862,31.8077108,open,open
+LBR,Liberia,Africa,open,151.7,rise,-18.9410677,20.2432238,open,open
+LKA,Sri Lanka,Asia,open,-224.4,fall,-12.3150826,35.9860994,open,open
+LSO,Lesotho,Africa,open,7.3,rise,-6.64824786,31.3341522,open,open
+LTU,Lithuania,Europe,fall,-78.9,fall,-7.78128693,14.090359,open,open
+LUX,Luxembourg,Europe,rise,10.8,rise,-9.64181122,22.1410372,open,open
+LVA,Latvia,Europe,fall,-81.1,fall,-15.2921788,19.2591392,open,open
+MAC,Macao Special Administrative Region of China,Asia,rise,7.4,rise,-8.80217152,23.6754336,open,open
+MDA,Republic of Moldova,Europe,fall,-178,fall,-21.4555206,36.4234885,open,open
+MDG,Madagascar,Africa,rise,1071,rise,-0.333744158,22.5470101,open,open
+MEX,Mexico,Americas,open,988.5,rise,-18.2557946,44.6067478,open,open
+MLI,Mali,Africa,rise,528.9,rise,2.9813176,22.7781586,rise,open
+MLT,Malta,Europe,open,2.6,rise,-20.5521472,42,open,open
+MMR,Myanmar,Asia,open,-123.1,fall,-0.77579416,31.269127,open,open
+MNE,Montenegro,Europe,fall,-10.2,fall,-4.647679,12.4485148,open,open
+MNG,Mongolia,Asia,open,-28.2,fall,-4.01367011,19.7584688,open,open
+MOZ,Mozambique,Africa,rise,1104.6,rise,-7.01715011,15.3214286,open,open
+MTQ,Martinique,Americas,open,-1.1,fall,-15.4924242,18.2666282,open,open
+MWI,Malawi,Africa,open,533.3,rise,-17.6611965,45.2560476,open,open
+MYS,Malaysia,Asia,rise,457.1,rise,0.541160912,17.3086567,rise,open
+NAM,Namibia,Africa,open,49.1,rise,-18.6903724,29.6092655,open,open
+NCL,New Caledonia,Oceania,open,0.9,rise,-12.1538886,21.9251337,open,open
+NER,Niger,Africa,rise,878.8,rise,-2.52886434,11.1299414,open,open
+NGA,Nigeria,Africa,rise,5180.9,rise,-1.94461665,25.213648,open,open
+NIC,Nicaragua,Americas,rise,102,rise,2.27545313,27.2676088,rise,open
+NLD,Netherlands,Europe,open,131.4,rise,-15.6236332,22.2199917,open,open
+NOR,Norway,Europe,open,66.9,rise,-24.921176,28.0452225,open,open
+NPL,Nepal,Asia,rise,640.8,rise,13.5433208,36.6882975,rise,rise
+NZL,New Zealand,Oceania,rise,51.7,rise,-3.21942606,9.05712775,open,open
+OMN,Oman,Asia,rise,49.9,rise,4.09341473,25.5137149,rise,rise
+PAK,Pakistan,Asia,rise,5384,rise,1.41957089,25.7665299,rise,open
+PAN,Panama,Americas,rise,48.4,rise,-7.02088947,28.9287728,open,open
+PHL,Philippines,Asia,rise,2368.1,rise,1.66845733,10.6410887,rise,open
+POL,Poland,Europe,fall,-1268.6,fall,-8.41024,10.2771186,open,open
+PRI,Puerto Rico,Americas,fall,-73,fall,-7.71985997,16.0263722,open,open
+PRK,Democratic People's Republic of Korea,Asia,rise,145.5,rise,-0.0454313306,0.119148078,open,open
+PRT,Portugal,Europe,open,-161.8,fall,-11.2301764,37.3762188,open,open
+PRY,Paraguay,Americas,rise,95.8,rise,1.90602188,30.4357799,rise,open
+PSE,Occupied Palestinian Territory,Asia,rise,143.2,rise,-18.9454801,41.3227728,open,open
+PYF,French Polynesia,Oceania,open,-2.1,fall,-10.9593237,28.1851625,open,open
+QAT,Qatar,Asia,rise,160.3,rise,-13.6330877,20.400219,open,open
+REU,Reunion,Africa,open,8.1,rise,-16.3302873,24.4772719,open,open
+ROU,Romania,Europe,fall,-537.2,fall,-12.5736221,26.9561867,open,open
+RUS,Russian Federation,Europe,fall,-5099.3,fall,-6.60783477,9.86890977,open,open
+RWA,Rwanda,Africa,rise,229,rise,0.633840145,20.3718095,rise,open
+SAU,Saudi Arabia,Asia,rise,792.5,rise,2.77765637,35.2361236,rise,open
+SDN,Sudan,Africa,rise,1059,rise,-2.93807931,14.4166809,open,open
+SEN,Senegal,Africa,open,398.6,rise,-4.81314862,26.9154776,open,open
+SGP,Singapore,Asia,rise,127.5,rise,-2.12377164,6.80116319,open,open
+SLB,Solomon Islands,Oceania,rise,16.7,rise,-10.6142293,31.0966139,open,open
+SLE,Sierra Leone,Africa,rise,275.8,rise,-2.78326484,45.4430715,open,open
+SLV,El Salvador,Americas,open,124.3,rise,-13.6491955,36.7227999,open,open
+SOM,Somalia,Africa,rise,568.4,rise,-1.73420596,18.7001557,open,open
+SSD,South Sudan,Africa,rise,118,rise,6.68770874,8.73823414,rise,rise
+STP,Sao Tome and Principe,Africa,rise,0.7,rise,0.0706214689,44.4033613,rise,open
+SUR,Suriname,Americas,open,3.7,rise,-28.5845831,55.0877193,open,open
+SVK,Slovakia,Europe,fall,-155.9,fall,-8.07389668,8.61611458,open,open
+SVN,Slovenia,Europe,fall,-39.5,fall,-9.02142623,13.0136986,open,open
+SWE,Sweden,Europe,open,58.3,rise,-10.0290591,16.4721245,open,open
+SWZ,Swaziland,Africa,open,-7.8,fall,-13.989287,25.0109711,open,open
+SYR,Syrian Arab Republic,Asia,open,55.2,rise,-2.12461189,29.9408427,open,open
+TCD,Chad,Africa,rise,616.6,rise,-6.18316273,16.2749049,open,open
+TGO,Togo,Africa,rise,214.5,rise,1.93988822,27.2570169,rise,open
+THA,Thailand,Asia,open,-404.1,fall,-5.70325768,39.3413215,open,open
+TJK,Tajikistan,Asia,rise,183.5,rise,-11.6049002,21.5711779,open,open
+TKM,Turkmenistan,Asia,rise,52.8,rise,-3.85899518,5.86707079,open,open
+TLS,Timor-Leste,Asia,rise,50.8,rise,8.88773304,34.6079451,rise,rise
+TON,Tonga,Oceania,open,-0.8,fall,-45.9027778,66.3265306,open,open
+TTO,Trinidad and Tobago,Americas,open,-45.3,fall,-10.1050815,32.5111339,open,open
+TUN,Tunisia,Africa,open,-219.2,fall,-15.3043634,60.2752639,open,open
+TUR,Turkey,Asia,open,509.3,rise,-10.0252527,51.843734,open,open
+TWN,Taiwan Province of China,Asia,fall,-390.9,fall,-2.17205737,8.56213432,open,open
+TZA,United Republic of Tanzania,Africa,rise,1688.6,rise,-4.61048637,31.8556217,open,open
+UGA,Uganda,Africa,rise,2059.2,rise,-3.8799883,22.308027,open,open
+USA,United States of America,Americas,open,920.1,rise,-7.43322212,13.2351105,open,open
+VEN,Venezuela (Bolivarian Republic of),Americas,open,-313.5,fall,-10.3675053,31.9802392,open,open
+VNM,Viet Nam,Asia,open,-1048,fall,-6.20096871,58.1246256,open,open
+VUT,Vanuatu,Oceania,rise,6.5,rise,-9.80618366,38.7797767,open,open
+WSM,Samoa,Oceania,open,2.8,rise,-31.8706347,67.6287879,open,open
+YEM,Yemen,Asia,rise,1108.3,rise,36.0189835,42.4310914,rise,rise
+ZMB,Zambia,Africa,open,630.1,rise,-16.2098073,30.4012647,open,open
+ZWE,Zimbabwe,Africa,open,-10.2,fall,-9.52331262,13.1826361,open,open

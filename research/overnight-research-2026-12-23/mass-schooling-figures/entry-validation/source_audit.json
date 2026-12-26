@@ -1,0 +1,93 @@
+{
+  "search": [
+    {
+      "catalogue": "UIS OPRI 202602",
+      "labels": 2042,
+      "candidate_labels": 0
+    },
+    {
+      "catalogue": "UIS OPRI 202611",
+      "labels": 2029,
+      "candidate_labels": 0
+    },
+    {
+      "catalogue": "UIS SDG 202611",
+      "labels": 3212,
+      "candidate_labels": 0
+    },
+    {
+      "catalogue": "World Bank EdStats",
+      "labels": 8450,
+      "candidate_labels": 0
+    },
+    {
+      "catalogue": "OECD UOE RAW_AGE",
+      "response": "NoRecordsFound"
+    },
+    {
+      "catalogue": "OECD UOE RAW_FIELD",
+      "response": "NoResultsFound"
+    },
+    {
+      "catalogue": "OECD UOE STUD_TOTALS",
+      "response": "NoRecordsFound"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "entry-duration/past_epop.rda",
+      "url": "https://raw.githubusercontent.com/guyabel/wcde/7718de665497c7b9e7cc576827f74250bafad3b2/data/past_epop.rda",
+      "sha256": "3d3be7afc7b8c0c693b3821192a427195450c19ea321f98834834476850b4ebe"
+    },
+    {
+      "file": "entry-validation/iso.csv",
+      "url": "https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/145f1ad3caff212ed25f42b0ee2c8b92a75af895/all/all.csv",
+      "sha256": "347bba35029f804f53780062052499781d267b8a5d887bf3b051e80a68390d6d"
+    },
+    {
+      "file": "entry-duration/old_entry.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/educ_entr2tl?isced97=ED3&sex=T&age=TOTAL&unit=NR&untilTimePeriod=2019",
+      "sha256": "189cf17db3ca334521f90b92861c1ef1f07c8ccdb73b2069b20e355516c35838"
+    },
+    {
+      "file": "entry-duration/new_entry.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/educ_uoe_ent01?isced11=ED3&sex=T&age=TOTAL&unit=NR&untilTimePeriod=2019",
+      "sha256": "0ab861ff6aa717ccea403d47315551abc3d33e312d8414425b9706387448cbcc"
+    },
+    {
+      "file": "astra-inputs/OPRI-202602.zip",
+      "url": "https://download.uis.unesco.org/bdds/202602/OPRI.zip",
+      "sha256": "7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca"
+    },
+    {
+      "file": "entry-validation/opri-tail",
+      "url": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "sha256": "eac7b6f4ae6544974337d65e444330508b44ce94885b74364e59787be659bdac"
+    },
+    {
+      "file": "comparative-transitions-dec26/sdg202611.zip",
+      "url": "https://download.uis.unesco.org/bdds/202611/SDG.zip",
+      "sha256": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea"
+    },
+    {
+      "file": "entry-validation/edstats.json",
+      "url": "https://api.worldbank.org/v2/source/12/indicator?format=json&per_page=10000",
+      "sha256": "2877ce3ff16a5f47d3dcf96d80883112e0fbb86cc1ad84cc1c2bab6dd82449e7"
+    },
+    {
+      "file": "entry-validation/oecd_RAW_AGE.txt",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.EDU.IMEP,DSD_EAG_UOE_NON_FIN_STUD@DF_UOE_NF_RAW_AGE,1.1/.ISCED11_3.NENT............?format=csvfile&startPeriod=1998&endPeriod=2019",
+      "sha256": "561bbca5e9218b3118675bf69a7d4916bac5a1b54b1d0abd268a7adca13fc0dc"
+    },
+    {
+      "file": "entry-validation/oecd_RAW_FIELD.txt",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.EDU.IMEP,DSD_EAG_UOE_NON_FIN_STUD@DF_UOE_NF_RAW_FIELD,1.1/.ISCED11_3.NENT............?format=csvfile&startPeriod=1998&endPeriod=2019",
+      "sha256": "23714ac852cb0afe23052aac153af6c68819c67559d3163f4f7a44511144031e"
+    },
+    {
+      "file": "entry-validation/oecd_STUD_TOTALS.txt",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.EDU.IMEP,DSD_EAG_UOE_NON_FIN_STUD@DF_UOE_NF_STUD_TOTALS,1.1/.ISCED11_3.NENT............?format=csvfile&startPeriod=1998&endPeriod=2019",
+      "sha256": "561bbca5e9218b3118675bf69a7d4916bac5a1b54b1d0abd268a7adca13fc0dc"
+    }
+  ]
+}
