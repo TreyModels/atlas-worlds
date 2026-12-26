@@ -1,6 +1,6 @@
-# Guangzhou evidence revision, 26 December 2026
+# Guangzhou papers and supporting calculations
 
-This archive accompanies Menefee (2026a–c), revised 26 December. Percentages describe simulated pupils. In the placement tables the initial top tenth is citywide, family-resource groups are ranked among Guangzhou-hukou pupils, and the final thresholds use route-adjusted scores and the size of the whole cohort. University destinations were not observed.
+This archive accompanies the three Guangzhou working papers (Menefee, 2026a–c). Percentages describe simulated pupils. In the placement tables the initial top tenth is citywide, family-resource groups are ranked among Guangzhou-hukou pupils, and the final thresholds use route-adjusted scores and the size of the whole cohort. University destinations were not observed. [Manuscript change log](CHANGELOG.md)
 
 ## Read the results
 
