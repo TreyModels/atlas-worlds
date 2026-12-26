@@ -1,0 +1,7 @@
+4e8c8b3729f77a54dec978a6e1a6dfd49b2c8917be7ace4ca398001463ebf043  GC.TAX.TOTL.GD.ZS.zip
+f96a8f10374fb1486696f534311c62fde87d97dcad606aa13fbd63f94872bf5c  IC.BUS.NDNS.ZS.zip
+f0e3cd2019aa2805ff3fc565f646c91547e45d4898dcab30b35f52e6cbf43d5e  SL.EMP.WORK.ZS.zip
+aa528de1a6b78ec57bb5966abd2aa6b184699e66038965bd4a6a5dcb53947b4e  informal.csv.gz
+51faff164e10c00872118c823d1f342f38f6fc170b8aeef75a9b783b51f5ed0a  09_relations/raw/eci_growth_proj_rankings.csv
+25880fb2fd56e8fd415d1e74f307db297553fd719142a5142854d9e06c75187d  historical/anchors/gdp-per-capita-maddison-project-database-2026-12-23.csv
+6ffc6b35d1909768ace7effd8a25400cd2e87de15bca4dc93a7c3dd88dc9ed78  education-onset/history/episodes.csv

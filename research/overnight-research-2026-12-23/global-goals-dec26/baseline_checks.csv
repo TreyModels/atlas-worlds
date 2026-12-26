@@ -1,0 +1,11 @@
+features,k,silhouette,agreement_with_original_two,smallest
+rates,2,0.37187,1.00000,69
+rates,3,0.37083,0.81425,32
+rates,4,0.26750,0.55685,25
+rates,5,0.27417,0.53633,4
+rates,6,0.24979,0.40709,4
+baseline_adjusted,2,0.21816,0.09998,73
+baseline_adjusted,3,0.22676,0.09220,7
+baseline_adjusted,4,0.19288,0.04152,7
+baseline_adjusted,5,0.21105,0.05079,7
+baseline_adjusted,6,0.20747,0.05685,7

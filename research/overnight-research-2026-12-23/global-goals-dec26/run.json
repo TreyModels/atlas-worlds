@@ -1,0 +1,13 @@
+{
+  "n": 160,
+  "selected_k": 2,
+  "silhouette": 0.3718747859373934,
+  "null_median": 0.2800474441747559,
+  "null95": 0.31840733325076787,
+  "null_at_least_observed": 0.0,
+  "sha256": {
+    "sdg202611.zip": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea",
+    "LeeLee_v1.dta": "892573a50e9b435bef212e61208a481fe2dc4f4f32b8e46e58726f4eab258b58",
+    "OPRI-202602.zip": "7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca"
+  }
+}
