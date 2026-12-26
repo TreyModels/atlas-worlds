@@ -1,0 +1,5 @@
+code,year_label,category,establishments,source,table,precision
+BGD,2000,Secondary School,12657,https://www.imf.org/external/pubs/ft/scr/2013/cr1363.pdf#page=821,84,count
+BGD,2014,Secondary School,16319,https://studylib.net/doc/9956797/1---banbeis,3.1,count
+IND,2000/01,Recognised secondary schools,87700,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics/ESG2016_0.pdf#page=30,19,rounded to hundreds
+IND,2014/15,Recognised secondary schools,135300,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics/ESG2016_0.pdf#page=30,19,rounded to hundreds and provisional
