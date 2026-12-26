@@ -1,0 +1,430 @@
+{
+  "2020": {
+    "national": {
+      "income_original": {
+        "bottom40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.5681,
+          "se": 0.0479
+        },
+        "top40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.6363,
+          "se": 0.0398
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.1772,
+          "se": 0.1689
+        },
+        "counts": {
+          "total_eligible": 720,
+          "bottom40": 290,
+          "middle20": 140,
+          "top40": 280
+        }
+      },
+      "income_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.5885,
+          "se": 0.0514
+        },
+        "top40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.6451,
+          "se": 0.0431
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.1484,
+          "se": 0.1879
+        },
+        "counts": {
+          "total_eligible": 660,
+          "bottom40": 260,
+          "middle20": 130,
+          "top40": 260
+        }
+      },
+      "wealth_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.5743,
+          "se": 0.0394
+        },
+        "top40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.697,
+          "se": 0.0455
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.3284,
+          "se": 0.1748
+        },
+        "wealth_minus_income_gap": {
+          "n_min_for_disclosure": 130,
+          "est": 0.1799,
+          "se": 0.1936
+        },
+        "counts": {
+          "total_eligible": 660,
+          "bottom40": 300,
+          "middle20": 130,
+          "top40": 230
+        }
+      },
+      "wealth_all": {
+        "bottom40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.5743,
+          "se": 0.0394
+        },
+        "top40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.697,
+          "se": 0.0455
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.3284,
+          "se": 0.1748
+        },
+        "counts": {
+          "total_eligible": 660,
+          "bottom40": 300,
+          "middle20": 130,
+          "top40": 230
+        }
+      },
+      "wealth_income_rank_correlation": {
+        "weighted_spearman": {
+          "n_min_for_disclosure": 790,
+          "est": 0.4637,
+          "se": 0.0456
+        }
+      }
+    },
+    "urban": {
+      "income_original": {
+        "bottom40": {
+          "n_min_for_disclosure": 30,
+          "est": 0.6923,
+          "se": 0.0606
+        },
+        "top40": {
+          "n_min_for_disclosure": 30,
+          "est": 0.7486,
+          "se": 0.0491
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 30,
+          "est": 0.1678,
+          "se": 0.2633
+        },
+        "counts": {
+          "total_eligible": 300,
+          "bottom40": 120,
+          "middle20": 30,
+          "top40": 150
+        }
+      },
+      "income_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 40,
+          "est": 0.6869,
+          "se": 0.064
+        },
+        "top40": {
+          "n_min_for_disclosure": 40,
+          "est": 0.7834,
+          "se": 0.0506
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 40,
+          "est": 0.2965,
+          "se": 0.2875
+        },
+        "counts": {
+          "total_eligible": 280,
+          "bottom40": 110,
+          "middle20": 40,
+          "top40": 130
+        }
+      },
+      "wealth_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 50,
+          "est": 0.6726,
+          "se": 0.0494
+        },
+        "top40": {
+          "n_min_for_disclosure": 50,
+          "est": 0.8323,
+          "se": 0.0509
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 50,
+          "est": 0.5163,
+          "se": 0.2728
+        },
+        "wealth_minus_income_gap": {
+          "n_min_for_disclosure": 40,
+          "est": 0.2198,
+          "se": 0.3169
+        },
+        "counts": {
+          "total_eligible": 280,
+          "bottom40": 130,
+          "middle20": 50,
+          "top40": 100
+        }
+      },
+      "wealth_all": {
+        "bottom40": {
+          "n_min_for_disclosure": 50,
+          "est": 0.6726,
+          "se": 0.0494
+        },
+        "top40": {
+          "n_min_for_disclosure": 50,
+          "est": 0.8323,
+          "se": 0.0509
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 50,
+          "est": 0.5163,
+          "se": 0.2728
+        },
+        "counts": {
+          "total_eligible": 280,
+          "bottom40": 130,
+          "middle20": 50,
+          "top40": 100
+        }
+      },
+      "wealth_income_rank_correlation": {
+        "weighted_spearman": {
+          "n_min_for_disclosure": 320,
+          "est": 0.495,
+          "se": 0.0806
+        }
+      }
+    }
+  },
+  "2022": {
+    "national": {
+      "income_original": {
+        "bottom40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.4933,
+          "se": 0.0379
+        },
+        "top40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.5723,
+          "se": 0.0475
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.1991,
+          "se": 0.163
+        },
+        "counts": {
+          "total_eligible": 740,
+          "bottom40": 320,
+          "middle20": 130,
+          "top40": 290
+        }
+      },
+      "income_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.4883,
+          "se": 0.0398
+        },
+        "top40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.5684,
+          "se": 0.0506
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 130,
+          "est": 0.2017,
+          "se": 0.1775
+        },
+        "counts": {
+          "total_eligible": 700,
+          "bottom40": 310,
+          "middle20": 130,
+          "top40": 260
+        }
+      },
+      "wealth_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.4476,
+          "se": 0.0373
+        },
+        "top40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.6345,
+          "se": 0.0515
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.4754,
+          "se": 0.1796
+        },
+        "wealth_minus_income_gap": {
+          "n_min_for_disclosure": 130,
+          "est": 0.2737,
+          "se": 0.1702
+        },
+        "counts": {
+          "total_eligible": 700,
+          "bottom40": 300,
+          "middle20": 140,
+          "top40": 270
+        }
+      },
+      "wealth_all": {
+        "bottom40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.4479,
+          "se": 0.0372
+        },
+        "top40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.6345,
+          "se": 0.0514
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 140,
+          "est": 0.4748,
+          "se": 0.1795
+        },
+        "counts": {
+          "total_eligible": 700,
+          "bottom40": 300,
+          "middle20": 140,
+          "top40": 270
+        }
+      },
+      "wealth_income_rank_correlation": {
+        "weighted_spearman": {
+          "n_min_for_disclosure": 800,
+          "est": 0.5165,
+          "se": 0.0413
+        }
+      }
+    },
+    "urban": {
+      "income_original": {
+        "bottom40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.521,
+          "se": 0.0571
+        },
+        "top40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.5532,
+          "se": 0.0893
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.0813,
+          "se": 0.2999
+        },
+        "counts": {
+          "total_eligible": 340,
+          "bottom40": 140,
+          "middle20": 70,
+          "top40": 130
+        }
+      },
+      "income_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.5463,
+          "se": 0.0594
+        },
+        "top40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.5351,
+          "se": 0.091
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 70,
+          "est": -0.0281,
+          "se": 0.3053
+        },
+        "counts": {
+          "total_eligible": 330,
+          "bottom40": 140,
+          "middle20": 70,
+          "top40": 120
+        }
+      },
+      "wealth_common": {
+        "bottom40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.4552,
+          "se": 0.0636
+        },
+        "top40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.6184,
+          "se": 0.0815
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.4138,
+          "se": 0.3072
+        },
+        "wealth_minus_income_gap": {
+          "n_min_for_disclosure": 70,
+          "est": 0.442,
+          "se": 0.2988
+        },
+        "counts": {
+          "total_eligible": 330,
+          "bottom40": 130,
+          "middle20": 70,
+          "top40": 130
+        }
+      },
+      "wealth_all": {
+        "bottom40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.4552,
+          "se": 0.0636
+        },
+        "top40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.6184,
+          "se": 0.0815
+        },
+        "probit_gap40": {
+          "n_min_for_disclosure": 70,
+          "est": 0.4138,
+          "se": 0.3072
+        },
+        "counts": {
+          "total_eligible": 330,
+          "bottom40": 130,
+          "middle20": 70,
+          "top40": 130
+        }
+      },
+      "wealth_income_rank_correlation": {
+        "weighted_spearman": {
+          "n_min_for_disclosure": 360,
+          "est": 0.5417,
+          "se": 0.0581
+        }
+      }
+    }
+  }
+}
