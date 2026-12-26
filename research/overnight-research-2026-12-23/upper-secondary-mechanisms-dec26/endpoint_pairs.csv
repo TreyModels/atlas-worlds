@@ -1,0 +1,421 @@
+code,region,last,start,end,stage,change
+AZE,Other sampled regions,2024,2006,2023,primary,-3.076
+AZE,Other sampled regions,2024,2006,2023,lower_secondary,-14.858
+AZE,Other sampled regions,2024,2006,2023,upper_secondary,-13.265
+BDI,Sub-Saharan Africa,2019,2000,2017,primary,16.055
+BDI,Sub-Saharan Africa,2019,2000,2017,lower_secondary,22.727
+BDI,Sub-Saharan Africa,2019,2000,2017,upper_secondary,9.723
+BDI,Sub-Saharan Africa,2024,2000,2017,primary,16.055
+BDI,Sub-Saharan Africa,2024,2000,2017,lower_secondary,22.727
+BDI,Sub-Saharan Africa,2024,2000,2017,upper_secondary,9.723
+BEN,Sub-Saharan Africa,2024,2006,2021,primary,1.300
+BEN,Sub-Saharan Africa,2024,2006,2021,lower_secondary,3.780
+BEN,Sub-Saharan Africa,2024,2006,2021,upper_secondary,7.118
+BFA,Sub-Saharan Africa,2019,2006,2019,primary,-25.103
+BFA,Sub-Saharan Africa,2019,2006,2019,lower_secondary,9.407
+BFA,Sub-Saharan Africa,2019,2006,2019,upper_secondary,23.429
+BFA,Sub-Saharan Africa,2024,2006,2019,primary,-25.103
+BFA,Sub-Saharan Africa,2024,2006,2019,lower_secondary,9.407
+BFA,Sub-Saharan Africa,2024,2006,2019,upper_secondary,23.429
+BGD,Other sampled regions,2019,2004,2019,primary,-22.158
+BGD,Other sampled regions,2019,2004,2019,lower_secondary,-19.368
+BGD,Other sampled regions,2019,2004,2019,upper_secondary,17.831
+BGD,Other sampled regions,2024,2004,2019,primary,-22.158
+BGD,Other sampled regions,2024,2004,2019,lower_secondary,-19.368
+BGD,Other sampled regions,2024,2004,2019,upper_secondary,17.831
+BLR,Other sampled regions,2019,2005,2019,primary,0.000
+BLR,Other sampled regions,2019,2005,2019,lower_secondary,-0.951
+BLR,Other sampled regions,2019,2005,2019,upper_secondary,-15.079
+BLR,Other sampled regions,2024,2005,2019,primary,0.000
+BLR,Other sampled regions,2024,2005,2019,lower_secondary,-0.951
+BLR,Other sampled regions,2024,2005,2019,upper_secondary,-15.079
+BOL,Latin America and the Caribbean,2019,2005,2019,primary,-8.300
+BOL,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-7.400
+BOL,Latin America and the Caribbean,2019,2005,2019,upper_secondary,2.810
+BOL,Latin America and the Caribbean,2024,2005,2020,primary,-5.500
+BOL,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-6.600
+BOL,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-13.990
+BRA,Latin America and the Caribbean,2019,2005,2019,primary,-16.200
+BRA,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-33.800
+BRA,Latin America and the Caribbean,2019,2005,2019,upper_secondary,-20.000
+BRA,Latin America and the Caribbean,2024,2005,2020,primary,-18.800
+BRA,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-39.400
+BRA,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-28.100
+CAF,Sub-Saharan Africa,2019,2006,2019,primary,0.097
+CAF,Sub-Saharan Africa,2019,2006,2019,lower_secondary,10.073
+CAF,Sub-Saharan Africa,2019,2006,2019,upper_secondary,8.923
+CAF,Sub-Saharan Africa,2024,2006,2019,primary,0.097
+CAF,Sub-Saharan Africa,2024,2006,2019,lower_secondary,10.073
+CAF,Sub-Saharan Africa,2024,2006,2019,upper_secondary,8.923
+CHL,Latin America and the Caribbean,2019,2006,2017,primary,-1.100
+CHL,Latin America and the Caribbean,2019,2006,2017,lower_secondary,-4.700
+CHL,Latin America and the Caribbean,2019,2006,2017,upper_secondary,-19.700
+CHL,Latin America and the Caribbean,2024,2006,2020,primary,-2.100
+CHL,Latin America and the Caribbean,2024,2006,2020,lower_secondary,-5.900
+CHL,Latin America and the Caribbean,2024,2006,2020,upper_secondary,-20.900
+CHN,Other sampled regions,2024,2010,2020,primary,-3.760
+CHN,Other sampled regions,2024,2010,2020,lower_secondary,-15.400
+CHN,Other sampled regions,2024,2010,2020,upper_secondary,-34.280
+CIV,Sub-Saharan Africa,2019,2006,2016,primary,5.511
+CIV,Sub-Saharan Africa,2019,2006,2016,lower_secondary,15.912
+CIV,Sub-Saharan Africa,2019,2006,2016,upper_secondary,16.163
+CIV,Sub-Saharan Africa,2024,2006,2021,primary,-7.550
+CIV,Sub-Saharan Africa,2024,2006,2021,lower_secondary,13.191
+CIV,Sub-Saharan Africa,2024,2006,2021,upper_secondary,18.709
+CMR,Sub-Saharan Africa,2019,2004,2018,primary,1.156
+CMR,Sub-Saharan Africa,2019,2004,2018,lower_secondary,33.013
+CMR,Sub-Saharan Africa,2019,2004,2018,upper_secondary,33.394
+CMR,Sub-Saharan Africa,2024,2004,2018,primary,1.156
+CMR,Sub-Saharan Africa,2024,2004,2018,lower_secondary,33.013
+CMR,Sub-Saharan Africa,2024,2004,2018,upper_secondary,33.394
+COD,Sub-Saharan Africa,2019,2007,2018,primary,-5.005
+COD,Sub-Saharan Africa,2019,2007,2018,lower_secondary,-4.618
+COD,Sub-Saharan Africa,2019,2007,2018,upper_secondary,23.434
+COD,Sub-Saharan Africa,2024,2007,2018,primary,-5.005
+COD,Sub-Saharan Africa,2024,2007,2018,lower_secondary,-4.618
+COD,Sub-Saharan Africa,2024,2007,2018,upper_secondary,23.434
+COG,Sub-Saharan Africa,2019,2005,2015,primary,2.347
+COG,Sub-Saharan Africa,2019,2005,2015,lower_secondary,33.806
+COG,Sub-Saharan Africa,2019,2005,2015,upper_secondary,36.979
+COG,Sub-Saharan Africa,2024,2005,2015,primary,2.347
+COG,Sub-Saharan Africa,2024,2005,2015,lower_secondary,33.806
+COG,Sub-Saharan Africa,2024,2005,2015,upper_secondary,36.979
+COL,Latin America and the Caribbean,2019,2005,2019,primary,-23.925
+COL,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-32.355
+COL,Latin America and the Caribbean,2019,2005,2019,upper_secondary,-27.513
+COL,Latin America and the Caribbean,2024,2005,2020,primary,-23.425
+COL,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-38.655
+COL,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-39.413
+COM,Sub-Saharan Africa,2024,2000,2022,primary,-11.314
+COM,Sub-Saharan Africa,2024,2000,2022,lower_secondary,19.838
+COM,Sub-Saharan Africa,2024,2000,2022,upper_secondary,19.095
+CRI,Latin America and the Caribbean,2019,2005,2019,primary,-9.200
+CRI,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-10.700
+CRI,Latin America and the Caribbean,2019,2005,2019,upper_secondary,2.900
+CRI,Latin America and the Caribbean,2024,2005,2020,primary,-10.600
+CRI,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-16.700
+CRI,Latin America and the Caribbean,2024,2005,2020,upper_secondary,0.500
+DOM,Latin America and the Caribbean,2019,2005,2019,primary,-6.659
+DOM,Latin America and the Caribbean,2019,2005,2019,lower_secondary,7.768
+DOM,Latin America and the Caribbean,2019,2005,2019,upper_secondary,16.999
+DOM,Latin America and the Caribbean,2024,2005,2020,primary,-25.100
+DOM,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-19.100
+DOM,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-10.800
+ECU,Latin America and the Caribbean,2019,2005,2019,primary,-5.500
+ECU,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-20.500
+ECU,Latin America and the Caribbean,2019,2005,2019,upper_secondary,-17.900
+ECU,Latin America and the Caribbean,2024,2005,2020,primary,-7.600
+ECU,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-22.400
+ECU,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-17.900
+ETH,Sub-Saharan Africa,2019,2005,2019,primary,-1.730
+ETH,Sub-Saharan Africa,2019,2005,2019,lower_secondary,2.097
+ETH,Sub-Saharan Africa,2019,2005,2019,upper_secondary,-11.184
+ETH,Sub-Saharan Africa,2024,2005,2019,primary,-1.730
+ETH,Sub-Saharan Africa,2024,2005,2019,lower_secondary,2.097
+ETH,Sub-Saharan Africa,2024,2005,2019,upper_secondary,-11.184
+GEO,Other sampled regions,2019,2005,2018,primary,-4.024
+GEO,Other sampled regions,2019,2005,2018,lower_secondary,-2.447
+GEO,Other sampled regions,2019,2005,2018,upper_secondary,5.092
+GEO,Other sampled regions,2024,2005,2018,primary,-4.024
+GEO,Other sampled regions,2024,2005,2018,lower_secondary,-2.447
+GEO,Other sampled regions,2024,2005,2018,upper_secondary,5.092
+GHA,Sub-Saharan Africa,2024,2009,2022,primary,-2.460
+GHA,Sub-Saharan Africa,2024,2009,2022,lower_secondary,-4.024
+GHA,Sub-Saharan Africa,2024,2009,2022,upper_secondary,10.915
+GIN,Sub-Saharan Africa,2019,2005,2018,primary,7.734
+GIN,Sub-Saharan Africa,2019,2005,2018,lower_secondary,23.442
+GIN,Sub-Saharan Africa,2019,2005,2018,upper_secondary,32.792
+GIN,Sub-Saharan Africa,2024,2005,2018,primary,7.734
+GIN,Sub-Saharan Africa,2024,2005,2018,lower_secondary,23.442
+GIN,Sub-Saharan Africa,2024,2005,2018,upper_secondary,32.792
+GMB,Sub-Saharan Africa,2019,2006,2018,primary,-9.165
+GMB,Sub-Saharan Africa,2019,2006,2018,lower_secondary,-3.059
+GMB,Sub-Saharan Africa,2019,2006,2018,upper_secondary,0.202
+GMB,Sub-Saharan Africa,2024,2006,2020,primary,-11.810
+GMB,Sub-Saharan Africa,2024,2006,2020,lower_secondary,-7.670
+GMB,Sub-Saharan Africa,2024,2006,2020,upper_secondary,-5.020
+GTM,Latin America and the Caribbean,2019,2000,2015,primary,-15.103
+GTM,Latin America and the Caribbean,2019,2000,2015,lower_secondary,12.392
+GTM,Latin America and the Caribbean,2019,2000,2015,upper_secondary,19.549
+GTM,Latin America and the Caribbean,2024,2000,2015,primary,-15.103
+GTM,Latin America and the Caribbean,2024,2000,2015,lower_secondary,12.392
+GTM,Latin America and the Caribbean,2024,2000,2015,upper_secondary,19.549
+GUY,Latin America and the Caribbean,2019,2006,2019,primary,-2.494
+GUY,Latin America and the Caribbean,2019,2006,2019,lower_secondary,-9.969
+GUY,Latin America and the Caribbean,2019,2006,2019,upper_secondary,-15.527
+GUY,Latin America and the Caribbean,2024,2006,2019,primary,-2.494
+GUY,Latin America and the Caribbean,2024,2006,2019,lower_secondary,-9.969
+GUY,Latin America and the Caribbean,2024,2006,2019,upper_secondary,-15.527
+HND,Latin America and the Caribbean,2019,2005,2019,primary,-11.520
+HND,Latin America and the Caribbean,2019,2005,2019,lower_secondary,14.322
+HND,Latin America and the Caribbean,2019,2005,2019,upper_secondary,25.081
+HND,Latin America and the Caribbean,2024,2005,2019,primary,-11.520
+HND,Latin America and the Caribbean,2024,2005,2019,lower_secondary,14.322
+HND,Latin America and the Caribbean,2024,2005,2019,upper_secondary,25.081
+HTI,Latin America and the Caribbean,2019,2005,2017,primary,-1.115
+HTI,Latin America and the Caribbean,2019,2005,2017,lower_secondary,6.965
+HTI,Latin America and the Caribbean,2019,2005,2017,upper_secondary,6.915
+HTI,Latin America and the Caribbean,2024,2005,2017,primary,-1.115
+HTI,Latin America and the Caribbean,2024,2005,2017,lower_secondary,6.965
+HTI,Latin America and the Caribbean,2024,2005,2017,upper_secondary,6.915
+IDN,South-Eastern Asia,2019,2003,2017,primary,-8.834
+IDN,South-Eastern Asia,2019,2003,2017,lower_secondary,-25.963
+IDN,South-Eastern Asia,2019,2003,2017,upper_secondary,-8.797
+IDN,South-Eastern Asia,2024,2003,2017,primary,-8.834
+IDN,South-Eastern Asia,2024,2003,2017,lower_secondary,-25.963
+IDN,South-Eastern Asia,2024,2003,2017,upper_secondary,-8.797
+IND,Other sampled regions,2019,2005,2019,primary,-16.601
+IND,Other sampled regions,2019,2005,2019,lower_secondary,-13.752
+IND,Other sampled regions,2019,2005,2019,upper_secondary,23.179
+IND,Other sampled regions,2024,2005,2019,primary,-16.601
+IND,Other sampled regions,2024,2005,2019,lower_secondary,-13.752
+IND,Other sampled regions,2024,2005,2019,upper_secondary,23.179
+IRQ,Other sampled regions,2019,2000,2018,primary,-3.680
+IRQ,Other sampled regions,2019,2000,2018,lower_secondary,12.065
+IRQ,Other sampled regions,2019,2000,2018,upper_secondary,14.393
+IRQ,Other sampled regions,2024,2000,2018,primary,-3.680
+IRQ,Other sampled regions,2024,2000,2018,lower_secondary,12.065
+IRQ,Other sampled regions,2024,2000,2018,upper_secondary,14.393
+JOR,Other sampled regions,2019,2007,2017,primary,4.334
+JOR,Other sampled regions,2019,2007,2017,lower_secondary,13.621
+JOR,Other sampled regions,2019,2007,2017,upper_secondary,9.612
+JOR,Other sampled regions,2024,2007,2017,primary,4.334
+JOR,Other sampled regions,2024,2007,2017,lower_secondary,13.621
+JOR,Other sampled regions,2024,2007,2017,upper_secondary,9.612
+KAZ,Other sampled regions,2024,2006,2024,primary,0.680
+KAZ,Other sampled regions,2024,2006,2024,lower_secondary,1.983
+KAZ,Other sampled regions,2024,2006,2024,upper_secondary,-1.538
+KEN,Sub-Saharan Africa,2024,2003,2022,primary,-32.925
+KEN,Sub-Saharan Africa,2024,2003,2022,lower_secondary,-26.440
+KEN,Sub-Saharan Africa,2024,2003,2022,upper_secondary,22.794
+KGZ,Other sampled regions,2024,2006,2023,primary,1.710
+KGZ,Other sampled regions,2024,2006,2023,lower_secondary,1.875
+KGZ,Other sampled regions,2024,2006,2023,upper_secondary,-10.135
+KHM,South-Eastern Asia,2024,2005,2021,primary,-21.194
+KHM,South-Eastern Asia,2024,2005,2021,lower_secondary,-0.269
+KHM,South-Eastern Asia,2024,2005,2021,upper_secondary,18.156
+LAO,South-Eastern Asia,2019,2006,2017,primary,-33.343
+LAO,South-Eastern Asia,2019,2006,2017,lower_secondary,-6.385
+LAO,South-Eastern Asia,2019,2006,2017,upper_secondary,11.023
+LAO,South-Eastern Asia,2024,2006,2017,primary,-33.343
+LAO,South-Eastern Asia,2024,2006,2017,lower_secondary,-6.385
+LAO,South-Eastern Asia,2024,2006,2017,upper_secondary,11.023
+LBR,Sub-Saharan Africa,2019,2007,2019,primary,10.817
+LBR,Sub-Saharan Africa,2019,2007,2019,lower_secondary,26.535
+LBR,Sub-Saharan Africa,2019,2007,2019,upper_secondary,29.266
+LBR,Sub-Saharan Africa,2024,2007,2019,primary,10.817
+LBR,Sub-Saharan Africa,2024,2007,2019,lower_secondary,26.535
+LBR,Sub-Saharan Africa,2024,2007,2019,upper_secondary,29.266
+LSO,Sub-Saharan Africa,2019,2005,2018,primary,-15.648
+LSO,Sub-Saharan Africa,2019,2005,2018,lower_secondary,18.384
+LSO,Sub-Saharan Africa,2019,2005,2018,upper_secondary,22.692
+LSO,Sub-Saharan Africa,2024,2005,2018,primary,-15.648
+LSO,Sub-Saharan Africa,2024,2005,2018,lower_secondary,18.384
+LSO,Sub-Saharan Africa,2024,2005,2018,upper_secondary,22.692
+MDG,Sub-Saharan Africa,2019,2004,2018,primary,4.772
+MDG,Sub-Saharan Africa,2019,2004,2018,lower_secondary,23.213
+MDG,Sub-Saharan Africa,2019,2004,2018,upper_secondary,4.520
+MDG,Sub-Saharan Africa,2024,2004,2021,primary,5.241
+MDG,Sub-Saharan Africa,2024,2004,2021,lower_secondary,18.011
+MDG,Sub-Saharan Africa,2024,2004,2021,upper_secondary,3.614
+MEX,Latin America and the Caribbean,2019,2004,2018,primary,-11.400
+MEX,Latin America and the Caribbean,2019,2004,2018,lower_secondary,-16.000
+MEX,Latin America and the Caribbean,2019,2004,2018,upper_secondary,-19.900
+MEX,Latin America and the Caribbean,2024,2004,2020,primary,-11.600
+MEX,Latin America and the Caribbean,2024,2004,2020,lower_secondary,-18.100
+MEX,Latin America and the Caribbean,2024,2004,2020,upper_secondary,-24.200
+MKD,Other sampled regions,2019,2005,2018,primary,-5.340
+MKD,Other sampled regions,2019,2005,2018,lower_secondary,0.879
+MKD,Other sampled regions,2019,2005,2018,upper_secondary,-31.632
+MKD,Other sampled regions,2024,2005,2018,primary,-5.340
+MKD,Other sampled regions,2024,2005,2018,lower_secondary,0.879
+MKD,Other sampled regions,2024,2005,2018,upper_secondary,-31.632
+MLI,Sub-Saharan Africa,2019,2006,2018,primary,11.727
+MLI,Sub-Saharan Africa,2019,2006,2018,lower_secondary,18.597
+MLI,Sub-Saharan Africa,2019,2006,2018,upper_secondary,17.992
+MLI,Sub-Saharan Africa,2024,2006,2018,primary,11.727
+MLI,Sub-Saharan Africa,2024,2006,2018,lower_secondary,18.597
+MLI,Sub-Saharan Africa,2024,2006,2018,upper_secondary,17.992
+MMR,South-Eastern Asia,2019,2000,2016,primary,-28.945
+MMR,South-Eastern Asia,2019,2000,2016,lower_secondary,16.914
+MMR,South-Eastern Asia,2019,2000,2016,upper_secondary,25.702
+MMR,South-Eastern Asia,2024,2000,2016,primary,-28.945
+MMR,South-Eastern Asia,2024,2000,2016,lower_secondary,16.914
+MMR,South-Eastern Asia,2024,2000,2016,upper_secondary,25.702
+MNE,Other sampled regions,2019,2005,2018,primary,6.697
+MNE,Other sampled regions,2019,2005,2018,lower_secondary,10.291
+MNE,Other sampled regions,2019,2005,2018,upper_secondary,-12.412
+MNE,Other sampled regions,2024,2005,2018,primary,6.697
+MNE,Other sampled regions,2024,2005,2018,lower_secondary,10.291
+MNE,Other sampled regions,2024,2005,2018,upper_secondary,-12.412
+MNG,Other sampled regions,2019,2006,2018,primary,-10.371
+MNG,Other sampled regions,2019,2006,2018,lower_secondary,-31.277
+MNG,Other sampled regions,2019,2006,2018,upper_secondary,-29.692
+MNG,Other sampled regions,2024,2006,2018,primary,-10.371
+MNG,Other sampled regions,2024,2006,2018,lower_secondary,-31.277
+MNG,Other sampled regions,2024,2006,2018,upper_secondary,-29.692
+MOZ,Sub-Saharan Africa,2024,2003,2022,primary,45.414
+MOZ,Sub-Saharan Africa,2024,2003,2022,lower_secondary,55.404
+MOZ,Sub-Saharan Africa,2024,2003,2022,upper_secondary,40.591
+MWI,Sub-Saharan Africa,2019,2004,2015,primary,-1.034
+MWI,Sub-Saharan Africa,2019,2004,2015,lower_secondary,-2.861
+MWI,Sub-Saharan Africa,2019,2004,2015,upper_secondary,-3.402
+MWI,Sub-Saharan Africa,2024,2004,2020,primary,2.932
+MWI,Sub-Saharan Africa,2024,2004,2020,lower_secondary,6.988
+MWI,Sub-Saharan Africa,2024,2004,2020,upper_secondary,3.506
+NER,Sub-Saharan Africa,2019,2006,2018,primary,-3.263
+NER,Sub-Saharan Africa,2019,2006,2018,lower_secondary,24.292
+NER,Sub-Saharan Africa,2019,2006,2018,upper_secondary,20.283
+NER,Sub-Saharan Africa,2024,2006,2018,primary,-3.263
+NER,Sub-Saharan Africa,2024,2006,2018,lower_secondary,24.292
+NER,Sub-Saharan Africa,2024,2006,2018,upper_secondary,20.283
+NGA,Sub-Saharan Africa,2019,2003,2018,primary,9.631
+NGA,Sub-Saharan Africa,2019,2003,2018,lower_secondary,14.170
+NGA,Sub-Saharan Africa,2019,2003,2018,upper_secondary,14.949
+NGA,Sub-Saharan Africa,2024,2003,2021,primary,2.583
+NGA,Sub-Saharan Africa,2024,2003,2021,lower_secondary,5.362
+NGA,Sub-Saharan Africa,2024,2003,2021,upper_secondary,12.514
+NPL,Other sampled regions,2019,2007,2019,primary,-17.012
+NPL,Other sampled regions,2019,2007,2019,lower_secondary,-21.098
+NPL,Other sampled regions,2019,2007,2019,upper_secondary,29.867
+NPL,Other sampled regions,2024,2007,2019,primary,-17.012
+NPL,Other sampled regions,2024,2007,2019,lower_secondary,-21.098
+NPL,Other sampled regions,2024,2007,2019,upper_secondary,29.867
+PAK,Other sampled regions,2019,2007,2018,primary,-0.340
+PAK,Other sampled regions,2019,2007,2018,lower_secondary,5.936
+PAK,Other sampled regions,2019,2007,2018,upper_secondary,17.936
+PAK,Other sampled regions,2024,2007,2018,primary,-0.340
+PAK,Other sampled regions,2024,2007,2018,lower_secondary,5.936
+PAK,Other sampled regions,2024,2007,2018,upper_secondary,17.936
+PAN,Latin America and the Caribbean,2019,2005,2019,primary,-10.500
+PAN,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-19.400
+PAN,Latin America and the Caribbean,2019,2005,2019,upper_secondary,-0.400
+PAN,Latin America and the Caribbean,2024,2005,2019,primary,-10.500
+PAN,Latin America and the Caribbean,2024,2005,2019,lower_secondary,-19.400
+PAN,Latin America and the Caribbean,2024,2005,2019,upper_secondary,-0.400
+PER,Latin America and the Caribbean,2019,2005,2019,primary,-13.500
+PER,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-25.800
+PER,Latin America and the Caribbean,2019,2005,2019,upper_secondary,-23.900
+PER,Latin America and the Caribbean,2024,2005,2020,primary,-15.000
+PER,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-30.600
+PER,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-35.200
+PHL,South-Eastern Asia,2019,2004,2017,primary,-14.938
+PHL,South-Eastern Asia,2019,2004,2017,lower_secondary,-13.194
+PHL,South-Eastern Asia,2019,2004,2017,upper_secondary,-9.375
+PHL,South-Eastern Asia,2024,2004,2017,primary,-14.938
+PHL,South-Eastern Asia,2024,2004,2017,lower_secondary,-13.194
+PHL,South-Eastern Asia,2024,2004,2017,upper_secondary,-9.375
+PRY,Latin America and the Caribbean,2019,2005,2019,primary,-10.679
+PRY,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-12.788
+PRY,Latin America and the Caribbean,2019,2005,2019,upper_secondary,-4.717
+PRY,Latin America and the Caribbean,2024,2005,2020,primary,-11.600
+PRY,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-14.700
+PRY,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-9.100
+RWA,Sub-Saharan Africa,2024,2010,2020,primary,9.847
+RWA,Sub-Saharan Africa,2024,2010,2020,lower_secondary,15.099
+RWA,Sub-Saharan Africa,2024,2010,2020,upper_secondary,16.349
+SEN,Sub-Saharan Africa,2019,2005,2019,primary,3.658
+SEN,Sub-Saharan Africa,2019,2005,2019,lower_secondary,24.495
+SEN,Sub-Saharan Africa,2019,2005,2019,upper_secondary,13.671
+SEN,Sub-Saharan Africa,2024,2005,2019,primary,3.658
+SEN,Sub-Saharan Africa,2024,2005,2019,lower_secondary,24.495
+SEN,Sub-Saharan Africa,2024,2005,2019,upper_secondary,13.671
+SLE,Sub-Saharan Africa,2019,2005,2019,primary,-16.727
+SLE,Sub-Saharan Africa,2019,2005,2019,lower_secondary,17.847
+SLE,Sub-Saharan Africa,2019,2005,2019,upper_secondary,12.365
+SLE,Sub-Saharan Africa,2024,2005,2019,primary,-16.727
+SLE,Sub-Saharan Africa,2024,2005,2019,lower_secondary,17.847
+SLE,Sub-Saharan Africa,2024,2005,2019,upper_secondary,12.365
+SLV,Latin America and the Caribbean,2019,2005,2019,primary,-21.500
+SLV,Latin America and the Caribbean,2019,2005,2019,lower_secondary,-21.000
+SLV,Latin America and the Caribbean,2019,2005,2019,upper_secondary,-13.700
+SLV,Latin America and the Caribbean,2024,2005,2020,primary,-24.300
+SLV,Latin America and the Caribbean,2024,2005,2020,lower_secondary,-28.300
+SLV,Latin America and the Caribbean,2024,2005,2020,upper_secondary,-22.700
+SRB,Other sampled regions,2019,2005,2019,primary,-0.626
+SRB,Other sampled regions,2019,2005,2019,lower_secondary,-2.965
+SRB,Other sampled regions,2019,2005,2019,upper_secondary,-27.914
+SRB,Other sampled regions,2024,2005,2019,primary,-0.626
+SRB,Other sampled regions,2024,2005,2019,lower_secondary,-2.965
+SRB,Other sampled regions,2024,2005,2019,upper_secondary,-27.914
+SUR,Latin America and the Caribbean,2019,2006,2018,primary,-26.477
+SUR,Latin America and the Caribbean,2019,2006,2018,lower_secondary,-1.052
+SUR,Latin America and the Caribbean,2019,2006,2018,upper_secondary,12.113
+SUR,Latin America and the Caribbean,2024,2006,2018,primary,-26.477
+SUR,Latin America and the Caribbean,2024,2006,2018,lower_secondary,-1.052
+SUR,Latin America and the Caribbean,2024,2006,2018,upper_secondary,12.113
+SWZ,Sub-Saharan Africa,2024,2006,2022,primary,-31.846
+SWZ,Sub-Saharan Africa,2024,2006,2022,lower_secondary,-14.939
+SWZ,Sub-Saharan Africa,2024,2006,2022,upper_secondary,-6.055
+TCD,Sub-Saharan Africa,2019,2004,2019,primary,-0.222
+TCD,Sub-Saharan Africa,2019,2004,2019,lower_secondary,5.847
+TCD,Sub-Saharan Africa,2019,2004,2019,upper_secondary,-0.727
+TCD,Sub-Saharan Africa,2024,2004,2019,primary,-0.222
+TCD,Sub-Saharan Africa,2024,2004,2019,lower_secondary,5.847
+TCD,Sub-Saharan Africa,2024,2004,2019,upper_secondary,-0.727
+TGO,Sub-Saharan Africa,2019,2006,2017,primary,-22.508
+TGO,Sub-Saharan Africa,2019,2006,2017,lower_secondary,-2.531
+TGO,Sub-Saharan Africa,2019,2006,2017,upper_secondary,18.528
+TGO,Sub-Saharan Africa,2024,2006,2017,primary,-22.508
+TGO,Sub-Saharan Africa,2024,2006,2017,lower_secondary,-2.531
+TGO,Sub-Saharan Africa,2024,2006,2017,upper_secondary,18.528
+THA,South-Eastern Asia,2019,2005,2019,primary,-0.105
+THA,South-Eastern Asia,2019,2005,2019,lower_secondary,13.188
+THA,South-Eastern Asia,2019,2005,2019,upper_secondary,-3.518
+THA,South-Eastern Asia,2024,2005,2019,primary,-0.105
+THA,South-Eastern Asia,2024,2005,2019,lower_secondary,13.188
+THA,South-Eastern Asia,2024,2005,2019,upper_secondary,-3.518
+TJK,Other sampled regions,2024,2006,2023,primary,-1.569
+TJK,Other sampled regions,2024,2006,2023,lower_secondary,-14.005
+TJK,Other sampled regions,2024,2006,2023,upper_secondary,-30.474
+TTO,Latin America and the Caribbean,2024,2006,2022,primary,-3.788
+TTO,Latin America and the Caribbean,2024,2006,2022,lower_secondary,-5.043
+TTO,Latin America and the Caribbean,2024,2006,2022,upper_secondary,-20.325
+TUR,Other sampled regions,2019,2004,2018,primary,-21.568
+TUR,Other sampled regions,2019,2004,2018,lower_secondary,-29.331
+TUR,Other sampled regions,2019,2004,2018,upper_secondary,-6.821
+TUR,Other sampled regions,2024,2004,2018,primary,-21.568
+TUR,Other sampled regions,2024,2004,2018,lower_secondary,-29.331
+TUR,Other sampled regions,2024,2004,2018,upper_secondary,-6.821
+TZA,Sub-Saharan Africa,2019,2004,2015,primary,-19.949
+TZA,Sub-Saharan Africa,2019,2004,2015,lower_secondary,28.461
+TZA,Sub-Saharan Africa,2019,2004,2015,upper_secondary,11.496
+TZA,Sub-Saharan Africa,2024,2004,2022,primary,-5.814
+TZA,Sub-Saharan Africa,2024,2004,2022,lower_secondary,21.409
+TZA,Sub-Saharan Africa,2024,2004,2022,upper_secondary,12.845
+UGA,Sub-Saharan Africa,2019,2006,2016,primary,-0.260
+UGA,Sub-Saharan Africa,2019,2006,2016,lower_secondary,11.692
+UGA,Sub-Saharan Africa,2019,2006,2016,upper_secondary,13.122
+UGA,Sub-Saharan Africa,2024,2006,2016,primary,-0.260
+UGA,Sub-Saharan Africa,2024,2006,2016,lower_secondary,11.692
+UGA,Sub-Saharan Africa,2024,2006,2016,upper_secondary,13.122
+URY,Latin America and the Caribbean,2019,2008,2019,primary,-9.100
+URY,Latin America and the Caribbean,2019,2008,2019,lower_secondary,-17.400
+URY,Latin America and the Caribbean,2019,2008,2019,upper_secondary,-2.900
+URY,Latin America and the Caribbean,2024,2008,2019,primary,-9.100
+URY,Latin America and the Caribbean,2024,2008,2019,lower_secondary,-17.400
+URY,Latin America and the Caribbean,2024,2008,2019,upper_secondary,-2.900
+UZB,Other sampled regions,2024,2006,2022,primary,-0.130
+UZB,Other sampled regions,2024,2006,2022,lower_secondary,-3.775
+UZB,Other sampled regions,2024,2006,2022,upper_secondary,-12.743
+VNM,South-Eastern Asia,2024,2000,2021,primary,-34.603
+VNM,South-Eastern Asia,2024,2000,2021,lower_secondary,-30.405
+VNM,South-Eastern Asia,2024,2000,2021,upper_secondary,30.467
+VUT,Other sampled regions,2024,2007,2023,primary,7.523
+VUT,Other sampled regions,2024,2007,2023,lower_secondary,-3.629
+VUT,Other sampled regions,2024,2007,2023,upper_secondary,27.863
+YEM,Other sampled regions,2024,2006,2023,primary,-1.160
+YEM,Other sampled regions,2024,2006,2023,lower_secondary,-7.194
+YEM,Other sampled regions,2024,2006,2023,upper_secondary,-5.213
+ZMB,Sub-Saharan Africa,2019,2007,2018,primary,-8.379
+ZMB,Sub-Saharan Africa,2019,2007,2018,lower_secondary,4.770
+ZMB,Sub-Saharan Africa,2019,2007,2018,upper_secondary,9.330
+ZMB,Sub-Saharan Africa,2024,2007,2018,primary,-8.379
+ZMB,Sub-Saharan Africa,2024,2007,2018,lower_secondary,4.770
+ZMB,Sub-Saharan Africa,2024,2007,2018,upper_secondary,9.330
+ZWE,Sub-Saharan Africa,2019,2005,2015,primary,-3.526
+ZWE,Sub-Saharan Africa,2019,2005,2015,lower_secondary,-4.806
+ZWE,Sub-Saharan Africa,2019,2005,2015,upper_secondary,21.226
+ZWE,Sub-Saharan Africa,2024,2005,2015,primary,-3.526
+ZWE,Sub-Saharan Africa,2024,2005,2015,lower_secondary,-4.806
+ZWE,Sub-Saharan Africa,2024,2005,2015,upper_secondary,21.226
