@@ -1,0 +1,113 @@
+code,expanded,metric,start,end,initial,final,change,note
+BRB,False,UIS roll,2000,2019,9041,8098,-943,
+BRB,False,UIS upper_completion,2000,2019,89.22000122,94.62000275,5.40000153,
+CAN,True,UIS roll,2000,2019,1309744,1407460,97716,
+CAN,True,UIS upper_completion,2000,2019,86.37000275,87.23000336,0.86000061,
+CHL,True,UIS roll,2000,2019,834204,1035368,201164,
+CHL,True,UIS upper_completion,2000,2019,69.87000275,83.62000275,13.75,
+CHN,True,UIS roll,2000,2019,23255680,39357192,16101512,
+CHN,True,UIS upper_completion,2000,2019,28.22999954,78.08000183,49.85000229,
+CUB,True,UIS roll,2000,2019,283642,420871,137229,
+CUB,True,UIS upper_completion,2000,2019,57.56999969,71.59999847,14.02999878,
+DMA,False,UIS roll,2000,2019,1975,1739,-236,
+FJI,True,UIS roll,2000,2019,31752,35953,4201,
+FJI,True,UIS upper_completion,2000,2019,22.19000053,49.95000076,27.76000023,
+GBR,True,UIS roll,2000,2019,3024601,3471999.5,447398.5,
+GBR,True,UIS upper_completion,2000,2019,87.37999725,89.12000275,1.7400055,
+GRC,False,UIS roll,2000,2019,372288,359810,-12478,
+GRC,False,UIS upper_completion,2000,2019,79.44999695,93.19000244,13.74000549,
+IDN,True,UIS roll,2000,2019,5307162,11836846,6529684,
+IDN,True,UIS upper_completion,2000,2019,38.74000168,66.37000275,27.63000107,
+ISL,True,UIS roll,2000,2019,20385,21492,1107,
+ISL,True,UIS upper_completion,2000,2019,66.41999817,64.73000336,-1.68999481,
+JAM,True,UIS roll,2000,2019,79160,81680,2520,
+JAM,True,UIS upper_completion,2000,2019,73.16000366,89.16999817,16.00999451,
+KAZ,False,UIS roll,2000,2019,551461,488538,-62923,
+KAZ,False,UIS upper_completion,2000,2019,86.01000214,97.01000214,11,
+KGZ,False,UIS roll,2000,2019,179972,161008,-18964,
+KGZ,False,UIS upper_completion,2000,2019,86.72000122,91.66999817,4.94999695,
+KHM,True,UIS roll,2000,2019,116544,325440,208896,
+KHM,True,UIS upper_completion,2000,2019,7.239999771,18.62000084,11.38000107,
+KNA,False,UIS roll,2000,2019,1586,1484,-102,
+KOR,False,UIS roll,2000,2019,2087681,1420391,-667290,
+KOR,False,UIS upper_completion,2000,2019,98.19000244,98.98999786,0.79999542,
+LCA,True,UIS roll,2000,2019,4680,4704,24,
+LCA,True,UIS upper_completion,2000,2019,56.31999969,89.48000336,33.16000367,
+MAR,True,UIS roll,2000,2019,524603,1109452,584849,
+MAR,True,UIS upper_completion,2000,2019,16.13999939,24.59000015,8.45000076,
+MDV,True,UIS roll,2000,2019,1095,3776,2681,
+MDV,True,UIS upper_completion,2000,2019,12.09000015,32.72000122,20.63000107,
+MKD,False,UIS roll,2000,2019,92287,72123,-20164,
+MKD,False,UIS upper_completion,2000,2019,53.93999863,81.15000153,27.2100029,
+MUS,True,UIS roll,2000,2019,54012,63730,9718,
+MUS,True,UIS upper_completion,2000,2019,3.059999943,41.31999969,38.25999975,
+PER,True,UIS roll,2000,2019,756099,1054784,298685,
+PER,True,UIS upper_completion,2000,2019,62.75999832,82.77999878,20.02000046,
+SRB,False,UIS roll,2000,2019,332559,254101,-78458,
+SRB,False,UIS upper_completion,2000,2019,57.86999893,79.33999634,21.46999741,
+SYC,False,UIS roll,2000,2019,3493,2923,-570,
+UKR,False,UIS roll,2000,2019,1536091,599124,-936967,
+UKR,False,UIS upper_completion,2000,2019,88.91000366,95.91000366,7,
+URY,True,UIS roll,2000,2019,131421,177804,46383,
+URY,True,UIS upper_completion,2000,2019,33.56999969,40.31000137,6.74000168,
+VCT,True,UIS roll,2000,2019,2864,3631,767,
+ZAF,True,UIS roll,2000,2019,2221642,2972390,750748,
+ZAF,True,UIS upper_completion,2000,2019,43.52000046,49.97000122,6.45000076,
+CAN,True,registered graduates,2013,2019,392880.858,385846.98,-7033.878,OECD
+CHL,True,registered graduates,2013,2019,238718,251706,12988,OECD
+GBR,True,registered graduates,2016,2019,685735.448,525428.726,-160306.722,OECD
+GRC,False,registered graduates,2013,2019,115172,105283,-9889,Eurostat
+ISL,True,registered graduates,2013,2019,4184,4329,145,OECD
+KOR,False,registered graduates,2015,2019,619205,572016,-47189,OECD
+MKD,False,registered graduates,2013,2019,25711,20260,-5451,Eurostat
+SRB,False,registered graduates,2014,2019,66431,61433,-4998,Eurostat
+CHL,True,repeat share,2015,2019,8.538661714,4.289909924,-4.24875179,initial general upper secondary only
+CHL,True,repeaters,2015,2019,52959,31828,-21131,initial general upper secondary only
+CHL,True,non-repeaters,2015,2019,567267,710099,142832,initial general upper secondary only
+CHL,True,general initial roll,2015,2019,620226,741927,121701,initial general upper secondary only
+GRC,False,repeat share,2015,2019,5.348046476,0.7066209956,-4.64142548,initial general upper secondary only
+GRC,False,repeaters,2015,2019,12819,1803,-11016,initial general upper secondary only
+GRC,False,non-repeaters,2015,2019,226876,253355,26479,initial general upper secondary only
+GRC,False,general initial roll,2015,2019,239695,255158,15463,initial general upper secondary only
+KOR,False,repeat share,2015,2019,0.009808444462,0.008803983161,-0.001004461301,initial general upper secondary only
+KOR,False,repeaters,2015,2019,145,103,-42,initial general upper secondary only
+KOR,False,non-repeaters,2015,2019,1478173,1169822,-308351,initial general upper secondary only
+KOR,False,general initial roll,2015,2019,1478318,1169925,-308393,initial general upper secondary only
+CHL,True,WIDE matched survey transition,2011,2015,97.05,97.4,0.35,CASEN
+CHL,True,WIDE matched survey completion,2011,2015,82.66,86.89,4.23,CASEN
+CHN,True,WIDE matched survey transition,2010,2014,68.43,53.17,-15.26,CFPS
+CHN,True,WIDE matched survey completion,2010,2014,43.97,60.87,16.9,CFPS
+KHM,True,WIDE matched survey transition,2000,2014,67.83,75.86,8.03,DHS
+KHM,True,WIDE matched survey completion,2000,2014,4.36,21.23,16.87,DHS
+GBR,True,Eurostat entry,2014,2019,1684027,1072090,-611937,new
+GBR,True,Eurostat other enrolled,2014,2019,2125295,2399909,274614,new
+GBR,True,Eurostat roll,2014,2019,3809322,3471999,-337323,new
+GRC,False,Eurostat entry,2013,2019,125448,109359,-16089,new
+GRC,False,Eurostat other enrolled,2013,2019,245576,250451,4875,new
+GRC,False,Eurostat roll,2013,2019,371024,359810,-11214,new
+GRC,False,Eurostat entry,2000,2012,156997,118623,-38374,old
+GRC,False,Eurostat other enrolled,2000,2012,215291,251734,36443,old
+GRC,False,Eurostat roll,2000,2012,372288,370357,-1931,old
+ISL,True,Eurostat entry,2013,2019,4858,4432,-426,new
+ISL,True,Eurostat other enrolled,2013,2019,20638,17060,-3578,new
+ISL,True,Eurostat roll,2013,2019,25496,21492,-4004,new
+ISL,True,Eurostat entry,2000,2012,4627,4818,191,old
+ISL,True,Eurostat other enrolled,2000,2012,15758,21335,5577,old
+ISL,True,Eurostat roll,2000,2012,20385,26153,5768,old
+MKD,False,Eurostat entry,2013,2019,22958,19930,-3028,new
+MKD,False,Eurostat other enrolled,2013,2019,67448,52193,-15255,new
+MKD,False,Eurostat roll,2013,2019,90406,72123,-18283,new
+MKD,False,Eurostat entry,2000,2012,25918,23469,-2449,old
+MKD,False,Eurostat other enrolled,2000,2012,66369,70121,3752,old
+MKD,False,Eurostat roll,2000,2012,92287,93590,1303,old
+SRB,False,Eurostat entry,2013,2019,281134,254101,-27033,new
+SRB,False,Eurostat other enrolled,2013,2019,1448,0,-1448,new
+SRB,False,Eurostat roll,2013,2019,282582,254101,-28481,new
+GBR,True,roll per expected intake,2017,2019,0.6177377022,0.7592465962,0.1415088941,new
+GRC,False,roll per expected intake,2015,2019,0.9695515228,1.113938707,0.1443871844,new
+GRC,False,roll per expected intake,2002,2008,0.9487371061,0.8857782583,-0.06295884776,old
+ISL,True,roll per expected intake,2016,2019,1.243267988,1.19632619,-0.04694179812,new
+ISL,True,roll per expected intake,2003,2012,1.214301955,1.282701457,0.06839950123,old
+MKD,False,roll per expected intake,2016,2019,0.9401439987,0.9333652552,-0.006778743495,new
+MKD,False,roll per expected intake,2003,2012,0.9280394622,0.9397529872,0.01171352502,old
+SRB,False,roll per expected intake,2016,2019,0.2403279129,0.2525955306,0.01226761774,new

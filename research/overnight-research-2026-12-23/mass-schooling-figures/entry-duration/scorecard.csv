@@ -1,0 +1,30 @@
+code,system,expanded,change_low_thousands,change_high_thousands,change_low_pp,change_high_pp,low_thousands_2pp_stress,high_thousands_2pp_stress,entry_count_evidence,completion_change_pp,pupil_change,transition_change_pp_from,transition_change_pp_to,transition_change_pp,general_repeat_change_pp_from,general_repeat_change_pp_to,general_repeat_change_pp,graduate_count_change_from,graduate_count_change_to,graduate_count_change,Nplus2_reference_year,finished_by_normal_end_pct,finished_by_two_years_later_pct,later_finishes_per100_entrants,has_registered_entrants
+KHM,Cambodia,True,-92.2,379.8,-5.82521,29.894,-145.646,433.246,either direction possible,11.38,208896,2000,2014,8.03,,,,,,,,,,,False
+CAN,Canada,True,70.1,482.7,-7.24337,10.3629,-24.392,577.192,increase required,0.860001,97716,,,,,,,2013,2019,-7033.88,2017,79,89,10,False
+CHL,Chile,True,10.1,405.2,-9.70986,19.158,-45.728,461.028,increase required,13.75,201164,2011,2015,0.35,2015,2019,-4.24875,2013,2019,12988,2018,68,78,10,False
+CHN,China,True,-40480,39645,-24.7583,58.0159,-44244.1,43409.1,either direction possible,49.85,1.61015e+07,2010,2014,-15.26,,,,,,,,,,,False
+CUB,Cuba,True,-94.1,203.8,-11.9366,29.8836,-123.038,232.738,either direction possible,14.03,137229,,,,,,,,,,,,,,False
+FJI,Fiji,True,-18.8,15.1,-11.4895,29.7837,-22.542,18.842,either direction possible,27.76,4201,,,,,,,,,,,,,,False
+ISL,Iceland,True,-5.2,13,-36.0465,41.0138,-6.65,14.45,either direction possible,-1.68999,1107,,,,,,,2013,2019,145,2018,52,63,11,True
+IDN,Indonesia,True,-279.1,8053,-1.83524,36.4435,-1150.9,8924.8,either direction possible,27.63,6.52968e+06,,,,,,,,,,,,,,False
+JAM,Jamaica,True,-110.6,162.4,-42.0396,61.9891,-121.596,173.396,either direction possible,16.01,2520,,,,,,,,,,,,,,False
+MDV,Maldives,True,-6,30.5,-28.7209,63.5968,-8.062,32.562,either direction possible,20.63,2681,,,,,,,,,,,,,,False
+MUS,Mauritius,True,0.6,29.5,7.74434,36.2682,-3.928,34.028,increase required,38.26,9718,,,,,,,,,,,,,,False
+MAR,Morocco,True,164.6,1333.1,7.4513,47.0024,45.718,1451.98,increase required,8.45,584849,,,,,,,,,,,,,,False
+PER,Peru,True,214.2,592.9,4.60925,18.6605,105.628,701.472,increase required,20.02,298685,,,,,,,,,,,,,,False
+ZAF,South Africa,True,-1204.1,2065.9,-21.0447,44.461,-1403.89,2265.69,either direction possible,6.45,750748,,,,,,,,,,,,,,False
+LCA,St. Lucia,True,0.7,4.1,4.05738,26.2159,-0.414,5.214,increase required,33.16,24,,,,,,,,,,,,,,False
+VCT,St. Vincent and the Grenadines,True,-1.6,1.5,0.235849,33.1604,-2.472,2.372,either direction possible,,767,,,,,,,,,,,,,,False
+GBR,United Kingdom,True,-433.6,1143.9,-16.3308,23.2388,-594.39,1304.69,either direction possible,1.74001,447398,,,,,,,2016,2019,-160307,,,,,True
+URY,Uruguay,True,-51.9,118.4,-24.7888,43.6578,-62.362,128.862,either direction possible,6.74,46383,,,,,,,,,,,,,,False
+BRB,Barbados,False,,,,,,,no paired estimate,5.4,-943,,,,,,,,,,,,,,False
+DMA,Dominica,False,,,,,,,no paired estimate,,-236,,,,,,,,,,,,,,False
+GRC,Greece,False,-225.4,-129.9,-0.972849,12.3078,-252.888,-102.412,decrease required,13.74,-12478,,,,2015,2019,-4.64143,2013,2019,-9889,,,,,True
+KAZ,Kazakhstan,False,-260.5,-116.1,-3.96689,7.10167,-311.962,-64.638,decrease required,11,-62923,,,,,,,,,,,,,,False
+KGZ,Kyrgyz Republic,False,1.1,83.7,-6.14492,9.81844,-20.26,105.06,increase required,4.95,-18964,,,,,,,,,,,,,,False
+MKD,North Macedonia,False,-32.8,4.8,-5.1518,18.2901,-39.532,11.532,either direction possible,27.21,-20164,,,,,,,2013,2019,-5451,,,,,True
+KOR,Republic of Korea,False,-676.2,-340.8,-4.2295,4.89042,-823.62,-193.38,decrease required,0.799995,-667290,,,,2015,2019,-0.00100446,2015,2019,-47189,,,,,False
+SRB,Serbia,False,-154.1,-68.2,-4.70117,13.164,-172.936,-49.364,decrease required,21.47,-78458,,,,,,,2014,2019,-4998,,,,,True
+SYC,Seychelles,False,,,,,,,no paired estimate,,-570,,,,,,,,,,,,,,False
+KNA,St. Kitts and Nevis,False,,,,,,,no paired estimate,,-102,,,,,,,,,,,,,,False
+UKR,Ukraine,False,-1747.9,-1091.2,-9.26841,12.2362,-1867.61,-971.488,decrease required,7,-936967,,,,,,,,,,,,,,False
