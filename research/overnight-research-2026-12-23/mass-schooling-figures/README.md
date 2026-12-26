@@ -17,7 +17,7 @@ The original public Lee–Lee historical enrolment panel is linked in ../global-
 
 ## Existing evidence plotted
 
-Figure 1 uses global-history-dec26/regional_history.csv. Figure 2 uses threshold_cases.csv. Figure 3 uses cross-level-dec26/estimates.csv and transforms a log–log slope b to the percentage difference in the later growth factor for a 10% larger earlier growth factor, 100 × (1.1^b − 1). Figure 4 uses seven-systems-dec26/matched_stage_systems.csv. Figure 5 uses economic_intervals.csv. Figure 6 uses spending-growth-dec26/pairs.csv. The actor comparison uses surplus-actors-dec26/modern_estimates.csv. Model definitions and source manifests are in the respective sibling directories.
+Figure 1 uses global-history-dec26/regional_history.csv. Figure 2 uses threshold_cases.csv. Figure 3 uses cross-level-dec26/estimates.csv and transforms a log–log slope b to the percentage difference in the later growth factor for a 10% larger earlier growth factor, 100 × (1.1^b − 1). Figure 4 uses seven-systems-dec26/matched_stage_systems.csv. Figure 5 uses the annual-origin reported-sample rows in textbook_macro_audit.csv. The plotted pointwise 95% intervals use correlation_low and correlation_high, which allow both residual variances to vary. Table A3 uses the same rows and the schooling-first Holm-adjusted slope-test probabilities in textbook_macro_family.csv. Figure 6 uses spending-growth-dec26/pairs.csv. The actor comparison uses surplus-actors-dec26/modern_estimates.csv. Model definitions and source manifests are in the respective sibling directories.
 
 ## Additional comparisons in the literature revision
 

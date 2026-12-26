@@ -122,20 +122,21 @@ def completion():
 
 
 def economies():
-    rows=pd.read_csv(HERE / "economic_intervals.csv").query("period=='annual_origins_10y_followup'")
+    rows = pd.read_csv(HERE / "textbook_macro_audit.csv").query("version == 'reported'")
+    rows = rows.set_index(["outcome", "stage", "direction"], verify_integrity=True)
+    assert len(rows) == 32
     fig,axes=plt.subplots(2,2,figsize=(6.6,4.65),sharex=True)
     names=["Real GDP per person","Export complexity","Tax revenue share of GDP","Wage employment share"]
     levels=["CR.MOD.1","CR.MOD.2","CR.MOD.3","GER.5T8"]
     for ax,key,title in zip(axes.flat,["log_real_gdp_pc","eci_sitc","GC.TAX.TOTL.GD.ZS","SL.EMP.WORK.ZS"],names):
-        group=rows[rows.economy.eq(key)]
         for i,school in enumerate(levels):
             for direction,shift,colour,shape in [("s_to_e",-.14,NAVY,"o"),("e_to_s",.14,GOLD,"s")]:
-                row=group[(group.school==school)&(group.direction==direction)].iloc[0]
-                interval(ax,i+shift,row.r,row.low,row.high,colour,shape,direction=="e_to_s")
+                row = rows.loc[(key, school, direction)]
+                interval(ax,i+shift,row.estimate,row.correlation_low,row.correlation_high,colour,shape,direction=="e_to_s")
         ax.set_yticks(range(4),["Primary","Lower sec.","Upper sec.","Tertiary"],fontsize=8)
         ax.set_ylim(3.55,-.5);ax.set_title(title,loc="left",fontweight="bold",fontsize=9)
         ax.axvline(0,color="#888",lw=.8);ax.grid(axis="x",alpha=.18);ax.set_xticks([-.3,0,.3])
-    limit=max(abs(rows.low.min()),abs(rows.high.max()))+.025
+    limit=max(abs(rows.correlation_low.min()),abs(rows.correlation_high.max()))+.025
     axes[0,0].set_xlim(-limit,limit)
     fig.supxlabel("Partial correlation",fontsize=9,y=.015)
     fig.legend(handles=[Line2D([],[],color=NAVY,marker="o",label="Schooling changes first"),
