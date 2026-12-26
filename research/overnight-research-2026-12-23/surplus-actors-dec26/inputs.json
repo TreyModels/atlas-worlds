@@ -1,0 +1,26 @@
+{
+  "ilo.bin": {
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_EDU_NB_A&type=code&format=.csv.gz",
+    "sha256": "e87064122590982c715ca574f63b97a4986a8c0a6bbc8bccc0361cdf1d2ac6dd"
+  },
+  "pag.pdf": {
+    "url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S0003055420000647/resource/name/S0003055420000647sup001.pdf",
+    "sha256": "77e603e1b3022e89eb7330381da406cac10f0bc201049849fd05c5eae7842213"
+  },
+  "phl.pdf": {
+    "url": "https://pidswebs.pids.gov.ph/CDN/PUBLICATIONS/pidsrp1904.pdf",
+    "sha256": "adad8f5c856b4efc07e57b0291925e2b5ae644daed25d42ebb644ed2d53ee3e2"
+  },
+  "IC.FRM.WRKF.WK10.json": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/IC.FRM.WRKF.WK10?format=json&per_page=30000&source=13",
+    "sha256": "1a1a5ae2ceea221a9a84b5309087e5ad1a0db8bf6e00e1e2dfa1af10509002a8"
+  },
+  "IC.FRM.TRNG.ZS.json": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/IC.FRM.TRNG.ZS?format=json&per_page=30000&source=2",
+    "sha256": "0c66b6c099a710e19dd9a9a5fe2bd410c3d52d3acb2dfa9086126d5473a1bbc6"
+  },
+  "eurostat.json": {
+    "url": "https://api.db.nomics.world/v22/series/Eurostat/nama_10_co3_p3?dimensions=%7B%22freq%22%3A+%5B%22A%22%5D%2C+%22unit%22%3A+%5B%22CLV15_MNAC%22%5D%2C+%22coicop%22%3A+%5B%22CP10%22%2C+%22CP102%22%2C+%22CP104%22%5D%7D&observations=1&limit=1000",
+    "sha256": "27077e85b8aac0558fcf1434766d6caeb7c1520e7a94500e462af464038a1f8d"
+  }
+}

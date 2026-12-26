@@ -1,0 +1,51 @@
+code,funding,base,caliper,status,control,baseline_enrolment,both_named_endpoints,own_gain,comparison_gain,difference
+AUT,1774,1770,5,missing education endpoints,,,,,,
+AUT,1774,1770,10,missing education endpoints,,,,,,
+BEL,1831,1830,5,no eligible control,,,,,,
+BEL,1831,1830,10,no eligible control,,,,,,
+DNK,1720,1715,5,missing education endpoints,,,,,,
+DNK,1720,1715,10,missing education endpoints,,,,,,
+FIN,1849,1845,5,no eligible control,,,,,,
+FIN,1849,1845,10,no eligible control,,,,,,
+GRC,1885,1880,5,no eligible control,,,,,,
+GRC,1885,1880,10,no eligible control,,,,,,
+IRL,1831,1830,5,paired,GRC,12.735,False,3.6279,3.6097,0.01812
+IRL,1831,1830,10,paired,GRC,12.735,False,3.6279,3.6097,0.01812
+NLD,1801,1800,5,missing education endpoints,,,,,,
+NLD,1801,1800,10,missing education endpoints,,,,,,
+NOR,1739,1735,5,missing education endpoints,,,,,,
+NOR,1739,1735,10,missing education endpoints,,,,,,
+PRT,1854,1850,5,no eligible control,,,,,,
+PRT,1854,1850,10,paired,GRC,9.1621,False,8.6888,5.7718,2.917
+SWE,1842,1840,5,no eligible control,,,,,,
+SWE,1842,1840,10,no eligible control,,,,,,
+CHE,1902,1900,5,no eligible control,,,,,,
+CHE,1902,1900,10,no eligible control,,,,,,
+ARG,1871,1870,5,no eligible control,,,,,,
+ARG,1871,1870,10,no eligible control,,,,,,
+BOL,1826,1825,5,paired,PRY,0.41748,False,0.24681,0.30446,-0.05765
+BOL,1826,1825,10,paired,PRY,0.41748,False,0.24681,0.30446,-0.05765
+CHL,1860,1855,5,paired,ARG,11.05,False,5.6213,5.936,-0.3147
+CHL,1860,1855,10,paired,ARG,11.05,False,5.6213,5.936,-0.3147
+COL,1834,1830,5,paired,MEX,6.6519,False,3.5063,2.7427,0.76361
+COL,1834,1830,10,paired,MEX,6.6519,False,3.5063,2.7427,0.76361
+CRI,1825,1820,5,missing education endpoints,,,,,,
+CRI,1825,1820,10,missing education endpoints,,,,,,
+CUB,1844,1840,5,paired,PRY,1.9003,False,1.2363,0.62645,0.60986
+CUB,1844,1840,10,paired,PRY,1.9003,False,1.2363,0.62645,0.60986
+SLV,1871,1870,5,no eligible control,,,,,,
+SLV,1871,1870,10,no eligible control,,,,,,
+JAM,1835,1830,5,paired,MEX,8.9911,False,3.8605,2.7427,1.1178
+JAM,1835,1830,10,paired,MEX,8.9911,False,3.8605,2.7427,1.1178
+MEX,1842,1840,5,paired,CHL,7.5998,False,4.1029,3.2545,0.84833
+MEX,1842,1840,10,paired,CHL,7.5998,False,4.1029,3.2545,0.84833
+PRY,1870,1865,5,no eligible control,,,,,,
+PRY,1870,1865,10,no eligible control,,,,,,
+PER,1862,1860,5,no eligible control,,,,,,
+PER,1862,1860,10,paired,SLV,1.0482,False,1.2892,3.995,-2.7058
+TTO,1835,1830,5,paired,CHL,4.5475,False,2.0785,2.204,-0.12556
+TTO,1835,1830,10,paired,CHL,4.5475,False,2.0785,2.204,-0.12556
+URY,1826,1825,5,paired,ARG,2.7061,False,1.4894,1.6953,-0.2059
+URY,1826,1825,10,paired,ARG,2.7061,False,1.4894,1.6953,-0.2059
+VEN,1870,1865,5,no eligible control,,,,,,
+VEN,1870,1865,10,no eligible control,,,,,,

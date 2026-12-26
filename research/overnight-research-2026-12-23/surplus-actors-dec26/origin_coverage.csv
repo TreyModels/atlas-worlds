@@ -1,0 +1,10 @@
+stage,threshold,bounded,firm_surveys,wage_gaps,funding_dates
+pri,20,98,0,,18.0
+pri,50,103,0,,21.0
+pri,80,102,0,,23.0
+sec,20,108,0,1.0,
+sec,50,79,0,1.0,
+sec,80,49,0,1.0,
+ter,20,65,0,1.0,
+ter,50,29,0,1.0,
+ter,80,7,0,1.0,

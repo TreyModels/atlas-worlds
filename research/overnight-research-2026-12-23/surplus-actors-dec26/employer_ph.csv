@@ -1,0 +1,9 @@
+source,date,denominator,base,measure,numerator,percent
+PhilJobNet,2018-06-05/2018-07-06,postings screened for high-school graduates,235,experience_required,185,78.723
+PhilJobNet,2018-06-05/2018-07-06,postings screened for high-school graduates,235,qualifications_unspecified,37,15.745
+PhilJobNet,2018-06-05/2018-07-06,postings screened for high-school graduates,235,HS_no_experience,12,5.1064
+PhilJobNet,2018-06-05/2018-07-06,postings screened for high-school graduates,235,explicit_SHS,1,0.42553
+JobStreet survey,2018-02,surveyed company representatives,503,willing,,24
+JobStreet survey,2018-02,surveyed company representatives,503,undecided,,41
+JobStreet survey,2018-02,surveyed company representatives,503,unwilling,,35
+JobStreet postings,2018-10-13,explicitly SHS-open postings requiring no experience,20,customer_service_or_call_center,18,90
