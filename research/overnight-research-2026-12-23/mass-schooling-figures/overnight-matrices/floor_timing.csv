@@ -1,0 +1,5 @@
+"stage","direction","systems","rho","p","holm"
+"secondary","worker_first",8,-0.523809523809524,0.196626984126984,0.786507936507936
+"secondary","school_first",8,-0.214285714285714,0.619097222222222,1
+"tertiary","worker_first",3,0.5,1,1
+"tertiary","school_first",3,1,0.333333333333333,1
