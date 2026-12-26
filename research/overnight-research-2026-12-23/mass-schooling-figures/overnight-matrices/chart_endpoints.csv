@@ -1,0 +1,61 @@
+sample,region,stage,systems,early,late,median_system_change,systems_rising
+full,Eastern Asia,pri,5,86.9106,100.0,13.089399999999998,3
+full,Eastern Asia,sec,5,8.95711,95.60917,81.46937,5
+full,Eastern Asia,ter,5,0.58902,58.0,57.48567,5
+full,Europe,pri,27,100.0,100.0,0.0,12
+full,Europe,sec,27,15.83761,96.38341,79.19749,27
+full,Europe,ter,27,1.70847,64.0,62.47153,27
+full,Latin America and the Caribbean,pri,25,68.49648,100.0,31.159570000000002,21
+full,Latin America and the Caribbean,sec,25,3.5414,81.21867,74.58251,25
+full,Latin America and the Caribbean,ter,25,0.54587,39.0,38.19682,25
+full,Middle East and North Africa,pri,13,24.19164,100.0,74.50544,12
+full,Middle East and North Africa,sec,13,2.93192,76.09344,72.40938,13
+full,Middle East and North Africa,ter,13,0.19214,33.0,30.94632,13
+full,Northern America,pri,2,96.52648500000001,99.19410500000001,2.6676199999999994,1
+full,Northern America,sec,2,24.817145,92.398405,67.58126,2
+full,Northern America,ter,2,11.04144,80.799555,69.758115,2
+full,Oceania,pri,3,95.39615,97.97,2.573849999999993,2
+full,Oceania,sec,3,17.28565,95.0,77.71435,3
+full,Oceania,ter,3,4.6241,80.0,71.81101,3
+full,South-eastern Asia,pri,6,54.823755,100.0,45.176245,4
+full,South-eastern Asia,sec,6,2.185505,70.93542,66.84736000000001,6
+full,South-eastern Asia,ter,6,0.41944499999999996,26.5,22.97325,6
+full,Southern Asia,pri,6,27.2261,94.657985,68.22531000000001,6
+full,Southern Asia,sec,6,8.605695,52.4088,46.48656,6
+full,Southern Asia,ter,6,0.36507500000000004,12.0,11.88735,6
+full,Sub-Saharan Africa,pri,24,24.719164999999997,98.36348,61.73407,23
+full,Sub-Saharan Africa,sec,24,0.6415649999999999,39.973485,39.631155,24
+full,Sub-Saharan Africa,ter,24,0.0,7.0,7.0,24
+full,World,pri,111,65.97532,100.0,32.29034,84
+full,World,sec,111,4.06814,82.13626,69.75858,111
+full,World,ter,111,0.51964,36.0,35.23359,111
+named at both dates,Eastern Asia,pri,4,61.422290000000004,100.0,37.183234999999996,3
+named at both dates,Eastern Asia,sec,4,10.731705,90.0,77.73715999999999,4
+named at both dates,Eastern Asia,ter,4,1.0677750000000001,58.0,55.89599,4
+named at both dates,Europe,pri,26,100.0,100.0,0.0,12
+named at both dates,Europe,sec,27,15.83761,96.38341,79.19749,27
+named at both dates,Europe,ter,26,1.7367949999999999,64.0,61.124865,26
+named at both dates,Latin America and the Caribbean,pri,21,68.49648,100.0,31.159570000000002,19
+named at both dates,Latin America and the Caribbean,sec,21,3.5414,81.21867,69.68239,21
+named at both dates,Latin America and the Caribbean,ter,17,0.76662,43.0,41.80174,17
+named at both dates,Middle East and North Africa,pri,9,34.47441,100.0,63.946239999999996,8
+named at both dates,Middle East and North Africa,sec,10,3.493975,75.27255,72.024975,10
+named at both dates,Middle East and North Africa,ter,6,0.26473,32.5,32.23527,6
+named at both dates,Northern America,pri,1,100.0,99.0,-1.0,0
+named at both dates,Northern America,sec,1,28.8102,87.0,58.189800000000005,1
+named at both dates,Northern America,ter,1,10.53324,93.0,82.46676,1
+named at both dates,Oceania,pri,3,95.39615,97.97,2.573849999999993,2
+named at both dates,Oceania,sec,3,17.28565,95.0,77.71435,3
+named at both dates,Oceania,ter,3,4.6241,80.0,71.81101,3
+named at both dates,South-eastern Asia,pri,5,42.67985,100.0,57.32015,3
+named at both dates,South-eastern Asia,sec,6,2.185505,70.93542,66.84736000000001,6
+named at both dates,South-eastern Asia,ter,4,0.463905,26.5,22.97325,4
+named at both dates,Southern Asia,pri,5,21.79938,98.27534,69.10344,5
+named at both dates,Southern Asia,sec,3,19.22652,61.99207,54.69073,3
+named at both dates,Southern Asia,ter,4,0.645275,11.5,10.31834,4
+named at both dates,Sub-Saharan Africa,pri,19,25.86538,98.48241,65.29330999999999,19
+named at both dates,Sub-Saharan Africa,sec,17,0.63158,42.42943,42.05819,17
+named at both dates,Sub-Saharan Africa,ter,4,0.028095000000000002,8.5,8.475855,4
+named at both dates,World,pri,93,66.38499,100.0,29.87272,71
+named at both dates,World,sec,92,4.62444,82.647245,70.2356,92
+named at both dates,World,ter,69,1.01992,56.0,52.10458,69
