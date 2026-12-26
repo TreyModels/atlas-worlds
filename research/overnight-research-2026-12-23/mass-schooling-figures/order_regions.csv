@@ -1,0 +1,737 @@
+span,stage,job_measure,direction,spec,region,systems,windows,codes
+3,lower,headcount,jobs_first,main,East Asia & Pacific,2,15,MNG VNM
+3,lower,headcount,jobs_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,headcount,jobs_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,headcount,jobs_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,headcount,jobs_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,lower,headcount,jobs_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,headcount,jobs_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,headcount,jobs_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,headcount,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,lower,headcount,jobs_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,lower,headcount,jobs_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,lower,headcount,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,lower,headcount,jobs_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,lower,headcount,jobs_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,lower,headcount,jobs_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,lower,headcount,jobs_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,lower,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,headcount,jobs_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,lower,headcount,school_first,main,East Asia & Pacific,2,15,MNG VNM
+3,lower,headcount,school_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,headcount,school_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,headcount,school_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,headcount,school_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,lower,headcount,school_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,headcount,school_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,headcount,school_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,headcount,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,lower,headcount,school_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,lower,headcount,school_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,lower,headcount,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,lower,headcount,school_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,lower,headcount,school_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,lower,headcount,school_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,lower,headcount,school_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,lower,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,headcount,school_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,lower,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,15,MNG VNM
+3,lower,per_working_age_resident,jobs_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,per_working_age_resident,jobs_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,lower,per_working_age_resident,jobs_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,per_working_age_resident,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,lower,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,lower,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,lower,per_working_age_resident,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,lower,per_working_age_resident,jobs_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,lower,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,lower,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,lower,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,lower,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,lower,per_working_age_resident,school_first,main,East Asia & Pacific,2,15,MNG VNM
+3,lower,per_working_age_resident,school_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,per_working_age_resident,school_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,per_working_age_resident,school_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,lower,per_working_age_resident,school_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,lower,per_working_age_resident,school_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,lower,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,lower,per_working_age_resident,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,lower,per_working_age_resident,school_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,lower,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,lower,per_working_age_resident,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,lower,per_working_age_resident,school_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,lower,per_working_age_resident,school_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,lower,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,lower,per_working_age_resident,school_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,lower,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,lower,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,primary,headcount,jobs_first,main,East Asia & Pacific,2,15,MNG VNM
+3,primary,headcount,jobs_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,headcount,jobs_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,headcount,jobs_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,headcount,jobs_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,primary,headcount,jobs_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,headcount,jobs_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,headcount,jobs_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,headcount,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,primary,headcount,jobs_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,primary,headcount,jobs_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,primary,headcount,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,primary,headcount,jobs_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,primary,headcount,jobs_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,primary,headcount,jobs_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,primary,headcount,jobs_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,primary,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,headcount,jobs_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,primary,headcount,school_first,main,East Asia & Pacific,2,15,MNG VNM
+3,primary,headcount,school_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,headcount,school_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,headcount,school_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,headcount,school_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,primary,headcount,school_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,headcount,school_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,headcount,school_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,headcount,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,primary,headcount,school_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,primary,headcount,school_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,primary,headcount,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,primary,headcount,school_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,primary,headcount,school_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,primary,headcount,school_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,primary,headcount,school_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,primary,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,headcount,school_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,primary,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,15,MNG VNM
+3,primary,per_working_age_resident,jobs_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,per_working_age_resident,jobs_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,primary,per_working_age_resident,jobs_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,per_working_age_resident,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,primary,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,primary,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,primary,per_working_age_resident,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,primary,per_working_age_resident,jobs_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,primary,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,primary,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,primary,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,primary,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,primary,per_working_age_resident,school_first,main,East Asia & Pacific,2,15,MNG VNM
+3,primary,per_working_age_resident,school_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,per_working_age_resident,school_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,per_working_age_resident,school_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,primary,per_working_age_resident,school_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,primary,per_working_age_resident,school_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,primary,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,primary,per_working_age_resident,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,primary,per_working_age_resident,school_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,primary,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,primary,per_working_age_resident,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,primary,per_working_age_resident,school_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,primary,per_working_age_resident,school_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,primary,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,primary,per_working_age_resident,school_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,primary,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,primary,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,tertiary,headcount,jobs_first,main,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,headcount,jobs_first,main,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,headcount,jobs_first,main,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,headcount,jobs_first,main,South Asia,1,5,LKA
+3,tertiary,headcount,jobs_first,main,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,headcount,jobs_first,prior,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,headcount,jobs_first,prior,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,headcount,jobs_first,prior,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,headcount,jobs_first,prior,South Asia,1,5,LKA
+3,tertiary,headcount,jobs_first,prior,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,headcount,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,tertiary,headcount,jobs_first,pre2020,Europe & Central Asia,29,173,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SVK SVN SWE TUR
+3,tertiary,headcount,jobs_first,pre2020,Latin America & Caribbean,6,26,ARG CHL COL CRI MEX URY
+3,tertiary,headcount,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,tertiary,headcount,jobs_first,pre2020,Sub-Saharan Africa,2,6,MUS ZAF
+3,tertiary,headcount,jobs_first,published_only,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,headcount,jobs_first,published_only,Europe & Central Asia,5,26,BIH MDA MKD RUS SRB
+3,tertiary,headcount,jobs_first,published_only,Latin America & Caribbean,6,28,ARG CHL COL DOM MEX URY
+3,tertiary,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,headcount,jobs_first,published_only,South Asia,1,5,LKA
+3,tertiary,headcount,jobs_first,published_only,Sub-Saharan Africa,2,13,MUS ZAF
+3,tertiary,headcount,school_first,main,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,headcount,school_first,main,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,headcount,school_first,main,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,headcount,school_first,main,South Asia,1,5,LKA
+3,tertiary,headcount,school_first,main,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,headcount,school_first,prior,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,headcount,school_first,prior,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,headcount,school_first,prior,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,headcount,school_first,prior,South Asia,1,5,LKA
+3,tertiary,headcount,school_first,prior,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,headcount,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,tertiary,headcount,school_first,pre2020,Europe & Central Asia,29,173,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SVK SVN SWE TUR
+3,tertiary,headcount,school_first,pre2020,Latin America & Caribbean,6,26,ARG CHL COL CRI MEX URY
+3,tertiary,headcount,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,tertiary,headcount,school_first,pre2020,Sub-Saharan Africa,2,6,MUS ZAF
+3,tertiary,headcount,school_first,published_only,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,headcount,school_first,published_only,Europe & Central Asia,5,26,BIH MDA MKD RUS SRB
+3,tertiary,headcount,school_first,published_only,Latin America & Caribbean,6,28,ARG CHL COL DOM MEX URY
+3,tertiary,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,headcount,school_first,published_only,South Asia,1,5,LKA
+3,tertiary,headcount,school_first,published_only,Sub-Saharan Africa,2,13,MUS ZAF
+3,tertiary,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,per_working_age_resident,jobs_first,main,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,per_working_age_resident,jobs_first,main,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,per_working_age_resident,jobs_first,main,South Asia,1,5,LKA
+3,tertiary,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,per_working_age_resident,jobs_first,prior,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,per_working_age_resident,jobs_first,prior,South Asia,1,5,LKA
+3,tertiary,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,per_working_age_resident,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,tertiary,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,29,173,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SVK SVN SWE TUR
+3,tertiary,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,6,26,ARG CHL COL CRI MEX URY
+3,tertiary,per_working_age_resident,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,tertiary,per_working_age_resident,jobs_first,pre2020,Sub-Saharan Africa,2,6,MUS ZAF
+3,tertiary,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,26,BIH MDA MKD RUS SRB
+3,tertiary,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,6,28,ARG CHL COL DOM MEX URY
+3,tertiary,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,per_working_age_resident,jobs_first,published_only,South Asia,1,5,LKA
+3,tertiary,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,13,MUS ZAF
+3,tertiary,per_working_age_resident,school_first,main,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,per_working_age_resident,school_first,main,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,per_working_age_resident,school_first,main,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,per_working_age_resident,school_first,main,South Asia,1,5,LKA
+3,tertiary,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,per_working_age_resident,school_first,prior,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,per_working_age_resident,school_first,prior,Europe & Central Asia,33,300,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,tertiary,per_working_age_resident,school_first,prior,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+3,tertiary,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,per_working_age_resident,school_first,prior,South Asia,1,5,LKA
+3,tertiary,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,14,MUS ZAF
+3,tertiary,per_working_age_resident,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,tertiary,per_working_age_resident,school_first,pre2020,Europe & Central Asia,29,173,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SVK SVN SWE TUR
+3,tertiary,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,6,26,ARG CHL COL CRI MEX URY
+3,tertiary,per_working_age_resident,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,tertiary,per_working_age_resident,school_first,pre2020,Sub-Saharan Africa,2,6,MUS ZAF
+3,tertiary,per_working_age_resident,school_first,published_only,East Asia & Pacific,2,11,MNG VNM
+3,tertiary,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,26,BIH MDA MKD RUS SRB
+3,tertiary,per_working_age_resident,school_first,published_only,Latin America & Caribbean,6,28,ARG CHL COL DOM MEX URY
+3,tertiary,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,tertiary,per_working_age_resident,school_first,published_only,South Asia,1,5,LKA
+3,tertiary,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,13,MUS ZAF
+3,upper,headcount,jobs_first,main,East Asia & Pacific,2,15,MNG VNM
+3,upper,headcount,jobs_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,headcount,jobs_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,headcount,jobs_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,headcount,jobs_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,upper,headcount,jobs_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,headcount,jobs_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,headcount,jobs_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,headcount,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,upper,headcount,jobs_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,upper,headcount,jobs_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,upper,headcount,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,upper,headcount,jobs_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,upper,headcount,jobs_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,upper,headcount,jobs_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,upper,headcount,jobs_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,upper,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,headcount,jobs_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,upper,headcount,school_first,main,East Asia & Pacific,2,15,MNG VNM
+3,upper,headcount,school_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,headcount,school_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,headcount,school_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,headcount,school_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,upper,headcount,school_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,headcount,school_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,headcount,school_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,headcount,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,upper,headcount,school_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,upper,headcount,school_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,upper,headcount,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,upper,headcount,school_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,upper,headcount,school_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,upper,headcount,school_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,upper,headcount,school_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,upper,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,headcount,school_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,upper,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,15,MNG VNM
+3,upper,per_working_age_resident,jobs_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,per_working_age_resident,jobs_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,upper,per_working_age_resident,jobs_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,per_working_age_resident,jobs_first,pre2020,East Asia & Pacific,1,5,MNG
+3,upper,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,upper,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,upper,per_working_age_resident,jobs_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,upper,per_working_age_resident,jobs_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,upper,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,upper,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,upper,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,upper,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+3,upper,per_working_age_resident,school_first,main,East Asia & Pacific,2,15,MNG VNM
+3,upper,per_working_age_resident,school_first,main,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,per_working_age_resident,school_first,main,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,per_working_age_resident,school_first,prior,East Asia & Pacific,2,15,MNG VNM
+3,upper,per_working_age_resident,school_first,prior,Europe & Central Asia,33,351,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+3,upper,per_working_age_resident,school_first,prior,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+3,upper,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,20,MUS ZAF
+3,upper,per_working_age_resident,school_first,pre2020,East Asia & Pacific,1,5,MNG
+3,upper,per_working_age_resident,school_first,pre2020,Europe & Central Asia,31,210,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SVK SVN SWE TUR
+3,upper,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,10,47,ARG BOL CHL COL CRI DOM ECU MEX PAN URY
+3,upper,per_working_age_resident,school_first,pre2020,"Middle East, North Africa, Afghanistan & Pakistan",1,4,PSE
+3,upper,per_working_age_resident,school_first,pre2020,Sub-Saharan Africa,2,12,MUS ZAF
+3,upper,per_working_age_resident,school_first,published_only,East Asia & Pacific,2,15,MNG VNM
+3,upper,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,44,BIH MDA MKD RUS SRB
+3,upper,per_working_age_resident,school_first,published_only,Latin America & Caribbean,10,53,ARG BOL CHL COL CRI DOM ECU GTM MEX URY
+3,upper,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",2,9,PAK PSE
+3,upper,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,17,MUS ZAF
+5,lower,headcount,jobs_first,main,East Asia & Pacific,2,8,MNG VNM
+5,lower,headcount,jobs_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,headcount,jobs_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,headcount,jobs_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,headcount,jobs_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,lower,headcount,jobs_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,headcount,jobs_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,headcount,jobs_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,headcount,jobs_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,lower,headcount,jobs_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,lower,headcount,jobs_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,lower,headcount,jobs_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,lower,headcount,jobs_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,lower,headcount,jobs_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,lower,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,headcount,jobs_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,lower,headcount,school_first,main,East Asia & Pacific,2,8,MNG VNM
+5,lower,headcount,school_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,headcount,school_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,headcount,school_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,headcount,school_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,lower,headcount,school_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,headcount,school_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,headcount,school_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,headcount,school_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,lower,headcount,school_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,lower,headcount,school_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,lower,headcount,school_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,lower,headcount,school_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,lower,headcount,school_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,lower,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,headcount,school_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,lower,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,8,MNG VNM
+5,lower,per_working_age_resident,jobs_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,per_working_age_resident,jobs_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,lower,per_working_age_resident,jobs_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,lower,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,lower,per_working_age_resident,jobs_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,lower,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,lower,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,lower,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,lower,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,lower,per_working_age_resident,school_first,main,East Asia & Pacific,2,8,MNG VNM
+5,lower,per_working_age_resident,school_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,per_working_age_resident,school_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,per_working_age_resident,school_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,lower,per_working_age_resident,school_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,lower,per_working_age_resident,school_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,lower,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,lower,per_working_age_resident,school_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,lower,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,lower,per_working_age_resident,school_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,lower,per_working_age_resident,school_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,lower,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,lower,per_working_age_resident,school_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,lower,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,lower,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,primary,headcount,jobs_first,main,East Asia & Pacific,2,8,MNG VNM
+5,primary,headcount,jobs_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,headcount,jobs_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,headcount,jobs_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,headcount,jobs_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,primary,headcount,jobs_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,headcount,jobs_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,headcount,jobs_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,headcount,jobs_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,primary,headcount,jobs_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,primary,headcount,jobs_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,primary,headcount,jobs_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,primary,headcount,jobs_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,primary,headcount,jobs_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,primary,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,headcount,jobs_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,primary,headcount,school_first,main,East Asia & Pacific,2,8,MNG VNM
+5,primary,headcount,school_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,headcount,school_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,headcount,school_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,headcount,school_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,primary,headcount,school_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,headcount,school_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,headcount,school_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,headcount,school_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,primary,headcount,school_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,primary,headcount,school_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,primary,headcount,school_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,primary,headcount,school_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,primary,headcount,school_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,primary,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,headcount,school_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,primary,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,8,MNG VNM
+5,primary,per_working_age_resident,jobs_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,per_working_age_resident,jobs_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,primary,per_working_age_resident,jobs_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,primary,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,primary,per_working_age_resident,jobs_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,primary,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,primary,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,primary,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,primary,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,primary,per_working_age_resident,school_first,main,East Asia & Pacific,2,8,MNG VNM
+5,primary,per_working_age_resident,school_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,per_working_age_resident,school_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,per_working_age_resident,school_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,primary,per_working_age_resident,school_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,primary,per_working_age_resident,school_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,primary,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,primary,per_working_age_resident,school_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,primary,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,primary,per_working_age_resident,school_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,primary,per_working_age_resident,school_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,primary,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,primary,per_working_age_resident,school_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,primary,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,primary,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,tertiary,headcount,jobs_first,main,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,headcount,jobs_first,main,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,headcount,jobs_first,main,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,headcount,jobs_first,main,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,headcount,jobs_first,prior,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,headcount,jobs_first,prior,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,headcount,jobs_first,prior,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,headcount,jobs_first,prior,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,headcount,jobs_first,pre2020,Europe & Central Asia,22,63,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR HUN IRL ITA LVA NOR POL SVK SVN SWE TUR
+5,tertiary,headcount,jobs_first,pre2020,Latin America & Caribbean,4,11,ARG COL MEX URY
+5,tertiary,headcount,jobs_first,published_only,East Asia & Pacific,1,5,MNG
+5,tertiary,headcount,jobs_first,published_only,Europe & Central Asia,5,15,BIH MDA MKD RUS SRB
+5,tertiary,headcount,jobs_first,published_only,Latin America & Caribbean,5,15,ARG COL ECU MEX URY
+5,tertiary,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,headcount,jobs_first,published_only,Sub-Saharan Africa,2,7,MUS ZAF
+5,tertiary,headcount,school_first,main,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,headcount,school_first,main,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,headcount,school_first,main,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,headcount,school_first,main,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,headcount,school_first,prior,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,headcount,school_first,prior,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,headcount,school_first,prior,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,headcount,school_first,prior,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,headcount,school_first,pre2020,Europe & Central Asia,22,63,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR HUN IRL ITA LVA NOR POL SVK SVN SWE TUR
+5,tertiary,headcount,school_first,pre2020,Latin America & Caribbean,4,11,ARG COL MEX URY
+5,tertiary,headcount,school_first,published_only,East Asia & Pacific,1,5,MNG
+5,tertiary,headcount,school_first,published_only,Europe & Central Asia,5,15,BIH MDA MKD RUS SRB
+5,tertiary,headcount,school_first,published_only,Latin America & Caribbean,5,15,ARG COL ECU MEX URY
+5,tertiary,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,headcount,school_first,published_only,Sub-Saharan Africa,2,7,MUS ZAF
+5,tertiary,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,per_working_age_resident,jobs_first,main,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,per_working_age_resident,jobs_first,main,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,per_working_age_resident,jobs_first,prior,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,22,63,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR HUN IRL ITA LVA NOR POL SVK SVN SWE TUR
+5,tertiary,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,4,11,ARG COL MEX URY
+5,tertiary,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,1,5,MNG
+5,tertiary,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,15,BIH MDA MKD RUS SRB
+5,tertiary,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,5,15,ARG COL ECU MEX URY
+5,tertiary,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,7,MUS ZAF
+5,tertiary,per_working_age_resident,school_first,main,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,per_working_age_resident,school_first,main,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,per_working_age_resident,school_first,main,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,per_working_age_resident,school_first,prior,East Asia & Pacific,2,7,MNG VNM
+5,tertiary,per_working_age_resident,school_first,prior,Europe & Central Asia,30,181,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LVA MDA MKD NLD NOR POL RUS SRB SVK SVN SWE TUR
+5,tertiary,per_working_age_resident,school_first,prior,Latin America & Caribbean,6,25,ARG COL CRI ECU MEX URY
+5,tertiary,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,8,MUS ZAF
+5,tertiary,per_working_age_resident,school_first,pre2020,Europe & Central Asia,22,63,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR HUN IRL ITA LVA NOR POL SVK SVN SWE TUR
+5,tertiary,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,4,11,ARG COL MEX URY
+5,tertiary,per_working_age_resident,school_first,published_only,East Asia & Pacific,1,5,MNG
+5,tertiary,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,15,BIH MDA MKD RUS SRB
+5,tertiary,per_working_age_resident,school_first,published_only,Latin America & Caribbean,5,15,ARG COL ECU MEX URY
+5,tertiary,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,tertiary,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,7,MUS ZAF
+5,upper,headcount,jobs_first,main,East Asia & Pacific,2,8,MNG VNM
+5,upper,headcount,jobs_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,headcount,jobs_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,headcount,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,headcount,jobs_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,headcount,jobs_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,upper,headcount,jobs_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,headcount,jobs_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,headcount,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,headcount,jobs_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,headcount,jobs_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,upper,headcount,jobs_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,upper,headcount,jobs_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,upper,headcount,jobs_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,upper,headcount,jobs_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,upper,headcount,jobs_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,upper,headcount,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,headcount,jobs_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,upper,headcount,school_first,main,East Asia & Pacific,2,8,MNG VNM
+5,upper,headcount,school_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,headcount,school_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,headcount,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,headcount,school_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,headcount,school_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,upper,headcount,school_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,headcount,school_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,headcount,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,headcount,school_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,headcount,school_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,upper,headcount,school_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,upper,headcount,school_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,upper,headcount,school_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,upper,headcount,school_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,upper,headcount,school_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,upper,headcount,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,headcount,school_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,upper,per_working_age_resident,jobs_first,main,East Asia & Pacific,2,8,MNG VNM
+5,upper,per_working_age_resident,jobs_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,per_working_age_resident,jobs_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,per_working_age_resident,jobs_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,per_working_age_resident,jobs_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,upper,per_working_age_resident,jobs_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,per_working_age_resident,jobs_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,per_working_age_resident,jobs_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,upper,per_working_age_resident,jobs_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,upper,per_working_age_resident,jobs_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,upper,per_working_age_resident,jobs_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,upper,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,upper,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,upper,per_working_age_resident,jobs_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+5,upper,per_working_age_resident,school_first,main,East Asia & Pacific,2,8,MNG VNM
+5,upper,per_working_age_resident,school_first,main,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,per_working_age_resident,school_first,main,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,per_working_age_resident,school_first,main,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,per_working_age_resident,school_first,main,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,per_working_age_resident,school_first,prior,East Asia & Pacific,2,8,MNG VNM
+5,upper,per_working_age_resident,school_first,prior,Europe & Central Asia,32,223,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+5,upper,per_working_age_resident,school_first,prior,Latin America & Caribbean,8,39,ARG COL CRI DOM ECU MEX PAN URY
+5,upper,per_working_age_resident,school_first,prior,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,per_working_age_resident,school_first,prior,Sub-Saharan Africa,2,15,MUS ZAF
+5,upper,per_working_age_resident,school_first,pre2020,Europe & Central Asia,26,87,AUT BEL BGR BIH CYP CZE DNK ESP EST FIN FRA GBR GRC HUN IRL ITA LVA MDA NLD NOR POL PRT SVK SVN SWE TUR
+5,upper,per_working_age_resident,school_first,pre2020,Latin America & Caribbean,6,20,ARG COL DOM ECU MEX URY
+5,upper,per_working_age_resident,school_first,pre2020,Sub-Saharan Africa,1,7,ZAF
+5,upper,per_working_age_resident,school_first,published_only,East Asia & Pacific,2,7,MNG VNM
+5,upper,per_working_age_resident,school_first,published_only,Europe & Central Asia,5,27,BIH MDA MKD RUS SRB
+5,upper,per_working_age_resident,school_first,published_only,Latin America & Caribbean,6,26,ARG COL DOM ECU MEX URY
+5,upper,per_working_age_resident,school_first,published_only,"Middle East, North Africa, Afghanistan & Pakistan",1,3,PSE
+5,upper,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,2,12,MUS ZAF
+10,lower,headcount,jobs_first,main,Europe & Central Asia,2,7,MDA TUR
+10,lower,headcount,jobs_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,lower,headcount,jobs_first,main,Sub-Saharan Africa,1,4,ZAF
+10,lower,headcount,jobs_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,lower,headcount,jobs_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,lower,headcount,jobs_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,lower,headcount,jobs_first,published_only,Europe & Central Asia,1,2,MDA
+10,lower,headcount,jobs_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,lower,headcount,jobs_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,lower,headcount,school_first,main,Europe & Central Asia,2,7,MDA TUR
+10,lower,headcount,school_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,lower,headcount,school_first,main,Sub-Saharan Africa,1,4,ZAF
+10,lower,headcount,school_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,lower,headcount,school_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,lower,headcount,school_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,lower,headcount,school_first,published_only,Europe & Central Asia,1,2,MDA
+10,lower,headcount,school_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,lower,headcount,school_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,lower,per_working_age_resident,jobs_first,main,Europe & Central Asia,2,7,MDA TUR
+10,lower,per_working_age_resident,jobs_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,lower,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,1,4,ZAF
+10,lower,per_working_age_resident,jobs_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,lower,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,lower,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,lower,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,1,2,MDA
+10,lower,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,lower,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,lower,per_working_age_resident,school_first,main,Europe & Central Asia,2,7,MDA TUR
+10,lower,per_working_age_resident,school_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,lower,per_working_age_resident,school_first,main,Sub-Saharan Africa,1,4,ZAF
+10,lower,per_working_age_resident,school_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,lower,per_working_age_resident,school_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,lower,per_working_age_resident,school_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,lower,per_working_age_resident,school_first,published_only,Europe & Central Asia,1,2,MDA
+10,lower,per_working_age_resident,school_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,lower,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,primary,headcount,jobs_first,main,Europe & Central Asia,2,7,MDA TUR
+10,primary,headcount,jobs_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,primary,headcount,jobs_first,main,Sub-Saharan Africa,1,4,ZAF
+10,primary,headcount,jobs_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,primary,headcount,jobs_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,primary,headcount,jobs_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,primary,headcount,jobs_first,published_only,Europe & Central Asia,1,2,MDA
+10,primary,headcount,jobs_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,primary,headcount,jobs_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,primary,headcount,school_first,main,Europe & Central Asia,2,7,MDA TUR
+10,primary,headcount,school_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,primary,headcount,school_first,main,Sub-Saharan Africa,1,4,ZAF
+10,primary,headcount,school_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,primary,headcount,school_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,primary,headcount,school_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,primary,headcount,school_first,published_only,Europe & Central Asia,1,2,MDA
+10,primary,headcount,school_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,primary,headcount,school_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,primary,per_working_age_resident,jobs_first,main,Europe & Central Asia,2,7,MDA TUR
+10,primary,per_working_age_resident,jobs_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,primary,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,1,4,ZAF
+10,primary,per_working_age_resident,jobs_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,primary,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,primary,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,primary,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,1,2,MDA
+10,primary,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,primary,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,primary,per_working_age_resident,school_first,main,Europe & Central Asia,2,7,MDA TUR
+10,primary,per_working_age_resident,school_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,primary,per_working_age_resident,school_first,main,Sub-Saharan Africa,1,4,ZAF
+10,primary,per_working_age_resident,school_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,primary,per_working_age_resident,school_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,primary,per_working_age_resident,school_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,primary,per_working_age_resident,school_first,published_only,Europe & Central Asia,1,2,MDA
+10,primary,per_working_age_resident,school_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,primary,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,tertiary,headcount,jobs_first,main,Latin America & Caribbean,1,2,MEX
+10,tertiary,headcount,jobs_first,prior,Latin America & Caribbean,1,2,MEX
+10,tertiary,headcount,jobs_first,published_only,Latin America & Caribbean,1,2,MEX
+10,tertiary,headcount,school_first,main,Latin America & Caribbean,1,2,MEX
+10,tertiary,headcount,school_first,prior,Latin America & Caribbean,1,2,MEX
+10,tertiary,headcount,school_first,published_only,Latin America & Caribbean,1,2,MEX
+10,tertiary,per_working_age_resident,jobs_first,main,Latin America & Caribbean,1,2,MEX
+10,tertiary,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,1,2,MEX
+10,tertiary,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,1,2,MEX
+10,tertiary,per_working_age_resident,school_first,main,Latin America & Caribbean,1,2,MEX
+10,tertiary,per_working_age_resident,school_first,prior,Latin America & Caribbean,1,2,MEX
+10,tertiary,per_working_age_resident,school_first,published_only,Latin America & Caribbean,1,2,MEX
+10,upper,headcount,jobs_first,main,Europe & Central Asia,2,7,MDA TUR
+10,upper,headcount,jobs_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,upper,headcount,jobs_first,main,Sub-Saharan Africa,1,4,ZAF
+10,upper,headcount,jobs_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,upper,headcount,jobs_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,upper,headcount,jobs_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,upper,headcount,jobs_first,published_only,Europe & Central Asia,1,2,MDA
+10,upper,headcount,jobs_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,upper,headcount,jobs_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,upper,headcount,school_first,main,Europe & Central Asia,2,7,MDA TUR
+10,upper,headcount,school_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,upper,headcount,school_first,main,Sub-Saharan Africa,1,4,ZAF
+10,upper,headcount,school_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,upper,headcount,school_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,upper,headcount,school_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,upper,headcount,school_first,published_only,Europe & Central Asia,1,2,MDA
+10,upper,headcount,school_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,upper,headcount,school_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,upper,per_working_age_resident,jobs_first,main,Europe & Central Asia,2,7,MDA TUR
+10,upper,per_working_age_resident,jobs_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,upper,per_working_age_resident,jobs_first,main,Sub-Saharan Africa,1,4,ZAF
+10,upper,per_working_age_resident,jobs_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,upper,per_working_age_resident,jobs_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,upper,per_working_age_resident,jobs_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,upper,per_working_age_resident,jobs_first,published_only,Europe & Central Asia,1,2,MDA
+10,upper,per_working_age_resident,jobs_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,upper,per_working_age_resident,jobs_first,published_only,Sub-Saharan Africa,1,3,ZAF
+10,upper,per_working_age_resident,school_first,main,Europe & Central Asia,2,7,MDA TUR
+10,upper,per_working_age_resident,school_first,main,Latin America & Caribbean,2,4,ECU MEX
+10,upper,per_working_age_resident,school_first,main,Sub-Saharan Africa,1,4,ZAF
+10,upper,per_working_age_resident,school_first,prior,Europe & Central Asia,2,7,MDA TUR
+10,upper,per_working_age_resident,school_first,prior,Latin America & Caribbean,2,4,ECU MEX
+10,upper,per_working_age_resident,school_first,prior,Sub-Saharan Africa,1,4,ZAF
+10,upper,per_working_age_resident,school_first,published_only,Europe & Central Asia,1,2,MDA
+10,upper,per_working_age_resident,school_first,published_only,Latin America & Caribbean,2,4,ECU MEX
+10,upper,per_working_age_resident,school_first,published_only,Sub-Saharan Africa,1,3,ZAF
