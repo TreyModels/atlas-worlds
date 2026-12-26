@@ -2,6 +2,8 @@
 
 This record covers the inequality paper (2026a), the technical companion (2026b) and the shadow-education paper (2026c). Dates below refer to manuscript and archive work. The papers cite survey and admissions data by their own dates.
 
+The [experimental history](EXPERIMENTAL-HISTORY.md) follows the design, failed checks, alternative models and saved results from the first Guangzhou runs on 26 November.
+
 ## 26 December 2026
 
 - Clarified the existing methods sections in both substantive papers. The inequality paper defines the citywide starting-ability group, the local resource ranks and the final placement measure together. The shadow-education paper explains how the score difference between tutoring buyers and nonbuyers is compared with the gain the model assigns to buyers. The companion describes the common model, calibration, sensitivity analyses and reproduction files.
