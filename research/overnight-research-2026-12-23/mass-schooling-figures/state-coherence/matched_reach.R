@@ -14,4 +14,4 @@ for(pair in combn(c("pri","sec","ter"),2,simplify=FALSE)){
  v <- w[[paste0("gain_difference.",pair[2])]]-w[[paste0("gain_difference.",pair[1])]]
  rows[[length(rows)+1]] <- data.frame(design="common contrast",outcome=paste(rev(pair),collapse="-"),t(summ(v)),mean_reach_gap=NA,mean_school_gap=NA)
 }
-r <- do.call(rbind,rows);r$holm <- p.adjust(r$p,"holm");write.csv(r,"historical_reach_summary.csv",row.names=FALSE);print(r)
+r <- do.call(rbind,rows);r$holm <- ave(r$p,r$design=="both_higher",FUN=function(p) p.adjust(p,"holm"));write.csv(r,"historical_reach_summary.csv",row.names=FALSE);print(r)

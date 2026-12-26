@@ -21,12 +21,13 @@ d=d.merge(vac.dropna(subset=['code'])[['code','year','dtp']],on=['year','code'],
 d['reach']=(d.power+d.dtp)/2
 d.to_csv(root/'historical_reach_inputs.csv',index=False)
 rows=[]
-for design in stage+['common']:
-    levels=stage if design=='common' else [design]
+for design in stage+['common','both_higher']:
+    levels=stage if design in ['common','both_higher'] else [design]
     candidates=[]
     for year,g in d.groupby('year'):
         for a,b in combinations(g.itertuples(index=False),2):
             if a.reach<b.reach:a,b=b,a
+            if design=='both_higher' and min(a.power-b.power,a.dtp-b.dtp)<=0:continue
             diffs=[np.log(a.income/b.income)/np.log(1.5),(a.urban-b.urban)/10]
             diffs.extend((getattr(a,s)-getattr(b,s))/10 for s in levels)
             if max(abs(x) for x in diffs)>1 or a.reach-b.reach<10:continue
