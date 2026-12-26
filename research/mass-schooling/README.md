@@ -1,0 +1,16 @@
+# What started mass schooling, and what kept it expanding?
+
+Replication index for Trey Menefee’s working paper comparing the origins, continuation and consequences of primary, secondary and tertiary expansion. Follow these links from the commit identified in the manuscript for the corresponding release.
+
+| Material | Source and contents |
+|---|---|
+| Regional histories | [System membership, reconstructed enrolment cells and sources](../overnight-research-2026-12-23/global-history-dec26) |
+| Milestones and local reforms | [Historical crossings, survey comparisons and cohort definitions](../overnight-research-2026-12-23/comparative-transitions-dec26) |
+| School-level timing | [Annual panel, source manifest, sample membership and regression code](../overnight-research-2026-12-23/cross-level-dec26) |
+| Expansion episodes | [Pupil count and denominator checks](../overnight-research-2026-12-23/secondary-followup-dec26) and [matched histories](../overnight-research-2026-12-23/pair-origins-dec26) |
+| International targets and national outcomes | [Economic panel construction and timing comparisons](../overnight-research-2026-12-23/global-goals-dec26) |
+| Matched national budgets | [Expenditure sources, matching and pair-level outcomes](../overnight-research-2026-12-23/spending-growth-dec26) |
+| Household, employer and state comparisons | [Definitions, samples and computations](../overnight-research-2026-12-23/surplus-actors-dec26) |
+| Figures and appendix | [Six vector figures, plotting code and underlying tables](../overnight-research-2026-12-23/mass-schooling-figures) |
+| Alternative timing and staffing tests | [Script](../overnight-research-2026-12-23/mass-schooling-figures/dynamics.py), [estimates and sample descriptive statistics](../overnight-research-2026-12-23/mass-schooling-figures/dynamics_results.csv), [Holm adjustments within each specification](../overnight-research-2026-12-23/mass-schooling-figures/dynamics_family.csv) |
+| Exploratory ledgers | [Original first search](https://github.com/TreyModels/atlas-worlds/tree/9363079cb4d89b073de708ee520ef3b1c3affb22/research/records/2026-11-23-corr-battery), [second search](https://github.com/TreyModels/atlas-worlds/tree/1152cec669e9de6db03d2b326fc95e8e2fda05de/research/records/2026-11-23-grouping-multiverse-400), and [corrected grouping analysis](../overnight-research-2026-12-23/historical/grouping_full/REPORT.md) |
