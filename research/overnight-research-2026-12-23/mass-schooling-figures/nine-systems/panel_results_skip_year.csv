@@ -1,0 +1,16 @@
+spec,pop,windows,systems,term,coefficient,cluster_se,pct_for_10pc,reason
+complete_unflagged,all,177,35,lower,-0.350166352,0.232738484,-3.28236364,
+complete_unflagged,all,177,35,teachers,-0.0882009677,0.0821915505,-0.837121469,
+complete_unflagged,all,177,35,low_age,0.187959971,0.278594575,1.80759257,
+complete_unflagged,all,177,35,up_age,0.363567917,0.189483452,3.52590896,
+complete_unflagged,nine,0,0,,,,,insufficient rank
+published_endpoints,all,300,57,lower,-0.417544822,0.165742131,-3.90148012,
+published_endpoints,all,300,57,teachers,-0.0038187673,0.0632989657,-0.036390117,
+published_endpoints,all,300,57,low_age,0.248707026,0.243400778,2.39874916,
+published_endpoints,all,300,57,up_age,0.654426039,0.17247746,6.43597699,
+published_endpoints,nine,0,0,,,,,insufficient rank
+unflagged_endpoints,all,237,46,lower,-0.257835258,0.211952569,-2.42748343,
+unflagged_endpoints,all,237,46,teachers,-0.065962617,0.0578949115,-0.626718762,
+unflagged_endpoints,all,237,46,low_age,0.198396191,0.261213106,1.90890874,
+unflagged_endpoints,all,237,46,up_age,0.415269455,0.173008911,4.03731079,
+unflagged_endpoints,nine,0,0,,,,,insufficient rank

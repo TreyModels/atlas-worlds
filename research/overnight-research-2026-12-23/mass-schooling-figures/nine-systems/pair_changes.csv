@@ -1,0 +1,1297 @@
+source,design,case,control,window,measure,early_years,late_years,case_change,control_change,contrast
+as_published,main,AFG,BGD,early,primary_survey_back4,,2007,,,
+as_published,main,AFG,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,16.6079998,9.86600037,6.74199944
+as_published,main,AFG,BGD,early,primary_survey,,,,,
+as_published,main,AFG,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,12.2220001,11.9739998,0.248000336
+as_published,main,AFG,BGD,early,occupied,2001,2005 2006 2007 2008 2009,5.33481294,-1.59021185,6.92502479
+as_published,main,AFG,BGD,early,teachers,,2007,,,
+as_published,main,AFG,BGD,early,pupils_per_teacher,,2007,,,
+as_published,main,AFG,BGD,early,free_years,,,,,
+as_published,main,AFG,BGD,late,primary_survey_back4,2007,,,,
+as_published,main,AFG,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,7.86800079,8.50200043,-0.633999634
+as_published,main,AFG,BGD,late,primary_survey,,2011,,,
+as_published,main,AFG,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.8979996,8.07799988,5.81999969
+as_published,main,AFG,BGD,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2015,22.7885547,9.22664083,13.5619139
+as_published,main,AFG,BGD,late,teachers,2007,,,,
+as_published,main,AFG,BGD,late,pupils_per_teacher,2007,,,,
+as_published,main,AFG,BGD,late,free_years,,,,,
+as_published,main,AFG,BGD,full,primary_survey_back4,,,,,
+as_published,main,AFG,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,24.4760006,18.3680008,6.1079998
+as_published,main,AFG,BGD,full,primary_survey,,2011,,,
+as_published,main,AFG,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,26.1199997,20.0519997,6.06800003
+as_published,main,AFG,BGD,full,occupied,2001,2011 2012 2013 2015,28.1233677,7.63642898,20.4869387
+as_published,main,AFG,BGD,full,teachers,,,,,
+as_published,main,AFG,BGD,full,pupils_per_teacher,,,,,
+as_published,main,AFG,BGD,full,free_years,,,,,
+as_published,main,COL,ECU,early,primary_survey_back4,1999 2000 2001,2005 2006 2007 2008 2009,6.31483002,3.53192851,2.78290151
+as_published,main,COL,ECU,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,5.16600037,4.60599976,0.56000061
+as_published,main,COL,ECU,early,primary_survey,2000,2005 2008 2009,6.19510203,-2.53169505,8.72679708
+as_published,main,COL,ECU,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,7.28999786,4.80999908,2.47999878
+as_published,main,COL,ECU,early,occupied,2000 2002,2005 2006 2007 2009,13.7694558,8.63853184,5.13092398
+as_published,main,COL,ECU,early,teachers,2002,2007 2009,0.905428649,0.383873709,0.52155494
+as_published,main,COL,ECU,early,pupils_per_teacher,2002,2007 2009,-0.393002129,2.02899804,-2.42200017
+as_published,main,COL,ECU,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+as_published,main,COL,ECU,late,primary_survey_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.92450256,2.11999817,-0.195495605
+as_published,main,COL,ECU,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.85200043,5.73199768,-3.87999725
+as_published,main,COL,ECU,late,primary_survey,2005 2008 2009,2011 2012 2013 2014 2015,3.2993337,3.3799998,-0.080666097
+as_published,main,COL,ECU,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,2.79400024,4.68400116,-1.89000092
+as_published,main,COL,ECU,late,occupied,2005 2006 2007 2009,2011 2012 2013 2014 2015,5.70636269,31.6961726,-25.9898099
+as_published,main,COL,ECU,late,teachers,2007 2009,2011 2012 2013 2014 2015,-0.42936867,0.376999129,-0.806367799
+as_published,main,COL,ECU,late,pupils_per_teacher,2007 2009,2011 2012 2013 2014 2015,3.27055437,4.72956287,-1.4590085
+as_published,main,COL,ECU,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,main,COL,ECU,full,primary_survey_back4,1999 2000 2001,2011 2012 2013 2014 2015,8.23933258,5.65192668,2.5874059
+as_published,main,COL,ECU,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,7.01800079,10.3379974,-3.31999664
+as_published,main,COL,ECU,full,primary_survey,2000,2011 2012 2013 2014 2015,9.49443573,0.848304749,8.64613098
+as_published,main,COL,ECU,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,10.0839981,9.49400024,0.589997864
+as_published,main,COL,ECU,full,occupied,2000 2002,2011 2012 2013 2014 2015,19.4758185,40.3347045,-20.858886
+as_published,main,COL,ECU,full,teachers,2002,2011 2012 2013 2014 2015,0.476059979,0.760872838,-0.284812859
+as_published,main,COL,ECU,full,pupils_per_teacher,2002,2011 2012 2013 2014 2015,2.87755224,6.75856091,-3.88100867
+as_published,main,COL,ECU,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+as_published,main,EGY,NGA,early,primary_survey_back4,,2006 2007 2009,,,
+as_published,main,EGY,NGA,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,6.17000122,0.95400238,5.21599884
+as_published,main,EGY,NGA,early,primary_survey,,2008,,,
+as_published,main,EGY,NGA,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.91000061,2.75999908,6.15000153
+as_published,main,EGY,NGA,early,occupied,1999 2000 2001 2002,2009,-21.6216996,10.9965205,-32.6182201
+as_published,main,EGY,NGA,early,teachers,,,,,
+as_published,main,EGY,NGA,early,pupils_per_teacher,,,,,
+as_published,main,EGY,NGA,early,free_years,,2005 2006 2007 2008 2009,,,
+as_published,main,EGY,NGA,late,primary_survey_back4,2006 2007 2009,2012 2014,3.48377355,1.30383301,2.17994054
+as_published,main,EGY,NGA,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,3.2719986,1.26199951,2.00999908
+as_published,main,EGY,NGA,late,primary_survey,2008,2011 2013,3.52226257,0.610111237,2.91215134
+as_published,main,EGY,NGA,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,4.13199921,0.268000793,3.86399841
+as_published,main,EGY,NGA,late,occupied,2009,2011 2012 2013 2014,18.3127267,11.3665674,6.94615931
+as_published,main,EGY,NGA,late,teachers,,,,,
+as_published,main,EGY,NGA,late,pupils_per_teacher,,,,,
+as_published,main,EGY,NGA,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,main,EGY,NGA,full,primary_survey_back4,,2012 2014,,,
+as_published,main,EGY,NGA,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,9.44199982,2.21600189,7.22599792
+as_published,main,EGY,NGA,full,primary_survey,,2011 2013,,,
+as_published,main,EGY,NGA,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,13.0419998,3.02799988,10.0139999
+as_published,main,EGY,NGA,full,occupied,1999 2000 2001 2002,2011 2012 2013 2014,-3.30897284,22.3630879,-25.6720608
+as_published,main,EGY,NGA,full,teachers,,,,,
+as_published,main,EGY,NGA,full,pupils_per_teacher,,,,,
+as_published,main,EGY,NGA,full,free_years,,2011 2012 2013 2014 2015,,,
+as_published,main,IND,BGD,early,primary_survey_back4,2002,2007,9.89348755,2.06238556,7.83110199
+as_published,main,IND,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,9.33399963,9.86600037,-0.532000732
+as_published,main,IND,BGD,early,primary_survey,2000,2006,8.7559433,13.1396426,-4.38369934
+as_published,main,IND,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.9940002,11.9739998,-0.979999542
+as_published,main,IND,BGD,early,occupied,1999 2000 2001 2002,2005 2006 2007 2008 2009,11.7663627,-1.20865191,12.9750146
+as_published,main,IND,BGD,early,teachers,2000 2001 2002,2009,1.1609148,0.242252434,0.918662369
+as_published,main,IND,BGD,early,pupils_per_teacher,2000 2001 2002,2009,-8.96003694,-3.55791238,-5.40212456
+as_published,main,IND,BGD,early,free_years,,,,,
+as_published,main,IND,BGD,late,primary_survey_back4,2007,2015,5.80231323,7.82649994,-2.02418671
+as_published,main,IND,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.0980011,8.50200043,-3.40399933
+as_published,main,IND,BGD,late,primary_survey,2006,2011,9.89348755,2.06238556,7.83110199
+as_published,main,IND,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.81399994,8.07799988,-1.26399994
+as_published,main,IND,BGD,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2015,12.916442,9.22664083,3.68980119
+as_published,main,IND,BGD,late,teachers,2009,2011 2013,-0.125639009,-0.0585392004,-0.0670998088
+as_published,main,IND,BGD,late,pupils_per_teacher,2009,2011 2013,5.2046775,4.54367459,0.661002918
+as_published,main,IND,BGD,late,free_years,,,,,
+as_published,main,IND,BGD,full,primary_survey_back4,2002,2015,15.6958008,9.8888855,5.80691528
+as_published,main,IND,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4320007,18.3680008,-3.93600006
+as_published,main,IND,BGD,full,primary_survey,2000,2011,18.6494308,15.2020282,3.44740265
+as_published,main,IND,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,17.8080002,20.0519997,-2.24399948
+as_published,main,IND,BGD,full,occupied,1999 2000 2001 2002,2011 2012 2013 2015,24.6828047,8.01798892,16.6648158
+as_published,main,IND,BGD,full,teachers,2000 2001 2002,2011 2013,1.03527579,0.183713234,0.85156256
+as_published,main,IND,BGD,full,pupils_per_teacher,2000 2001 2002,2011 2013,-3.75535943,0.98576221,-4.74112164
+as_published,main,IND,BGD,full,free_years,,,,,
+as_published,main,NPL,BGD,early,primary_survey_back4,,2007,,,
+as_published,main,NPL,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,18.0299988,9.86600037,8.16399841
+as_published,main,NPL,BGD,early,primary_survey,,2007,,,
+as_published,main,NPL,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,19.1739998,11.9739998,7.2
+as_published,main,NPL,BGD,early,occupied,1999 2000 2001 2002,2005 2006 2007 2008 2009,4.88487182,-1.20865191,6.09352373
+as_published,main,NPL,BGD,early,teachers,1999 2000 2001,2008,0.183202555,0.281194543,-0.0979919886
+as_published,main,NPL,BGD,early,pupils_per_teacher,1999 2000 2001,2008,5.60508706,-6.78779019,12.3928773
+as_published,main,NPL,BGD,early,free_years,,,,,
+as_published,main,NPL,BGD,late,primary_survey_back4,2007,2015,6.61605835,7.82649994,-1.21044159
+as_published,main,NPL,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,11.0940002,8.50200043,2.59199982
+as_published,main,NPL,BGD,late,primary_survey,2007,2011 2014,12.0931282,10.0670795,2.02604874
+as_published,main,NPL,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.547998,8.07799988,5.46999817
+as_published,main,NPL,BGD,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2015,17.4591141,9.22664083,8.23247323
+as_published,main,NPL,BGD,late,teachers,2008,2011 2012 2013,0.834729962,-0.0236595289,0.858389491
+as_published,main,NPL,BGD,late,pupils_per_teacher,2008,2011 2012 2013,-6.7208322,6.23290243,-12.9537346
+as_published,main,NPL,BGD,late,free_years,,,,,
+as_published,main,NPL,BGD,full,primary_survey_back4,,2015,,,
+as_published,main,NPL,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,29.123999,18.3680008,10.7559982
+as_published,main,NPL,BGD,full,primary_survey,,2011 2014,,,
+as_published,main,NPL,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,32.7219978,20.0519997,12.6699982
+as_published,main,NPL,BGD,full,occupied,1999 2000 2001 2002,2011 2012 2013 2015,22.3439859,8.01798892,14.325997
+as_published,main,NPL,BGD,full,teachers,1999 2000 2001,2011 2012 2013,1.01793252,0.257535014,0.760397502
+as_published,main,NPL,BGD,full,pupils_per_teacher,1999 2000 2001,2011 2012 2013,-1.11574514,-0.554887762,-0.560857375
+as_published,main,NPL,BGD,full,free_years,,,,,
+as_published,main,OMN,KWT,early,primary_survey_back4,,,,,
+as_published,main,OMN,KWT,early,primary_model_back4,,,,,
+as_published,main,OMN,KWT,early,primary_survey,,,,,
+as_published,main,OMN,KWT,early,primary_model,,,,,
+as_published,main,OMN,KWT,early,occupied,1998 1999 2000 2001,2005 2006 2007 2008 2009,21.7804978,17.0948137,4.68568402
+as_published,main,OMN,KWT,early,teachers,1998 1999 2000 2001,2009,0.739687489,4.67581544,-3.93612796
+as_published,main,OMN,KWT,early,pupils_per_teacher,1998 1999 2000 2001,2009,3.63972027,-2.35137828,5.99109856
+as_published,main,OMN,KWT,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+as_published,main,OMN,KWT,late,primary_survey_back4,,,,,
+as_published,main,OMN,KWT,late,primary_model_back4,,,,,
+as_published,main,OMN,KWT,late,primary_survey,,,,,
+as_published,main,OMN,KWT,late,primary_model,,,,,
+as_published,main,OMN,KWT,late,occupied,2005 2006 2007 2008 2009,2011 2012,24.4546839,-3.39858991,27.8532738
+as_published,main,OMN,KWT,late,teachers,2009,,,,
+as_published,main,OMN,KWT,late,pupils_per_teacher,2009,,,,
+as_published,main,OMN,KWT,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,main,OMN,KWT,full,primary_survey_back4,,,,,
+as_published,main,OMN,KWT,full,primary_model_back4,,,,,
+as_published,main,OMN,KWT,full,primary_survey,,,,,
+as_published,main,OMN,KWT,full,primary_model,,,,,
+as_published,main,OMN,KWT,full,occupied,1998 1999 2000 2001,2011 2012,46.2351816,13.6962238,32.5389578
+as_published,main,OMN,KWT,full,teachers,1998 1999 2000 2001,,,,
+as_published,main,OMN,KWT,full,pupils_per_teacher,1998 1999 2000 2001,,,,
+as_published,main,OMN,KWT,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+as_published,main,SSD,SOM,early,primary_survey_back4,,,,,
+as_published,main,SSD,SOM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0.364000034,1.75400009,-1.39000006
+as_published,main,SSD,SOM,early,primary_survey,,,,,
+as_published,main,SSD,SOM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,-0.119999981,2.21199989,-2.33199987
+as_published,main,SSD,SOM,early,occupied,,,,,
+as_published,main,SSD,SOM,early,teachers,,,,,
+as_published,main,SSD,SOM,early,pupils_per_teacher,,,,,
+as_published,main,SSD,SOM,early,free_years,,,,,
+as_published,main,SSD,SOM,late,primary_survey_back4,,,,,
+as_published,main,SSD,SOM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.5,1.33800049,-0.838000488
+as_published,main,SSD,SOM,late,primary_survey,,,,,
+as_published,main,SSD,SOM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.55,1.33000031,-0.780000305
+as_published,main,SSD,SOM,late,occupied,,,,,
+as_published,main,SSD,SOM,late,teachers,,,,,
+as_published,main,SSD,SOM,late,pupils_per_teacher,,,,,
+as_published,main,SSD,SOM,late,free_years,,,,,
+as_published,main,SSD,SOM,full,primary_survey_back4,,,,,
+as_published,main,SSD,SOM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.864000034,3.09200058,-2.22800055
+as_published,main,SSD,SOM,full,primary_survey,,,,,
+as_published,main,SSD,SOM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.430000019,3.5420002,-3.11200018
+as_published,main,SSD,SOM,full,occupied,,,,,
+as_published,main,SSD,SOM,full,teachers,,,,,
+as_published,main,SSD,SOM,full,pupils_per_teacher,,,,,
+as_published,main,SSD,SOM,full,free_years,,,,,
+as_published,main,TLS,BTN,early,primary_survey_back4,,,,,
+as_published,main,TLS,BTN,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.7759987,21.5280014,-10.7520027
+as_published,main,TLS,BTN,early,primary_survey,,,,,
+as_published,main,TLS,BTN,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.6559998,20.9139992,-10.2579994
+as_published,main,TLS,BTN,early,occupied,2001,2008 2009,15.2346145,22.0628817,-6.82826719
+as_published,main,TLS,BTN,early,teachers,,2008,,,
+as_published,main,TLS,BTN,early,pupils_per_teacher,,2008,,,
+as_published,main,TLS,BTN,early,free_years,,2008 2009,,,
+as_published,main,TLS,BTN,late,primary_survey_back4,,,,,
+as_published,main,TLS,BTN,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,8.05000076,13.5919975,-5.54199677
+as_published,main,TLS,BTN,late,primary_survey,,,,,
+as_published,main,TLS,BTN,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,9.4179985,16.8319992,-7.4140007
+as_published,main,TLS,BTN,late,occupied,2008 2009,2011 2012 2013 2014 2015,14.6749868,22.5753622,-7.90037541
+as_published,main,TLS,BTN,late,teachers,2008,2011 2012 2013 2014 2015,0.6140319,3.0102878,-2.3962559
+as_published,main,TLS,BTN,late,pupils_per_teacher,2008,2011 2012 2013 2014 2015,2.31547805,-1.94222486,4.25770291
+as_published,main,TLS,BTN,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,main,TLS,BTN,full,primary_survey_back4,,,,,
+as_published,main,TLS,BTN,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,18.8259995,35.1199989,-16.2939995
+as_published,main,TLS,BTN,full,primary_survey,,,,,
+as_published,main,TLS,BTN,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,20.0739983,37.7459984,-17.6720001
+as_published,main,TLS,BTN,full,occupied,2001,2011 2012 2013 2014 2015,29.9096014,44.638244,-14.7286426
+as_published,main,TLS,BTN,full,teachers,,2011 2012 2013 2014 2015,,,
+as_published,main,TLS,BTN,full,pupils_per_teacher,,2011 2012 2013 2014 2015,,,
+as_published,main,TLS,BTN,full,free_years,,2011 2012 2013 2014 2015,,,
+as_published,main,YEM,SYR,early,primary_survey_back4,2002,,,,
+as_published,main,YEM,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.63600006,1.91399994,6.72200012
+as_published,main,YEM,SYR,early,primary_survey,,2006,,,
+as_published,main,YEM,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.17799911,2.64000092,5.5379982
+as_published,main,YEM,SYR,early,occupied,1999 2001,2005 2008,1.84293788,8.1533204,-6.31038252
+as_published,main,YEM,SYR,early,teachers,,,,,
+as_published,main,YEM,SYR,early,pupils_per_teacher,,,,,
+as_published,main,YEM,SYR,early,free_years,2002,2005 2006 2007 2008 2009,0,0,0
+as_published,main,YEM,SYR,late,primary_survey_back4,,,,,
+as_published,main,YEM,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.81000061,1.06599884,4.74400177
+as_published,main,YEM,SYR,late,primary_survey,2006,,,,
+as_published,main,YEM,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.9640007,1.30399933,5.66000137
+as_published,main,YEM,SYR,late,occupied,2005 2008,2011 2012 2013,0.00214307055,3.17423142,-3.17208835
+as_published,main,YEM,SYR,late,teachers,,2013,,,
+as_published,main,YEM,SYR,late,pupils_per_teacher,,2013,,,
+as_published,main,YEM,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,1.6,-1.6
+as_published,main,YEM,SYR,full,primary_survey_back4,2002,,,,
+as_published,main,YEM,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4460007,2.97999878,11.4660019
+as_published,main,YEM,SYR,full,primary_survey,,,,,
+as_published,main,YEM,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,15.1419998,3.94400024,11.1979996
+as_published,main,YEM,SYR,full,occupied,1999 2001,2011 2012 2013,1.84508095,11.3275518,-9.48247087
+as_published,main,YEM,SYR,full,teachers,,2013,,,
+as_published,main,YEM,SYR,full,pupils_per_teacher,,2013,,,
+as_published,main,YEM,SYR,full,free_years,2002,2011 2012 2013 2014 2015,0,1.6,-1.6
+as_published,runner_up,AFG,SYR,early,primary_survey_back4,,,,,
+as_published,runner_up,AFG,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,16.6079998,1.91399994,14.6939999
+as_published,runner_up,AFG,SYR,early,primary_survey,,,,,
+as_published,runner_up,AFG,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,12.2220001,2.64000092,9.58199921
+as_published,runner_up,AFG,SYR,early,occupied,2001,2005 2006 2007 2008 2009,5.33481294,7.27998837,-1.94517543
+as_published,runner_up,AFG,SYR,early,teachers,,2007,,,
+as_published,runner_up,AFG,SYR,early,pupils_per_teacher,,2007,,,
+as_published,runner_up,AFG,SYR,early,free_years,,2008 2009,,,
+as_published,runner_up,AFG,SYR,late,primary_survey_back4,,,,,
+as_published,runner_up,AFG,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,7.86800079,1.06599884,6.80200195
+as_published,runner_up,AFG,SYR,late,primary_survey,,,,,
+as_published,runner_up,AFG,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.8979996,1.30399933,12.5940002
+as_published,runner_up,AFG,SYR,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013,22.7935594,2.55681849,20.2367409
+as_published,runner_up,AFG,SYR,late,teachers,2007,,,,
+as_published,runner_up,AFG,SYR,late,pupils_per_teacher,2007,,,,
+as_published,runner_up,AFG,SYR,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,1.6,-1.6
+as_published,runner_up,AFG,SYR,full,primary_survey_back4,,,,,
+as_published,runner_up,AFG,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,24.4760006,2.97999878,21.4960018
+as_published,runner_up,AFG,SYR,full,primary_survey,,,,,
+as_published,runner_up,AFG,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,26.1199997,3.94400024,22.1759995
+as_published,runner_up,AFG,SYR,full,occupied,2001,2011 2012 2013,28.1283723,9.83680686,18.2915655
+as_published,runner_up,AFG,SYR,full,teachers,,,,,
+as_published,runner_up,AFG,SYR,full,pupils_per_teacher,,,,,
+as_published,runner_up,AFG,SYR,full,free_years,,2011 2012 2013 2014 2015,,,
+as_published,runner_up,COL,ARG,early,primary_survey_back4,,2006,,,
+as_published,runner_up,COL,ARG,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,5.16600037,0.0699981689,5.0960022
+as_published,runner_up,COL,ARG,early,primary_survey,,,,,
+as_published,runner_up,COL,ARG,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,7.28999786,-0.156001282,7.44599915
+as_published,runner_up,COL,ARG,early,occupied,2000 2002,2005 2006 2007 2008 2009,13.949752,-3.38063974,17.3303917
+as_published,runner_up,COL,ARG,early,teachers,2002,2007,0.9279108,2.10993392,-1.18202312
+as_published,runner_up,COL,ARG,early,pupils_per_teacher,2002,2007,-1.12056783,-5.18789739,4.06732956
+as_published,runner_up,COL,ARG,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+as_published,runner_up,COL,ARG,late,primary_survey_back4,2006,,,,
+as_published,runner_up,COL,ARG,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.85200043,0.610002136,1.24199829
+as_published,runner_up,COL,ARG,late,primary_survey,,,,,
+as_published,runner_up,COL,ARG,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,2.79400024,0.480000305,2.31399994
+as_published,runner_up,COL,ARG,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.52606652,11.0688078,-5.54274126
+as_published,runner_up,COL,ARG,late,teachers,2007,,,,
+as_published,runner_up,COL,ARG,late,pupils_per_teacher,2007,,,,
+as_published,runner_up,COL,ARG,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,runner_up,COL,ARG,full,primary_survey_back4,,,,,
+as_published,runner_up,COL,ARG,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,7.01800079,0.680000305,6.33800049
+as_published,runner_up,COL,ARG,full,primary_survey,,,,,
+as_published,runner_up,COL,ARG,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,10.0839981,0.323999023,9.75999908
+as_published,runner_up,COL,ARG,full,occupied,2000 2002,2011 2012 2013 2014 2015,19.4758185,7.68816803,11.7876505
+as_published,runner_up,COL,ARG,full,teachers,2002,,,,
+as_published,runner_up,COL,ARG,full,pupils_per_teacher,2002,,,,
+as_published,runner_up,COL,ARG,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+as_published,runner_up,EGY,DZA,early,primary_survey_back4,,2009,,,
+as_published,runner_up,EGY,DZA,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,6.17000122,4.9,1.27000122
+as_published,runner_up,EGY,DZA,early,primary_survey,,,,,
+as_published,runner_up,EGY,DZA,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.91000061,8.12999878,0.780001831
+as_published,runner_up,EGY,DZA,early,occupied,1999 2000 2001 2002,2009,-21.6216996,9.48700285,-31.1087024
+as_published,runner_up,EGY,DZA,early,teachers,,,,,
+as_published,runner_up,EGY,DZA,early,pupils_per_teacher,,,,,
+as_published,runner_up,EGY,DZA,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,1,0.4,0.6
+as_published,runner_up,EGY,DZA,late,primary_survey_back4,2009,,,,
+as_published,runner_up,EGY,DZA,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,3.2719986,1.06599884,2.20599976
+as_published,runner_up,EGY,DZA,late,primary_survey,,2013,,,
+as_published,runner_up,EGY,DZA,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,4.13199921,2.34599915,1.78600006
+as_published,runner_up,EGY,DZA,late,occupied,2009,2011,16.293416,13.2383084,3.0551076
+as_published,runner_up,EGY,DZA,late,teachers,,,,,
+as_published,runner_up,EGY,DZA,late,pupils_per_teacher,,,,,
+as_published,runner_up,EGY,DZA,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,-0.4,0.4
+as_published,runner_up,EGY,DZA,full,primary_survey_back4,,,,,
+as_published,runner_up,EGY,DZA,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,9.44199982,5.96599884,3.47600098
+as_published,runner_up,EGY,DZA,full,primary_survey,,2013,,,
+as_published,runner_up,EGY,DZA,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,13.0419998,10.4759979,2.56600189
+as_published,runner_up,EGY,DZA,full,occupied,1999 2000 2001 2002,2011,-5.32828354,22.7253113,-28.0535948
+as_published,runner_up,EGY,DZA,full,teachers,,,,,
+as_published,runner_up,EGY,DZA,full,pupils_per_teacher,,,,,
+as_published,runner_up,EGY,DZA,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,1,0,1
+as_published,runner_up,IND,VNM,early,primary_survey_back4,2002,2007,9.89348755,0.49809906,9.39538849
+as_published,runner_up,IND,VNM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,9.33399963,2.39199982,6.94199982
+as_published,runner_up,IND,VNM,early,primary_survey,2000,2006,8.7559433,9.32,-0.564056702
+as_published,runner_up,IND,VNM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.9940002,5.33800049,5.65599976
+as_published,runner_up,IND,VNM,early,occupied,,,,,
+as_published,runner_up,IND,VNM,early,teachers,,,,,
+as_published,runner_up,IND,VNM,early,pupils_per_teacher,,,,,
+as_published,runner_up,IND,VNM,early,free_years,,2009,,,
+as_published,runner_up,IND,VNM,late,primary_survey_back4,2007,,,,
+as_published,runner_up,IND,VNM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.0980011,2.52000122,2.57799988
+as_published,runner_up,IND,VNM,late,primary_survey,2006,2011,9.89348755,0.49809906,9.39538849
+as_published,runner_up,IND,VNM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.81399994,1.31799927,5.49600067
+as_published,runner_up,IND,VNM,late,occupied,,2015,,,
+as_published,runner_up,IND,VNM,late,teachers,,,,,
+as_published,runner_up,IND,VNM,late,pupils_per_teacher,,,,,
+as_published,runner_up,IND,VNM,late,free_years,2009,2011 2012 2013 2014 2015,0,0,0
+as_published,runner_up,IND,VNM,full,primary_survey_back4,2002,,,,
+as_published,runner_up,IND,VNM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4320007,4.91200104,9.51999969
+as_published,runner_up,IND,VNM,full,primary_survey,2000,2011,18.6494308,9.81809906,8.83133179
+as_published,runner_up,IND,VNM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,17.8080002,6.65599976,11.1520004
+as_published,runner_up,IND,VNM,full,occupied,,2015,,,
+as_published,runner_up,IND,VNM,full,teachers,,,,,
+as_published,runner_up,IND,VNM,full,pupils_per_teacher,,,,,
+as_published,runner_up,IND,VNM,full,free_years,,2011 2012 2013 2014 2015,,,
+as_published,runner_up,NPL,SYR,early,primary_survey_back4,,,,,
+as_published,runner_up,NPL,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,18.0299988,1.91399994,16.1159988
+as_published,runner_up,NPL,SYR,early,primary_survey,,,,,
+as_published,runner_up,NPL,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,19.1739998,2.64000092,16.5339989
+as_published,runner_up,NPL,SYR,early,occupied,1999 2000 2001 2002,2005 2006 2007 2008 2009,4.88487182,7.96834726,-3.08347544
+as_published,runner_up,NPL,SYR,early,teachers,,,,,
+as_published,runner_up,NPL,SYR,early,pupils_per_teacher,,,,,
+as_published,runner_up,NPL,SYR,early,free_years,2002,2005 2006 2007 2008 2009,0,0,0
+as_published,runner_up,NPL,SYR,late,primary_survey_back4,,,,,
+as_published,runner_up,NPL,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,11.0940002,1.06599884,10.0280014
+as_published,runner_up,NPL,SYR,late,primary_survey,,,,,
+as_published,runner_up,NPL,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.547998,1.30399933,12.2439987
+as_published,runner_up,NPL,SYR,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013,16.0400745,2.55681849,13.483256
+as_published,runner_up,NPL,SYR,late,teachers,,2011 2013,,,
+as_published,runner_up,NPL,SYR,late,pupils_per_teacher,,2011 2013,,,
+as_published,runner_up,NPL,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+as_published,runner_up,NPL,SYR,full,primary_survey_back4,,,,,
+as_published,runner_up,NPL,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,29.123999,2.97999878,26.1440002
+as_published,runner_up,NPL,SYR,full,primary_survey,,,,,
+as_published,runner_up,NPL,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,32.7219978,3.94400024,28.7779976
+as_published,runner_up,NPL,SYR,full,occupied,1999 2000 2001 2002,2011 2012 2013,20.9249463,10.5251657,10.3997806
+as_published,runner_up,NPL,SYR,full,teachers,,2011 2013,,,
+as_published,runner_up,NPL,SYR,full,pupils_per_teacher,,2011 2013,,,
+as_published,runner_up,NPL,SYR,full,free_years,2002,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+as_published,runner_up,OMN,QAT,early,primary_survey_back4,,,,,
+as_published,runner_up,OMN,QAT,early,primary_model_back4,,,,,
+as_published,runner_up,OMN,QAT,early,primary_survey,,,,,
+as_published,runner_up,OMN,QAT,early,primary_model,,,,,
+as_published,runner_up,OMN,QAT,early,occupied,1998 1999 2001 2002,2005 2006 2007 2008 2009,19.3064651,10.3147014,8.99176372
+as_published,runner_up,OMN,QAT,early,teachers,1998 1999 2001 2002,2009,0.701562704,1.89941257,-1.19784987
+as_published,runner_up,OMN,QAT,early,pupils_per_teacher,1998 1999 2001 2002,2009,3.18405862,-0.335082629,3.51914125
+as_published,runner_up,OMN,QAT,early,free_years,2001 2002,2005 2006 2007 2008 2009,0,0,0
+as_published,runner_up,OMN,QAT,late,primary_survey_back4,,,,,
+as_published,runner_up,OMN,QAT,late,primary_model_back4,,,,,
+as_published,runner_up,OMN,QAT,late,primary_survey,,,,,
+as_published,runner_up,OMN,QAT,late,primary_model,,,,,
+as_published,runner_up,OMN,QAT,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2015,21.741837,5.22933978,16.5124973
+as_published,runner_up,OMN,QAT,late,teachers,2009,,,,
+as_published,runner_up,OMN,QAT,late,pupils_per_teacher,2009,,,,
+as_published,runner_up,OMN,QAT,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,runner_up,OMN,QAT,full,primary_survey_back4,,,,,
+as_published,runner_up,OMN,QAT,full,primary_model_back4,,,,,
+as_published,runner_up,OMN,QAT,full,primary_survey,,,,,
+as_published,runner_up,OMN,QAT,full,primary_model,,,,,
+as_published,runner_up,OMN,QAT,full,occupied,1998 1999 2001 2002,2011 2012 2013 2015,41.0483022,15.5440412,25.504261
+as_published,runner_up,OMN,QAT,full,teachers,1998 1999 2001 2002,,,,
+as_published,runner_up,OMN,QAT,full,pupils_per_teacher,1998 1999 2001 2002,,,,
+as_published,runner_up,OMN,QAT,full,free_years,2001 2002,2011 2012 2013 2014 2015,0,0,0
+as_published,runner_up,SSD,SLE,early,primary_survey_back4,,2006,,,
+as_published,runner_up,SSD,SLE,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0.364000034,19.8959991,-19.5319991
+as_published,runner_up,SSD,SLE,early,primary_survey,2000,,,,
+as_published,runner_up,SSD,SLE,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,-0.119999981,18.9779995,-19.0979995
+as_published,runner_up,SSD,SLE,early,occupied,,,,,
+as_published,runner_up,SSD,SLE,early,teachers,,,,,
+as_published,runner_up,SSD,SLE,early,pupils_per_teacher,,,,,
+as_published,runner_up,SSD,SLE,early,free_years,,2008 2009,,,
+as_published,runner_up,SSD,SLE,late,primary_survey_back4,2006,,,,
+as_published,runner_up,SSD,SLE,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.5,8.70400162,-8.20400162
+as_published,runner_up,SSD,SLE,late,primary_survey,,,,,
+as_published,runner_up,SSD,SLE,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.55,13.9860008,-13.4360008
+as_published,runner_up,SSD,SLE,late,occupied,,2011 2015,,,
+as_published,runner_up,SSD,SLE,late,teachers,,2015,,,
+as_published,runner_up,SSD,SLE,late,pupils_per_teacher,,2015,,,
+as_published,runner_up,SSD,SLE,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,runner_up,SSD,SLE,full,primary_survey_back4,,,,,
+as_published,runner_up,SSD,SLE,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.864000034,28.6000008,-27.7360007
+as_published,runner_up,SSD,SLE,full,primary_survey,2000,,,,
+as_published,runner_up,SSD,SLE,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.430000019,32.9640003,-32.5340003
+as_published,runner_up,SSD,SLE,full,occupied,,2011 2015,,,
+as_published,runner_up,SSD,SLE,full,teachers,,2015,,,
+as_published,runner_up,SSD,SLE,full,pupils_per_teacher,,2015,,,
+as_published,runner_up,SSD,SLE,full,free_years,,2011 2012 2013 2014 2015,,,
+as_published,runner_up,TLS,SYR,early,primary_survey_back4,,,,,
+as_published,runner_up,TLS,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.7759987,1.91399994,8.86199875
+as_published,runner_up,TLS,SYR,early,primary_survey,,,,,
+as_published,runner_up,TLS,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.6559998,2.64000092,8.01599884
+as_published,runner_up,TLS,SYR,early,occupied,2001 2002,2008 2009,13.1100365,6.48574857,6.6242879
+as_published,runner_up,TLS,SYR,early,teachers,,,,,
+as_published,runner_up,TLS,SYR,early,pupils_per_teacher,,,,,
+as_published,runner_up,TLS,SYR,early,free_years,2002,2005 2006 2007 2008 2009,1.2,0,1.2
+as_published,runner_up,TLS,SYR,late,primary_survey_back4,,,,,
+as_published,runner_up,TLS,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,8.05000076,1.06599884,6.98400192
+as_published,runner_up,TLS,SYR,late,primary_survey,,,,,
+as_published,runner_up,TLS,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,9.4179985,1.30399933,8.11399918
+as_published,runner_up,TLS,SYR,late,occupied,2008 2009,2011 2012 2013,15.3974869,2.32503024,13.0724567
+as_published,runner_up,TLS,SYR,late,teachers,,2011 2013,,,
+as_published,runner_up,TLS,SYR,late,pupils_per_teacher,,2011 2013,,,
+as_published,runner_up,TLS,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.8,1.6,0.2
+as_published,runner_up,TLS,SYR,full,primary_survey_back4,,,,,
+as_published,runner_up,TLS,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,18.8259995,2.97999878,15.8460007
+as_published,runner_up,TLS,SYR,full,primary_survey,,,,,
+as_published,runner_up,TLS,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,20.0739983,3.94400024,16.129998
+as_published,runner_up,TLS,SYR,full,occupied,2001 2002,2011 2012 2013,28.5075234,8.81077881,19.6967446
+as_published,runner_up,TLS,SYR,full,teachers,,2011 2013,,,
+as_published,runner_up,TLS,SYR,full,pupils_per_teacher,,2011 2013,,,
+as_published,runner_up,TLS,SYR,full,free_years,2002,2011 2012 2013 2014 2015,3,1.6,1.4
+as_published,runner_up,YEM,BGD,early,primary_survey_back4,2002,2009,1.16165924,-0.489642639,1.65130188
+as_published,runner_up,YEM,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.63600006,9.86600037,-1.23000031
+as_published,runner_up,YEM,BGD,early,primary_survey,,2006,,,
+as_published,runner_up,YEM,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.17799911,11.9739998,-3.79600067
+as_published,runner_up,YEM,BGD,early,occupied,1999 2001,2005 2008,1.84293788,-1.97745079,3.82038867
+as_published,runner_up,YEM,BGD,early,teachers,1999,,,,
+as_published,runner_up,YEM,BGD,early,pupils_per_teacher,1999,,,,
+as_published,runner_up,YEM,BGD,early,free_years,,,,,
+as_published,runner_up,YEM,BGD,late,primary_survey_back4,2009,,,,
+as_published,runner_up,YEM,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.81000061,8.50200043,-2.69199982
+as_published,runner_up,YEM,BGD,late,primary_survey,2006,2013,1.16165924,-0.489642639,1.65130188
+as_published,runner_up,YEM,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.9640007,8.07799988,-1.11399918
+as_published,runner_up,YEM,BGD,late,occupied,2005 2008,2011 2012 2013,0.00214307055,9.16095523,-9.15881216
+as_published,runner_up,YEM,BGD,late,teachers,,2013,,,
+as_published,runner_up,YEM,BGD,late,pupils_per_teacher,,2013,,,
+as_published,runner_up,YEM,BGD,late,free_years,,,,,
+as_published,runner_up,YEM,BGD,full,primary_survey_back4,2002,,,,
+as_published,runner_up,YEM,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4460007,18.3680008,-3.92200012
+as_published,runner_up,YEM,BGD,full,primary_survey,,2013,,,
+as_published,runner_up,YEM,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,15.1419998,20.0519997,-4.90999985
+as_published,runner_up,YEM,BGD,full,occupied,1999 2001,2011 2012 2013,1.84508095,7.18350445,-5.33842349
+as_published,runner_up,YEM,BGD,full,teachers,1999,2013,0.0507342824,0.261070089,-0.210335806
+as_published,runner_up,YEM,BGD,full,pupils_per_teacher,1999,2013,3.59022958,1.73906848,1.8511611
+as_published,runner_up,YEM,BGD,full,free_years,,,,,
+as_published,schooling_only,AFG,BTN,early,primary_survey_back4,,,,,
+as_published,schooling_only,AFG,BTN,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,16.6079998,21.5280014,-4.9200016
+as_published,schooling_only,AFG,BTN,early,primary_survey,,,,,
+as_published,schooling_only,AFG,BTN,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,12.2220001,20.9139992,-8.69199905
+as_published,schooling_only,AFG,BTN,early,occupied,2001,2005 2006 2007 2008 2009,5.33481294,18.8365241,-13.5017112
+as_published,schooling_only,AFG,BTN,early,teachers,,,,,
+as_published,schooling_only,AFG,BTN,early,pupils_per_teacher,,,,,
+as_published,schooling_only,AFG,BTN,early,free_years,,2008 2009,,,
+as_published,schooling_only,AFG,BTN,late,primary_survey_back4,,,,,
+as_published,schooling_only,AFG,BTN,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,7.86800079,13.5919975,-5.72399673
+as_published,schooling_only,AFG,BTN,late,primary_survey,,,,,
+as_published,schooling_only,AFG,BTN,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.8979996,16.8319992,-2.93399963
+as_published,schooling_only,AFG,BTN,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,23.0289809,25.8017198,-2.77273896
+as_published,schooling_only,AFG,BTN,late,teachers,,2015,,,
+as_published,schooling_only,AFG,BTN,late,pupils_per_teacher,,2015,,,
+as_published,schooling_only,AFG,BTN,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,schooling_only,AFG,BTN,full,primary_survey_back4,,,,,
+as_published,schooling_only,AFG,BTN,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,24.4760006,35.1199989,-10.6439983
+as_published,schooling_only,AFG,BTN,full,primary_survey,,,,,
+as_published,schooling_only,AFG,BTN,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,26.1199997,37.7459984,-11.6259987
+as_published,schooling_only,AFG,BTN,full,occupied,2001,2011 2012 2013 2014 2015,28.3637938,44.638244,-16.2744501
+as_published,schooling_only,AFG,BTN,full,teachers,,2015,,,
+as_published,schooling_only,AFG,BTN,full,pupils_per_teacher,,2015,,,
+as_published,schooling_only,AFG,BTN,full,free_years,,2011 2012 2013 2014 2015,,,
+as_published,schooling_only,COL,ECU,early,primary_survey_back4,1999 2000 2001,2005 2006 2007 2008 2009,6.31483002,3.53192851,2.78290151
+as_published,schooling_only,COL,ECU,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,5.16600037,4.60599976,0.56000061
+as_published,schooling_only,COL,ECU,early,primary_survey,2000,2005 2008 2009,6.19510203,-2.53169505,8.72679708
+as_published,schooling_only,COL,ECU,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,7.28999786,4.80999908,2.47999878
+as_published,schooling_only,COL,ECU,early,occupied,2000 2002,2005 2006 2007 2009,13.7694558,8.63853184,5.13092398
+as_published,schooling_only,COL,ECU,early,teachers,2002,2007 2009,0.905428649,0.383873709,0.52155494
+as_published,schooling_only,COL,ECU,early,pupils_per_teacher,2002,2007 2009,-0.393002129,2.02899804,-2.42200017
+as_published,schooling_only,COL,ECU,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+as_published,schooling_only,COL,ECU,late,primary_survey_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.92450256,2.11999817,-0.195495605
+as_published,schooling_only,COL,ECU,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.85200043,5.73199768,-3.87999725
+as_published,schooling_only,COL,ECU,late,primary_survey,2005 2008 2009,2011 2012 2013 2014 2015,3.2993337,3.3799998,-0.080666097
+as_published,schooling_only,COL,ECU,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,2.79400024,4.68400116,-1.89000092
+as_published,schooling_only,COL,ECU,late,occupied,2005 2006 2007 2009,2011 2012 2013 2014 2015,5.70636269,31.6961726,-25.9898099
+as_published,schooling_only,COL,ECU,late,teachers,2007 2009,2011 2012 2013 2014 2015,-0.42936867,0.376999129,-0.806367799
+as_published,schooling_only,COL,ECU,late,pupils_per_teacher,2007 2009,2011 2012 2013 2014 2015,3.27055437,4.72956287,-1.4590085
+as_published,schooling_only,COL,ECU,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,schooling_only,COL,ECU,full,primary_survey_back4,1999 2000 2001,2011 2012 2013 2014 2015,8.23933258,5.65192668,2.5874059
+as_published,schooling_only,COL,ECU,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,7.01800079,10.3379974,-3.31999664
+as_published,schooling_only,COL,ECU,full,primary_survey,2000,2011 2012 2013 2014 2015,9.49443573,0.848304749,8.64613098
+as_published,schooling_only,COL,ECU,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,10.0839981,9.49400024,0.589997864
+as_published,schooling_only,COL,ECU,full,occupied,2000 2002,2011 2012 2013 2014 2015,19.4758185,40.3347045,-20.858886
+as_published,schooling_only,COL,ECU,full,teachers,2002,2011 2012 2013 2014 2015,0.476059979,0.760872838,-0.284812859
+as_published,schooling_only,COL,ECU,full,pupils_per_teacher,2002,2011 2012 2013 2014 2015,2.87755224,6.75856091,-3.88100867
+as_published,schooling_only,COL,ECU,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+as_published,schooling_only,EGY,NAM,early,primary_survey_back4,,2009,,,
+as_published,schooling_only,EGY,NAM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,6.17000122,5.64600067,0.524000549
+as_published,schooling_only,EGY,NAM,early,primary_survey,2000,,,,
+as_published,schooling_only,EGY,NAM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.91000061,7.06599884,1.84400177
+as_published,schooling_only,EGY,NAM,early,occupied,1999 2000 2001 2002,,,,
+as_published,schooling_only,EGY,NAM,early,teachers,1999,,,,
+as_published,schooling_only,EGY,NAM,early,pupils_per_teacher,1999,,,,
+as_published,schooling_only,EGY,NAM,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,1,0,1
+as_published,schooling_only,EGY,NAM,late,primary_survey_back4,2009,2011 2012,0.570981445,2.20225494,-1.6312735
+as_published,schooling_only,EGY,NAM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,3.2719986,3.80999908,-0.538000488
+as_published,schooling_only,EGY,NAM,late,primary_survey,,2013 2015,,,
+as_published,schooling_only,EGY,NAM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,4.13199921,3.96999817,0.162001038
+as_published,schooling_only,EGY,NAM,late,occupied,,2011 2012 2013 2014,,,
+as_published,schooling_only,EGY,NAM,late,teachers,,,,,
+as_published,schooling_only,EGY,NAM,late,pupils_per_teacher,,,,,
+as_published,schooling_only,EGY,NAM,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,schooling_only,EGY,NAM,full,primary_survey_back4,,2011 2012,,,
+as_published,schooling_only,EGY,NAM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,9.44199982,9.45599976,-0.013999939
+as_published,schooling_only,EGY,NAM,full,primary_survey,2000,2013 2015,10.1695486,15.2448859,-5.07533722
+as_published,schooling_only,EGY,NAM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,13.0419998,11.035997,2.00600281
+as_published,schooling_only,EGY,NAM,full,occupied,1999 2000 2001 2002,2011 2012 2013 2014,-3.30897284,7.44363258,-10.7526054
+as_published,schooling_only,EGY,NAM,full,teachers,1999,,,,
+as_published,schooling_only,EGY,NAM,full,pupils_per_teacher,1999,,,,
+as_published,schooling_only,EGY,NAM,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,1,0,1
+as_published,schooling_only,IND,SYR,early,primary_survey_back4,2002,,,,
+as_published,schooling_only,IND,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,9.33399963,1.91399994,7.41999969
+as_published,schooling_only,IND,SYR,early,primary_survey,,2006,,,
+as_published,schooling_only,IND,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.9940002,2.64000092,8.35399933
+as_published,schooling_only,IND,SYR,early,occupied,1999 2000 2001 2002,2005 2006 2007 2008 2009,11.7663627,7.96834726,3.79801541
+as_published,schooling_only,IND,SYR,early,teachers,,,,,
+as_published,schooling_only,IND,SYR,early,pupils_per_teacher,,,,,
+as_published,schooling_only,IND,SYR,early,free_years,,2009,,,
+as_published,schooling_only,IND,SYR,late,primary_survey_back4,,,,,
+as_published,schooling_only,IND,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.0980011,1.06599884,4.03200226
+as_published,schooling_only,IND,SYR,late,primary_survey,2006,,,,
+as_published,schooling_only,IND,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.81399994,1.30399933,5.51000061
+as_published,schooling_only,IND,SYR,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013,10.9898398,2.55681849,8.4330213
+as_published,schooling_only,IND,SYR,late,teachers,,2011 2013,,,
+as_published,schooling_only,IND,SYR,late,pupils_per_teacher,,2011 2013,,,
+as_published,schooling_only,IND,SYR,late,free_years,2009,2011 2012 2013 2014 2015,0,1.6,-1.6
+as_published,schooling_only,IND,SYR,full,primary_survey_back4,2002,,,,
+as_published,schooling_only,IND,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4320007,2.97999878,11.452002
+as_published,schooling_only,IND,SYR,full,primary_survey,,,,,
+as_published,schooling_only,IND,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,17.8080002,3.94400024,13.8639999
+as_published,schooling_only,IND,SYR,full,occupied,1999 2000 2001 2002,2011 2012 2013,22.7562025,10.5251657,12.2310367
+as_published,schooling_only,IND,SYR,full,teachers,,2011 2013,,,
+as_published,schooling_only,IND,SYR,full,pupils_per_teacher,,2011 2013,,,
+as_published,schooling_only,IND,SYR,full,free_years,,2011 2012 2013 2014 2015,,,
+as_published,schooling_only,NPL,SYR,early,primary_survey_back4,,,,,
+as_published,schooling_only,NPL,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,18.0299988,1.91399994,16.1159988
+as_published,schooling_only,NPL,SYR,early,primary_survey,,,,,
+as_published,schooling_only,NPL,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,19.1739998,2.64000092,16.5339989
+as_published,schooling_only,NPL,SYR,early,occupied,1999 2000 2001 2002,2005 2006 2007 2008 2009,4.88487182,7.96834726,-3.08347544
+as_published,schooling_only,NPL,SYR,early,teachers,,,,,
+as_published,schooling_only,NPL,SYR,early,pupils_per_teacher,,,,,
+as_published,schooling_only,NPL,SYR,early,free_years,2002,2005 2006 2007 2008 2009,0,0,0
+as_published,schooling_only,NPL,SYR,late,primary_survey_back4,,,,,
+as_published,schooling_only,NPL,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,11.0940002,1.06599884,10.0280014
+as_published,schooling_only,NPL,SYR,late,primary_survey,,,,,
+as_published,schooling_only,NPL,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.547998,1.30399933,12.2439987
+as_published,schooling_only,NPL,SYR,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013,16.0400745,2.55681849,13.483256
+as_published,schooling_only,NPL,SYR,late,teachers,,2011 2013,,,
+as_published,schooling_only,NPL,SYR,late,pupils_per_teacher,,2011 2013,,,
+as_published,schooling_only,NPL,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+as_published,schooling_only,NPL,SYR,full,primary_survey_back4,,,,,
+as_published,schooling_only,NPL,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,29.123999,2.97999878,26.1440002
+as_published,schooling_only,NPL,SYR,full,primary_survey,,,,,
+as_published,schooling_only,NPL,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,32.7219978,3.94400024,28.7779976
+as_published,schooling_only,NPL,SYR,full,occupied,1999 2000 2001 2002,2011 2012 2013,20.9249463,10.5251657,10.3997806
+as_published,schooling_only,NPL,SYR,full,teachers,,2011 2013,,,
+as_published,schooling_only,NPL,SYR,full,pupils_per_teacher,,2011 2013,,,
+as_published,schooling_only,NPL,SYR,full,free_years,2002,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+as_published,schooling_only,OMN,QAT,early,primary_survey_back4,,,,,
+as_published,schooling_only,OMN,QAT,early,primary_model_back4,,,,,
+as_published,schooling_only,OMN,QAT,early,primary_survey,,,,,
+as_published,schooling_only,OMN,QAT,early,primary_model,,,,,
+as_published,schooling_only,OMN,QAT,early,occupied,1998 1999 2001 2002,2005 2006 2007 2008 2009,19.3064651,10.3147014,8.99176372
+as_published,schooling_only,OMN,QAT,early,teachers,1998 1999 2001 2002,2009,0.701562704,1.89941257,-1.19784987
+as_published,schooling_only,OMN,QAT,early,pupils_per_teacher,1998 1999 2001 2002,2009,3.18405862,-0.335082629,3.51914125
+as_published,schooling_only,OMN,QAT,early,free_years,2001 2002,2005 2006 2007 2008 2009,0,0,0
+as_published,schooling_only,OMN,QAT,late,primary_survey_back4,,,,,
+as_published,schooling_only,OMN,QAT,late,primary_model_back4,,,,,
+as_published,schooling_only,OMN,QAT,late,primary_survey,,,,,
+as_published,schooling_only,OMN,QAT,late,primary_model,,,,,
+as_published,schooling_only,OMN,QAT,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2015,21.741837,5.22933978,16.5124973
+as_published,schooling_only,OMN,QAT,late,teachers,2009,,,,
+as_published,schooling_only,OMN,QAT,late,pupils_per_teacher,2009,,,,
+as_published,schooling_only,OMN,QAT,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,schooling_only,OMN,QAT,full,primary_survey_back4,,,,,
+as_published,schooling_only,OMN,QAT,full,primary_model_back4,,,,,
+as_published,schooling_only,OMN,QAT,full,primary_survey,,,,,
+as_published,schooling_only,OMN,QAT,full,primary_model,,,,,
+as_published,schooling_only,OMN,QAT,full,occupied,1998 1999 2001 2002,2011 2012 2013 2015,41.0483022,15.5440412,25.504261
+as_published,schooling_only,OMN,QAT,full,teachers,1998 1999 2001 2002,,,,
+as_published,schooling_only,OMN,QAT,full,pupils_per_teacher,1998 1999 2001 2002,,,,
+as_published,schooling_only,OMN,QAT,full,free_years,2001 2002,2011 2012 2013 2014 2015,0,0,0
+as_published,schooling_only,SSD,SOM,early,primary_survey_back4,,,,,
+as_published,schooling_only,SSD,SOM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0.364000034,1.75400009,-1.39000006
+as_published,schooling_only,SSD,SOM,early,primary_survey,,,,,
+as_published,schooling_only,SSD,SOM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,-0.119999981,2.21199989,-2.33199987
+as_published,schooling_only,SSD,SOM,early,occupied,,,,,
+as_published,schooling_only,SSD,SOM,early,teachers,,,,,
+as_published,schooling_only,SSD,SOM,early,pupils_per_teacher,,,,,
+as_published,schooling_only,SSD,SOM,early,free_years,,,,,
+as_published,schooling_only,SSD,SOM,late,primary_survey_back4,,,,,
+as_published,schooling_only,SSD,SOM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.5,1.33800049,-0.838000488
+as_published,schooling_only,SSD,SOM,late,primary_survey,,,,,
+as_published,schooling_only,SSD,SOM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.55,1.33000031,-0.780000305
+as_published,schooling_only,SSD,SOM,late,occupied,,,,,
+as_published,schooling_only,SSD,SOM,late,teachers,,,,,
+as_published,schooling_only,SSD,SOM,late,pupils_per_teacher,,,,,
+as_published,schooling_only,SSD,SOM,late,free_years,,,,,
+as_published,schooling_only,SSD,SOM,full,primary_survey_back4,,,,,
+as_published,schooling_only,SSD,SOM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.864000034,3.09200058,-2.22800055
+as_published,schooling_only,SSD,SOM,full,primary_survey,,,,,
+as_published,schooling_only,SSD,SOM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.430000019,3.5420002,-3.11200018
+as_published,schooling_only,SSD,SOM,full,occupied,,,,,
+as_published,schooling_only,SSD,SOM,full,teachers,,,,,
+as_published,schooling_only,SSD,SOM,full,pupils_per_teacher,,,,,
+as_published,schooling_only,SSD,SOM,full,free_years,,,,,
+as_published,schooling_only,TLS,SYR,early,primary_survey_back4,,,,,
+as_published,schooling_only,TLS,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.7759987,1.91399994,8.86199875
+as_published,schooling_only,TLS,SYR,early,primary_survey,,,,,
+as_published,schooling_only,TLS,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.6559998,2.64000092,8.01599884
+as_published,schooling_only,TLS,SYR,early,occupied,2001 2002,2008 2009,13.1100365,6.48574857,6.6242879
+as_published,schooling_only,TLS,SYR,early,teachers,,,,,
+as_published,schooling_only,TLS,SYR,early,pupils_per_teacher,,,,,
+as_published,schooling_only,TLS,SYR,early,free_years,2002,2005 2006 2007 2008 2009,1.2,0,1.2
+as_published,schooling_only,TLS,SYR,late,primary_survey_back4,,,,,
+as_published,schooling_only,TLS,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,8.05000076,1.06599884,6.98400192
+as_published,schooling_only,TLS,SYR,late,primary_survey,,,,,
+as_published,schooling_only,TLS,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,9.4179985,1.30399933,8.11399918
+as_published,schooling_only,TLS,SYR,late,occupied,2008 2009,2011 2012 2013,15.3974869,2.32503024,13.0724567
+as_published,schooling_only,TLS,SYR,late,teachers,,2011 2013,,,
+as_published,schooling_only,TLS,SYR,late,pupils_per_teacher,,2011 2013,,,
+as_published,schooling_only,TLS,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.8,1.6,0.2
+as_published,schooling_only,TLS,SYR,full,primary_survey_back4,,,,,
+as_published,schooling_only,TLS,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,18.8259995,2.97999878,15.8460007
+as_published,schooling_only,TLS,SYR,full,primary_survey,,,,,
+as_published,schooling_only,TLS,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,20.0739983,3.94400024,16.129998
+as_published,schooling_only,TLS,SYR,full,occupied,2001 2002,2011 2012 2013,28.5075234,8.81077881,19.6967446
+as_published,schooling_only,TLS,SYR,full,teachers,,2011 2013,,,
+as_published,schooling_only,TLS,SYR,full,pupils_per_teacher,,2011 2013,,,
+as_published,schooling_only,TLS,SYR,full,free_years,2002,2011 2012 2013 2014 2015,3,1.6,1.4
+as_published,schooling_only,YEM,BTN,early,primary_survey_back4,,,,,
+as_published,schooling_only,YEM,BTN,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.63600006,21.5280014,-12.8920013
+as_published,schooling_only,YEM,BTN,early,primary_survey,,,,,
+as_published,schooling_only,YEM,BTN,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.17799911,20.9139992,-12.7360001
+as_published,schooling_only,YEM,BTN,early,occupied,1999 2001,2005 2008,1.84293788,20.0584941,-18.2155562
+as_published,schooling_only,YEM,BTN,early,teachers,1999,,,,
+as_published,schooling_only,YEM,BTN,early,pupils_per_teacher,1999,,,,
+as_published,schooling_only,YEM,BTN,early,free_years,,2008 2009,,,
+as_published,schooling_only,YEM,BTN,late,primary_survey_back4,,,,,
+as_published,schooling_only,YEM,BTN,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.81000061,13.5919975,-7.78199692
+as_published,schooling_only,YEM,BTN,late,primary_survey,,,,,
+as_published,schooling_only,YEM,BTN,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.9640007,16.8319992,-9.8679985
+as_published,schooling_only,YEM,BTN,late,occupied,2005 2008,2011 2012 2013,0.00214307055,19.5919311,-19.589788
+as_published,schooling_only,YEM,BTN,late,teachers,,2013,,,
+as_published,schooling_only,YEM,BTN,late,pupils_per_teacher,,2013,,,
+as_published,schooling_only,YEM,BTN,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+as_published,schooling_only,YEM,BTN,full,primary_survey_back4,,,,,
+as_published,schooling_only,YEM,BTN,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4460007,35.1199989,-20.6739983
+as_published,schooling_only,YEM,BTN,full,primary_survey,,,,,
+as_published,schooling_only,YEM,BTN,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,15.1419998,37.7459984,-22.6039986
+as_published,schooling_only,YEM,BTN,full,occupied,1999 2001,2011 2012 2013,1.84508095,39.6504251,-37.8053442
+as_published,schooling_only,YEM,BTN,full,teachers,1999,2013,0.0507342824,5.50648543,-5.45575115
+as_published,schooling_only,YEM,BTN,full,pupils_per_teacher,1999,2013,3.59022958,-11.1514591,14.7416887
+as_published,schooling_only,YEM,BTN,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,main,AFG,BGD,early,primary_survey_back4,,2007,,,
+unflagged_school,main,AFG,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,16.6079998,9.86600037,6.74199944
+unflagged_school,main,AFG,BGD,early,primary_survey,,,,,
+unflagged_school,main,AFG,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,12.2220001,11.9739998,0.248000336
+unflagged_school,main,AFG,BGD,early,occupied,2001,2005 2006 2007 2008 2009,5.33481294,-1.59021185,6.92502479
+unflagged_school,main,AFG,BGD,early,teachers,,2007,,,
+unflagged_school,main,AFG,BGD,early,pupils_per_teacher,,2007,,,
+unflagged_school,main,AFG,BGD,early,free_years,,,,,
+unflagged_school,main,AFG,BGD,late,primary_survey_back4,2007,,,,
+unflagged_school,main,AFG,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,7.86800079,8.50200043,-0.633999634
+unflagged_school,main,AFG,BGD,late,primary_survey,,2011,,,
+unflagged_school,main,AFG,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.8979996,8.07799988,5.81999969
+unflagged_school,main,AFG,BGD,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2015,22.7885547,9.22664083,13.5619139
+unflagged_school,main,AFG,BGD,late,teachers,2007,,,,
+unflagged_school,main,AFG,BGD,late,pupils_per_teacher,2007,,,,
+unflagged_school,main,AFG,BGD,late,free_years,,,,,
+unflagged_school,main,AFG,BGD,full,primary_survey_back4,,,,,
+unflagged_school,main,AFG,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,24.4760006,18.3680008,6.1079998
+unflagged_school,main,AFG,BGD,full,primary_survey,,2011,,,
+unflagged_school,main,AFG,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,26.1199997,20.0519997,6.06800003
+unflagged_school,main,AFG,BGD,full,occupied,2001,2011 2012 2013 2015,28.1233677,7.63642898,20.4869387
+unflagged_school,main,AFG,BGD,full,teachers,,,,,
+unflagged_school,main,AFG,BGD,full,pupils_per_teacher,,,,,
+unflagged_school,main,AFG,BGD,full,free_years,,,,,
+unflagged_school,main,COL,ECU,early,primary_survey_back4,1999 2000 2001,2005 2006 2007 2008 2009,6.31483002,3.53192851,2.78290151
+unflagged_school,main,COL,ECU,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,5.16600037,4.60599976,0.56000061
+unflagged_school,main,COL,ECU,early,primary_survey,2000,2005 2008 2009,6.19510203,-2.53169505,8.72679708
+unflagged_school,main,COL,ECU,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,7.28999786,4.80999908,2.47999878
+unflagged_school,main,COL,ECU,early,occupied,2000 2002,2005 2006 2007 2009,13.7694558,8.63853184,5.13092398
+unflagged_school,main,COL,ECU,early,teachers,,2007 2009,,,
+unflagged_school,main,COL,ECU,early,pupils_per_teacher,,2007 2009,,,
+unflagged_school,main,COL,ECU,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,main,COL,ECU,late,primary_survey_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.92450256,2.11999817,-0.195495605
+unflagged_school,main,COL,ECU,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.85200043,5.73199768,-3.87999725
+unflagged_school,main,COL,ECU,late,primary_survey,2005 2008 2009,2011 2012 2013 2014 2015,3.2993337,3.3799998,-0.080666097
+unflagged_school,main,COL,ECU,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,2.79400024,4.68400116,-1.89000092
+unflagged_school,main,COL,ECU,late,occupied,2005 2006 2007 2009,2011 2012 2013 2014 2015,5.70636269,31.6961726,-25.9898099
+unflagged_school,main,COL,ECU,late,teachers,2007 2009,2011 2012 2013 2014 2015,-0.42936867,0.376999129,-0.806367799
+unflagged_school,main,COL,ECU,late,pupils_per_teacher,2007 2009,2011 2012 2013 2014 2015,3.27055437,4.72956287,-1.4590085
+unflagged_school,main,COL,ECU,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,main,COL,ECU,full,primary_survey_back4,1999 2000 2001,2011 2012 2013 2014 2015,8.23933258,5.65192668,2.5874059
+unflagged_school,main,COL,ECU,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,7.01800079,10.3379974,-3.31999664
+unflagged_school,main,COL,ECU,full,primary_survey,2000,2011 2012 2013 2014 2015,9.49443573,0.848304749,8.64613098
+unflagged_school,main,COL,ECU,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,10.0839981,9.49400024,0.589997864
+unflagged_school,main,COL,ECU,full,occupied,2000 2002,2011 2012 2013 2014 2015,19.4758185,40.3347045,-20.858886
+unflagged_school,main,COL,ECU,full,teachers,,2011 2012 2013 2014 2015,,,
+unflagged_school,main,COL,ECU,full,pupils_per_teacher,,2011 2012 2013 2014 2015,,,
+unflagged_school,main,COL,ECU,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,main,EGY,NGA,early,primary_survey_back4,,2006 2007 2009,,,
+unflagged_school,main,EGY,NGA,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,6.17000122,0.95400238,5.21599884
+unflagged_school,main,EGY,NGA,early,primary_survey,,2008,,,
+unflagged_school,main,EGY,NGA,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.91000061,2.75999908,6.15000153
+unflagged_school,main,EGY,NGA,early,occupied,,2009,,,
+unflagged_school,main,EGY,NGA,early,teachers,,,,,
+unflagged_school,main,EGY,NGA,early,pupils_per_teacher,,,,,
+unflagged_school,main,EGY,NGA,early,free_years,,2005 2006 2007 2008 2009,,,
+unflagged_school,main,EGY,NGA,late,primary_survey_back4,2006 2007 2009,2012 2014,3.48377355,1.30383301,2.17994054
+unflagged_school,main,EGY,NGA,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,3.2719986,1.26199951,2.00999908
+unflagged_school,main,EGY,NGA,late,primary_survey,2008,2011 2013,3.52226257,0.610111237,2.91215134
+unflagged_school,main,EGY,NGA,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,4.13199921,0.268000793,3.86399841
+unflagged_school,main,EGY,NGA,late,occupied,2009,2011 2012 2013 2014,18.3127267,11.3665674,6.94615931
+unflagged_school,main,EGY,NGA,late,teachers,,,,,
+unflagged_school,main,EGY,NGA,late,pupils_per_teacher,,,,,
+unflagged_school,main,EGY,NGA,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,main,EGY,NGA,full,primary_survey_back4,,2012 2014,,,
+unflagged_school,main,EGY,NGA,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,9.44199982,2.21600189,7.22599792
+unflagged_school,main,EGY,NGA,full,primary_survey,,2011 2013,,,
+unflagged_school,main,EGY,NGA,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,13.0419998,3.02799988,10.0139999
+unflagged_school,main,EGY,NGA,full,occupied,,2011 2012 2013 2014,,,
+unflagged_school,main,EGY,NGA,full,teachers,,,,,
+unflagged_school,main,EGY,NGA,full,pupils_per_teacher,,,,,
+unflagged_school,main,EGY,NGA,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,main,IND,BGD,early,primary_survey_back4,2002,2007,9.89348755,2.06238556,7.83110199
+unflagged_school,main,IND,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,9.33399963,9.86600037,-0.532000732
+unflagged_school,main,IND,BGD,early,primary_survey,2000,2006,8.7559433,13.1396426,-4.38369934
+unflagged_school,main,IND,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.9940002,11.9739998,-0.979999542
+unflagged_school,main,IND,BGD,early,occupied,1999 2000 2001 2002,2005 2006 2007 2008 2009,11.7663627,-1.20865191,12.9750146
+unflagged_school,main,IND,BGD,early,teachers,2000 2001 2002,2009,1.1609148,0.242252434,0.918662369
+unflagged_school,main,IND,BGD,early,pupils_per_teacher,2000 2001 2002,2009,-8.96003694,-3.55791238,-5.40212456
+unflagged_school,main,IND,BGD,early,free_years,,,,,
+unflagged_school,main,IND,BGD,late,primary_survey_back4,2007,2015,5.80231323,7.82649994,-2.02418671
+unflagged_school,main,IND,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.0980011,8.50200043,-3.40399933
+unflagged_school,main,IND,BGD,late,primary_survey,2006,2011,9.89348755,2.06238556,7.83110199
+unflagged_school,main,IND,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.81399994,8.07799988,-1.26399994
+unflagged_school,main,IND,BGD,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2015,12.916442,9.22664083,3.68980119
+unflagged_school,main,IND,BGD,late,teachers,2009,2011 2013,-0.125639009,-0.0585392004,-0.0670998088
+unflagged_school,main,IND,BGD,late,pupils_per_teacher,2009,2011 2013,5.2046775,4.54367459,0.661002918
+unflagged_school,main,IND,BGD,late,free_years,,,,,
+unflagged_school,main,IND,BGD,full,primary_survey_back4,2002,2015,15.6958008,9.8888855,5.80691528
+unflagged_school,main,IND,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4320007,18.3680008,-3.93600006
+unflagged_school,main,IND,BGD,full,primary_survey,2000,2011,18.6494308,15.2020282,3.44740265
+unflagged_school,main,IND,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,17.8080002,20.0519997,-2.24399948
+unflagged_school,main,IND,BGD,full,occupied,1999 2000 2001 2002,2011 2012 2013 2015,24.6828047,8.01798892,16.6648158
+unflagged_school,main,IND,BGD,full,teachers,2000 2001 2002,2011 2013,1.03527579,0.183713234,0.85156256
+unflagged_school,main,IND,BGD,full,pupils_per_teacher,2000 2001 2002,2011 2013,-3.75535943,0.98576221,-4.74112164
+unflagged_school,main,IND,BGD,full,free_years,,,,,
+unflagged_school,main,NPL,BGD,early,primary_survey_back4,,2007,,,
+unflagged_school,main,NPL,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,18.0299988,9.86600037,8.16399841
+unflagged_school,main,NPL,BGD,early,primary_survey,,2007,,,
+unflagged_school,main,NPL,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,19.1739998,11.9739998,7.2
+unflagged_school,main,NPL,BGD,early,occupied,1999 2000 2001 2002,2005 2008,5.09942504,-2.32672186,7.42614691
+unflagged_school,main,NPL,BGD,early,teachers,1999 2000 2001,,,,
+unflagged_school,main,NPL,BGD,early,pupils_per_teacher,1999 2000 2001,,,,
+unflagged_school,main,NPL,BGD,early,free_years,,,,,
+unflagged_school,main,NPL,BGD,late,primary_survey_back4,2007,2015,6.61605835,7.82649994,-1.21044159
+unflagged_school,main,NPL,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,11.0940002,8.50200043,2.59199982
+unflagged_school,main,NPL,BGD,late,primary_survey,2007,2011 2014,12.0931282,10.0670795,2.02604874
+unflagged_school,main,NPL,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.547998,8.07799988,5.46999817
+unflagged_school,main,NPL,BGD,late,occupied,2005 2008,,,,
+unflagged_school,main,NPL,BGD,late,teachers,,2011 2013,,,
+unflagged_school,main,NPL,BGD,late,pupils_per_teacher,,,,,
+unflagged_school,main,NPL,BGD,late,free_years,,,,,
+unflagged_school,main,NPL,BGD,full,primary_survey_back4,,2015,,,
+unflagged_school,main,NPL,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,29.123999,18.3680008,10.7559982
+unflagged_school,main,NPL,BGD,full,primary_survey,,2011 2014,,,
+unflagged_school,main,NPL,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,32.7219978,20.0519997,12.6699982
+unflagged_school,main,NPL,BGD,full,occupied,1999 2000 2001 2002,,,,
+unflagged_school,main,NPL,BGD,full,teachers,1999 2000 2001,2011 2013,1.00337779,0.263204822,0.740172969
+unflagged_school,main,NPL,BGD,full,pupils_per_teacher,1999 2000 2001,,,,
+unflagged_school,main,NPL,BGD,full,free_years,,,,,
+unflagged_school,main,OMN,KWT,early,primary_survey_back4,,,,,
+unflagged_school,main,OMN,KWT,early,primary_model_back4,,,,,
+unflagged_school,main,OMN,KWT,early,primary_survey,,,,,
+unflagged_school,main,OMN,KWT,early,primary_model,,,,,
+unflagged_school,main,OMN,KWT,early,occupied,1998 2000,2005 2006 2007 2009,22.7710003,19.2591472,3.5118531
+unflagged_school,main,OMN,KWT,early,teachers,1998,,,,
+unflagged_school,main,OMN,KWT,early,pupils_per_teacher,1998,,,,
+unflagged_school,main,OMN,KWT,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,main,OMN,KWT,late,primary_survey_back4,,,,,
+unflagged_school,main,OMN,KWT,late,primary_model_back4,,,,,
+unflagged_school,main,OMN,KWT,late,primary_survey,,,,,
+unflagged_school,main,OMN,KWT,late,primary_model,,,,,
+unflagged_school,main,OMN,KWT,late,occupied,2005 2006 2007 2009,2011 2012,25.0693332,-4.96487109,30.0342043
+unflagged_school,main,OMN,KWT,late,teachers,,,,,
+unflagged_school,main,OMN,KWT,late,pupils_per_teacher,,,,,
+unflagged_school,main,OMN,KWT,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,main,OMN,KWT,full,primary_survey_back4,,,,,
+unflagged_school,main,OMN,KWT,full,primary_model_back4,,,,,
+unflagged_school,main,OMN,KWT,full,primary_survey,,,,,
+unflagged_school,main,OMN,KWT,full,primary_model,,,,,
+unflagged_school,main,OMN,KWT,full,occupied,1998 2000,2011 2012,47.8403335,14.2942761,33.5460574
+unflagged_school,main,OMN,KWT,full,teachers,1998,,,,
+unflagged_school,main,OMN,KWT,full,pupils_per_teacher,1998,,,,
+unflagged_school,main,OMN,KWT,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,main,SSD,SOM,early,primary_survey_back4,,,,,
+unflagged_school,main,SSD,SOM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0.364000034,1.75400009,-1.39000006
+unflagged_school,main,SSD,SOM,early,primary_survey,,,,,
+unflagged_school,main,SSD,SOM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,-0.119999981,2.21199989,-2.33199987
+unflagged_school,main,SSD,SOM,early,occupied,,,,,
+unflagged_school,main,SSD,SOM,early,teachers,,,,,
+unflagged_school,main,SSD,SOM,early,pupils_per_teacher,,,,,
+unflagged_school,main,SSD,SOM,early,free_years,,,,,
+unflagged_school,main,SSD,SOM,late,primary_survey_back4,,,,,
+unflagged_school,main,SSD,SOM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.5,1.33800049,-0.838000488
+unflagged_school,main,SSD,SOM,late,primary_survey,,,,,
+unflagged_school,main,SSD,SOM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.55,1.33000031,-0.780000305
+unflagged_school,main,SSD,SOM,late,occupied,,,,,
+unflagged_school,main,SSD,SOM,late,teachers,,,,,
+unflagged_school,main,SSD,SOM,late,pupils_per_teacher,,,,,
+unflagged_school,main,SSD,SOM,late,free_years,,,,,
+unflagged_school,main,SSD,SOM,full,primary_survey_back4,,,,,
+unflagged_school,main,SSD,SOM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.864000034,3.09200058,-2.22800055
+unflagged_school,main,SSD,SOM,full,primary_survey,,,,,
+unflagged_school,main,SSD,SOM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.430000019,3.5420002,-3.11200018
+unflagged_school,main,SSD,SOM,full,occupied,,,,,
+unflagged_school,main,SSD,SOM,full,teachers,,,,,
+unflagged_school,main,SSD,SOM,full,pupils_per_teacher,,,,,
+unflagged_school,main,SSD,SOM,full,free_years,,,,,
+unflagged_school,main,TLS,BTN,early,primary_survey_back4,,,,,
+unflagged_school,main,TLS,BTN,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.7759987,21.5280014,-10.7520027
+unflagged_school,main,TLS,BTN,early,primary_survey,,,,,
+unflagged_school,main,TLS,BTN,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.6559998,20.9139992,-10.2579994
+unflagged_school,main,TLS,BTN,early,occupied,2001,2008 2009,15.2346145,22.0628817,-6.82826719
+unflagged_school,main,TLS,BTN,early,teachers,,2008,,,
+unflagged_school,main,TLS,BTN,early,pupils_per_teacher,,2008,,,
+unflagged_school,main,TLS,BTN,early,free_years,,2008 2009,,,
+unflagged_school,main,TLS,BTN,late,primary_survey_back4,,,,,
+unflagged_school,main,TLS,BTN,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,8.05000076,13.5919975,-5.54199677
+unflagged_school,main,TLS,BTN,late,primary_survey,,,,,
+unflagged_school,main,TLS,BTN,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,9.4179985,16.8319992,-7.4140007
+unflagged_school,main,TLS,BTN,late,occupied,2008 2009,2011 2012 2013 2014 2015,14.6749868,22.5753622,-7.90037541
+unflagged_school,main,TLS,BTN,late,teachers,2008,2011 2012 2013 2014 2015,0.6140319,3.0102878,-2.3962559
+unflagged_school,main,TLS,BTN,late,pupils_per_teacher,2008,2011 2012 2013 2014 2015,2.31547805,-1.94222486,4.25770291
+unflagged_school,main,TLS,BTN,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,main,TLS,BTN,full,primary_survey_back4,,,,,
+unflagged_school,main,TLS,BTN,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,18.8259995,35.1199989,-16.2939995
+unflagged_school,main,TLS,BTN,full,primary_survey,,,,,
+unflagged_school,main,TLS,BTN,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,20.0739983,37.7459984,-17.6720001
+unflagged_school,main,TLS,BTN,full,occupied,2001,2011 2012 2013 2014 2015,29.9096014,44.638244,-14.7286426
+unflagged_school,main,TLS,BTN,full,teachers,,2011 2012 2013 2014 2015,,,
+unflagged_school,main,TLS,BTN,full,pupils_per_teacher,,2011 2012 2013 2014 2015,,,
+unflagged_school,main,TLS,BTN,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,main,YEM,SYR,early,primary_survey_back4,2002,,,,
+unflagged_school,main,YEM,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.63600006,1.91399994,6.72200012
+unflagged_school,main,YEM,SYR,early,primary_survey,,2006,,,
+unflagged_school,main,YEM,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.17799911,2.64000092,5.5379982
+unflagged_school,main,YEM,SYR,early,occupied,1999,2005,6.74697508,9.63472263,-2.88774755
+unflagged_school,main,YEM,SYR,early,teachers,,,,,
+unflagged_school,main,YEM,SYR,early,pupils_per_teacher,,,,,
+unflagged_school,main,YEM,SYR,early,free_years,2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,main,YEM,SYR,late,primary_survey_back4,,,,,
+unflagged_school,main,YEM,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.81000061,1.06599884,4.74400177
+unflagged_school,main,YEM,SYR,late,primary_survey,2006,,,,
+unflagged_school,main,YEM,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.9640007,1.30399933,5.66000137
+unflagged_school,main,YEM,SYR,late,occupied,2005,2011 2012 2013,-2.48906305,3.18357416,-5.67263721
+unflagged_school,main,YEM,SYR,late,teachers,,2013,,,
+unflagged_school,main,YEM,SYR,late,pupils_per_teacher,,2013,,,
+unflagged_school,main,YEM,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,1.6,-1.6
+unflagged_school,main,YEM,SYR,full,primary_survey_back4,2002,,,,
+unflagged_school,main,YEM,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4460007,2.97999878,11.4660019
+unflagged_school,main,YEM,SYR,full,primary_survey,,,,,
+unflagged_school,main,YEM,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,15.1419998,3.94400024,11.1979996
+unflagged_school,main,YEM,SYR,full,occupied,1999,2011 2012 2013,4.25791203,12.8182968,-8.56038476
+unflagged_school,main,YEM,SYR,full,teachers,,2013,,,
+unflagged_school,main,YEM,SYR,full,pupils_per_teacher,,2013,,,
+unflagged_school,main,YEM,SYR,full,free_years,2002,2011 2012 2013 2014 2015,0,1.6,-1.6
+unflagged_school,runner_up,AFG,SYR,early,primary_survey_back4,,,,,
+unflagged_school,runner_up,AFG,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,16.6079998,1.91399994,14.6939999
+unflagged_school,runner_up,AFG,SYR,early,primary_survey,,,,,
+unflagged_school,runner_up,AFG,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,12.2220001,2.64000092,9.58199921
+unflagged_school,runner_up,AFG,SYR,early,occupied,2001,2005 2006 2007 2008 2009,5.33481294,7.27998837,-1.94517543
+unflagged_school,runner_up,AFG,SYR,early,teachers,,2007,,,
+unflagged_school,runner_up,AFG,SYR,early,pupils_per_teacher,,2007,,,
+unflagged_school,runner_up,AFG,SYR,early,free_years,,2008 2009,,,
+unflagged_school,runner_up,AFG,SYR,late,primary_survey_back4,,,,,
+unflagged_school,runner_up,AFG,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,7.86800079,1.06599884,6.80200195
+unflagged_school,runner_up,AFG,SYR,late,primary_survey,,,,,
+unflagged_school,runner_up,AFG,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.8979996,1.30399933,12.5940002
+unflagged_school,runner_up,AFG,SYR,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013,22.7935594,2.55681849,20.2367409
+unflagged_school,runner_up,AFG,SYR,late,teachers,2007,,,,
+unflagged_school,runner_up,AFG,SYR,late,pupils_per_teacher,2007,,,,
+unflagged_school,runner_up,AFG,SYR,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,1.6,-1.6
+unflagged_school,runner_up,AFG,SYR,full,primary_survey_back4,,,,,
+unflagged_school,runner_up,AFG,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,24.4760006,2.97999878,21.4960018
+unflagged_school,runner_up,AFG,SYR,full,primary_survey,,,,,
+unflagged_school,runner_up,AFG,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,26.1199997,3.94400024,22.1759995
+unflagged_school,runner_up,AFG,SYR,full,occupied,2001,2011 2012 2013,28.1283723,9.83680686,18.2915655
+unflagged_school,runner_up,AFG,SYR,full,teachers,,,,,
+unflagged_school,runner_up,AFG,SYR,full,pupils_per_teacher,,,,,
+unflagged_school,runner_up,AFG,SYR,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,runner_up,COL,ARG,early,primary_survey_back4,,2006,,,
+unflagged_school,runner_up,COL,ARG,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,5.16600037,0.0699981689,5.0960022
+unflagged_school,runner_up,COL,ARG,early,primary_survey,,,,,
+unflagged_school,runner_up,COL,ARG,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,7.28999786,-0.156001282,7.44599915
+unflagged_school,runner_up,COL,ARG,early,occupied,2000 2002,2005 2006 2007 2008 2009,13.949752,-3.38063974,17.3303917
+unflagged_school,runner_up,COL,ARG,early,teachers,,2007,,,
+unflagged_school,runner_up,COL,ARG,early,pupils_per_teacher,,2007,,,
+unflagged_school,runner_up,COL,ARG,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,runner_up,COL,ARG,late,primary_survey_back4,2006,,,,
+unflagged_school,runner_up,COL,ARG,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.85200043,0.610002136,1.24199829
+unflagged_school,runner_up,COL,ARG,late,primary_survey,,,,,
+unflagged_school,runner_up,COL,ARG,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,2.79400024,0.480000305,2.31399994
+unflagged_school,runner_up,COL,ARG,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.52606652,11.0688078,-5.54274126
+unflagged_school,runner_up,COL,ARG,late,teachers,2007,,,,
+unflagged_school,runner_up,COL,ARG,late,pupils_per_teacher,2007,,,,
+unflagged_school,runner_up,COL,ARG,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,runner_up,COL,ARG,full,primary_survey_back4,,,,,
+unflagged_school,runner_up,COL,ARG,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,7.01800079,0.680000305,6.33800049
+unflagged_school,runner_up,COL,ARG,full,primary_survey,,,,,
+unflagged_school,runner_up,COL,ARG,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,10.0839981,0.323999023,9.75999908
+unflagged_school,runner_up,COL,ARG,full,occupied,2000 2002,2011 2012 2013 2014 2015,19.4758185,7.68816803,11.7876505
+unflagged_school,runner_up,COL,ARG,full,teachers,,,,,
+unflagged_school,runner_up,COL,ARG,full,pupils_per_teacher,,,,,
+unflagged_school,runner_up,COL,ARG,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,runner_up,EGY,DZA,early,primary_survey_back4,,2009,,,
+unflagged_school,runner_up,EGY,DZA,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,6.17000122,4.9,1.27000122
+unflagged_school,runner_up,EGY,DZA,early,primary_survey,,,,,
+unflagged_school,runner_up,EGY,DZA,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.91000061,8.12999878,0.780001831
+unflagged_school,runner_up,EGY,DZA,early,occupied,,2009,,,
+unflagged_school,runner_up,EGY,DZA,early,teachers,,,,,
+unflagged_school,runner_up,EGY,DZA,early,pupils_per_teacher,,,,,
+unflagged_school,runner_up,EGY,DZA,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,1,0.4,0.6
+unflagged_school,runner_up,EGY,DZA,late,primary_survey_back4,2009,,,,
+unflagged_school,runner_up,EGY,DZA,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,3.2719986,1.06599884,2.20599976
+unflagged_school,runner_up,EGY,DZA,late,primary_survey,,2013,,,
+unflagged_school,runner_up,EGY,DZA,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,4.13199921,2.34599915,1.78600006
+unflagged_school,runner_up,EGY,DZA,late,occupied,2009,2011,16.293416,13.2383084,3.0551076
+unflagged_school,runner_up,EGY,DZA,late,teachers,,,,,
+unflagged_school,runner_up,EGY,DZA,late,pupils_per_teacher,,,,,
+unflagged_school,runner_up,EGY,DZA,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,-0.4,0.4
+unflagged_school,runner_up,EGY,DZA,full,primary_survey_back4,,,,,
+unflagged_school,runner_up,EGY,DZA,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,9.44199982,5.96599884,3.47600098
+unflagged_school,runner_up,EGY,DZA,full,primary_survey,,2013,,,
+unflagged_school,runner_up,EGY,DZA,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,13.0419998,10.4759979,2.56600189
+unflagged_school,runner_up,EGY,DZA,full,occupied,,2011,,,
+unflagged_school,runner_up,EGY,DZA,full,teachers,,,,,
+unflagged_school,runner_up,EGY,DZA,full,pupils_per_teacher,,,,,
+unflagged_school,runner_up,EGY,DZA,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,1,0,1
+unflagged_school,runner_up,IND,VNM,early,primary_survey_back4,2002,2007,9.89348755,0.49809906,9.39538849
+unflagged_school,runner_up,IND,VNM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,9.33399963,2.39199982,6.94199982
+unflagged_school,runner_up,IND,VNM,early,primary_survey,2000,2006,8.7559433,9.32,-0.564056702
+unflagged_school,runner_up,IND,VNM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.9940002,5.33800049,5.65599976
+unflagged_school,runner_up,IND,VNM,early,occupied,,,,,
+unflagged_school,runner_up,IND,VNM,early,teachers,,,,,
+unflagged_school,runner_up,IND,VNM,early,pupils_per_teacher,,,,,
+unflagged_school,runner_up,IND,VNM,early,free_years,,2009,,,
+unflagged_school,runner_up,IND,VNM,late,primary_survey_back4,2007,,,,
+unflagged_school,runner_up,IND,VNM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.0980011,2.52000122,2.57799988
+unflagged_school,runner_up,IND,VNM,late,primary_survey,2006,2011,9.89348755,0.49809906,9.39538849
+unflagged_school,runner_up,IND,VNM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.81399994,1.31799927,5.49600067
+unflagged_school,runner_up,IND,VNM,late,occupied,,2015,,,
+unflagged_school,runner_up,IND,VNM,late,teachers,,,,,
+unflagged_school,runner_up,IND,VNM,late,pupils_per_teacher,,,,,
+unflagged_school,runner_up,IND,VNM,late,free_years,2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,runner_up,IND,VNM,full,primary_survey_back4,2002,,,,
+unflagged_school,runner_up,IND,VNM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4320007,4.91200104,9.51999969
+unflagged_school,runner_up,IND,VNM,full,primary_survey,2000,2011,18.6494308,9.81809906,8.83133179
+unflagged_school,runner_up,IND,VNM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,17.8080002,6.65599976,11.1520004
+unflagged_school,runner_up,IND,VNM,full,occupied,,2015,,,
+unflagged_school,runner_up,IND,VNM,full,teachers,,,,,
+unflagged_school,runner_up,IND,VNM,full,pupils_per_teacher,,,,,
+unflagged_school,runner_up,IND,VNM,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,runner_up,NPL,SYR,early,primary_survey_back4,,,,,
+unflagged_school,runner_up,NPL,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,18.0299988,1.91399994,16.1159988
+unflagged_school,runner_up,NPL,SYR,early,primary_survey,,,,,
+unflagged_school,runner_up,NPL,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,19.1739998,2.64000092,16.5339989
+unflagged_school,runner_up,NPL,SYR,early,occupied,1999 2000 2001 2002,2005 2008,5.09942504,7.35093433,-2.25150929
+unflagged_school,runner_up,NPL,SYR,early,teachers,,,,,
+unflagged_school,runner_up,NPL,SYR,early,pupils_per_teacher,,,,,
+unflagged_school,runner_up,NPL,SYR,early,free_years,2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,runner_up,NPL,SYR,late,primary_survey_back4,,,,,
+unflagged_school,runner_up,NPL,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,11.0940002,1.06599884,10.0280014
+unflagged_school,runner_up,NPL,SYR,late,primary_survey,,,,,
+unflagged_school,runner_up,NPL,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.547998,1.30399933,12.2439987
+unflagged_school,runner_up,NPL,SYR,late,occupied,2005 2008,,,,
+unflagged_school,runner_up,NPL,SYR,late,teachers,,2011 2013,,,
+unflagged_school,runner_up,NPL,SYR,late,pupils_per_teacher,,,,,
+unflagged_school,runner_up,NPL,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+unflagged_school,runner_up,NPL,SYR,full,primary_survey_back4,,,,,
+unflagged_school,runner_up,NPL,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,29.123999,2.97999878,26.1440002
+unflagged_school,runner_up,NPL,SYR,full,primary_survey,,,,,
+unflagged_school,runner_up,NPL,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,32.7219978,3.94400024,28.7779976
+unflagged_school,runner_up,NPL,SYR,full,occupied,1999 2000 2001 2002,,,,
+unflagged_school,runner_up,NPL,SYR,full,teachers,,2011 2013,,,
+unflagged_school,runner_up,NPL,SYR,full,pupils_per_teacher,,,,,
+unflagged_school,runner_up,NPL,SYR,full,free_years,2002,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+unflagged_school,runner_up,OMN,QAT,early,primary_survey_back4,,,,,
+unflagged_school,runner_up,OMN,QAT,early,primary_model_back4,,,,,
+unflagged_school,runner_up,OMN,QAT,early,primary_survey,,,,,
+unflagged_school,runner_up,OMN,QAT,early,primary_model,,,,,
+unflagged_school,runner_up,OMN,QAT,early,occupied,1998 1999 2001 2002,2006 2007 2008 2009,20.9088703,10.7940883,10.114782
+unflagged_school,runner_up,OMN,QAT,early,teachers,1998 2001,2009,0.706851619,2.25094949,-1.54409787
+unflagged_school,runner_up,OMN,QAT,early,pupils_per_teacher,1998 2001,2009,3.69555016,-0.817039927,4.51259009
+unflagged_school,runner_up,OMN,QAT,early,free_years,2001 2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,runner_up,OMN,QAT,late,primary_survey_back4,,,,,
+unflagged_school,runner_up,OMN,QAT,late,primary_model_back4,,,,,
+unflagged_school,runner_up,OMN,QAT,late,primary_survey,,,,,
+unflagged_school,runner_up,OMN,QAT,late,primary_model,,,,,
+unflagged_school,runner_up,OMN,QAT,late,occupied,2006 2007 2008 2009,2011 2012 2013 2015,20.1394319,4.74995287,15.389479
+unflagged_school,runner_up,OMN,QAT,late,teachers,2009,,,,
+unflagged_school,runner_up,OMN,QAT,late,pupils_per_teacher,2009,,,,
+unflagged_school,runner_up,OMN,QAT,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,runner_up,OMN,QAT,full,primary_survey_back4,,,,,
+unflagged_school,runner_up,OMN,QAT,full,primary_model_back4,,,,,
+unflagged_school,runner_up,OMN,QAT,full,primary_survey,,,,,
+unflagged_school,runner_up,OMN,QAT,full,primary_model,,,,,
+unflagged_school,runner_up,OMN,QAT,full,occupied,1998 1999 2001 2002,2011 2012 2013 2015,41.0483022,15.5440412,25.504261
+unflagged_school,runner_up,OMN,QAT,full,teachers,1998 2001,,,,
+unflagged_school,runner_up,OMN,QAT,full,pupils_per_teacher,1998 2001,,,,
+unflagged_school,runner_up,OMN,QAT,full,free_years,2001 2002,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,runner_up,SSD,SLE,early,primary_survey_back4,,2006,,,
+unflagged_school,runner_up,SSD,SLE,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0.364000034,19.8959991,-19.5319991
+unflagged_school,runner_up,SSD,SLE,early,primary_survey,2000,,,,
+unflagged_school,runner_up,SSD,SLE,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,-0.119999981,18.9779995,-19.0979995
+unflagged_school,runner_up,SSD,SLE,early,occupied,,,,,
+unflagged_school,runner_up,SSD,SLE,early,teachers,,,,,
+unflagged_school,runner_up,SSD,SLE,early,pupils_per_teacher,,,,,
+unflagged_school,runner_up,SSD,SLE,early,free_years,,2008 2009,,,
+unflagged_school,runner_up,SSD,SLE,late,primary_survey_back4,2006,,,,
+unflagged_school,runner_up,SSD,SLE,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.5,8.70400162,-8.20400162
+unflagged_school,runner_up,SSD,SLE,late,primary_survey,,,,,
+unflagged_school,runner_up,SSD,SLE,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.55,13.9860008,-13.4360008
+unflagged_school,runner_up,SSD,SLE,late,occupied,,2011 2015,,,
+unflagged_school,runner_up,SSD,SLE,late,teachers,,2015,,,
+unflagged_school,runner_up,SSD,SLE,late,pupils_per_teacher,,2015,,,
+unflagged_school,runner_up,SSD,SLE,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,runner_up,SSD,SLE,full,primary_survey_back4,,,,,
+unflagged_school,runner_up,SSD,SLE,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.864000034,28.6000008,-27.7360007
+unflagged_school,runner_up,SSD,SLE,full,primary_survey,2000,,,,
+unflagged_school,runner_up,SSD,SLE,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.430000019,32.9640003,-32.5340003
+unflagged_school,runner_up,SSD,SLE,full,occupied,,2011 2015,,,
+unflagged_school,runner_up,SSD,SLE,full,teachers,,2015,,,
+unflagged_school,runner_up,SSD,SLE,full,pupils_per_teacher,,2015,,,
+unflagged_school,runner_up,SSD,SLE,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,runner_up,TLS,SYR,early,primary_survey_back4,,,,,
+unflagged_school,runner_up,TLS,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.7759987,1.91399994,8.86199875
+unflagged_school,runner_up,TLS,SYR,early,primary_survey,,,,,
+unflagged_school,runner_up,TLS,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.6559998,2.64000092,8.01599884
+unflagged_school,runner_up,TLS,SYR,early,occupied,2001 2002,2008 2009,13.1100365,6.48574857,6.6242879
+unflagged_school,runner_up,TLS,SYR,early,teachers,,,,,
+unflagged_school,runner_up,TLS,SYR,early,pupils_per_teacher,,,,,
+unflagged_school,runner_up,TLS,SYR,early,free_years,2002,2005 2006 2007 2008 2009,1.2,0,1.2
+unflagged_school,runner_up,TLS,SYR,late,primary_survey_back4,,,,,
+unflagged_school,runner_up,TLS,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,8.05000076,1.06599884,6.98400192
+unflagged_school,runner_up,TLS,SYR,late,primary_survey,,,,,
+unflagged_school,runner_up,TLS,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,9.4179985,1.30399933,8.11399918
+unflagged_school,runner_up,TLS,SYR,late,occupied,2008 2009,2011 2012 2013,15.3974869,2.32503024,13.0724567
+unflagged_school,runner_up,TLS,SYR,late,teachers,,2011 2013,,,
+unflagged_school,runner_up,TLS,SYR,late,pupils_per_teacher,,2011 2013,,,
+unflagged_school,runner_up,TLS,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.8,1.6,0.2
+unflagged_school,runner_up,TLS,SYR,full,primary_survey_back4,,,,,
+unflagged_school,runner_up,TLS,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,18.8259995,2.97999878,15.8460007
+unflagged_school,runner_up,TLS,SYR,full,primary_survey,,,,,
+unflagged_school,runner_up,TLS,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,20.0739983,3.94400024,16.129998
+unflagged_school,runner_up,TLS,SYR,full,occupied,2001 2002,2011 2012 2013,28.5075234,8.81077881,19.6967446
+unflagged_school,runner_up,TLS,SYR,full,teachers,,2011 2013,,,
+unflagged_school,runner_up,TLS,SYR,full,pupils_per_teacher,,2011 2013,,,
+unflagged_school,runner_up,TLS,SYR,full,free_years,2002,2011 2012 2013 2014 2015,3,1.6,1.4
+unflagged_school,runner_up,YEM,BGD,early,primary_survey_back4,2002,2009,1.16165924,-0.489642639,1.65130188
+unflagged_school,runner_up,YEM,BGD,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.63600006,9.86600037,-1.23000031
+unflagged_school,runner_up,YEM,BGD,early,primary_survey,,2006,,,
+unflagged_school,runner_up,YEM,BGD,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.17799911,11.9739998,-3.79600067
+unflagged_school,runner_up,YEM,BGD,early,occupied,1999,2005,6.74697508,-2.64774664,9.39472172
+unflagged_school,runner_up,YEM,BGD,early,teachers,1999,,,,
+unflagged_school,runner_up,YEM,BGD,early,pupils_per_teacher,1999,,,,
+unflagged_school,runner_up,YEM,BGD,early,free_years,,,,,
+unflagged_school,runner_up,YEM,BGD,late,primary_survey_back4,2009,,,,
+unflagged_school,runner_up,YEM,BGD,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.81000061,8.50200043,-2.69199982
+unflagged_school,runner_up,YEM,BGD,late,primary_survey,2006,2013,1.16165924,-0.489642639,1.65130188
+unflagged_school,runner_up,YEM,BGD,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.9640007,8.07799988,-1.11399918
+unflagged_school,runner_up,YEM,BGD,late,occupied,2005,2011 2012 2013,-2.48906305,10.5620821,-13.0511452
+unflagged_school,runner_up,YEM,BGD,late,teachers,,2013,,,
+unflagged_school,runner_up,YEM,BGD,late,pupils_per_teacher,,2013,,,
+unflagged_school,runner_up,YEM,BGD,late,free_years,,,,,
+unflagged_school,runner_up,YEM,BGD,full,primary_survey_back4,2002,,,,
+unflagged_school,runner_up,YEM,BGD,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4460007,18.3680008,-3.92200012
+unflagged_school,runner_up,YEM,BGD,full,primary_survey,,2013,,,
+unflagged_school,runner_up,YEM,BGD,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,15.1419998,20.0519997,-4.90999985
+unflagged_school,runner_up,YEM,BGD,full,occupied,1999,2011 2012 2013,4.25791203,7.91433546,-3.65642343
+unflagged_school,runner_up,YEM,BGD,full,teachers,1999,2013,0.0507342824,0.261070089,-0.210335806
+unflagged_school,runner_up,YEM,BGD,full,pupils_per_teacher,1999,2013,3.59022958,1.73906848,1.8511611
+unflagged_school,runner_up,YEM,BGD,full,free_years,,,,,
+unflagged_school,schooling_only,AFG,BTN,early,primary_survey_back4,,,,,
+unflagged_school,schooling_only,AFG,BTN,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,16.6079998,21.5280014,-4.9200016
+unflagged_school,schooling_only,AFG,BTN,early,primary_survey,,,,,
+unflagged_school,schooling_only,AFG,BTN,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,12.2220001,20.9139992,-8.69199905
+unflagged_school,schooling_only,AFG,BTN,early,occupied,2001,2005 2006 2007 2008 2009,5.33481294,18.8365241,-13.5017112
+unflagged_school,schooling_only,AFG,BTN,early,teachers,,,,,
+unflagged_school,schooling_only,AFG,BTN,early,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,AFG,BTN,early,free_years,,2008 2009,,,
+unflagged_school,schooling_only,AFG,BTN,late,primary_survey_back4,,,,,
+unflagged_school,schooling_only,AFG,BTN,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,7.86800079,13.5919975,-5.72399673
+unflagged_school,schooling_only,AFG,BTN,late,primary_survey,,,,,
+unflagged_school,schooling_only,AFG,BTN,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.8979996,16.8319992,-2.93399963
+unflagged_school,schooling_only,AFG,BTN,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,23.0289809,25.8017198,-2.77273896
+unflagged_school,schooling_only,AFG,BTN,late,teachers,,2015,,,
+unflagged_school,schooling_only,AFG,BTN,late,pupils_per_teacher,,2015,,,
+unflagged_school,schooling_only,AFG,BTN,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,schooling_only,AFG,BTN,full,primary_survey_back4,,,,,
+unflagged_school,schooling_only,AFG,BTN,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,24.4760006,35.1199989,-10.6439983
+unflagged_school,schooling_only,AFG,BTN,full,primary_survey,,,,,
+unflagged_school,schooling_only,AFG,BTN,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,26.1199997,37.7459984,-11.6259987
+unflagged_school,schooling_only,AFG,BTN,full,occupied,2001,2011 2012 2013 2014 2015,28.3637938,44.638244,-16.2744501
+unflagged_school,schooling_only,AFG,BTN,full,teachers,,2015,,,
+unflagged_school,schooling_only,AFG,BTN,full,pupils_per_teacher,,2015,,,
+unflagged_school,schooling_only,AFG,BTN,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,schooling_only,COL,ECU,early,primary_survey_back4,1999 2000 2001,2005 2006 2007 2008 2009,6.31483002,3.53192851,2.78290151
+unflagged_school,schooling_only,COL,ECU,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,5.16600037,4.60599976,0.56000061
+unflagged_school,schooling_only,COL,ECU,early,primary_survey,2000,2005 2008 2009,6.19510203,-2.53169505,8.72679708
+unflagged_school,schooling_only,COL,ECU,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,7.28999786,4.80999908,2.47999878
+unflagged_school,schooling_only,COL,ECU,early,occupied,2000 2002,2005 2006 2007 2009,13.7694558,8.63853184,5.13092398
+unflagged_school,schooling_only,COL,ECU,early,teachers,,2007 2009,,,
+unflagged_school,schooling_only,COL,ECU,early,pupils_per_teacher,,2007 2009,,,
+unflagged_school,schooling_only,COL,ECU,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,schooling_only,COL,ECU,late,primary_survey_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.92450256,2.11999817,-0.195495605
+unflagged_school,schooling_only,COL,ECU,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.85200043,5.73199768,-3.87999725
+unflagged_school,schooling_only,COL,ECU,late,primary_survey,2005 2008 2009,2011 2012 2013 2014 2015,3.2993337,3.3799998,-0.080666097
+unflagged_school,schooling_only,COL,ECU,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,2.79400024,4.68400116,-1.89000092
+unflagged_school,schooling_only,COL,ECU,late,occupied,2005 2006 2007 2009,2011 2012 2013 2014 2015,5.70636269,31.6961726,-25.9898099
+unflagged_school,schooling_only,COL,ECU,late,teachers,2007 2009,2011 2012 2013 2014 2015,-0.42936867,0.376999129,-0.806367799
+unflagged_school,schooling_only,COL,ECU,late,pupils_per_teacher,2007 2009,2011 2012 2013 2014 2015,3.27055437,4.72956287,-1.4590085
+unflagged_school,schooling_only,COL,ECU,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,schooling_only,COL,ECU,full,primary_survey_back4,1999 2000 2001,2011 2012 2013 2014 2015,8.23933258,5.65192668,2.5874059
+unflagged_school,schooling_only,COL,ECU,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,7.01800079,10.3379974,-3.31999664
+unflagged_school,schooling_only,COL,ECU,full,primary_survey,2000,2011 2012 2013 2014 2015,9.49443573,0.848304749,8.64613098
+unflagged_school,schooling_only,COL,ECU,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,10.0839981,9.49400024,0.589997864
+unflagged_school,schooling_only,COL,ECU,full,occupied,2000 2002,2011 2012 2013 2014 2015,19.4758185,40.3347045,-20.858886
+unflagged_school,schooling_only,COL,ECU,full,teachers,,2011 2012 2013 2014 2015,,,
+unflagged_school,schooling_only,COL,ECU,full,pupils_per_teacher,,2011 2012 2013 2014 2015,,,
+unflagged_school,schooling_only,COL,ECU,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,schooling_only,EGY,NAM,early,primary_survey_back4,,2009,,,
+unflagged_school,schooling_only,EGY,NAM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,6.17000122,5.64600067,0.524000549
+unflagged_school,schooling_only,EGY,NAM,early,primary_survey,2000,,,,
+unflagged_school,schooling_only,EGY,NAM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.91000061,7.06599884,1.84400177
+unflagged_school,schooling_only,EGY,NAM,early,occupied,,,,,
+unflagged_school,schooling_only,EGY,NAM,early,teachers,,,,,
+unflagged_school,schooling_only,EGY,NAM,early,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,EGY,NAM,early,free_years,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,1,0,1
+unflagged_school,schooling_only,EGY,NAM,late,primary_survey_back4,2009,2011 2012,0.570981445,2.20225494,-1.6312735
+unflagged_school,schooling_only,EGY,NAM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,3.2719986,3.80999908,-0.538000488
+unflagged_school,schooling_only,EGY,NAM,late,primary_survey,,2013 2015,,,
+unflagged_school,schooling_only,EGY,NAM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,4.13199921,3.96999817,0.162001038
+unflagged_school,schooling_only,EGY,NAM,late,occupied,,2011 2012 2013 2014,,,
+unflagged_school,schooling_only,EGY,NAM,late,teachers,,,,,
+unflagged_school,schooling_only,EGY,NAM,late,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,EGY,NAM,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,schooling_only,EGY,NAM,full,primary_survey_back4,,2011 2012,,,
+unflagged_school,schooling_only,EGY,NAM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,9.44199982,9.45599976,-0.013999939
+unflagged_school,schooling_only,EGY,NAM,full,primary_survey,2000,2013 2015,10.1695486,15.2448859,-5.07533722
+unflagged_school,schooling_only,EGY,NAM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,13.0419998,11.035997,2.00600281
+unflagged_school,schooling_only,EGY,NAM,full,occupied,,2011 2012 2013 2014,,,
+unflagged_school,schooling_only,EGY,NAM,full,teachers,,,,,
+unflagged_school,schooling_only,EGY,NAM,full,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,EGY,NAM,full,free_years,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,1,0,1
+unflagged_school,schooling_only,IND,SYR,early,primary_survey_back4,2002,,,,
+unflagged_school,schooling_only,IND,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,9.33399963,1.91399994,7.41999969
+unflagged_school,schooling_only,IND,SYR,early,primary_survey,,2006,,,
+unflagged_school,schooling_only,IND,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.9940002,2.64000092,8.35399933
+unflagged_school,schooling_only,IND,SYR,early,occupied,1999 2000 2001 2002,2005 2006 2007 2008 2009,11.7663627,7.96834726,3.79801541
+unflagged_school,schooling_only,IND,SYR,early,teachers,,,,,
+unflagged_school,schooling_only,IND,SYR,early,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,IND,SYR,early,free_years,,2009,,,
+unflagged_school,schooling_only,IND,SYR,late,primary_survey_back4,,,,,
+unflagged_school,schooling_only,IND,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.0980011,1.06599884,4.03200226
+unflagged_school,schooling_only,IND,SYR,late,primary_survey,2006,,,,
+unflagged_school,schooling_only,IND,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.81399994,1.30399933,5.51000061
+unflagged_school,schooling_only,IND,SYR,late,occupied,2005 2006 2007 2008 2009,2011 2012 2013,10.9898398,2.55681849,8.4330213
+unflagged_school,schooling_only,IND,SYR,late,teachers,,2011 2013,,,
+unflagged_school,schooling_only,IND,SYR,late,pupils_per_teacher,,2011 2013,,,
+unflagged_school,schooling_only,IND,SYR,late,free_years,2009,2011 2012 2013 2014 2015,0,1.6,-1.6
+unflagged_school,schooling_only,IND,SYR,full,primary_survey_back4,2002,,,,
+unflagged_school,schooling_only,IND,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4320007,2.97999878,11.452002
+unflagged_school,schooling_only,IND,SYR,full,primary_survey,,,,,
+unflagged_school,schooling_only,IND,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,17.8080002,3.94400024,13.8639999
+unflagged_school,schooling_only,IND,SYR,full,occupied,1999 2000 2001 2002,2011 2012 2013,22.7562025,10.5251657,12.2310367
+unflagged_school,schooling_only,IND,SYR,full,teachers,,2011 2013,,,
+unflagged_school,schooling_only,IND,SYR,full,pupils_per_teacher,,2011 2013,,,
+unflagged_school,schooling_only,IND,SYR,full,free_years,,2011 2012 2013 2014 2015,,,
+unflagged_school,schooling_only,NPL,SYR,early,primary_survey_back4,,,,,
+unflagged_school,schooling_only,NPL,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,18.0299988,1.91399994,16.1159988
+unflagged_school,schooling_only,NPL,SYR,early,primary_survey,,,,,
+unflagged_school,schooling_only,NPL,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,19.1739998,2.64000092,16.5339989
+unflagged_school,schooling_only,NPL,SYR,early,occupied,1999 2000 2001 2002,2005 2008,5.09942504,7.35093433,-2.25150929
+unflagged_school,schooling_only,NPL,SYR,early,teachers,,,,,
+unflagged_school,schooling_only,NPL,SYR,early,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,NPL,SYR,early,free_years,2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,schooling_only,NPL,SYR,late,primary_survey_back4,,,,,
+unflagged_school,schooling_only,NPL,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,11.0940002,1.06599884,10.0280014
+unflagged_school,schooling_only,NPL,SYR,late,primary_survey,,,,,
+unflagged_school,schooling_only,NPL,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,13.547998,1.30399933,12.2439987
+unflagged_school,schooling_only,NPL,SYR,late,occupied,2005 2008,,,,
+unflagged_school,schooling_only,NPL,SYR,late,teachers,,2011 2013,,,
+unflagged_school,schooling_only,NPL,SYR,late,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,NPL,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+unflagged_school,schooling_only,NPL,SYR,full,primary_survey_back4,,,,,
+unflagged_school,schooling_only,NPL,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,29.123999,2.97999878,26.1440002
+unflagged_school,schooling_only,NPL,SYR,full,primary_survey,,,,,
+unflagged_school,schooling_only,NPL,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,32.7219978,3.94400024,28.7779976
+unflagged_school,schooling_only,NPL,SYR,full,occupied,1999 2000 2001 2002,,,,
+unflagged_school,schooling_only,NPL,SYR,full,teachers,,2011 2013,,,
+unflagged_school,schooling_only,NPL,SYR,full,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,NPL,SYR,full,free_years,2002,2011 2012 2013 2014 2015,0.8,1.6,-0.8
+unflagged_school,schooling_only,OMN,QAT,early,primary_survey_back4,,,,,
+unflagged_school,schooling_only,OMN,QAT,early,primary_model_back4,,,,,
+unflagged_school,schooling_only,OMN,QAT,early,primary_survey,,,,,
+unflagged_school,schooling_only,OMN,QAT,early,primary_model,,,,,
+unflagged_school,schooling_only,OMN,QAT,early,occupied,1998 1999 2001 2002,2006 2007 2008 2009,20.9088703,10.7940883,10.114782
+unflagged_school,schooling_only,OMN,QAT,early,teachers,1998 2001,2009,0.706851619,2.25094949,-1.54409787
+unflagged_school,schooling_only,OMN,QAT,early,pupils_per_teacher,1998 2001,2009,3.69555016,-0.817039927,4.51259009
+unflagged_school,schooling_only,OMN,QAT,early,free_years,2001 2002,2005 2006 2007 2008 2009,0,0,0
+unflagged_school,schooling_only,OMN,QAT,late,primary_survey_back4,,,,,
+unflagged_school,schooling_only,OMN,QAT,late,primary_model_back4,,,,,
+unflagged_school,schooling_only,OMN,QAT,late,primary_survey,,,,,
+unflagged_school,schooling_only,OMN,QAT,late,primary_model,,,,,
+unflagged_school,schooling_only,OMN,QAT,late,occupied,2006 2007 2008 2009,2011 2012 2013 2015,20.1394319,4.74995287,15.389479
+unflagged_school,schooling_only,OMN,QAT,late,teachers,2009,,,,
+unflagged_school,schooling_only,OMN,QAT,late,pupils_per_teacher,2009,,,,
+unflagged_school,schooling_only,OMN,QAT,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,schooling_only,OMN,QAT,full,primary_survey_back4,,,,,
+unflagged_school,schooling_only,OMN,QAT,full,primary_model_back4,,,,,
+unflagged_school,schooling_only,OMN,QAT,full,primary_survey,,,,,
+unflagged_school,schooling_only,OMN,QAT,full,primary_model,,,,,
+unflagged_school,schooling_only,OMN,QAT,full,occupied,1998 1999 2001 2002,2011 2012 2013 2015,41.0483022,15.5440412,25.504261
+unflagged_school,schooling_only,OMN,QAT,full,teachers,1998 2001,,,,
+unflagged_school,schooling_only,OMN,QAT,full,pupils_per_teacher,1998 2001,,,,
+unflagged_school,schooling_only,OMN,QAT,full,free_years,2001 2002,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,schooling_only,SSD,SOM,early,primary_survey_back4,,,,,
+unflagged_school,schooling_only,SSD,SOM,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,0.364000034,1.75400009,-1.39000006
+unflagged_school,schooling_only,SSD,SOM,early,primary_survey,,,,,
+unflagged_school,schooling_only,SSD,SOM,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,-0.119999981,2.21199989,-2.33199987
+unflagged_school,schooling_only,SSD,SOM,early,occupied,,,,,
+unflagged_school,schooling_only,SSD,SOM,early,teachers,,,,,
+unflagged_school,schooling_only,SSD,SOM,early,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,SSD,SOM,early,free_years,,,,,
+unflagged_school,schooling_only,SSD,SOM,late,primary_survey_back4,,,,,
+unflagged_school,schooling_only,SSD,SOM,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.5,1.33800049,-0.838000488
+unflagged_school,schooling_only,SSD,SOM,late,primary_survey,,,,,
+unflagged_school,schooling_only,SSD,SOM,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,0.55,1.33000031,-0.780000305
+unflagged_school,schooling_only,SSD,SOM,late,occupied,,,,,
+unflagged_school,schooling_only,SSD,SOM,late,teachers,,,,,
+unflagged_school,schooling_only,SSD,SOM,late,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,SSD,SOM,late,free_years,,,,,
+unflagged_school,schooling_only,SSD,SOM,full,primary_survey_back4,,,,,
+unflagged_school,schooling_only,SSD,SOM,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.864000034,3.09200058,-2.22800055
+unflagged_school,schooling_only,SSD,SOM,full,primary_survey,,,,,
+unflagged_school,schooling_only,SSD,SOM,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,0.430000019,3.5420002,-3.11200018
+unflagged_school,schooling_only,SSD,SOM,full,occupied,,,,,
+unflagged_school,schooling_only,SSD,SOM,full,teachers,,,,,
+unflagged_school,schooling_only,SSD,SOM,full,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,SSD,SOM,full,free_years,,,,,
+unflagged_school,schooling_only,TLS,SYR,early,primary_survey_back4,,,,,
+unflagged_school,schooling_only,TLS,SYR,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.7759987,1.91399994,8.86199875
+unflagged_school,schooling_only,TLS,SYR,early,primary_survey,,,,,
+unflagged_school,schooling_only,TLS,SYR,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,10.6559998,2.64000092,8.01599884
+unflagged_school,schooling_only,TLS,SYR,early,occupied,2001 2002,2008 2009,13.1100365,6.48574857,6.6242879
+unflagged_school,schooling_only,TLS,SYR,early,teachers,,,,,
+unflagged_school,schooling_only,TLS,SYR,early,pupils_per_teacher,,,,,
+unflagged_school,schooling_only,TLS,SYR,early,free_years,2002,2005 2006 2007 2008 2009,1.2,0,1.2
+unflagged_school,schooling_only,TLS,SYR,late,primary_survey_back4,,,,,
+unflagged_school,schooling_only,TLS,SYR,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,8.05000076,1.06599884,6.98400192
+unflagged_school,schooling_only,TLS,SYR,late,primary_survey,,,,,
+unflagged_school,schooling_only,TLS,SYR,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,9.4179985,1.30399933,8.11399918
+unflagged_school,schooling_only,TLS,SYR,late,occupied,2008 2009,2011 2012 2013,15.3974869,2.32503024,13.0724567
+unflagged_school,schooling_only,TLS,SYR,late,teachers,,2011 2013,,,
+unflagged_school,schooling_only,TLS,SYR,late,pupils_per_teacher,,2011 2013,,,
+unflagged_school,schooling_only,TLS,SYR,late,free_years,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,1.8,1.6,0.2
+unflagged_school,schooling_only,TLS,SYR,full,primary_survey_back4,,,,,
+unflagged_school,schooling_only,TLS,SYR,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,18.8259995,2.97999878,15.8460007
+unflagged_school,schooling_only,TLS,SYR,full,primary_survey,,,,,
+unflagged_school,schooling_only,TLS,SYR,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,20.0739983,3.94400024,16.129998
+unflagged_school,schooling_only,TLS,SYR,full,occupied,2001 2002,2011 2012 2013,28.5075234,8.81077881,19.6967446
+unflagged_school,schooling_only,TLS,SYR,full,teachers,,2011 2013,,,
+unflagged_school,schooling_only,TLS,SYR,full,pupils_per_teacher,,2011 2013,,,
+unflagged_school,schooling_only,TLS,SYR,full,free_years,2002,2011 2012 2013 2014 2015,3,1.6,1.4
+unflagged_school,schooling_only,YEM,BTN,early,primary_survey_back4,,,,,
+unflagged_school,schooling_only,YEM,BTN,early,primary_model_back4,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.63600006,21.5280014,-12.8920013
+unflagged_school,schooling_only,YEM,BTN,early,primary_survey,,,,,
+unflagged_school,schooling_only,YEM,BTN,early,primary_model,1998 1999 2000 2001 2002,2005 2006 2007 2008 2009,8.17799911,20.9139992,-12.7360001
+unflagged_school,schooling_only,YEM,BTN,early,occupied,1999,2005,6.74697508,21.1003107,-14.3533356
+unflagged_school,schooling_only,YEM,BTN,early,teachers,1999,,,,
+unflagged_school,schooling_only,YEM,BTN,early,pupils_per_teacher,1999,,,,
+unflagged_school,schooling_only,YEM,BTN,early,free_years,,2008 2009,,,
+unflagged_school,schooling_only,YEM,BTN,late,primary_survey_back4,,,,,
+unflagged_school,schooling_only,YEM,BTN,late,primary_model_back4,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,5.81000061,13.5919975,-7.78199692
+unflagged_school,schooling_only,YEM,BTN,late,primary_survey,,,,,
+unflagged_school,schooling_only,YEM,BTN,late,primary_model,2005 2006 2007 2008 2009,2011 2012 2013 2014 2015,6.9640007,16.8319992,-9.8679985
+unflagged_school,schooling_only,YEM,BTN,late,occupied,2005,2011 2012 2013,-2.48906305,21.7284448,-24.2175078
+unflagged_school,schooling_only,YEM,BTN,late,teachers,,2013,,,
+unflagged_school,schooling_only,YEM,BTN,late,pupils_per_teacher,,2013,,,
+unflagged_school,schooling_only,YEM,BTN,late,free_years,2008 2009,2011 2012 2013 2014 2015,0,0,0
+unflagged_school,schooling_only,YEM,BTN,full,primary_survey_back4,,,,,
+unflagged_school,schooling_only,YEM,BTN,full,primary_model_back4,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,14.4460007,35.1199989,-20.6739983
+unflagged_school,schooling_only,YEM,BTN,full,primary_survey,,,,,
+unflagged_school,schooling_only,YEM,BTN,full,primary_model,1998 1999 2000 2001 2002,2011 2012 2013 2014 2015,15.1419998,37.7459984,-22.6039986
+unflagged_school,schooling_only,YEM,BTN,full,occupied,1999,2011 2012 2013,4.25791203,42.8287555,-38.5708435
+unflagged_school,schooling_only,YEM,BTN,full,teachers,1999,2013,0.0507342824,5.50648543,-5.45575115
+unflagged_school,schooling_only,YEM,BTN,full,pupils_per_teacher,1999,2013,3.59022958,-11.1514591,14.7416887
+unflagged_school,schooling_only,YEM,BTN,full,free_years,,2011 2012 2013 2014 2015,,,

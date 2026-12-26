@@ -1,0 +1,21 @@
+{
+  "OPRI": {
+    "archive": "OPRI-202602.zip",
+    "sha256": "7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca",
+    "labels": {
+      "20070": "Enrolment in upper secondary education, both sexes (number)",
+      "20170": "Teachers in upper secondary education, both sexes (number)",
+      "999978": "Theoretical duration of upper secondary education (years)",
+      "SAP.3": "School age population, upper secondary education, both sexes (number)"
+    }
+  },
+  "SDG": {
+    "archive": "sdg202611.zip",
+    "sha256": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea",
+    "labels": {
+      "CR.1": "Completion rate, primary education, both sexes (%)",
+      "CR.MOD.1": "Completion rate, primary education, both sexes (modelled data) (%) ",
+      "YEARS.FC.FREE.1T3": "Number of years of free primary and secondary education guaranteed in legal frameworks"
+    }
+  }
+}
