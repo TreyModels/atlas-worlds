@@ -1,0 +1,5 @@
+sex,level,dateable,prior_at_least_50,pairs,positive,negative,tied,nearest,all_eligible
+F,sec,79,79,55,27,26,2,0.0000,2.8356
+F,ter,35,34,23,14,8,1,9.0000,10.3897
+MF,sec,79,79,48,28,18,2,3.8410,4.6925
+MF,ter,29,29,22,16,6,0,10.5150,6.6038

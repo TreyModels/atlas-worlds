@@ -124,24 +124,25 @@ def test(frame, name, x, y, h, variant, *, gap=0, sample="all", fixed=True):
         if r:
             results.append({**meta,"direction":"same_window",**r})
 
-for name,x,y in specs:
-    for h in [1,3,5]:
-        test(p,name,x,y,h,"main")
-        if h in [1,3]:
-            test(p,name,x,y,h,"year_only",fixed=False)
-            test(p,name,x,y,h,"changes_only")
-            test(p,name,x,y,h,"gap",gap=1)
-        if h==3:
-            for sample in ["outside34","asia","ssa","lac","disjoint"]:
-                test(p,name,x,y,h,"main",sample=sample)
-            if name in ["final_lower","upper_tertiary"]:
-                for variant in ["demog_same_sample","demog_adjusted"]:
-                    test(p,name,x,y,h,variant)
-            if "foundings" in name:
-                test(p,name,x,y,h,"main",sample="pre2011")
-for frame,label in [(hist,"historical"),(named,"named_sources")]:
-    for a,b in [("pri","sec"),("sec","ter")]:
-        for h in [5,10]:
-            test(frame,label+"_"+a+"_"+b,a,b,h,"main")
-pd.DataFrame(results).to_csv(out/"estimates.csv",index=False,float_format="%.8g")
-pd.DataFrame(coverage).to_csv(out/"coverage.csv",index=False)
+if __name__ == "__main__":
+    for name,x,y in specs:
+        for h in [1,3,5]:
+            test(p,name,x,y,h,"main")
+            if h in [1,3]:
+                test(p,name,x,y,h,"year_only",fixed=False)
+                test(p,name,x,y,h,"changes_only")
+                test(p,name,x,y,h,"gap",gap=1)
+            if h==3:
+                for sample in ["outside34","asia","ssa","lac","disjoint"]:
+                    test(p,name,x,y,h,"main",sample=sample)
+                if name in ["final_lower","upper_tertiary"]:
+                    for variant in ["demog_same_sample","demog_adjusted"]:
+                        test(p,name,x,y,h,variant)
+                if "foundings" in name:
+                    test(p,name,x,y,h,"main",sample="pre2011")
+    for frame,label in [(hist,"historical"),(named,"named_sources")]:
+        for a,b in [("pri","sec"),("sec","ter")]:
+            for h in [5,10]:
+                test(frame,label+"_"+a+"_"+b,a,b,h,"main")
+    pd.DataFrame(results).to_csv(out/"estimates.csv",index=False,float_format="%.8g")
+    pd.DataFrame(coverage).to_csv(out/"coverage.csv",index=False)

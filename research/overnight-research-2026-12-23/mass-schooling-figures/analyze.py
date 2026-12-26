@@ -13,17 +13,17 @@ OUTCOMES = ["log_real_gdp_pc", "eci_sitc", "GC.TAX.TOTL.GD.ZS", "SL.EMP.WORK.ZS"
 LEVELS = ["CR.MOD.1", "CR.MOD.2", "CR.MOD.3", "GER.5T8"]
 
 
-def threshold_matches(raw):
+def matched_cases(raw, sex):
     expected = "892573a50e9b435bef212e61208a481fe2dc4f4f32b8e46e58726f4eab258b58"
     if hashlib.sha256(raw.read_bytes()).hexdigest() != expected:
         raise ValueError("Historical release differs from the version used in the manuscript.")
-    hist = pd.read_stata(raw, convert_categoricals=False).query('sex == "F"')
+    hist = pd.read_stata(raw, convert_categoricals=False).query('sex == @sex')
     membership = pd.read_csv(ROOT / "global-history-dec26/historical_membership.csv")
     hist = hist.merge(membership, on="country", validate="many_to_one")
     assert hist.code.nunique() == 111
     regions = membership.set_index("code").region
     events = pd.read_csv(HISTORY / "historical_country_transitions.csv").query(
-        'sex == "F" and status == "bounded" and threshold == 50')
+        'sex == @sex and status == "bounded" and threshold == 50')
     records = []
     for level, preceding in [("sec", "pri"), ("ter", "sec")]:
         current = hist.pivot(index="year", columns="code", values=level)
@@ -50,7 +50,11 @@ def threshold_matches(raw):
                     records.append(dict(level=level, case=code, year=t, cap=cap,
                                         comparison=group, eligible=len(diffs), nearest_code=distance.index[0],
                                         nearest=diffs.iloc[0], all_mean=diffs.mean()))
-    pairs = pd.DataFrame(records)
+    return pd.DataFrame(records)
+
+
+def threshold_matches(raw):
+    pairs = matched_cases(raw, "F")
     original = pd.read_csv(HISTORY / "matched_historical_cases.csv").query(
         'cut == 50 and level in ["sec", "ter"] and control == control')
     replay = pairs.query('cap == 5 and comparison == "global"').merge(
