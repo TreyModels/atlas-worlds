@@ -1,0 +1,19 @@
+study,income_period,upper_band_edge_yuan,local_count,local_total,migrant_count,migrant_total,observed_local_pct,observed_migrant_pct,model_migrant_min_pct,model_migrant_p05_pct,model_migrant_median_pct,model_migrant_p95_pct,model_migrant_max_pct
+"Guangzhou two schools, 2017",annual,50000,22,110,18,152,20.0,11.842,19.944,20.954,28.762,39.483,40.81
+"Guangzhou two schools, 2017",annual,100000,51,110,77,152,46.364,50.658,46.139,47.624,57.583,68.792,70.163
+"Guangzhou two schools, 2017",annual,150000,77,110,108,152,70.0,71.053,69.56,71.095,78.855,86.358,87.857
+"Guangzhou two schools, 2017",annual,200000,94,110,123,152,85.455,80.921,84.951,86.064,90.957,94.864,95.573
+"Guangzhou two schools, 2017",annual,250000,101,110,135,152,91.818,88.816,91.543,92.309,95.279,97.498,97.884
+"Guangzhou couples with children, 2013",monthly,3000,5,548,6,163,0.912,3.681,0.763,0.97,1.84,3.749,4.483
+"Guangzhou couples with children, 2013",monthly,5000,59,548,36,163,10.766,22.086,10.413,11.328,17.0,25.366,26.756
+"Guangzhou couples with children, 2013",monthly,8000,220,548,97,163,40.146,59.509,39.655,41.438,51.203,62.873,64.511
+"Guangzhou couples with children, 2013",monthly,10000,366,548,114,163,66.788,69.939,66.411,67.979,76.26,84.262,85.764
+"Guangzhou couples with children, 2013",monthly,20000,489,548,145,163,89.234,88.957,88.88,89.829,93.499,96.507,97.13
+"Guangzhou three generations, 2013",monthly,3000,2,125,0,45,1.6,0.0,1.415,1.698,3.115,5.846,6.657
+"Guangzhou three generations, 2013",monthly,5000,10,125,8,45,8.0,17.778,7.86,8.366,13.069,20.266,21.558
+"Guangzhou three generations, 2013",monthly,8000,38,125,18,45,30.4,40.0,30.27,31.505,40.704,52.446,53.962
+"Guangzhou three generations, 2013",monthly,10000,76,125,27,45,60.8,60.0,60.576,62.1,71.018,80.174,81.604
+"Guangzhou three generations, 2013",monthly,20000,112,125,41,45,89.6,91.111,89.24,90.173,93.769,96.634,97.3
+"Shenzhen Futian, 2018",annual,150000,60,347,63,161,17.291,39.13,17.084,18.173,25.485,35.494,37.242
+"Shenzhen Futian, 2018",annual,500000,271,347,153,161,78.098,95.031,77.756,78.966,85.381,91.05,92.192
+"Shenzhen Futian, 2018",annual,1000000,338,347,159,161,97.406,98.758,97.338,97.602,98.689,99.43,99.611
