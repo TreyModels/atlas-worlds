@@ -1,0 +1,784 @@
+code,expanded,threshold,driver,driver_possible,driver_observed,driver_status,pupils_possible,pupils_observed,pupils_status,order
+BRB,False,0.05,primary_finishers,,,no crossing,2012,,missing years,unresolved missing years
+BRB,False,0.05,primary_last_intake,2001,2001,observed,2012,,missing years,unresolved missing years
+BRB,False,0.05,primary_pool,,,no crossing,2012,,missing years,unresolved missing years
+BRB,False,0.05,intake_pool,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.05,lower_roll,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.05,teachers,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.05,public_teachers,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.05,public,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.05,gov_spend,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.1,primary_finishers,,,no crossing,2012,,missing years,unresolved missing years
+BRB,False,0.1,primary_last_intake,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.1,primary_pool,,,no crossing,2012,,missing years,unresolved missing years
+BRB,False,0.1,intake_pool,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.1,lower_roll,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.1,teachers,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.1,public_teachers,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.1,public,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.1,gov_spend,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.15,primary_finishers,,,no crossing,2012,,missing years,unresolved missing years
+BRB,False,0.15,primary_last_intake,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.15,primary_pool,,,no crossing,2012,,missing years,unresolved missing years
+BRB,False,0.15,intake_pool,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.15,lower_roll,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.15,teachers,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.15,public_teachers,,,no baseline,2012,,missing years,missing baseline
+BRB,False,0.15,public,2012,,missing years,2012,,missing years,unresolved missing years
+BRB,False,0.15,gov_spend,,,no baseline,2012,,missing years,missing baseline
+CAN,True,0.05,primary_finishers,2002,2002,observed,2001,2005,observed,unresolved missing years
+CAN,True,0.05,primary_last_intake,2001,,missing years,2001,2005,observed,unresolved missing years
+CAN,True,0.05,primary_pool,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.05,intake_pool,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.05,lower_roll,2001,,missing years,2001,2005,observed,unresolved missing years
+CAN,True,0.05,teachers,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.05,public_teachers,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.05,public,2001,2005,observed,2001,2005,observed,unresolved missing years
+CAN,True,0.05,gov_spend,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.1,primary_finishers,,,no crossing,2001,2005,observed,one or both never reached threshold
+CAN,True,0.1,primary_last_intake,2001,,missing years,2001,2005,observed,unresolved missing years
+CAN,True,0.1,primary_pool,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.1,intake_pool,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.1,lower_roll,2001,,missing years,2001,2005,observed,unresolved missing years
+CAN,True,0.1,teachers,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.1,public_teachers,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.1,public,2001,2005,observed,2001,2005,observed,unresolved missing years
+CAN,True,0.1,gov_spend,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.15,primary_finishers,,,no crossing,2001,2005,observed,one or both never reached threshold
+CAN,True,0.15,primary_last_intake,2001,,missing years,2001,2005,observed,unresolved missing years
+CAN,True,0.15,primary_pool,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.15,intake_pool,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.15,lower_roll,2001,,missing years,2001,2005,observed,unresolved missing years
+CAN,True,0.15,teachers,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.15,public_teachers,,,no baseline,2001,2005,observed,missing baseline
+CAN,True,0.15,public,2001,2005,observed,2001,2005,observed,unresolved missing years
+CAN,True,0.15,gov_spend,,,no baseline,2001,2005,observed,missing baseline
+CHL,True,0.05,primary_finishers,,,no crossing,2001,2002,observed,one or both never reached threshold
+CHL,True,0.05,primary_last_intake,,,no baseline,2001,2002,observed,missing baseline
+CHL,True,0.05,primary_pool,,,no baseline,2001,2002,observed,missing baseline
+CHL,True,0.05,intake_pool,,,no baseline,2001,2002,observed,missing baseline
+CHL,True,0.05,lower_roll,2001,2002,observed,2001,2002,observed,unresolved missing years
+CHL,True,0.05,teachers,2003,2004,observed,2001,2002,observed,pupils first
+CHL,True,0.05,public_teachers,,,no baseline,2001,2002,observed,missing baseline
+CHL,True,0.05,public,,,no baseline,2001,2002,observed,missing baseline
+CHL,True,0.05,gov_spend,2001,2002,observed,2001,2002,observed,unresolved missing years
+CHL,True,0.1,primary_finishers,,,no crossing,2003,2003,observed,one or both never reached threshold
+CHL,True,0.1,primary_last_intake,,,no baseline,2003,2003,observed,missing baseline
+CHL,True,0.1,primary_pool,,,no baseline,2003,2003,observed,missing baseline
+CHL,True,0.1,intake_pool,,,no baseline,2003,2003,observed,missing baseline
+CHL,True,0.1,lower_roll,,,no crossing,2003,2003,observed,one or both never reached threshold
+CHL,True,0.1,teachers,2003,2004,observed,2003,2003,observed,unresolved missing years
+CHL,True,0.1,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+CHL,True,0.1,public,,,no baseline,2003,2003,observed,missing baseline
+CHL,True,0.1,gov_spend,2001,2002,observed,2003,2003,observed,driver first
+CHL,True,0.15,primary_finishers,,,no crossing,2004,2004,observed,one or both never reached threshold
+CHL,True,0.15,primary_last_intake,,,no baseline,2004,2004,observed,missing baseline
+CHL,True,0.15,primary_pool,,,no baseline,2004,2004,observed,missing baseline
+CHL,True,0.15,intake_pool,,,no baseline,2004,2004,observed,missing baseline
+CHL,True,0.15,lower_roll,,,no crossing,2004,2004,observed,one or both never reached threshold
+CHL,True,0.15,teachers,2003,2004,observed,2004,2004,observed,unresolved missing years
+CHL,True,0.15,public_teachers,,,no baseline,2004,2004,observed,missing baseline
+CHL,True,0.15,public,,,no baseline,2004,2004,observed,missing baseline
+CHL,True,0.15,gov_spend,2001,2002,observed,2004,2004,observed,driver first
+CHN,True,0.05,primary_finishers,,,no crossing,2002,2002,observed,one or both never reached threshold
+CHN,True,0.05,primary_last_intake,,,no baseline,2002,2002,observed,missing baseline
+CHN,True,0.05,primary_pool,2002,2002,observed,2002,2002,observed,same year
+CHN,True,0.05,intake_pool,2002,,missing years,2002,2002,observed,unresolved missing years
+CHN,True,0.05,lower_roll,2001,2001,observed,2002,2002,observed,driver first
+CHN,True,0.05,teachers,2003,2006,observed,2002,2002,observed,pupils first
+CHN,True,0.05,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+CHN,True,0.05,public,,,no baseline,2002,2002,observed,missing baseline
+CHN,True,0.05,gov_spend,,,no baseline,2002,2002,observed,missing baseline
+CHN,True,0.1,primary_finishers,,,no crossing,2003,2006,observed,one or both never reached threshold
+CHN,True,0.1,primary_last_intake,,,no baseline,2003,2006,observed,missing baseline
+CHN,True,0.1,primary_pool,2003,2003,observed,2003,2006,observed,unresolved missing years
+CHN,True,0.1,intake_pool,2002,,missing years,2003,2006,observed,unresolved missing years
+CHN,True,0.1,lower_roll,2002,2002,observed,2003,2006,observed,driver first
+CHN,True,0.1,teachers,2003,2006,observed,2003,2006,observed,unresolved missing years
+CHN,True,0.1,public_teachers,,,no baseline,2003,2006,observed,missing baseline
+CHN,True,0.1,public,,,no baseline,2003,2006,observed,missing baseline
+CHN,True,0.1,gov_spend,,,no baseline,2003,2006,observed,missing baseline
+CHN,True,0.15,primary_finishers,,,no crossing,2003,2006,observed,one or both never reached threshold
+CHN,True,0.15,primary_last_intake,,,no baseline,2003,2006,observed,missing baseline
+CHN,True,0.15,primary_pool,2003,2003,observed,2003,2006,observed,unresolved missing years
+CHN,True,0.15,intake_pool,2002,,missing years,2003,2006,observed,unresolved missing years
+CHN,True,0.15,lower_roll,2003,,missing years,2003,2006,observed,unresolved missing years
+CHN,True,0.15,teachers,2003,2006,observed,2003,2006,observed,unresolved missing years
+CHN,True,0.15,public_teachers,,,no baseline,2003,2006,observed,missing baseline
+CHN,True,0.15,public,,,no baseline,2003,2006,observed,missing baseline
+CHN,True,0.15,gov_spend,,,no baseline,2003,2006,observed,missing baseline
+CUB,True,0.05,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.05,primary_last_intake,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.05,primary_pool,2003,2003,observed,2001,2001,observed,pupils first
+CUB,True,0.05,intake_pool,2001,2005,observed,2001,2001,observed,unresolved missing years
+CUB,True,0.05,lower_roll,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.05,teachers,2001,2001,observed,2001,2001,observed,same year
+CUB,True,0.05,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.05,public,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.05,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.1,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.1,primary_last_intake,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.1,primary_pool,2005,2005,observed,2001,2001,observed,pupils first
+CUB,True,0.1,intake_pool,2001,2005,observed,2001,2001,observed,unresolved missing years
+CUB,True,0.1,lower_roll,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.1,teachers,2001,2001,observed,2001,2001,observed,same year
+CUB,True,0.1,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.1,public,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.1,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.15,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.15,primary_last_intake,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.15,primary_pool,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.15,intake_pool,2001,2005,observed,2001,2001,observed,unresolved missing years
+CUB,True,0.15,lower_roll,,,no crossing,2001,2001,observed,one or both never reached threshold
+CUB,True,0.15,teachers,2002,2002,observed,2001,2001,observed,pupils first
+CUB,True,0.15,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.15,public,,,no baseline,2001,2001,observed,missing baseline
+CUB,True,0.15,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+DMA,False,0.05,primary_finishers,,,no baseline,2001,2001,observed,missing baseline
+DMA,False,0.05,primary_last_intake,,,no crossing,2001,2001,observed,one or both never reached threshold
+DMA,False,0.05,primary_pool,,,no baseline,2001,2001,observed,missing baseline
+DMA,False,0.05,intake_pool,,,no baseline,2001,2001,observed,missing baseline
+DMA,False,0.05,lower_roll,2016,,missing years,2001,2001,observed,unresolved missing years
+DMA,False,0.05,teachers,2001,2001,observed,2001,2001,observed,same year
+DMA,False,0.05,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+DMA,False,0.05,public,,,no baseline,2001,2001,observed,missing baseline
+DMA,False,0.05,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+DMA,False,0.1,primary_finishers,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.1,primary_last_intake,,,no crossing,2002,2002,observed,one or both never reached threshold
+DMA,False,0.1,primary_pool,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.1,intake_pool,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.1,lower_roll,2016,,missing years,2002,2002,observed,unresolved missing years
+DMA,False,0.1,teachers,2001,2001,observed,2002,2002,observed,driver first
+DMA,False,0.1,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.1,public,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.1,gov_spend,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.15,primary_finishers,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.15,primary_last_intake,,,no crossing,2002,2002,observed,one or both never reached threshold
+DMA,False,0.15,primary_pool,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.15,intake_pool,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.15,lower_roll,2016,,missing years,2002,2002,observed,unresolved missing years
+DMA,False,0.15,teachers,2001,2001,observed,2002,2002,observed,driver first
+DMA,False,0.15,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.15,public,,,no baseline,2002,2002,observed,missing baseline
+DMA,False,0.15,gov_spend,,,no baseline,2002,2002,observed,missing baseline
+FJI,True,0.05,primary_finishers,,,no crossing,2004,2011,observed,one or both never reached threshold
+FJI,True,0.05,primary_last_intake,2003,,missing years,2004,2011,observed,unresolved missing years
+FJI,True,0.05,primary_pool,,,no crossing,2004,2011,observed,one or both never reached threshold
+FJI,True,0.05,intake_pool,,,no baseline,2004,2011,observed,missing baseline
+FJI,True,0.05,lower_roll,2005,,missing years,2004,2011,observed,unresolved missing years
+FJI,True,0.05,teachers,,,no baseline,2004,2011,observed,missing baseline
+FJI,True,0.05,public_teachers,,,no baseline,2004,2011,observed,missing baseline
+FJI,True,0.05,public,,,no baseline,2004,2011,observed,missing baseline
+FJI,True,0.05,gov_spend,,,no baseline,2004,2011,observed,missing baseline
+FJI,True,0.1,primary_finishers,,,no crossing,2010,2011,observed,one or both never reached threshold
+FJI,True,0.1,primary_last_intake,,,no crossing,2010,2011,observed,one or both never reached threshold
+FJI,True,0.1,primary_pool,,,no crossing,2010,2011,observed,one or both never reached threshold
+FJI,True,0.1,intake_pool,,,no baseline,2010,2011,observed,missing baseline
+FJI,True,0.1,lower_roll,,,no crossing,2010,2011,observed,one or both never reached threshold
+FJI,True,0.1,teachers,,,no baseline,2010,2011,observed,missing baseline
+FJI,True,0.1,public_teachers,,,no baseline,2010,2011,observed,missing baseline
+FJI,True,0.1,public,,,no baseline,2010,2011,observed,missing baseline
+FJI,True,0.1,gov_spend,,,no baseline,2010,2011,observed,missing baseline
+FJI,True,0.15,primary_finishers,,,no crossing,2010,2014,observed,one or both never reached threshold
+FJI,True,0.15,primary_last_intake,,,no crossing,2010,2014,observed,one or both never reached threshold
+FJI,True,0.15,primary_pool,,,no crossing,2010,2014,observed,one or both never reached threshold
+FJI,True,0.15,intake_pool,,,no baseline,2010,2014,observed,missing baseline
+FJI,True,0.15,lower_roll,,,no crossing,2010,2014,observed,one or both never reached threshold
+FJI,True,0.15,teachers,,,no baseline,2010,2014,observed,missing baseline
+FJI,True,0.15,public_teachers,,,no baseline,2010,2014,observed,missing baseline
+FJI,True,0.15,public,,,no baseline,2010,2014,observed,missing baseline
+FJI,True,0.15,gov_spend,,,no baseline,2010,2014,observed,missing baseline
+GBR,True,0.05,primary_finishers,,,no crossing,2002,2002,observed,one or both never reached threshold
+GBR,True,0.05,primary_last_intake,,,no baseline,2002,2002,observed,missing baseline
+GBR,True,0.05,primary_pool,,,no baseline,2002,2002,observed,missing baseline
+GBR,True,0.05,intake_pool,,,no baseline,2002,2002,observed,missing baseline
+GBR,True,0.05,lower_roll,2009,2009,observed,2002,2002,observed,pupils first
+GBR,True,0.05,teachers,2004,2004,observed,2002,2002,observed,pupils first
+GBR,True,0.05,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+GBR,True,0.05,public,,,no baseline,2002,2002,observed,missing baseline
+GBR,True,0.05,gov_spend,,,no baseline,2002,2002,observed,missing baseline
+GBR,True,0.1,primary_finishers,,,no crossing,2004,2004,observed,one or both never reached threshold
+GBR,True,0.1,primary_last_intake,,,no baseline,2004,2004,observed,missing baseline
+GBR,True,0.1,primary_pool,,,no baseline,2004,2004,observed,missing baseline
+GBR,True,0.1,intake_pool,,,no baseline,2004,2004,observed,missing baseline
+GBR,True,0.1,lower_roll,2016,2017,observed,2004,2004,observed,pupils first
+GBR,True,0.1,teachers,2009,2013,observed,2004,2004,observed,pupils first
+GBR,True,0.1,public_teachers,,,no baseline,2004,2004,observed,missing baseline
+GBR,True,0.1,public,,,no baseline,2004,2004,observed,missing baseline
+GBR,True,0.1,gov_spend,,,no baseline,2004,2004,observed,missing baseline
+GBR,True,0.15,primary_finishers,,,no crossing,2013,2013,observed,one or both never reached threshold
+GBR,True,0.15,primary_last_intake,,,no baseline,2013,2013,observed,missing baseline
+GBR,True,0.15,primary_pool,,,no baseline,2013,2013,observed,missing baseline
+GBR,True,0.15,intake_pool,,,no baseline,2013,2013,observed,missing baseline
+GBR,True,0.15,lower_roll,,,no crossing,2013,2013,observed,one or both never reached threshold
+GBR,True,0.15,teachers,2009,2013,observed,2013,2013,observed,unresolved missing years
+GBR,True,0.15,public_teachers,,,no baseline,2013,2013,observed,missing baseline
+GBR,True,0.15,public,,,no baseline,2013,2013,observed,missing baseline
+GBR,True,0.15,gov_spend,,,no baseline,2013,2013,observed,missing baseline
+GRC,False,0.05,primary_finishers,2002,2002,observed,2008,,missing years,unresolved missing years
+GRC,False,0.05,primary_last_intake,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.05,primary_pool,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.05,intake_pool,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.05,lower_roll,2008,,missing years,2008,,missing years,unresolved missing years
+GRC,False,0.05,teachers,2001,2001,observed,2008,,missing years,unresolved missing years
+GRC,False,0.05,public_teachers,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.05,public,2008,,missing years,2008,,missing years,unresolved missing years
+GRC,False,0.05,gov_spend,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.1,primary_finishers,2002,2002,observed,2008,,missing years,unresolved missing years
+GRC,False,0.1,primary_last_intake,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.1,primary_pool,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.1,intake_pool,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.1,lower_roll,2008,,missing years,2008,,missing years,unresolved missing years
+GRC,False,0.1,teachers,2002,2002,observed,2008,,missing years,unresolved missing years
+GRC,False,0.1,public_teachers,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.1,public,2008,,missing years,2008,,missing years,unresolved missing years
+GRC,False,0.1,gov_spend,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.15,primary_finishers,,,no crossing,2008,,missing years,unresolved missing years
+GRC,False,0.15,primary_last_intake,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.15,primary_pool,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.15,intake_pool,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.15,lower_roll,2008,,missing years,2008,,missing years,unresolved missing years
+GRC,False,0.15,teachers,2008,,missing years,2008,,missing years,unresolved missing years
+GRC,False,0.15,public_teachers,,,no baseline,2008,,missing years,missing baseline
+GRC,False,0.15,public,2008,,missing years,2008,,missing years,unresolved missing years
+GRC,False,0.15,gov_spend,,,no baseline,2008,,missing years,missing baseline
+IDN,True,0.05,primary_finishers,2007,2007,observed,2002,2002,observed,pupils first
+IDN,True,0.05,primary_last_intake,,,no baseline,2002,2002,observed,missing baseline
+IDN,True,0.05,primary_pool,2013,2013,observed,2002,2002,observed,pupils first
+IDN,True,0.05,intake_pool,2002,2014,observed,2002,2002,observed,unresolved missing years
+IDN,True,0.05,lower_roll,2003,2003,observed,2002,2002,observed,pupils first
+IDN,True,0.05,teachers,2002,2002,observed,2002,2002,observed,same year
+IDN,True,0.05,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+IDN,True,0.05,public,,,no baseline,2002,2002,observed,missing baseline
+IDN,True,0.05,gov_spend,,,no baseline,2002,2002,observed,missing baseline
+IDN,True,0.1,primary_finishers,2017,2017,observed,2003,2003,observed,pupils first
+IDN,True,0.1,primary_last_intake,,,no baseline,2003,2003,observed,missing baseline
+IDN,True,0.1,primary_pool,,,no crossing,2003,2003,observed,one or both never reached threshold
+IDN,True,0.1,intake_pool,2002,2016,observed,2003,2003,observed,unresolved missing years
+IDN,True,0.1,lower_roll,2007,2007,observed,2003,2003,observed,pupils first
+IDN,True,0.1,teachers,2003,2003,observed,2003,2003,observed,same year
+IDN,True,0.1,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+IDN,True,0.1,public,,,no baseline,2003,2003,observed,missing baseline
+IDN,True,0.1,gov_spend,,,no baseline,2003,2003,observed,missing baseline
+IDN,True,0.15,primary_finishers,,,no crossing,2004,2004,observed,one or both never reached threshold
+IDN,True,0.15,primary_last_intake,,,no baseline,2004,2004,observed,missing baseline
+IDN,True,0.15,primary_pool,,,no crossing,2004,2004,observed,one or both never reached threshold
+IDN,True,0.15,intake_pool,2002,,missing years,2004,2004,observed,unresolved missing years
+IDN,True,0.15,lower_roll,2007,2007,observed,2004,2004,observed,pupils first
+IDN,True,0.15,teachers,2004,2004,observed,2004,2004,observed,same year
+IDN,True,0.15,public_teachers,,,no baseline,2004,2004,observed,missing baseline
+IDN,True,0.15,public,,,no baseline,2004,2004,observed,missing baseline
+IDN,True,0.15,gov_spend,,,no baseline,2004,2004,observed,missing baseline
+ISL,True,0.05,primary_finishers,2001,2001,observed,2009,2009,observed,driver first
+ISL,True,0.05,primary_last_intake,2001,2001,observed,2009,2009,observed,driver first
+ISL,True,0.05,primary_pool,2008,2008,observed,2009,2009,observed,driver first
+ISL,True,0.05,intake_pool,,,no baseline,2009,2009,observed,missing baseline
+ISL,True,0.05,lower_roll,2002,2002,observed,2009,2009,observed,driver first
+ISL,True,0.05,teachers,2005,2005,observed,2009,2009,observed,driver first
+ISL,True,0.05,public_teachers,,,no baseline,2009,2009,observed,missing baseline
+ISL,True,0.05,public,,,no crossing,2009,2009,observed,one or both never reached threshold
+ISL,True,0.05,gov_spend,2001,2001,observed,2009,2009,observed,driver first
+ISL,True,0.1,primary_finishers,2005,2005,observed,2012,2012,observed,driver first
+ISL,True,0.1,primary_last_intake,2005,2005,observed,2012,2012,observed,driver first
+ISL,True,0.1,primary_pool,,,no crossing,2012,2012,observed,one or both never reached threshold
+ISL,True,0.1,intake_pool,,,no baseline,2012,2012,observed,missing baseline
+ISL,True,0.1,lower_roll,2003,2003,observed,2012,2012,observed,driver first
+ISL,True,0.1,teachers,2006,2006,observed,2012,2012,observed,driver first
+ISL,True,0.1,public_teachers,,,no baseline,2012,2012,observed,missing baseline
+ISL,True,0.1,public,,,no crossing,2012,2012,observed,one or both never reached threshold
+ISL,True,0.1,gov_spend,2001,2001,observed,2012,2012,observed,driver first
+ISL,True,0.15,primary_finishers,,,no crossing,2013,2013,observed,one or both never reached threshold
+ISL,True,0.15,primary_last_intake,,,no crossing,2013,2013,observed,one or both never reached threshold
+ISL,True,0.15,primary_pool,,,no crossing,2013,2013,observed,one or both never reached threshold
+ISL,True,0.15,intake_pool,,,no baseline,2013,2013,observed,missing baseline
+ISL,True,0.15,lower_roll,2004,2004,observed,2013,2013,observed,driver first
+ISL,True,0.15,teachers,2007,2007,observed,2013,2013,observed,driver first
+ISL,True,0.15,public_teachers,,,no baseline,2013,2013,observed,missing baseline
+ISL,True,0.15,public,,,no crossing,2013,2013,observed,one or both never reached threshold
+ISL,True,0.15,gov_spend,2001,2001,observed,2013,2013,observed,driver first
+JAM,True,0.05,primary_finishers,2004,2004,observed,2005,2007,observed,driver first
+JAM,True,0.05,primary_last_intake,2005,,missing years,2005,2007,observed,unresolved missing years
+JAM,True,0.05,primary_pool,,,no crossing,2005,2007,observed,one or both never reached threshold
+JAM,True,0.05,intake_pool,,,no baseline,2005,2007,observed,missing baseline
+JAM,True,0.05,lower_roll,2004,2004,observed,2005,2007,observed,driver first
+JAM,True,0.05,teachers,,,no baseline,2005,2007,observed,missing baseline
+JAM,True,0.05,public_teachers,,,no baseline,2005,2007,observed,missing baseline
+JAM,True,0.05,public,,,no baseline,2005,2007,observed,missing baseline
+JAM,True,0.05,gov_spend,,,no baseline,2005,2007,observed,missing baseline
+JAM,True,0.1,primary_finishers,,,no crossing,2006,2007,observed,one or both never reached threshold
+JAM,True,0.1,primary_last_intake,2005,,missing years,2006,2007,observed,unresolved missing years
+JAM,True,0.1,primary_pool,,,no crossing,2006,2007,observed,one or both never reached threshold
+JAM,True,0.1,intake_pool,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.1,lower_roll,2006,2007,observed,2006,2007,observed,unresolved missing years
+JAM,True,0.1,teachers,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.1,public_teachers,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.1,public,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.1,gov_spend,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.15,primary_finishers,,,no crossing,2006,2007,observed,one or both never reached threshold
+JAM,True,0.15,primary_last_intake,2005,,missing years,2006,2007,observed,unresolved missing years
+JAM,True,0.15,primary_pool,,,no crossing,2006,2007,observed,one or both never reached threshold
+JAM,True,0.15,intake_pool,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.15,lower_roll,,,no crossing,2006,2007,observed,one or both never reached threshold
+JAM,True,0.15,teachers,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.15,public_teachers,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.15,public,,,no baseline,2006,2007,observed,missing baseline
+JAM,True,0.15,gov_spend,,,no baseline,2006,2007,observed,missing baseline
+KAZ,False,0.05,primary_finishers,2018,2018,observed,2001,,missing years,unresolved missing years
+KAZ,False,0.05,primary_last_intake,2018,2018,observed,2001,,missing years,unresolved missing years
+KAZ,False,0.05,primary_pool,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.05,intake_pool,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.05,lower_roll,2001,2001,observed,2001,,missing years,unresolved missing years
+KAZ,False,0.05,teachers,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.05,public_teachers,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.05,public,2001,,missing years,2001,,missing years,unresolved missing years
+KAZ,False,0.05,gov_spend,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.1,primary_finishers,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.1,primary_last_intake,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.1,primary_pool,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.1,intake_pool,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.1,lower_roll,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.1,teachers,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.1,public_teachers,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.1,public,2001,,missing years,2001,,missing years,unresolved missing years
+KAZ,False,0.1,gov_spend,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.15,primary_finishers,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.15,primary_last_intake,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.15,primary_pool,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.15,intake_pool,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.15,lower_roll,,,no crossing,2001,,missing years,unresolved missing years
+KAZ,False,0.15,teachers,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.15,public_teachers,,,no baseline,2001,,missing years,missing baseline
+KAZ,False,0.15,public,2001,,missing years,2001,,missing years,unresolved missing years
+KAZ,False,0.15,gov_spend,,,no baseline,2001,,missing years,missing baseline
+KGZ,False,0.05,primary_finishers,,,no crossing,2003,2003,observed,one or both never reached threshold
+KGZ,False,0.05,primary_last_intake,,,no crossing,2003,2003,observed,one or both never reached threshold
+KGZ,False,0.05,primary_pool,2003,2003,observed,2003,2003,observed,same year
+KGZ,False,0.05,intake_pool,,,no baseline,2003,2003,observed,missing baseline
+KGZ,False,0.05,lower_roll,2001,2001,observed,2003,2003,observed,driver first
+KGZ,False,0.05,teachers,,,no baseline,2003,2003,observed,missing baseline
+KGZ,False,0.05,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+KGZ,False,0.05,public,2003,2003,observed,2003,2003,observed,same year
+KGZ,False,0.05,gov_spend,,,no baseline,2003,2003,observed,missing baseline
+KGZ,False,0.1,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+KGZ,False,0.1,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+KGZ,False,0.1,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+KGZ,False,0.1,intake_pool,,,no baseline,,,no crossing,missing baseline
+KGZ,False,0.1,lower_roll,2001,2001,observed,,,no crossing,one or both never reached threshold
+KGZ,False,0.1,teachers,,,no baseline,,,no crossing,missing baseline
+KGZ,False,0.1,public_teachers,,,no baseline,,,no crossing,missing baseline
+KGZ,False,0.1,public,2008,,missing years,,,no crossing,unresolved missing years
+KGZ,False,0.1,gov_spend,,,no baseline,,,no crossing,missing baseline
+KGZ,False,0.15,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+KGZ,False,0.15,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+KGZ,False,0.15,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+KGZ,False,0.15,intake_pool,,,no baseline,,,no crossing,missing baseline
+KGZ,False,0.15,lower_roll,2001,2001,observed,,,no crossing,one or both never reached threshold
+KGZ,False,0.15,teachers,,,no baseline,,,no crossing,missing baseline
+KGZ,False,0.15,public_teachers,,,no baseline,,,no crossing,missing baseline
+KGZ,False,0.15,public,2008,,missing years,,,no crossing,unresolved missing years
+KGZ,False,0.15,gov_spend,,,no baseline,,,no crossing,missing baseline
+KHM,True,0.05,primary_finishers,2002,2002,observed,2002,2002,observed,same year
+KHM,True,0.05,primary_last_intake,,,no baseline,2002,2002,observed,missing baseline
+KHM,True,0.05,primary_pool,2001,2001,observed,2002,2002,observed,driver first
+KHM,True,0.05,intake_pool,,,no baseline,2002,2002,observed,missing baseline
+KHM,True,0.05,lower_roll,2001,2001,observed,2002,2002,observed,driver first
+KHM,True,0.05,teachers,2002,2002,observed,2002,2002,observed,same year
+KHM,True,0.05,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+KHM,True,0.05,public,2001,2002,observed,2002,2002,observed,unresolved missing years
+KHM,True,0.05,gov_spend,,,no baseline,2002,2002,observed,missing baseline
+KHM,True,0.1,primary_finishers,2003,2003,observed,2003,2003,observed,same year
+KHM,True,0.1,primary_last_intake,,,no baseline,2003,2003,observed,missing baseline
+KHM,True,0.1,primary_pool,2001,2001,observed,2003,2003,observed,driver first
+KHM,True,0.1,intake_pool,,,no baseline,2003,2003,observed,missing baseline
+KHM,True,0.1,lower_roll,2001,2001,observed,2003,2003,observed,driver first
+KHM,True,0.1,teachers,2002,2002,observed,2003,2003,observed,driver first
+KHM,True,0.1,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+KHM,True,0.1,public,2003,2006,observed,2003,2003,observed,unresolved missing years
+KHM,True,0.1,gov_spend,,,no baseline,2003,2003,observed,missing baseline
+KHM,True,0.15,primary_finishers,2004,2004,observed,2003,2003,observed,pupils first
+KHM,True,0.15,primary_last_intake,,,no baseline,2003,2003,observed,missing baseline
+KHM,True,0.15,primary_pool,2001,2001,observed,2003,2003,observed,driver first
+KHM,True,0.15,intake_pool,,,no baseline,2003,2003,observed,missing baseline
+KHM,True,0.15,lower_roll,2001,2001,observed,2003,2003,observed,driver first
+KHM,True,0.15,teachers,2003,2006,observed,2003,2003,observed,unresolved missing years
+KHM,True,0.15,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+KHM,True,0.15,public,2003,2006,observed,2003,2003,observed,unresolved missing years
+KHM,True,0.15,gov_spend,,,no baseline,2003,2003,observed,missing baseline
+KNA,False,0.05,primary_finishers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.05,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+KNA,False,0.05,primary_pool,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.05,intake_pool,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.05,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+KNA,False,0.05,teachers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.05,public_teachers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.05,public,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.05,gov_spend,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.1,primary_finishers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.1,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+KNA,False,0.1,primary_pool,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.1,intake_pool,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.1,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+KNA,False,0.1,teachers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.1,public_teachers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.1,public,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.1,gov_spend,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.15,primary_finishers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.15,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+KNA,False,0.15,primary_pool,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.15,intake_pool,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.15,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+KNA,False,0.15,teachers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.15,public_teachers,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.15,public,,,no baseline,,,no crossing,missing baseline
+KNA,False,0.15,gov_spend,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.05,primary_finishers,2002,2002,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.05,primary_last_intake,2003,2003,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.05,primary_pool,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.05,intake_pool,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.05,lower_roll,2005,2005,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.05,teachers,2002,2002,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.05,public_teachers,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.05,public,2008,2008,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.05,gov_spend,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.1,primary_finishers,2003,2003,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.1,primary_last_intake,2003,2003,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.1,primary_pool,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.1,intake_pool,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.1,lower_roll,2006,2006,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.1,teachers,2003,2003,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.1,public_teachers,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.1,public,2009,2009,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.1,gov_spend,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.15,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+KOR,False,0.15,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+KOR,False,0.15,primary_pool,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.15,intake_pool,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.15,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+KOR,False,0.15,teachers,2008,2008,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.15,public_teachers,,,no baseline,,,no crossing,missing baseline
+KOR,False,0.15,public,2010,2010,observed,,,no crossing,one or both never reached threshold
+KOR,False,0.15,gov_spend,,,no baseline,,,no crossing,missing baseline
+LCA,True,0.05,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+LCA,True,0.05,primary_last_intake,,,no baseline,2001,2001,observed,missing baseline
+LCA,True,0.05,primary_pool,,,no crossing,2001,2001,observed,one or both never reached threshold
+LCA,True,0.05,intake_pool,,,no baseline,2001,2001,observed,missing baseline
+LCA,True,0.05,lower_roll,2005,2005,observed,2001,2001,observed,pupils first
+LCA,True,0.05,teachers,2001,2009,observed,2001,2001,observed,unresolved missing years
+LCA,True,0.05,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+LCA,True,0.05,public,,,no baseline,2001,2001,observed,missing baseline
+LCA,True,0.05,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+LCA,True,0.1,primary_finishers,,,no crossing,2008,2008,observed,one or both never reached threshold
+LCA,True,0.1,primary_last_intake,,,no baseline,2008,2008,observed,missing baseline
+LCA,True,0.1,primary_pool,,,no crossing,2008,2008,observed,one or both never reached threshold
+LCA,True,0.1,intake_pool,,,no baseline,2008,2008,observed,missing baseline
+LCA,True,0.1,lower_roll,2005,2005,observed,2008,2008,observed,driver first
+LCA,True,0.1,teachers,2001,2009,observed,2008,2008,observed,unresolved missing years
+LCA,True,0.1,public_teachers,,,no baseline,2008,2008,observed,missing baseline
+LCA,True,0.1,public,,,no baseline,2008,2008,observed,missing baseline
+LCA,True,0.1,gov_spend,,,no baseline,2008,2008,observed,missing baseline
+LCA,True,0.15,primary_finishers,,,no crossing,2009,2009,observed,one or both never reached threshold
+LCA,True,0.15,primary_last_intake,,,no baseline,2009,2009,observed,missing baseline
+LCA,True,0.15,primary_pool,,,no crossing,2009,2009,observed,one or both never reached threshold
+LCA,True,0.15,intake_pool,,,no baseline,2009,2009,observed,missing baseline
+LCA,True,0.15,lower_roll,2006,2006,observed,2009,2009,observed,driver first
+LCA,True,0.15,teachers,2001,2009,observed,2009,2009,observed,unresolved missing years
+LCA,True,0.15,public_teachers,,,no baseline,2009,2009,observed,missing baseline
+LCA,True,0.15,public,,,no baseline,2009,2009,observed,missing baseline
+LCA,True,0.15,gov_spend,,,no baseline,2009,2009,observed,missing baseline
+MAR,True,0.05,primary_finishers,2002,2002,observed,2002,2002,observed,same year
+MAR,True,0.05,primary_last_intake,2002,2002,observed,2002,2002,observed,same year
+MAR,True,0.05,primary_pool,2002,2002,observed,2002,2002,observed,same year
+MAR,True,0.05,intake_pool,2002,2002,observed,2002,2002,observed,same year
+MAR,True,0.05,lower_roll,2001,2001,observed,2002,2002,observed,driver first
+MAR,True,0.05,teachers,2001,2003,observed,2002,2002,observed,unresolved missing years
+MAR,True,0.05,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+MAR,True,0.05,public,2002,2003,observed,2002,2002,observed,unresolved missing years
+MAR,True,0.05,gov_spend,2001,2001,observed,2002,2002,observed,driver first
+MAR,True,0.1,primary_finishers,2004,2004,observed,2003,2003,observed,pupils first
+MAR,True,0.1,primary_last_intake,2003,2003,observed,2003,2003,observed,same year
+MAR,True,0.1,primary_pool,2003,2003,observed,2003,2003,observed,same year
+MAR,True,0.1,intake_pool,2003,2003,observed,2003,2003,observed,same year
+MAR,True,0.1,lower_roll,2002,2002,observed,2003,2003,observed,driver first
+MAR,True,0.1,teachers,2001,2008,observed,2003,2003,observed,unresolved missing years
+MAR,True,0.1,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+MAR,True,0.1,public,2002,2003,observed,2003,2003,observed,unresolved missing years
+MAR,True,0.1,gov_spend,2002,2002,observed,2003,2003,observed,driver first
+MAR,True,0.15,primary_finishers,2009,2009,observed,2003,2003,observed,pupils first
+MAR,True,0.15,primary_last_intake,2004,2004,observed,2003,2003,observed,pupils first
+MAR,True,0.15,primary_pool,2004,2004,observed,2003,2003,observed,pupils first
+MAR,True,0.15,intake_pool,2004,2004,observed,2003,2003,observed,pupils first
+MAR,True,0.15,lower_roll,2004,2004,observed,2003,2003,observed,pupils first
+MAR,True,0.15,teachers,2001,2008,observed,2003,2003,observed,unresolved missing years
+MAR,True,0.15,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+MAR,True,0.15,public,2002,2003,observed,2003,2003,observed,unresolved missing years
+MAR,True,0.15,gov_spend,2002,2002,observed,2003,2003,observed,driver first
+MDV,True,0.05,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+MDV,True,0.05,primary_last_intake,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.05,primary_pool,2002,2002,observed,2001,2001,observed,pupils first
+MDV,True,0.05,intake_pool,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.05,lower_roll,2001,2001,observed,2001,2001,observed,same year
+MDV,True,0.05,teachers,2001,2010,observed,2001,2001,observed,unresolved missing years
+MDV,True,0.05,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.05,public,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.05,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.1,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+MDV,True,0.1,primary_last_intake,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.1,primary_pool,2005,2005,observed,2001,2001,observed,pupils first
+MDV,True,0.1,intake_pool,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.1,lower_roll,2001,2001,observed,2001,2001,observed,same year
+MDV,True,0.1,teachers,2001,2010,observed,2001,2001,observed,unresolved missing years
+MDV,True,0.1,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.1,public,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.1,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.15,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+MDV,True,0.15,primary_last_intake,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.15,primary_pool,,,no crossing,2001,2001,observed,one or both never reached threshold
+MDV,True,0.15,intake_pool,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.15,lower_roll,2001,2001,observed,2001,2001,observed,same year
+MDV,True,0.15,teachers,2001,2010,observed,2001,2001,observed,unresolved missing years
+MDV,True,0.15,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.15,public,,,no baseline,2001,2001,observed,missing baseline
+MDV,True,0.15,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+MKD,False,0.05,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.05,primary_last_intake,2010,,missing years,,,no crossing,unresolved missing years
+MKD,False,0.05,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.05,intake_pool,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.05,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.05,teachers,2006,2006,observed,,,no crossing,one or both never reached threshold
+MKD,False,0.05,public_teachers,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.05,public,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.05,gov_spend,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.1,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.1,primary_last_intake,2010,,missing years,,,no crossing,unresolved missing years
+MKD,False,0.1,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.1,intake_pool,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.1,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.1,teachers,2007,2007,observed,,,no crossing,one or both never reached threshold
+MKD,False,0.1,public_teachers,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.1,public,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.1,gov_spend,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.15,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.15,primary_last_intake,2010,,missing years,,,no crossing,unresolved missing years
+MKD,False,0.15,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.15,intake_pool,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.15,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+MKD,False,0.15,teachers,2009,2009,observed,,,no crossing,one or both never reached threshold
+MKD,False,0.15,public_teachers,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.15,public,,,no baseline,,,no crossing,missing baseline
+MKD,False,0.15,gov_spend,,,no baseline,,,no crossing,missing baseline
+MUS,True,0.05,primary_finishers,2002,2002,observed,2003,2003,observed,driver first
+MUS,True,0.05,primary_last_intake,,,no crossing,2003,2003,observed,one or both never reached threshold
+MUS,True,0.05,primary_pool,2006,2006,observed,2003,2003,observed,pupils first
+MUS,True,0.05,intake_pool,2006,2006,observed,2003,2003,observed,pupils first
+MUS,True,0.05,lower_roll,2002,2002,observed,2003,2003,observed,driver first
+MUS,True,0.05,teachers,,,no baseline,2003,2003,observed,missing baseline
+MUS,True,0.05,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+MUS,True,0.05,public,2001,2006,observed,2003,2003,observed,unresolved missing years
+MUS,True,0.05,gov_spend,,,no baseline,2003,2003,observed,missing baseline
+MUS,True,0.1,primary_finishers,,,no crossing,2005,2005,observed,one or both never reached threshold
+MUS,True,0.1,primary_last_intake,,,no crossing,2005,2005,observed,one or both never reached threshold
+MUS,True,0.1,primary_pool,2008,2008,observed,2005,2005,observed,pupils first
+MUS,True,0.1,intake_pool,,,no crossing,2005,2005,observed,one or both never reached threshold
+MUS,True,0.1,lower_roll,2002,2002,observed,2005,2005,observed,driver first
+MUS,True,0.1,teachers,,,no baseline,2005,2005,observed,missing baseline
+MUS,True,0.1,public_teachers,,,no baseline,2005,2005,observed,missing baseline
+MUS,True,0.1,public,2001,2006,observed,2005,2005,observed,unresolved missing years
+MUS,True,0.1,gov_spend,,,no baseline,2005,2005,observed,missing baseline
+MUS,True,0.15,primary_finishers,,,no crossing,2005,2005,observed,one or both never reached threshold
+MUS,True,0.15,primary_last_intake,,,no crossing,2005,2005,observed,one or both never reached threshold
+MUS,True,0.15,primary_pool,,,no crossing,2005,2005,observed,one or both never reached threshold
+MUS,True,0.15,intake_pool,,,no crossing,2005,2005,observed,one or both never reached threshold
+MUS,True,0.15,lower_roll,2003,2003,observed,2005,2005,observed,driver first
+MUS,True,0.15,teachers,,,no baseline,2005,2005,observed,missing baseline
+MUS,True,0.15,public_teachers,,,no baseline,2005,2005,observed,missing baseline
+MUS,True,0.15,public,2002,2006,observed,2005,2005,observed,unresolved missing years
+MUS,True,0.15,gov_spend,,,no baseline,2005,2005,observed,missing baseline
+PER,True,0.05,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+PER,True,0.05,primary_last_intake,,,no crossing,2001,2001,observed,one or both never reached threshold
+PER,True,0.05,primary_pool,2002,2002,observed,2001,2001,observed,pupils first
+PER,True,0.05,intake_pool,,,no baseline,2001,2001,observed,missing baseline
+PER,True,0.05,lower_roll,2006,2006,observed,2001,2001,observed,pupils first
+PER,True,0.05,teachers,,,no baseline,2001,2001,observed,missing baseline
+PER,True,0.05,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+PER,True,0.05,public,2001,2001,observed,2001,2001,observed,same year
+PER,True,0.05,gov_spend,,,no baseline,2001,2001,observed,missing baseline
+PER,True,0.1,primary_finishers,,,no crossing,2007,2007,observed,one or both never reached threshold
+PER,True,0.1,primary_last_intake,,,no crossing,2007,2007,observed,one or both never reached threshold
+PER,True,0.1,primary_pool,2005,2005,observed,2007,2007,observed,driver first
+PER,True,0.1,intake_pool,,,no baseline,2007,2007,observed,missing baseline
+PER,True,0.1,lower_roll,,,no crossing,2007,2007,observed,one or both never reached threshold
+PER,True,0.1,teachers,,,no baseline,2007,2007,observed,missing baseline
+PER,True,0.1,public_teachers,,,no baseline,2007,2007,observed,missing baseline
+PER,True,0.1,public,2014,2014,observed,2007,2007,observed,pupils first
+PER,True,0.1,gov_spend,,,no baseline,2007,2007,observed,missing baseline
+PER,True,0.15,primary_finishers,,,no crossing,2008,2008,observed,one or both never reached threshold
+PER,True,0.15,primary_last_intake,,,no crossing,2008,2008,observed,one or both never reached threshold
+PER,True,0.15,primary_pool,,,no crossing,2008,2008,observed,one or both never reached threshold
+PER,True,0.15,intake_pool,,,no baseline,2008,2008,observed,missing baseline
+PER,True,0.15,lower_roll,,,no crossing,2008,2008,observed,one or both never reached threshold
+PER,True,0.15,teachers,,,no baseline,2008,2008,observed,missing baseline
+PER,True,0.15,public_teachers,,,no baseline,2008,2008,observed,missing baseline
+PER,True,0.15,public,2018,2018,observed,2008,2008,observed,pupils first
+PER,True,0.15,gov_spend,,,no baseline,2008,2008,observed,missing baseline
+SRB,False,0.05,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+SRB,False,0.05,primary_last_intake,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.05,primary_pool,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.05,intake_pool,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.05,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+SRB,False,0.05,teachers,2004,2004,observed,,,no crossing,one or both never reached threshold
+SRB,False,0.05,public_teachers,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.05,public,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.05,gov_spend,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.1,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+SRB,False,0.1,primary_last_intake,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.1,primary_pool,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.1,intake_pool,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.1,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+SRB,False,0.1,teachers,2007,2007,observed,,,no crossing,one or both never reached threshold
+SRB,False,0.1,public_teachers,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.1,public,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.1,gov_spend,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.15,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+SRB,False,0.15,primary_last_intake,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.15,primary_pool,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.15,intake_pool,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.15,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+SRB,False,0.15,teachers,2009,2009,observed,,,no crossing,one or both never reached threshold
+SRB,False,0.15,public_teachers,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.15,public,,,no baseline,,,no crossing,missing baseline
+SRB,False,0.15,gov_spend,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.05,primary_finishers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.05,primary_last_intake,2005,,missing years,,,no crossing,unresolved missing years
+SYC,False,0.05,primary_pool,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.05,intake_pool,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.05,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+SYC,False,0.05,teachers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.05,public_teachers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.05,public,2004,,missing years,,,no crossing,unresolved missing years
+SYC,False,0.05,gov_spend,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.1,primary_finishers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.1,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+SYC,False,0.1,primary_pool,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.1,intake_pool,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.1,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+SYC,False,0.1,teachers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.1,public_teachers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.1,public,2004,,missing years,,,no crossing,unresolved missing years
+SYC,False,0.1,gov_spend,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.15,primary_finishers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.15,primary_last_intake,,,no crossing,,,no crossing,one or both never reached threshold
+SYC,False,0.15,primary_pool,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.15,intake_pool,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.15,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+SYC,False,0.15,teachers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.15,public_teachers,,,no baseline,,,no crossing,missing baseline
+SYC,False,0.15,public,2004,,missing years,,,no crossing,unresolved missing years
+SYC,False,0.15,gov_spend,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.05,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.05,primary_last_intake,2003,,missing years,,,no crossing,unresolved missing years
+UKR,False,0.05,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.05,intake_pool,2001,,missing years,,,no crossing,unresolved missing years
+UKR,False,0.05,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.05,teachers,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.05,public_teachers,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.05,public,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.05,gov_spend,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.1,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.1,primary_last_intake,2003,,missing years,,,no crossing,unresolved missing years
+UKR,False,0.1,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.1,intake_pool,2001,,missing years,,,no crossing,unresolved missing years
+UKR,False,0.1,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.1,teachers,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.1,public_teachers,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.1,public,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.1,gov_spend,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.15,primary_finishers,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.15,primary_last_intake,2003,,missing years,,,no crossing,unresolved missing years
+UKR,False,0.15,primary_pool,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.15,intake_pool,2001,,missing years,,,no crossing,unresolved missing years
+UKR,False,0.15,lower_roll,,,no crossing,,,no crossing,one or both never reached threshold
+UKR,False,0.15,teachers,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.15,public_teachers,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.15,public,,,no baseline,,,no crossing,missing baseline
+UKR,False,0.15,gov_spend,,,no baseline,,,no crossing,missing baseline
+URY,True,0.05,primary_finishers,,,no crossing,2001,2001,observed,one or both never reached threshold
+URY,True,0.05,primary_last_intake,2007,2007,observed,2001,2001,observed,pupils first
+URY,True,0.05,primary_pool,2005,2005,observed,2001,2001,observed,pupils first
+URY,True,0.05,intake_pool,2004,2004,observed,2001,2001,observed,pupils first
+URY,True,0.05,lower_roll,2002,2002,observed,2001,2001,observed,pupils first
+URY,True,0.05,teachers,2001,2005,observed,2001,2001,observed,unresolved missing years
+URY,True,0.05,public_teachers,,,no baseline,2001,2001,observed,missing baseline
+URY,True,0.05,public,2001,2001,observed,2001,2001,observed,same year
+URY,True,0.05,gov_spend,2006,2013,observed,2001,2001,observed,pupils first
+URY,True,0.1,primary_finishers,,,no crossing,2002,2002,observed,one or both never reached threshold
+URY,True,0.1,primary_last_intake,,,no crossing,2002,2002,observed,one or both never reached threshold
+URY,True,0.1,primary_pool,2011,2011,observed,2002,2002,observed,pupils first
+URY,True,0.1,intake_pool,2011,2011,observed,2002,2002,observed,pupils first
+URY,True,0.1,lower_roll,,,no crossing,2002,2002,observed,one or both never reached threshold
+URY,True,0.1,teachers,2004,2005,observed,2002,2002,observed,pupils first
+URY,True,0.1,public_teachers,,,no baseline,2002,2002,observed,missing baseline
+URY,True,0.1,public,2002,2002,observed,2002,2002,observed,same year
+URY,True,0.1,gov_spend,2007,2013,observed,2002,2002,observed,pupils first
+URY,True,0.15,primary_finishers,,,no crossing,2003,2003,observed,one or both never reached threshold
+URY,True,0.15,primary_last_intake,,,no crossing,2003,2003,observed,one or both never reached threshold
+URY,True,0.15,primary_pool,,,no crossing,2003,2003,observed,one or both never reached threshold
+URY,True,0.15,intake_pool,,,no crossing,2003,2003,observed,one or both never reached threshold
+URY,True,0.15,lower_roll,,,no crossing,2003,2003,observed,one or both never reached threshold
+URY,True,0.15,teachers,2004,2005,observed,2003,2003,observed,pupils first
+URY,True,0.15,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+URY,True,0.15,public,2003,2003,observed,2003,2003,observed,same year
+URY,True,0.15,gov_spend,2007,2013,observed,2003,2003,observed,pupils first
+VCT,True,0.05,primary_finishers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.05,primary_last_intake,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.05,primary_pool,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.05,intake_pool,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.05,lower_roll,2006,2007,observed,2006,2007,observed,unresolved missing years
+VCT,True,0.05,teachers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.05,public_teachers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.05,public,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.05,gov_spend,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,primary_finishers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,primary_last_intake,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,primary_pool,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,intake_pool,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,lower_roll,2006,2007,observed,2006,2007,observed,unresolved missing years
+VCT,True,0.1,teachers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,public_teachers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,public,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.1,gov_spend,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,primary_finishers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,primary_last_intake,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,primary_pool,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,intake_pool,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,lower_roll,,,no crossing,2006,2007,observed,one or both never reached threshold
+VCT,True,0.15,teachers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,public_teachers,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,public,,,no baseline,2006,2007,observed,missing baseline
+VCT,True,0.15,gov_spend,,,no baseline,2006,2007,observed,missing baseline
+ZAF,True,0.05,primary_finishers,,,no crossing,2003,2003,observed,one or both never reached threshold
+ZAF,True,0.05,primary_last_intake,2001,2002,observed,2003,2003,observed,driver first
+ZAF,True,0.05,primary_pool,2002,2002,observed,2003,2003,observed,driver first
+ZAF,True,0.05,intake_pool,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.05,lower_roll,2011,2011,observed,2003,2003,observed,pupils first
+ZAF,True,0.05,teachers,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.05,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.05,public,2003,2003,observed,2003,2003,observed,same year
+ZAF,True,0.05,gov_spend,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.1,primary_finishers,,,no crossing,2003,2003,observed,one or both never reached threshold
+ZAF,True,0.1,primary_last_intake,2003,2003,observed,2003,2003,observed,same year
+ZAF,True,0.1,primary_pool,,,no crossing,2003,2003,observed,one or both never reached threshold
+ZAF,True,0.1,intake_pool,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.1,lower_roll,2013,,missing years,2003,2003,observed,unresolved missing years
+ZAF,True,0.1,teachers,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.1,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.1,public,2003,2003,observed,2003,2003,observed,same year
+ZAF,True,0.1,gov_spend,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.15,primary_finishers,,,no crossing,2003,2003,observed,one or both never reached threshold
+ZAF,True,0.15,primary_last_intake,2004,,missing years,2003,2003,observed,unresolved missing years
+ZAF,True,0.15,primary_pool,,,no crossing,2003,2003,observed,one or both never reached threshold
+ZAF,True,0.15,intake_pool,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.15,lower_roll,2013,,missing years,2003,2003,observed,unresolved missing years
+ZAF,True,0.15,teachers,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.15,public_teachers,,,no baseline,2003,2003,observed,missing baseline
+ZAF,True,0.15,public,2003,2003,observed,2003,2003,observed,same year
+ZAF,True,0.15,gov_spend,,,no baseline,2003,2003,observed,missing baseline
