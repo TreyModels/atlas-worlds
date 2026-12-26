@@ -1,0 +1,7 @@
+rule,direction,calls,verified,hits,misses,unverified,min_possible_agreement,max_possible_agreement
+prediction,both,89,12,11,1,77,0.12359550561797752,0.9887640449438202
+prediction,fall,25,11,10,1,14,0.4,0.96
+prediction,rise,64,1,1,0,63,0.015625,1.0
+stress_prediction,both,75,11,11,0,64,0.14666666666666667,1.0
+stress_prediction,fall,23,10,10,0,13,0.43478260869565216,1.0
+stress_prediction,rise,52,1,1,0,51,0.019230769230769232,1.0
