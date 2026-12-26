@@ -1,0 +1,17 @@
+sample,policy,after,before,in_bracket,unbounded,undated
+all policies dated and bounded,administration,0,7,1,0,0
+all policies dated and bounded,certification,0,6,2,0,0
+all policies dated and bounded,compulsory,3,3,2,0,0
+all policies dated and bounded,curriculum,0,7,1,0,0
+all policies dated and bounded,free_poor,2,5,1,0,0
+all policies dated and bounded,funding,0,7,1,0,0
+all policies dated and bounded,teacher_training,0,7,1,0,0
+all policies dated and bounded,universal_provision,1,6,1,0,0
+original 18,administration,0,8,1,7,2
+original 18,certification,0,9,2,6,1
+original 18,compulsory,3,5,3,7,0
+original 18,curriculum,0,10,1,6,1
+original 18,free_poor,2,7,1,7,1
+original 18,funding,0,10,1,7,0
+original 18,teacher_training,0,9,2,7,0
+original 18,universal_provision,1,9,1,6,1

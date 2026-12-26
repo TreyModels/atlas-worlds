@@ -1,0 +1,145 @@
+country,policy,date,left,right,status
+Finland,funding,1849.0,1885.0,1890.0,before
+Finland,administration,1866.0,1885.0,1890.0,before
+Finland,universal_provision,1898.0,1885.0,1890.0,after
+Finland,compulsory,1921.0,1885.0,1890.0,after
+Finland,free_poor,1919.0,1885.0,1890.0,after
+Finland,certification,1866.0,1885.0,1890.0,before
+Finland,teacher_training,1863.0,1885.0,1890.0,before
+Finland,curriculum,1866.0,1885.0,1890.0,before
+Greece,funding,1885.0,,1860.0,unbounded
+Greece,administration,1885.0,,1860.0,unbounded
+Greece,universal_provision,1895.0,,1860.0,unbounded
+Greece,compulsory,1834.0,,1860.0,unbounded
+Greece,free_poor,1885.0,,1860.0,unbounded
+Greece,certification,1834.0,,1860.0,unbounded
+Greece,teacher_training,1834.0,,1860.0,unbounded
+Greece,curriculum,1834.0,,1860.0,unbounded
+Ireland,funding,1831.0,,1850.0,unbounded
+Ireland,administration,1831.0,,1850.0,unbounded
+Ireland,universal_provision,1892.0,,1850.0,unbounded
+Ireland,compulsory,1898.0,,1850.0,unbounded
+Ireland,free_poor,1831.0,,1850.0,unbounded
+Ireland,certification,1834.0,,1850.0,unbounded
+Ireland,teacher_training,1834.0,,1850.0,unbounded
+Ireland,curriculum,1831.0,,1850.0,unbounded
+Portugal,funding,1854.0,1850.0,1870.0,in_bracket
+Portugal,administration,1772.0,1850.0,1870.0,before
+Portugal,universal_provision,1834.0,1850.0,1870.0,before
+Portugal,compulsory,1844.0,1850.0,1870.0,before
+Portugal,free_poor,1822.0,1850.0,1870.0,before
+Portugal,certification,1869.0,1850.0,1870.0,in_bracket
+Portugal,teacher_training,1862.0,1850.0,1870.0,in_bracket
+Portugal,curriculum,1844.0,1850.0,1870.0,before
+Argentina,funding,1871.0,1880.0,1885.0,before
+Argentina,administration,1817.0,1880.0,1885.0,before
+Argentina,universal_provision,1884.0,1880.0,1885.0,in_bracket
+Argentina,compulsory,1884.0,1880.0,1885.0,in_bracket
+Argentina,free_poor,1884.0,1880.0,1885.0,in_bracket
+Argentina,certification,1884.0,1880.0,1885.0,in_bracket
+Argentina,teacher_training,1870.0,1880.0,1885.0,before
+Argentina,curriculum,1884.0,1880.0,1885.0,in_bracket
+Bolivia,funding,1826.0,1905.0,1910.0,before
+Bolivia,administration,,1905.0,1910.0,undated
+Bolivia,universal_provision,1825.0,1905.0,1910.0,before
+Bolivia,compulsory,1908.0,1905.0,1910.0,in_bracket
+Bolivia,free_poor,1851.0,1905.0,1910.0,before
+Bolivia,certification,1851.0,1905.0,1910.0,before
+Bolivia,teacher_training,1909.0,1905.0,1910.0,in_bracket
+Bolivia,curriculum,1826.0,1905.0,1910.0,before
+Chile,funding,1860.0,1885.0,1890.0,before
+Chile,administration,1860.0,1885.0,1890.0,before
+Chile,universal_provision,1860.0,1885.0,1890.0,before
+Chile,compulsory,1920.0,1885.0,1890.0,after
+Chile,free_poor,1860.0,1885.0,1890.0,before
+Chile,certification,1813.0,1885.0,1890.0,before
+Chile,teacher_training,1842.0,1885.0,1890.0,before
+Chile,curriculum,1860.0,1885.0,1890.0,before
+Colombia,funding,1834.0,1895.0,1910.0,before
+Colombia,administration,,1895.0,1910.0,undated
+Colombia,universal_provision,1860.0,1895.0,1910.0,before
+Colombia,compulsory,1870.0,1895.0,1910.0,before
+Colombia,free_poor,1860.0,1895.0,1910.0,before
+Colombia,certification,1870.0,1895.0,1910.0,before
+Colombia,teacher_training,1872.0,1895.0,1910.0,before
+Colombia,curriculum,1865.0,1895.0,1910.0,before
+Costa Rica,funding,1825.0,,1895.0,unbounded
+Costa Rica,administration,1825.0,,1895.0,unbounded
+Costa Rica,universal_provision,1847.0,,1895.0,unbounded
+Costa Rica,compulsory,1869.0,,1895.0,unbounded
+Costa Rica,free_poor,1869.0,,1895.0,unbounded
+Costa Rica,certification,1849.0,,1895.0,unbounded
+Costa Rica,teacher_training,1849.0,,1895.0,unbounded
+Costa Rica,curriculum,1849.0,,1895.0,unbounded
+Cuba,funding,1844.0,1880.0,1890.0,before
+Cuba,administration,1844.0,1880.0,1890.0,before
+Cuba,universal_provision,1880.0,1880.0,1890.0,before
+Cuba,compulsory,1863.0,1880.0,1890.0,before
+Cuba,free_poor,,1880.0,1890.0,undated
+Cuba,certification,1863.0,1880.0,1890.0,before
+Cuba,teacher_training,1863.0,1880.0,1890.0,before
+Cuba,curriculum,1880.0,1880.0,1890.0,before
+El Salvador,funding,1871.0,,1885.0,unbounded
+El Salvador,administration,1871.0,,1885.0,unbounded
+El Salvador,universal_provision,,,1885.0,undated
+El Salvador,compulsory,1883.0,,1885.0,unbounded
+El Salvador,free_poor,1871.0,,1885.0,unbounded
+El Salvador,certification,,,1885.0,undated
+El Salvador,teacher_training,1874.0,,1885.0,unbounded
+El Salvador,curriculum,1873.0,,1885.0,unbounded
+Jamaica,funding,1835.0,,1870.0,unbounded
+Jamaica,administration,1885.0,,1870.0,unbounded
+Jamaica,universal_provision,1892.0,,1870.0,unbounded
+Jamaica,compulsory,1880.0,,1870.0,unbounded
+Jamaica,free_poor,1892.0,,1870.0,unbounded
+Jamaica,certification,1863.0,,1870.0,unbounded
+Jamaica,teacher_training,1885.0,,1870.0,unbounded
+Jamaica,curriculum,,,1870.0,undated
+Mexico,funding,1842.0,,1870.0,unbounded
+Mexico,administration,1842.0,,1870.0,unbounded
+Mexico,universal_provision,1821.0,,1870.0,unbounded
+Mexico,compulsory,1917.0,,1870.0,unbounded
+Mexico,free_poor,1917.0,,1870.0,unbounded
+Mexico,certification,1842.0,,1870.0,unbounded
+Mexico,teacher_training,1833.0,,1870.0,unbounded
+Mexico,curriculum,1842.0,,1870.0,unbounded
+Paraguay,funding,1870.0,1900.0,1905.0,before
+Paraguay,administration,1870.0,1900.0,1905.0,before
+Paraguay,universal_provision,1870.0,1900.0,1905.0,before
+Paraguay,compulsory,1870.0,1900.0,1905.0,before
+Paraguay,free_poor,1940.0,1900.0,1905.0,after
+Paraguay,certification,1878.0,1900.0,1905.0,before
+Paraguay,teacher_training,1856.0,1900.0,1905.0,before
+Paraguay,curriculum,1870.0,1900.0,1905.0,before
+Peru,funding,1862.0,1900.0,1905.0,before
+Peru,administration,1905.0,1900.0,1905.0,in_bracket
+Peru,universal_provision,1823.0,1900.0,1905.0,before
+Peru,compulsory,1905.0,1900.0,1905.0,in_bracket
+Peru,free_poor,1828.0,1900.0,1905.0,before
+Peru,certification,1850.0,1900.0,1905.0,before
+Peru,teacher_training,1825.0,1900.0,1905.0,before
+Peru,curriculum,1823.0,1900.0,1905.0,before
+Trinidad & Tobago,funding,1835.0,1870.0,1875.0,before
+Trinidad & Tobago,administration,1849.0,1870.0,1875.0,before
+Trinidad & Tobago,universal_provision,1849.0,1870.0,1875.0,before
+Trinidad & Tobago,compulsory,1921.0,1870.0,1875.0,after
+Trinidad & Tobago,free_poor,1849.0,1870.0,1875.0,before
+Trinidad & Tobago,certification,1851.0,1870.0,1875.0,before
+Trinidad & Tobago,teacher_training,1852.0,1870.0,1875.0,before
+Trinidad & Tobago,curriculum,1849.0,1870.0,1875.0,before
+Uruguay,funding,1826.0,,1875.0,unbounded
+Uruguay,administration,1826.0,,1875.0,unbounded
+Uruguay,universal_provision,1827.0,,1875.0,unbounded
+Uruguay,compulsory,1877.0,,1875.0,unbounded
+Uruguay,free_poor,1827.0,,1875.0,unbounded
+Uruguay,certification,1827.0,,1875.0,unbounded
+Uruguay,teacher_training,1827.0,,1875.0,unbounded
+Uruguay,curriculum,1847.0,,1875.0,unbounded
+Venezuela,funding,1870.0,1920.0,1925.0,before
+Venezuela,administration,1870.0,1920.0,1925.0,before
+Venezuela,universal_provision,1870.0,1920.0,1925.0,before
+Venezuela,compulsory,1870.0,1920.0,1925.0,before
+Venezuela,free_poor,1864.0,1920.0,1925.0,before
+Venezuela,certification,1897.0,1920.0,1925.0,before
+Venezuela,teacher_training,1876.0,1920.0,1925.0,before
+Venezuela,curriculum,1870.0,1920.0,1925.0,before
