@@ -31,7 +31,7 @@ export function ProjectPage({ project, Hero, language }: { project: Project; Her
     {project.kit && section('Run it yourself', <RunItYourself kit={project.kit} language={language} />)}
     {project.explore.length > 0 && section('Explore', links(project.explore))}
     {project.readMore.length > 0 && section('Read more', links(project.readMore))}
-    {section('What changed', <>
+    {(project.changelog.length > 0 || Boolean(project.corrections?.length)) && section('What changed', <>
       {project.corrections && project.corrections.length > 0 && <div className="corrections"><h3>{c('What we got wrong before')}</h3><ul>{project.corrections.map((item, i) =>
         <li key={i}>{p(item.what)}: <s>{item.old.display}</s> → <strong>{item.new.display}</strong> <time>{item.date}</time></li>)}</ul></div>}
       <ul className="changelog">{project.changelog.map((item, i) => <li key={i}><time>{item.date}</time> {p(item.text)}</li>)}</ul>

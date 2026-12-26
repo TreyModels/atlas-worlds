@@ -40,7 +40,7 @@ try {
   assert.equal(await gz.page.locator('[data-world="poorest"] .agent-flow').getAttribute('data-counts'), '44,56')
   assert.equal(await gz.page.locator('[data-world="richest"] .agent-flow').getAttribute('data-counts'), '90,10')
   assert.equal(await gz.page.locator('[data-world][data-closest="true"]').getAttribute('data-world'), 'weak-buy-less')
-  assert.deepEqual(await gz.page.locator('.project-page section > h2').allInnerTexts(), ORDER.filter(h => h !== 'Run it yourself'), 'guangzhou section order')
+  assert.deepEqual(await gz.page.locator('.project-page section > h2').allInnerTexts(), ORDER.filter(h => h !== 'Run it yourself' && h !== 'What changed'), 'guangzhou section order')
   // Review fixes: honest Hero caption, named populations, fitted worlds labeled, no supervisor citation.
   const gzText = await gz.page.evaluate(() => document.body.innerText)
   assert.ok(!gzText.includes('same starting ability'), 'Hero does not claim identical starting ability')
@@ -50,7 +50,20 @@ try {
   assert.ok(gzText.includes('not a single lesson'), 'tutoring described as a program')
   assert.deepEqual(await gz.page.locator('.scenarios [data-world]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-world'))), ['tutoring-drives', 'home-dominates', 'weak-buy-less', 'remedial'], 'guangzhou worlds')
   assert.ok((await gz.page.locator('[data-world="weak-buy-less"]').innerText()).includes('not evidence about tutoring’s effect'), 'closest world labeled as fitted')
-  assert.ok((await gz.page.locator('a[href="guangzhou-explorer/"]').innerText()).includes('earlier version'), 'explorer labeled as earlier version')
+  const explorerLink = gz.page.locator('a[href="guangzhou-explorer/"]')
+  assert.ok((await explorerLink.innerText()).includes('pupil placement'))
+  const study = await open(browser, new URL(await explorerLink.getAttribute('href'), await gz.page.evaluate(() => document.baseURI)).pathname)
+  for (const page of [gz.page, study.page]) {
+    assert.equal(await page.locator('a[href$=".docx"]').count(), 3, 'three study papers')
+    for (const tail of ['EXPERIMENTAL-HISTORY.md', 'placement.csv', '/tree/main/research/guangzhou-dec26-revision']) {
+      assert.equal(await page.locator(`a[href$="${tail}"]`).count(), 1, `study resource ${tail}`)
+    }
+  }
+  assert.equal(await study.page.locator('#results tbody tr').count(), 5, 'five family-resource groups')
+  await study.page.locator('#language').click()
+  assert.equal(await study.page.locator('html').getAttribute('lang'), 'zh-Hans')
+  assert.ok(await study.page.getByText('三篇研究论文', { exact: true }).isVisible())
+
   // Pinnacle Point: mechanism-only worlds (no closest badge), exact stored counts in the Hero,
   // the 12 Dec corrections, uncalibrated model years, and no link to the superseded Pinnacle site.
   const pp = await open(browser, `${BASE}pinnacle-point/`, { reducedMotion: 'reduce' })

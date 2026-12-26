@@ -9,7 +9,7 @@ const PAPER = { a: `${GF}f15_papers/corrected_2026-12-14/Clean/2026a_clean.docx`
 const BASELINE = `${GF}f15_papers/evidence/yang/PAPER_BASELINE_NUMBERS.md`
 const src = (path: string, locator: string): Source => ({ repo: 'atlas-worlds', commit: COMMIT, path, locator })
 const num = (value: number, display: string, path: string, locator: string, unit?: string): Num => ({ value, display, unit, source: src(path, locator) })
-const blob = (path: string) => `https://github.com/TreyModels/atlas-worlds/blob/${COMMIT}/${path}`
+const research = 'https://github.com/TreyModels/atlas-worlds'
 
 const numbers = {
   nPupils: num(40000, '40,000', PAPER.a, 'I follow 40,000 pupils through two examinations under each of 20,480 sets of assumptions'),
@@ -70,7 +70,6 @@ const numbers = {
   wRemedial: num(20.1, '20.1%', `${GF}f14r/f14r_summary.json`, '"median": 0.2006', 'points'),
   wRemedialLow: num(12.2, '12.2%', `${GF}f14r/f14r_summary.json`, '"p05": 0.1215', 'points'),
   wRemedialHigh: num(27.3, '27.3%', `${GF}f14r/f14r_summary.json`, '"p95": 0.2728', 'points'),
-  explorerSettings: num(735, '735', 'public/guangzhou-explorer/index.html', 'kept the 735 that match what surveys observe'),
 } satisfies Record<string, Num>
 const n = numbers
 
@@ -79,7 +78,7 @@ const project: Project = {
   shelf: 'featured',
   order: 1,
   question: { en: 'Why do able pupils from poor families in Guangzhou miss out on top universities?' },
-  answer: { en: `Mostly because of home, long before the exams. In the model, able local pupils (the top tenth by starting ability) from the poorest tenth of families win a top-university place ${n.poor10Top.display} of the time, against ${n.rich10Top.display} for the richest tenth. Between able pupils from the richest and poorest ${n.pop40.display} of families, paid tutoring explains ${n.shareTutoring.display} (${n.shareTutoringExact.display}) of the gap the model traces.` },
+  answer: { en: `Among local pupils who start in the strongest tenth citywide, those from the poorest tenth of families finish in the model’s selective tier ${n.poor10Top.display} of the time, against ${n.rich10Top.display} for the richest tenth. Between able pupils from the richest and poorest ${n.pop40.display} of families, paid tutoring explains ${n.shareTutoring.display} (${n.shareTutoringExact.display}) of the gap allocated to six mechanisms.` },
   why: { en: `Guangzhou sorts pupils with two big exams: the zhongkao at about 15, which decides senior high school, and the gaokao at 18, which decides university. In 2026, ${n.gzCandidates.display} pupils sat the zhongkao. Scripts are anonymous and centrally marked, so the exams look fair. But money can shape a child long before exam day, and in 2021 China banned for-profit academic tutoring during compulsory schooling, partly blaming it for inequality. If the exams are fair, where does the rich–poor gap come from?` },
   literature: [
     { who: 'Cunha & Heckman', year: '2007', claim: { en: 'Skills build on earlier skills, so early family advantages can compound over time.' } },
@@ -94,8 +93,8 @@ const project: Project = {
       { en: `Build a city of ${n.nPupils.display} simulated pupils in 300 neighborhoods, with family incomes matched to Guangzhou statistics.` },
       { en: 'Before 15, home life, neighborhood junior-school teachers, kindergarten and tutoring programs each add to what a pupil brings.' },
       { en: `The zhongkao ranks pupils into elite senior highs (${n.quotaShare.display} of seats shared out among junior schools), other academic senior highs or vocational school.` },
-      { en: 'From 15 to 18, boarding, fading gains, more tutoring and exam-day luck. The top 10% on the gaokao win a top-university place.' },
-      { en: `Repeat under ${n.nDraws.display} different sets of assumptions, keep the ${n.nSettings.display} that match four real-world benchmarks, and report the whole spread.` },
+      { en: 'From 15 to 18, boarding, further learning, tutoring and exam-day luck affect attainment. Selective places go to pupils who finish in the top tenth of the cohort after alternative admission routes are taken into account.' },
+      { en: `Repeat under ${n.nDraws.display} different sets of assumptions, keep the ${n.nSettings.display} that meet four empirical benchmarks and the local school-seat constraint, and compare outcomes across those settings.` },
     ],
   },
   scenarios: {
@@ -112,9 +111,9 @@ const project: Project = {
       { id: 'remedial', assumption: { en: `Tutoring before the zhongkao adds ${n.remedialEffect.display} standard deviations, and weaker pupils buy more (also fitted)` }, result: n.wRemedial, spread: { low: n.wRemedialLow, high: n.wRemedialHigh }, tag: 'sim',
         note: { en: `With its buying rule fitted the same way, a real tutoring effect fits the class-rank pattern nearly as well as no effect with buying by wealth (misfit ${n.lossRemedial.display} against ${n.lossHome.display}). The survey pattern cannot rule out an effect this size.` } },
     ],
-    caveat: { en: `One number cannot settle this: the first world looks closer than the second here, but fits the full pattern far worse. The last two worlds were fitted to the observed pattern, so their fit says nothing about how much tutoring helps. And the model misses one national pattern clearly: its gap in academic-track entry between richer and poorer families is ${n.trackGapRatio.display} the national survey figure, and no setting comes within two standard errors. The survey is national; this model is Guangzhou.` },
+    caveat: { en: `One number cannot settle this: the first world looks closer than the second here, but fits the full pattern far worse. The last two worlds were fitted to the observed pattern, so their fit says nothing about how much tutoring helps. And the model misses one national pattern clearly: the family-resource difference in entry to academic senior high is ${n.trackGapRatio.display} the national 2022 income-ranked survey estimate. The urban household-wealth estimates lie closer to the simulation and have wider sampling uncertainty.` },
   },
-  matters: { en: `If most of the gap forms at home before 15, a tutoring ban cannot close much of it. Between able pupils from the richest and poorest ${n.pop40.display} of families, the model finds a ${n.gap40.display} gap in top-university places and traces ${n.gap40Explained.display} of it to six mechanisms: home before 15 accounts for ${n.shareHome.display}, neighborhood junior-school teachers ${n.shareTeachers.display}, all tutoring ${n.shareTutoringExact.display}. Removing all tutoring narrows that gap by ${n.noTutorNarrow.display}; removing home advantage narrows it by ${n.noHomeNarrow.display}. Help that reaches earlier, at home and in junior schools, has more room to matter.` },
+  matters: { en: `If most of the gap forms at home before 15, a tutoring ban cannot close much of it. Between able pupils from the richest and poorest ${n.pop40.display} of families, the model finds a ${n.gap40.display} gap in top-university places and allocates a mean of ${n.gap40Explained.display} to six mechanisms. Early and continuing home support together account for ${n.shareHome.display} of that contrast, neighborhood junior-school teachers ${n.shareTeachers.display} and ordinary private tutoring ${n.shareTutoringExact.display}. Removing ordinary private tutoring narrows that gap by ${n.noTutorNarrow.display}; removing home advantage narrows it by ${n.noHomeNarrow.display}. Help that reaches earlier, at home and in junior schools, has more room to matter.` },
   unsure: [
     { en: 'This is a simulated city built from published rules and studies, not records of real Guangzhou pupils.' },
     { en: `Tutoring’s share of that explained gap depends on how much tutoring before the zhongkao helps: ${n.shareTutoringLow.display} to ${n.shareTutoringHigh.display} across the model’s own range, and ${n.shareTutoring03.display} if a tutoring program adds ${n.effect03.display} standard deviations, close to the ${n.nickow.display} average of structured-tutoring trials.` },
@@ -124,19 +123,17 @@ const project: Project = {
     { en: `Whether the 2021 ban on for-profit academic tutoring narrowed or widened the gap depends on which families complied. Without that evidence, its direction is ${n.banSign.display}.` },
   ],
   explore: [
-    { label: { en: `Guangzhou Explorer: an earlier version of this model, with dials, methods and the math. It keeps ${n.explorerSettings.display} settings; this page uses ${n.nSettings.display}.` }, href: 'guangzhou-explorer/' },
+    { label: { en: 'Guangzhou Education Explorer · pupil placement by family resources', zh: '广州教育机会研究 · 不同家庭背景的升学结果' }, href: 'guangzhou-explorer/' },
   ],
   readMore: [
-    { label: { en: 'Does the Sorting Machine Find Talent? (main paper, Word)' }, href: blob(PAPER.a) },
-    { label: { en: 'Technical companion (Word)' }, href: blob(PAPER.b) },
-    { label: { en: 'Shadow Education Inside the Sorting Machine (Word)' }, href: blob(PAPER.c) },
+    { label: { en: 'Does the Sorting Machine Find Talent? (Word)' }, href: 'guangzhou-explorer/papers/Menefee-2026a-Sorting-Machine-Inequality.docx' },
+    { label: { en: 'Modeling Educational Inequality in Guangzhou · technical companion (Word)' }, href: 'guangzhou-explorer/papers/Menefee-2026b-Technical-Companion.docx' },
+    { label: { en: 'Shadow Education Inside the Sorting Machine (Word)' }, href: 'guangzhou-explorer/papers/Menefee-2026c-Shadow-Education.docx' },
+    { label: { en: 'Replication scripts, saved runs and instructions' }, href: `${research}/tree/main/research/guangzhou-dec26-revision` },
+    { label: { en: 'Placement by family resources (CSV)' }, href: `${research}/blob/main/research/guangzhou-dec26-revision/placement.csv` },
+    { label: { en: 'Full experimental change log and earlier builds' }, href: `${research}/blob/main/research/guangzhou-dec26-revision/EXPERIMENTAL-HISTORY.md` },
   ],
-  changelog: [
-    { date: '2026-12-17', text: { en: 'New page built from the audit-corrected circulation papers.' } },
-    { date: '2026-12-14', text: { en: 'Papers corrected after a full audit of every number.' } },
-    { date: '2026-12-08', text: { en: `Final run: ${n.nSettings.display} settings kept from ${n.nDraws.display}.` } },
-    { date: '2026-11-27', text: { en: 'First working paper and replication files.' } },
-  ],
+  changelog: [],
   numbers,
 }
 export default project

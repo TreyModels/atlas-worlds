@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #18332f;
+  background: #fbfcf9;
+  line-height: 1.6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+html[lang="en"] body [lang="zh-Hans"], html[lang="zh-Hans"] body [lang="en"] { display: none; }
+a { color: #075e57; text-underline-offset: .2em; }
+a:hover { color: #003b35; }
+:focus-visible { outline: 3px solid #aa5127; outline-offset: 3px; }
+.skip { position: absolute; top: -4em; background: white; padding: .4rem; }
+.skip:focus { top: 0; }
+header { border-bottom: 1px solid #c5d2cb; }
+nav, main, footer { width: min(100% - 2.5rem, 53rem); margin-inline: auto; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1.15rem; padding-block: .85rem; font-size: .93rem; }
+nav .brand { font-weight: 750; margin-inline-end: auto; text-decoration: none; }
+nav .language { border-inline-start: 1px solid #b4c7be; padding-inline-start: 1rem; }
+main { padding-block: 2.8rem 1.4rem; }
+h1, h2 { font-family: Georgia, "Songti SC", serif; line-height: 1.13; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 6vw, 4.1rem); letter-spacing: -.035em; margin: 0; }
+h2 { font-size: clamp(1.55rem, 3.5vw, 2.25rem); margin: 0 0 1rem; }
+p { max-width: 75ch; }
+.lead { font-size: clamp(1.16rem, 3vw, 1.45rem); line-height: 1.4; font-family: Georgia, "Songti SC", serif; }
+section { border-top: 1px solid #bdcec4; margin-top: 2.1rem; padding-top: 1.4rem; }
+.papers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; list-style: none; margin: 0; padding: 0; }
+.papers li { border-left: 3px solid #82aba3; padding-left: .85rem; }
+.papers a { font-weight: 650; }
+.papers p { color: #475e57; font-size: .94rem; margin: .4rem 0 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { font-weight: bold; text-align: left; padding-bottom: .3rem; }
+th, td { text-align: right; padding: .52rem .6rem; border-bottom: 1px solid #cddad1; }
+th:first-child { text-align: left; }
+thead { background: #e6efe9; }
+tbody th { font-weight: 500; }
+summary { color: #075e57; cursor: pointer; font-weight: 620; }
+details { margin-block: 1rem; }
+footer { padding-block: 1rem 2.2rem; color: #53655d; font-size: .9rem; }
+@media (max-width: 38rem) {
+  .papers { grid-template-columns: 1fr; }
+  nav { gap: .5rem .75rem; }
+  nav .language { padding-inline-start: .6rem; }
+  main { padding-top: 1.8rem; }
+}

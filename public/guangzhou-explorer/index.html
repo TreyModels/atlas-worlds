@@ -1,372 +1,79 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guangzhou Education Explorer · James W. Menefee III · Atlas Worlds</title>
-<meta name="description" content="A plain-language, bilingual (EN/中文) guide to a simulation study of fairness in Guangzhou school admissions and private tutoring.">
-<meta name="robots" content="index,follow">
-<link rel="stylesheet" href="style.css">
-<link rel="preload" href="data.json" as="fetch" crossorigin>
-<link rel="preload" href="story_paths.json" as="fetch" crossorigin>
-<script src="i18n.js" defer></script>
-<script src="motion.js" defer></script>
-<script src="mc_canvas.js" defer></script>
-<script src="flow_canvas.js" defer></script>
-<script src="dials.js" defer></script>
-<script src="explorer.js" defer></script>
-<script src="parameter-map.js" defer></script>
-<script type="speculationrules">
-{
-  "prerender": [
-    {
-      "where": { "href_matches": ["./*", "*.html"] },
-      "eagerness": "moderate"
-    }
-  ]
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guangzhou Education Explorer · Atlas Worlds</title>
+  <meta name="description" content="Follow academically strong pupils through Guangzhou’s two examinations. Read the three papers, explore placement by family resources, and inspect the study’s saved results and code.">
+  <link rel="stylesheet" href="study.css">
+  <script src="study.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#content" data-i18n="skipLink">Skip to content</a>
+<a class="skip" href="#study"><span lang="en">Skip to the study</span><span lang="zh-Hans">跳到研究正文</span></a>
+<header><nav>
+  <a class="brand" href="../">Atlas Worlds</a>
+  <a href="#papers"><span lang="en">Papers</span><span lang="zh-Hans">论文</span></a>
+  <a href="#results"><span lang="en">Results</span><span lang="zh-Hans">研究结果</span></a>
+  <a href="#data"><span lang="en">Code &amp; data</span><span lang="zh-Hans">代码与数据</span></a>
+  <a class="language" href="?lang=zh" hreflang="zh-Hans" id="language">中文</a>
+</nav></header>
+<main id="study">
+  <h1><span lang="en">Guangzhou Education Explorer</span><span lang="zh-Hans">广州教育机会研究</span></h1>
+  <p class="lead" lang="en">Of pupils who start in the strongest tenth academically, how many finish in the top tenth after Guangzhou’s two examinations?</p>
+  <p class="lead" lang="zh-Hans">在起点学业能力排在全市前一成的学生中，有多少人在经历中考和高考后，最终仍排在前一成？</p>
+  <p lang="en">Among pupils with Guangzhou hukou, the model puts the figure at <strong>44 in 100</strong> for the poorest tenth of families and <strong>90 in 100</strong> for the richest tenth. Much of the difference is already present by the zhongkao, the entrance exam for senior high school. The final ranking includes alternative admission routes and serves as a measure of selective placement. Actual university destinations are unobserved.</p>
+  <p lang="zh-Hans">在广州户籍学生中，模型估计家庭资源最少的一成学生里，每 100 人中有 <strong>44 人</strong>最终进入前一成，而资源最多的一成学生里有 <strong>90 人</strong>。相当一部分差距在中考时已经形成。最终排名计入不同升学途径，用以衡量进入选拔性层次的机会。研究没有观测到学生实际就读的大学。</p>
 
-<header class="masthead">
-  <a class="atlas" href="https://treymodels.github.io/atlas-worlds/">
-    <span class="brand" aria-hidden="true">A</span>
-    <span>Atlas Worlds</span>
-  </a>
-  <div class="masthead-links">
-    <a href="research-update-2026-12-03.html">Research update</a>
-    <a class="doi-pill" href="https://doi.org/10.5281/zenodo.24369167" target="_blank" rel="noopener">
-      <span class="doi-tag">DOI</span>
-      <span>10.5281/zenodo.24369167</span>
-    </a>
-    <a class="source-link" href="https://github.com/TreyModels/atlas-worlds/tree/main/public/guangzhou-explorer" target="_blank" rel="noopener" data-i18n="githubRepo">Explorer source on GitHub</a>
-    <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="ariaLanguage">
-      <button type="button" data-lang="en" aria-pressed="true">EN</button>
-      <button type="button" data-lang="zh" aria-pressed="false">中文</button>
-    </div>
-  </div>
-</header>
-
-<main id="content">
-<section id="research-update" role="note" style="margin:1rem auto;padding:1rem 1.25rem;max-width:70rem;border:1px solid #ad7c1d;border-left:5px solid #ad7c1d;background:#fff8e7;color:#33250b;border-radius:5px;line-height:1.5"><strong>Research update · 3 December 2026.</strong> One tutoring comparison was described as holding families’ tutoring purchases fixed. In the model, some later purchases and school placements can also change. Preliminary checks are under way; the original results remain available. <a href="research-update-2026-12-03.html">Read the details</a> <button type="button" onclick="document.getElementById('research-update').hidden=true" aria-label="Dismiss research update" style="float:right;border:0;background:transparent;color:inherit;cursor:pointer;font-size:1.2rem">×</button></section>
-  <p class="desktop-note" role="note"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><rect x="2.5" y="4" width="19" height="12.5" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 20h8M12 16.5V20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span data-i18n="desktopNote">Best viewed on a desktop or tablet; it works on phones too.</span></p>
-  <section class="intro">
-    <div class="intro-copy">
-      <div class="kicker" data-i18n="kicker">A SIMULATION STUDY OF FAIRNESS IN SCHOOL ADMISSIONS · REVISION 2.3 DRAFT</div>
-      <h1 data-i18n="heroTitle">Is Guangzhou’s school system fair to talented children from poorer families?</h1>
-      <figure class="flow-hero" id="flow-hero" aria-labelledby="flow-title">
-        <figcaption class="flow-head">
-          <span id="flow-title" class="flow-title" data-i18n-path="flow.title">Watch talented pupils pass through the two gates</span>
-          <span class="flow-tag" id="flow-tag">Illustration</span>
-        </figcaption>
-        <div class="flow-frame"><canvas id="flow-canvas" role="img" aria-label="Animation of talented pupils passing through two gates"></canvas></div>
-        <div class="flow-foot">
-          <span class="flow-legend"><i class="lg poor" aria-hidden="true"></i><span id="flow-lg-poor">Poorer family</span><i class="lg rich" aria-hidden="true"></i><span id="flow-lg-rich">Richer family</span></span>
-          <button type="button" class="ghost small-btn" id="flow-toggle">Replay</button>
-        </div>
-        <p class="fine flow-caption" id="flow-caption"></p>
-      </figure>
-      <p class="lead" data-i18n="heroLead">I teach at a public high school in Guangzhou. My students board and are at school all day. When I asked about weekend tutoring, they said no. So I asked a bigger question: does the system find talented children, whatever their family, and lift them to where they belong? Is everyone, including my own students, getting a fair shot?</p>
-      <p class="lead" data-i18n="heroMethod">We cannot follow real pupils from the high-school entrance exam to the university entrance exam, because those records are not open to researchers. So we built an imaginary city of 40,000 pupils and ran it through Guangzhou’s 2026 admission rules. We tried 20,480 different sets of plausible assumptions, kept the 735 that match what surveys observe, and looked at what holds in all of them.</p>
-      <p class="lead" data-i18n="heroAnswer">What we found: the system finds talent, and family advantage gets through on top. Among talented pupils, about 56 in 100 from poorer families reach a selective university place, against about 83 in 100 from richer families. Whether richer pupils are ahead at the same entrance score depends on something we cannot yet measure: whether an early head start fades or keeps compounding. If it fades, poorer and richer pupils with the same score do about equally well. If it compounds, richer pupils pull ahead. At the same score and the same starting talent, richer pupils are ahead either way.</p>
-      <p class="fine" data-i18n="heroEvidence">This is a model, not a measurement. It is a tool for thinking and for deciding what data to collect, not a prediction for any real pupil or school. Starting ability is a model construct, not something we can observe directly.</p>
-      <p class="fine story-hint" data-i18n="storyHint">New here? The guided story below has nine short steps. Each one explains an idea before it shows a number.</p>
-      <div class="mode-bar" role="group" aria-label="Reading mode" data-i18n-aria="ariaMode">
-        <a href="#storyboard-shell" class="mode-btn" data-mode="storyboard" aria-current="location" data-i18n="modeStory">Guided story (9 short steps)</a>
-        <button type="button" class="mode-btn" data-mode="explorer" aria-pressed="false" data-i18n="modeExplorer">Full Explorer &amp; 141 Assumptions</button>
-        <a href="#dials" class="mode-btn mode-dials" id="dials-link" data-i18n="modeDials">Set the dials yourself</a>
-        <a href="methods.html" class="mode-btn" id="methods-link" data-i18n="methodsLink">How we ran the study</a>
-        <a href="math.html" class="mode-btn" id="math-link" data-i18n="mathLink">The math and the code</a>
-      </div>
-      <div class="byline">
-        <span data-i18n="bylineAuthor">Dr. Trey Menefee</span>
-        <span aria-hidden="true">·</span>
-        <span data-i18n="bylineMeta">Revision 1.4 simulation baseline · companion to Revision 2.3 draft · 1 December 2026</span>
-        <span aria-hidden="true">·</span>
-        <span class="badge-precomputed" data-i18n="badgePrecomputed">Results from saved simulations</span>
-      </div>
-      <p class="intro-outputs"><strong>Guangzhou working papers · 23 December 2026</strong> <a href="./papers/Menefee-2026a-Sorting-Machine-Inequality.docx">Educational inequality (Word)</a> <a href="./papers/Menefee-2026b-Technical-Companion.docx">Technical companion (Word)</a> <a href="./papers/Menefee-2026c-Shadow-Education.docx">Shadow education (Word)</a></p>
-      <details class="researcher-links">
-        <summary data-i18n="researchersSummary">For researchers: working paper, code and data</summary>
-        <p class="intro-outputs"><a href="paper.html" data-i18n="downloadPaper">Read the working paper (Revision 2.3 draft)</a> <a href="./research/Guangzhou-Educational-Opportunity-revision-1.5-draft.pdf" data-i18n="paper15">Revision 1.5 draft (PDF)</a> <a href="./research/reassignment-analysis-revision-1.5.zip" data-i18n="reassignmentPackage">Revised independent-switch analysis package</a> <a href="./research/original-model-code-results-2026-11-28.zip" data-i18n="originalPackage">Revision 1.4 baseline model archive</a> <a href="./research/household-choice-model-and-results-2026-11-28.zip" data-i18n="choicePackage">Separate household-choice follow-up archive</a></p>
-        <p class="fine" data-i18n="packageScope">The revised analysis package contains the corrected independent-switch reassignment analysis. The dated archives below preserve the Revision 1.4 baseline and the separate household-choice follow-up.</p>
-      </details>
-    </div>
-
-    <div class="intro-stats" aria-label="Headline results from the 735 fitted versions of the simulated city" data-i18n-aria="ariaHeadline">
-      <div class="stat">
-        <strong data-count="56.3">56.3<small>%</small></strong>
-        <span data-i18n="statPoor">of talented pupils from poorer families reach a selective university place</span>
-      </div>
-      <div class="stat rich">
-        <strong data-count="82.7">82.7<small>%</small></strong>
-        <span data-i18n="statRich">of equally talented pupils from richer families do</span>
-      </div>
-      <div class="ratio-strip">
-        <span class="ratio-label" data-i18n="ratioLabel">Richer pupils’ chance ÷ poorer pupils’ chance (1.00 = equal):</span>
-        <span><b>0.98 to 1.11</b> <span data-i18n="ratioScore">at the same entrance score: 0.98 if early advantages fade, 1.11 if they compound</span></span>
-        <span aria-hidden="true">→</span>
-        <span><b>1.37</b> <span data-i18n="ratioJoint">at the same score and the same talent: about a third higher, either way</span></span>
-      </div>
-      <p class="stat-note" data-i18n="ratioMeaning">A ratio of 1.00 would mean equal chances. 1.37 means richer pupils are about 37% more likely to win a place, not 37 percentage points more.</p>
-      <p class="stat-note" data-i18n="statNote">Talented means starting in the top tenth for ability. Poorer and richer mean the lowest and highest 40% of local families by wealth. A selective university place is the model’s top 10% of the cohort, used as a stand-in for selective universities. Figures are middle values across the 735 versions of the simulated city. Across versions, the poorer rate runs from about 44 to 69 in 100 and the richer rate from about 73 to 90.</p>
-    </div>
-  </section>
-
-  <section id="storyboard-shell" class="panel storyboard-panel" aria-labelledby="story-title">
-    <div class="story-stage">
-      <div class="story-text">
-        <div id="story-tag" class="kicker"></div>
-        <h2 id="story-title" tabindex="-1">A teacher’s question</h2>
-        <p id="story-lead" class="story-lead"></p>
-        <div id="story-body" class="story-body"></div>
-        <p id="story-sub" class="fine"></p>
-        <div id="story-controls" class="story-controls"></div>
-        <p id="story-bullets-lead" hidden></p>
-        <ul id="story-bullets" class="story-bullets" hidden></ul>
-        <div id="story-callout" class="delta-box" hidden></div>
-        <div id="story-ctas" class="story-ctas" hidden></div>
-      </div>
-      <div class="story-visual" id="story-visual-wrap">
-        <figure class="chart" id="story-figure">
-          <div class="chart-top">
-            <div>
-              <figcaption id="story-metric"></figcaption>
-              <div id="story-interval" class="fine"></div>
-            </div>
-            <span id="story-pill" class="case-pill"></span>
-          </div>
-          <div id="story-chart-slider" hidden></div>
-          <div class="canvas-frame">
-            <canvas id="story-chart" role="img" aria-label="Storyboard saved result chart" data-i18n-aria="ariaStoryChart"></canvas>
-          </div>
-          <div id="story-values" class="values" aria-live="polite"></div>
-          <p id="story-caption" class="fine description"></p>
-        </figure>
-        <div id="story-extra" hidden></div>
-      </div>
-    </div>
-    <div class="story-topbar">
-      <div class="story-dots" id="story-dots" role="tablist" aria-label="Storyboard steps" data-i18n-aria="ariaStorySteps"></div>
-      <div class="story-top-right">
-        <span id="story-step-counter" class="fine"></span>
-        <button type="button" class="ghost small-btn" id="btn-skip-explorer" data-i18n="skipToExplorer">Skip → Full Explorer</button>
-      </div>
-    </div>
-    <div class="story-nav">
-      <button type="button" id="story-prev" class="ghost" data-i18n="storyPrev">← Previous</button>
-      <span id="story-nav-counter" class="story-nav-counter"></span>
-      <button type="button" id="story-next" class="secondary" data-i18n="storyNext">Next →</button>
-    </div>
-  </section>
-
-  <section id="dials" class="panel dials-panel" aria-labelledby="dials-title">
-    <div class="dials-head">
-      <div class="kicker" data-i18n="dialsKicker">TRY IT YOURSELF</div>
-      <h2 id="dials-title" tabindex="-1" data-i18n-path="dials.title">Set the dials yourself</h2>
-      <p class="lead dials-lead" data-i18n-path="dials.lead">Every answer here comes from runs we already computed; the page finds the runs closest to your settings.</p>
-      <p class="fine" data-i18n-path="dials.sub">Move a dial to say what you think is true. Dials you leave alone are averaged over everything we tried. Nothing new is simulated in your browser.</p>
-    </div>
-    <div id="dials-mount"></div>
-  </section>
-
-  <div id="explorer-shell" hidden>
-    <div class="explorer-top-return">
-      <button type="button" class="ghost small-btn" id="btn-back-story" data-i18n="backToStory">← Guided Storyboard</button>
-      <button type="button" class="ghost small-btn" id="btn-to-dials" data-i18n="explorerDialsBtn">Set the dials yourself</button>
-    </div>
-
-  <nav class="tabs" aria-label="Explorer sections" data-i18n-aria="ariaSections">
-    <button type="button" data-tab="findings" aria-controls="findings" aria-pressed="true">
-      <span data-i18n="tabFindings">Explore results</span> <span class="tab-count" id="topic-count-badge">16</span>
-    </button>
-    <button type="button" data-tab="assumptions" aria-controls="assumptions" aria-pressed="false">
-      <span data-i18n="tabAssumptions">Assumptions &amp; tinker</span> <span class="tab-count" id="assumption-count-badge">141</span>
-    </button>
-    <button type="button" data-tab="sources" aria-controls="sources" aria-pressed="false">
-      <span data-i18n="tabSources">Sources, DOI &amp; provenance</span>
-    </button>
-  </nav>
-
-  <!-- TAB 1: EXPLORE RESULTS -->
-  <section class="panel explorer-wrap" id="findings" aria-labelledby="explorer-title">
-    <div class="category-bar" id="category-bar" role="group" aria-label="Filter research questions by theme" data-i18n-aria="ariaFilterTopics"></div>
-
-    <div class="explorer">
-      <div class="controls">
-        <label for="topic" data-i18n="lblTopic">Research question</label>
-        <select id="topic"></select>
-        <h2 id="explorer-title" tabindex="-1">Who reaches a selective university</h2>
-        <p id="explanation"></p>
-
-        <div class="case-control">
-          <div class="case-label-row">
-            <label for="case-select" data-i18n="lblCase">Saved parameter setting</label>
-            <span id="case-position" class="fine"></span>
-          </div>
-          <select id="case-select"></select>
-          <div class="control-actions">
-            <button id="reset-case" class="ghost" type="button" data-i18n="btnReset">Reset to baseline</button>
-            <button id="copy" class="secondary" type="button" data-i18n="btnCopyLink">Copy link</button>
-          </div>
-          <span id="copy-status" class="sr-only" role="status"></span>
-        </div>
-
-        <div id="topic-note" class="delta-box topic-note" hidden></div>
-        <div id="delta-box" class="delta-box" hidden></div>
-
-        <p class="fine guardrail-note" data-i18n="guardrail">Controls step strictly through discrete saved runs from completed experiments. No live simulation is executed in the browser.</p>
-      </div>
-
-      <div class="chart-column">
-        <figure class="chart">
-          <div class="chart-top">
-            <div>
-              <figcaption id="metric" tabindex="-1"></figcaption>
-              <div id="interval" class="fine"></div>
-            </div>
-            <span id="active-case-pill" class="case-pill"></span>
-          </div>
-          <div class="slider-controls">
-            <button id="prev" type="button" aria-label="Previous saved case" data-i18n-aria="ariaPrevCase">−</button>
-            <input type="range" id="case-slider" min="0" max="1" step="1" value="0" aria-label="Saved case slider" data-i18n-aria="ariaCaseSlider">
-            <button id="next" type="button" aria-label="Next saved case" data-i18n-aria="ariaNextCase">+</button>
-          </div>
-          <div class="canvas-frame">
-            <canvas id="chart" role="img" aria-label="Saved result chart" data-i18n-aria="ariaChart" aria-describedby="result-values"></canvas>
-          </div>
-          <div id="result-values" class="values" aria-live="polite"></div>
-          <p id="case-caption" class="fine description"></p>
-        </figure>
-
-        <section class="sweep-panel" aria-labelledby="sweep-heading">
-          <div class="sweep-head">
-            <h3 id="sweep-heading" data-i18n="sweepHeading">Saved sweep overview</h3>
-            <span id="sweep-subtitle" class="fine">Click any saved case to compare</span>
-          </div>
-          <div id="sweep-list" class="sweep-list"></div>
-        </section>
-      </div>
-    </div>
-    <section class="sweep-panel parameter-map" aria-labelledby="map-title">
-      <h3 id="map-title" data-i18n="mapTitle">How do two assumptions change the result?</h3>
-      <p data-i18n="mapLead">The main charts change one saved case at a time. Here you can compare two assumptions across the full 1,024-setting sweep. Each square averages the saved outcomes in that pair of ranges.</p>
-      <div class="map-controls">
-        <label><span data-i18n="mapRows">Rows</span><select id="map-rows"></select></label>
-        <label><span data-i18n="mapColumns">Columns</span><select id="map-columns"></select></label>
-        <label><span data-i18n="mapOutcome">Outcome</span><select id="map-outcome"></select></label>
-      </div>
-      <p class="fine" id="map-legend"></p>
-      <table class="map-grid" id="map-grid" aria-labelledby="map-title" aria-describedby="map-legend"></table>
-      <p class="map-detail" id="map-detail" aria-live="polite"></p>
-      <p class="fine" data-i18n="mapLimit">The four bands divide each input’s sampled range into equal widths. Other assumptions vary within each square, so the colors show patterns across saved runs. An empty square had no sampled settings.</p>
-    </section>
-  </section>
-
-  <!-- TAB 2: ASSUMPTIONS & TINKER -->
-  <section id="assumptions" class="panel assumption-panel" aria-labelledby="assumption-title" hidden>
-    <div class="assumption-head">
-      <div>
-        <h2 id="assumption-title" data-i18n="assumpTitle">Assumptions, and what happens if you change them</h2>
-        <p data-i18n="assumpLead">Inspect the default, tested range, and empirical basis for all 141 documented assumptions.</p>
-      </div>
-    </div>
-
-    <div class="filters">
-      <div>
-        <label for="search" data-i18n="lblSearch">Search assumptions</label>
-        <input id="search" type="search" placeholder="Try boarding, decay, income, hukou, or gain">
-      </div>
-      <div>
-        <label for="group" data-i18n="lblGroup">Category</label>
-        <select id="group"><option value="">All categories</option></select>
-      </div>
-      <div>
-        <label for="version" data-i18n="lblModel">Model</label>
-        <select id="version"><option value="">Both models</option></select>
-      </div>
-    </div>
-
-    <div class="filter-bar-secondary">
-      <label class="toggle-check">
-        <input type="checkbox" id="tinkerable-only">
-        <span data-i18n="lblTinkerableOnly">Show only assumptions with saved interactive comparisons</span>
-      </label>
-      <p id="assumption-count" class="fine" role="status"></p>
-    </div>
-
-    <div id="register"></div>
-  </section>
-
-  <!-- TAB 3: SOURCES, DOI & PROVENANCE -->
-  <section id="sources" class="panel source-panel" aria-labelledby="source-title" hidden>
-    <h2 id="source-title" data-i18n="srcTitle">Sources, citation &amp; data provenance</h2>
-    <p data-i18n="srcLeadPlain">The main admissions experiment tried 1,024 sets of assumptions.</p>
-
-    <div class="citation-grid">
-      <div class="cite-card">
-        <h3 data-i18n="citeHeading">Cite this working paper &amp; collection</h3>
-        <p class="fine"><span data-i18n="citeLead">Collection DOI:</span> <a href="https://doi.org/10.5281/zenodo.24369167" target="_blank" rel="noopener"><strong>https://doi.org/10.5281/zenodo.24369167</strong></a></p>
-        <pre id="apa-cite" class="cite-block" lang="en">Menefee, J. W., III. (2026). Educational opportunity and private tutoring in Guangzhou (Working paper, Revision 2.3 draft). Atlas Worlds. https://doi.org/10.5281/zenodo.24369167 (Atlas collection DOI)</pre>
-        <div class="cite-actions">
-          <button type="button" class="secondary" id="copy-apa" data-i18n="btnCopyApa">Copy APA citation</button>
-          <button type="button" class="ghost" id="copy-bib" data-i18n="btnCopyBib">Copy BibTeX</button>
-          <span id="cite-status" class="fine" role="status"></span>
-        </div>
-      </div>
-
-      <div class="cite-card">
-        <h3 data-i18n="dlHeading">Download verified data snapshots</h3>
-        <ul class="download-list">
-          <li><a href="data.json" download><code>data.json</code> — <span data-i18n="dlDataLabel">All 16 topics and saved cases</span></a></li>
-          <li><a href="dials.json" download><code>dials.json</code> — <span data-i18n="dlDialsLabel">The 20,480 saved runs behind the dials</span></a></li>
-          <li><a href="assumptions.json" download><code>assumptions.json</code> — <span data-i18n="dlAssump">Full 141-parameter register</span></a></li>
-          <li><a href="story_paths.json" download><code>story_paths.json</code> — <span data-i18n="dlStory">Real saved example-cohort results</span></a></li>
-          <li><a href="provenance.json" download><code>provenance.json</code> — <span data-i18n="dlProvLabel">Experiment scope and SHA-256 fingerprints</span></a></li>
-          <li><a href="./research/original-model-code-results-2026-11-28.zip" download data-i18n="originalPackageSource">Revision 1.4 baseline model code and outputs (28 Nov 2026)</a></li>
-          <li><a href="./research/household-choice-model-and-results-2026-11-28.zip" download data-i18n="choicePackageSource">Separate household-choice follow-up code and results (28 Nov 2026)</a></li>
-          <li><a href="./research/reassignment-analysis-revision-1.5.zip" download data-i18n="reassignmentPackageSource">Corrected independent-switch reassignment analysis code and results (Revision 1.5)</a></li>
-          <li class="fine" data-i18n="packageScopeSource">The first two archives are preserved baselines and do not by themselves reproduce the corrected reassignment results in the Revision 1.5 draft.</li>
-          <li><a href="https://github.com/TreyModels/atlas-worlds/tree/main/research/guangzhou-revision-1.6-home-input" target="_blank" rel="noopener" data-i18n="homeInputSource">Revision 1.6 family-input and boarding sweep: code and results (GitHub)</a></li>
-          <li><a href="https://github.com/TreyModels/atlas-worlds/tree/main/research/guangzhou-working-paper" target="_blank" rel="noopener" data-i18n="linkEarlierArchive">GitHub working-paper archive (earlier revision)</a></li>
-          <li><a href="https://doi.org/10.5281/zenodo.24369167" target="_blank" rel="noopener" data-i18n="linkZenodo">Zenodo Atlas Worlds collection</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <h3 data-i18n="anchorsHeading">Empirical &amp; institutional anchors</h3>
-    <ul class="anchor-list" lang="en">
-      <li><strong>Bray, M. (2007).</strong> <em>The shadow education system: Private tutoring and its implications for planners</em> (2nd ed.). UNESCO IIEP. <a href="https://etico.iiep.unesco.org/sites/default/files/2017-09/118486e.pdf" target="_blank" rel="noopener">PDF</a></li>
-      <li><strong>Bray, M. (2024).</strong> Timescapes of shadow education: Patterns and forces in the temporal features of private supplementary tutoring. <em>Globalisation, Societies and Education, 22</em>(5), 890–903. <a href="https://doi.org/10.1080/14767724.2022.2143330" target="_blank" rel="noopener">DOI</a></li>
-      <li><strong>Zhang, W., &amp; Bray, M. (2018).</strong> Equalising schooling, unequalising private supplementary tutoring: Access and tracking through shadow education in China. <em>Oxford Review of Education, 44</em>(2), 221–238. <a href="https://doi.org/10.1080/03054985.2017.1389710">doi.org/10.1080/03054985.2017.1389710</a></li>
-      <li><strong>Zhang, W., &amp; Bray, M. (2021).</strong> A changing environment of urban education: Historical and spatial analysis of private supplementary tutoring in China. <em>Environment and Urbanization, 33</em>(1), 43–62. <a href="https://doi.org/10.1177/0956247820981820">doi.org/10.1177/0956247820981820</a></li>
-      <li><strong>Liu, J., &amp; Bray, M. (2025).</strong> Parental heuristics and demand for private tutoring: Continuities amidst changes brought by China’s double-reduction policy. <em>International Journal of Educational Development, 119</em>, 103451. <a href="https://doi.org/10.1016/j.ijedudev.2025.103451" target="_blank" rel="noopener">DOI</a></li>
-      <li><strong>Wei, Y. (2024).</strong> Household expenditure on education in China (CIEFR-HS 2018–19 first-tier city participation). <em>ECNU Review of Education, 7</em>(3). <a href="https://doi.org/10.1177/20965311241243389" target="_blank" rel="noopener">DOI</a></li>
-      <li><strong>Wei, Y. (2026).</strong> National CIEFR off-campus tutoring participation trends, 2017–2025. Peking University CIEFR. <a href="https://ciefr.pku.edu.cn/xwdt/bsdt/a811110264e04d5fa3caca9ce6f960d9.htm" target="_blank" rel="noopener">Release</a></li>
-      <li><strong>Liu, D., Morgan, W. J., Zhang, X., &amp; Wu, W. (2024).</strong> Private tutoring before and after Double Reduction in one Guangzhou school. <em>SAGE Open, 14</em>(2). <a href="https://doi.org/10.1177/21582440241255864" target="_blank" rel="noopener">DOI</a></li>
-      <li><strong>Kang, C., &amp; Park, Y. S. (n.d.) &amp; Ryu, D., &amp; Kang, C. (2013).</strong> Distributional and middle-school test-score tutoring effects in South Korea (sensitivity references). <a href="https://www.kdi.re.kr/upload/10152/Paper_9.pdf" target="_blank" rel="noopener">KDI Paper</a> · <a href="https://doi.org/10.1111/asej.12002" target="_blank" rel="noopener">Asian Economic Journal</a></li>
+  <section id="papers">
+    <h2><span lang="en">The three working papers</span><span lang="zh-Hans">三篇研究论文</span></h2>
+    <ul class="papers">
+      <li><a href="papers/Menefee-2026a-Sorting-Machine-Inequality.docx"><span lang="en">Does the Sorting Machine Find Talent?</span><span lang="zh-Hans">选拔机制能发现人才吗？</span></a><p lang="en">Where academically strong children from different families finish after the two exams. Word, in English.</p><p lang="zh-Hans">不同家庭背景的高起点学生在两次考试后的升学去向。英文 Word 文档。</p></li>
+      <li><a href="papers/Menefee-2026b-Technical-Companion.docx"><span lang="en">Modeling Educational Inequality in Guangzhou</span><span lang="zh-Hans">广州教育不平等的建模方法</span></a><p lang="en">The technical companion explains the model, its empirical benchmarks and how to reproduce the calculations. Word, in English.</p><p lang="zh-Hans">技术论文说明模型设定、实证依据及如何复现计算。英文 Word 文档。</p></li>
+      <li><a href="papers/Menefee-2026c-Shadow-Education.docx"><span lang="en">Shadow Education Inside the Sorting Machine</span><span lang="zh-Hans">选拔机制中的影子教育</span></a><p lang="en">Who buys tutoring, who gains from it, and what a comparison of their scores can tell us. Word, in English.</p><p lang="zh-Hans">哪些学生参加补习、谁从中受益，以及分数比较能够说明什么。英文 Word 文档。</p></li>
     </ul>
-
-    <h3 data-i18n="provHeading">Cryptographic provenance (SHA-256)</h3>
-    <p class="fine" data-i18n="provPlain">A SHA-256 fingerprint is a long code that changes if even one character of a file changes.</p>
-    <div id="provenance-table-wrap" class="table-scroll"></div>
   </section>
-
-  </div>
-
-  <p id="load-error" role="alert" hidden></p>
+  <section id="results">
+    <h2><span lang="en">Where the children finish</span><span lang="zh-Hans">不同家庭背景学生的最终排名</span></h2>
+    <p lang="en">Starting ability is ranked across the whole simulated city. Family resources are ranked among local-hukou pupils. The table follows those who start in the citywide top tenth and gives the share finishing in each selective tier. Both tiers use the size of the whole cohort.</p>
+    <p lang="zh-Hans">起点能力按全市模拟学生排名，家庭资源按广州户籍学生排名。下表追踪起点能力位于全市前一成的本地户籍学生，给出最终进入两个层次的比例。两个层次的名额均以全体模拟学生人数为基数。</p>
+    <table>
+      <caption><span lang="en">Guangzhou placement estimates</span><span lang="zh-Hans">广州模拟升学结果</span></caption>
+      <thead><tr><th scope="col"><span lang="en">Family resources</span><span lang="zh-Hans">家庭资源</span></th><th scope="col"><span lang="en">Final top 10%</span><span lang="zh-Hans">最终前 10%</span></th><th scope="col"><span lang="en">Final top 20%</span><span lang="zh-Hans">最终前 20%</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><span lang="en">Poorest tenth</span><span lang="zh-Hans">最低 10%</span></th><td>44.3%</td><td>80.8%</td></tr>
+        <tr><th scope="row"><span lang="en">Poorest 40%</span><span lang="zh-Hans">最低 40%</span></th><td>56.7%</td><td>88.0%</td></tr>
+        <tr><th scope="row"><span lang="en">Richest 40%</span><span lang="zh-Hans">最高 40%</span></th><td>82.8%</td><td>97.6%</td></tr>
+        <tr><th scope="row"><span lang="en">Richest fifth</span><span lang="zh-Hans">最高 20%</span></th><td>86.8%</td><td>98.4%</td></tr>
+        <tr><th scope="row"><span lang="en">Richest tenth</span><span lang="zh-Hans">最高 10%</span></th><td>89.7%</td><td>99.0%</td></tr>
+      </tbody>
+    </table>
+    <p lang="en">Each percentage is the middle estimate across 342 settings that meet four empirical benchmarks and a local school-seat constraint. Each setting follows 40,000 simulated pupils. The median gap in final top-tenth placement between the richest and poorest 40% is <strong>25.72 percentage points</strong>, calculated within each setting before taking the median.</p>
+    <p lang="zh-Hans">每个百分比取自符合四项实证基准及本地学位约束的 342 组设定的中位数，每组模拟 40,000 名学生。按每组分别计算资源最高与最低 40% 学生最终进入前一成的比例差，再取中位数，结果为 <strong>25.72 个百分点</strong>。</p>
+    <details><summary><span lang="en">How sensitive is the gap to the link between family background and exam scores?</span><span lang="zh-Hans">升学差距对家庭背景与中考成绩之间的相关程度有多敏感？</span></summary>
+      <p lang="en">An Anhui study linked official zhongkao marks to family background for 4,010 pupils in 53 schools. Among the 79 Guangzhou settings closest to that relationship, 59.0% of able pupils in the poorest 40% and 83.1% in the richest 40% finish in the top tenth. Their median within-setting gap is 22.49 points. The children in this comparison are still simulated Guangzhou pupils.</p>
+      <p lang="zh-Hans">安徽的一项研究将 53 所学校 4,010 名学生的正式中考成绩与家庭背景相匹配。在最接近这一相关程度的 79 组广州设定中，家庭资源最低 40% 的高起点学生有 59.0% 最终进入前一成，最高 40% 的这一比例为 83.1%。各组内差距的中位数为 22.49 个百分点。这里追踪的仍是模拟的广州学生。</p>
+    </details>
+    <p lang="en"><a href="settings/">Adjust the assumptions using 20,480 saved runs</a></p>
+    <p lang="zh-Hans"><a href="settings/?lang=zh">调整模型参数，查看 20,480 组已保存模拟的结果</a></p>
+    <p><a href="../guangzhou/"><span lang="en">Explore pupil destinations and tutoring assumptions interactively</span><span lang="zh-Hans">互动查看学生去向与补习假设</span></a></p>
+  </section>
+  <section id="data">
+    <h2><span lang="en">Scripts, numbers and experimental history</span><span lang="zh-Hans">脚本、数据与完整实验记录</span></h2>
+    <ul>
+      <li><a href="https://github.com/TreyModels/atlas-worlds/tree/main/research/guangzhou-dec26-revision"><span lang="en">Replication scripts, saved runs and instructions</span><span lang="zh-Hans">复现脚本、已保存的模拟结果与使用说明</span></a></li>
+      <li><a href="https://github.com/TreyModels/atlas-worlds/blob/main/research/guangzhou-dec26-revision/placement.csv"><span lang="en">Placement by family resources, including the Anhui comparison (CSV)</span><span lang="zh-Hans">按家庭资源划分的升学结果，含安徽对照（CSV）</span></a></li>
+      <li><a href="https://github.com/TreyModels/atlas-worlds/blob/main/research/guangzhou-dec26-revision/EXPERIMENTAL-HISTORY.md"><span lang="en">Full experimental change log</span><span lang="zh-Hans">完整实验变更记录</span></a></li>
+    </ul>
+    <details id="archive"><summary><span lang="en">Earlier papers and Explorer builds</span><span lang="zh-Hans">历史论文与交互工具</span></summary>
+      <ul>
+        <li><a href="explorer-2026-12-03.html"><span lang="en">December 3 Explorer with the guided story, dials and methods</span><span lang="zh-Hans">12 月 3 日版交互工具、模拟参数与方法说明</span></a></li>
+        <li><a href="archive-2026-12-02-1700/index.html"><span lang="en">December 2 Explorer archive</span><span lang="zh-Hans">12 月 2 日版交互工具存档</span></a></li>
+        <li><a href="https://github.com/TreyModels/atlas-worlds/tree/bde203f1/public/guangzhou-explorer"><span lang="en">December 8 Explorer, papers and saved figures on GitHub</span><span lang="zh-Hans">GitHub 上的 12 月 8 日版交互工具、论文与结果图</span></a></li>
+        <li><a href="https://github.com/TreyModels/atlas-worlds/tree/0cd7825f/public/guangzhou-explorer/papers"><span lang="en">December 23 working papers</span><span lang="zh-Hans">12 月 23 日版工作论文</span></a></li>
+      </ul>
+    </details>
+  </section>
 </main>
-
-<footer>
-  <span data-i18n="footerLeft">Guangzhou Education Explorer · Revision 1.4 baseline · James W. Menefee III</span>
-  <span>
-    <a href="https://doi.org/10.5281/zenodo.24369167" target="_blank" rel="noopener">DOI 10.5281/zenodo.24369167</a>
-    ·
-    <a href="https://github.com/TreyModels/atlas-worlds/tree/main/public/guangzhou-explorer" target="_blank" rel="noopener" data-i18n="githubRepo">Explorer source on GitHub</a>
-  </span>
-</footer>
+<footer>James W. Menefee III · Atlas Worlds</footer>
 </body>
 </html>
-

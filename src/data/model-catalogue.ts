@@ -206,7 +206,7 @@ export const familyResearch: Record<ModelFamily, { label: string; href: string }
     { label: 'Research bundle · code, data & findings', href: 'research/fertility/fertility-research-full.zip' },
   ],
   shadow: [
-    { label: 'Guangzhou working paper', href: 'research/guangzhou/paper.pdf' },
+    { label: 'Guangzhou study and working papers', href: 'guangzhou-explorer/' },
   ],
   deephistory: [
     { label: 'Release and Capture: plain-English write-up (unfinished)', href: 'research/release-capture.html' },
