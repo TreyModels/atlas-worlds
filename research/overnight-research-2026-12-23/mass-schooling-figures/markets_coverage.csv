@@ -1,0 +1,183 @@
+stage,market,support,region,systems,windows,codes
+primary,urban,available,East Asia & Pacific,22,528,AUS CHN FJI IDN JPN KHM KIR KOR LAO MMR MNG MYS NRU PHL PNG THA TLS TON TUV VNM VUT WSM
+primary,urban,available,Europe & Central Asia,48,1150,ALB ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE TJK TKM TUR UKR UZB
+primary,urban,available,Latin America & Caribbean,26,624,ARG BOL BRA BRB CHL COL CRI CUB DOM ECU GTM GUY HND HTI JAM LCA MEX NIC PAN PER PRY SLV SUR TTO URY VEN
+primary,urban,available,"Middle East, North Africa, Afghanistan & Pakistan",16,361,AFG DJI DZA EGY IRN IRQ ISR JOR MAR MLT PAK PSE QAT SYR TUN YEM
+primary,urban,available,North America,2,48,CAN USA
+primary,urban,available,South Asia,5,120,BGD BTN IND MDV NPL
+primary,urban,available,Sub-Saharan Africa,45,1064,AGO BDI BEN BFA BWA CAF CIV CMR COD COG COM ETH GAB GHA GIN GMB GNB GNQ KEN LBR LSO MDG MLI MOZ MRT MUS MWI NAM NER NGA RWA SDN SEN SLE SOM SSD STP SWZ TCD TGO TZA UGA ZAF ZMB ZWE
+primary,urban,common,East Asia & Pacific,2,15,MNG VNM
+primary,urban,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+primary,urban,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+primary,urban,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+primary,urban,common,Sub-Saharan Africa,2,20,MUS ZAF
+primary,formal,available,East Asia & Pacific,2,15,MNG VNM
+primary,formal,available,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+primary,formal,available,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+primary,formal,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+primary,formal,available,Sub-Saharan Africa,2,20,MUS ZAF
+primary,formal,common,East Asia & Pacific,2,15,MNG VNM
+primary,formal,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+primary,formal,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+primary,formal,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+primary,formal,common,Sub-Saharan Africa,2,20,MUS ZAF
+primary,wage,available,East Asia & Pacific,19,456,AUS CHN FJI IDN JPN KHM KOR LAO MMR MNG MYS PHL PNG THA TLS TON VNM VUT WSM
+primary,wage,available,Europe & Central Asia,48,1147,ALB ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE TJK TKM TUR UKR UZB
+primary,wage,available,Latin America & Caribbean,26,624,ARG BOL BRA BRB CHL COL CRI CUB DOM ECU GTM GUY HND HTI JAM LCA MEX NIC PAN PER PRY SLV SUR TTO URY VEN
+primary,wage,available,"Middle East, North Africa, Afghanistan & Pakistan",16,359,AFG DJI DZA EGY IRN IRQ ISR JOR MAR MLT PAK PSE QAT SYR TUN YEM
+primary,wage,available,North America,2,48,CAN USA
+primary,wage,available,South Asia,5,120,BGD BTN IND MDV NPL
+primary,wage,available,Sub-Saharan Africa,45,1062,AGO BDI BEN BFA BWA CAF CIV CMR COD COG COM ETH GAB GHA GIN GMB GNB GNQ KEN LBR LSO MDG MLI MOZ MRT MUS MWI NAM NER NGA RWA SDN SEN SLE SOM SSD STP SWZ TCD TGO TZA UGA ZAF ZMB ZWE
+primary,wage,common,East Asia & Pacific,2,15,MNG VNM
+primary,wage,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+primary,wage,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+primary,wage,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+primary,wage,common,Sub-Saharan Africa,2,20,MUS ZAF
+primary,formal_nonag,available,East Asia & Pacific,2,15,MNG VNM
+primary,formal_nonag,available,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+primary,formal_nonag,available,Latin America & Caribbean,12,69,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+primary,formal_nonag,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+primary,formal_nonag,available,Sub-Saharan Africa,2,20,MUS ZAF
+primary,formal_nonag,common,East Asia & Pacific,2,15,MNG VNM
+primary,formal_nonag,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+primary,formal_nonag,common,Latin America & Caribbean,12,69,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+primary,formal_nonag,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+primary,formal_nonag,common,Sub-Saharan Africa,2,20,MUS ZAF
+lower_secondary,urban,available,East Asia & Pacific,21,504,AUS CHN FJI IDN KHM KIR KOR LAO MMR MNG MYS NRU PHL PNG THA TLS TON TUV VNM VUT WSM
+lower_secondary,urban,available,Europe & Central Asia,48,1150,ALB ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE TJK TKM TUR UKR UZB
+lower_secondary,urban,available,Latin America & Caribbean,26,624,ARG BOL BRA BRB CHL COL CRI CUB DOM ECU GTM GUY HND HTI JAM LCA MEX NIC PAN PER PRY SLV SUR TTO URY VEN
+lower_secondary,urban,available,"Middle East, North Africa, Afghanistan & Pakistan",14,318,DJI DZA EGY IRN IRQ ISR JOR MAR MLT PAK PSE QAT SYR YEM
+lower_secondary,urban,available,North America,2,48,CAN USA
+lower_secondary,urban,available,South Asia,5,120,BGD BTN IND MDV NPL
+lower_secondary,urban,available,Sub-Saharan Africa,44,1040,AGO BDI BEN BFA BWA CAF CIV CMR COD COG COM ETH GAB GHA GIN GMB GNB GNQ KEN LBR LSO MDG MLI MOZ MRT MUS MWI NAM NER NGA RWA SDN SEN SLE SOM SSD STP TCD TGO TZA UGA ZAF ZMB ZWE
+lower_secondary,urban,common,East Asia & Pacific,2,15,MNG VNM
+lower_secondary,urban,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+lower_secondary,urban,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+lower_secondary,urban,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+lower_secondary,urban,common,Sub-Saharan Africa,2,20,MUS ZAF
+lower_secondary,formal,available,East Asia & Pacific,2,15,MNG VNM
+lower_secondary,formal,available,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+lower_secondary,formal,available,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+lower_secondary,formal,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+lower_secondary,formal,available,Sub-Saharan Africa,2,20,MUS ZAF
+lower_secondary,formal,common,East Asia & Pacific,2,15,MNG VNM
+lower_secondary,formal,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+lower_secondary,formal,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+lower_secondary,formal,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+lower_secondary,formal,common,Sub-Saharan Africa,2,20,MUS ZAF
+lower_secondary,wage,available,East Asia & Pacific,18,432,AUS CHN FJI IDN KHM KOR LAO MMR MNG MYS PHL PNG THA TLS TON VNM VUT WSM
+lower_secondary,wage,available,Europe & Central Asia,48,1147,ALB ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE TJK TKM TUR UKR UZB
+lower_secondary,wage,available,Latin America & Caribbean,26,624,ARG BOL BRA BRB CHL COL CRI CUB DOM ECU GTM GUY HND HTI JAM LCA MEX NIC PAN PER PRY SLV SUR TTO URY VEN
+lower_secondary,wage,available,"Middle East, North Africa, Afghanistan & Pakistan",14,316,DJI DZA EGY IRN IRQ ISR JOR MAR MLT PAK PSE QAT SYR YEM
+lower_secondary,wage,available,North America,2,48,CAN USA
+lower_secondary,wage,available,South Asia,5,120,BGD BTN IND MDV NPL
+lower_secondary,wage,available,Sub-Saharan Africa,44,1038,AGO BDI BEN BFA BWA CAF CIV CMR COD COG COM ETH GAB GHA GIN GMB GNB GNQ KEN LBR LSO MDG MLI MOZ MRT MUS MWI NAM NER NGA RWA SDN SEN SLE SOM SSD STP TCD TGO TZA UGA ZAF ZMB ZWE
+lower_secondary,wage,common,East Asia & Pacific,2,15,MNG VNM
+lower_secondary,wage,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+lower_secondary,wage,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+lower_secondary,wage,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+lower_secondary,wage,common,Sub-Saharan Africa,2,20,MUS ZAF
+lower_secondary,formal_nonag,available,East Asia & Pacific,2,15,MNG VNM
+lower_secondary,formal_nonag,available,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+lower_secondary,formal_nonag,available,Latin America & Caribbean,12,69,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+lower_secondary,formal_nonag,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+lower_secondary,formal_nonag,available,Sub-Saharan Africa,2,20,MUS ZAF
+lower_secondary,formal_nonag,common,East Asia & Pacific,2,15,MNG VNM
+lower_secondary,formal_nonag,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+lower_secondary,formal_nonag,common,Latin America & Caribbean,12,69,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+lower_secondary,formal_nonag,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+lower_secondary,formal_nonag,common,Sub-Saharan Africa,2,20,MUS ZAF
+upper_secondary,urban,available,East Asia & Pacific,21,504,AUS CHN FJI IDN KHM KIR KOR LAO MMR MNG MYS NRU PHL PNG THA TLS TON TUV VNM VUT WSM
+upper_secondary,urban,available,Europe & Central Asia,48,1150,ALB ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE TJK TKM TUR UKR UZB
+upper_secondary,urban,available,Latin America & Caribbean,26,624,ARG BOL BRA BRB CHL COL CRI CUB DOM ECU GTM GUY HND HTI JAM LCA MEX NIC PAN PER PRY SLV SUR TTO URY VEN
+upper_secondary,urban,available,"Middle East, North Africa, Afghanistan & Pakistan",14,318,DJI DZA EGY IRN IRQ ISR JOR MAR MLT PAK PSE QAT SYR YEM
+upper_secondary,urban,available,North America,2,48,CAN USA
+upper_secondary,urban,available,South Asia,5,120,BGD BTN IND MDV NPL
+upper_secondary,urban,available,Sub-Saharan Africa,44,1040,AGO BDI BEN BFA BWA CAF CIV CMR COD COG COM ETH GAB GHA GIN GMB GNB GNQ KEN LBR LSO MDG MLI MOZ MRT MUS MWI NAM NER NGA RWA SDN SEN SLE SOM SSD STP TCD TGO TZA UGA ZAF ZMB ZWE
+upper_secondary,urban,common,East Asia & Pacific,2,15,MNG VNM
+upper_secondary,urban,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+upper_secondary,urban,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+upper_secondary,urban,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+upper_secondary,urban,common,Sub-Saharan Africa,2,20,MUS ZAF
+upper_secondary,formal,available,East Asia & Pacific,2,15,MNG VNM
+upper_secondary,formal,available,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+upper_secondary,formal,available,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+upper_secondary,formal,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+upper_secondary,formal,available,Sub-Saharan Africa,2,20,MUS ZAF
+upper_secondary,formal,common,East Asia & Pacific,2,15,MNG VNM
+upper_secondary,formal,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+upper_secondary,formal,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+upper_secondary,formal,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+upper_secondary,formal,common,Sub-Saharan Africa,2,20,MUS ZAF
+upper_secondary,wage,available,East Asia & Pacific,18,432,AUS CHN FJI IDN KHM KOR LAO MMR MNG MYS PHL PNG THA TLS TON VNM VUT WSM
+upper_secondary,wage,available,Europe & Central Asia,48,1147,ALB ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE TJK TKM TUR UKR UZB
+upper_secondary,wage,available,Latin America & Caribbean,26,624,ARG BOL BRA BRB CHL COL CRI CUB DOM ECU GTM GUY HND HTI JAM LCA MEX NIC PAN PER PRY SLV SUR TTO URY VEN
+upper_secondary,wage,available,"Middle East, North Africa, Afghanistan & Pakistan",14,316,DJI DZA EGY IRN IRQ ISR JOR MAR MLT PAK PSE QAT SYR YEM
+upper_secondary,wage,available,North America,2,48,CAN USA
+upper_secondary,wage,available,South Asia,5,120,BGD BTN IND MDV NPL
+upper_secondary,wage,available,Sub-Saharan Africa,44,1038,AGO BDI BEN BFA BWA CAF CIV CMR COD COG COM ETH GAB GHA GIN GMB GNB GNQ KEN LBR LSO MDG MLI MOZ MRT MUS MWI NAM NER NGA RWA SDN SEN SLE SOM SSD STP TCD TGO TZA UGA ZAF ZMB ZWE
+upper_secondary,wage,common,East Asia & Pacific,2,15,MNG VNM
+upper_secondary,wage,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+upper_secondary,wage,common,Latin America & Caribbean,12,71,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+upper_secondary,wage,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+upper_secondary,wage,common,Sub-Saharan Africa,2,20,MUS ZAF
+upper_secondary,formal_nonag,available,East Asia & Pacific,2,15,MNG VNM
+upper_secondary,formal_nonag,available,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+upper_secondary,formal_nonag,available,Latin America & Caribbean,12,69,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+upper_secondary,formal_nonag,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+upper_secondary,formal_nonag,available,Sub-Saharan Africa,2,20,MUS ZAF
+upper_secondary,formal_nonag,common,East Asia & Pacific,2,15,MNG VNM
+upper_secondary,formal_nonag,common,Europe & Central Asia,34,370,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+upper_secondary,formal_nonag,common,Latin America & Caribbean,12,69,ARG BOL CHL COL CRI DOM ECU GTM JAM MEX PAN URY
+upper_secondary,formal_nonag,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+upper_secondary,formal_nonag,common,Sub-Saharan Africa,2,20,MUS ZAF
+tertiary,urban,available,East Asia & Pacific,23,330,AUS BRN CHN FJI HKG IDN JPN KHM KIR KOR LAO MAC MNG MYS NRU NZL PHL SGP SLB THA TUV VNM WSM
+tertiary,urban,available,Europe & Central Asia,49,906,ALB AND ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SMR SRB SVK SVN SWE TJK TUR UKR UZB
+tertiary,urban,available,Latin America & Caribbean,25,296,ABW ARG BLZ BRA CHL COL CRI CUB CUW CYM DOM GTM GUY HND JAM LCA MEX NIC PAN PER PRI PRY SLV URY VCT
+tertiary,urban,available,"Middle East, North Africa, Afghanistan & Pakistan",18,293,BHR DZA EGY IRN ISR JOR KWT LBN MAR MLT OMN PAK PSE QAT SAU SYR TUN YEM
+tertiary,urban,available,North America,3,23,BMU CAN USA
+tertiary,urban,available,South Asia,6,65,BGD BTN IND LKA MDV NPL
+tertiary,urban,available,Sub-Saharan Africa,34,406,AGO BDI BEN BFA BWA CIV CMR COM CPV ERI ETH GHA GIN LSO MDG MLI MOZ MRT MUS MWI NAM NER RWA SDN SEN STP SWZ SYC TCD TGO TZA UGA ZAF ZWE
+tertiary,urban,common,East Asia & Pacific,2,11,MNG VNM
+tertiary,urban,common,Europe & Central Asia,34,316,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+tertiary,urban,common,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+tertiary,urban,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+tertiary,urban,common,South Asia,1,5,LKA
+tertiary,urban,common,Sub-Saharan Africa,2,14,MUS ZAF
+tertiary,formal,available,East Asia & Pacific,2,11,MNG VNM
+tertiary,formal,available,Europe & Central Asia,34,316,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+tertiary,formal,available,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+tertiary,formal,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+tertiary,formal,available,South Asia,1,5,LKA
+tertiary,formal,available,Sub-Saharan Africa,2,14,MUS ZAF
+tertiary,formal,common,East Asia & Pacific,2,11,MNG VNM
+tertiary,formal,common,Europe & Central Asia,34,316,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+tertiary,formal,common,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+tertiary,formal,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+tertiary,formal,common,South Asia,1,5,LKA
+tertiary,formal,common,Sub-Saharan Africa,2,14,MUS ZAF
+tertiary,wage,available,East Asia & Pacific,20,290,AUS BRN CHN FJI HKG IDN JPN KHM KOR LAO MAC MNG MYS NZL PHL SGP SLB THA VNM WSM
+tertiary,wage,available,Europe & Central Asia,47,891,ALB ARM AUT AZE BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GEO GRC HRV HUN IRL ISL ITA KAZ KGZ LTU LUX LVA MDA MKD MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE TJK TUR UKR UZB
+tertiary,wage,available,Latin America & Caribbean,22,267,ARG BLZ BRA CHL COL CRI CUB DOM GTM GUY HND JAM LCA MEX NIC PAN PER PRI PRY SLV URY VCT
+tertiary,wage,available,"Middle East, North Africa, Afghanistan & Pakistan",18,291,BHR DZA EGY IRN ISR JOR KWT LBN MAR MLT OMN PAK PSE QAT SAU SYR TUN YEM
+tertiary,wage,available,North America,2,17,CAN USA
+tertiary,wage,available,South Asia,6,65,BGD BTN IND LKA MDV NPL
+tertiary,wage,available,Sub-Saharan Africa,33,388,AGO BDI BEN BFA BWA CIV CMR COM CPV ERI ETH GHA GIN LSO MDG MLI MOZ MRT MUS MWI NAM NER RWA SDN SEN STP SWZ TCD TGO TZA UGA ZAF ZWE
+tertiary,wage,common,East Asia & Pacific,2,11,MNG VNM
+tertiary,wage,common,Europe & Central Asia,34,316,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+tertiary,wage,common,Latin America & Caribbean,7,41,ARG CHL COL CRI DOM MEX URY
+tertiary,wage,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+tertiary,wage,common,South Asia,1,5,LKA
+tertiary,wage,common,Sub-Saharan Africa,2,14,MUS ZAF
+tertiary,formal_nonag,available,East Asia & Pacific,2,11,MNG VNM
+tertiary,formal_nonag,available,Europe & Central Asia,34,316,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+tertiary,formal_nonag,available,Latin America & Caribbean,7,39,ARG CHL COL CRI DOM MEX URY
+tertiary,formal_nonag,available,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+tertiary,formal_nonag,available,South Asia,1,5,LKA
+tertiary,formal_nonag,available,Sub-Saharan Africa,2,14,MUS ZAF
+tertiary,formal_nonag,common,East Asia & Pacific,2,11,MNG VNM
+tertiary,formal_nonag,common,Europe & Central Asia,34,316,AUT BEL BGR BIH CHE CYP CZE DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ITA KGZ LTU LUX LVA MDA MKD NLD NOR POL PRT RUS SRB SVK SVN SWE TUR
+tertiary,formal_nonag,common,Latin America & Caribbean,7,39,ARG CHL COL CRI DOM MEX URY
+tertiary,formal_nonag,common,"Middle East, North Africa, Afghanistan & Pakistan",1,7,PSE
+tertiary,formal_nonag,common,South Asia,1,5,LKA
+tertiary,formal_nonag,common,Sub-Saharan Africa,2,14,MUS ZAF
