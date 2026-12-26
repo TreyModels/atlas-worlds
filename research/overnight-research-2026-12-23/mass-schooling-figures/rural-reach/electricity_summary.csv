@@ -1,0 +1,7 @@
+source,stage,roster,bounded,eligible,pairs,min_mean_difference,max_mean_difference
+WDI,pri,209,7,0,0,,
+WDI,sec,207,48,13,0,,
+WDI,ter,204,85,45,10,-2.5,0.1
+historical,pri,111,98,0,0,,
+historical,sec,111,110,7,0,,
+historical,ter,111,74,26,6,-5.833333333333333,5.833333333333333

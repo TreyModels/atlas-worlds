@@ -1,0 +1,11 @@
+higher,lower,last_common_year_after_start,common_observations,higher_crossed,lower_crossed
+CHN,SYR,10.0,11,False,False
+MAR,GTM,8.0,7,False,False
+LCA,ZAF,6.0,6,False,False
+BIH,TUN,21.0,22,True,False
+HND,NIC,5.0,6,False,False
+ALB,JAM,7.0,7,True,False
+MNE,IDN,17.0,15,True,False
+VNM,IND,14.0,13,False,False
+IRN,BWA,15.0,16,True,False
+UZB,NAM,4.0,5,True,False
