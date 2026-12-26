@@ -1,0 +1,9 @@
+rule,family,sector,shape,published_mean,reconstructed_mean,grouped_gini,rms_relative_error_pct,holdout_low_error_pct,holdout_high_error_pct
+headcounts,lognormal,urban,0.438875,74416.17,74485.96,0.22792,3.88,2.16,4.58
+headcounts,lognormal,rural,0.406672,34533.26,36153.24,0.22032,4.32,2.12,-8.64
+headcounts,gamma,urban,5.270556,74416.17,74485.96,0.22792,2.43,-8.12,4.67
+headcounts,gamma,rural,6.224993,34533.26,36153.24,0.22032,4.85,-5.73,-8.36
+mean_matched,lognormal,urban,0.439103,74416.17,74416.17,0.22798,3.88,2.04,4.82
+mean_matched,lognormal,rural,0.414157,34533.26,34533.26,0.21847,0.43,-1.46,0.5
+mean_matched,gamma,urban,5.263656,74416.17,74416.17,0.22798,2.43,-8.22,4.87
+mean_matched,gamma,rural,5.917861,34533.26,34533.26,0.21847,3.06,-6.79,-1.79

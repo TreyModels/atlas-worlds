@@ -278,7 +278,7 @@
     refs.toggle = cb;
     left.append(tg);
     const hint = el('p', 'fine dials-toggle-hint');
-    hint.textContent = d.toggleHint(data ? data.nAcc : 735, data ? data.N : 20480);
+    hint.textContent = data ? d.toggleHint(data.nAcc, data.N) : d.loading;
     left.append(hint);
 
     // share
