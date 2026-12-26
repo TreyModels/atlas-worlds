@@ -1,0 +1,55 @@
+sample,gap_years,earlier,later,systems,windows,mean_draw_r,draws
+imputed,0,primary,primary,132,1331,-0.224846999277225,100
+imputed,0,primary,lower secondary,132,1331,0.1146960785524465,100
+imputed,0,primary,upper secondary,132,1331,0.059006092642878025,100
+imputed,0,lower secondary,primary,132,1331,0.05897394441310903,100
+imputed,0,lower secondary,lower secondary,132,1331,-0.2413365612844856,100
+imputed,0,lower secondary,upper secondary,132,1331,0.12092360645870728,100
+imputed,0,upper secondary,primary,132,1331,-0.0012715464837262228,100
+imputed,0,upper secondary,lower secondary,132,1331,0.06850858750635748,100
+imputed,0,upper secondary,upper secondary,132,1331,-0.07267944865836956,100
+reported endpoints,0,primary,primary,61,374,0.3279788203929181,100
+reported endpoints,0,primary,lower secondary,61,374,0.3499788448874566,100
+reported endpoints,0,primary,upper secondary,61,374,0.3281379668232302,100
+reported endpoints,0,lower secondary,primary,61,374,0.24666414433218242,100
+reported endpoints,0,lower secondary,lower secondary,61,374,0.3379424988219777,100
+reported endpoints,0,lower secondary,upper secondary,61,374,0.4198422316240715,100
+reported endpoints,0,upper secondary,primary,61,374,0.20618623867891053,100
+reported endpoints,0,upper secondary,lower secondary,61,374,0.2805727953128176,100
+reported endpoints,0,upper secondary,upper secondary,61,374,0.16204225794945123,100
+imputed,1,primary,primary,128,1199,0.004840472753534782,100
+imputed,1,primary,lower secondary,128,1199,0.12196258704173561,100
+imputed,1,primary,upper secondary,128,1199,0.047679831009040434,100
+imputed,1,lower secondary,primary,128,1199,0.05608804983227396,100
+imputed,1,lower secondary,lower secondary,128,1199,0.05970851509600013,100
+imputed,1,lower secondary,upper secondary,128,1199,0.11740070797244766,100
+imputed,1,upper secondary,primary,128,1199,-0.004117373545320653,100
+imputed,1,upper secondary,lower secondary,128,1199,0.05783214859845094,100
+imputed,1,upper secondary,upper secondary,128,1199,0.07355969136583086,100
+reported endpoints,1,primary,primary,47,301,0.6853061360871622,100
+reported endpoints,1,primary,lower secondary,47,301,0.5122375283676278,100
+reported endpoints,1,primary,upper secondary,47,301,0.4151554512677884,100
+reported endpoints,1,lower secondary,primary,47,301,0.5217137331162073,100
+reported endpoints,1,lower secondary,lower secondary,47,301,0.4502672971954402,100
+reported endpoints,1,lower secondary,upper secondary,47,301,0.3958098497623412,100
+reported endpoints,1,upper secondary,primary,47,301,0.3697148876667976,100
+reported endpoints,1,upper secondary,lower secondary,47,301,0.30028933264774765,100
+reported endpoints,1,upper secondary,upper secondary,47,301,0.3147788302222627,100
+imputed,5,primary,primary,103,712,0.047705259025009966,100
+imputed,5,primary,lower secondary,103,712,0.09104103076051688,100
+imputed,5,primary,upper secondary,103,712,-0.01972372716134118,100
+imputed,5,lower secondary,primary,103,712,0.02171121956794336,100
+imputed,5,lower secondary,lower secondary,103,712,0.04583320961745919,100
+imputed,5,lower secondary,upper secondary,103,712,0.08497858422354318,100
+imputed,5,upper secondary,primary,103,712,-0.02965817194319123,100
+imputed,5,upper secondary,lower secondary,103,712,0.012299038541202461,100
+imputed,5,upper secondary,upper secondary,103,712,0.03412952448653969,100
+reported endpoints,5,primary,primary,40,164,0.5995224446920933,100
+reported endpoints,5,primary,lower secondary,40,164,0.3198776567560026,100
+reported endpoints,5,primary,upper secondary,40,164,0.17807964606594917,100
+reported endpoints,5,lower secondary,primary,40,164,0.4846856341273048,100
+reported endpoints,5,lower secondary,lower secondary,40,164,0.31699104579395415,100
+reported endpoints,5,lower secondary,upper secondary,40,164,0.23870398512486687,100
+reported endpoints,5,upper secondary,primary,40,164,0.3792595463061453,100
+reported endpoints,5,upper secondary,lower secondary,40,164,0.2796156314081912,100
+reported endpoints,5,upper secondary,upper secondary,40,164,0.23017449247867805,100
