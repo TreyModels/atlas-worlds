@@ -1,0 +1,29 @@
+{
+  "source": "https://doi.org/10.1016/j.jdeveco.2024.103321",
+  "table": "1A",
+  "source_rates": {
+    "high_eligibility": [
+      [
+        70.658,
+        57.547
+      ],
+      [
+        82.796,
+        79.02
+      ]
+    ],
+    "low_eligibility": [
+      [
+        75.751,
+        67.11
+      ],
+      [
+        79.147,
+        78.258
+      ]
+    ]
+  },
+  "absolute_triple_difference_per_1000": -1.5829999999999984,
+  "proportional_triple_difference_pct": -4.757870613623938,
+  "note": "Descriptive computation from rounded weighted group means. Published municipality model and inference require the underlying panel."
+}

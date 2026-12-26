@@ -1,0 +1,118 @@
+COUNTRY_ID,YEAR,source,CR.1,CR.2,CR.3,upper_minus_primary
+AFG,2022,Afghanistan MICS 2022-23. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,57.50140380859375,47.88105106353758,46.88111162185669,-10.62029218673706
+AGO,2023,Angola DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,75.15650749206543,68.64620161056519,48.722249925136566,-26.434257566928864
+ALB,2017,Albania DHS 2017-18. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,4.263404846191406,12.97955322265625,51.9089012145996,47.645496368408196
+ARM,2018,Armenia ILCS 2018 (GEMR).,1.3700000000000045,2.1299999999999955,7.549999999999997,6.179999999999993
+AUS,2018,Australia SIH 2018 (GEMR).,0.835000000000008,1.6700000000000017,9.870000000000005,9.034999999999997
+AZE,2023,Azerbaijan MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,1.7202301025390625,-2.1035690307617188,22.420997619628906,20.700767517089844
+BDI,2017,Burundi DHS 2016-17. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,37.98442077636719,32.63058090209961,17.531450212001804,-20.452970564365383
+BEN,2021,Benin MICS 2021-22. The survey collected data on school attendance for age 3-24 and educational attainment for age 5 and above.,55.684329986572266,48.18614912033081,32.11003851890564,-23.574291467666626
+BFA,2021,Burkina Faso DHS 2021.  The survey collected data on school attendance for age 4-24 and educational attainment for age 5 and above.,42.184810638427734,48.02003860473633,33.60831904411316,-8.576491594314575
+BGD,2022,Bangladesh DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,11.818725585937514,36.069873809814446,47.869919776916504,36.05119419097899
+BIH,2012,Bosnia and Herzegovina MICS 2011-12. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,0.33251953125,9.18296051025392,14.983436584472656,14.650917053222656
+BLR,2019,Belarus MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,0.0,0.6288070678710795,16.250770568847642,16.250770568847642
+BLZ,2015,Belize MICS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,7.815589904785156,55.224369049072266,47.12173271179199,39.306142807006836
+BOL,2021,"ECLAC based on Encuesta de Hogares 2021, Nov. - Dec.",1.0999984741211222,4.5,22.900001525878906,21.800003051757784
+BRA,2023,"ECLAC based on Pesquisa por Amostra de Domicilios Continua (PNAD Continua) 2023, Annual",3.099998474121122,13.500000000000014,37.49999618530275,34.399997711181626
+BTN,2010,Bhutan MICS 2010. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,47.42642211914062,59.011756896972656,47.62818002700806,0.20175790786743875
+CAF,2019,Central African Republic MICS 2018-19. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,47.660650253295906,36.223520159721375,18.514590583741665,-29.14605966955424
+CAN,2010,Canada CIS 2010 (GEMR).,0.7000000000000028,1.3900000000000006,20.83,20.129999999999995
+CHL,2020,"ECLAC based on Encuesta de Caracterizacion Socioeconomica Nacional (CASEN) 2020, November to January",1.7000045776367188,3.7000045776367188,16.000000000000014,14.299995422363295
+CHN,2020,China CFPS 2020 (GEMR).,1.9899999999999949,9.409999999999997,-0.5999999999999943,-2.589999999999989
+CIV,2021,Cote d'Ivoire DHS 2021.  The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,38.09537506103515,50.15313911437989,40.66352903842926,2.568153977394111
+CMR,2018,Cameroon DHS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,62.19916915893555,76.38222885131836,51.84012043476105,-10.3590487241745
+COD,2023,Democratic Republic of the Congo DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,45.23714065551758,50.544002532958984,60.68941783905029,15.452277183532715
+COG,2015,Congo MICS 2014-15. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,54.29652786254884,78.16047716140747,53.231410831213,-1.065117031335845
+COL,2023,"ECLAC based on Gran Encuesta Integrada de Hogares 2023, Annual",7.900001525878878,25.599998474121108,35.70000076293947,27.79999923706059
+COM,2022,Comoros MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,19.866180419921875,31.65829086303711,26.085437774658203,6.219257354736328
+CRI,2024,"Costa Rica Encuesta Nacional de Hogares 2024, Julio.  The survey collected data on school attendance and educational attainment for age 0 and above.",0.6696929931640625,11.9771728515625,26.468482971191406,25.798789978027344
+DOM,2023,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2023, Annual",12.400001525878892,18.59999847412108,33.900001525878906,21.500000000000014
+DZA,2019,Algeria MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,13.000511169433594,35.43917846679687,46.954336166381836,33.95382499694824
+ECU,2023,"ECLAC based on Encuesta Nacional de Empleo, Desempleo y Subempleo (ENEMDU) 2023, Annual",1.8999938964844034,11.200004577636733,30.6999969482422,28.8000030517578
+EGY,2023,Egypt Labour Market Panel Survey (LMPS) 2023. The survey collected data on educational attainment for age 6 and above.,6.219100952148423,17.335517883300767,29.64214324951172,23.423042297363295
+ETH,2024,Ethiopia DHS 2024-25. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,52.059810638427734,53.1110782623291,39.93704986572266,-12.122760772705071
+FJI,2021,Fiji MICS 2021. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,1.1525115966796875,17.579261779785142,47.777061462402344,46.624549865722656
+GAB,2017,Gabon EGEP 2017 (GEMR).,32.43,39.7,23.209999999999987,-9.220000000000013
+GEO,2018,Georgia MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,-0.21360015869140625,6.8328704833984375,38.83186721801757,39.04546737670898
+GHA,2022,Ghana DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,44.98819732666015,54.02186584472658,68.3356819152832,23.347484588623054
+GIN,2018,Guinea DHS 2018. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,59.073201179504395,54.16819953918457,44.86011970043183,-14.213081479072564
+GMB,2020,Gambia DHS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,35.60723114013672,45.481069564819336,33.77933883666992,-1.8278923034667969
+GNB,2014,Guinea-Bissau MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,48.814780712127686,32.87349057197571,13.894059777259828,-34.92072093486786
+GTM,2015,Guatemala DHS 2014-15. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,40.096618652343736,70.39160251617432,57.04853987693787,16.951921224594138
+GUY,2019,Guyana MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,4.602569580078125,32.21483612060547,48.856193542480476,44.25362396240235
+HND,2019,Honduras MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,26.479568481445312,69.6224193572998,67.18080925941467,40.70124077796936
+HTI,2017,Haiti DHS 2016-17. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,59.13734817504883,57.62759876251221,38.2869912981987,-20.850356876850128
+IDN,2017,Indonesia DHS 2017. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,8.673027038574205,30.67282104492189,59.66758346557617,50.99455642700197
+IND,2019,India National Family Health Survey (NFHS) 2019-21. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,11.92904663085939,27.037818908691392,59.988990783691406,48.05994415283202
+IRQ,2018,Iraq MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,38.47032928466797,49.65535354614258,40.45339012145996,1.9830608367919922
+JAM,2022,Jamaica MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,1.7002334594726562,6.390808105468764,20.80933380126953,19.109100341796875
+JOR,2023,Jordan DHS 2023. The survey collected data on school attendance for age 2-24 and educational attainment for age 4 and above.,8.922256469726562,32.40574645996094,57.27854919433594,48.356292724609375
+KAZ,2024,Kazakhstan MICS 2024. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,0.5576629638672017,2.4598388671875,6.7539901733398295,6.196327209472628
+KEN,2014,Kenya DHS 2014. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,33.40263748168945,50.42830276489258,59.52568340301514,26.123045921325684
+KGZ,2023,Kyrgyz Republic MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,1.4021606445312358,2.0259246826171733,10.123741149902358,8.721580505371122
+KHM,2021,Cambodia DHS 2021-22. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,28.978530883789077,49.86066246032715,46.671380996704094,17.692850112915018
+KIR,2018,Kiribati MICS 2018-19. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,7.4294891357421875,27.671264648437493,34.32337141036987,26.893882274627686
+LAO,2023,Lao PDR MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,29.568618774414062,60.75794792175293,70.86921119689941,41.30059242248535
+LBR,2019,Liberia DHS 2019-20. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,45.49781799316407,52.34346866607667,46.956321239471436,1.458503246307366
+LCA,2012,Saint Lucia MICS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,2.1568984985351562,6.178619384765639,37.31063079833985,35.153732299804695
+LSO,2024,Lesotho DHS 2023-24. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,28.803649902343736,62.92662239074707,66.10281753540039,37.299167633056655
+MDA,2012,Republic of Moldova MICS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,2.9972763061523438,15.316764831542983,64.04040336608887,61.04312705993652
+MDG,2021,Madagascar DHS 2021. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,71.6606616973877,59.91110157966614,41.74437913298607,-29.916282564401627
+MDV,2017,Maldives DHS 2016-17. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,3.4527969360351562,13.379638671874986,39.40801811218262,35.95522117614746
+MEX,2020,"ECLAC based on Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) - Nueva serie 2020, Aug - Nov.",3.1999969482422017,14.900001525878892,39.0,35.8000030517578
+MKD,2018,North Macedonia MICS 2018-19. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,2.6102676391601562,16.35875701904297,43.86764144897461,41.25737380981445
+MLI,2024,Mali DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,42.98910903930664,52.60390019416809,31.579069390892982,-11.410039648413658
+MMR,2016,Myanmar DHS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,28.255027770996094,62.054487228393555,43.34178960323333,15.086761832237237
+MNE,2018,Montenegro MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,10.976852416992188,22.290596008300767,45.54838180541992,34.571529388427734
+MNG,2018,Mongolia MICS 2018. The survey collected data on school attendance for age 2-24 and educational attainment for age 2 and above.,3.0879440307617188,15.36798095703125,44.570125579833984,41.482181549072266
+MOZ,2022,Mozambique DHS 2022-23. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,69.3724536895752,63.3166868686676,47.273110151290894,-22.0993435382843
+MRT,2015,Mauritania MICS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,51.26562118530273,44.37100887298584,29.291979789733887,-21.97364139556884
+MWI,2024,Malawi Demographic and Health Survey 2024. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,51.152753829956055,46.0397310256958,27.018869042396545,-24.13388478755951
+NAM,2015,Namibia NHIES 2015 (GEMR).,12.780000000000001,24.919999999999995,27.689999999999998,14.909999999999997
+NER,2012,Niger DHS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,47.62975025177002,18.644859552383426,5.432610213756562,-42.19714003801346
+NGA,2021,Nigeria MICS 2021. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,63.00590133666992,67.02860069274902,74.09944820404053,11.093546867370605
+NIC,2014,"ECLAC based on Encuesta Nacional de Hogares sobre Medicion de Niveles de Vida 2014, Different periods",25.699996948242173,37.000003814697266,42.20000076293945,16.50000381469728
+NPL,2021,Nepal DHS 2022.  The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,12.923820495605469,28.54405975341797,58.960540771484375,46.036720275878906
+NRU,2023,Nauru MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,4.4736785888671875,16.926773071289062,40.64516067504883,36.17148208618164
+PAK,2018,Pakistan DHS 2017-18. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,63.188226699829116,72.82116794586182,53.68947160243988,-9.498755097389235
+PAN,2023,"ECLAC based on Encuesta de Mercado Laboral 2023, August",6.5,21.999999999999986,45.600002288818374,39.100002288818374
+PER,2023,"ECLAC based on Encuesta Nacional de Hogares - Condiciones de Vida y Pobreza 2023, Annual",1.3000030517577983,5.0,11.700004577636705,10.400001525878906
+PHL,2017,Philippines DHS 2017. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,19.88150787353517,45.40592956542969,56.30794143676758,36.42643356323241
+PNG,2018,Papua New Guinea DHS 2016-18. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,46.50782775878906,51.181480407714844,38.223629713058465,-8.284198045730598
+PRY,2024,Paraguay Encuesta Permanente de Hogares Continua (EPHC) 2024. The survey collected data on school attendance and educational attainment for age 3 and above.,4.340362548828139,18.658287048339844,43.36985397338867,39.02949142456053
+PSE,2019,Palestine MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,0.5658340454101562,8.49771881103517,27.39012145996093,26.824287414550774
+RUS,2013,Russian Federation RLMS-HSE 2013 (GEMR).,0.0,-0.9500000000000028,7.560000000000002,7.560000000000002
+RWA,2020,Rwanda DHS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,47.390480041503906,44.113090515136726,46.309221148490906,-1.0812588930130005
+SDN,2014,Sudan MICS 2014. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,51.65195846557617,62.860267639160156,58.224702835083015,6.572744369506843
+SEN,2023,Senegal DHS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,36.73809814453124,43.383831977844224,31.60893154144287,-5.129166603088372
+SLE,2019,Sierra Leone DHS 2019. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,41.433109283447266,59.26659965515136,31.844619512557983,-9.588489770889282
+SLV,2023,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2023, Annual",10.699996948242188,27.0,42.80000305175782,32.10000610351563
+SOM,2011,Somalia MICS 2011 (GEMR).,60.64999999999999,38.51000000000001,20.82,-39.82999999999999
+SRB,2019,Serbia MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,3.1141433715820455,6.6949691772460795,34.25632095336914,31.142177581787095
+SSD,2010,South Sudan MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,39.4214186668396,28.459199190139767,11.592720270156862,-27.82869839668274
+STP,2014,Sao Tome and Principe MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 3 and above.,23.41978454589845,47.114727973937995,24.661880016326908,1.2420954704284561
+SUR,2018,Suriname MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,30.262863159179688,55.0476016998291,45.51276063919067,15.24989748001098
+SWZ,2022,Eswatini MICS 2021-22. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,18.167266845703125,31.56053161621093,32.15567970275879,13.988412857055664
+TCD,2019,Chad MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,47.996620178222656,31.99924182891845,13.975560069084164,-34.02106010913849
+TGO,2017,Togo MICS 2017. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,25.513412475585938,45.25644302368164,36.11079090833664,10.597378432750702
+THA,2022,Thailand MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 5 and above.,2.7028350830077983,19.178710937500014,53.382724761962905,50.67988967895511
+TJK,2023,Tajikistan DHS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,0.8446655273437358,0.21096038818357954,4.5914459228515625,3.7467803955078267
+TKM,2015,Turkmenistan MICS 2015-16. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,0.0,0.5062866210937358,37.15487003326416,37.15487003326416
+TLS,2016,Timor-Leste DHS 2016. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,36.36073684692382,57.81821823120117,61.87294387817383,25.512207031250007
+TTO,2022,Trinidad and Tobago MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,2.522422790527358,12.707344055175781,17.45539093017578,14.932968139648423
+TUN,2023,Tunisia MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,17.617965698242188,44.24581146240236,46.79234123229981,29.174375534057624
+TUR,2018,Turkiye DHS 2018 (GEMR).,4.210000000000008,19.47999999999999,49.93000000000001,45.72
+TZA,2022,Tanzania DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,47.843662261962876,45.79569864273072,23.19895946979523,-24.644702792167646
+UGA,2016,Uganda DHS 2016. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,52.32655334472656,47.16109943389893,37.653220653533936,-14.673332691192627
+UKR,2013,Ukraine MICS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,0.09942626953123579,0.8297271728515625,14.439727783203125,14.34030151367189
+URY,2023,"ECLAC based on Encuesta Continua de Hogares 2023, Annual",2.0,26.900001525878892,60.299997329711914,58.299997329711914
+USA,2019,United States of America CPS-ASEC 2019 (GEMR).,-0.480000000000004,0.5700000000000074,7.769999999999996,8.25
+UZB,2022,Uzbekistan MICS 2021-22. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,-0.12969207763671875,-0.27503204345703125,6.7696990966796875,6.899391174316406
+VEN,2014,"ECLAC based on Encuesta de Hogares por Muestreo 2014, 2nd semester",5.700004577636719,13.100006103515625,21.300003051757812,15.599998474121094
+VNM,2021,Viet Nam MICS 2020-21. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,5.307220458984375,30.904533386230483,61.30718803405763,55.999967575073256
+VUT,2023,Vanuatu MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,36.12738800048828,56.42868995666504,49.012329578399665,12.884941577911384
+WSM,2019,Samoa DHS-MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,0.6119537353515625,3.123596191406264,39.4925422668457,38.88058853149414
+YEM,2023,Yemen MICS 2022-23. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,49.940292358398445,47.68540000915527,39.88715171813965,-10.053140640258796
+ZAF,2016,South Africa DHS 2016. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,6.433189392089844,24.725852966308594,59.56507110595703,53.13188171386719
+ZMB,2024,Zambia DHS 2024. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,51.34113311767578,68.33173751831055,64.01724100112915,12.67610788345337
+ZWE,2015,Zimbabwe DHS 2015. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,23.880043029785142,55.89698028564455,34.93725922703743,11.057216197252288

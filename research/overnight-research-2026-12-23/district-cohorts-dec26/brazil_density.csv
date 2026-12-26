@@ -1,0 +1,5 @@
+outcome,fiscal_state_year,rows,municipalities,estimate,se,low,high
+births,False,43941,4884,-0.26935,0.11532,-0.49543,-0.04327
+births,True,43941,4884,-0.25017,0.11154,-0.46883,-0.03150
+entry,False,43955,4884,28.86686,3.93021,21.16187,36.57184
+entry,True,43955,4884,29.86661,4.15181,21.72720,38.00603

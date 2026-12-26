@@ -1,0 +1,10 @@
+{
+  "source": "https://download.uis.unesco.org/bdds/202611/SDG.zip",
+  "sha256": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea",
+  "national_entities": 241,
+  "date_limit": 2024,
+  "matched_wealth_period": [
+    2010,
+    2024
+  ]
+}
