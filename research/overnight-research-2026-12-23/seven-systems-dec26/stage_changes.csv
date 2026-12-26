@@ -1,0 +1,7 @@
+sample,level,systems,median_2000,median_2020,median_paired_gain,higher_2020,at90_2000,at90_2020,at95_2000,at95_2020
+all_matched,primary_completion,160,88.30,97.31,5.38,151,78,99,67,88
+all_matched,lower_completion,160,66.33,86.78,12.15,155,50,72,37,53
+all_matched,upper_completion,160,38.00,62.21,11.06,152,8,25,1,5
+seven,primary_completion,7,46.54,90.14,41.22,7,0,4,0,3
+seven,lower_completion,7,29.47,81.35,45.07,7,0,3,0,1
+seven,upper_completion,7,13.95,46.93,32.74,7,0,0,0,0

@@ -1,0 +1,21 @@
+{
+  "commands": [
+    "python compare.py RAW_DIRECTORY",
+    "python atolls.py PATH_TO_TABLE_6_8_PDF"
+  ],
+  "dependencies": ["Python 3", "pandas", "numpy", "scipy", "pymupdf"],
+  "raw_paths_and_urls": {
+    "astra-inputs/OPRI-202602.zip": "https://download.uis.unesco.org/bdds/202602/OPRI.zip",
+    "comparative-transitions-dec26/sdg202611.zip": "https://download.uis.unesco.org/bdds/202611/SDG.zip",
+    "PATH_TO_TABLE_6_8_PDF": "https://statisticsmaldives.gov.mv/yearbook/statisticalarchive/wp-content/uploads/sites/3/2017/05/table6.8.pdf"
+  },
+  "atolls_pdf_sha256": "78f6a542c988c6415831d0f633a640178241fdcaf8e5c1b80a7831379978baa8",
+  "membership_input": "../global-goals-dec26/alternative_memberships.csv",
+  "completion_definition": "https://www.unesco.org/en/education/view/completion/methods",
+  "completion_panel": "Equal weight per reporting system with modelled completion for primary, lower and upper secondary in both years. Thresholds apply to unrounded estimates. A threshold of 95 percent denotes near-universal completion.",
+  "tertiary": "Gross enrolment, any age divided by the reference age-group population. Can exceed 100 percent and does not measure graduation. Exact-year comparisons use their own complete pairs.",
+  "sequence": "Four-year change in lower-secondary gross enrolment ratio before midpoint and four-year change in primary measure after midpoint, then reversed. Residualize each on country and midpoint fixed effects, start levels for both measures, and prior growth of the outcome. At least two windows per system and five residual degrees of freedom. Windows overlap and estimates are descriptive. Calendar-year sensitivity moves measured completion four years earlier to approximate the intended last-grade year. Actual graduation year varies. Matched timing holds country and midpoint fixed across dating conventions.",
+  "regional_peers": "Available systems in the named UN M49 subregions, excluding all seven focal systems. Geographic group checks are exploratory. No clustering is needed for the all-available checks.",
+  "atoll_comparison": "Aggregate all-grade student counts for Addu and other atolls (excluding Male city). Subtract school enrolment to test how much of the relative growth can be accounted for by the school itself. This subtraction describes accounting and cannot identify an effect on primary completion.",
+  "case_timing": "Within-country Spearman rank correlations without controls and only where at least five overlapping windows are available. These do not estimate causal direction."
+}

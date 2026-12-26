@@ -1,0 +1,4 @@
+region,codes,windows,countries,sec_then_pri,pri_then_sec
+Southern Asia,AFG BGD IND IRN PAK,68,5,0.2904,0.0341
+South-eastern Asia,IDN KHM LAO MMR MYS PHL THA TLS VNM,117,9,-0.1618,0.4490
+Western and Middle Africa,BFA CIV CMR GHA GIN GMB MLI MRT NER NGA SEN TCD TGO,122,13,-0.4279,0.3122

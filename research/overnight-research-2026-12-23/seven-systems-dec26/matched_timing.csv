@@ -1,0 +1,9 @@
+group,outcome,n,countries,sec_then_pri,pri_then_sec
+1.0,primary_completion,537,51,0.0111,0.2170
+1.0,primary_completion_backdated4,537,51,0.0168,0.2138
+2.0,primary_completion,719,73,-0.0687,0.3257
+2.0,primary_completion_backdated4,719,73,-0.0056,0.1671
+3.0,primary_completion,56,7,-0.5020,0.5416
+3.0,primary_completion_backdated4,56,7,0.7347,0.6364
+all_available,primary_completion,1345,134,-0.0533,0.3122
+all_available,primary_completion_backdated4,1345,134,-0.0136,0.1536
