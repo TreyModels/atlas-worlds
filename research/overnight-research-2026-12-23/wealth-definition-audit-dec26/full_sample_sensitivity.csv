@@ -1,0 +1,91 @@
+metric,group,n,assumed_system_se,cross_system_error_correlation,observed_median,simulated_median_p025,simulated_median_p975
+upper_minus_primary,all,79,3,0.00000,8.82630,6.69913,10.66538
+upper_minus_primary,stable,64,3,0.00000,8.42820,6.50424,10.67406
+upper_minus_primary,Latin America and the Caribbean,16,3,0.00000,-3.44500,-6.75913,-0.31052
+upper_minus_primary,South-Eastern Asia,5,3,0.00000,39.34980,33.40425,45.19704
+upper_minus_primary,Sub-Saharan Africa,29,3,0.00000,18.44950,14.70950,21.61219
+upper_minus_primary,all,79,3,0.25000,8.82630,5.16114,12.08926
+upper_minus_primary,stable,64,3,0.25000,8.42820,5.00819,12.03120
+upper_minus_primary,Latin America and the Caribbean,16,3,0.25000,-3.44500,-7.62213,0.53267
+upper_minus_primary,South-Eastern Asia,5,3,0.25000,39.34980,33.45005,45.13111
+upper_minus_primary,Sub-Saharan Africa,29,3,0.25000,18.44950,13.93821,22.47890
+upper_minus_primary,all,79,3,1.00000,8.82630,2.91356,14.57986
+upper_minus_primary,stable,64,3,1.00000,8.42820,2.51546,14.18176
+upper_minus_primary,Latin America and the Caribbean,16,3,1.00000,-3.44500,-9.35774,2.30856
+upper_minus_primary,South-Eastern Asia,5,3,1.00000,39.34980,33.43706,45.10336
+upper_minus_primary,Sub-Saharan Africa,29,3,1.00000,18.44950,12.53676,24.20306
+upper_minus_primary,all,79,5,0.00000,8.82630,6.04706,11.58991
+upper_minus_primary,stable,64,5,0.00000,8.42820,5.90957,11.84551
+upper_minus_primary,Latin America and the Caribbean,16,5,0.00000,-3.44500,-8.19250,1.42087
+upper_minus_primary,South-Eastern Asia,5,5,0.00000,39.34980,29.44055,48.78442
+upper_minus_primary,Sub-Saharan Africa,29,5,0.00000,18.44950,13.58498,22.26602
+upper_minus_primary,all,79,5,0.25000,8.82630,3.18892,14.23033
+upper_minus_primary,stable,64,5,0.25000,8.42820,3.10684,14.29580
+upper_minus_primary,Latin America and the Caribbean,16,5,0.25000,-3.44500,-9.94820,3.01002
+upper_minus_primary,South-Eastern Asia,5,5,0.25000,39.34980,29.51688,48.90309
+upper_minus_primary,Sub-Saharan Africa,29,5,0.25000,18.44950,11.60183,24.34782
+upper_minus_primary,all,79,5,1.00000,8.82630,-1.02826,18.41557
+upper_minus_primary,stable,64,5,1.00000,8.42820,-1.42636,18.01747
+upper_minus_primary,Latin America and the Caribbean,16,5,1.00000,-3.44500,-13.29956,6.14427
+upper_minus_primary,South-Eastern Asia,5,5,1.00000,39.34980,29.49524,48.93907
+upper_minus_primary,Sub-Saharan Africa,29,5,1.00000,18.44950,8.59494,28.03877
+upper_minus_primary,all,79,10,0.00000,8.82630,4.81498,13.38877
+upper_minus_primary,stable,64,10,0.00000,8.42820,4.84208,14.02893
+upper_minus_primary,Latin America and the Caribbean,16,10,0.00000,-3.44500,-10.33172,4.50200
+upper_minus_primary,South-Eastern Asia,5,10,0.00000,39.34980,19.66803,55.01935
+upper_minus_primary,Sub-Saharan Africa,29,10,0.00000,18.44950,11.70440,24.10807
+upper_minus_primary,all,79,10,0.25000,8.82630,-1.60838,19.39381
+upper_minus_primary,stable,64,10,0.25000,8.42820,-1.36190,19.87459
+upper_minus_primary,Latin America and the Caribbean,16,10,0.25000,-3.44500,-14.96129,8.71318
+upper_minus_primary,South-Eastern Asia,5,10,0.25000,39.34980,19.63968,56.27112
+upper_minus_primary,Sub-Saharan Africa,29,10,0.25000,18.44950,6.61331,29.01814
+upper_minus_primary,all,79,10,1.00000,8.82630,-10.88282,28.00483
+upper_minus_primary,stable,64,10,1.00000,8.42820,-11.28092,27.60673
+upper_minus_primary,Latin America and the Caribbean,16,10,1.00000,-3.44500,-23.15412,15.73353
+upper_minus_primary,South-Eastern Asia,5,10,1.00000,39.34980,19.64068,58.52833
+upper_minus_primary,Sub-Saharan Africa,29,10,1.00000,18.44950,-1.25962,37.62803
+upper_only,all,79,3,0.00000,7.11840,4.55309,9.11934
+upper_only,stable,64,3,0.00000,8.02090,5.12157,10.11033
+upper_only,Latin America and the Caribbean,16,3,0.00000,-14.75850,-17.64856,-11.37971
+upper_only,South-Eastern Asia,5,3,0.00000,18.15590,12.23484,23.56896
+upper_only,Sub-Saharan Africa,29,3,0.00000,17.99250,14.32403,19.27526
+upper_only,all,79,3,0.25000,7.11840,3.39180,10.52835
+upper_only,stable,64,3,0.25000,8.02090,3.98200,11.33311
+upper_only,Latin America and the Caribbean,16,3,0.25000,-14.75850,-18.69419,-10.54468
+upper_only,South-Eastern Asia,5,3,0.25000,18.15590,12.31769,23.82294
+upper_only,Sub-Saharan Africa,29,3,0.25000,17.99250,13.22338,20.66028
+upper_only,all,79,3,1.00000,7.11840,1.27333,12.96669
+upper_only,stable,64,3,1.00000,8.02090,2.17583,13.86919
+upper_only,Latin America and the Caribbean,16,3,1.00000,-14.75850,-20.60357,-8.91021
+upper_only,South-Eastern Asia,5,3,1.00000,18.15590,12.31083,24.00419
+upper_only,Sub-Saharan Africa,29,3,1.00000,17.99250,12.14743,23.84079
+upper_only,all,79,5,0.00000,7.11840,3.24479,9.14143
+upper_only,stable,64,5,0.00000,8.02090,4.03434,10.55757
+upper_only,Latin America and the Caribbean,16,5,0.00000,-14.75850,-18.58329,-9.82399
+upper_only,South-Eastern Asia,5,5,0.00000,18.15590,8.29808,25.79063
+upper_only,Sub-Saharan Africa,29,5,0.00000,17.99250,13.12175,19.85488
+upper_only,all,79,5,0.25000,7.11840,0.83441,11.96824
+upper_only,stable,64,5,0.25000,8.02090,1.67306,13.07248
+upper_only,Latin America and the Caribbean,16,5,0.25000,-14.75850,-20.67550,-8.04877
+upper_only,South-Eastern Asia,5,5,0.25000,18.15590,8.41720,26.73925
+upper_only,Sub-Saharan Africa,29,5,0.25000,17.99250,10.85861,22.42795
+upper_only,all,79,5,1.00000,7.11840,-2.62339,16.86555
+upper_only,stable,64,5,1.00000,8.02090,-1.72089,17.76805
+upper_only,Latin America and the Caribbean,16,5,1.00000,-14.75850,-24.50029,-5.01135
+upper_only,South-Eastern Asia,5,5,1.00000,18.15590,8.41411,27.90305
+upper_only,Sub-Saharan Africa,29,5,1.00000,17.99250,8.25071,27.73965
+upper_only,all,79,10,0.00000,7.11840,1.14307,9.31116
+upper_only,stable,64,10,0.00000,8.02090,2.06211,11.09889
+upper_only,Latin America and the Caribbean,16,10,0.00000,-14.75850,-20.83285,-6.37718
+upper_only,South-Eastern Asia,5,10,0.00000,18.15590,0.48604,29.42423
+upper_only,Sub-Saharan Africa,29,10,0.00000,17.99250,10.71722,21.80184
+upper_only,all,79,10,0.25000,7.11840,-5.09553,15.93896
+upper_only,stable,64,10,0.25000,8.02090,-3.84617,17.38647
+upper_only,Latin America and the Caribbean,16,10,0.25000,-14.75850,-25.60609,-1.93401
+upper_only,South-Eastern Asia,5,10,0.25000,18.15590,-0.65800,32.11624
+upper_only,Sub-Saharan Africa,29,10,0.25000,17.99250,5.32733,27.27264
+upper_only,all,79,10,1.00000,7.11840,-12.36517,26.61269
+upper_only,stable,64,10,1.00000,8.02090,-11.46267,27.51519
+upper_only,Latin America and the Caribbean,16,10,1.00000,-14.75850,-34.24207,4.73579
+upper_only,South-Eastern Asia,5,10,1.00000,18.15590,-1.32767,37.65019
+upper_only,Sub-Saharan Africa,29,10,1.00000,17.99250,-1.49107,37.48679

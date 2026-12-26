@@ -1,0 +1,181 @@
+group,metric,n,max_cell_error_pp,median_low,median_high,guaranteed_positive,guaranteed_negative,tipping_cell_error_pp
+all,upper_minus_primary,79,0.50000,5.16530,12.41470,48,23,1.23790
+all,upper_minus_primary,79,1.00000,1.66530,15.97580,41,20,1.23790
+all,upper_minus_primary,79,2.00000,-6.06870,22.91470,30,12,1.23790
+all,upper_minus_primary,79,3.00000,-13.15100,30.14500,24,4,1.23790
+all,upper_minus_primary,79,5.00000,-27.15100,44.14500,13,0,1.23790
+all,upper_only,79,0.50000,5.43790,9.11830,44,31,2.31263
+all,upper_only,79,1.00000,3.93790,11.11830,42,29,2.31263
+all,upper_only,79,2.00000,0.93790,15.01180,41,25,2.31263
+all,upper_only,79,3.00000,-2.38780,18.01180,35,20,2.31263
+all,upper_only,79,5.00000,-8.84070,24.89940,26,12,2.31263
+all,primary_only,79,0.50000,-5.76000,-2.31000,14,49,1.25333
+all,primary_only,79,1.00000,-7.76000,-0.81000,10,42,1.25333
+all,primary_only,79,2.00000,-11.60970,2.24000,5,34,1.25333
+all,primary_only,79,3.00000,-15.26330,5.67050,2,28,1.25333
+all,primary_only,79,5.00000,-22.46010,11.46740,1,16,1.25333
+grade_stable,upper_minus_primary,64,0.50000,4.75715,12.22240,39,17,1.17959
+grade_stable,upper_minus_primary,64,1.00000,1.25715,15.94525,33,15,1.17959
+grade_stable,upper_minus_primary,64,2.00000,-6.10985,22.94525,25,8,1.17959
+grade_stable,upper_minus_primary,64,3.00000,-13.60985,30.46770,20,3,1.17959
+grade_stable,upper_minus_primary,64,5.00000,-27.70985,44.92250,10,0,1.17959
+grade_stable,upper_only,64,0.50000,6.35015,9.81505,36,24,2.32391
+grade_stable,upper_only,64,1.00000,4.63370,11.56505,34,22,2.32391
+grade_stable,upper_only,64,2.00000,1.13370,15.06505,34,19,2.32391
+grade_stable,upper_only,64,3.00000,-2.32710,18.45560,29,15,2.32391
+grade_stable,upper_only,64,5.00000,-8.55355,24.45560,25,9,2.32391
+grade_stable,primary_only,64,0.50000,-5.40660,-1.67755,12,37,0.97930
+grade_stable,primary_only,64,1.00000,-7.39445,0.07245,8,32,0.97930
+grade_stable,primary_only,64,2.00000,-11.05165,3.35895,4,26,0.97930
+grade_stable,primary_only,64,3.00000,-14.38000,6.45430,1,20,0.97930
+grade_stable,primary_only,64,5.00000,-21.44475,12.15555,1,12,0.97930
+grade_changed,upper_minus_primary,14,0.50000,3.48245,11.08925,8,6,0.96433
+grade_changed,upper_minus_primary,14,1.00000,-0.26755,14.83925,7,5,0.96433
+grade_changed,upper_minus_primary,14,2.00000,-7.27855,21.86925,4,4,0.96433
+grade_changed,upper_minus_primary,14,3.00000,-14.27855,28.86925,4,1,0.96433
+grade_changed,upper_minus_primary,14,5.00000,-28.21355,41.95435,3,0,0.96433
+grade_changed,upper_only,14,0.50000,-2.86475,1.13525,7,7,0.21619
+grade_changed,upper_only,14,1.00000,-4.86475,3.13525,7,7,0.21619
+grade_changed,upper_only,14,2.00000,-8.86475,7.13525,6,6,0.21619
+grade_changed,upper_only,14,3.00000,-12.86475,11.13525,5,5,0.21619
+grade_changed,upper_only,14,5.00000,-20.86475,19.13525,1,3,0.21619
+grade_changed,primary_only,14,0.50000,-12.94570,-9.13755,2,11,3.40433
+grade_changed,primary_only,14,1.00000,-14.93890,-7.38755,2,10,3.40433
+grade_changed,primary_only,14,2.00000,-18.43890,-4.21300,1,8,3.40433
+grade_changed,primary_only,14,3.00000,-21.93890,-1.21300,1,8,3.40433
+grade_changed,primary_only,14,5.00000,-28.04105,4.78700,0,4,3.40433
+grade_unknown,upper_minus_primary,1,0.50000,14.07300,22.07300,1,0,2.25913
+grade_unknown,upper_minus_primary,1,1.00000,10.07300,26.07300,1,0,2.25913
+grade_unknown,upper_minus_primary,1,2.00000,2.07300,34.07300,1,0,2.25913
+grade_unknown,upper_minus_primary,1,3.00000,-5.92700,42.07300,0,0,2.25913
+grade_unknown,upper_minus_primary,1,5.00000,-21.92700,58.07300,0,0,2.25913
+grade_unknown,upper_only,1,0.50000,12.39340,16.39340,1,0,3.59835
+grade_unknown,upper_only,1,1.00000,10.39340,18.39340,1,0,3.59835
+grade_unknown,upper_only,1,2.00000,6.39340,22.39340,1,0,3.59835
+grade_unknown,upper_only,1,3.00000,2.39340,26.39340,1,0,3.59835
+grade_unknown,upper_only,1,5.00000,-5.60660,34.39340,0,0,3.59835
+grade_unknown,primary_only,1,0.50000,-5.67960,-1.67960,0,1,0.91990
+grade_unknown,primary_only,1,1.00000,-7.67960,0.32040,0,0,0.91990
+grade_unknown,primary_only,1,2.00000,-11.67960,4.32040,0,0,0.91990
+grade_unknown,primary_only,1,3.00000,-15.67960,8.32040,0,0,0.91990
+grade_unknown,primary_only,1,5.00000,-23.67960,16.32040,0,0,0.91990
+grade_and_age_stable,upper_minus_primary,59,0.50000,2.79040,10.79040,35,17,0.88414
+grade_and_age_stable,upper_minus_primary,59,1.00000,-0.81100,14.79040,29,15,0.88414
+grade_and_age_stable,upper_minus_primary,59,2.00000,-7.81100,22.79040,22,8,0.88414
+grade_and_age_stable,upper_minus_primary,59,3.00000,-14.81100,29.97580,17,3,0.88414
+grade_and_age_stable,upper_minus_primary,59,5.00000,-28.81100,43.97580,8,0,0.88414
+grade_and_age_stable,upper_only,59,0.50000,5.23360,8.91470,32,24,2.24453
+grade_and_age_stable,upper_only,59,1.00000,3.73360,10.86040,30,22,2.24453
+grade_and_age_stable,upper_only,59,2.00000,0.73360,13.86040,30,19,2.24453
+grade_and_age_stable,upper_only,59,3.00000,-2.67050,16.86040,25,15,2.24453
+grade_and_age_stable,upper_only,59,5.00000,-10.38780,22.86040,22,9,2.24453
+grade_and_age_stable,primary_only,59,0.50000,-5.28760,-1.52560,11,34,0.88140
+grade_and_age_stable,primary_only,59,1.00000,-7.26330,0.47440,8,29,0.88140
+grade_and_age_stable,primary_only,59,2.00000,-10.84000,3.72290,4,23,0.88140
+grade_and_age_stable,primary_only,59,3.00000,-13.77860,6.72290,1,18,0.88140
+grade_and_age_stable,primary_only,59,5.00000,-21.15960,12.72290,1,11,0.88140
+cohort_window_grade_stable,upper_minus_primary,67,0.50000,4.34900,12.03010,41,18,1.12129
+cohort_window_grade_stable,upper_minus_primary,67,1.00000,0.84900,15.91470,34,15,1.12129
+cohort_window_grade_stable,upper_minus_primary,67,2.00000,-6.15100,22.91470,26,8,1.12129
+cohort_window_grade_stable,upper_minus_primary,67,3.00000,-14.06870,30.14500,20,3,1.12129
+cohort_window_grade_stable,upper_minus_primary,67,5.00000,-28.26870,44.14500,10,0,1.12129
+cohort_window_grade_stable,upper_only,67,0.50000,7.26240,10.51180,38,25,2.33237
+cohort_window_grade_stable,upper_only,67,1.00000,5.32950,12.01180,36,23,2.33237
+cohort_window_grade_stable,upper_only,67,2.00000,1.32950,15.11830,36,20,2.33237
+cohort_window_grade_stable,upper_only,67,3.00000,-2.26640,18.89940,31,15,2.33237
+cohort_window_grade_stable,upper_only,67,5.00000,-8.26640,24.89940,25,9,2.33237
+cohort_window_grade_stable,primary_only,67,0.50000,-5.52560,-1.67960,13,39,0.91990
+cohort_window_grade_stable,primary_only,67,1.00000,-7.52560,0.32040,9,33,0.91990
+cohort_window_grade_stable,primary_only,67,2.00000,-11.26330,3.72290,5,27,0.91990
+cohort_window_grade_stable,primary_only,67,3.00000,-14.98140,6.72290,2,21,0.91990
+cohort_window_grade_stable,primary_only,67,5.00000,-21.72990,12.45000,1,12,0.91990
+Latin America and the Caribbean,upper_minus_primary,19,0.50000,-2.40000,5.60000,8,9,0.20000
+Latin America and the Caribbean,upper_minus_primary,19,1.00000,-6.40000,9.60000,7,9,0.20000
+Latin America and the Caribbean,upper_minus_primary,19,2.00000,-14.40000,17.60000,3,4,0.20000
+Latin America and the Caribbean,upper_minus_primary,19,3.00000,-22.40000,25.60000,3,0,0.20000
+Latin America and the Caribbean,upper_minus_primary,19,5.00000,-37.70000,38.90000,2,0,0.20000
+Latin America and the Caribbean,upper_only,19,0.50000,-15.99000,-11.99000,4,13,3.49750
+Latin America and the Caribbean,upper_only,19,1.00000,-17.99000,-9.99000,4,12,3.49750
+Latin America and the Caribbean,upper_only,19,2.00000,-21.99000,-5.99000,4,12,3.49750
+Latin America and the Caribbean,upper_only,19,3.00000,-25.99000,-1.99000,3,10,3.49750
+Latin America and the Caribbean,upper_only,19,5.00000,-33.99000,6.01000,2,7,3.49750
+Latin America and the Caribbean,primary_only,19,0.50000,-13.52040,-9.52040,0,18,3.53333
+Latin America and the Caribbean,primary_only,19,1.00000,-15.52040,-7.60000,0,16,3.53333
+Latin America and the Caribbean,primary_only,19,2.00000,-18.70000,-4.60000,0,14,3.53333
+Latin America and the Caribbean,primary_only,19,3.00000,-21.70000,-1.60000,0,12,3.53333
+Latin America and the Caribbean,primary_only,19,5.00000,-27.40000,4.40000,0,5,3.53333
+Latin America and the Caribbean grade stable,upper_minus_primary,16,0.50000,-7.44500,0.55500,6,8,0.43062
+Latin America and the Caribbean grade stable,upper_minus_primary,16,1.00000,-11.44500,4.55500,5,8,0.43062
+Latin America and the Caribbean grade stable,upper_minus_primary,16,2.00000,-19.04500,12.55500,1,4,0.43062
+Latin America and the Caribbean grade stable,upper_minus_primary,16,3.00000,-26.54500,20.55500,1,0,0.43062
+Latin America and the Caribbean grade stable,upper_minus_primary,16,5.00000,-41.19500,35.20500,0,0,0.43062
+Latin America and the Caribbean grade stable,upper_only,16,0.50000,-16.75850,-12.75850,2,12,3.68962
+Latin America and the Caribbean grade stable,upper_only,16,1.00000,-18.75850,-10.75850,2,11,3.68962
+Latin America and the Caribbean grade stable,upper_only,16,2.00000,-22.75850,-6.75850,2,11,3.68962
+Latin America and the Caribbean grade stable,upper_only,16,3.00000,-26.75850,-2.75850,1,9,3.68962
+Latin America and the Caribbean grade stable,upper_only,16,5.00000,-34.75850,5.24150,1,6,3.68962
+Latin America and the Caribbean grade stable,primary_only,16,0.50000,-12.55000,-9.05000,0,15,3.51667
+Latin America and the Caribbean grade stable,primary_only,16,1.00000,-14.35000,-7.55000,0,13,3.51667
+Latin America and the Caribbean grade stable,primary_only,16,2.00000,-17.85000,-4.55000,0,11,3.51667
+Latin America and the Caribbean grade stable,primary_only,16,3.00000,-20.85000,-1.55000,0,9,3.51667
+Latin America and the Caribbean grade stable,primary_only,16,5.00000,-26.25000,4.45000,0,3,3.51667
+South-Eastern Asia,upper_minus_primary,7,0.50000,35.34980,43.34980,5,0,5.51407
+South-Eastern Asia,upper_minus_primary,7,1.00000,31.59850,47.34980,4,0,5.51407
+South-Eastern Asia,upper_minus_primary,7,2.00000,24.59850,55.34980,4,0,5.51407
+South-Eastern Asia,upper_minus_primary,7,3.00000,17.59850,63.34980,4,0,5.51407
+South-Eastern Asia,upper_minus_primary,7,5.00000,3.59850,79.34980,4,0,5.51407
+South-Eastern Asia,upper_only,7,0.50000,9.02350,13.02350,4,3,3.41020
+South-Eastern Asia,upper_only,7,1.00000,7.23060,15.02350,4,2,3.41020
+South-Eastern Asia,upper_only,7,2.00000,4.23060,19.02350,4,2,3.41020
+South-Eastern Asia,upper_only,7,3.00000,1.23060,23.02350,4,0,3.41020
+South-Eastern Asia,upper_only,7,5.00000,-4.76940,30.46550,3,0,3.41020
+South-Eastern Asia,primary_only,7,0.50000,-23.19390,-19.19390,0,6,5.29847
+South-Eastern Asia,primary_only,7,1.00000,-25.19390,-17.19390,0,6,5.29847
+South-Eastern Asia,primary_only,7,2.00000,-29.19390,-13.19390,0,6,5.29847
+South-Eastern Asia,primary_only,7,3.00000,-33.19390,-9.19390,0,5,5.29847
+South-Eastern Asia,primary_only,7,5.00000,-41.19390,-1.19390,0,4,5.29847
+South-Eastern Asia grade stable,upper_minus_primary,5,0.50000,35.34980,43.34980,3,0,5.51407
+South-Eastern Asia grade stable,upper_minus_primary,5,1.00000,31.59850,47.34980,3,0,5.51407
+South-Eastern Asia grade stable,upper_minus_primary,5,2.00000,24.59850,55.34980,3,0,5.51407
+South-Eastern Asia grade stable,upper_minus_primary,5,3.00000,17.59850,63.34980,3,0,5.51407
+South-Eastern Asia grade stable,upper_minus_primary,5,5.00000,3.59850,79.34980,3,0,5.51407
+South-Eastern Asia grade stable,upper_only,5,0.50000,16.15590,20.15590,3,2,5.80153
+South-Eastern Asia grade stable,upper_only,5,1.00000,14.40460,22.15590,3,1,5.80153
+South-Eastern Asia grade stable,upper_only,5,2.00000,11.40460,26.15590,3,1,5.80153
+South-Eastern Asia grade stable,upper_only,5,3.00000,8.40460,30.15590,3,0,5.80153
+South-Eastern Asia grade stable,upper_only,5,5.00000,2.40460,38.15590,3,0,5.80153
+South-Eastern Asia grade stable,primary_only,5,0.50000,-23.19390,-19.19390,0,4,5.29847
+South-Eastern Asia grade stable,primary_only,5,1.00000,-25.19390,-17.19390,0,4,5.29847
+South-Eastern Asia grade stable,primary_only,5,2.00000,-29.19390,-13.19390,0,4,5.29847
+South-Eastern Asia grade stable,primary_only,5,3.00000,-33.19390,-9.19390,0,3,5.29847
+South-Eastern Asia grade stable,primary_only,5,5.00000,-41.19390,-1.19390,0,3,5.29847
+Sub-Saharan Africa,upper_minus_primary,32,0.50000,14.32880,22.07880,26,3,2.41051
+Sub-Saharan Africa,upper_minus_primary,32,1.00000,10.57880,25.89180,22,1,2.41051
+Sub-Saharan Africa,upper_minus_primary,32,2.00000,3.07880,33.39180,17,0,2.41051
+Sub-Saharan Africa,upper_minus_primary,32,3.00000,-4.42120,40.84660,14,0,2.41051
+Sub-Saharan Africa,upper_minus_primary,32,5.00000,-18.50630,54.49180,4,0,2.41051
+Sub-Saharan Africa,upper_only,32,0.50000,13.26020,17.01020,28,3,4.80280
+Sub-Saharan Africa,upper_only,32,1.00000,11.51020,19.01020,26,3,4.80280
+Sub-Saharan Africa,upper_only,32,2.00000,8.40840,22.71900,26,1,4.80280
+Sub-Saharan Africa,upper_only,32,3.00000,5.40840,26.11810,22,1,4.80280
+Sub-Saharan Africa,upper_only,32,5.00000,-0.59160,32.83135,16,0,4.80280
+Sub-Saharan Africa,primary_only,32,0.50000,-2.99495,1.00505,11,15,0.24874
+Sub-Saharan Africa,primary_only,32,1.00000,-4.99495,3.00505,7,12,0.24874
+Sub-Saharan Africa,primary_only,32,2.00000,-8.99495,7.00505,5,9,0.24874
+Sub-Saharan Africa,primary_only,32,3.00000,-12.99495,11.00505,2,6,0.24874
+Sub-Saharan Africa,primary_only,32,5.00000,-20.62070,19.00505,1,4,0.24874
+Sub-Saharan Africa grade stable,upper_minus_primary,29,0.50000,14.94950,22.44950,24,2,2.63564
+Sub-Saharan Africa grade stable,upper_minus_primary,29,1.00000,11.44950,26.07550,20,1,2.63564
+Sub-Saharan Africa grade stable,upper_minus_primary,29,2.00000,4.44950,33.70810,16,0,2.63564
+Sub-Saharan Africa grade stable,upper_minus_primary,29,3.00000,-2.55050,41.61770,13,0,2.63564
+Sub-Saharan Africa grade stable,upper_minus_primary,29,5.00000,-16.55050,54.90810,4,0,2.63564
+Sub-Saharan Africa grade stable,upper_only,29,0.50000,16.41570,19.99250,25,3,5.60423
+Sub-Saharan Africa grade stable,upper_only,29,1.00000,14.52790,21.99250,23,3,5.60423
+Sub-Saharan Africa grade stable,upper_only,29,2.00000,10.81270,25.12350,23,1,5.60423
+Sub-Saharan Africa grade stable,upper_only,29,3.00000,7.81270,28.12350,20,1,5.60423
+Sub-Saharan Africa grade stable,upper_only,29,5.00000,1.81270,33.63000,16,0,5.60423
+Sub-Saharan Africa grade stable,primary_only,29,0.50000,-2.26000,1.74000,10,13,0.06500
+Sub-Saharan Africa grade stable,primary_only,29,1.00000,-4.26000,3.74000,6,11,0.06500
+Sub-Saharan Africa grade stable,primary_only,29,2.00000,-8.26000,7.74000,4,8,0.06500
+Sub-Saharan Africa grade stable,primary_only,29,3.00000,-12.26000,11.74000,1,5,0.06500
+Sub-Saharan Africa grade stable,primary_only,29,5.00000,-20.26000,19.74000,1,4,0.06500

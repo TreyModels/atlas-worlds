@@ -1,0 +1,41 @@
+last,region,grade_filter,n,metric,median_pp,positive
+2019,All systems,all,61,upper_secondary,9.33000,38
+2019,All systems,all,61,upper_minus_primary,10.01300,43
+2019,All systems,stable,48,upper_secondary,9.47100,31
+2019,All systems,stable,48,upper_minus_primary,10.05650,35
+2019,Latin America and the Caribbean,all,18,upper_secondary,-3.80850,7
+2019,Latin America and the Caribbean,all,18,upper_minus_primary,7.00000,11
+2019,Latin America and the Caribbean,stable,15,upper_secondary,-4.71700,5
+2019,Latin America and the Caribbean,stable,15,upper_minus_primary,6.20000,9
+2019,Other sampled regions,all,13,upper_secondary,5.09200,7
+2019,Other sampled regions,all,13,upper_minus_primary,9.11600,8
+2019,Other sampled regions,stable,7,upper_secondary,17.83100,5
+2019,Other sampled regions,stable,7,upper_minus_primary,18.27600,5
+2019,South-Eastern Asia,all,5,upper_secondary,-3.51800,2
+2019,South-Eastern Asia,all,5,upper_minus_primary,5.56300,4
+2019,South-Eastern Asia,stable,3,upper_secondary,-3.51800,1
+2019,South-Eastern Asia,stable,3,upper_minus_primary,0.03700,2
+2019,Sub-Saharan Africa,all,25,upper_secondary,14.94900,22
+2019,Sub-Saharan Africa,all,25,upper_minus_primary,17.70900,20
+2019,Sub-Saharan Africa,stable,23,upper_secondary,16.16300,20
+2019,Sub-Saharan Africa,stable,23,upper_minus_primary,17.70900,19
+2024,All systems,all,79,upper_secondary,7.11800,45
+2024,All systems,all,79,upper_minus_primary,8.82600,52
+2024,All systems,stable,64,upper_secondary,8.02050,37
+2024,All systems,stable,64,upper_minus_primary,8.42800,43
+2024,Latin America and the Caribbean,all,19,upper_secondary,-13.99000,5
+2024,Latin America and the Caribbean,all,19,upper_minus_primary,1.60000,10
+2024,Latin America and the Caribbean,stable,16,upper_secondary,-14.75850,3
+2024,Latin America and the Caribbean,stable,16,upper_minus_primary,-3.44500,8
+2024,Other sampled regions,all,21,upper_secondary,-6.82100,8
+2024,Other sampled regions,all,21,upper_minus_primary,-4.05300,9
+2024,Other sampled regions,stable,14,upper_secondary,-3.37550,6
+2024,Other sampled regions,stable,14,upper_minus_primary,-3.13550,6
+2024,South-Eastern Asia,all,7,upper_secondary,11.02300,4
+2024,South-Eastern Asia,all,7,upper_minus_primary,39.35000,6
+2024,South-Eastern Asia,stable,5,upper_secondary,18.15600,3
+2024,South-Eastern Asia,stable,5,upper_minus_primary,39.35000,4
+2024,Sub-Saharan Africa,all,32,upper_secondary,15.01000,28
+2024,Sub-Saharan Africa,all,32,upper_minus_primary,18.07900,27
+2024,Sub-Saharan Africa,stable,29,upper_secondary,17.99200,25
+2024,Sub-Saharan Africa,stable,29,upper_minus_primary,18.44900,25

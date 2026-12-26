@@ -1,0 +1,49 @@
+{
+  "run_order": [
+    "python audit.py RAW_DIRECTORY",
+    "python survey_design.py AUTHORIZED_DHS_DIRECTORY",
+    "python full_sample_sensitivity.py",
+    "Rscript check_design.R AUTHORIZED_DHS_DIRECTORY PYTHON_EXECUTABLE"
+  ],
+  "versions": {
+    "pandas": "2.3.3",
+    "numpy": "1.24.3",
+    "scipy": "1.15.3",
+    "pyreadstat": "1.3.8"
+  },
+  "sources": {
+    "wealth_endpoints": "../global-history-dec26/wealth_pairs.csv",
+    "comparative-transitions-dec26/sdg202611.zip": "https://download.uis.unesco.org/bdds/202611/SDG.zip",
+    "astra-inputs/OPRI-202602.zip": "https://download.uis.unesco.org/bdds/202602/OPRI.zip",
+    "upper-secondary-mechanisms-dec26/wide_apr2026.csv": "https://www.datocms-assets.com/41369/1779962350-wide_2026_apr_v2.csv"
+  },
+  "references": {
+    "UIS completion and cohort timing": "https://www.unesco.org/en/education/view/completion/methods",
+    "WIDE data and metadata": "https://www.education-inequalities.org/about",
+    "Philippine first senior high graduates in 2018": "https://region8.deped.gov.ph/wp-content/uploads/2021/05/OUA-MEMO-00-0521-0165-1.pdf",
+    "Philippine 2003 survey design": "https://catalog.ihsn.org/index.php/catalog/2579"
+  },
+  "input_sha256": {
+    "OPRI-202602.zip": "7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca",
+    "wide_apr2026.csv": "0743ca6887a7f4e2e70cb199b4e389e170257817bdca6635cd71c099b6e61798",
+    "wealth_pairs.csv": "2a9f80f5511e2742dc1969d6e15b8bd45f0dc2fabd0447a0a9cb9b23d777cacb",
+    "endpoint_pairs.csv": "40b97eadde0e122fd585c37d9a5204a01d58c49d65ca732363a004cb32f3c202",
+    "stage_comparison.csv": "f282f243f36f413ecc8148457dcddec6c9921a5ca371ad18b5d886ce0d659508",
+    "KHPR51FL.SAS7BDAT": "4dc4997a2132ef045c859ce760bb84880f8f3ee503b13ee087ea46afb021c37c",
+    "KHPR82FL.SAS7BDAT": "745056dae6d00c4a161ab6ab639e0d16d003ae49e3c6e40446f7a8de0984290d",
+    "IDPR42FL.DTA": "34656782e8e383c70a9c1eebf23ab6c9590d87ca346d8d9d4ebf0ac14edc2594",
+    "IDPR71FL.DTA": "9baa14a29118dbf09ba795092554e2ead9bfa255137bca80e338084de62a138b",
+    "PHPR41FL.SAS7BDAT": "c24ab33bc505de983a04031458822f816abe2ecdcd13edaf431cafe4adab070f",
+    "PHPR71FL.SAS7BDAT": "73679b7dcbdd9e613fe94bd25548e7a2a30f1ada1013f4daa419108851ff6455"
+  },
+  "methods": {
+    "contrast": "Within each system, change in richest-minus-poorest fifth completion gap at upper secondary minus change at primary, all in percentage points. Equal system weights and original survey endpoints.",
+    "grade_status": "Every year from five years before the early survey through the later survey inclusive. Primary = reported primary duration; upper = sum of primary, lower and upper duration, excluding pre-primary. Any observed change gives changed, a missing year with no observed change gives unknown, complete and constant gives stable. The separate cohort-window check uses the two three-year windows three to five years before each survey. Final-grade ages use entry age plus duration minus one at the respective level. Structure histories describe the official national series. Questionnaire coding, local rollouts, alternative tracks and credential equivalence can differ.",
+    "survey_linkage": "WIDE extreme quintiles with both counts and both rates, named survey series, within one calendar year, matching all four UIS rates to 0.051 percentage points and uniform UIS notes. Candidates lacking counts are omitted; unverified counts are never used. The release field ending in _no supplies the subgroup count. The selected subset has different composition and a different median.",
+    "design": "Six matched DHS household-member surveys, de facto population, age at interview, HV108 valid years 0-35, official quintile HV270, weights HV005, PSU HV021, survey variance strata HV022. PH 2003 has empty HV022 and uses its 17 HV023 regional domains; Philippine uncertainty is approximate. Wave variances add under independent sample draws. Taylor linearization uses domain ratios including zero contributions of off-domain PSUs and joint covariance. 95% t intervals use Welch degrees of freedom. Ages at interview and fixed years of schooling provide an independently reconstructed indicator; compare each cell with UIS. Fixed upper thresholds in IDN/KHM = 12 and PHL = 10. PHL administrative progression uses 11 in the survey-year scenario; the first Grade 12 cohort graduated after the survey. Counts rounded to tens. The DHS wealth rank is taken as supplied.",
+    "error_bounds": "Allow each published rate an arbitrary error up to epsilon points, clipped to [0,100]. Choose the least or most favorable error direction separately per rate, then take the equal-system median. Bounds are deterministic and pessimistic. The tipping error is the smallest such cap at which the interval includes zero.",
+    "survey_sensitivity": "On matched waves use binomial approximations to cell errors, effective n = cell n divided by assumed variance inflation (1, 2, or 4), Jeffreys half-count smoothing for variance only. Within waves compare independence with maximal aligned contrast variance. Waves and systems independent in this table. Gaussian perturbations of aggregate contrasts run 20,000 times. Percentiles describe conditional uncertainty scenarios and do not constitute official design-based confidence intervals. Per-country interval counts are unadjusted.",
+    "full_sample_sensitivity": "20,000 Gaussian perturbations to each observed system contrast, hypothetical common standard errors of 3, 5 or 10 pp and cross-system error correlations 0, 0.25 or 1. These values span and stress the scale of the three local fixed-grade design SEs. Cross-system dependence represents common measurement error. No estimated global sampling variance or population weighting.",
+    "endpoint_grade_sensitivity": "Recompute annual grade flags for the surveys selected in each of the 2019 and 2024 cutoff runs. The source endpoint file was rounded to three decimals, so its last decimal may differ from the main estimates."
+  }
+}

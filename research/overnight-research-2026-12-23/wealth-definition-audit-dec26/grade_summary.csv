@@ -1,0 +1,37 @@
+group,metric,n,positive,median_pp,mean_pp
+all,upper_minus_primary,79,52,8.82630,10.46195
+all,upper_only,79,45,7.11840,3.45765
+all,primary_only,79,19,-4.02360,-7.00430
+grade_stable,upper_minus_primary,64,43,8.42820,11.09280
+grade_stable,upper_only,64,37,8.02090,4.73790
+grade_stable,primary_only,64,17,-3.64280,-6.35490
+grade_changed,upper_minus_primary,14,8,7.33925,7.03441
+grade_changed,upper_only,14,7,-0.86470,-3.17605
+grade_changed,primary_only,14,2,-10.94570,-10.21046
+grade_unknown,upper_minus_primary,1,1,18.07300,18.07300
+grade_unknown,upper_only,1,1,14.39340,14.39340
+grade_unknown,primary_only,1,0,-3.67970,-3.67970
+grade_and_age_stable,upper_minus_primary,59,39,6.79040,9.76818
+grade_and_age_stable,upper_only,59,33,6.91470,3.70679
+grade_and_age_stable,primary_only,59,15,-3.52560,-6.06140
+cohort_window_grade_stable,upper_minus_primary,67,45,8.03010,10.85437
+cohort_window_grade_stable,upper_only,67,39,8.92340,4.74577
+cohort_window_grade_stable,primary_only,67,18,-3.67970,-6.10861
+Latin America and the Caribbean,upper_minus_primary,19,10,1.60000,2.02239
+Latin America and the Caribbean,upper_only,19,5,-13.99000,-10.38409
+Latin America and the Caribbean,primary_only,19,0,-11.52040,-12.40648
+Latin America and the Caribbean grade stable,upper_minus_primary,16,8,-3.44500,-1.71660
+Latin America and the Caribbean grade stable,upper_only,16,3,-14.75850,-12.89946
+Latin America and the Caribbean grade stable,primary_only,16,0,-10.55000,-11.18286
+South-Eastern Asia,upper_minus_primary,7,6,39.34980,29.37443
+South-Eastern Asia,upper_only,7,4,11.02340,9.09404
+South-Eastern Asia,primary_only,7,0,-21.19390,-20.28039
+South-Eastern Asia grade stable,upper_minus_primary,5,4,39.34980,31.13824
+South-Eastern Asia grade stable,upper_only,5,3,18.15590,12.40208
+South-Eastern Asia grade stable,primary_only,5,0,-21.19390,-18.73618
+Sub-Saharan Africa,upper_minus_primary,32,27,18.07880,18.04376
+Sub-Saharan Africa,upper_only,32,28,15.01020,15.38180
+Sub-Saharan Africa,primary_only,32,14,-0.99500,-2.66196
+Sub-Saharan Africa grade stable,upper_minus_primary,29,25,18.44950,18.66432
+Sub-Saharan Africa grade stable,upper_only,29,25,17.99250,15.83499
+Sub-Saharan Africa grade stable,primary_only,29,13,-0.26000,-2.82933
