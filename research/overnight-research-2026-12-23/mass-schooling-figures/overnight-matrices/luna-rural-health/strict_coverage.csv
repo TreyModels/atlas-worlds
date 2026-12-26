@@ -1,0 +1,5 @@
+stage,crossings,electric,dpt,joint,reached50,censored,candidate_pairs,matched_pairs
+GER.1,7,0,0,0,0,0,0,0
+GER.2,13,8,8,5,2,3,0,0
+GER.3,28,22,13,11,2,9,4,1
+GER.5T8,81,49,11,7,1,6,1,1

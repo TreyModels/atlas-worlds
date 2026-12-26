@@ -1,0 +1,3 @@
+stage,high,low,year_high,year_low,elapsed_high,elapsed_low,event_high,event_low
+GER.3,CMR,KHM,2005,2006,18.0,18,False,False
+GER.5T8,VNM,IND,2008,2011,17.0,15,True,False

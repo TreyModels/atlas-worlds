@@ -3,11 +3,16 @@ from pathlib import Path
 from zipfile import ZipFile
 import json
 import re
+import argparse
 from urllib.request import urlopen
 import numpy as np
 import pandas as pd
 
 out=Path(__file__).resolve().parent
+parser=argparse.ArgumentParser()
+parser.add_argument('--strict',action='store_true',help='Measure both services at or before the last below-20 observation')
+strict=parser.parse_args().strict
+prefix='strict_' if strict else ''
 raw=Path.home()/'overnight-research-local'
 def api(cache,url):
     p=Path('/tmp')/cache
@@ -53,9 +58,10 @@ for file,table,stages in [('astra-inputs/OPRI-202602.zip','OPRI_DATA_NATIONAL.cs
         i=np.flatnonzero(s>=20)[0]; t=yr[i]
         if yr[i]-yr[i-1]>5 or s[i]>=50:continue
         hit=g[(g.YEAR>t)&(g.VALUE>=50)]
-        h=dhs[(dhs.code==code)&dhs.year.between(t-5,t)].sort_values(['year','survey'])
-        events.append(dict(stage=stage,code=code,year=t,previous_year=yr[i-1],start=s[i],income=gdp.get((code,t)),electric=elec.get((code,t)),dpt_year=None if h.empty else h.iloc[-1].year,dpt=None if h.empty else h.iloc[-1].rural_dpt,hit=None if hit.empty else hit.iloc[0].YEAR,last=yr[-1]))
-e=pd.DataFrame(events); e.to_csv(out/'events.csv',index=False)
+        service_year=yr[i-1] if strict else t
+        h=dhs[(dhs.code==code)&dhs.year.between(service_year-5,service_year)].sort_values(['year','survey'])
+        events.append(dict(stage=stage,code=code,year=t,previous_year=yr[i-1],start=s[i],income=gdp.get((code,t)),service_year=service_year,electric=elec.get((code,service_year)),dpt_year=None if h.empty else h.iloc[-1].year,dpt=None if h.empty else h.iloc[-1].rural_dpt,hit=None if hit.empty else hit.iloc[0].YEAR,last=yr[-1]))
+e=pd.DataFrame(events); e.to_csv(out/(prefix+'events.csv'),index=False)
 rows=[];pairs=[]
 for st,g in e.groupby('stage'):
     complete=g.dropna(subset=['income','electric','dpt'])
@@ -72,6 +78,6 @@ for st,g in e.groupby('stage'):
         a,b=e.loc[i],e.loc[j]
         pairs.append(dict(stage=st,high=a.code,low=b.code,year_high=a.year,year_low=b.year,elapsed_high=(a.hit if pd.notna(a.hit) else a['last'])-a.year,elapsed_low=(b.hit if pd.notna(b.hit) else b['last'])-b.year,event_high=pd.notna(a.hit),event_low=pd.notna(b.hit)))
     rows.append(dict(stage=st,crossings=len(g),electric=g.electric.notna().sum(),dpt=g.dpt.notna().sum(),joint=len(complete),reached50=complete.hit.notna().sum(),censored=complete.hit.isna().sum(),candidate_pairs=len(cand),matched_pairs=len(used)//2))
-pd.DataFrame(rows).to_csv(out/'coverage.csv',index=False)
-pd.DataFrame(pairs,columns=['stage','high','low','year_high','year_low','elapsed_high','elapsed_low','event_high','event_low']).to_csv(out/'matched_pairs.csv',index=False)
+pd.DataFrame(rows).to_csv(out/(prefix+'coverage.csv'),index=False)
+pd.DataFrame(pairs,columns=['stage','high','low','year_high','year_low','elapsed_high','elapsed_low','event_high','event_low']).to_csv(out/(prefix+'matched_pairs.csv'),index=False)
 print(pd.DataFrame(rows).to_string(index=False))

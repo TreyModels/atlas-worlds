@@ -16,3 +16,7 @@ Use same-year rural electricity access and Maddison GDP per capita. For vaccine 
 The companion tables include every eligible crossing, the service and income values, time to the endpoint or last observation, the censoring indicator in the pair file, and DHS survey IDs and values. run.py downloads the rural inputs and uses archived UIS OPRI (February 2026), UIS SDG (November 2026), and Maddison Project GDP data.
 
 [DHS indicator definition](https://api.dhsprogram.com/rest/dhs/indicators?f=json&indicatorIds=CH_VACC_C_DP3) · [World Bank rural electricity](https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS) · [UIS data](https://databrowser.uis.unesco.org/) · [Maddison Project Database](https://www.rug.nl/ggdc/historicaldevelopment/maddison/)
+
+## Strict timing sensitivity
+
+Run `python run.py --strict` to measure electricity in the last observed year below 20% and require the rural vaccine survey to end on or before that year, within five years. Joint coverage by stage stays at 0, 5, 11 and 7 systems. Ghana and Cameroon still qualify (31.4% and 19.5% rural electricity, 75.8% and 59.3% rural DPT3). With four eligible upper-secondary pairings and no replacement, the matching rule picks Cameroon and Cambodia instead. Both were below 50% at their last reports, 18 years after crossing 20%. One tertiary pair qualifies under strict timing. Vietnam reached 50% after 17 years. India's last observation was at 15 years, before Vietnam's event time. Neither strict pair establishes which country reached 50% faster.
