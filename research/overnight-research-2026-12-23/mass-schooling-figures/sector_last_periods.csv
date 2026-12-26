@@ -1,0 +1,814 @@
+code,region0,year,private_gain,target_gain,prior_gain,level,target,last
+MNG,East Asia & Pacific,2000,1779.73287,-25.2088838,27.4118763,lower,public,2024
+KWT,"Middle East, North Africa, Afghanistan & Pakistan",2002,15.2165693,-0.734238794,13.2902785,lower,public,2024
+ABW,Latin America & Caribbean,2002,5.83051047,13.2890447,6.73760223,lower,public,2024
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",2003,21.2250817,-32.8170042,24.7778668,lower,public,2024
+GIN,Sub-Saharan Africa,2003,201.78433,3.24924233,49.4208673,lower,public,2024
+BMU,North America,2005,5.36634681,-3.35196824,-16.5501095,lower,public,2024
+LSO,Sub-Saharan Africa,2005,-50.9446662,-2.03094588,37.3130928,lower,public,2024
+PAN,Latin America & Caribbean,2006,22.2100465,0.621096153,16.3054802,lower,public,2024
+MOZ,Sub-Saharan Africa,2007,42.1677632,14.2832739,57.7719326,lower,public,2024
+NAM,Sub-Saharan Africa,2007,26.5204277,8.57761929,14.5550026,lower,public,2024
+NER,Sub-Saharan Africa,2007,127.400137,107.887249,67.4449627,lower,public,2024
+SLB,East Asia & Pacific,2007,76.2242219,20.2206641,38.6472904,lower,public,2024
+IDN,East Asia & Pacific,2008,5.13864265,3.59331961,15.0028802,lower,public,2024
+VCT,Latin America & Caribbean,2008,4.5350604,-6.12244827,-19.5922455,lower,public,2024
+ERI,Sub-Saharan Africa,2008,7.86807057,10.8365802,7.9897598,lower,public,2024
+MUS,Sub-Saharan Africa,2009,11.778532,-3.61625523,0.809678672,lower,public,2024
+MDV,South Asia,2009,-50.4497299,-8.97302638,-26.4482494,lower,public,2024
+MDG,Sub-Saharan Africa,2009,39.5366842,-10.3628331,38.294838,lower,public,2024
+PHL,East Asia & Pacific,2009,2.92614905,50.1891279,7.81810857,lower,public,2024
+KHM,East Asia & Pacific,2009,120.419582,11.8239265,-13.9147343,lower,public,2024
+TLS,East Asia & Pacific,2009,6.19967391,31.0210858,18.871045,lower,public,2024
+BRN,East Asia & Pacific,2010,-1.21851066,-8.1304304,-4.27179165,lower,public,2024
+BGD,South Asia,2010,28.6427123,60.9859625,59.2162302,lower,public,2024
+NPL,South Asia,2010,22.2620431,-10.5506233,13.0194358,lower,public,2024
+BTN,South Asia,2010,86.3781781,-3.18222693,14.3904002,lower,public,2024
+DMA,Latin America & Caribbean,2010,-6.43440749,-20.2008036,-15.0485194,lower,public,2024
+KGZ,Europe & Central Asia,2010,52.4116882,18.5161107,-9.19559398,lower,public,2024
+BDI,Sub-Saharan Africa,2010,34.7863515,-20.8773462,94.9921172,lower,public,2024
+THA,East Asia & Pacific,2010,-9.70756628,-32.1963464,21.5375747,lower,public,2024
+KAZ,Europe & Central Asia,2010,7.16512128,25.2882193,-3.70512178,lower,public,2024
+LAO,East Asia & Pacific,2010,34.8006435,-3.82991281,32.278321,lower,public,2024
+VGB,Latin America & Caribbean,2011,17.1288053,-14.9599257,12.6434273,lower,public,2024
+GMB,Sub-Saharan Africa,2011,54.6179423,25.2762367,10.4852473,lower,public,2024
+VNM,East Asia & Pacific,2011,54.6643837,14.3046985,3.13067412,lower,public,2024
+PRY,Latin America & Caribbean,2011,-10.2166943,-6.5027549,-5.36837099,lower,public,2024
+TCD,Sub-Saharan Africa,2011,12.9964054,1.33497615,20.2757746,lower,public,2024
+CMR,Sub-Saharan Africa,2011,56.6438242,-24.1709285,36.4861045,lower,public,2024
+LIE,Europe & Central Asia,2011,-41.3222901,-0.271737601,-9.52673687,lower,public,2024
+KNA,Latin America & Caribbean,2011,35.4545045,-7.47612748,-11.1317922,lower,public,2024
+VEN,Latin America & Caribbean,2012,12.0942981,21.2293906,-3.70696614,lower,public,2024
+ZAF,Sub-Saharan Africa,2012,-9.83062988,16.4712634,-9.77452438,lower,public,2024
+CPV,Sub-Saharan Africa,2012,-53.6989653,-2.53262104,-5.68988046,lower,public,2024
+COL,Latin America & Caribbean,2012,-7.61572491,0.0155263279,-3.17407785,lower,public,2024
+NLD,Europe & Central Asia,2012,-50.8208385,-8.01473339,3.14518795,lower,public,2024
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",2012,12.5647956,12.9651339,-5.20486533,lower,public,2024
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",2013,100.474024,12.902888,-4.84191007,lower,public,2024
+TUR,Europe & Central Asia,2013,95.8554252,-2.29036466,-2.48647738,lower,public,2024
+CZE,Europe & Central Asia,2013,37.5615809,21.9802751,8.24803336,lower,public,2024
+LCA,Latin America & Caribbean,2013,-58.4849432,-3.88059915,-16.1136781,lower,public,2024
+HRV,Europe & Central Asia,2013,64.3973432,0.82990553,-8.90759108,lower,public,2024
+GRC,Europe & Central Asia,2013,1.12960872,4.54946915,-0.251652769,lower,public,2024
+ISL,Europe & Central Asia,2013,83.4707113,14.8661609,-0.546702499,lower,public,2024
+ITA,Europe & Central Asia,2013,-7.85787241,-3.79970826,-1.86164217,lower,public,2024
+GBR,Europe & Central Asia,2013,43.2142914,-8.47585975,-26.2134538,lower,public,2024
+ARG,Latin America & Caribbean,2013,5.57269323,-0.799034317,1.73253084,lower,public,2024
+URY,Latin America & Caribbean,2013,-6.7302478,-9.09048484,1.43463745,lower,public,2024
+ECU,Latin America & Caribbean,2013,-8.68381104,-2.72300119,1.99476199,lower,public,2024
+NGA,Sub-Saharan Africa,2013,45.7115449,29.3559782,3.07216303,lower,public,2024
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",2013,16.7005435,10.3457119,-14.4514824,lower,public,2024
+SVN,Europe & Central Asia,2013,145.811277,23.5911027,-0.466833311,lower,public,2024
+PRT,Europe & Central Asia,2013,-6.93652617,-4.81564204,-8.83996194,lower,public,2024
+SUR,Latin America & Caribbean,2013,-45.1726122,-11.3162866,2.86903872,lower,public,2024
+CAN,North America,2013,7.57563725,2.57074428,6.74257035,lower,public,2024
+RUS,Europe & Central Asia,2013,28.6716068,27.7688245,20.0711459,lower,public,2024
+CYM,Latin America & Caribbean,2013,20.5254682,18.9003454,-8.92019019,lower,public,2024
+BEL,Europe & Central Asia,2013,0.462631145,7.63335854,-2.92358169,lower,public,2024
+BIH,Europe & Central Asia,2013,9.32190585,-4.40509288,-13.4237241,lower,public,2024
+ROU,Europe & Central Asia,2013,112.991838,-0.0933164569,-11.0953178,lower,public,2024
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2013,1.75740511,12.6953823,-7.31147658,lower,public,2024
+MLI,Sub-Saharan Africa,2013,53.8450436,1.72147547,6.15245739,lower,public,2024
+GHA,Sub-Saharan Africa,2014,24.0062803,18.4238551,11.3085758,lower,public,2024
+BGR,Europe & Central Asia,2014,-2.07317103,-4.50571305,-14.7122667,lower,public,2024
+HKG,East Asia & Pacific,2014,-0.80601601,1.85554304,-13.2869131,lower,public,2024
+PER,Latin America & Caribbean,2014,-8.2181912,9.51191962,10.3415113,lower,public,2024
+BLR,Europe & Central Asia,2014,35.6199491,13.5982226,4.46399195,lower,public,2024
+POL,Europe & Central Asia,2014,13.5712755,28.8982709,-5.82216697,lower,public,2024
+AND,Europe & Central Asia,2014,77.192929,12.8301961,-1.98386008,lower,public,2024
+BRB,Latin America & Caribbean,2014,8.51903159,-3.50170485,-10.8049047,lower,public,2024
+HND,Latin America & Caribbean,2014,-9.73767486,-21.0708927,3.99748135,lower,public,2024
+GTM,Latin America & Caribbean,2014,2.88512974,1.12701461,-0.753650357,lower,public,2024
+ISR,"Middle East, North Africa, Afghanistan & Pakistan",2014,12.8119904,12.0250414,7.62396493,lower,public,2024
+BRA,Latin America & Caribbean,2014,1.5259695,-8.59382558,-9.18523993,lower,public,2024
+SRB,Europe & Central Asia,2014,59.8553335,-8.4117588,-1.19010944,lower,public,2024
+HUN,Europe & Central Asia,2014,21.7963157,-13.2022722,-2.00745676,lower,public,2024
+ALB,Europe & Central Asia,2014,3.45115587,-18.7702407,-24.5746963,lower,public,2024
+BOL,Latin America & Caribbean,2014,2.07024543,7.92652388,-1.73498425,lower,public,2024
+SLV,Latin America & Caribbean,2014,-23.5129243,-10.8872089,-26.3144624,lower,public,2024
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",2014,22.6725668,2.13591637,13.0274146,lower,public,2024
+GEO,Europe & Central Asia,2014,23.0641728,10.359643,2.8279727,lower,public,2024
+BLZ,Latin America & Caribbean,2014,11.1571139,-8.69564107,5.20465646,lower,public,2024
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",2014,37.0039958,17.0877405,23.7307345,lower,public,2024
+CYP,Europe & Central Asia,2014,16.7985353,5.85429925,-2.90582216,lower,public,2024
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",2014,26.1421365,18.1952017,11.4805407,lower,public,2024
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",2014,4.10174853,-21.6065655,8.07318153,lower,public,2024
+SWE,Europe & Central Asia,2014,42.3943926,7.17337161,14.7414916,lower,public,2024
+DNK,Europe & Central Asia,2014,11.3163972,-0.768204074,-3.84168295,lower,public,2024
+CIV,Sub-Saharan Africa,2014,61.6946517,7.79499258,55.3420618,lower,public,2024
+MRT,Sub-Saharan Africa,2014,32.8228932,16.5881324,44.70564,lower,public,2024
+DEU,Europe & Central Asia,2014,4.4259909,5.1715607,-3.46338813,lower,public,2024
+CHN,East Asia & Pacific,2014,38.6739226,17.3979498,0.803334794,lower,public,2024
+SYC,Sub-Saharan Africa,2014,21.2871476,4.83129289,2.14099117,lower,public,2024
+LTU,Europe & Central Asia,2014,25.6294332,8.84035271,-15.9897214,lower,public,2024
+MEX,Latin America & Caribbean,2014,-0.713656879,0.63079691,2.58872095,lower,public,2024
+CRI,Latin America & Caribbean,2014,-6.5640846,-13.5445159,0.46913493,lower,public,2024
+LUX,Europe & Central Asia,2014,8.66050069,12.2695663,2.89879584,lower,public,2024
+MAC,East Asia & Pacific,2014,-13.9094215,30.0994045,-22.2436411,lower,public,2024
+LVA,Europe & Central Asia,2014,80.6205937,6.0408575,2.84154575,lower,public,2024
+AZE,Europe & Central Asia,2014,32.1149578,19.1083212,13.3911542,lower,public,2024
+JAM,Latin America & Caribbean,2014,-1.46033321,-12.4177758,-11.2764302,lower,public,2024
+MYS,East Asia & Pacific,2014,15.3931659,-0.344751878,-10.1928385,lower,public,2024
+BFA,Sub-Saharan Africa,2014,59.3889215,-12.6615441,44.0645795,lower,public,2024
+FRA,Europe & Central Asia,2014,3.68844113,1.15171864,1.3635596,lower,public,2024
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",2014,11.9721216,11.3419921,21.668244,lower,public,2024
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",2014,167.498719,27.3658344,125.709266,lower,public,2024
+FIN,Europe & Central Asia,2014,20.5800799,7.08642818,1.91815817,lower,public,2024
+NZL,East Asia & Pacific,2014,8.31429244,8.49829638,8.49793953,lower,public,2024
+EST,Europe & Central Asia,2014,7.52821233,21.1302724,11.2125155,lower,public,2024
+DOM,Latin America & Caribbean,2014,39.1569663,-3.91972505,55.9788914,lower,public,2024
+SVK,Europe & Central Asia,2014,17.1640921,9.64238681,-1.14146969,lower,public,2024
+CHE,Europe & Central Asia,2014,-3.96180751,10.0683554,-2.81465559,lower,public,2024
+NOR,Europe & Central Asia,2014,36.2060986,4.46732829,3.32216982,lower,public,2024
+KOR,East Asia & Pacific,2014,-27.3862458,4.25583249,-23.8573164,lower,public,2024
+AUT,Europe & Central Asia,2014,12.6427902,3.99761947,1.04603409,lower,public,2024
+CHL,Latin America & Caribbean,2014,-0.25323374,5.58828849,-9.59884765,lower,public,2024
+UKR,Europe & Central Asia,2014,62.4588165,6.95449359,-3.61260889,lower,public,2024
+ESP,Europe & Central Asia,2014,10.6569344,4.00611082,0.0259030501,lower,public,2024
+RWA,Sub-Saharan Africa,2014,-17.1649724,24.3217992,38.5689198,lower,public,2024
+MNG,East Asia & Pacific,2000,1779.73287,-25.2088838,27.4118763,lower,public,2019
+KWT,"Middle East, North Africa, Afghanistan & Pakistan",2002,15.2165693,-0.734238794,13.2902785,lower,public,2019
+ABW,Latin America & Caribbean,2002,5.83051047,13.2890447,6.73760223,lower,public,2019
+GIN,Sub-Saharan Africa,2003,201.78433,3.24924233,49.4208673,lower,public,2019
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",2003,21.2250817,-32.8170042,24.7778668,lower,public,2019
+KNA,Latin America & Caribbean,2004,-4.1665667,-1.19965798,13.8588028,lower,public,2019
+LSO,Sub-Saharan Africa,2005,-50.9446662,-2.03094588,37.3130928,lower,public,2019
+DMA,Latin America & Caribbean,2005,-27.0972131,-15.0485194,-16.3741807,lower,public,2019
+BMU,North America,2005,5.36634681,-3.35196824,-16.5501095,lower,public,2019
+CMR,Sub-Saharan Africa,2006,80.3265583,36.4861045,122.42881,lower,public,2019
+HND,Latin America & Caribbean,2006,26.6802365,-0.195287907,20.0665669,lower,public,2019
+TCD,Sub-Saharan Africa,2006,-8.64189111,20.2757746,88.584927,lower,public,2019
+PRY,Latin America & Caribbean,2006,14.331187,-5.36837099,3.37106684,lower,public,2019
+PAN,Latin America & Caribbean,2006,22.2100465,0.621096153,16.3054802,lower,public,2019
+NAM,Sub-Saharan Africa,2007,26.5204277,8.57761929,14.5550026,lower,public,2019
+NPL,South Asia,2007,60.1672663,-0.0310091982,36.2640055,lower,public,2019
+SLB,East Asia & Pacific,2007,76.2242219,20.2206641,38.6472904,lower,public,2019
+VEN,Latin America & Caribbean,2007,11.4026417,-3.70696614,1.83010164,lower,public,2019
+NER,Sub-Saharan Africa,2007,127.400137,107.887249,67.4449627,lower,public,2019
+ZAF,Sub-Saharan Africa,2007,44.967858,-9.77452438,8.55314599,lower,public,2019
+GRC,Europe & Central Asia,2007,-8.09287289,0.785950483,-5.5067637,lower,public,2019
+MOZ,Sub-Saharan Africa,2007,42.1677632,14.2832739,57.7719326,lower,public,2019
+ERI,Sub-Saharan Africa,2008,7.86807057,10.8365802,7.9897598,lower,public,2019
+BTN,South Asia,2008,288.378684,6.79549085,22.2089331,lower,public,2019
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",2008,12.5399812,-4.84191007,-20.646819,lower,public,2019
+VCT,Latin America & Caribbean,2008,4.5350604,-6.12244827,-19.5922455,lower,public,2019
+BGD,South Asia,2008,29.8429499,151.784697,25.8856159,lower,public,2019
+CYM,Latin America & Caribbean,2008,17.3410275,-8.92019019,11.2271565,lower,public,2019
+IDN,East Asia & Pacific,2008,5.13864265,3.59331961,15.0028802,lower,public,2019
+NGA,Sub-Saharan Africa,2008,134.860582,3.07216303,45.8798509,lower,public,2019
+MLI,Sub-Saharan Africa,2008,99.656554,6.15245739,30.2850525,lower,public,2019
+LUX,Europe & Central Asia,2008,8.02086315,0.847500447,13.7467789,lower,public,2019
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",2008,8.35630953,12.5976395,-1.54935577,lower,public,2019
+BLR,Europe & Central Asia,2009,-12.8124261,4.46399195,-26.5565956,lower,public,2019
+MDG,Sub-Saharan Africa,2009,39.5366842,-10.3628331,38.294838,lower,public,2019
+BFA,Sub-Saharan Africa,2009,68.001297,44.0645795,98.6868532,lower,public,2019
+BOL,Latin America & Caribbean,2009,4.94393509,-1.73498425,7.14034993,lower,public,2019
+MAC,East Asia & Pacific,2009,-25.8310533,-22.2436411,-49.2141076,lower,public,2019
+SRB,Europe & Central Asia,2009,24.5253144,-1.19010944,-11.9692685,lower,public,2019
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",2009,33.5331881,21.668244,12.5475026,lower,public,2019
+LVA,Europe & Central Asia,2009,33.9428948,2.84154575,-23.8339584,lower,public,2019
+BGR,Europe & Central Asia,2009,812.642798,-14.7122667,-5.56292632,lower,public,2019
+FIN,Europe & Central Asia,2009,10.1475116,1.91815817,-9.65600108,lower,public,2019
+EST,Europe & Central Asia,2009,15.6750388,11.2125155,-18.2084594,lower,public,2019
+NZL,East Asia & Pacific,2009,-72.345019,8.49793953,10.5888815,lower,public,2019
+BLZ,Latin America & Caribbean,2009,10.5763679,5.20465646,23.9337523,lower,public,2019
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",2009,4.77557979,125.709266,-11.6793189,lower,public,2019
+URY,Latin America & Caribbean,2009,-2.85563555,7.36682019,-6.68754552,lower,public,2019
+LTU,Europe & Central Asia,2009,102.54925,-15.9897214,-26.3363863,lower,public,2019
+GMB,Sub-Saharan Africa,2009,33.3637568,12.274526,15.3904563,lower,public,2019
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",2009,31.8470806,13.0274146,1.98677182,lower,public,2019
+SVN,Europe & Central Asia,2009,134.730616,3.15141628,-3.53399361,lower,public,2019
+MDV,South Asia,2009,-50.4497299,-8.97302638,-26.4482494,lower,public,2019
+GBR,Europe & Central Asia,2009,273.967843,-20.9244098,-50.4045168,lower,public,2019
+ALB,Europe & Central Asia,2009,5.37089315,-24.5746963,-19.2203784,lower,public,2019
+MYS,East Asia & Pacific,2009,79.8914909,-10.1928385,-4.6432417,lower,public,2019
+MRT,Sub-Saharan Africa,2009,119.913448,44.70564,72.0737826,lower,public,2019
+AND,Europe & Central Asia,2009,-14.9250876,-1.98386008,9.78220414,lower,public,2019
+VNM,East Asia & Pacific,2009,-44.2999175,10.1123616,-10.2188126,lower,public,2019
+RWA,Sub-Saharan Africa,2009,-31.6203214,38.5689198,72.1769362,lower,public,2019
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2009,-36.7796507,-1.12336892,-59.4200296,lower,public,2019
+ARG,Latin America & Caribbean,2009,-6.36071503,1.11471235,-10.8788364,lower,public,2019
+FRA,Europe & Central Asia,2009,3.92722885,1.3635596,3.48272674,lower,public,2019
+GHA,Sub-Saharan Africa,2009,34.6168994,11.3085758,12.0028632,lower,public,2019
+AUT,Europe & Central Asia,2009,-4.59698638,1.04603409,-10.7285707,lower,public,2019
+MEX,Latin America & Caribbean,2009,1.19899055,2.58872095,11.1930055,lower,public,2019
+VGB,Latin America & Caribbean,2009,-11.1404125,-26.5152627,6.6253838,lower,public,2019
+RUS,Europe & Central Asia,2009,28.8321151,21.0277214,-2.73224676,lower,public,2019
+AZE,Europe & Central Asia,2009,1.67039548,13.3911542,-18.8057164,lower,public,2019
+SLV,Latin America & Caribbean,2009,11.4467943,-26.3144624,0.19143447,lower,public,2019
+BDI,Sub-Saharan Africa,2009,74.8770018,-14.5997245,101.03485,lower,public,2019
+NOR,Europe & Central Asia,2009,18.2083289,3.32216982,-0.582535696,lower,public,2019
+BEL,Europe & Central Asia,2009,25.021764,0.266111541,37.6418627,lower,public,2019
+MUS,Sub-Saharan Africa,2009,11.778532,-3.61625523,0.809678672,lower,public,2019
+UKR,Europe & Central Asia,2009,-8.53143793,-3.61260889,-14.3245667,lower,public,2019
+LIE,Europe & Central Asia,2009,-33.0508625,-3.92669954,-7.61789687,lower,public,2019
+CPV,Sub-Saharan Africa,2009,-46.035992,-6.39033785,-6.02678211,lower,public,2019
+JAM,Latin America & Caribbean,2009,-56.8951578,-11.2764302,-15.0827076,lower,public,2019
+CRI,Latin America & Caribbean,2009,1.99099209,0.46913493,6.11733451,lower,public,2019
+HRV,Europe & Central Asia,2009,47.2290789,-4.86726795,-12.3687992,lower,public,2019
+PRT,Europe & Central Asia,2009,0.865897571,-6.41363568,0.789471384,lower,public,2019
+ITA,Europe & Central Asia,2009,-6.78736098,-0.904892213,2.47347346,lower,public,2019
+SYC,Sub-Saharan Africa,2009,21.3212728,2.14099117,-10.1571641,lower,public,2019
+SVK,Europe & Central Asia,2009,0.0265968568,-1.14146969,-13.0453259,lower,public,2019
+CYP,Europe & Central Asia,2009,-23.0025133,-2.90582216,-10.9922116,lower,public,2019
+ISL,Europe & Central Asia,2009,-1.78589556,0.808979054,-5.96055672,lower,public,2019
+ECU,Latin America & Caribbean,2009,-8.30556844,-2.39031019,18.2562737,lower,public,2019
+CZE,Europe & Central Asia,2009,10.8114706,12.5036551,-9.43457456,lower,public,2019
+SWE,Europe & Central Asia,2009,22.8798948,14.7414916,-12.3576675,lower,public,2019
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",2009,-33.8242762,53.4953751,-40.7261919,lower,public,2019
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",2009,49.7655251,23.7307345,12.598653,lower,public,2019
+HUN,Europe & Central Asia,2009,56.7591804,-2.00745676,-17.1449208,lower,public,2019
+DEU,Europe & Central Asia,2009,2.10183834,-3.46338813,-8.43079821,lower,public,2019
+DOM,Latin America & Caribbean,2009,-5.54535756,55.9788914,-1.59475086,lower,public,2019
+DNK,Europe & Central Asia,2009,3.57533553,-3.84168295,-4.13409866,lower,public,2019
+HKG,East Asia & Pacific,2009,3.65102453,-13.2869131,-28.4509084,lower,public,2019
+BRB,Latin America & Caribbean,2009,15.2568202,-10.8049047,5.91178459,lower,public,2019
+KAZ,Europe & Central Asia,2009,9.28585976,21.3437353,-10.2708531,lower,public,2019
+POL,Europe & Central Asia,2009,35.5856845,-5.82216697,-19.307571,lower,public,2019
+LCA,Latin America & Caribbean,2009,-8.35653679,-16.3650278,-22.8059834,lower,public,2019
+BRN,East Asia & Pacific,2009,-27.4359088,-15.6106593,-40.7036413,lower,public,2019
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",2009,2.00532186,8.07318153,-7.96748156,lower,public,2019
+SUR,Latin America & Caribbean,2009,-97.5665243,-25.3473641,63.1504438,lower,public,2019
+ROU,Europe & Central Asia,2009,107.22186,-10.8301741,-9.47315681,lower,public,2019
+CAN,North America,2009,47.2250382,8.31334231,38.8455516,lower,public,2019
+PER,Latin America & Caribbean,2009,19.9993769,10.3415113,-11.6312904,lower,public,2019
+LAO,East Asia & Pacific,2009,96.8358137,5.091176,58.047293,lower,public,2019
+KOR,East Asia & Pacific,2009,-16.6222171,-23.8573164,-13.7628427,lower,public,2019
+CHE,Europe & Central Asia,2009,-0.258307015,-2.81465559,-9.63308686,lower,public,2019
+PHL,East Asia & Pacific,2009,2.92614905,50.1891279,7.81810857,lower,public,2019
+CHL,Latin America & Caribbean,2009,2.25404804,-9.59884765,-12.1668852,lower,public,2019
+GEO,Europe & Central Asia,2009,15.9480061,2.8279727,-17.4753826,lower,public,2019
+ESP,Europe & Central Asia,2009,-22.2663515,0.0259030501,-14.7422932,lower,public,2019
+CHN,East Asia & Pacific,2009,6.72293292,0.803334794,-22.7304391,lower,public,2019
+TLS,East Asia & Pacific,2009,6.19967391,31.0210858,18.871045,lower,public,2019
+KGZ,Europe & Central Asia,2009,44.278006,13.0031177,-10.4760118,lower,public,2019
+THA,East Asia & Pacific,2009,-6.76430321,-32.3420601,23.5419288,lower,public,2019
+GTM,Latin America & Caribbean,2009,1.87503236,-0.753650357,35.3298362,lower,public,2019
+COL,Latin America & Caribbean,2009,-14.8557105,1.32629175,-1.20078466,lower,public,2019
+KHM,East Asia & Pacific,2009,120.419582,11.8239265,-13.9147343,lower,public,2019
+LIE,Europe & Central Asia,2015,50.8474974,-0.384615385,10.6382979,lower,teachers,2024
+NLD,Europe & Central Asia,2016,22.1489436,-0.490470852,-1.95950471,lower,teachers,2024
+ROU,Europe & Central Asia,2017,47.1070819,3.88488996,-0.826956126,lower,teachers,2024
+GRC,Europe & Central Asia,2017,6.62949713,5.41203279,2.70675927,lower,teachers,2024
+BEL,Europe & Central Asia,2017,3.60094344,-0.948853258,3.70994054,lower,teachers,2024
+PRT,Europe & Central Asia,2017,-16.3469688,0.485890488,6.45427159,lower,teachers,2024
+HRV,Europe & Central Asia,2017,30.5225292,2.41625924,6.24624367,lower,teachers,2024
+TUR,Europe & Central Asia,2017,20.3377829,3.78614071,11.1887,lower,teachers,2024
+BGR,Europe & Central Asia,2017,17.5984552,9.67247545,3.10780756,lower,teachers,2024
+ITA,Europe & Central Asia,2017,5.4972705,-1.3241697,0.913233719,lower,teachers,2024
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2017,1.56751112,7.76470588,2.40963855,lower,teachers,2024
+POL,Europe & Central Asia,2017,40.4055042,-4.40601611,55.5320766,lower,teachers,2024
+ISL,Europe & Central Asia,2017,41.7471839,5.06058446,10.1255887,lower,teachers,2024
+DNK,Europe & Central Asia,2018,3.58108471,-0.896321801,-1.43295803,lower,teachers,2024
+EST,Europe & Central Asia,2018,49.8093691,9.59106239,12.6840855,lower,teachers,2024
+ESP,Europe & Central Asia,2018,2.80771774,1.94195978,18.6920644,lower,teachers,2024
+SWE,Europe & Central Asia,2018,11.9120269,2.96866942,3.41333333,lower,teachers,2024
+CYP,Europe & Central Asia,2018,18.6195166,0.557011796,18.9399844,lower,teachers,2024
+LTU,Europe & Central Asia,2018,31.7041708,-1.8657295,-7.47860183,lower,teachers,2024
+HUN,Europe & Central Asia,2018,11.5317823,-8.2942815,-3.42437573,lower,teachers,2024
+NOR,Europe & Central Asia,2018,31.5136335,8.10075855,18.4739296,lower,teachers,2024
+SVK,Europe & Central Asia,2018,12.3487827,-11.2813763,2.66879012,lower,teachers,2024
+CHE,Europe & Central Asia,2018,-0.300660262,9.58304378,2.87389191,lower,teachers,2024
+FIN,Europe & Central Asia,2018,19.116993,-1.85314523,10.9693087,lower,teachers,2024
+AUT,Europe & Central Asia,2018,4.08718692,3.13980138,-2.54132129,lower,teachers,2024
+SRB,Europe & Central Asia,2018,34.5638141,3.4538376,-0.517332005,lower,teachers,2024
+DEU,Europe & Central Asia,2018,2.51622573,5.33936676,1.98221427,lower,teachers,2024
+FRA,Europe & Central Asia,2018,2.06667011,-1.47301353,0.737813184,lower,teachers,2024
+LVA,Europe & Central Asia,2018,49.5506531,-0.786185596,-0.876704704,lower,teachers,2024
+LUX,Europe & Central Asia,2018,1.84538106,10.2117647,5.45905707,lower,teachers,2024
+AUT,Europe & Central Asia,2013,5.00469248,1.81859861,3.85134242,lower,teachers,2019
+SVK,Europe & Central Asia,2013,11.8548269,-0.0190539704,-2.5937268,lower,teachers,2019
+SRB,Europe & Central Asia,2013,32.9200959,-0.0942663857,11.5654675,lower,teachers,2019
+ROU,Europe & Central Asia,2013,41.5160627,-3.14220785,-5.42152905,lower,teachers,2019
+PRT,Europe & Central Asia,2013,0.42862186,4.30617978,3.32317516,lower,teachers,2019
+POL,Europe & Central Asia,2013,13.8665548,-4.4207359,-6.51750722,lower,teachers,2019
+NOR,Europe & Central Asia,2013,15.425263,0.629040713,6.74749359,lower,teachers,2019
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2013,1.8435727,5.12605042,1.97086547,lower,teachers,2019
+LVA,Europe & Central Asia,2013,48.0769225,-6.9076737,1.61136146,lower,teachers,2019
+LUX,Europe & Central Asia,2013,1.97684053,7.45884774,4.79784367,lower,teachers,2019
+LTU,Europe & Central Asia,2013,52.4878695,-10.6999476,-9.60870937,lower,teachers,2019
+ITA,Europe & Central Asia,2013,-10.5541254,0.574215705,4.02021827,lower,teachers,2019
+SWE,Europe & Central Asia,2013,21.142147,14.7975488,2.49306412,lower,teachers,2019
+ISL,Europe & Central Asia,2013,15.7021878,7.68621236,0.879296563,lower,teachers,2019
+GRC,Europe & Central Asia,2013,-5.57450936,2.24342834,-5.43359208,lower,teachers,2019
+FRA,Europe & Central Asia,2013,0.968438533,1.61012828,0.910813136,lower,teachers,2019
+FIN,Europe & Central Asia,2013,0.706182053,6.78571429,-2.12344133,lower,teachers,2019
+EST,Europe & Central Asia,2013,-10.0000401,4.9066539,-5.32517562,lower,teachers,2019
+ESP,Europe & Central Asia,2013,6.0076753,7.80016,2.60895189,lower,teachers,2019
+DNK,Europe & Central Asia,2013,7.21735944,2.16061082,-60.6591253,lower,teachers,2019
+DEU,Europe & Central Asia,2013,1.72152957,0.244608859,-2.33245923,lower,teachers,2019
+CYP,Europe & Central Asia,2013,-7.4994238,1.52894066,11.0347615,lower,teachers,2019
+CHE,Europe & Central Asia,2013,-5.53690603,-1.03634249,-12.9331246,lower,teachers,2019
+BGR,Europe & Central Asia,2013,-65.5153131,1.28489943,-1.53127587,lower,teachers,2019
+BEL,Europe & Central Asia,2013,-1.52907182,2.58298644,3.25104695,lower,teachers,2019
+HRV,Europe & Central Asia,2013,26.853138,3.55590332,2.2445442,lower,teachers,2019
+TUR,Europe & Central Asia,2013,69.2630766,7.33342027,16.1697225,lower,teachers,2019
+MNG,East Asia & Pacific,2000,1785.69063,-21.644158,45.1401065,secondary,public,2024
+ABW,Latin America & Caribbean,2002,17.2653697,5.28044664,5.02607865,secondary,public,2024
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",2003,14.4607271,-29.0388549,24.3160547,secondary,public,2024
+NER,Sub-Saharan Africa,2004,180.654037,104.261104,46.5345593,secondary,public,2024
+KWT,"Middle East, North Africa, Afghanistan & Pakistan",2004,6.37988569,1.97358585,-8.64696809,secondary,public,2024
+BMU,North America,2005,4.06040386,-5.41546522,-14.6737321,secondary,public,2024
+PAN,Latin America & Caribbean,2006,15.7859576,14.4484338,10.1902575,secondary,public,2024
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",2006,-6.38596919,-11.4660481,-7.6698173,secondary,public,2024
+BGD,South Asia,2007,15.2505595,38.309997,48.0263716,secondary,public,2024
+MOZ,Sub-Saharan Africa,2007,57.9656256,45.8584464,64.8434597,secondary,public,2024
+BTN,South Asia,2008,79.9329712,13.8040503,27.1709128,secondary,public,2024
+IDN,East Asia & Pacific,2008,14.5285647,9.99244264,24.1932935,secondary,public,2024
+ERI,Sub-Saharan Africa,2008,14.5408371,-4.96613623,17.4331582,secondary,public,2024
+PHL,East Asia & Pacific,2009,4.14550234,47.4456061,7.33303551,secondary,public,2024
+MDG,Sub-Saharan Africa,2009,45.5719708,-4.83971577,46.4580392,secondary,public,2024
+MUS,Sub-Saharan Africa,2009,6.08003085,-4.52566423,-0.411413966,secondary,public,2024
+TLS,East Asia & Pacific,2009,30.1424004,34.6766906,21.9941814,secondary,public,2024
+MRT,Sub-Saharan Africa,2010,83.8446904,44.255923,65.0941354,secondary,public,2024
+LAO,East Asia & Pacific,2010,52.2990347,-0.657287266,47.1274693,secondary,public,2024
+TON,East Asia & Pacific,2010,15.374076,-2.71875324,-8.24663112,secondary,public,2024
+THA,East Asia & Pacific,2010,-5.90536957,-39.8527361,49.1936257,secondary,public,2024
+BDI,Sub-Saharan Africa,2010,98.3782418,14.0194826,96.6123686,secondary,public,2024
+KAZ,Europe & Central Asia,2010,-10.3273032,21.5337879,-7.46580906,secondary,public,2024
+BRN,East Asia & Pacific,2010,27.8384429,-23.8614197,5.2325215,secondary,public,2024
+DMA,Latin America & Caribbean,2010,-8.35939211,-18.5900603,-18.3734286,secondary,public,2024
+PRY,Latin America & Caribbean,2011,0.252731182,3.12500297,3.83282051,secondary,public,2024
+KNA,Latin America & Caribbean,2011,21.8751013,-7.85008569,-3.99512966,secondary,public,2024
+TCD,Sub-Saharan Africa,2011,19.5626001,7.135759,16.7865454,secondary,public,2024
+MYS,East Asia & Pacific,2011,116.628171,-7.91586306,-0.456328248,secondary,public,2024
+CMR,Sub-Saharan Africa,2011,55.6919956,-13.2542086,34.8707449,secondary,public,2024
+VGB,Latin America & Caribbean,2012,15.7894735,2.90479699,15.2510769,secondary,public,2024
+VEN,Latin America & Caribbean,2012,11.6653936,19.2568809,-2.4264589,secondary,public,2024
+ZAF,Sub-Saharan Africa,2012,4.79162519,8.20161419,1.78551548,secondary,public,2024
+CPV,Sub-Saharan Africa,2012,-47.794527,-0.0249680267,-2.7397553,secondary,public,2024
+COL,Latin America & Caribbean,2012,-0.520694992,1.04881764,-2.89996402,secondary,public,2024
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",2012,-12.7278475,16.7604933,-21.1532914,secondary,public,2024
+IRL,Europe & Central Asia,2012,-49.6676229,16.179007,15.5305524,secondary,public,2024
+NLD,Europe & Central Asia,2012,122.596767,-3.52816632,2.33592559,secondary,public,2024
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",2012,26.0247335,66.0775722,-4.28137011,secondary,public,2024
+ECU,Latin America & Caribbean,2013,-9.04527289,-1.31387645,9.6360416,secondary,public,2024
+ARG,Latin America & Caribbean,2013,7.16280716,9.07356658,3.10396986,secondary,public,2024
+CAN,North America,2013,14.4878661,1.12533999,-2.85006863,secondary,public,2024
+CHE,Europe & Central Asia,2013,-1.38960899,3.42069937,-1.30632696,secondary,public,2024
+URY,Latin America & Caribbean,2013,-1.45508765,-5.57140962,11.4516406,secondary,public,2024
+TUR,Europe & Central Asia,2013,174.682543,9.30463354,1.52605058,secondary,public,2024
+BIH,Europe & Central Asia,2013,16.3192874,-8.879768,-20.5354907,secondary,public,2024
+CYM,Latin America & Caribbean,2013,22.6899673,10.0394667,-5.47037693,secondary,public,2024
+CZE,Europe & Central Asia,2013,6.36018897,16.3878193,-2.6054075,secondary,public,2024
+BEL,Europe & Central Asia,2013,-1.85350997,0.902722922,-2.82783342,secondary,public,2024
+GBR,Europe & Central Asia,2013,7.57260873,-7.42193017,-29.377589,secondary,public,2024
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",2013,19.6659111,12.4596826,4.33087566,secondary,public,2024
+LCA,Latin America & Caribbean,2013,-23.7995593,-7.44727437,-15.8294046,secondary,public,2024
+RUS,Europe & Central Asia,2013,44.8835901,5.69017534,12.2872411,secondary,public,2024
+MKD,Europe & Central Asia,2013,40.7287836,-3.81789782,-12.4954271,secondary,public,2024
+MLI,Sub-Saharan Africa,2013,31.5541984,4.14373448,10.1555801,secondary,public,2024
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2013,2.47064214,4.41640391,-1.64009221,secondary,public,2024
+NGA,Sub-Saharan Africa,2013,10.5723183,24.8829378,-13.8079191,secondary,public,2024
+ROU,Europe & Central Asia,2013,-15.0941112,-3.04258813,-12.6134971,secondary,public,2024
+PRT,Europe & Central Asia,2013,-1.06708409,-5.43949043,-4.57365688,secondary,public,2024
+ITA,Europe & Central Asia,2013,-0.538804142,-1.45959894,0.886793307,secondary,public,2024
+SUR,Latin America & Caribbean,2013,56.0959606,-7.47523595,12.7425462,secondary,public,2024
+SVN,Europe & Central Asia,2013,64.2779133,9.63023728,-2.00279201,secondary,public,2024
+GRC,Europe & Central Asia,2013,-2.30662354,1.72139817,-3.91777829,secondary,public,2024
+HRV,Europe & Central Asia,2013,-8.80737018,-2.34723032,-12.381974,secondary,public,2024
+ISL,Europe & Central Asia,2013,-3.16843148,3.79986818,-8.78048092,secondary,public,2024
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",2014,21.8360107,4.96426217,10.6113995,secondary,public,2024
+SYC,Sub-Saharan Africa,2014,28.6312939,8.15115948,-2.39293009,secondary,public,2024
+SRB,Europe & Central Asia,2014,121.562803,-9.66904393,-4.05773323,secondary,public,2024
+BGR,Europe & Central Asia,2014,-11.3322523,2.69467321,-7.08655191,secondary,public,2024
+JAM,Latin America & Caribbean,2014,-20.2052932,-13.3645858,-9.16402521,secondary,public,2024
+EST,Europe & Central Asia,2014,10.8130084,17.9587499,10.4656343,secondary,public,2024
+BFA,Sub-Saharan Africa,2014,70.3913483,-11.0201285,52.4725271,secondary,public,2024
+DEU,Europe & Central Asia,2014,2.58243609,0.397499901,-4.50272014,secondary,public,2024
+NOR,Europe & Central Asia,2014,6.51701619,2.97075212,3.04304883,secondary,public,2024
+GHA,Sub-Saharan Africa,2014,20.161555,17.1190897,26.9404753,secondary,public,2024
+NZL,East Asia & Pacific,2014,61.1843466,12.2724436,2.40606562,secondary,public,2024
+KOR,East Asia & Pacific,2014,-25.867444,0.524543375,-22.9152049,secondary,public,2024
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",2014,21.496274,11.0756978,27.9641836,secondary,public,2024
+FIN,Europe & Central Asia,2014,-11.980406,1.01812327,-2.8097855,secondary,public,2024
+ARM,Europe & Central Asia,2014,25.4288826,16.1799219,1.29296522,secondary,public,2024
+PER,Latin America & Caribbean,2014,-6.38359279,10.8773866,11.0357017,secondary,public,2024
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",2014,39.9055834,17.4333849,26.3411321,secondary,public,2024
+SWE,Europe & Central Asia,2014,30.4122077,4.03744249,8.67536193,secondary,public,2024
+AND,Europe & Central Asia,2014,47.8721567,11.8789494,4.8047359,secondary,public,2024
+GEO,Europe & Central Asia,2014,5.42923337,8.95254432,-0.151924599,secondary,public,2024
+POL,Europe & Central Asia,2014,-10.0097983,39.8728639,-10.632405,secondary,public,2024
+ALB,Europe & Central Asia,2014,-12.0754968,-20.903212,-24.168628,secondary,public,2024
+CYP,Europe & Central Asia,2014,5.66710685,6.06494187,-7.64173934,secondary,public,2024
+GTM,Latin America & Caribbean,2014,3.90271116,-2.03134067,0.248835822,secondary,public,2024
+AUT,Europe & Central Asia,2014,8.49205377,1.98343191,-1.95024805,secondary,public,2024
+MEX,Latin America & Caribbean,2014,0.338685489,0.50749031,9.87779572,secondary,public,2024
+CRI,Latin America & Caribbean,2014,-1.61462173,-8.98207281,10.7034111,secondary,public,2024
+SLV,Latin America & Caribbean,2014,-28.6525447,-10.4958152,-20.5626813,secondary,public,2024
+CHN,East Asia & Pacific,2014,30.7869992,13.8941581,-6.34037612,secondary,public,2024
+DNK,Europe & Central Asia,2014,12.4269355,-1.53595683,-7.27390229,secondary,public,2024
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",2014,25.6867982,23.431369,7.71201171,secondary,public,2024
+CHL,Latin America & Caribbean,2014,0.771088267,3.33528319,-4.35312209,secondary,public,2024
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",2014,6.80254994,-19.6703332,13.911305,secondary,public,2024
+HND,Latin America & Caribbean,2014,-3.07628807,-16.7499182,5.09239233,secondary,public,2024
+FRA,Europe & Central Asia,2014,0.619207945,1.1358423,3.83497238,secondary,public,2024
+LTU,Europe & Central Asia,2014,21.5883219,5.55093318,-19.5054615,secondary,public,2024
+DOM,Latin America & Caribbean,2014,-4.75996051,-9.01639253,2.4198921,secondary,public,2024
+LUX,Europe & Central Asia,2014,12.3388155,10.3886243,2.67575695,secondary,public,2024
+BRB,Latin America & Caribbean,2014,7.7159319,-4.14667824,-8.19391305,secondary,public,2024
+RWA,Sub-Saharan Africa,2014,10.1389405,24.1797344,26.8495308,secondary,public,2024
+UKR,Europe & Central Asia,2014,52.3608187,6.077572,-10.1556078,secondary,public,2024
+BRA,Latin America & Caribbean,2014,-4.0145461,-5.40654915,-8.79925437,secondary,public,2024
+HUN,Europe & Central Asia,2014,-4.56940116,-4.86616271,-6.87512581,secondary,public,2024
+BOL,Latin America & Caribbean,2014,-4.55150001,6.11405701,3.60166624,secondary,public,2024
+SVK,Europe & Central Asia,2014,5.31378905,6.11846868,-6.49647223,secondary,public,2024
+LVA,Europe & Central Asia,2014,74.3297707,0.500247254,-5.2716739,secondary,public,2024
+BLZ,Latin America & Caribbean,2014,16.9241002,-5.91671356,-2.52762325,secondary,public,2024
+ISR,"Middle East, North Africa, Afghanistan & Pakistan",2014,13.6861233,10.6969675,9.93994105,secondary,public,2024
+BLR,Europe & Central Asia,2014,0.131977051,10.4664615,1.66596143,secondary,public,2024
+MAC,East Asia & Pacific,2014,-18.3844416,7.79482991,-28.5714403,secondary,public,2024
+ESP,Europe & Central Asia,2014,15.2184781,6.88406352,-0.153564745,secondary,public,2024
+HKG,East Asia & Pacific,2014,-4.03112256,-1.54513119,-20.9656707,secondary,public,2024
+MNG,East Asia & Pacific,2000,1785.69063,-21.644158,45.1401065,secondary,public,2019
+ABW,Latin America & Caribbean,2002,17.2653697,5.28044664,5.02607865,secondary,public,2019
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",2003,14.4607271,-29.0388549,24.3160547,secondary,public,2019
+KWT,"Middle East, North Africa, Afghanistan & Pakistan",2004,6.37988569,1.97358585,-8.64696809,secondary,public,2019
+NER,Sub-Saharan Africa,2004,180.654037,104.261104,46.5345593,secondary,public,2019
+KNA,Latin America & Caribbean,2005,31.3430838,-0.605033013,8.59395536,secondary,public,2019
+BMU,North America,2005,4.06040386,-5.41546522,-14.6737321,secondary,public,2019
+DMA,Latin America & Caribbean,2005,-23.0276687,-18.3734286,-6.5691111,secondary,public,2019
+CMR,Sub-Saharan Africa,2006,103.402595,34.8707449,134.069652,secondary,public,2019
+KAZ,Europe & Central Asia,2006,-0.17739361,-2.88004933,-16.8535403,secondary,public,2019
+TCD,Sub-Saharan Africa,2006,14.4844752,16.7865454,91.5535406,secondary,public,2019
+HND,Latin America & Caribbean,2006,24.3702891,-0.814755932,27.2479301,secondary,public,2019
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",2006,-6.38596919,-11.4660481,-7.6698173,secondary,public,2019
+PRY,Latin America & Caribbean,2006,15.7966246,3.83282051,7.91195843,secondary,public,2019
+PAN,Latin America & Caribbean,2006,15.7859576,14.4484338,10.1902575,secondary,public,2019
+VGB,Latin America & Caribbean,2007,43.0962359,15.2510769,-4.1022597,secondary,public,2019
+ECU,Latin America & Caribbean,2007,48.2345611,19.7707619,49.3890289,secondary,public,2019
+VEN,Latin America & Caribbean,2007,16.8281778,-2.4264589,5.22472177,secondary,public,2019
+BGD,South Asia,2007,15.2505595,38.309997,48.0263716,secondary,public,2019
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",2007,48.393381,-21.1532914,-19.1244751,secondary,public,2019
+SYC,Sub-Saharan Africa,2007,20.1232669,-10.2988172,-7.0413434,secondary,public,2019
+MOZ,Sub-Saharan Africa,2007,57.9656256,45.8584464,64.8434597,secondary,public,2019
+GRC,Europe & Central Asia,2007,-8.76594732,-3.279689,2.17235961,secondary,public,2019
+SUR,Latin America & Caribbean,2008,-95.1768721,12.7425462,30.7800459,secondary,public,2019
+URY,Latin America & Caribbean,2008,4.0818518,11.4516406,16.9344976,secondary,public,2019
+ERI,Sub-Saharan Africa,2008,14.5408371,-4.96613623,17.4331582,secondary,public,2019
+IDN,East Asia & Pacific,2008,14.5285647,9.99244264,24.1932935,secondary,public,2019
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",2008,11.721675,4.9575089,2.86239783,secondary,public,2019
+CYM,Latin America & Caribbean,2008,5.52544695,-5.47037693,6.0659424,secondary,public,2019
+BTN,South Asia,2008,79.9329712,13.8040503,27.1709128,secondary,public,2019
+CHE,Europe & Central Asia,2008,71.4192591,-1.30632696,-2.33245526,secondary,public,2019
+MLI,Sub-Saharan Africa,2008,83.0765245,10.1555801,26.6407413,secondary,public,2019
+LUX,Europe & Central Asia,2008,15.4793962,4.14946098,18.0132786,secondary,public,2019
+NGA,Sub-Saharan Africa,2008,163.89748,-13.8079191,69.790024,secondary,public,2019
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2008,1.07557328,-1.64009221,-25.4781687,secondary,public,2019
+CPV,Sub-Saharan Africa,2009,-27.6897523,-6.65729429,-0.178446693,secondary,public,2019
+MYS,East Asia & Pacific,2009,302.051117,-6.71506487,2.52420702,secondary,public,2019
+CAN,North America,2009,6.62108027,-1.25783037,-0.376936652,secondary,public,2019
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",2009,49.6764198,26.3411321,19.1010257,secondary,public,2019
+UKR,Europe & Central Asia,2009,-20.0873561,-10.1556078,-17.471832,secondary,public,2019
+MUS,Sub-Saharan Africa,2009,6.08003085,-4.52566423,-0.411413966,secondary,public,2019
+MRT,Sub-Saharan Africa,2009,110.95464,51.3521824,55.1912408,secondary,public,2019
+BRN,East Asia & Pacific,2009,29.2143935,-12.6125276,-2.33098515,secondary,public,2019
+CHL,Latin America & Caribbean,2009,8.9697244,-4.35312209,-7.59004486,secondary,public,2019
+CHN,East Asia & Pacific,2009,-6.84198917,-6.34037612,-12.6968941,secondary,public,2019
+COL,Latin America & Caribbean,2009,-11.6109379,1.43481498,-0.913508173,secondary,public,2019
+LAO,East Asia & Pacific,2009,95.4177404,10.5846252,40.6429441,secondary,public,2019
+BOL,Latin America & Caribbean,2009,2.56686898,3.60166624,14.7646412,secondary,public,2019
+PHL,East Asia & Pacific,2009,4.14550234,47.4456061,7.33303551,secondary,public,2019
+ALB,Europe & Central Asia,2009,33.5788993,-24.168628,-8.4514353,secondary,public,2019
+PRT,Europe & Central Asia,2009,12.4235665,-1.94121102,7.55544979,secondary,public,2019
+AND,Europe & Central Asia,2009,1.07510196,4.8047359,10.5731542,secondary,public,2019
+PER,Latin America & Caribbean,2009,25.368798,11.0357017,-7.50112655,secondary,public,2019
+ARG,Latin America & Caribbean,2009,0.522308458,3.68315291,-0.14197211,secondary,public,2019
+AUT,Europe & Central Asia,2009,-5.80272967,-1.95024805,-8.89595795,secondary,public,2019
+BDI,Sub-Saharan Africa,2009,102.000123,13.8675575,101.854594,secondary,public,2019
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",2009,31.2360704,27.9641836,14.2851198,secondary,public,2019
+BEL,Europe & Central Asia,2009,2.71687828,-0.372789855,-2.89847734,secondary,public,2019
+BFA,Sub-Saharan Africa,2009,66.1984775,52.4725271,90.0327732,secondary,public,2019
+NZL,East Asia & Pacific,2009,-60.3018111,2.40606562,5.70070847,secondary,public,2019
+BGR,Europe & Central Asia,2009,378.221006,-7.08655191,-10.5600295,secondary,public,2019
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",2009,38.0730076,10.6113995,6.60118272,secondary,public,2019
+NOR,Europe & Central Asia,2009,10.0907464,3.04304883,2.83711124,secondary,public,2019
+BLR,Europe & Central Asia,2009,-14.7794657,1.66596143,-21.2160476,secondary,public,2019
+CRI,Latin America & Caribbean,2009,5.39356787,10.7034111,14.3563494,secondary,public,2019
+BRB,Latin America & Caribbean,2009,19.2272343,-8.19391305,2.47333021,secondary,public,2019
+BLZ,Latin America & Caribbean,2009,12.7911364,-2.52762325,24.4572617,secondary,public,2019
+TLS,East Asia & Pacific,2009,30.1424004,34.6766906,21.9941814,secondary,public,2019
+CYP,Europe & Central Asia,2009,-8.29024696,-7.64173934,-9.35702686,secondary,public,2019
+SVN,Europe & Central Asia,2009,50.0967175,-0.790475972,1.27677356,secondary,public,2019
+GHA,Sub-Saharan Africa,2009,35.7319235,26.9404753,23.1522168,secondary,public,2019
+GTM,Latin America & Caribbean,2009,9.7727174,0.248835822,36.8618087,secondary,public,2019
+LTU,Europe & Central Asia,2009,99.559206,-19.5054615,-23.8629848,secondary,public,2019
+SVK,Europe & Central Asia,2009,-4.5093617,-6.49647223,-19.6352921,secondary,public,2019
+HKG,East Asia & Pacific,2009,-11.4208874,-20.9656707,-20.2227836,secondary,public,2019
+RWA,Sub-Saharan Africa,2009,-31.8514096,26.8495308,116.867959,secondary,public,2019
+HRV,Europe & Central Asia,2009,47.6724923,-12.0693967,-6.14753079,secondary,public,2019
+HUN,Europe & Central Asia,2009,67.6412507,-6.87512581,-16.4737659,secondary,public,2019
+LCA,Latin America & Caribbean,2009,0.831390582,-15.8932825,-16.9618428,secondary,public,2019
+IRL,Europe & Central Asia,2009,-1.09302783,28.641415,6.66741485,secondary,public,2019
+ISL,Europe & Central Asia,2009,26.8252123,-7.45720742,4.29867485,secondary,public,2019
+ITA,Europe & Central Asia,2009,-3.52946946,0.615680927,0.760856624,secondary,public,2019
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",2009,-3.6731678,13.911305,-7.6095436,secondary,public,2019
+SRB,Europe & Central Asia,2009,-27.9529285,-4.05773323,-9.08811192,secondary,public,2019
+JAM,Latin America & Caribbean,2009,-59.0640793,-9.16402521,-13.5368452,secondary,public,2019
+SLV,Latin America & Caribbean,2009,17.4320732,-20.5626813,8.62523047,secondary,public,2019
+RUS,Europe & Central Asia,2009,56.4622392,16.0255995,-6.19051702,secondary,public,2019
+MKD,Europe & Central Asia,2009,41.3217492,-11.0793237,-14.5078279,secondary,public,2019
+GEO,Europe & Central Asia,2009,32.2943282,-0.151924599,-20.9507847,secondary,public,2019
+GBR,Europe & Central Asia,2009,205.790239,-25.1821455,-49.2246266,secondary,public,2019
+TON,East Asia & Pacific,2009,9.3964169,-4.12525359,-12.0814536,secondary,public,2019
+KOR,East Asia & Pacific,2009,-12.8229377,-22.9152049,-9.25912497,secondary,public,2019
+THA,East Asia & Pacific,2009,-2.57714654,-38.8751527,51.0450455,secondary,public,2019
+CZE,Europe & Central Asia,2009,-1.87934197,1.74839287,-10.7554093,secondary,public,2019
+MEX,Latin America & Caribbean,2009,13.535934,9.87779572,13.1848235,secondary,public,2019
+DEU,Europe & Central Asia,2009,1.23779356,-4.50272014,-7.72674204,secondary,public,2019
+DNK,Europe & Central Asia,2009,5.77983103,-7.27390229,13.3651882,secondary,public,2019
+DOM,Latin America & Caribbean,2009,-15.5137333,2.4198921,4.19715244,secondary,public,2019
+ROU,Europe & Central Asia,2009,-34.9372679,-10.5828383,-13.21907,secondary,public,2019
+MDG,Sub-Saharan Africa,2009,45.5719708,-4.83971577,46.4580392,secondary,public,2019
+ESP,Europe & Central Asia,2009,2.55466269,-0.153564745,9.19108155,secondary,public,2019
+MAC,East Asia & Pacific,2009,-18.1888444,-28.5714403,-24.8348578,secondary,public,2019
+EST,Europe & Central Asia,2009,-13.5906036,10.4656343,-22.0805657,secondary,public,2019
+FIN,Europe & Central Asia,2009,158.419665,-2.8097855,15.4731675,secondary,public,2019
+LVA,Europe & Central Asia,2009,33.6915483,-5.2716739,-24.0222184,secondary,public,2019
+SWE,Europe & Central Asia,2009,14.880726,8.67536193,9.04878439,secondary,public,2019
+FRA,Europe & Central Asia,2009,1.23357981,3.83497238,1.53158897,secondary,public,2019
+POL,Europe & Central Asia,2009,158.131956,-10.632405,-17.5193621,secondary,public,2019
+ZAF,Sub-Saharan Africa,2009,44.0533763,-3.98275698,10.2766395,secondary,public,2019
+ABW,Latin America & Caribbean,2002,27.7089661,-2.62294965,3.38995136,upper,public,2024
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",2003,-8.5739826,-11.5923322,22.2270699,upper,public,2024
+WSM,East Asia & Pacific,2004,2.40805608,3.82996986,9.20371719,upper,public,2024
+NER,Sub-Saharan Africa,2004,118.203832,252.077689,18.7226761,upper,public,2024
+BMU,North America,2005,2.73108526,-7.0632043,-13.1136911,upper,public,2024
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",2006,-8.35837172,-11.6135486,-4.26592243,upper,public,2024
+PAN,Latin America & Caribbean,2006,8.05049629,39.6812027,0.358955958,upper,public,2024
+BGD,South Asia,2007,23.4920144,26.6821,64.7304215,upper,public,2024
+MOZ,Sub-Saharan Africa,2007,130.763329,194.243482,110.801142,upper,public,2024
+BTN,South Asia,2008,74.1505389,53.681412,64.8447426,upper,public,2024
+ERI,Sub-Saharan Africa,2008,40.3625093,-25.8182826,32.7512319,upper,public,2024
+IDN,East Asia & Pacific,2008,25.1725552,20.3352062,41.3506227,upper,public,2024
+MDG,Sub-Saharan Africa,2009,64.5199621,17.3010535,91.8933351,upper,public,2024
+MNG,East Asia & Pacific,2009,17.929375,-15.5063008,17.4657948,upper,public,2024
+TLS,East Asia & Pacific,2009,64.3660974,40.7452035,27.5576832,upper,public,2024
+PHL,East Asia & Pacific,2010,4.96622322,42.1041396,12.7913771,upper,public,2024
+BRN,East Asia & Pacific,2010,44.0231552,-29.7324415,9.28730596,upper,public,2024
+MUS,Sub-Saharan Africa,2010,-5.83154971,-11.0660481,-3.49717171,upper,public,2024
+BDI,Sub-Saharan Africa,2010,238.403567,137.946667,102.598887,upper,public,2024
+KAZ,Europe & Central Asia,2010,-11.7770005,9.82118198,-17.5073127,upper,public,2024
+LAO,East Asia & Pacific,2010,164.253715,6.453244,96.587848,upper,public,2024
+THA,East Asia & Pacific,2010,-2.56554446,-47.1602381,91.2434042,upper,public,2024
+MRT,Sub-Saharan Africa,2010,102.237218,69.4955011,45.8636137,upper,public,2024
+MYS,East Asia & Pacific,2011,201.933153,-14.7576548,12.0183008,upper,public,2024
+PRY,Latin America & Caribbean,2011,13.3182113,14.3667036,16.8712017,upper,public,2024
+KNA,Latin America & Caribbean,2011,3.65864597,-8.42252839,9.51373766,upper,public,2024
+VGB,Latin America & Caribbean,2011,45.34336,46.0227223,-15.2384985,upper,public,2024
+DMA,Latin America & Caribbean,2011,-1.37862984,-18.0101688,-19.695251,upper,public,2024
+CMR,Sub-Saharan Africa,2011,50.6676315,15.4694093,32.1414992,upper,public,2024
+VEN,Latin America & Caribbean,2012,10.9710273,15.5773752,0.0555144307,upper,public,2024
+ZAF,Sub-Saharan Africa,2012,14.1264188,3.15059622,10.4471303,upper,public,2024
+CPV,Sub-Saharan Africa,2012,-44.8936185,4.08308587,2.51350204,upper,public,2024
+COL,Latin America & Caribbean,2012,15.7395642,3.89521486,-2.13678344,upper,public,2024
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",2012,-23.9536432,21.9369645,-35.8689344,upper,public,2024
+IRL,Europe & Central Asia,2012,-49.6669645,20.5649226,25.247893,upper,public,2024
+NLD,Europe & Central Asia,2012,286.135117,1.39620574,1.46219602,upper,public,2024
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",2012,21.1223243,-23.3130792,-12.8655261,upper,public,2024
+ARG,Latin America & Caribbean,2013,8.89948257,23.3640245,5.11393574,upper,public,2024
+ECU,Latin America & Caribbean,2013,-10.1423491,0.26878899,19.9888797,upper,public,2024
+TCD,Sub-Saharan Africa,2013,11.7477192,27.3121618,0.071356534,upper,public,2024
+CZE,Europe & Central Asia,2013,1.09532084,9.77103197,-12.9339466,upper,public,2024
+CAN,North America,2013,22.0894724,-0.142136332,-9.94667303,upper,public,2024
+TUR,Europe & Central Asia,2013,257.3466,21.2132789,6.00606584,upper,public,2024
+BIH,Europe & Central Asia,2013,18.5528715,-13.4722381,-26.7139694,upper,public,2024
+CYM,Latin America & Caribbean,2013,26.3014031,0.805737841,-1.5859204,upper,public,2024
+BEL,Europe & Central Asia,2013,-3.12368312,-2.96416444,-2.77273284,upper,public,2024
+URY,Latin America & Caribbean,2013,-2.74619114,4.49341052,13.7008982,upper,public,2024
+ISL,Europe & Central Asia,2013,-5.24234864,-4.08928932,-13.8642887,upper,public,2024
+ITA,Europe & Central Asia,2013,1.49827961,0.0815881135,2.78259259,upper,public,2024
+RUS,Europe & Central Asia,2013,55.9827294,-51.8421924,-3.94069859,upper,public,2024
+SUR,Latin America & Caribbean,2013,263.583798,1.25660394,39.6628044,upper,public,2024
+LCA,Latin America & Caribbean,2013,53.0202542,-12.5026428,-15.4231551,upper,public,2024
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2013,3.29804873,0.0338942294,1.65242883,upper,public,2024
+MLI,Sub-Saharan Africa,2013,16.4663116,15.6938094,34.3053083,upper,public,2024
+NGA,Sub-Saharan Africa,2013,-22.3374086,18.4201956,-30.3002164,upper,public,2024
+HRV,Europe & Central Asia,2013,-16.8173426,-5.97375443,-16.0373492,upper,public,2024
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",2013,96.712551,15.6446926,55.9006927,upper,public,2024
+GBR,Europe & Central Asia,2013,-6.98282243,-6.19573065,-32.73356,upper,public,2024
+PRT,Europe & Central Asia,2013,2.51098451,-6.06962897,0.16126828,upper,public,2024
+ROU,Europe & Central Asia,2013,-32.8809407,-6.03005734,-14.0993836,upper,public,2024
+GRC,Europe & Central Asia,2013,-5.72736592,-0.913617045,-7.0991662,upper,public,2024
+SVN,Europe & Central Asia,2013,60.6247962,0.930849741,-2.93615909,upper,public,2024
+MKD,Europe & Central Asia,2013,15.1915898,-3.28772684,-21.0922569,upper,public,2024
+BLR,Europe & Central Asia,2014,-3.85901332,2.72168916,-4.64984033,upper,public,2024
+MAC,East Asia & Pacific,2014,-22.5975894,-7.85342988,-32.4291329,upper,public,2024
+BLZ,Latin America & Caribbean,2014,42.7315947,1.19603059,-17.9607492,upper,public,2024
+RWA,Sub-Saharan Africa,2014,28.5710935,23.8443287,5.73640011,upper,public,2024
+MEX,Latin America & Caribbean,2014,1.31651735,0.305621529,24.3413872,upper,public,2024
+SWE,Europe & Central Asia,2014,23.650652,1.75528806,4.64902728,upper,public,2024
+BGR,Europe & Central Asia,2014,-17.673687,7.75477936,-0.856969085,upper,public,2024
+BFA,Sub-Saharan Africa,2014,110.332299,-3.91130549,104.04862,upper,public,2024
+NOR,Europe & Central Asia,2014,-2.0003899,1.7552919,2.81743646,upper,public,2024
+NZL,East Asia & Pacific,2014,77.8878276,16.924671,-4.22271468,upper,public,2024
+AUT,Europe & Central Asia,2014,5.05599492,-0.00561349415,-4.73976531,upper,public,2024
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",2014,35.5699357,10.7728397,35.9667966,upper,public,2024
+ARM,Europe & Central Asia,2014,-4.15627297,12.2337743,-22.1434051,upper,public,2024
+PER,Latin America & Caribbean,2014,-3.3260779,13.2204134,12.2473964,upper,public,2024
+AND,Europe & Central Asia,2014,2.70264381,10.0462649,20.9432541,upper,public,2024
+POL,Europe & Central Asia,2014,-17.1268645,50.2362201,-14.7443955,upper,public,2024
+ALB,Europe & Central Asia,2014,-20.1344636,-23.6109396,-23.6468042,upper,public,2024
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",2014,20.8112267,7.73387735,8.30401801,upper,public,2024
+LVA,Europe & Central Asia,2014,72.0056312,-4.91997257,-12.0586649,upper,public,2024
+CHE,Europe & Central Asia,2014,-2.0825807,1.91100228,-0.00768921432,upper,public,2024
+BRA,Latin America & Caribbean,2014,-11.325933,-0.81205842,-8.23708575,upper,public,2024
+FIN,Europe & Central Asia,2014,-16.0968263,-2.84503573,-5.59771357,upper,public,2024
+SYC,Sub-Saharan Africa,2014,38.140973,13.3627532,-8.75136822,upper,public,2024
+GEO,Europe & Central Asia,2014,-6.04715681,7.36809476,-3.30723476,upper,public,2024
+EST,Europe & Central Asia,2014,14.5347408,15.1129411,9.80392818,upper,public,2024
+GHA,Sub-Saharan Africa,2014,4.38542248,15.5602534,52.5328088,upper,public,2024
+ESP,Europe & Central Asia,2014,20.6695683,9.50254648,-0.316262594,upper,public,2024
+GTM,Latin America & Caribbean,2014,5.35056736,-12.7341999,3.8019378,upper,public,2024
+HKG,East Asia & Pacific,2014,-7.04858678,-4.89118817,-27.3030335,upper,public,2024
+DOM,Latin America & Caribbean,2014,-31.7676249,-15.8329002,-29.8130361,upper,public,2024
+HND,Latin America & Caribbean,2014,8.25484683,-7.78623532,5.91953158,upper,public,2024
+DNK,Europe & Central Asia,2014,22.8312826,-2.00686544,-9.26051312,upper,public,2024
+HUN,Europe & Central Asia,2014,-17.0838647,3.90008064,-11.498184,upper,public,2024
+DEU,Europe & Central Asia,2014,-1.50157753,-8.23517418,-6.32640035,upper,public,2024
+SVK,Europe & Central Asia,2014,-1.7208965,0.639297976,-13.7599566,upper,public,2024
+ISR,"Middle East, North Africa, Afghanistan & Pakistan",2014,16.2075897,9.47650787,12.1579604,upper,public,2024
+CYP,Europe & Central Asia,2014,-2.56324019,6.28414528,-12.103736,upper,public,2024
+JAM,Latin America & Caribbean,2014,-41.0859867,-14.7608092,-5.8599839,upper,public,2024
+UKR,Europe & Central Asia,2014,22.4221084,3.38050032,-25.6734593,upper,public,2024
+LUX,Europe & Central Asia,2014,15.9764758,8.76405847,2.4839039,upper,public,2024
+BRB,Latin America & Caribbean,2014,6.56669833,-5.01991863,-4.40523004,upper,public,2024
+LTU,Europe & Central Asia,2014,6.38130289,-2.72472657,-27.1730508,upper,public,2024
+SLV,Latin America & Caribbean,2014,-33.3378297,-10.0234074,-10.127665,upper,public,2024
+FRA,Europe & Central Asia,2014,-2.16587987,1.11395716,7.44472108,upper,public,2024
+BOL,Latin America & Caribbean,2014,-7.60796828,5.09216876,6.99768608,upper,public,2024
+CHL,Latin America & Caribbean,2014,1.24055917,2.11258954,-1.24315201,upper,public,2024
+CHN,East Asia & Pacific,2014,22.5974229,9.74240238,-13.5968571,upper,public,2024
+KOR,East Asia & Pacific,2014,-25.282862,-4.39253083,-21.6375217,upper,public,2024
+SRB,Europe & Central Asia,2014,129.714023,-11.0508959,-7.02347686,upper,public,2024
+CIV,Sub-Saharan Africa,2014,51.7610665,25.6018946,55.4769093,upper,public,2024
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",2014,23.6588887,36.3739921,-0.594031991,upper,public,2024
+CRI,Latin America & Caribbean,2014,6.17685244,-2.34566132,29.959697,upper,public,2024
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",2014,11.2138481,-17.9312584,19.7199935,upper,public,2024
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",2014,44.0000147,17.6593486,28.8561058,upper,public,2024
+ABW,Latin America & Caribbean,2002,27.7089661,-2.62294965,3.38995136,upper,public,2019
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",2003,-8.5739826,-11.5923322,22.2270699,upper,public,2019
+KNA,Latin America & Caribbean,2004,-3.57149186,-11.8879241,3.67545033,upper,public,2019
+NER,Sub-Saharan Africa,2004,118.203832,252.077689,18.7226761,upper,public,2019
+WSM,East Asia & Pacific,2004,2.40805608,3.82996986,9.20371719,upper,public,2019
+BMU,North America,2005,2.73108526,-7.0632043,-13.1136911,upper,public,2019
+PAN,Latin America & Caribbean,2006,8.05049629,39.6812027,0.358955958,upper,public,2019
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",2006,-8.35837172,-11.6135486,-4.26592243,upper,public,2019
+HND,Latin America & Caribbean,2006,21.705836,-1.90278922,42.1852692,upper,public,2019
+TCD,Sub-Saharan Africa,2006,122.333401,8.58804886,98.9107064,upper,public,2019
+PRY,Latin America & Caribbean,2006,17.6284644,16.8712017,15.1362424,upper,public,2019
+KAZ,Europe & Central Asia,2006,-2.03382222,-18.7550355,-14.9750477,upper,public,2019
+CMR,Sub-Saharan Africa,2006,165.143872,32.1414992,166.911609,upper,public,2019
+VGB,Latin America & Caribbean,2007,133.664835,31.9178715,8.53861059,upper,public,2019
+VEN,Latin America & Caribbean,2007,26.828625,0.0555144307,12.4935241,upper,public,2019
+SYC,Sub-Saharan Africa,2007,31.6832495,-21.6379533,6.50144561,upper,public,2019
+ZAF,Sub-Saharan Africa,2007,38.2172155,10.4471303,-6.57716068,upper,public,2019
+ECU,Latin America & Caribbean,2007,77.3126181,29.6163394,57.3706721,upper,public,2019
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",2007,78.1662482,-35.8689344,-18.6919805,upper,public,2019
+MOZ,Sub-Saharan Africa,2007,130.763329,194.243482,110.801142,upper,public,2019
+BGD,South Asia,2007,23.4920144,26.6821,64.7304215,upper,public,2019
+GRC,Europe & Central Asia,2007,-9.4352323,-6.7955773,9.89556844,upper,public,2019
+ERI,Sub-Saharan Africa,2008,40.3625093,-25.8182826,32.7512319,upper,public,2019
+BTN,South Asia,2008,74.1505389,53.681412,64.8447426,upper,public,2019
+CYM,Latin America & Caribbean,2008,-9.65347992,-1.5859204,0.799294793,upper,public,2019
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2008,549.739713,1.65242883,18.3849599,upper,public,2019
+IDN,East Asia & Pacific,2008,25.1725552,20.3352062,41.3506227,upper,public,2019
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",2008,28.5950883,-10.9196337,13.4250855,upper,public,2019
+MLI,Sub-Saharan Africa,2008,73.3334449,34.3053083,8.35615061,upper,public,2019
+LUX,Europe & Central Asia,2008,24.1451871,7.02747969,22.0019347,upper,public,2019
+NGA,Sub-Saharan Africa,2008,198.455743,-30.3002164,102.164173,upper,public,2019
+MDG,Sub-Saharan Africa,2009,64.5199621,17.3010535,91.8933351,upper,public,2019
+BOL,Latin America & Caribbean,2009,1.90193454,6.99768608,20.0946323,upper,public,2019
+BRB,Latin America & Caribbean,2009,25.4117283,-4.40523004,-2.13690869,upper,public,2019
+MAC,East Asia & Pacific,2009,-9.39989219,-32.4291329,6.26560648,upper,public,2019
+BRN,East Asia & Pacific,2009,98.5699538,-14.3918629,36.0122631,upper,public,2019
+PHL,East Asia & Pacific,2009,8.08746183,37.1792394,5.55594541,upper,public,2019
+TUR,Europe & Central Asia,2009,75.161951,-2.97910217,62.3799676,upper,public,2019
+LVA,Europe & Central Asia,2009,33.5989742,-12.0586649,-24.1789827,upper,public,2019
+ALB,Europe & Central Asia,2009,55.1345676,-23.6468042,10.4749565,upper,public,2019
+CAN,North America,2009,-17.9245249,-8.41279214,-17.7468668,upper,public,2019
+NZL,East Asia & Pacific,2009,-53.9685408,-4.22271468,0.850096872,upper,public,2019
+AND,Europe & Central Asia,2009,42.3076545,20.9432541,12.5000017,upper,public,2019
+MRT,Sub-Saharan Africa,2009,97.4143959,71.5315292,19.5732987,upper,public,2019
+PER,Latin America & Caribbean,2009,35.4709432,12.2473964,0.715479362,upper,public,2019
+BEL,Europe & Central Asia,2009,-6.41978801,-0.740154543,-16.9622549,upper,public,2019
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",2009,27.9828091,35.9667966,16.5727546,upper,public,2019
+MNG,East Asia & Pacific,2009,17.929375,-15.5063008,17.4657948,upper,public,2019
+BFA,Sub-Saharan Africa,2009,59.9668684,104.04862,49.9647187,upper,public,2019
+BDI,Sub-Saharan Africa,2009,157.125851,120.946193,104.998807,upper,public,2019
+URY,Latin America & Caribbean,2009,6.31995213,15.8660056,50.2334296,upper,public,2019
+MYS,East Asia & Pacific,2009,591.603046,-2.44133172,12.9577179,upper,public,2019
+MKD,Europe & Central Asia,2009,41.3233603,-17.7111335,-8.50862782,upper,public,2019
+BGR,Europe & Central Asia,2009,260.645192,-0.856969085,-14.2660491,upper,public,2019
+MEX,Latin America & Caribbean,2009,28.0377134,24.3413872,17.3562092,upper,public,2019
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",2009,46.7664112,8.30401801,11.4639248,upper,public,2019
+MUS,Sub-Saharan Africa,2009,0.741374397,-5.30366455,-1.43287502,upper,public,2019
+ARG,Latin America & Caribbean,2009,11.0658904,7.39477118,20.11176,upper,public,2019
+BLZ,Latin America & Caribbean,2009,23.8963966,-17.9607492,25.5154068,upper,public,2019
+AUT,Europe & Central Asia,2009,-6.77804118,-4.73976531,-7.12088056,upper,public,2019
+UKR,Europe & Central Asia,2009,-41.8615577,-25.6734593,-24.0857201,upper,public,2019
+RWA,Sub-Saharan Africa,2009,-32.0065918,5.73640011,307.355082,upper,public,2019
+CHE,Europe & Central Asia,2009,146.606562,-0.00768921432,3.41012701,upper,public,2019
+DNK,Europe & Central Asia,2009,32.126386,-9.26051312,26.7578599,upper,public,2019
+HRV,Europe & Central Asia,2009,47.7273285,-19.4336345,1.19864366,upper,public,2019
+DOM,Latin America & Caribbean,2009,-20.662852,-29.8130361,8.02352838,upper,public,2019
+SVK,Europe & Central Asia,2009,-7.0126087,-13.7599566,-27.126403,upper,public,2019
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",2009,48.9280869,28.8561058,26.2277946,upper,public,2019
+HKG,East Asia & Pacific,2009,-22.0455289,-27.3030335,-11.8571305,upper,public,2019
+ESP,Europe & Central Asia,2009,65.833905,-0.316262594,46.4739464,upper,public,2019
+GTM,Latin America & Caribbean,2009,23.3820948,3.8019378,42.5825967,upper,public,2019
+SRB,Europe & Central Asia,2009,-31.7512456,-7.02347686,-5.90304814,upper,public,2019
+EST,Europe & Central Asia,2009,-32.8402255,9.80392818,-25.217088,upper,public,2019
+ROU,Europe & Central Asia,2009,-42.3240503,-10.3303772,-16.7358058,upper,public,2019
+GHA,Sub-Saharan Africa,2009,40.5075169,52.5328088,47.1307194,upper,public,2019
+SLV,Latin America & Caribbean,2009,24.3655435,-10.127665,27.4849582,upper,public,2019
+NOR,Europe & Central Asia,2009,7.96363182,2.81743646,5.77770077,upper,public,2019
+FIN,Europe & Central Asia,2009,211.417764,-5.59771357,38.1284347,upper,public,2019
+GEO,Europe & Central Asia,2009,45.6580618,-3.30723476,-24.3253051,upper,public,2019
+FRA,Europe & Central Asia,2009,-1.09265289,7.44472108,-1.18955277,upper,public,2019
+RUS,Europe & Central Asia,2009,78.4630953,4.76981782,-13.1396831,upper,public,2019
+GBR,Europe & Central Asia,2009,184.125564,-29.5956613,-47.9407987,upper,public,2019
+HUN,Europe & Central Asia,2009,73.3531707,-11.498184,-15.8262069,upper,public,2019
+DMA,Latin America & Caribbean,2009,-6.0606051,-17.2927074,-20.8637147,upper,public,2019
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",2009,13.940469,67.3208662,-2.81391072,upper,public,2019
+SVN,Europe & Central Asia,2009,47.053227,-3.22877809,4.50036838,upper,public,2019
+CHL,Latin America & Caribbean,2009,12.3515272,-1.24315201,-4.64420401,upper,public,2019
+POL,Europe & Central Asia,2009,254.959067,-14.7443955,-15.9266702,upper,public,2019
+LCA,Latin America & Caribbean,2009,27.8686716,-15.1862492,-6.33386375,upper,public,2019
+TLS,East Asia & Pacific,2009,64.3660974,40.7452035,27.5576832,upper,public,2019
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",2009,-11.7016454,19.7199935,-7.25065193,upper,public,2019
+CHN,East Asia & Pacific,2009,-17.73193,-13.5968571,0.56677679,upper,public,2019
+LAO,East Asia & Pacific,2009,90.4579841,23.4801256,11.8809726,upper,public,2019
+COL,Latin America & Caribbean,2009,-4.23604967,1.73962334,-0.0975796808,upper,public,2019
+PRT,Europe & Central Asia,2009,20.6800983,2.97433827,16.1232043,upper,public,2019
+LTU,Europe & Central Asia,2009,89.0562822,-27.1730508,-17.8469908,upper,public,2019
+CPV,Sub-Saharan Africa,2009,-15.3911036,-6.80915139,10.7563621,upper,public,2019
+CRI,Latin America & Caribbean,2009,11.2359784,29.959697,33.9199245,upper,public,2019
+JAM,Latin America & Caribbean,2009,-61.2340176,-5.8599839,-11.0035291,upper,public,2019
+ITA,Europe & Central Asia,2009,-2.59830052,1.64331463,-0.364513304,upper,public,2019
+CYP,Europe & Central Asia,2009,6.79775891,-12.103736,-7.76047803,upper,public,2019
+SWE,Europe & Central Asia,2009,10.8101981,4.64902728,30.1479131,upper,public,2019
+ISL,Europe & Central Asia,2009,27.6081468,-12.86411,12.3131855,upper,public,2019
+CZE,Europe & Central Asia,2009,-3.93012751,-9.05528424,-12.0439701,upper,public,2019
+IRL,Europe & Central Asia,2009,-1.09200678,46.6992884,7.22373629,upper,public,2019
+DEU,Europe & Central Asia,2009,-0.624570721,-6.32640035,-6.46486377,upper,public,2019
+KOR,East Asia & Pacific,2009,-11.2667703,-21.6375217,-2.34221871,upper,public,2019
+THA,East Asia & Pacific,2009,1.03896622,-45.2834641,93.9563762,upper,public,2019
+LIE,Europe & Central Asia,2015,11.9995692,-21.8181818,-24.6575342,upper,teachers,2024
+NLD,Europe & Central Asia,2016,21.7059327,4.92994093,5.62734725,upper,teachers,2024
+IRL,Europe & Central Asia,2016,-58.9354274,12.8924633,13.3383752,upper,teachers,2024
+BGR,Europe & Central Asia,2017,35.0279593,0.574954424,7.46471091,upper,teachers,2024
+ROU,Europe & Central Asia,2017,25.0214782,-2.00601805,-1.66395733,upper,teachers,2024
+BEL,Europe & Central Asia,2017,-3.62733426,5.65465014,2.85493579,upper,teachers,2024
+SVN,Europe & Central Asia,2017,-4.18601447,1.33875614,1.14844018,upper,teachers,2024
+TUR,Europe & Central Asia,2017,8.35638531,11.7149367,8.76525559,upper,teachers,2024
+PRT,Europe & Central Asia,2017,-0.845266786,4.77548111,0.285918513,upper,teachers,2024
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2017,9.08304389,-2.14211076,6.51085142,upper,teachers,2024
+ITA,Europe & Central Asia,2017,7.9633526,-5.37467945,3.83998548,upper,teachers,2024
+HRV,Europe & Central Asia,2017,-6.60235263,-0.364921884,-2.87602451,upper,teachers,2024
+GRC,Europe & Central Asia,2017,2.57351081,-1.23992387,2.94176967,upper,teachers,2024
+LVA,Europe & Central Asia,2018,53.8559238,-15.5389385,-12.4960102,upper,teachers,2024
+AUT,Europe & Central Asia,2018,11.5078631,2.50343879,0.14956508,upper,teachers,2024
+HUN,Europe & Central Asia,2018,-0.62316481,-10.9734621,17.4243235,upper,teachers,2024
+LTU,Europe & Central Asia,2018,9.89334292,-9.23494794,-15.5473429,upper,teachers,2024
+SWE,Europe & Central Asia,2018,14.8083695,-1.5516551,-1.06958933,upper,teachers,2024
+ESP,Europe & Central Asia,2018,18.1509757,8.15071684,10.9622247,upper,teachers,2024
+SVK,Europe & Central Asia,2018,2.65254086,1.1730664,-2.64940997,upper,teachers,2024
+NOR,Europe & Central Asia,2018,-0.626162036,2.86362348,-1.38206511,upper,teachers,2024
+FRA,Europe & Central Asia,2018,3.56598055,-1.54132513,-2.36984213,upper,teachers,2024
+CYP,Europe & Central Asia,2018,5.72460955,6.22483741,4.22853454,upper,teachers,2024
+FIN,Europe & Central Asia,2018,3.75554039,7.18631179,-1.04721891,upper,teachers,2024
+SRB,Europe & Central Asia,2018,65.0755885,11.4585111,-0.950030428,upper,teachers,2024
+DEU,Europe & Central Asia,2018,1.12945705,-1.71580647,1.70380863,upper,teachers,2024
+POL,Europe & Central Asia,2018,15.9519562,6.68502947,1.95355084,upper,teachers,2024
+DNK,Europe & Central Asia,2018,-30.4040071,-2.75797692,-8.24930899,upper,teachers,2024
+EST,Europe & Central Asia,2018,7.6826252,8.66699219,1.26081582,upper,teachers,2024
+CHE,Europe & Central Asia,2018,-3.5196965,4.75585609,1.50164954,upper,teachers,2024
+LUX,Europe & Central Asia,2018,11.3571541,11.5621602,12.0633631,upper,teachers,2024
+AUT,Europe & Central Asia,2013,0.100706733,-0.77413301,-4.66303862,upper,teachers,2019
+SVN,Europe & Central Asia,2013,72.8537701,-3.43397478,-11.5091016,upper,teachers,2019
+SVK,Europe & Central Asia,2013,-10.3092916,-5.77006822,-11.0580337,upper,teachers,2019
+SRB,Europe & Central Asia,2013,22.1645599,-0.195767374,-1.8746067,upper,teachers,2019
+ROU,Europe & Central Asia,2013,-34.5746258,-1.03359644,-2.67369243,upper,teachers,2019
+PRT,Europe & Central Asia,2013,0.145032821,5.2103282,-6.92399889,upper,teachers,2019
+POL,Europe & Central Asia,2013,-22.5553838,-1.79604765,-6.0927477,upper,teachers,2019
+NOR,Europe & Central Asia,2013,-11.2897515,-6.69249318,-1.70960096,upper,teachers,2019
+MLT,"Middle East, North Africa, Afghanistan & Pakistan",2013,0.299818896,-3.4463895,6.65110852,upper,teachers,2019
+LVA,Europe & Central Asia,2013,56.0676449,-6.93192415,-13.7186536,upper,teachers,2019
+LUX,Europe & Central Asia,2013,11.4550323,2.65700483,3.93305439,upper,teachers,2019
+LTU,Europe & Central Asia,2013,51.3967686,-16.6935484,-14.1189275,upper,teachers,2019
+SWE,Europe & Central Asia,2013,-9.02134113,6.77055726,-8.6775526,upper,teachers,2019
+ITA,Europe & Central Asia,2013,0.632273735,3.04303496,24.1675346,upper,teachers,2019
+HRV,Europe & Central Asia,2013,-4.63972954,-1.06005748,7.58141589,upper,teachers,2019
+GRC,Europe & Central Asia,2013,-10.8496267,-0.703885562,-20.21332,upper,teachers,2019
+FRA,Europe & Central Asia,2013,-3.74551524,3.28061342,3.00348177,upper,teachers,2019
+FIN,Europe & Central Asia,2013,5.71162637,-8.22288979,-7.00082169,upper,teachers,2019
+EST,Europe & Central Asia,2013,-4.88154691,-4.34678768,-15.8730159,upper,teachers,2019
+ESP,Europe & Central Asia,2013,11.5199937,5.34403689,6.41962422,upper,teachers,2019
+DEU,Europe & Central Asia,2013,1.16226892,-1.69032115,-1.43114659,upper,teachers,2019
+CYP,Europe & Central Asia,2013,-8.99885275,1.5729585,15.2333205,upper,teachers,2019
+CHE,Europe & Central Asia,2013,1.09481547,2.55315847,3.04266123,upper,teachers,2019
+BGR,Europe & Central Asia,2013,-44.9768812,1.67876149,-4.27010004,upper,teachers,2019
+BEL,Europe & Central Asia,2013,-1.11133131,1.16499855,4.70397951,upper,teachers,2019
+HUN,Europe & Central Asia,2013,-14.2043498,-2.88089197,-8.50056508,upper,teachers,2019
+TUR,Europe & Central Asia,2013,201.669287,7.02555666,19.2119286,upper,teachers,2019
