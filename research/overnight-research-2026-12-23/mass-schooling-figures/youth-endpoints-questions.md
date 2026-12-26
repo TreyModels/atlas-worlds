@@ -1,0 +1,7 @@
+# Research questions
+
+1. How much of each adjacent-period association comes from the first year of the response? How much comes from changing the last year? Compare the same countries, dates, controls and measures. Test the difference directly. Check for a reversal at the shared reporting year, dependence on public/private classification and persistence after removing the shared observation.
+2. Did growth in the absolute number of school-age people precede more pupils and teachers? Did participation and completion rates also improve? Did the number outside school fall? Do changes in the number already outside school predict a later increase in public enrolment or staffing?
+3. Compare fixed ages with national school-age definitions. Separate enrolment counts, the fraction outside school and the national stock of youth. Check the historical school participation series from 1950, the start of the UN age data used here. An out-of-school youth may live in a home, work, or provide care. These series cannot locate youth on streets or record a government's motive.
+
+4. Did a rise in the share of 15–24-year-olds outside education, employment and training precede more public upper-secondary pupils, teachers or a higher compulsory exit age? Compare annual survey windows with a five-year grid. This measure includes people with care responsibilities and gives no direct measure of street involvement.

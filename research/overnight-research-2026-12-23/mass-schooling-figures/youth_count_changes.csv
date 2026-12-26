@@ -1,0 +1,289 @@
+code,region,level,age_change,pupil_change,pupils_above_constant_ratio,gross_ratio_change_pp
+ABW,Latin America & Caribbean,lower,114,3301,3176.098138,109.2944989
+ALB,Europe & Central Asia,lower,-128328,-121292,2907.266863,2.061058199
+ARG,Latin America & Caribbean,lower,103080,-21121.99773,-145343.1603,-6.910332623
+ARM,Europe & Central Asia,lower,-157334,-139857,762.7297533,0.4078376163
+AZE,Europe & Central Asia,lower,-288159,-66667,157763.6997,24.74561672
+BFA,Sub-Saharan Africa,lower,860675,894654,781997.9268,38.70928099
+BGD,South Asia,lower,599476,2216898,1837115.848,17.87444552
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",lower,17462,18142,998.1021176,1.90969505
+BLR,Europe & Central Asia,lower,-333034,-318617,3041.850798,0.6322568223
+BLZ,Latin America & Caribbean,lower,7459,12495,6659.061554,21.59438841
+BOL,Latin America & Caribbean,lower,85008,104893,29311.84873,6.287370868
+BRB,Latin America & Caribbean,lower,-730,-952,-189.2611465,-1.763686017
+BTN,South Asia,lower,1175,30920,30436.51701,52.65560093
+CAN,North America,lower,-29890,42342,71861.58214,6.01542934
+CHE,Europe & Central Asia,lower,-1917,-18635,-16509.68649,-6.680080959
+CHL,Latin America & Caribbean,lower,-66808,-55215,12192.56394,2.512293833
+CHN,East Asia & Pacific,lower,-24326264,-11642336,7821598.921,16.14260084
+COL,Latin America & Caribbean,lower,36073,881607,851350.1355,26.77049311
+CUB,Latin America & Caribbean,lower,-146511,-164536,-16291.27889,-4.603968
+CYM,Latin America & Caribbean,lower,849,776,-45.7629108,-2.15152378
+DMA,Latin America & Caribbean,lower,-1405,-2330,-497.215977,-17.91123837
+ECU,Latin America & Caribbean,lower,151442,447369,353048.2611,35.60321667
+EGY,"Middle East, North Africa, Afghanistan & Pakistan",lower,886698,627455,-171033.1262,-2.760990183
+FJI,East Asia & Pacific,lower,-8252,998,8331.039882,12.60025996
+GBR,Europe & Central Asia,lower,6927,376783.75,369911.4046,15.97703785
+GHA,Sub-Saharan Africa,lower,603158,845113,502581.4415,24.27921459
+GMB,Sub-Saharan Africa,lower,68214,66108,40404.30966,23.74349748
+GRC,Europe & Central Asia,lower,-28601,-36968,-7107.15282,-2.204492894
+GTM,Latin America & Caribbean,lower,298069,435855,314902.1364,27.54039738
+IDN,East Asia & Pacific,lower,407267,4188239,3896950.127,28.72073841
+IND,South Asia,lower,6328524,22110699,18111273.2,24.84715369
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",lower,-2097670,-1829885,62852.89205,1.729155747
+ISL,Europe & Central Asia,lower,1424,1345,-69.12950127,-0.5215746285
+JAM,Latin America & Caribbean,lower,-31033,-28567,-1451.345994,-1.03531501
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",lower,164658,194439,49124.44874,7.696837366
+KAZ,Europe & Central Asia,lower,-138149,-4571,116622.167,7.739857932
+KGZ,Europe & Central Asia,lower,-28486,57289,80388.27362,14.28345305
+KHM,East Asia & Pacific,lower,-20529,375448,380234.1356,38.53805068
+KNA,Latin America & Caribbean,lower,-867,-876,119.595092,6.281254833
+KOR,East Asia & Pacific,lower,-550812,-565036,-13766.13589,-1.043952807
+LCA,Latin America & Caribbean,lower,-3006,-1160,1073.30494,14.1971553
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",lower,-84919,794842,838842.5183,44.69359788
+MDV,South Asia,lower,-7260,-2748,2849.020583,16.49215967
+MEX,Latin America & Caribbean,lower,183217,2296379,2122341.248,31.62224096
+MKD,Europe & Central Asia,lower,-41927,-48921,-7577.453051,-8.459150285
+MNG,East Asia & Pacific,lower,-53086,4710,42451.73256,21.31967284
+MUS,Sub-Saharan Africa,lower,-6837,6905,12744.26087,23.8795197
+MWI,Sub-Saharan Africa,lower,861815,400789,63178.86459,3.266634365
+MYS,East Asia & Pacific,lower,186213,-3887,-171337.9583,-10.16043517
+NAM,Sub-Saharan Africa,lower,31367,48325,22075.96194,14.57063028
+NPL,South Asia,lower,16493,951067,942556.5613,52.6275079
+NZL,East Asia & Pacific,lower,24140,27162,2564.933472,1.004005743
+PAN,Latin America & Caribbean,lower,31557,32106,7228.885405,3.338113654
+PER,Latin America & Caribbean,lower,-60304,152925,207411.0617,11.98526144
+RUS,Europe & Central Asia,lower,-4551774,-3869478,401429.6452,5.266571225
+RWA,Sub-Saharan Africa,lower,239452,400929,371131.6566,41.98260168
+SEN,Sub-Saharan Africa,lower,561534,604165,497372.3056,32.29105283
+SLB,East Asia & Pacific,lower,16624,23222,17856.3662,36.88188827
+SLV,Latin America & Caribbean,lower,-43137,5459,35331.68793,10.15304647
+SMR,Europe & Central Asia,lower,280,266,2.426666667,0.2355987055
+SRB,Europe & Central Asia,lower,-100614,-105951,-4099.609217,-1.488763924
+SYC,Sub-Saharan Africa,lower,-830,-385,585.4958476,17.93798553
+TCA,Latin America & Caribbean,lower,572,647,181.6213365,12.74535694
+TCD,Sub-Saharan Africa,lower,851458,263913,155315.8273,9.606871418
+UKR,Europe & Central Asia,lower,-1575350,-1822970,-270655.5146,-12.60339508
+URY,Latin America & Caribbean,lower,-13621,6589,21385.48593,14.73438468
+UZB,Europe & Central Asia,lower,-410141,110334,439501.0297,16.2687476
+VCT,Latin America & Caribbean,lower,-2710,-678,1867.29355,41.07552904
+VGB,Latin America & Caribbean,lower,474,55,-472.154321,-32.65244267
+VNM,East Asia & Pacific,lower,-1147428,-311421,652379.8563,11.40788281
+WSM,East Asia & Pacific,lower,564,1439,903.6889425,9.745378437
+ZAF,Sub-Saharan Africa,lower,-408836,144000,475975.1695,24.33326293
+ABW,Latin America & Caribbean,primary,-507,-621,-68.94392853,-0.8617991066
+AFG,"Middle East, North Africa, Afghanistan & Pakistan",primary,2721616,6028425,5444424.76,87.61746342
+ARG,Latin America & Caribbean,primary,185706,-276971.9786,-493427.7361,-11.23870837
+ATG,Latin America & Caribbean,primary,-827,-3082,-1964.374455,-22.29456878
+AUS,East Asia & Pacific,primary,383132,357933,-31266.04625,-1.383837909
+AZE,Europe & Central Asia,primary,-61251,-54744,4796.561856,0.7278568153
+BDI,Sub-Saharan Africa,primary,989928,1507747,921345.0286,42.26929213
+BEN,Sub-Saharan Africa,primary,835715,1248472,602524.4845,29.50560336
+BFA,Sub-Saharan Africa,primary,1611438,2381624,1691646.09,46.96862883
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",primary,40359,37405,-2501.128088,-2.102477357
+BLR,Europe & Central Asia,primary,-64704,-166844,-90867.82496,-20.37171364
+BLZ,Latin America & Caribbean,primary,5754,5600,-1134.175233,-2.57632427
+BOL,Latin America & Caribbean,primary,184353,-83273,-302896.5418,-21.46059409
+BRB,Latin America & Caribbean,primary,-2855,-4580,-1650.306276,-7.860098478
+BRN,East Asia & Pacific,primary,-2466,-6192,-3429.145831,-9.004873377
+BTN,South Asia,primary,-17546,4802,18463.87394,20.12674567
+CAN,North America,primary,6595,-48695,-55251.60155,-2.230211795
+CHE,Europe & Central Asia,primary,-3990,-17285,-13129.30384,-2.559737625
+CHL,Latin America & Caribbean,primary,-239718,-245601,-2614.291975,-0.1703562403
+CIV,Sub-Saharan Africa,primary,1333394,2060783,1200350.667,27.62871199
+CMR,Sub-Saharan Africa,primary,1593405,2162814,752826.6152,18.26584934
+COL,Latin America & Caribbean,primary,-301196,-957030,-582648.5164,-14.9427784
+CPV,Sub-Saharan Africa,primary,-19366,-29040,-6537.397056,-10.98777595
+CUB,Latin America & Caribbean,primary,-269165,-301880,-22387.23639,-3.034417771
+CYM,Latin America & Caribbean,primary,1504,983,-641.6037736,-13.69777484
+DMA,Latin America & Caribbean,primary,-3691,-5630,-1278.995394,-20.31118619
+DOM,Latin America & Caribbean,primary,-25118,-126680,-97716.77248,-8.442381991
+ECU,Latin America & Caribbean,primary,143756,-21711,-176121.7439,-9.095708188
+FJI,East Asia & Pacific,primary,-8529,6956,15507.66329,14.64686692
+GBR,Europe & Central Asia,primary,221067,287636,65260.80698,1.352431414
+GHA,Sub-Saharan Africa,primary,1352073,1988989,908136.7381,19.93465443
+GIB,Europe & Central Asia,primary,336,523,167.4651163,6.511085392
+GMB,Sub-Saharan Africa,primary,148292,200336,95070.88727,24.11155256
+GRC,Europe & Central Asia,primary,20543,-9363,-30380.20477,-4.664577207
+GTM,Latin America & Caribbean,primary,369144,437509,72723.38596,3.160037038
+GUY,Latin America & Caribbean,primary,-17918,-27380,-9774.158589,-10.51867006
+HND,Latin America & Caribbean,primary,223691,1702,-229158.2021,-17.8404732
+IDN,East Asia & Pacific,primary,2600554,611829,-2222608.061,-7.72890033
+IND,South Asia,primary,5166688,6432262,1327110.88,1.104556967
+ISL,Europe & Central Asia,primary,1651,1529,-107.7681435,-0.3245539633
+JAM,Latin America & Caribbean,primary,-105465,-99182,-2096.955388,-0.8401465531
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",primary,331130,423694,134804.4899,11.61680053
+KAZ,Europe & Central Asia,primary,242491,253128,15470.70764,1.048586414
+KEN,Sub-Saharan Africa,primary,2932365,1378570,-1385396.355,-16.74401585
+KGZ,Europe & Central Asia,primary,65480,85614,23603.22375,4.23661945
+KHM,East Asia & Pacific,primary,-156537,-207852,-46943.335,-2.311916952
+KNA,Latin America & Caribbean,primary,-2066,-1527,768.1134649,18.4421
+KOR,East Asia & Pacific,primary,-1306912,-1274731,18648.43871,0.674282614
+LAO,East Asia & Pacific,primary,-30808,-60862,-28291.10311,-3.743660322
+LCA,Latin America & Caribbean,primary,-8507,-10632,-1854.546243,-11.54832955
+LSO,Sub-Saharan Africa,primary,-15634,-80975,-63937.63497,-17.69762758
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",primary,113597,762624,656093.7904,16.29387238
+MDG,Sub-Saharan Africa,primary,1416474,2440279,1082625.046,29.0991473
+MDV,South Asia,primary,-6924,-24149,-15356.228,-30.12679117
+MEX,Latin America & Caribbean,primary,-198313,-752833,-536437.2339,-4.023251293
+MOZ,Sub-Saharan Africa,primary,2393919,4371847,2618781.998,44.6307499
+MRT,Sub-Saharan Africa,primary,316552,321636,62076.35906,8.27130059
+MUS,Sub-Saharan Africa,primary,-41298,-49507,-6918.79178,-7.701066071
+MWI,Sub-Saharan Africa,primary,1361981,1898683,3050.073845,0.09248143656
+MYS,East Asia & Pacific,primary,145834,40414,-101710.4119,-3.128788675
+NAM,Sub-Saharan Africa,primary,68454,120179,42232.98954,10.28908492
+NER,Sub-Saharan Africa,primary,2018970,2087262,1438284.199,37.63416818
+NPL,South Asia,primary,-417350,189702,666925.7266,23.08759191
+NRU,East Asia & Pacific,primary,159,267,110.2686104,6.226347285
+NZL,East Asia & Pacific,primary,30870,28441,-2050.354459,-0.5192216715
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",primary,7687574,9600799,4775361.39,15.93323625
+PAN,Latin America & Caribbean,primary,68190,20073,-51337.91759,-11.39480301
+PER,Latin America & Caribbean,primary,-302569,-622950,-270828.3862,-7.907326568
+PHL,East Asia & Pacific,primary,1974266,487300,-1566978.811,-11.04510065
+PNG,East Asia & Pacific,primary,470459,797817.44,476092.705,36.93272222
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",primary,120993,108839,-8928.879223,-1.717799099
+RWA,Sub-Saharan Africa,primary,610331,1080808,358690.4274,19.70434603
+SEN,Sub-Saharan Africa,primary,991435,1064255,385214.9054,14.7662411
+SLB,East Asia & Pacific,primary,37505,49754,19692.98448,18.05470092
+SLE,Sub-Saharan Africa,primary,515506,1327453,1001395.05,82.36741693
+SLV,Latin America & Caribbean,primary,-202909,-325109,-107236.1749,-15.74723854
+SMR,Europe & Central Asia,primary,351,404,79.98004435,4.693664574
+SRB,Europe & Central Asia,primary,-73536,-86625,-10451.51656,-3.941945477
+SWZ,Sub-Saharan Africa,primary,-26145,22016,47787.17311,25.02666899
+SYC,Sub-Saharan Africa,primary,-628,-642,99.36834668,1.263585283
+TCA,Latin America & Caribbean,primary,898,1403,484.0527383,16.86594907
+TCD,Sub-Saharan Africa,primary,1480538,1555237,644104.8536,21.72360383
+TGO,Sub-Saharan Africa,primary,519894,669457,93368.9815,6.939001336
+THA,East Asia & Pacific,primary,-1705276,-1348442,298033.5291,6.460390859
+TON,East Asia & Pacific,primary,6,327,320.329205,2.132116646
+TUV,East Asia & Pacific,primary,-28,-199,-168.5294118,-12.33743864
+TZA,Sub-Saharan Africa,primary,4554826,6223020,3057760.837,28.15322441
+URY,Latin America & Caribbean,primary,-47105,-68298,-16388.19937,-5.846038372
+UZB,Europe & Central Asia,primary,-73815,-96023,-22833.77635,-0.8953070361
+VCT,Latin America & Caribbean,primary,-5356,-6221,-79.32099946,-0.6974500964
+VGB,Latin America & Caribbean,primary,731,-33,-848.3799599,-26.29820087
+VNM,East Asia & Pacific,primary,-631950,-1556463,-839012.9593,-10.19228573
+VUT,East Asia & Pacific,primary,11837,19146,5884.485711,13.47211637
+WSM,East Asia & Pacific,primary,3832,5815,2110.424905,6.429909528
+ZAF,Sub-Saharan Africa,primary,-439384,243579,650305.3642,8.553059495
+ZWE,Sub-Saharan Africa,primary,789822,329023,-555936.8936,-18.61838867
+ALB,Europe & Central Asia,tertiary,-34354,98918,104203.9503,46.02180444
+ARG,Latin America & Caribbean,tertiary,224452,1556674,1435280.595,41.10847438
+ARM,Europe & Central Asia,tertiary,-113799,-827,36192.40784,21.06389626
+BEN,Sub-Saharan Africa,tertiary,525854,98845,80460.90539,6.894637769
+BGD,South Asia,tertiary,2430997,2967800,2840132.363,17.45780671
+BIH,Europe & Central Asia,tertiary,-184207,31294,59651.8293,31.27324021
+BLR,Europe & Central Asia,tertiary,-297717,-39672,122616.0326,26.78135698
+BRB,Latin America & Caribbean,tertiary,-282,1212,1330.229723,7.010063884
+BRN,East Asia & Pacific,tertiary,9430,6833,5560.333333,14.27556697
+BWA,Sub-Saharan Africa,tertiary,49046,37758,34334.18451,14.51572289
+CAN,North America,tertiary,282552,508876,343529.05,14.59375856
+CHE,Europe & Central Asia,tertiary,60311,156054,133067.8105,28.19657416
+CHL,Latin America & Caribbean,tertiary,94458,809739,776271.2827,56.63464688
+CHN,East Asia & Pacific,tertiary,-14160192,39629503,40702531.31,49.02730965
+CMR,Sub-Saharan Africa,tertiary,924944,284388,241007.231,10.36276461
+COL,Latin America & Caribbean,tertiary,567017,1462165,1317520.721,31.15660783
+CUB,Latin America & Caribbean,tertiary,9605,154611,152402.2663,21.78351543
+GBR,Europe & Central Asia,tertiary,468136,594149,325602.2233,8.146872479
+GEO,Europe & Central Asia,tertiary,-119922,14180,62939.94022,28.98668114
+GRC,Europe & Central Asia,tertiary,-250171,371790,503561.635,91.29009384
+HND,Latin America & Caribbean,tertiary,339756,173729,130004.1972,12.4536664
+IDN,East Asia & Pacific,tertiary,1158086,5184275,5012754.998,22.51244015
+IND,South Asia,tertiary,27414544,25743658,23019128.92,18.86143369
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",tertiary,-1676170,1968508,2283295.763,39.3367705
+ISL,Europe & Central Asia,tertiary,4860,8630,6398.412103,24.69190022
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",tertiary,549532,171957,13709.32379,1.314032159
+KAZ,Europe & Central Asia,tertiary,-164048,266572,317097.5781,26.54284749
+KEN,Sub-Saharan Africa,tertiary,1865957,438817,386290.1363,7.682551497
+KGZ,Europe & Central Asia,tertiary,58686,57976,38203.00138,7.132828483
+KHM,East Asia & Pacific,tertiary,200151,157150,153416.0166,11.07540136
+KOR,East Asia & Pacific,tertiary,-791610,32369,623621.3787,19.30905847
+LAO,East Asia & Pacific,tertiary,188002,85132,80155.73921,11.09348295
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",tertiary,71126,126628,106634.8526,22.03891566
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",tertiary,56145,824651,818954.4588,27.57507838
+MDG,Sub-Saharan Africa,tertiary,1300197,120383,94070.56256,3.26213558
+MEX,Latin America & Caribbean,tertiary,1369230,2742637,2461589.237,22.51816951
+MKD,Europe & Central Asia,tertiary,-33550,19763,27281.04416,20.79062641
+MNE,Europe & Central Asia,tertiary,-3710,14727,15398.92821,38.15204452
+MNG,East Asia & Pacific,tertiary,-20951,73788,79921.61878,34.46368009
+MUS,Sub-Saharan Africa,tertiary,-16908,29444,31249.10337,32.31183978
+MYS,East Asia & Pacific,tertiary,991972,669041,395729.8764,13.25599444
+NPL,South Asia,tertiary,883265,343776,307369.1096,9.685428569
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",tertiary,176054,146673,105080.4783,22.00818042
+RUS,Europe & Central Asia,tertiary,-4428266,-633362,1811645.776,25.73840878
+RWA,Sub-Saharan Africa,tertiary,312664,62771,59244.62928,5.186442529
+SAU,"Middle East, North Africa, Afghanistan & Pakistan",tertiary,652307,1248975,1063876.673,51.23711388
+SLV,Latin America & Caribbean,tertiary,92486,77239,58968.07743,8.762467633
+SMR,Europe & Central Asia,tertiary,110,-89,-154.2518892,-9.084327984
+THA,East Asia & Pacific,tertiary,-582264,259311,464872.7139,9.684136019
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",tertiary,-136993,87110,112107.4842,13.193819
+TZA,Sub-Saharan Africa,tertiary,2170151,133295,119331.9922,2.212477181
+UKR,Europe & Central Asia,tertiary,-1690946,-209981,644067.19,33.97423239
+URY,Latin America & Caribbean,tertiary,147,74903,74853.25307,28.12298172
+UZB,Europe & Central Asia,tertiary,546080,54795,-16239.69653,-0.5611670186
+VGB,Latin America & Caribbean,tertiary,737,-206,-573.0318725,-25.54756453
+VNM,East Asia & Pacific,tertiary,-1412202,1234058,1364650.127,20.97670969
+WSM,East Asia & Pacific,tertiary,1450,1248,1143.779872,6.391617057
+ABW,Latin America & Caribbean,upper,205,364,202.2916034,4.863948147
+ARG,Latin America & Caribbean,upper,99321,469459,398275.7646,19.1549551
+BDI,Sub-Saharan Africa,upper,240247,248271,232426.6498,33.01772863
+BFA,Sub-Saharan Africa,upper,563608,257800,229868.4704,17.29992816
+BGD,South Asia,upper,1419280,3165011,2685708.734,19.39302445
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",upper,14904,22051,9516.480545,20.30139207
+BLZ,Latin America & Caribbean,upper,4694,4911,2789.883466,17.84383413
+BOL,Latin America & Caribbean,upper,193822,319448,195038.0549,21.37834423
+BRB,Latin America & Caribbean,upper,-784,-943,-65.42862449,-0.8971428012
+BTN,South Asia,upper,2949,22524,22304.62579,76.83831401
+CAN,North America,upper,-43922,97716,143909.062,11.97815784
+CHE,Europe & Central Asia,upper,3818,75935,72792.477,21.67804097
+CHL,Latin America & Caribbean,upper,-61820,201164,250331.808,25.36169078
+CHN,East Asia & Pacific,upper,-16909436,16101512,22227473.38,47.00943175
+COL,Latin America & Caribbean,upper,105502,457866,393490.4192,24.10441904
+CUB,Latin America & Caribbean,upper,-59122,137229,173343.8179,42.7781277
+CYM,Latin America & Caribbean,upper,681,421,-201.9346026,-10.69002661
+DMA,Latin America & Caribbean,upper,-941,-236,435.1719032,23.8059028
+ECU,Latin America & Caribbean,upper,191318,495080,400733.1031,40.46942505
+EGY,"Middle East, North Africa, Afghanistan & Pakistan",upper,881826,758173,186039.4103,3.15943443
+FJI,East Asia & Pacific,upper,-8918,4201,9354.127134,20.32092269
+GBR,Europe & Central Asia,upper,-18490,447398.5,466400.2646,15.94721095
+GIB,Europe & Central Asia,upper,172,89,-93.5,-10.87209302
+GRC,Europe & Central Asia,upper,-85150,-12478,64874.76454,19.98206291
+GTM,Latin America & Caribbean,upper,349356,255326,183383.2554,16.22210348
+IDN,East Asia & Pacific,upper,-91715,6529684,6566238.875,49.6547688
+IND,South Asia,upper,15669824,37791604,32388954.76,32.49269744
+ISL,Europe & Central Asia,upper,-28,1107,1139.349807,6.467698724
+JAM,Latin America & Caribbean,upper,-18378,2520,15218.37893,15.82149429
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",upper,75922,54810,-3334.877676,-1.14155753
+KAZ,Europe & Central Asia,upper,-104802,-62923,34349.0958,7.019359598
+KEN,Sub-Saharan Africa,upper,1694835,2224718,1791208.368,38.13186188
+KGZ,Europe & Central Asia,upper,-10293,-18964,-10087.0027,-5.084507908
+KHM,East Asia & Pacific,upper,-36231,208896,213431.5541,23.8538174
+KNA,Latin America & Caribbean,upper,-469,-102,322.5627854,25.1412927
+KOR,East Asia & Pacific,upper,-713584,-667290,20440.221,1.407167596
+LAO,East Asia & Pacific,upper,56878,140792,128607.7946,29.59739728
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",upper,39153,52611,33624.96873,10.91836747
+LCA,Latin America & Caribbean,upper,-1746,24,1177.64676,22.06570657
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",upper,-116507,584849,616668.9514,34.17777725
+MDV,South Asia,upper,-2348,2681,2859.993317,23.80154225
+MEX,Latin America & Caribbean,upper,398225,2715374,2531310.554,38.02504558
+MKD,Europe & Central Asia,upper,-38416,-20164,6279.037688,6.564117303
+MRT,Sub-Saharan Africa,upper,99082,53940,40071.23077,14.67455881
+MUS,Sub-Saharan Africa,upper,-3836,9718,12259.64764,15.78183831
+MWI,Sub-Saharan Africa,upper,359535,102272,53603.64778,6.28733116
+MYS,East Asia & Pacific,upper,384974,400677,162348.4455,9.180428706
+NAM,Sub-Saharan Africa,upper,28345,28663,19694.86764,19.10027605
+NPL,South Asia,upper,381181,1164484,1087522.169,43.09401035
+NZL,East Asia & Pacific,upper,22830,61435.125,32535.35753,17.3725745
+PER,Latin America & Caribbean,upper,-37337,298685,323320.5073,29.1650474
+RWA,Sub-Saharan Africa,upper,155529,201555,189187.8177,24.35103501
+SEN,Sub-Saharan Africa,upper,383809,296132,259369.9653,24.80058416
+SLV,Latin America & Caribbean,upper,11253,50693,46206.5774,11.91692798
+SMR,Europe & Central Asia,upper,411,420,332.3945578,19.16923632
+SRB,Europe & Central Asia,upper,-121771,-78458,21261.87547,7.477965677
+SYC,Sub-Saharan Africa,upper,-1531,-570,396.6997469,9.915014919
+TCA,Latin America & Caribbean,upper,472,473,117.8761905,11.82308831
+TCD,Sub-Saharan Africa,upper,557851,136206,90741.94811,8.687106053
+UKR,Europe & Central Asia,upper,-850002,-936967,-119361.2412,-15.97973117
+URY,Latin America & Caribbean,upper,-2387,46383,48406.85729,31.71828279
+VCT,Latin America & Caribbean,upper,-1866,767,1835.8448,58.57832802
+ZAF,Sub-Saharan Africa,upper,-311520,750748,966467.5507,33.36389235

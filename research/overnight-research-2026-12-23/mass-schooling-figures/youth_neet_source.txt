@@ -1,0 +1,3 @@
+ILOSTAT Labour Force Statistics via World Development Indicators, SL.UEM.NEET.ZS.
+https://api.worldbank.org/v2/en/indicator/SL.UEM.NEET.ZS?downloadformat=csv
+Raw ZIP SHA-256 738df83add04991d28d1c2c8608707b2ad490e181f025dca69d07ecc9fc5045c

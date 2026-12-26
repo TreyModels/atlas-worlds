@@ -1,0 +1,10 @@
+level,sample,countries,more_pupils,fewer_outside,lower_outside_rate,higher_completion,age_change_thousands,pupil_change_thousands
+lower,all,29,16,19,18,29,-472.378,4407.94475
+lower,growing,12,10,7,8,12,2368.516,4554.98975
+lower,shrinking,17,6,12,10,17,-2840.894,-147.045
+primary,all,51,30,29,31,50,19082.066,24081.145
+primary,growing,34,29,19,23,33,22829.031,29687.316
+primary,shrinking,17,1,10,8,17,-3746.965,-5606.171
+upper,all,23,19,18,21,22,681.939,5494.9285
+upper,growing,11,11,7,11,11,2001.727,4887.137
+upper,shrinking,12,8,11,10,11,-1319.788,607.7915
