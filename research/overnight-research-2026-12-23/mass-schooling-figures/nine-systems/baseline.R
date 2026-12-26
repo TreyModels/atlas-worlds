@@ -1,0 +1,5 @@
+args <- commandArgs(trailingOnly=TRUE)
+load(args[1])
+x <- as.data.frame(past_epop)
+x <- subset(x, year==1995 & age=="20--24" & education %in% c("No Education","Incomplete Primary","Primary","Lower Secondary","Upper Secondary","Post Secondary"))
+write.csv(x[c("country_code","sex","education","epop")], "baseline_cells.csv", row.names=FALSE)
