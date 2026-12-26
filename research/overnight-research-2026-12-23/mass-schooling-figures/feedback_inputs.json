@@ -1,0 +1,42 @@
+{
+  "WPP2024_Fertility_by_Age5.csv.gz": {
+    "sha256": "c0d3b5b7e992902df3be1980cfa86c440c1cd673ecec9d4826142a03aece04ec",
+    "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Fertility_by_Age5.csv.gz"
+  },
+  "dhs_totals.json": {
+    "sha256": "f6b09c79af313ecac6fba43d3d840d546161d2292e4bf13a135d80537b368a61",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTY_W_MNC&perpage=5000&f=json"
+  },
+  "dhs_surveys.json": {
+    "sha256": "a3d6d20f27d712efc6c922f803042737334acfd262417923d2b8b352197e5328",
+    "url": "https://api.dhsprogram.com/rest/dhs/surveys?surveyType=DHS&perpage=5000&f=json"
+  },
+  "dhs_codes.json": {
+    "sha256": "c46114c9fcefe061eb114f32db3b001b5e54e842a8de8559631039764553fdd1",
+    "url": "https://api.dhsprogram.com/rest/dhs/countries?perpage=500&f=json"
+  },
+  "BL2013_F_v2.2.csv": {
+    "sha256": "2617799f2e75fe6f8a5f9aaa64fe3b4a15b671f69d04e54cd90e247d3a21ce5d",
+    "url": null
+  },
+  "BL2013_M_v2.2.csv": {
+    "sha256": "d07551d2d912a602c6334bb7d56d79ddae47d18a52d3a79be6f4e7890e56e725",
+    "url": null
+  },
+  "gdp-per-capita-maddison-project-database-2026-12-23.csv": {
+    "sha256": "25880fb2fd56e8fd415d1e74f307db297553fd719142a5142854d9e06c75187d",
+    "url": null
+  },
+  "sdg202611.zip": {
+    "sha256": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea",
+    "url": null
+  },
+  "wide_apr2026.csv": {
+    "sha256": "0743ca6887a7f4e2e70cb199b4e389e170257817bdca6635cd71c099b6e61798",
+    "url": null
+  },
+  "fertility.csv": {
+    "sha256": "b93978e9477851b133bf13baf986c162220ad2e388fafcc6bbc325cb2d41bc0a",
+    "url": null
+  }
+}
