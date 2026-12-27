@@ -1,0 +1,253 @@
+stage,source,h,scope,model,direction,systems,windows,r,lo,hi,p,holm
+CR.1,reported,10,per horizon,baseline,ECI first,29,187,-0.050523828562310955,-0.20465650087643408,0.10605374051266506,0.5148571785012773,1.0
+CR.1,reported,10,per horizon,baseline,school first,29,187,-0.11536728218377916,-0.24335277903354316,0.016566874883941502,0.08391862802196924,1.0
+CR.1,reported,10,per horizon,initial levels,ECI first,29,187,-0.06204750940117805,-0.19521873013846858,0.07337025878755175,0.3561114655553853,1.0
+CR.1,reported,10,per horizon,initial levels,school first,29,187,-0.14176198438135226,-0.29248665357787396,0.015835589480417724,0.07581764913510566,1.0
+CR.1,reported,10,per horizon,levels and changes,ECI first,29,187,-0.06274016171163234,-0.2019539843456531,0.07895872344946257,0.37236168851940743,1.0
+CR.1,reported,10,per horizon,levels and changes,school first,29,187,-0.19019967673676932,-0.3470470573728178,-0.023002083050150755,0.027459970090942386,1.0
+CR.1,reported,10,all horizons,baseline,ECI first,4,10,,,,,
+CR.1,reported,10,all horizons,baseline,school first,4,10,,,,,
+CR.1,reported,10,all horizons,initial levels,ECI first,4,10,,,,,
+CR.1,reported,10,all horizons,initial levels,school first,4,10,,,,,
+CR.1,reported,10,all horizons,levels and changes,ECI first,4,10,,,,,
+CR.1,reported,10,all horizons,levels and changes,school first,4,10,,,,,
+CR.1,reported,15,per horizon,baseline,ECI first,17,82,0.0420927736530928,-0.2158784448164769,0.2945710753217411,0.7371670607396844,1.0
+CR.1,reported,15,per horizon,baseline,school first,17,82,-0.16511630796522359,-0.6008884545865163,0.3463170366630245,0.512911700332554,1.0
+CR.1,reported,15,per horizon,initial levels,ECI first,17,82,0.02878052350982449,-0.24942833851983598,0.30260079438070875,0.8323307347715672,1.0
+CR.1,reported,15,per horizon,initial levels,school first,17,82,-0.10524103172557131,-0.5218456494121017,0.3518980529702934,0.6424726100788996,1.0
+CR.1,reported,15,per horizon,levels and changes,ECI first,17,82,-0.006253304981242278,-0.3632561266561862,0.3523507085901671,0.9721911528095193,1.0
+CR.1,reported,15,per horizon,levels and changes,school first,17,82,-0.08256811578420156,-0.4496360905686308,0.308359046553574,0.6679767713260195,1.0
+CR.1,reported,15,all horizons,baseline,ECI first,4,10,,,,,
+CR.1,reported,15,all horizons,baseline,school first,4,10,,,,,
+CR.1,reported,15,all horizons,initial levels,ECI first,4,10,,,,,
+CR.1,reported,15,all horizons,initial levels,school first,4,10,,,,,
+CR.1,reported,15,all horizons,levels and changes,ECI first,4,10,,,,,
+CR.1,reported,15,all horizons,levels and changes,school first,4,10,,,,,
+CR.1,reported,20,per horizon,baseline,ECI first,4,10,,,,,
+CR.1,reported,20,per horizon,baseline,school first,4,10,,,,,
+CR.1,reported,20,per horizon,initial levels,ECI first,4,10,,,,,
+CR.1,reported,20,per horizon,initial levels,school first,4,10,,,,,
+CR.1,reported,20,per horizon,levels and changes,ECI first,4,10,,,,,
+CR.1,reported,20,per horizon,levels and changes,school first,4,10,,,,,
+CR.1,reported,20,all horizons,baseline,ECI first,4,10,,,,,
+CR.1,reported,20,all horizons,baseline,school first,4,10,,,,,
+CR.1,reported,20,all horizons,initial levels,ECI first,4,10,,,,,
+CR.1,reported,20,all horizons,initial levels,school first,4,10,,,,,
+CR.1,reported,20,all horizons,levels and changes,ECI first,4,10,,,,,
+CR.1,reported,20,all horizons,levels and changes,school first,4,10,,,,,
+CR.1,imputed,10,per horizon,baseline,ECI first,79,628,-0.03112721657788588,-0.233725407061153,0.17406145373951218,0.7621826422219156,1.0
+CR.1,imputed,10,per horizon,baseline,school first,79,628,0.0365963138129346,-0.11964610906356932,0.19106984027752894,0.6379303283038164,1.0
+CR.1,imputed,10,per horizon,initial levels,ECI first,79,628,-0.03245252683970577,-0.2335991790616602,0.17135776246915518,0.7504643875597601,1.0
+CR.1,imputed,10,per horizon,initial levels,school first,79,628,0.034707376712157255,-0.12253053391676168,0.19024559763553017,0.6574410924412586,1.0
+CR.1,imputed,10,per horizon,levels and changes,ECI first,79,628,-0.03183433820466738,-0.23249836922884007,0.1714292252322655,0.7544337528614425,1.0
+CR.1,imputed,10,per horizon,levels and changes,school first,79,628,0.02290180494315166,-0.13737394294951003,0.18200890162275274,0.7741182480640068,1.0
+CR.1,imputed,10,all horizons,baseline,ECI first,9,31,,,,,
+CR.1,imputed,10,all horizons,baseline,school first,9,31,,,,,
+CR.1,imputed,10,all horizons,initial levels,ECI first,9,31,,,,,
+CR.1,imputed,10,all horizons,initial levels,school first,9,31,,,,,
+CR.1,imputed,10,all horizons,levels and changes,ECI first,9,31,,,,,
+CR.1,imputed,10,all horizons,levels and changes,school first,9,31,,,,,
+CR.1,imputed,15,per horizon,baseline,ECI first,54,264,-0.046241059817162714,-0.33301794993683054,0.24836606518804916,0.7546289763186343,1.0
+CR.1,imputed,15,per horizon,baseline,school first,54,264,0.07728909385368192,-0.14183725309877857,0.28919461022618226,0.4789894215197458,1.0
+CR.1,imputed,15,per horizon,initial levels,ECI first,54,264,-0.04318473852122053,-0.33176545522776585,0.25278672140700964,0.7716092859736063,1.0
+CR.1,imputed,15,per horizon,initial levels,school first,54,264,0.06094114275878373,-0.1561300388918656,0.2723969556262282,0.5727869554023521,1.0
+CR.1,imputed,15,per horizon,levels and changes,ECI first,54,264,-0.03664241920680475,-0.3294116635294019,0.26255489790481223,0.8077825828049036,1.0
+CR.1,imputed,15,per horizon,levels and changes,school first,54,264,0.06139872807332174,-0.16246641564719302,0.2792523970663657,0.5818713455882321,1.0
+CR.1,imputed,15,all horizons,baseline,ECI first,9,31,,,,,
+CR.1,imputed,15,all horizons,baseline,school first,9,31,,,,,
+CR.1,imputed,15,all horizons,initial levels,ECI first,9,31,,,,,
+CR.1,imputed,15,all horizons,initial levels,school first,9,31,,,,,
+CR.1,imputed,15,all horizons,levels and changes,ECI first,9,31,,,,,
+CR.1,imputed,15,all horizons,levels and changes,school first,9,31,,,,,
+CR.1,imputed,20,per horizon,baseline,ECI first,9,31,,,,,
+CR.1,imputed,20,per horizon,baseline,school first,9,31,,,,,
+CR.1,imputed,20,per horizon,initial levels,ECI first,9,31,,,,,
+CR.1,imputed,20,per horizon,initial levels,school first,9,31,,,,,
+CR.1,imputed,20,per horizon,levels and changes,ECI first,9,31,,,,,
+CR.1,imputed,20,per horizon,levels and changes,school first,9,31,,,,,
+CR.1,imputed,20,all horizons,baseline,ECI first,9,31,,,,,
+CR.1,imputed,20,all horizons,baseline,school first,9,31,,,,,
+CR.1,imputed,20,all horizons,initial levels,ECI first,9,31,,,,,
+CR.1,imputed,20,all horizons,initial levels,school first,9,31,,,,,
+CR.1,imputed,20,all horizons,levels and changes,ECI first,9,31,,,,,
+CR.1,imputed,20,all horizons,levels and changes,school first,9,31,,,,,
+CR.2,reported,10,per horizon,baseline,ECI first,48,285,-0.06238853162413528,-0.2302126876569575,0.10903945757730928,0.46847331950002213,1.0
+CR.2,reported,10,per horizon,baseline,school first,48,285,0.003118941968908379,-0.16373007213661198,0.1697944810217988,0.9704245806305577,1.0
+CR.2,reported,10,per horizon,initial levels,ECI first,48,285,-0.053457964560980856,-0.2147100947132873,0.11063124027796908,0.5162948964366891,1.0
+CR.2,reported,10,per horizon,initial levels,school first,48,285,0.018497333376367397,-0.1593057411585538,0.19513810863341272,0.8363532290498632,1.0
+CR.2,reported,10,per horizon,levels and changes,ECI first,48,285,-0.06995148831524838,-0.2202990571900575,0.08364267765270458,0.3644174376901651,1.0
+CR.2,reported,10,per horizon,levels and changes,school first,48,285,0.015091876489096675,-0.15461435535659254,0.18393304420579135,0.8597948208534183,1.0
+CR.2,reported,10,all horizons,baseline,ECI first,5,16,,,,,
+CR.2,reported,10,all horizons,baseline,school first,5,16,,,,,
+CR.2,reported,10,all horizons,initial levels,ECI first,5,16,,,,,
+CR.2,reported,10,all horizons,initial levels,school first,5,16,,,,,
+CR.2,reported,10,all horizons,levels and changes,ECI first,5,16,,,,,
+CR.2,reported,10,all horizons,levels and changes,school first,5,16,,,,,
+CR.2,reported,15,per horizon,baseline,ECI first,21,105,0.36016786013161817,-0.054083340601519765,0.6686479064436401,0.08311804549009265,1.0
+CR.2,reported,15,per horizon,baseline,school first,21,105,0.17665088134532858,-0.2858793754496743,0.5724236204941874,0.4399521208155903,1.0
+CR.2,reported,15,per horizon,initial levels,ECI first,21,105,0.2590134025539211,0.024277625487824247,0.46668097228213845,0.03259360768095398,1.0
+CR.2,reported,15,per horizon,initial levels,school first,21,105,0.18032745921555626,-0.2888560351981247,0.5796662900554151,0.4371302668037572,1.0
+CR.2,reported,15,per horizon,levels and changes,ECI first,21,105,0.2253856142477822,-0.05943075989109902,0.4762681328295655,0.11328118061314958,1.0
+CR.2,reported,15,per horizon,levels and changes,school first,21,105,0.28403684874654855,-0.2506105799343118,0.6859148138913765,0.2795413785819612,1.0
+CR.2,reported,15,all horizons,baseline,ECI first,5,16,,,,,
+CR.2,reported,15,all horizons,baseline,school first,5,16,,,,,
+CR.2,reported,15,all horizons,initial levels,ECI first,5,16,,,,,
+CR.2,reported,15,all horizons,initial levels,school first,5,16,,,,,
+CR.2,reported,15,all horizons,levels and changes,ECI first,5,16,,,,,
+CR.2,reported,15,all horizons,levels and changes,school first,5,16,,,,,
+CR.2,reported,20,per horizon,baseline,ECI first,6,18,,,,,
+CR.2,reported,20,per horizon,baseline,school first,6,18,,,,,
+CR.2,reported,20,per horizon,initial levels,ECI first,6,18,,,,,
+CR.2,reported,20,per horizon,initial levels,school first,6,18,,,,,
+CR.2,reported,20,per horizon,levels and changes,ECI first,6,18,,,,,
+CR.2,reported,20,per horizon,levels and changes,school first,6,18,,,,,
+CR.2,reported,20,all horizons,baseline,ECI first,5,16,,,,,
+CR.2,reported,20,all horizons,baseline,school first,5,16,,,,,
+CR.2,reported,20,all horizons,initial levels,ECI first,5,16,,,,,
+CR.2,reported,20,all horizons,initial levels,school first,5,16,,,,,
+CR.2,reported,20,all horizons,levels and changes,ECI first,5,16,,,,,
+CR.2,reported,20,all horizons,levels and changes,school first,5,16,,,,,
+CR.2,imputed,10,per horizon,baseline,ECI first,95,727,-0.024587332237656783,-0.1946047011191775,0.14686433345038602,0.7750295957881503,1.0
+CR.2,imputed,10,per horizon,baseline,school first,95,727,0.03972281057562942,-0.08092093978743749,0.15921942153473437,0.5121834102443763,1.0
+CR.2,imputed,10,per horizon,initial levels,ECI first,95,727,-0.026426143957662546,-0.19508499105614768,0.14375072081948342,0.7567167122962137,1.0
+CR.2,imputed,10,per horizon,initial levels,school first,95,727,0.026449366045878924,-0.09262833315467449,0.14478116442136188,0.6581639026557741,1.0
+CR.2,imputed,10,per horizon,levels and changes,ECI first,95,727,-0.024576884407112386,-0.1914677256197447,0.1436951796458299,0.770709362039132,1.0
+CR.2,imputed,10,per horizon,levels and changes,school first,95,727,0.021600801912269218,-0.10018104573978466,0.1427449917219555,0.7239511381931517,1.0
+CR.2,imputed,10,all horizons,baseline,ECI first,11,42,-0.05987013174240392,-0.6712194364817949,0.5999541271134653,0.8466317400820583,1.0
+CR.2,imputed,10,all horizons,baseline,school first,11,42,-0.10777881706880305,-0.664727217798938,0.526172806395329,0.7033112406661776,1.0
+CR.2,imputed,10,all horizons,initial levels,ECI first,11,42,-0.10810554247422306,-0.8049304564405445,0.7140512955727608,0.7774505092801056,1.0
+CR.2,imputed,10,all horizons,initial levels,school first,11,42,-0.11986941105331571,-0.7258839407636319,0.5909173623574967,0.7036259587773757,1.0
+CR.2,imputed,10,all horizons,levels and changes,ECI first,11,42,-0.1240563486175287,-0.7880300165705642,0.6733326856940083,0.7432825164126167,1.0
+CR.2,imputed,10,all horizons,levels and changes,school first,11,42,-0.0880082476120683,-0.7093345208157882,0.6102816971686682,0.786389103021442,1.0
+CR.2,imputed,15,per horizon,baseline,ECI first,58,299,-0.004302616726881215,-0.26790633898336275,0.2599004272981393,0.9742373464035834,1.0
+CR.2,imputed,15,per horizon,baseline,school first,58,299,0.030378651645723273,-0.16819090092733818,0.22657894931705827,0.7597493123378801,1.0
+CR.2,imputed,15,per horizon,initial levels,ECI first,58,299,-0.00647409129339431,-0.27449520388269427,0.2624804365284005,0.9619146939416641,1.0
+CR.2,imputed,15,per horizon,initial levels,school first,58,299,0.02533607713096069,-0.17435807953096805,0.22302851232584014,0.7998043102125522,1.0
+CR.2,imputed,15,per horizon,levels and changes,ECI first,58,299,-0.00455589541277749,-0.2786842528707477,0.2702589087805143,0.9738019793423471,1.0
+CR.2,imputed,15,per horizon,levels and changes,school first,58,299,0.018165950130177917,-0.18619831914723728,0.2210235164782602,0.8592322165169046,1.0
+CR.2,imputed,15,all horizons,baseline,ECI first,11,42,0.019046342102669294,-0.7297039104945579,0.7470257002903328,0.9595011514562484,1.0
+CR.2,imputed,15,all horizons,baseline,school first,11,42,0.186754260072996,-0.5482809567732329,0.7590051638153562,0.5498592045069677,1.0
+CR.2,imputed,15,all horizons,initial levels,ECI first,11,42,0.03008611448576766,-0.8582938970326373,0.8733480407838811,0.9458738353348478,1.0
+CR.2,imputed,15,all horizons,initial levels,school first,11,42,0.19298126999834214,-0.6314520619354063,0.8126187565851519,0.575409333905302,1.0
+CR.2,imputed,15,all horizons,levels and changes,ECI first,11,42,0.04796887970911769,-0.8392313753652811,0.8654296671649968,0.9153634816007963,1.0
+CR.2,imputed,15,all horizons,levels and changes,school first,11,42,0.18440878919786854,-0.6095034937456311,0.7936498770944536,0.6014370895156076,1.0
+CR.2,imputed,20,per horizon,baseline,ECI first,11,42,0.005397376006985104,-0.3851779321952612,0.3943328209734764,0.9762739489105428,1.0
+CR.2,imputed,20,per horizon,baseline,school first,11,42,0.09965082195778231,-0.570220815925423,0.6899264095346858,0.7233121485661701,1.0
+CR.2,imputed,20,per horizon,initial levels,ECI first,11,42,-0.07026880786927638,-0.5461675173573274,0.43992161120452455,0.758267026368002,1.0
+CR.2,imputed,20,per horizon,initial levels,school first,11,42,0.15447587356835565,-0.5362443192560534,0.7212829672337341,0.596640872016038,1.0
+CR.2,imputed,20,per horizon,levels and changes,ECI first,11,42,-0.07980979167903923,-0.4107983835761154,0.2697660773929298,0.5938939972065134,1.0
+CR.2,imputed,20,per horizon,levels and changes,school first,11,42,0.17607509104172572,-0.6246326910758314,0.796302417411953,0.6082543926099373,1.0
+CR.2,imputed,20,all horizons,baseline,ECI first,11,42,0.005397376006985104,-0.3851779321952612,0.3943328209734764,0.9762739489105428,1.0
+CR.2,imputed,20,all horizons,baseline,school first,11,42,0.09965082195778231,-0.570220815925423,0.6899264095346858,0.7233121485661701,1.0
+CR.2,imputed,20,all horizons,initial levels,ECI first,11,42,-0.07026880786927638,-0.5461675173573274,0.43992161120452455,0.758267026368002,1.0
+CR.2,imputed,20,all horizons,initial levels,school first,11,42,0.15447587356835565,-0.5362443192560534,0.7212829672337341,0.596640872016038,1.0
+CR.2,imputed,20,all horizons,levels and changes,ECI first,11,42,-0.07980979167903923,-0.4107983835761154,0.2697660773929298,0.5938939972065134,1.0
+CR.2,imputed,20,all horizons,levels and changes,school first,11,42,0.17607509104172572,-0.6246326910758314,0.796302417411953,0.6082543926099373,1.0
+CR.3,reported,10,per horizon,baseline,ECI first,49,315,-0.09670211876049421,-0.2215624969249466,0.03127796305121456,0.1350006708164381,1.0
+CR.3,reported,10,per horizon,baseline,school first,49,315,-0.016792424728031767,-0.15337594935405147,0.12042069281793034,0.8074721190980434,1.0
+CR.3,reported,10,per horizon,initial levels,ECI first,49,315,-0.12363150079210965,-0.26561627850999037,0.023602541891385328,0.09758036171605172,1.0
+CR.3,reported,10,per horizon,initial levels,school first,49,315,-0.041976469362894835,-0.16246250762492814,0.07974295321974251,0.4918393629246651,1.0
+CR.3,reported,10,per horizon,levels and changes,ECI first,49,315,-0.12319505538298303,-0.2409211684626812,-0.0018962600504950776,0.04667673197552232,1.0
+CR.3,reported,10,per horizon,levels and changes,school first,49,315,-0.03735121640391488,-0.15500084648721443,0.08134304088439111,0.5304128926253641,1.0
+CR.3,reported,10,all horizons,baseline,ECI first,8,24,,,,,
+CR.3,reported,10,all horizons,baseline,school first,8,24,,,,,
+CR.3,reported,10,all horizons,initial levels,ECI first,8,24,,,,,
+CR.3,reported,10,all horizons,initial levels,school first,8,24,,,,,
+CR.3,reported,10,all horizons,levels and changes,ECI first,8,24,,,,,
+CR.3,reported,10,all horizons,levels and changes,school first,8,24,,,,,
+CR.3,reported,15,per horizon,baseline,ECI first,24,132,0.2726854929981426,0.15060301260340947,0.38657598199186893,0.00015354685542415714,0.006448967927814599
+CR.3,reported,15,per horizon,baseline,school first,24,132,-0.11021269675929833,-0.5271231884219267,0.34946007291427283,0.6347498821308816,1.0
+CR.3,reported,15,per horizon,initial levels,ECI first,24,132,0.30576274377262924,0.13712680962422288,0.4571740160738489,0.0012605623098471156,0.05294361701357886
+CR.3,reported,15,per horizon,initial levels,school first,24,132,-0.11315918600693241,-0.49456825481450284,0.3047956638648598,0.5884871696887071,1.0
+CR.3,reported,15,per horizon,levels and changes,ECI first,24,132,0.2914790459163247,0.12296086512843427,0.4436591166980784,0.0018526653193356652,0.07781194341209793
+CR.3,reported,15,per horizon,levels and changes,school first,24,132,-0.0515499426275193,-0.41046730068361065,0.3211974374851447,0.7838484990253454,1.0
+CR.3,reported,15,all horizons,baseline,ECI first,8,24,,,,,
+CR.3,reported,15,all horizons,baseline,school first,8,24,,,,,
+CR.3,reported,15,all horizons,initial levels,ECI first,8,24,,,,,
+CR.3,reported,15,all horizons,initial levels,school first,8,24,,,,,
+CR.3,reported,15,all horizons,levels and changes,ECI first,8,24,,,,,
+CR.3,reported,15,all horizons,levels and changes,school first,8,24,,,,,
+CR.3,reported,20,per horizon,baseline,ECI first,9,30,,,,,
+CR.3,reported,20,per horizon,baseline,school first,9,30,,,,,
+CR.3,reported,20,per horizon,initial levels,ECI first,9,30,,,,,
+CR.3,reported,20,per horizon,initial levels,school first,9,30,,,,,
+CR.3,reported,20,per horizon,levels and changes,ECI first,9,30,,,,,
+CR.3,reported,20,per horizon,levels and changes,school first,9,30,,,,,
+CR.3,reported,20,all horizons,baseline,ECI first,8,24,,,,,
+CR.3,reported,20,all horizons,baseline,school first,8,24,,,,,
+CR.3,reported,20,all horizons,initial levels,ECI first,8,24,,,,,
+CR.3,reported,20,all horizons,initial levels,school first,8,24,,,,,
+CR.3,reported,20,all horizons,levels and changes,ECI first,8,24,,,,,
+CR.3,reported,20,all horizons,levels and changes,school first,8,24,,,,,
+CR.3,imputed,10,per horizon,baseline,ECI first,101,809,-0.044535103877108205,-0.16743280123661322,0.07972551848938034,0.47642914379079515,1.0
+CR.3,imputed,10,per horizon,baseline,school first,101,809,-0.015722747907377904,-0.10455294718386172,0.07335633836732398,0.7260709204619741,1.0
+CR.3,imputed,10,per horizon,initial levels,ECI first,101,809,-0.046829423108542906,-0.16937600455733126,0.07714319014419256,0.45303011703271,1.0
+CR.3,imputed,10,per horizon,initial levels,school first,101,809,-0.024781309851199997,-0.10843437637325039,0.05922024660666646,0.5580224502950024,1.0
+CR.3,imputed,10,per horizon,levels and changes,ECI first,101,809,-0.04623567735411628,-0.16774253286855684,0.0766549231774607,0.45461041600908647,1.0
+CR.3,imputed,10,per horizon,levels and changes,school first,101,809,-0.023462801357018923,-0.10606199396058598,0.059457970590104194,0.5741468924240407,1.0
+CR.3,imputed,10,all horizons,baseline,ECI first,16,57,0.09756454731459573,-0.2868499324151405,0.4549163053416826,0.5909832589893979,1.0
+CR.3,imputed,10,all horizons,baseline,school first,16,57,-0.3339074993782806,-0.6887852098573745,0.150059570449248,0.14372758919234951,1.0
+CR.3,imputed,10,all horizons,initial levels,ECI first,16,57,0.11346897595811778,-0.3965633528000992,0.569973673173586,0.6440307209409277,1.0
+CR.3,imputed,10,all horizons,initial levels,school first,16,57,-0.27932813464153466,-0.740870182207078,0.3614034018847818,0.3529604673977992,1.0
+CR.3,imputed,10,all horizons,levels and changes,ECI first,16,57,0.1041902053180097,-0.43804640922328136,0.5908364677758435,0.693997219360331,1.0
+CR.3,imputed,10,all horizons,levels and changes,school first,16,57,-0.24118472048797002,-0.6843768326319605,0.33214537038760006,0.3652055052816474,1.0
+CR.3,imputed,15,per horizon,baseline,ECI first,65,341,0.12442030195093845,-0.045318928685350014,0.28717692270515804,0.14565574582046242,1.0
+CR.3,imputed,15,per horizon,baseline,school first,65,341,0.045529880157330845,-0.21011298856844257,0.2953452715718013,0.7256762711260988,1.0
+CR.3,imputed,15,per horizon,initial levels,ECI first,65,341,0.11260369296882565,-0.05318283336215562,0.2723493048599303,0.1767957763414784,1.0
+CR.3,imputed,15,per horizon,initial levels,school first,65,341,0.030902744168748508,-0.21544926979699786,0.2735566015201561,0.8050624780761446,1.0
+CR.3,imputed,15,per horizon,levels and changes,ECI first,65,341,0.09964200172706712,-0.07004040551718645,0.2637204587027721,0.24185519665104063,1.0
+CR.3,imputed,15,per horizon,levels and changes,school first,65,341,0.05123519793273654,-0.1640982433968547,0.2619078486088133,0.6371721289063084,1.0
+CR.3,imputed,15,all horizons,baseline,ECI first,16,57,-0.17669382640814787,-0.5904812288511384,0.3106537205057708,0.43083798455735567,1.0
+CR.3,imputed,15,all horizons,baseline,school first,16,57,0.3898797722706992,-0.19337591963270445,0.7695235114015407,0.1536720615617785,1.0
+CR.3,imputed,15,all horizons,initial levels,ECI first,16,57,-0.24468189791282038,-0.675402881464946,0.31051548221271397,0.3273338025838944,1.0
+CR.3,imputed,15,all horizons,initial levels,school first,16,57,0.3568113567760389,-0.335427865831452,0.7988356685591945,0.26702293252706466,1.0
+CR.3,imputed,15,all horizons,levels and changes,ECI first,16,57,-0.21413772283030783,-0.680778702344582,0.3761401771646544,0.4231744072352501,1.0
+CR.3,imputed,15,all horizons,levels and changes,school first,16,57,0.299517475911805,-0.27880582007237376,0.718416944829643,0.2539356636027051,1.0
+CR.3,imputed,20,per horizon,baseline,ECI first,16,57,0.14435225289588643,-0.22293304951123388,0.4757493999130676,0.4088300403093118,1.0
+CR.3,imputed,20,per horizon,baseline,school first,16,57,-0.009253530919739567,-0.49410784482610903,0.4799912644073433,0.9680047329095876,1.0
+CR.3,imputed,20,per horizon,initial levels,ECI first,16,57,0.15428215599160203,-0.34797847582068925,0.5877293092001679,0.5275349959049705,1.0
+CR.3,imputed,20,per horizon,initial levels,school first,16,57,-0.03463059414715266,-0.5589989434299755,0.5095243064363626,0.8959383169892959,1.0
+CR.3,imputed,20,per horizon,levels and changes,ECI first,16,57,0.040286763722070774,-0.5212323758698245,0.5774626352824489,0.8899885462057545,1.0
+CR.3,imputed,20,per horizon,levels and changes,school first,16,57,-0.012611866913115758,-0.5746510658498107,0.5575110955027625,0.9644357437878944,1.0
+CR.3,imputed,20,all horizons,baseline,ECI first,16,57,0.14435225289588643,-0.22293304951123388,0.4757493999130676,0.4088300403093118,1.0
+CR.3,imputed,20,all horizons,baseline,school first,16,57,-0.009253530919739567,-0.49410784482610903,0.4799912644073433,0.9680047329095876,1.0
+CR.3,imputed,20,all horizons,initial levels,ECI first,16,57,0.15428215599160203,-0.34797847582068925,0.5877293092001679,0.5275349959049705,1.0
+CR.3,imputed,20,all horizons,initial levels,school first,16,57,-0.03463059414715266,-0.5589989434299755,0.5095243064363626,0.8959383169892959,1.0
+CR.3,imputed,20,all horizons,levels and changes,ECI first,16,57,0.040286763722070774,-0.5212323758698245,0.5774626352824489,0.8899885462057545,1.0
+CR.3,imputed,20,all horizons,levels and changes,school first,16,57,-0.012611866913115758,-0.5746510658498107,0.5575110955027625,0.9644357437878944,1.0
+tertiary GER,source,10,per horizon,baseline,ECI first,47,427,-0.06333248020519393,-0.3083842578629541,0.18960186335719925,0.6195085268970415,1.0
+tertiary GER,source,10,per horizon,baseline,school first,47,427,0.08727487788516693,0.010099405589289344,0.1634167731106249,0.027576711407634652,1.0
+tertiary GER,source,10,per horizon,initial levels,ECI first,47,427,-0.06706935176365575,-0.30290438349516935,0.17650590493756652,0.5845444369491164,1.0
+tertiary GER,source,10,per horizon,initial levels,school first,47,427,0.06088944195676653,-0.011950397465915086,0.13308648484239907,0.0991552376484672,1.0
+tertiary GER,source,10,per horizon,levels and changes,ECI first,47,427,-0.07698731099945709,-0.31615665627614864,0.17138305877828147,0.5379746830319656,1.0
+tertiary GER,source,10,per horizon,levels and changes,school first,47,427,0.11929524124756642,0.02885101175408804,0.20780199885502512,0.010964249149383832,0.4495342151247371
+tertiary GER,source,10,all horizons,baseline,ECI first,25,86,-0.23471828503880696,-0.5831004019964362,0.18658191065947588,0.2600890560173021,1.0
+tertiary GER,source,10,all horizons,baseline,school first,25,86,0.11127912819942631,-0.2133092465667293,0.4137435640204798,0.4892401037758902,1.0
+tertiary GER,source,10,all horizons,initial levels,ECI first,25,86,-0.2876999191459237,-0.6020644717068792,0.10388937259347326,0.1399952420806117,1.0
+tertiary GER,source,10,all horizons,initial levels,school first,25,86,0.009401663652572835,-0.44170571009483917,0.45671445196086863,0.9683348828783003,1.0
+tertiary GER,source,10,all horizons,levels and changes,ECI first,25,86,-0.2927086745300756,-0.5998562512492466,0.089629028394766,0.12492306545478855,1.0
+tertiary GER,source,10,all horizons,levels and changes,school first,25,86,-0.007945979749148875,-0.37597003116398325,0.3622433060651783,0.9665839973284314,1.0
+tertiary GER,source,15,per horizon,baseline,ECI first,42,257,0.1990878114568253,-0.1006453614095669,0.46568979921940035,0.18571943157962809,1.0
+tertiary GER,source,15,per horizon,baseline,school first,42,257,0.01768917221686641,-0.14716623802768952,0.18158837207091974,0.8305905739967422,1.0
+tertiary GER,source,15,per horizon,initial levels,ECI first,42,257,0.17990584156255746,-0.09493885076296153,0.4292658979886885,0.1923271951296948,1.0
+tertiary GER,source,15,per horizon,initial levels,school first,42,257,0.10002250061599857,-0.08429458781923649,0.2777213169331382,0.27929217857654537,1.0
+tertiary GER,source,15,per horizon,levels and changes,ECI first,42,257,0.18142727412887893,-0.09146228951024041,0.4289709731161548,0.18556655827901347,1.0
+tertiary GER,source,15,per horizon,levels and changes,school first,42,257,0.12020612629675759,-0.07831173924330258,0.3095546283026659,0.22785850065451557,1.0
+tertiary GER,source,15,all horizons,baseline,ECI first,25,86,0.15227896064470298,-0.3082763236535944,0.5550046199208118,0.5086742395645794,1.0
+tertiary GER,source,15,all horizons,baseline,school first,25,86,-0.007769902642395547,-0.5746203035353135,0.5641184207232472,0.9804191191806169,1.0
+tertiary GER,source,15,all horizons,initial levels,ECI first,25,86,0.15638042285818357,-0.21043165137943054,0.4845944159872736,0.3894737435368216,1.0
+tertiary GER,source,15,all horizons,initial levels,school first,25,86,0.0029954766836519527,-0.5851781840430587,0.5891038365583536,0.9927496324904441,1.0
+tertiary GER,source,15,all horizons,levels and changes,ECI first,25,86,0.16910436724792882,-0.17323865081819595,0.4749884926455833,0.31825545892624035,1.0
+tertiary GER,source,15,all horizons,levels and changes,school first,25,86,0.008345101434566468,-0.5180909699039513,0.5301957045271836,0.9766382833266031,1.0
+tertiary GER,source,20,per horizon,baseline,ECI first,29,98,0.04252996840211511,-0.18028914094425486,0.26119717277898374,0.7011635652682129,1.0
+tertiary GER,source,20,per horizon,baseline,school first,29,98,-0.12820256915770892,-0.38567461112489304,0.14779448849730203,0.3499584575083903,1.0
+tertiary GER,source,20,per horizon,initial levels,ECI first,29,98,0.06925045649038841,-0.1004458063470082,0.23503157564251792,0.41076107008809715,1.0
+tertiary GER,source,20,per horizon,initial levels,school first,29,98,-0.13633127016935304,-0.44649822502968967,0.20308395360010084,0.41972562914635525,1.0
+tertiary GER,source,20,per horizon,levels and changes,ECI first,29,98,0.02729965438459229,-0.1203577217850911,0.173775264813211,0.7087963048578894,1.0
+tertiary GER,source,20,per horizon,levels and changes,school first,29,98,-0.1267027579041877,-0.4259638924761777,0.19754901162592634,0.43238548763186957,1.0
+tertiary GER,source,20,all horizons,baseline,ECI first,25,86,0.049166458547700936,-0.21943395278892688,0.3108387647889895,0.7124207005062317,1.0
+tertiary GER,source,20,all horizons,baseline,school first,25,86,-0.15532585307651867,-0.4488095229942711,0.16840216886301587,0.3322797964412164,1.0
+tertiary GER,source,20,all horizons,initial levels,ECI first,25,86,0.10062522111272243,-0.06582885039417115,0.26163060997995424,0.223843111037729,1.0
+tertiary GER,source,20,all horizons,initial levels,school first,25,86,-0.18598935430066107,-0.5415676163115536,0.2260397315763377,0.362280561736839,1.0
+tertiary GER,source,20,all horizons,levels and changes,ECI first,25,86,0.05737983579744811,-0.11081829711589333,0.22238250646331081,0.4890101738820667,1.0
+tertiary GER,source,20,all horizons,levels and changes,school first,25,86,-0.17412088293796235,-0.5215280456213326,0.22280895195644443,0.37603184252549704,1.0
