@@ -1,0 +1,21 @@
+# Leads 11–19
+
+Historical replay reads the archived estimates. Additional checks use those same summaries. The CSV contains the selected rows and calculations. The separate country-record and paired-rank tests use the underlying records available elsewhere in this repository.
+
+**11 Fees.** Replay recovered 12.44 and 25.26 points. Date exceedances were 0 and 0, country exceedances 5 and 2, each out of 10,000. Add-one probabilities matched. The largest four-test Bonferroni probability was .0024 and rose to .0028 with one extra exceedance. The replay uses archived exceedance counts. It does not independently reconstruct event assignment.
+
+**12 Wealth.** Replay found 59 primary gaps narrowing, 45 upper gaps widening and 29 both among 79 systems. Median contrasts were 8.83, 8.43 with stable grades and 6.79 with stable grades and ages. Two-point cell errors gave −6.07 to 22.91 overall. The largest tested error retaining a positive lower bound was 1 point overall and with stable grades, 0.5 with stable grades and ages, 5 in South-Eastern Asia, 2 in Sub-Saharan Africa and none in Latin America and the Caribbean. The companion country-record script uses the available country contrasts and grade histories. Survey sampling and measurement error remain relevant.
+
+**13 Employers.** Three-year training slopes were .045 [.002, .087] across 100 systems and .061 [−.011, .133] with system effects across 57. Zero of 37 estimable employer intervals with system effects excluded zero. The separate employer_repeat.csv archive contains eight estimable repeat-survey comparisons in each direction; zero pass Holm. Hiring requirements are absent.
+
+**14 Electricity.** The main matched tertiary estimate was 1.10 [.56, 1.64] across 128 pairs, adjusted p=.0013 across eight. Across 72 slots, counting 17 unavailable tests as p=1, only this specification passed among the six tertiary electricity rows (p=.0117). Four estimates were positive, including .58 within regions. The country-year estimate was −1.98. Identical pairs yielded one pair and no estimate. The separate disjoint-country test uses the archived pair identities.
+
+**15 Spending.** Main pooled medians fell from 1.41 during divergence to .41 later, with 8 and 7 positive pairs of 11. All six matching and overlap settings showed smaller later medians, with 3–11 pairs. Later positive counts exceeded during counts only for disjoint priority matches (6 versus 5 of 8). The companion budget_timing_pairs.csv supplies the pair-level changes. The additional disjoint-country results are in country_record_scores.csv.
+
+**16 Tax.** School-first slopes at zero gap were .008 [−.066, .082] reported and .004 [−.035, .043] imputed. All 40 intervals included zero. One of 20 aligned comparisons changed sign, school first at gap 1 with both change settings zero (+.027 to −.005). The summary lacks imputation draws and real receipts needed to measure absolute revenue growth.
+
+**17 Scaling.** Secondary between and within elasticities were .215 and .090, tertiary .567 and .848. Only secondary within crossed zero under normal 1.96 SE bands [−.152, .333]. Holm and BH each selected only concurrent GDP and wage employment across 170 tests, zero of 140 school–economy rows. These summary rows do not give the covariance between slopes.
+
+**18 Export complexity.** Forward ranks were .273 on 132 windows under both methods, .198 on 170 windows and .124 on 341. Reverse ranks were −.110, .008 and .046. Omitting each added region yielded forward .117–.176 and reverse .033–.046. The separate mask_results.csv contains 200 calendar transfers. The mean ECI-first correlation is .178 on surviving true values and .090 after imputation. The corresponding schooling-first estimates are .174 and .040. Actual missing low-income values remain unknown.
+
+**19 Productivity.** Eligible years-first and reverse ranks were .424 [.298, .536] and .225 [.059, .379]. Both samples retained all four schooling-first results and only mean years in reverse under separate eight-test Holm adjustments. Across 134 common systems forward exceeded reverse for lower (.501 vs .049), upper (.491 vs .058), tertiary (.357 vs .139) and years (.431 vs .243). The additional country jackknife in paired_ranks.csv directly tests these differences; lower and upper secondary pass Holm.

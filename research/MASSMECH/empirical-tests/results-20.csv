@@ -1,0 +1,185 @@
+lead,label,measure,value
+20,level all,n,84.0
+20,level all,negative,67.0
+20,level all,positive,6.0
+20,level all,reverse,11.0
+20,level omit gpi_sec,n,72.0
+20,level omit gpi_sec,negative,58.0
+20,level omit gpi_sec,majority,1.0
+20,level omit gpi_ter,n,72.0
+20,level omit gpi_ter,negative,57.0
+20,level omit gpi_ter,majority,1.0
+20,level omit lsc,n,72.0
+20,level omit lsc,negative,58.0
+20,level omit lsc,majority,1.0
+20,level omit mys_total,n,72.0
+20,level omit mys_total,negative,55.0
+20,level omit mys_total,majority,1.0
+20,level omit prm_cmp,n,72.0
+20,level omit prm_cmp,negative,58.0
+20,level omit prm_cmp,majority,1.0
+20,level omit sec,n,72.0
+20,level omit sec,negative,58.0
+20,level omit sec,majority,1.0
+20,level omit ter,n,72.0
+20,level omit ter,negative,58.0
+20,level omit ter,majority,1.0
+20,level common,n,84.0
+20,level common,negative,67.0
+20,level common,positive,6.0
+20,level common,reverse,11.0
+20,change all,n,84.0
+20,change all,negative,3.0
+20,change all,positive,22.0
+20,change all,reverse,59.0
+20,change omit gpi_sec,n,72.0
+20,change omit gpi_sec,negative,3.0
+20,change omit gpi_sec,majority,0.0
+20,change omit gpi_ter,n,72.0
+20,change omit gpi_ter,negative,3.0
+20,change omit gpi_ter,majority,0.0
+20,change omit lsc,n,72.0
+20,change omit lsc,negative,3.0
+20,change omit lsc,majority,0.0
+20,change omit mys_total,n,72.0
+20,change omit mys_total,negative,3.0
+20,change omit mys_total,majority,0.0
+20,change omit prm_cmp,n,72.0
+20,change omit prm_cmp,negative,3.0
+20,change omit prm_cmp,majority,0.0
+20,change omit sec,n,72.0
+20,change omit sec,negative,3.0
+20,change omit sec,majority,0.0
+20,change omit ter,n,72.0
+20,change omit ter,negative,0.0
+20,change omit ter,majority,0.0
+20,change common,n,84.0
+20,change common,negative,3.0
+20,change common,positive,22.0
+20,change common,reverse,59.0
+21,country_decade,n,8.0
+21,country_decade,negative,7.0
+21,country_decade,future_larger,3.0
+21,country_trend_decade,n,8.0
+21,country_trend_decade,negative,3.0
+21,country_trend_decade,future_larger,2.0
+22,A3_tfr_upsec_interaction,b,-0.13096296679488384
+22,A3_tfr_upsec_interaction,abs_t,1.3765794186425553
+22,A3_tfr_upsec_interaction_controls,b,0.1284285390313182
+22,A3_tfr_upsec_interaction_controls,abs_t,1.5333394164837544
+22,A3_placebo_male_upsec,b,0.1788482051390835
+22,A3_placebo_male_upsec,abs_t,2.1013226156610894
+22,A3_placebo_manuf_upsec,b,-0.18906422094468436
+22,A3_placebo_manuf_upsec,abs_t,3.466415885878524
+22,A3_tfr_ter_interaction,b,-0.17990378839411209
+22,A3_tfr_ter_interaction,abs_t,1.4679383826600338
+22,A3_tfr_ter_interaction_controls,b,0.05667763590075578
+22,A3_tfr_ter_interaction_controls,abs_t,0.624746692068335
+22,A3_placebo_male_ter,b,0.11876807890554075
+22,A3_placebo_male_ter,abs_t,1.9208348201877257
+22,A3_placebo_manuf_ter,b,-0.2564512051207004
+22,A3_placebo_manuf_ter,abs_t,6.380948704644327
+22,B1_gap_only,b,-0.14666254446793855
+22,B1_gap_only,abs_t,1.3668554202173049
+22,B1_race,b,0.32602841520634646
+22,B1_race,abs_t,1.869969010308336
+22,B1_race_ctrl,b,0.324432196530103
+22,B1_race_ctrl,abs_t,1.6051376133685318
+23,ac_slope,b,-0.02483882277002522
+23,ac_slope,mde,0.02117300356068041
+23,ac_slope,ratio,1.1731364753630167
+23,var_slope,b,0.07902214199636379
+23,var_slope,mde,0.09461987376428219
+23,var_slope,ratio,0.835153745747161
+23,skew_slope,b,-0.09727614917297926
+23,skew_slope,mde,0.12068703369912934
+23,skew_slope,ratio,0.8060198862413588
+24,all,n,38.0
+24,all,countries,25.0
+24,all,runs,9.0
+24,all,run_countries,7.0
+24,all,maximum,1.83
+24,all,replacement,0.0
+24,first,n,25.0
+24,first,countries,25.0
+24,first,runs,7.0
+24,first,run_countries,7.0
+24,first,maximum,1.83
+24,first,replacement,0.0
+25,dates,exact,15.0
+25,dates,late,9.0
+25,all,n,21.0
+25,all,train,40.0
+25,all,order,7.787850560533174
+25,all,baseline,7.519288618540062
+25,all,persistence,11.300171328128055
+25,all,trend,9.483451343606458
+25,on time,n,19.0
+25,on time,train,33.0
+25,on time,order,8.385475889977911
+25,on time,baseline,7.965469878524181
+25,on time,persistence,11.76623020482451
+25,on time,trend,10.11585020774033
+25,exact,n,7.0
+25,exact,train,8.0
+25,exact,order,6.409762722089846
+25,exact,baseline,6.444832841612294
+25,exact,persistence,9.588762349724258
+25,exact,trend,6.235278267510309
+26,all,n,12.0
+26,all,positive,2.0
+26,all,majority,2.0
+26,all,both,2.0
+26,passed,n,3.0
+26,passed,positive,2.0
+26,passed,majority,2.0
+26,passed,both,2.0
+26,time,n,388.0
+26,time,missing,476.0
+26,time,median,-1.0146998730228658
+26,time,positive,1.0
+27,2000 NERT.2.CP,gap,62.75513122052281
+27,2005 NERT.2.CP,gap,60.7003351562588
+27,2010 NERT.2.CP,gap,0.875478143325509
+27,2014 NERT.2.CP,gap,-0.6947721507877418
+27,2021-22 NERT.2.CP,gap,-5.434406097360522
+27,all,n,5.0
+27,all,missing,0.0
+27,all,median,5.434406097360522
+27,all,maximum,62.75513122052281
+27,omit 2005,n,4.0
+27,omit 2005,missing,0.0
+27,omit 2005,median,3.1549421203430157
+27,omit 2005,maximum,62.75513122052281
+28,draws,complete,400.0
+28,draws,expected,400.0
+28,legacy all eligible CR0 trend_0,BH,35.0
+28,legacy all eligible CR0 trend_0,BY,0.0
+28,legacy all eligible CR0 trend_1,BH,35.0
+28,legacy all eligible CR0 trend_1,BY,0.0
+28,legacy all eligible CR0 both_FE_and_trend,BH,0.0
+28,legacy all eligible CR0 both_FE_and_trend,BY,0.0
+28,legacy paired CR0 trend_0,BH,35.0
+28,legacy paired CR0 trend_0,BY,0.0
+28,legacy paired CR0 trend_1,BH,35.0
+28,legacy paired CR0 trend_1,BY,0.0
+28,legacy paired CR0 both_FE_and_trend,BH,0.0
+28,legacy paired CR0 both_FE_and_trend,BY,0.0
+28,joint paired CR0 trend_0,BH,19.0
+28,joint paired CR0 trend_0,BY,0.0
+28,joint paired CR0 trend_1,BH,28.0
+28,joint paired CR0 trend_1,BY,0.0
+28,joint paired CR0 both_FE_and_trend,BH,0.0
+28,joint paired CR0 both_FE_and_trend,BY,0.0
+28,joint paired CR1 t trend_0,BH,23.0
+28,joint paired CR1 t trend_0,BY,0.0
+28,joint paired CR1 t trend_1,BH,22.0
+28,joint paired CR1 t trend_1,BY,0.0
+28,joint paired CR1 t both_FE_and_trend,BH,0.0
+28,joint paired CR1 t both_FE_and_trend,BY,0.0
+28,joint all eligible CR1 t trend_0,BH,23.0
+28,joint all eligible CR1 t trend_0,BY,0.0
+28,joint all eligible CR1 t trend_1,BH,22.0
+28,joint all eligible CR1 t trend_1,BY,0.0
+28,joint all eligible CR1 t both_FE_and_trend,BH,0.0
+28,joint all eligible CR1 t both_FE_and_trend,BY,0.0
