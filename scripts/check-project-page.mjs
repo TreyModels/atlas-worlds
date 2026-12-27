@@ -54,7 +54,11 @@ try {
   assert.ok((await explorerLink.innerText()).includes('pupil placement'))
   const study = await open(browser, new URL(await explorerLink.getAttribute('href'), await gz.page.evaluate(() => document.baseURI)).pathname)
   for (const page of [gz.page, study.page]) {
-    assert.equal(await page.locator('a[href$=".docx"]').count(), 3, 'three study papers')
+    for (const extension of ['pdf', 'docx']) {
+      const papers = page.locator(`a[href*="papers/Menefee-2026"][href$=".${extension}"]`)
+      assert.equal(await papers.count(), 3, `three study papers in ${extension}`)
+    }
+    assert.equal(await page.locator('a[href$="Guangzhou-LaTeX-and-Python.zip"]').count(), 1, 'manuscripts and charts')
     for (const tail of ['EXPERIMENTAL-HISTORY.md', 'placement.csv', '/tree/main/research/guangzhou-dec26-revision']) {
       assert.equal(await page.locator(`a[href$="${tail}"]`).count(), 1, `study resource ${tail}`)
     }

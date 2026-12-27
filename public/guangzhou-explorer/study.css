@@ -26,8 +26,9 @@ p { max-width: 75ch; }
 .lead { font-size: clamp(1.16rem, 3vw, 1.45rem); line-height: 1.4; font-family: Georgia, "Songti SC", serif; }
 section { border-top: 1px solid #bdcec4; margin-top: 2.1rem; padding-top: 1.4rem; }
 .papers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; list-style: none; margin: 0; padding: 0; }
-.papers li { border-left: 3px solid #82aba3; padding-left: .85rem; }
-.papers a { font-weight: 650; }
+.papers li { display: flex; flex-direction: column; border-left: 3px solid #82aba3; padding-left: .85rem; }
+.papers .formats { display: flex; gap: 1.15rem; margin-top: auto; padding-top: .4rem; }
+.papers a { display: inline-block; padding-block: .35rem; font-weight: 650; }
 .papers p { color: #475e57; font-size: .94rem; margin: .4rem 0 0; }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 caption { font-weight: bold; text-align: left; padding-bottom: .3rem; }
