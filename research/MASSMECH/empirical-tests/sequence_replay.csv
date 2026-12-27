@@ -1,0 +1,13 @@
+start,window,sequence,dated_systems,strict_order,order_allowing_ties
+1820,10,pri-fertility,92,87,90
+1820,10,pri-sec-ter,66,57,63
+1820,15,pri-fertility,87,85,85
+1820,15,pri-sec-ter,69,67,68
+1820,20,pri-fertility,83,83,83
+1820,20,pri-sec-ter,67,63,66
+1950,10,pri-fertility,50,26,34
+1950,10,pri-sec-ter,18,6,9
+1950,15,pri-fertility,35,12,16
+1950,15,pri-sec-ter,8,1,2
+1950,20,pri-fertility,24,11,14
+1950,20,pri-sec-ter,7,0,1

@@ -9,6 +9,8 @@ import argparse
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--extended", type=Path, help="Directory with additional country-year outcomes and outputs")
+parser.add_argument("--append-productivity", type=Path, metavar="OUTPUT_CSV",
+                    help="Extend the saved matrix with log real GDP per employed person and recompute family adjustment")
 args = parser.parse_args()
 
 here=Path(__file__).resolve().parent
@@ -89,15 +91,31 @@ if args.extended:
     econ = {'eci_sitc': econ['eci_sitc']}
     for key, frame in extra.groupby('outcome'):
         econ[key] = aligned(frame.pivot(index='code', columns='year', values='value'))
+original_economy = econ
+worker_key = 'log_real_gdp_per_employed_person'
+if args.append_productivity:
+    source = here.parents[1]/'outcome-matrix/productivity/productivity.csv.gz'
+    worker = pd.read_csv(source).pivot(index='code', columns='year', values='productivity')
+    econ = {worker_key: np.log(aligned(worker.where(worker > 0)))}
 for key,e in econ.items():
     for stage in ('CR.1','CR.2','CR.3'):
-        imp,obs=school(stage,key if key=="eci_sitc" or not args.extended else "chart")
+        imp,obs=school(stage,"chart" if key==worker_key or (args.extended and key!="eci_sitc") else key)
         for label,s in [('imputed',imp),('reported',obs)]:
             run(s,e,stage,key,label)
     run(ter,e,'GER.5T8',key,'unflagged')
 for a,b in ([] if args.extended else combinations(econ,2)):
     run(econ[a],econ[b],a,b,'source')
+if args.append_productivity and not args.extended:
+    for key, series in original_economy.items():
+        run(series, econ[worker_key], key, worker_key, 'source')
 d=pd.DataFrame(rows)
 dest = args.extended or here
-d.to_csv(dest/'matrix.csv',index=False)
-subprocess.run(['Rscript',str(here/'intervals.R'),str(dest/'matrix.csv')],check=True)
+path = dest/'matrix.csv'
+if args.append_productivity:
+    old = pd.read_csv(path)
+    path = args.append_productivity
+    if path.resolve() == (dest/'matrix.csv').resolve():
+        raise ValueError("Choose a separate output file for the expanded family")
+    d = pd.concat([old, d], ignore_index=True)
+d.to_csv(path,index=False)
+subprocess.run(['Rscript',str(here/'intervals.R'),str(path)],check=True)

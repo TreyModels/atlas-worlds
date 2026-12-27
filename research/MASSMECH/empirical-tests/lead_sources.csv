@@ -1,0 +1,48 @@
+lead,claim,source,unit,count
+1,Schooling before industrial employment.,https://github.com/TreyModels/atlas-worlds/blob/bd782be4d15c834f054b1ecc650e54565f6b292f/research/records/2026-11-25-e6e8-sequencing/results/e6_summary.csv,saved rows,16
+2,Schooling before fertility decline.,https://github.com/TreyModels/atlas-worlds/blob/8caaeac5db423659a3c781bbf20118b5e129f8ee/research/records/2026-11-23-subsistence-v2/results/sequencing.json,top-level JSON entries,7
+2,Schooling before fertility decline.,research/overnight-research-2026-12-23/education-onset/history/episodes.csv,saved rows,666
+3,A sequence across school levels survived.,research/overnight-research-2026-12-23/comparative-transitions-dec26/historical_country_transitions.csv,saved rows,1998
+3,A sequence across school levels survived.,research/overnight-research-2026-12-23/education-onset/history/episodes.csv,saved rows,666
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/all_primary_pri_80_paired.csv,saved rows,17
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/all_primary_pri_90_paired.csv,saved rows,30
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/history_pri_80_paired.csv,saved rows,14
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/history_pri_90_paired.csv,saved rows,16
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/history_sec_80_paired.csv,saved rows,17
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/history_sec_90_paired.csv,saved rows,4
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/modern_pri_80_paired.csv,saved rows,9
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/modern_pri_90_paired.csv,saved rows,16
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/modern_sec_80_paired.csv,saved rows,2
+4,The last ten points.,research/overnight-research-2026-12-23/education-onset/nonlinear/modern_sec_90_paired.csv,saved rows,3
+5,State action before take-off.,research/overnight-research-2026-12-23/surplus-actors-dec26/state_summary.csv,saved rows,48
+5,State action before take-off.,research/overnight-research-2026-12-23/surplus-actors-dec26/origin_coverage.csv,saved rows,9
+6,Timing survived a narrower test.,research/overnight-research-2026-12-23/mass-schooling-figures/overnight-matrices/luna-capacity/results.csv,saved rows,96
+7,The direction contrast is less precise.,research/overnight-research-2026-12-23/mass-schooling-figures/direction-111/gap_contrasts.csv,saved rows,6
+8,Frozen Canadian test.,research/overnight-research-2026-12-23/mass-schooling-figures/frozen-canada/score.csv,saved rows,6
+9,Rolls versus new entrants.,research/overnight-research-2026-12-23/mass-schooling-figures/upper-tertiary-direction/estimates.csv,saved rows,152
+10,Frozen admissions check.,research/overnight-research-2026-12-23/mass-schooling-figures/entry-validation/systems.csv,saved rows,173
+10,Frozen admissions check.,research/overnight-research-2026-12-23/mass-schooling-figures/entry-validation/matched_registers.csv,saved rows,19
+11,Fees.,https://github.com/TreyModels/atlas-worlds/blob/fb8b67e7b8e659546b3421e1d0ba8d3f42ecac10/research/records/2026-11-25-e8-fisher-ri/results/e8_ri_summary.csv,saved rows,4
+12,Wealth.,research/overnight-research-2026-12-23/global-history-dec26/wealth_joint.csv,saved rows,6
+12,Wealth.,research/overnight-research-2026-12-23/wealth-definition-audit-dec26/grade_summary.csv,saved rows,36
+12,Wealth.,research/overnight-research-2026-12-23/wealth-definition-audit-dec26/error_bounds.csv,saved rows,180
+13,Employers.,research/overnight-research-2026-12-23/surplus-actors-dec26/modern_estimates.csv,saved rows,376
+14,Electricity.,research/overnight-research-2026-12-23/mass-schooling-figures/overnight-matrices/luna-service-reach/results.csv,saved rows,72
+15,Growth after spending.,research/overnight-research-2026-12-23/spending-growth-dec26/summary.csv,saved rows,84
+16,Tax returns.,research/overnight-research-2026-12-23/mass-schooling-figures/overnight-matrices/luna-joint-fiscal/results.csv,saved rows,40
+17,Scaling.,https://github.com/TreyModels/atlas-worlds/blob/fd691a6cf317ebc433441445bbba57a213cc7118/research/records/2026-11-23-scaling/results/consolidated_verdicts.csv,saved rows,39
+17,Scaling.,research/overnight-research-2026-12-23/mass-schooling-figures/overnight-matrices/luna-macro/matrix.csv,saved rows,170
+18,Export complexity.,research/overnight-research-2026-12-23/mass-schooling-figures/outcome-matrix/eci-support/estimates.csv,saved rows,52
+19,Output per worker survived.,research/overnight-research-2026-12-23/mass-schooling-figures/outcome-matrix/productivity/results.csv,saved rows,16
+20,Levels and changes.,https://github.com/TreyModels/atlas-worlds/blob/161b5631850cd9b41a0a5e98e45086c4806ea98e/research/records/2026-11-23-corr-rebuild/data/results_part1.json,top-level JSON entries,5
+20,Levels and changes.,research/overnight-research-2026-12-23/historical/specification_battery/disjoint_eras.json,top-level JSON entries,5
+21,A frozen placebo.,https://github.com/TreyModels/atlas-worlds/blob/e9265753f18e593ad4410b481615db9b49bcfbe6/research/records/2026-11-25-e11-fertility-audit/results/e11_ladder.csv,saved rows,288
+22,Care and credentials.,https://github.com/TreyModels/atlas-worlds/blob/e626cb87d35e47571e0ec1f6aecc40683d0ed585/research/records/2026-11-23-care-credential/results/results_care_cred.json,top-level JSON entries,3
+22,Care and credentials.,https://github.com/TreyModels/atlas-worlds/blob/e626cb87d35e47571e0ec1f6aecc40683d0ed585/research/records/2026-11-23-care-credential/results/results_B_clean.json,top-level JSON entries,6
+23,Early warning.,https://github.com/TreyModels/atlas-worlds/blob/7e64f61cc74616b6ee8a54d85db2fa0ea1aae5c3/research/records/2026-11-23-early-warning/results/ews_results.json,top-level JSON entries,4
+24,A threshold with exceptions.,https://github.com/TreyModels/atlas-worlds/blob/63691a281b4ca98c6668a0a58e0058a07435b955/research/records/2026-11-23-policy-foreclosure/results/A2_longrun.json,top-level JSON entries,38
+25,Exposure.,https://github.com/TreyModels/atlas-worlds/blob/f592baef447a2447d5d9e8242265d895c7eb56c5/research/records/2026-11-24-masseng-staging-x2/results_x4.json,top-level JSON entries,14
+26,Forecasting across countries versus years.,https://github.com/TreyModels/atlas-worlds/blob/b563cf1533644a601e780c1e58a53afe3fafca71/research/records/2026-11-25-observed-core/results/verdicts.csv,saved rows,12
+27,Cambodia.,research/overnight-research-2026-12-23/survey-attendance/comparison.csv,saved rows,57
+28,The grouping claim.,https://github.com/TreyModels/atlas-worlds/blob/1152cec669e9de6db03d2b326fc95e8e2fda05de/research/records/2026-11-23-grouping-multiverse-400/results/headline.json,top-level JSON entries,31
+28,The grouping claim.,research/overnight-research-2026-12-23/historical/grouping_full/summary_outcomes_final.json,top-level JSON entries,10
