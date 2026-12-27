@@ -1,0 +1,93 @@
+subject.label,mode,direction,tested,holm_hits,bh_hits,tables
+Child labour,imputed,labour_first,48,0.0,0.0,11
+Child labour,imputed,school_first,48,0.0,0.0,11
+Child labour,observed,labour_first,48,0.0,0.0,11
+Child labour,observed,school_first,48,0.0,0.0,11
+Earnings and income,imputed,labour_first,3202,0.0,0.0,60
+Earnings and income,imputed,school_first,3202,0.0,0.0,60
+Earnings and income,observed,labour_first,2487,0.0,2.0,60
+Earnings and income,observed,school_first,2487,0.0,3.0,60
+Employees,imputed,labour_first,26485,0.0,0.0,51
+Employees,imputed,school_first,26485,0.0,0.0,51
+Employees,observed,labour_first,17687,0.0,48.0,51
+Employees,observed,school_first,17687,1.0,164.0,51
+Employment,imputed,labour_first,56439,0.0,0.0,123
+Employment,imputed,school_first,56439,0.0,0.0,123
+Employment,observed,labour_first,36047,1.0,122.0,123
+Employment,observed,school_first,36047,2.0,225.0,123
+Hours of work,imputed,labour_first,33649,0.0,0.0,69
+Hours of work,imputed,school_first,33649,0.0,0.0,69
+Hours of work,observed,labour_first,23605,0.0,65.0,69
+Hours of work,observed,school_first,23605,0.0,26.0,69
+Industrial relations,imputed,labour_first,32,0.0,0.0,6
+Industrial relations,imputed,school_first,32,0.0,0.0,6
+Industrial relations,observed,labour_first,3,0.0,0.0,6
+Industrial relations,observed,school_first,3,0.0,0.0,6
+Informal economy,imputed,labour_first,41956,0.0,0.0,196
+Informal economy,imputed,school_first,41956,0.0,1.0,196
+Informal economy,observed,labour_first,25206,0.0,3.0,196
+Informal economy,observed,school_first,25206,1.0,19.0,196
+International migrant stock,imputed,labour_first,7752,0.0,0.0,40
+International migrant stock,imputed,school_first,7752,0.0,0.0,40
+International migrant stock,observed,labour_first,7206,0.0,48.0,40
+International migrant stock,observed,school_first,7206,0.0,28.0,40
+Labour cost,imputed,labour_first,8,0.0,0.0,2
+Labour cost,imputed,school_first,8,0.0,0.0,2
+Labour cost,observed,labour_first,0,0.0,0.0,2
+Labour cost,observed,school_first,0,0.0,0.0,2
+Labour force,imputed,labour_first,17510,0.0,0.0,43
+Labour force,imputed,school_first,17510,0.0,0.0,43
+Labour force,observed,labour_first,11122,1.0,83.0,43
+Labour force,observed,school_first,11122,0.0,98.0,43
+Labour inspection,imputed,labour_first,0,0.0,0.0,5
+Labour inspection,imputed,school_first,0,0.0,0.0,5
+Labour inspection,observed,labour_first,0,0.0,0.0,5
+Labour inspection,observed,school_first,0,0.0,0.0,5
+Labour productivity,imputed,labour_first,24,0.0,0.0,6
+Labour productivity,imputed,school_first,24,0.0,0.0,6
+Labour productivity,observed,labour_first,24,0.0,0.0,6
+Labour productivity,observed,school_first,24,0.0,0.0,6
+Occupational injuries,imputed,labour_first,133,0.0,0.0,16
+Occupational injuries,imputed,school_first,133,0.0,0.0,16
+Occupational injuries,observed,labour_first,30,0.0,0.0,16
+Occupational injuries,observed,school_first,30,0.0,0.0,16
+Paid care workers,imputed,labour_first,572,0.0,0.0,24
+Paid care workers,imputed,school_first,572,0.0,0.0,24
+Paid care workers,observed,labour_first,119,0.0,0.0,24
+Paid care workers,observed,school_first,119,0.0,1.0,24
+Population,imputed,labour_first,12629,0.0,0.0,36
+Population,imputed,school_first,12629,3.0,3.0,36
+Population,observed,labour_first,8563,26.0,179.0,36
+Population,observed,school_first,8563,18.0,267.0,36
+Prices and conversion factors,imputed,labour_first,161,0.0,0.0,5
+Prices and conversion factors,imputed,school_first,161,0.0,0.0,5
+Prices and conversion factors,observed,labour_first,160,0.0,7.0,5
+Prices and conversion factors,observed,school_first,160,0.0,1.0,5
+Public sector workers,imputed,labour_first,801,0.0,0.0,18
+Public sector workers,imputed,school_first,801,0.0,0.0,18
+Public sector workers,observed,labour_first,511,0.0,2.0,18
+Public sector workers,observed,school_first,511,0.0,0.0,18
+School-to-work transition,imputed,labour_first,209,0.0,0.0,3
+School-to-work transition,imputed,school_first,209,0.0,0.0,3
+School-to-work transition,observed,labour_first,197,0.0,0.0,3
+School-to-work transition,observed,school_first,197,0.0,0.0,3
+Skills and learning,imputed,labour_first,3005,0.0,0.0,18
+Skills and learning,imputed,school_first,3005,0.0,0.0,18
+Skills and learning,observed,labour_first,2346,0.0,7.0,18
+Skills and learning,observed,school_first,2346,16.0,111.0,18
+Social protection,imputed,labour_first,3,0.0,0.0,1
+Social protection,imputed,school_first,3,0.0,0.0,1
+Social protection,observed,labour_first,0,0.0,0.0,1
+Social protection,observed,school_first,0,0.0,0.0,1
+Unemployment and labour underutilization,imputed,labour_first,47380,0.0,0.0,223
+Unemployment and labour underutilization,imputed,school_first,47380,0.0,0.0,223
+Unemployment and labour underutilization,observed,labour_first,34058,0.0,207.0,223
+Unemployment and labour underutilization,observed,school_first,34058,0.0,157.0,223
+Workers in STEM occupations,imputed,labour_first,0,0.0,0.0,13
+Workers in STEM occupations,imputed,school_first,0,0.0,0.0,13
+Workers in STEM occupations,observed,labour_first,0,0.0,0.0,13
+Workers in STEM occupations,observed,school_first,0,0.0,0.0,13
+Working poverty,imputed,labour_first,288,0.0,0.0,3
+Working poverty,imputed,school_first,288,0.0,0.0,3
+Working poverty,observed,labour_first,288,0.0,2.0,3
+Working poverty,observed,school_first,288,0.0,0.0,3

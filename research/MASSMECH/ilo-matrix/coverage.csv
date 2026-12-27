@@ -1,0 +1,1972 @@
+id,status,strata,early_exclusions,attempts,estimated
+SDG_0111_SEX_AGE_RT_A,screened,9,0,144,144
+SDG_0131_SEX_SOC_RT_A,screened,26,25,16,6
+SDG_0552_NOC_RT_A,screened,1,0,16,14
+SDG_T552_NOC_RT_A,screened,1,0,16,16
+SDG_B552_NOC_RT_A,screened,1,1,0,0
+SDG_U552_NOC_RT_A,screened,1,1,0,0
+SDG_0821_NOC_RT_A,screened,1,0,16,16
+SDG_B821_NOC_RT_A,screened,1,0,16,16
+SDG_0831_SEX_ECO_RT_A,screened,44,9,560,400
+SDG_B831_SEX_ECO_RT_A,screened,42,42,0,0
+SDG_0851_SEX_OCU_NB_A,screened with CPI-deflated local earnings,87,43,704,272
+SDG_0852_SEX_AGE_RT_A,screened,9,0,144,144
+SDG_B852_SEX_AGE_RT_A,screened,9,9,0,0
+SDG_0852_SEX_DSB_RT_A,screened,12,3,144,74
+SDG_B852_SEX_DSB_RT_A,screened,9,9,0,0
+SDG_0861_SEX_RT_A,screened,3,0,48,42
+SDG_B871_SEX_AGE_RT_A,screened,12,12,0,0
+SDG_A871_SEX_AGE_RT_A,screened,12,12,0,0
+SDG_N881_SEX_MIG_RT_A,screened,9,6,48,10
+SDG_F881_SEX_MIG_RT_A,screened,9,6,48,10
+SDG_0882_NOC_RT_A,span shorter than ten years,0,0,0,0
+SDG_08B1_NOC_NB_A,span shorter than ten years,0,0,0,0
+SDG_0922_NOC_RT_A,screened,1,0,16,16
+SDG_B922_NOC_RT_A,screened,1,1,0,0
+SDG_1041_NOC_RT_A,screened,1,0,16,16
+POP_XWAP_SEX_AGE_NB_A,screened,97,13,1344,1344
+POP_XWAP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_EDU_NB_A,screened,1411,254,18512,9140
+POP_XWAP_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_GEO_NB_A,screened,215,71,2304,2016
+POP_XWAP_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_MTS_NB_A,screened,578,146,6912,5598
+POP_XWAP_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_DSB_NB_A,screened,122,43,1264,762
+POP_XWAP_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_CBR_NB_A,screened,108,21,1392,972
+POP_XWAP_SEX_AGE_CCT_NB_A,screened,108,27,1296,956
+POP_XWAP_SEX_AGE_LMS_NB_A,screened,215,23,3072,2656
+POP_XWAP_SEX_AGE_LMS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_AGE_LMS_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_EDU_NB_A,screened,94,18,1216,642
+POP_XWAP_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_EDU_GEO_NB_A,screened,356,167,3024,1568
+POP_XWAP_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_EDU_MTS_NB_A,screened,966,543,6768,2608
+POP_XWAP_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_EDU_DSB_NB_A,screened,78,28,800,360
+POP_XWAP_SEX_EDU_CBR_NB_A,screened,336,211,2000,1026
+POP_XWAP_SEX_EDU_CCT_NB_A,screened,326,204,1952,972
+POP_XWAP_SEX_EDU_LMS_NB_A,screened,356,69,4592,2314
+POP_XWAP_SEX_EDU_LMS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_EDU_LMS_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_GEO_NB_A,screened,15,6,144,126
+POP_XWAP_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_GEO_MTS_NB_A,screened,150,69,1296,918
+POP_XWAP_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_GEO_DSB_NB_A,screened,51,24,432,270
+POP_XWAP_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_GEO_LMS_NB_A,screened,56,20,576,504
+POP_XWAP_SEX_GEO_LMS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_GEO_LMS_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_MTS_NB_A,screened,40,13,432,360
+POP_XWAP_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_MTS_DSB_NB_A,screened,144,66,1248,712
+POP_XWAP_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_MTS_LMS_NB_A,screened,56,20,576,504
+POP_XWAP_SEX_MTS_LMS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_MTS_LMS_NB_M,subannual frequency,0,0,0,0
+POP_XWAP_SEX_DSB_NB_A,screened,14,5,144,90
+POP_XWAP_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_DSB_LMS_NB_A,screened,54,18,576,344
+POP_XWAP_SEX_DSB_LMS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_LMS_NB_A,screened,15,3,192,168
+POP_XWAP_SEX_LMS_NB_Q,subannual frequency,0,0,0,0
+POP_XWAP_SEX_LMS_NB_M,subannual frequency,0,0,0,0
+GED_TWAP_HHT_NB_A,screened,6,0,96,72
+EAP_TEAP_SEX_AGE_NB_A,screened,91,7,1344,1344
+EAP_TEAP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EAP_TEA1_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EAP_TEA1_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_EDU_NB_A,screened,1459,350,17744,8436
+EAP_TEAP_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_GEO_NB_A,screened,210,66,2304,2012
+EAP_TEAP_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_MTS_NB_A,screened,554,128,6816,5468
+EAP_TEAP_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_DSB_NB_A,screened,116,44,1152,712
+EAP_TEAP_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_AGE_CBR_NB_A,screened,108,27,1296,970
+EAP_TEAP_SEX_AGE_CCT_NB_A,screened,108,27,1296,926
+EAP_TEAP_SEX_EDU_NB_A,screened,87,11,1216,574
+EAP_TEAP_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_EDU_GEO_NB_A,screened,343,167,2816,1374
+EAP_TEAP_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_EDU_MTS_NB_A,screened,933,527,6496,2488
+EAP_TEAP_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_EDU_DSB_NB_A,screened,74,32,672,330
+EAP_TEAP_SEX_EDU_CBR_NB_A,screened,72,20,832,512
+EAP_TEAP_SEX_EDU_CCT_NB_A,screened,72,20,832,468
+EAP_TEAP_SEX_GEO_NB_A,screened,15,6,144,126
+EAP_TEAP_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_GEO_MTS_NB_A,screened,140,59,1296,918
+EAP_TEAP_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_GEO_DSB_NB_A,screened,46,19,432,258
+EAP_TEAP_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_MTS_NB_A,screened,37,10,432,360
+EAP_TEAP_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_MTS_DSB_NB_A,screened,136,62,1184,624
+EAP_TEAP_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+EAP_TEAP_SEX_DSB_NB_A,screened,14,5,144,90
+EAP_TEAP_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_RT_A,screened,91,7,1344,1344
+EAP_DWAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EAP_DWA1_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EAP_DWA1_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_EDU_RT_A,screened,1363,266,17552,8256
+EAP_DWAP_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_EDU_RT_M,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_GEO_RT_A,screened,210,66,2304,2012
+EAP_DWAP_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_GEO_RT_M,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_MTS_RT_A,screened,554,128,6816,5468
+EAP_DWAP_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_DSB_RT_A,screened,116,44,1152,712
+EAP_DWAP_SEX_AGE_DSB_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_AGE_CBR_RT_A,screened,108,27,1296,970
+EAP_DWAP_SEX_AGE_CCT_RT_A,screened,108,27,1296,926
+EAP_DWAP_SEX_EDU_RT_A,screened,87,11,1216,574
+EAP_DWAP_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_EDU_RT_M,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_EDU_GEO_RT_A,screened,343,167,2816,1374
+EAP_DWAP_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_EDU_MTS_RT_A,screened,933,527,6496,2488
+EAP_DWAP_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_EDU_DSB_RT_A,screened,74,32,672,330
+EAP_DWAP_SEX_EDU_CBR_RT_A,screened,72,20,832,512
+EAP_DWAP_SEX_EDU_CCT_RT_A,screened,72,20,832,468
+EAP_DWAP_SEX_GEO_RT_A,screened,15,6,144,126
+EAP_DWAP_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_GEO_RT_M,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_GEO_MTS_RT_A,screened,140,59,1296,918
+EAP_DWAP_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_GEO_DSB_RT_A,screened,46,19,432,258
+EAP_DWAP_SEX_GEO_DSB_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_MTS_RT_A,screened,37,10,432,360
+EAP_DWAP_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_MTS_RT_M,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_MTS_DSB_RT_A,screened,136,62,1184,624
+EAP_DWAP_SEX_MTS_DSB_RT_Q,subannual frequency,0,0,0,0
+EAP_DWAP_SEX_DSB_RT_A,screened,14,5,144,90
+EAP_DWAP_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+GED_PLFP_SEX_HHT_RT_A,screened,20,2,288,216
+GED_PLFP_SEX_HHT_GEO_RT_A,screened,75,21,864,648
+GED_PLFP_SEX_HHT_CHL_RT_A,screened,127,11,1856,1372
+EMP_TEMP_SEX_AGE_NB_A,screened,91,7,1344,1344
+EMP_TEMP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_EDU_NB_A,screened,1369,277,17472,8200
+EMP_TEMP_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_GEO_NB_A,screened,205,61,2304,2012
+EMP_TEMP_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_MTS_NB_A,screened,553,130,6768,5558
+EMP_TEMP_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_DSB_NB_A,screened,116,44,1152,704
+EMP_TEMP_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_CBR_NB_A,screened,108,27,1296,970
+EMP_TEMP_SEX_AGE_CCT_NB_A,screened,108,27,1296,926
+EMP_TEMP_AGE_STE_NB_A,screened,176,38,2208,1782
+EMP_TEMP_SEX_AGE_STE_NB_A,screened,315,85,3680,2974
+EMP_TEMP_SEX_AGE_STE_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_ECO_NB_A,screened,1841,322,24304,14094
+EMP_TEMP_SEX_AGE_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_OCU_NB_A,screened,910,90,13120,5648
+EMP_TEMP_SEX_AGE_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_INS_NB_A,screened,199,55,2304,2004
+EMP_TEMP_SEX_AGE_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_JBT_NB_A,screened,205,61,2304,2016
+EMP_TEMP_SEX_AGE_JBT_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_JBT_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_CLA_NB_A,screened,54,30,384,144
+EMP_TEMP_SEX_EDU_NB_A,screened,87,11,1216,574
+EMP_TEMP_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EDU_GEO_NB_A,screened,341,165,2816,1366
+EMP_TEMP_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EDU_MTS_NB_A,screened,933,532,6416,2518
+EMP_TEMP_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EDU_DSB_NB_A,screened,74,34,640,314
+EMP_TEMP_SEX_EDU_CBR_NB_A,screened,72,20,832,504
+EMP_TEMP_SEX_EDU_CCT_NB_A,screened,72,20,832,462
+EMP_TEMP_SEX_GEO_NB_A,screened,14,5,144,126
+EMP_TEMP_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_GEO_MTS_NB_A,screened,138,57,1296,918
+EMP_TEMP_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_GEO_DSB_NB_A,screened,46,19,432,254
+EMP_TEMP_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MTS_NB_A,screened,37,10,432,372
+EMP_TEMP_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MTS_DSB_NB_A,screened,136,65,1136,596
+EMP_TEMP_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_DSB_NB_A,screened,14,5,144,90
+EMP_TEMP_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_NB_A,screened,37,4,528,390
+EMP_TEMP_SEX_STE_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_EDU_NB_A,screened,929,408,8336,3384
+EMP_TEMP_SEX_STE_GEO_NB_A,screened,137,65,1152,984
+EMP_TEMP_SEX_STE_MTS_NB_A,screened,375,158,3472,2788
+EMP_TEMP_SEX_STE_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_DSB_NB_A,screened,130,68,992,554
+EMP_TEMP_SEX_STE_CBR_NB_A,screened,132,61,1136,766
+EMP_TEMP_SEX_STE_CCT_NB_A,screened,132,63,1104,696
+EMP_TEMP_SEX_STE_ECO_NB_A,screened,1830,960,13920,8142
+EMP_TEMP_SEX_STE_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_OCU_NB_A,screened,965,395,9120,3258
+EMP_TEMP_SEX_STE_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_INS_NB_A,screened,134,70,1024,834
+EMP_TEMP_SEX_STE_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_EST_NB_A,screened,429,176,4048,2026
+EMP_TEMP_SEX_STE_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_STE_MJH_NB_A,screened,133,58,1200,992
+EMP_TEMP_SEX_ECO_NB_A,screened,172,10,2592,1372
+EMP_TEMP_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_ECO_EDU_NB_A,screened,4688,3268,22720,9868
+EMP_TEMP_SEX_ECO_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_ECO_GEO_NB_A,screened,174,48,2016,1576
+EMP_TEMP_SEX_ECO_MTS_NB_A,screened,475,117,5728,4262
+EMP_TEMP_SEX_ECO_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_ECO_DSB_NB_A,screened,172,72,1600,834
+EMP_TEMP_SEX_ECO_CBR_NB_A,screened,669,361,4928,2866
+EMP_TEMP_SEX_ECO_CCT_NB_A,screened,658,361,4752,2528
+EMP_TEMP_ECO_OCU_NB_A,screened,1624,975,10384,3344
+EMP_TEMP_ECO_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_ECO_INS_NB_A,screened,659,363,4736,1862
+EMP_TEMP_SEX_ECO_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_ECO_INS_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_ECO_EST_NB_A,screened,1176,535,10256,3570
+EMP_TEMP_SEX_ECO_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EC2_NB_A,screened,463,218,3920,636
+EMP_TEMP_SEX_ECO_MJH_NB_A,screened,173,53,1920,1564
+EMP_TEMP_SEX_ECO_MJH_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_AGE_EC2_NB_A,screened,462,239,3568,478
+EMP_TEMP_SEX_EDU_EC2_NB_A,screened,2745,1968,12432,690
+EMP_TEMP_SEX_STE_EC2_NB_A,screened,1692,1094,9568,714
+EMP_TEMP_SEX_OCU_EC2_NB_A,screened,11997,10500,23952,1114
+EMP_TEMP_SEX_IFL_EDU_NB_A,screened,258,209,784,490
+EMP_TEMP_SEX_IFL_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_IFL_GEO_NB_A,screened,40,13,432,324
+EMP_TEMP_SEX_IFL_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_IFL_MTS_NB_A,screened,105,24,1296,916
+EMP_TEMP_SEX_IFL_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_IFL_DSB_NB_A,screened,38,14,384,192
+EMP_TEMP_SEX_IFL_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_IFL_ECO_NB_A,screened,511,285,3616,1224
+EMP_TEMP_SEX_IFL_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_IFL_EC2_NB_A,screened,1379,1379,0,0
+EMP_TEMP_SEX_IFL_OCU_NB_A,screened,269,139,2080,480
+EMP_TEMP_SEX_IFL_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_IFL_INS_NB_A,screened,38,12,416,144
+EMP_TEMP_SEX_IFL_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_IFL_JBT_NB_A,screened,40,13,432,324
+EMP_TEMP_SEX_EST_EC2_NB_A,screened,2288,2091,3152,0
+EMP_TEMP_SEX_OCU_NB_A,screened,118,32,1376,592
+EMP_TEMP_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_OCU_EDU_NB_A,screened,2439,1699,11840,3332
+EMP_TEMP_SEX_OCU_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_OCU_GEO_NB_A,screened,353,115,3808,1296
+EMP_TEMP_SEX_OCU_MTS_NB_A,screened,969,485,7744,3328
+EMP_TEMP_SEX_OCU_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_OCU_DSB_NB_A,screened,62,22,640,354
+EMP_TEMP_SEX_OCU_CBR_NB_A,screened,348,137,3376,494
+EMP_TEMP_SEX_OCU_CCT_NB_A,screened,346,207,2224,484
+EMP_TEMP_SEX_OCU_INS_NB_A,screened,347,207,2240,1242
+EMP_TEMP_SEX_OCU_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_OCU_EST_NB_A,screened,555,265,4640,1342
+EMP_TEMP_SEX_OCU_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_OCU_MJH_NB_A,screened,345,110,3760,1438
+EMP_TEMP_SEX_OCU_MJH_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_OC2_NB_A,screened,227,14,3408,572
+EMP_TEMP_SEX_GAI_NB_A,screened,22,22,0,0
+EMP_TEMP_SEX_GAI_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_GAI_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_AGE_GAI_NB_A,screened,88,81,112,0
+EMP_TEMP_SEX_AGE_GAI_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_AGE_OC2_NB_A,screened,225,18,3312,548
+EMP_TEMP_SEX_INS_NB_A,screened,13,4,144,126
+EMP_TEMP_SEX_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_INS_GEO_NB_A,screened,49,22,432,324
+EMP_TEMP_SEX_INS_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_INS_EDU_NB_A,screened,338,155,2928,850
+EMP_TEMP_SEX_INS_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_INS_MTS_NB_A,screened,134,53,1296,1068
+EMP_TEMP_SEX_INS_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_INS_DSB_NB_A,screened,47,47,0,0
+EMP_TEMP_SEX_INS_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EST_NB_A,screened,39,0,624,342
+EMP_TEMP_SEX_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EST_NB_M,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EST_GEO_NB_A,screened,156,39,1872,980
+EMP_TEMP_SEX_EST_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EST_MTS_NB_A,screened,429,87,5472,2640
+EMP_TEMP_SEX_EST_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_EST_DSB_NB_A,screened,49,49,0,0
+EMP_TEMP_SEX_EST_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_HOW_NB_A,screened,29,2,432,356
+EMP_TEMP_SEX_HOW_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_HOW_EDU_NB_A,screened,761,269,7872,3098
+EMP_TEMP_SEX_HOW_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_HOW_GEO_NB_A,screened,111,30,1296,924
+EMP_TEMP_SEX_HOW_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_HOW_MTS_NB_A,screened,303,69,3744,2756
+EMP_TEMP_SEX_HOW_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_HOW_DSB_NB_A,screened,110,110,0,0
+EMP_TEMP_SEX_HOW_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MJH_NB_A,screened,14,5,144,126
+EMP_TEMP_SEX_MJH_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MJH_GEO_NB_A,screened,50,23,432,376
+EMP_TEMP_SEX_MJH_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MJH_EDU_NB_A,screened,337,128,3344,1514
+EMP_TEMP_SEX_MJH_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MJH_MTS_NB_A,screened,136,55,1296,1060
+EMP_TEMP_SEX_MJH_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_MJH_DSB_NB_A,screened,46,22,384,240
+EMP_TEMP_SEX_MJH_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_TEMP_SEX_SKN_EDU_NB_A,screened,76,4,1152,888
+EMP_TEMP_SEX_SKS_GEO_NB_A,screened,62,17,720,524
+EMP_TEMP_SEX_SKN_GEO_NB_A,screened,62,17,720,528
+EMP_TEMP_SEX_SKS_MTS_NB_A,screened,62,17,720,432
+EMP_TEMP_SEX_SKN_MTS_NB_A,screened,62,17,720,588
+EMP_TEMP_SEX_SKS_DSB_NB_A,screened,52,52,0,0
+EMP_TEMP_SEX_SKN_DSB_NB_A,screened,62,62,0,0
+EMP_TEMP_SEX_SKS_CBR_NB_A,screened,60,15,720,502
+EMP_TEMP_SEX_SKN_CBR_NB_A,screened,60,15,720,502
+EMP_TEMP_SEX_SKS_CCT_NB_A,screened,60,18,672,402
+EMP_TEMP_SEX_SKN_CCT_NB_A,screened,60,18,672,474
+EMP_TEMP_SEX_SKS_STE_NB_A,screened,62,17,720,588
+EMP_TEMP_SEX_SKN_STE_NB_A,screened,62,17,720,588
+EMP_TEMP_SEX_SKS_IFL_NB_A,screened,47,7,640,0
+EMP_TEMP_SEX_SKN_IFL_NB_A,screened,47,7,640,0
+EMP_TEMP_SEX_SKS_ECO_NB_A,screened,216,30,2976,2172
+EMP_TEMP_SEX_SKN_ECO_NB_A,screened,216,32,2944,2216
+POP_XVET_SEX_EDU_NB_A,screened,19,13,96,36
+POP_XVET_SEX_AGE_NB_A,screened,16,1,240,156
+POP_3VET_SEX_AGE_NB_A,screened,12,0,192,106
+POP_3WBL_SEX_WBL_NB_A,screened,39,39,0,0
+POP_3WBL_SEX_WBL_RT_A,screened,39,39,0,0
+POP_XWBL_SEX_AGE_WBL_NB_A,screened,183,183,0,0
+POP_XWBL_SEX_EDU_WBL_NB_A,screened,230,230,0,0
+POP_XWBL_SEX_AGE_WBL_RT_A,screened,183,183,0,0
+EMP_TEM1_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_TEM1_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EMP_TEM1_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_TEM1_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_RT_A,screened,91,7,1344,1344
+EMP_DWAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_EDU_RT_A,screened,1363,268,17520,8204
+EMP_DWAP_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_EDU_RT_M,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_GEO_RT_A,screened,205,61,2304,2012
+EMP_DWAP_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_GEO_RT_M,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_MTS_RT_A,screened,553,130,6768,5444
+EMP_DWAP_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_DSB_RT_A,screened,116,44,1152,704
+EMP_DWAP_SEX_AGE_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_AGE_CBR_RT_A,screened,108,27,1296,970
+EMP_DWAP_SEX_AGE_CCT_RT_A,screened,108,27,1296,926
+EMP_DWAP_SEX_EDU_RT_A,screened,87,11,1216,574
+EMP_DWAP_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_EDU_RT_M,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_EDU_GEO_RT_A,screened,341,165,2816,1366
+EMP_DWAP_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_EDU_MTS_RT_A,screened,933,532,6416,2482
+EMP_DWAP_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_EDU_DSB_RT_A,screened,74,34,640,314
+EMP_DWAP_SEX_EDU_CBR_RT_A,screened,72,20,832,504
+EMP_DWAP_SEX_EDU_CCT_RT_A,screened,72,20,832,462
+EMP_DWAP_SEX_GEO_RT_A,screened,14,5,144,126
+EMP_DWAP_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_GEO_RT_M,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_GEO_MTS_RT_A,screened,138,57,1296,918
+EMP_DWAP_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_GEO_DSB_RT_A,screened,46,19,432,254
+EMP_DWAP_SEX_GEO_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_MTS_RT_A,screened,37,10,432,360
+EMP_DWAP_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_MTS_RT_M,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_MTS_DSB_RT_A,screened,136,65,1136,596
+EMP_DWAP_SEX_MTS_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_DWAP_SEX_DSB_RT_A,screened,14,5,144,90
+EMP_DWAP_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+GED_PEPR_SEX_HHT_CHL_RT_A,screened,127,11,1856,1370
+GED_PEPR_SEX_HHT_GEO_RT_A,screened,75,21,864,648
+EMP_DWA1_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_DWA1_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EMP_PTER_SEX_RT_A,screened,3,0,48,42
+EMP_NIFL_SEX_NB_A,screened,4,1,48,36
+EMP_NIFL_SEX_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_NB_A,screened,91,7,1344,988
+EMP_NIFL_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_EDU_NB_A,screened,1359,1121,3808,2274
+EMP_NIFL_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_GEO_NB_A,screened,204,60,2304,1596
+EMP_NIFL_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_MTS_NB_A,screened,543,138,6480,3688
+EMP_NIFL_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_DSB_NB_A,screened,97,45,832,298
+EMP_NIFL_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_NB_A,screened,87,72,240,162
+EMP_NIFL_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_GEO_NB_A,screened,334,289,720,468
+EMP_NIFL_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_MTS_NB_A,screened,887,757,2080,1158
+EMP_NIFL_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_DSB_NB_A,screened,58,34,384,160
+EMP_NIFL_SEX_GEO_NB_A,screened,14,5,144,108
+EMP_NIFL_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_GEO_MTS_NB_A,screened,130,49,1296,710
+EMP_NIFL_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_GEO_DSB_NB_A,screened,40,22,288,142
+EMP_NIFL_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_MTS_NB_A,screened,35,8,432,282
+EMP_NIFL_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_MTS_DSB_NB_A,screened,108,70,608,276
+EMP_NIFL_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_DSB_NB_A,screened,13,7,96,48
+EMP_NIFL_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_ECO_NB_A,screened,1835,1165,10720,5346
+EMP_NIFL_SEX_AGE_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_OCU_NB_A,screened,909,577,5312,1970
+EMP_NIFL_SEX_AGE_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_INS_NB_A,screened,198,86,1792,588
+EMP_NIFL_SEX_AGE_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_JBT_NB_A,screened,205,61,2304,1588
+EMP_NIFL_SEX_AGE_JBT_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_JBT_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_NB_A,screened,171,112,944,402
+EMP_NIFL_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_EDU_NB_A,screened,4411,4193,3488,1600
+EMP_NIFL_SEX_ECO_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_GEO_NB_A,screened,173,74,1584,1070
+EMP_NIFL_SEX_ECO_MTS_NB_A,screened,469,173,4736,2462
+EMP_NIFL_SEX_ECO_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_DSB_NB_A,screened,138,78,960,344
+EMP_NIFL_ECO_OCU_NB_A,screened,1504,1358,2336,468
+EMP_NIFL_ECO_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_INS_NB_A,screened,619,536,1328,414
+EMP_NIFL_SEX_ECO_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_INS_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_EST_NB_A,screened,1175,935,3840,604
+EMP_NIFL_SEX_ECO_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EC2_NB_A,screened,460,460,0,0
+EMP_NIFL_AGE_EC2_NB_A,screened,459,459,0,0
+EMP_NIFL_SEX_OCU_NB_A,screened,91,55,576,144
+EMP_NIFL_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_EDU_NB_A,screened,2315,2199,1856,578
+EMP_NIFL_SEX_OCU_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_GEO_NB_A,screened,351,277,1184,408
+EMP_NIFL_SEX_OCU_MTS_NB_A,screened,949,748,3216,984
+EMP_NIFL_SEX_OCU_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_DSB_NB_A,screened,50,26,384,146
+EMP_NIFL_SEX_OCU_INS_NB_A,screened,330,300,480,144
+EMP_NIFL_SEX_OCU_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_EST_NB_A,screened,552,454,1568,304
+EMP_NIFL_SEX_OCU_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OC2_NB_A,screened,227,214,208,0
+EMP_NIFL_AGE_OC2_NB_A,screened,225,214,176,0
+EMP_NIFL_SEX_INS_NB_A,screened,13,4,144,36
+EMP_NIFL_SEX_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_INS_GEO_NB_A,screened,49,31,288,108
+EMP_NIFL_SEX_INS_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_INS_MTS_NB_A,screened,134,83,816,192
+EMP_NIFL_SEX_INS_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_INS_DSB_NB_A,screened,42,42,0,0
+EMP_NIFL_SEX_INS_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_NB_A,screened,39,7,512,92
+EMP_NIFL_SEX_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_NB_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_GEO_NB_A,screened,156,104,832,106
+EMP_NIFL_SEX_EST_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_MTS_NB_A,screened,427,343,1344,260
+EMP_NIFL_SEX_EST_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_DSB_NB_A,screened,48,48,0,0
+EMP_NIFL_SEX_EST_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_STE_NB_A,screened,37,13,384,278
+EMP_NIFL_SEX_STE_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_HOW_NB_A,screened,28,5,368,84
+EMP_NIFL_SEX_HOW_NB_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_RT_A,screened,4,1,48,36
+EMP_NIFL_SEX_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_RT_A,screened,87,6,1296,952
+EMP_NIFL_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_EDU_RT_A,screened,1270,1047,3568,2108
+EMP_NIFL_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_EDU_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_GEO_RT_A,screened,189,54,2160,1488
+EMP_NIFL_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_GEO_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_MTS_RT_A,screened,505,127,6048,3418
+EMP_NIFL_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_DSB_RT_A,screened,83,37,736,250
+EMP_NIFL_SEX_AGE_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_RT_A,screened,87,72,240,162
+EMP_NIFL_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_GEO_RT_A,screened,334,289,720,468
+EMP_NIFL_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_MTS_RT_A,screened,887,757,2080,1158
+EMP_NIFL_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EDU_DSB_RT_A,screened,58,34,384,160
+EMP_NIFL_SEX_GEO_RT_A,screened,14,5,144,108
+EMP_NIFL_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_GEO_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_GEO_MTS_RT_A,screened,130,49,1296,710
+EMP_NIFL_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_GEO_DSB_RT_A,screened,40,22,288,142
+EMP_NIFL_SEX_GEO_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_MTS_RT_A,screened,35,8,432,282
+EMP_NIFL_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_MTS_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_MTS_DSB_RT_A,screened,108,70,608,276
+EMP_NIFL_SEX_MTS_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_DSB_RT_A,screened,13,7,96,48
+EMP_NIFL_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_ECO_RT_A,screened,1651,1050,9616,4916
+EMP_NIFL_SEX_AGE_ECO_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_OCU_RT_A,screened,817,526,4656,1826
+EMP_NIFL_SEX_AGE_OCU_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_INS_RT_A,screened,183,80,1648,540
+EMP_NIFL_SEX_AGE_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_JBT_RT_A,screened,190,55,2160,1480
+EMP_NIFL_SEX_AGE_JBT_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_AGE_JBT_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_RT_A,screened,171,112,944,402
+EMP_NIFL_SEX_ECO_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_EDU_RT_A,screened,4370,4154,3456,1598
+EMP_NIFL_SEX_ECO_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_GEO_RT_A,screened,172,73,1584,1064
+EMP_NIFL_SEX_ECO_MTS_RT_A,screened,464,168,4736,2442
+EMP_NIFL_SEX_ECO_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_DSB_RT_A,screened,137,77,960,344
+EMP_NIFL_ECO_OCU_RT_A,screened,1504,1358,2336,468
+EMP_NIFL_ECO_OCU_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_INS_RT_A,screened,618,536,1312,414
+EMP_NIFL_SEX_ECO_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_INS_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_ECO_EST_RT_A,screened,1175,936,3824,604
+EMP_NIFL_SEX_ECO_EST_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EC2_RT_A,screened,457,457,0,0
+EMP_NIFL_AGE_EC2_RT_A,screened,459,459,0,0
+EMP_NIFL_SEX_OCU_RT_A,screened,91,55,576,144
+EMP_NIFL_SEX_OCU_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_EDU_RT_A,screened,2306,2190,1856,578
+EMP_NIFL_SEX_OCU_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_GEO_RT_A,screened,351,277,1184,408
+EMP_NIFL_SEX_OCU_MTS_RT_A,screened,946,745,3216,984
+EMP_NIFL_SEX_OCU_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_DSB_RT_A,screened,50,26,384,146
+EMP_NIFL_SEX_OCU_INS_RT_A,screened,330,300,480,144
+EMP_NIFL_SEX_OCU_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OCU_EST_RT_A,screened,550,452,1568,304
+EMP_NIFL_SEX_OCU_EST_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_OC2_RT_A,screened,227,214,208,0
+EMP_NIFL_AGE_OC2_RT_A,screened,225,214,176,0
+EMP_NIFL_SEX_INS_RT_A,screened,13,4,144,36
+EMP_NIFL_SEX_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_INS_GEO_RT_A,screened,49,31,288,108
+EMP_NIFL_SEX_INS_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_INS_MTS_RT_A,screened,134,83,816,192
+EMP_NIFL_SEX_INS_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_INS_DSB_RT_A,screened,42,42,0,0
+EMP_NIFL_SEX_INS_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_RT_A,screened,39,7,512,92
+EMP_NIFL_SEX_EST_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_RT_M,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_GEO_RT_A,screened,156,104,832,106
+EMP_NIFL_SEX_EST_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_MTS_RT_A,screened,427,343,1344,260
+EMP_NIFL_SEX_EST_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_EST_DSB_RT_A,screened,48,48,0,0
+EMP_NIFL_SEX_EST_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_STE_RT_A,screened,37,13,384,252
+EMP_NIFL_SEX_STE_RT_Q,subannual frequency,0,0,0,0
+EMP_NIFL_SEX_HOW_RT_A,screened,28,5,368,84
+EMP_NIFL_SEX_HOW_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_NB_A,screened,4,1,48,36
+EMP_PIFL_SEX_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_NB_A,screened,91,7,1344,970
+EMP_PIFL_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_EDU_NB_A,screened,1353,1118,3760,2184
+EMP_PIFL_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_GEO_NB_A,screened,200,56,2304,1574
+EMP_PIFL_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_MTS_NB_A,screened,541,143,6368,3696
+EMP_PIFL_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_DSB_NB_A,screened,93,43,800,306
+EMP_PIFL_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_NB_A,screened,86,71,240,162
+EMP_PIFL_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_GEO_NB_A,screened,330,286,704,472
+EMP_PIFL_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_MTS_NB_A,screened,880,752,2048,1130
+EMP_PIFL_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_DSB_NB_A,screened,56,32,384,168
+EMP_PIFL_SEX_GEO_NB_A,screened,13,4,144,108
+EMP_PIFL_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_GEO_MTS_NB_A,screened,128,47,1296,752
+EMP_PIFL_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_GEO_DSB_NB_A,screened,38,20,288,142
+EMP_PIFL_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_MTS_NB_A,screened,35,8,432,280
+EMP_PIFL_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_MTS_DSB_NB_A,screened,104,66,608,284
+EMP_PIFL_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_DSB_NB_A,screened,11,5,96,48
+EMP_PIFL_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_ECO_NB_A,screened,1833,1193,10240,5100
+EMP_PIFL_SEX_AGE_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_OCU_NB_A,screened,901,591,4960,1904
+EMP_PIFL_SEX_AGE_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_INS_NB_A,screened,195,99,1536,576
+EMP_PIFL_SEX_AGE_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_JBT_NB_A,screened,205,61,2304,1530
+EMP_PIFL_SEX_AGE_JBT_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_JBT_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_NB_A,screened,171,117,864,394
+EMP_PIFL_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_EDU_NB_A,screened,4250,4045,3280,1508
+EMP_PIFL_SEX_ECO_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_GEO_NB_A,screened,171,74,1552,1052
+EMP_PIFL_SEX_ECO_MTS_NB_A,screened,469,177,4672,2490
+EMP_PIFL_SEX_ECO_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_DSB_NB_A,screened,134,78,896,302
+EMP_PIFL_ECO_OCU_NB_A,screened,1456,1332,1984,450
+EMP_PIFL_ECO_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_INS_NB_A,screened,541,471,1120,388
+EMP_PIFL_SEX_ECO_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_INS_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_EST_NB_A,screened,1170,1012,2528,462
+EMP_PIFL_SEX_ECO_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EC2_NB_A,screened,458,458,0,0
+EMP_PIFL_AGE_EC2_NB_A,screened,451,451,0,0
+EMP_PIFL_SEX_OCU_NB_A,screened,89,57,512,144
+EMP_PIFL_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_EDU_NB_A,screened,2268,2161,1712,552
+EMP_PIFL_SEX_OCU_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_GEO_NB_A,screened,344,273,1136,406
+EMP_PIFL_SEX_OCU_MTS_NB_A,screened,940,749,3056,980
+EMP_PIFL_SEX_OCU_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_DSB_NB_A,screened,48,24,384,136
+EMP_PIFL_SEX_OCU_INS_NB_A,screened,292,268,384,144
+EMP_PIFL_SEX_OCU_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_EST_NB_A,screened,545,480,1040,222
+EMP_PIFL_SEX_OCU_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OC2_NB_A,screened,223,211,192,0
+EMP_PIFL_AGE_OC2_NB_A,screened,224,211,208,0
+EMP_PIFL_SEX_INS_NB_A,screened,12,6,96,36
+EMP_PIFL_SEX_INS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_INS_GEO_NB_A,screened,45,27,288,108
+EMP_PIFL_SEX_INS_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_INS_MTS_NB_A,screened,124,72,832,276
+EMP_PIFL_SEX_INS_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_INS_DSB_NB_A,screened,39,39,0,0
+EMP_PIFL_SEX_INS_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_NB_A,screened,39,17,352,66
+EMP_PIFL_SEX_EST_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_NB_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_GEO_NB_A,screened,156,118,608,124
+EMP_PIFL_SEX_EST_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_MTS_NB_A,screened,425,330,1520,324
+EMP_PIFL_SEX_EST_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_DSB_NB_A,screened,48,48,0,0
+EMP_PIFL_SEX_EST_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_STE_NB_A,screened,37,13,384,266
+EMP_PIFL_SEX_STE_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_HOW_NB_A,screened,28,5,368,84
+EMP_PIFL_SEX_HOW_NB_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_RT_A,screened,4,1,48,36
+EMP_PIFL_SEX_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_RT_A,screened,87,6,1296,934
+EMP_PIFL_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_EDU_RT_A,screened,1265,1045,3520,2018
+EMP_PIFL_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_EDU_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_GEO_RT_A,screened,185,50,2160,1466
+EMP_PIFL_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_GEO_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_MTS_RT_A,screened,505,134,5936,3426
+EMP_PIFL_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_DSB_RT_A,screened,79,35,704,258
+EMP_PIFL_SEX_AGE_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_RT_A,screened,86,71,240,162
+EMP_PIFL_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_GEO_RT_A,screened,330,286,704,472
+EMP_PIFL_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_MTS_RT_A,screened,880,752,2048,1130
+EMP_PIFL_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EDU_DSB_RT_A,screened,56,32,384,168
+EMP_PIFL_SEX_GEO_RT_A,screened,13,4,144,108
+EMP_PIFL_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_GEO_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_GEO_MTS_RT_A,screened,128,47,1296,752
+EMP_PIFL_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_GEO_DSB_RT_A,screened,38,20,288,142
+EMP_PIFL_SEX_GEO_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_MTS_RT_A,screened,35,8,432,280
+EMP_PIFL_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_MTS_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_MTS_DSB_RT_A,screened,104,66,608,284
+EMP_PIFL_SEX_MTS_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_DSB_RT_A,screened,11,5,96,48
+EMP_PIFL_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_ECO_RT_A,screened,1647,1072,9200,4642
+EMP_PIFL_SEX_AGE_ECO_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_OCU_RT_A,screened,810,538,4352,1760
+EMP_PIFL_SEX_AGE_OCU_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_INS_RT_A,screened,180,90,1440,540
+EMP_PIFL_SEX_AGE_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_JBT_RT_A,screened,190,55,2160,1422
+EMP_PIFL_SEX_AGE_JBT_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_AGE_JBT_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_RT_A,screened,171,117,864,388
+EMP_PIFL_SEX_ECO_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_EDU_RT_A,screened,4200,3996,3264,1500
+EMP_PIFL_SEX_ECO_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_GEO_RT_A,screened,170,74,1536,1052
+EMP_PIFL_SEX_ECO_MTS_RT_A,screened,464,174,4640,2484
+EMP_PIFL_SEX_ECO_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_DSB_RT_A,screened,133,77,896,302
+EMP_PIFL_ECO_OCU_RT_A,screened,1456,1332,1984,450
+EMP_PIFL_ECO_OCU_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_INS_RT_A,screened,539,469,1120,388
+EMP_PIFL_SEX_ECO_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_INS_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_ECO_EST_RT_A,screened,1170,1013,2512,462
+EMP_PIFL_SEX_ECO_EST_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EC2_RT_A,screened,451,451,0,0
+EMP_PIFL_AGE_EC2_RT_A,screened,451,451,0,0
+EMP_PIFL_SEX_OCU_RT_A,screened,89,57,512,144
+EMP_PIFL_SEX_OCU_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_EDU_RT_A,screened,2261,2154,1712,552
+EMP_PIFL_SEX_OCU_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_GEO_RT_A,screened,344,273,1136,406
+EMP_PIFL_SEX_OCU_MTS_RT_A,screened,940,749,3056,980
+EMP_PIFL_SEX_OCU_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_DSB_RT_A,screened,48,24,384,136
+EMP_PIFL_SEX_OCU_INS_RT_A,screened,289,265,384,144
+EMP_PIFL_SEX_OCU_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OCU_EST_RT_A,screened,544,479,1040,222
+EMP_PIFL_SEX_OCU_EST_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_OC2_RT_A,screened,223,211,192,0
+EMP_PIFL_AGE_OC2_RT_A,screened,224,211,208,0
+EMP_PIFL_SEX_INS_RT_A,screened,12,6,96,36
+EMP_PIFL_SEX_INS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_INS_GEO_RT_A,screened,45,27,288,108
+EMP_PIFL_SEX_INS_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_INS_MTS_RT_A,screened,124,72,832,276
+EMP_PIFL_SEX_INS_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_INS_DSB_RT_A,screened,39,39,0,0
+EMP_PIFL_SEX_INS_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_RT_A,screened,39,17,352,66
+EMP_PIFL_SEX_EST_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_RT_M,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_GEO_RT_A,screened,156,118,608,124
+EMP_PIFL_SEX_EST_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_MTS_RT_A,screened,425,330,1520,324
+EMP_PIFL_SEX_EST_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_EST_DSB_RT_A,screened,48,48,0,0
+EMP_PIFL_SEX_EST_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_STE_RT_A,screened,37,13,384,266
+EMP_PIFL_SEX_STE_RT_Q,subannual frequency,0,0,0,0
+EMP_PIFL_SEX_HOW_RT_A,screened,28,5,368,84
+EMP_PIFL_SEX_HOW_RT_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_NB_A,screened,84,0,1344,1170
+EES_TEES_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_EDU_NB_A,screened,1344,350,15904,7060
+EES_TEES_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_GEO_NB_A,screened,192,48,2304,1980
+EES_TEES_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_MTS_NB_A,screened,528,107,6736,5314
+EES_TEES_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_DSB_NB_A,screened,108,36,1152,678
+EES_TEES_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EDU_NB_A,screened,84,10,1184,506
+EES_TEES_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_EDU_GEO_NB_A,screened,333,174,2544,1084
+EES_TEES_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EDU_MTS_NB_A,screened,923,546,6032,2324
+EES_TEES_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EDU_DSB_NB_A,screened,72,37,560,298
+EES_TEES_SEX_GEO_NB_A,screened,12,3,144,126
+EES_TEES_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_GEO_MTS_NB_A,screened,131,50,1296,916
+EES_TEES_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_GEO_DSB_NB_A,screened,42,16,416,240
+EES_TEES_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_MTS_NB_A,screened,33,6,432,360
+EES_TEES_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_MTS_DSB_NB_A,screened,132,62,1120,586
+EES_TEES_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_DSB_NB_A,screened,12,3,144,90
+EES_TEES_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_ECO_NB_A,screened,1806,336,23520,13502
+EES_TEES_SEX_AGE_ECO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_OCU_NB_A,screened,888,99,12624,5380
+EES_TEES_SEX_AGE_OCU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_INS_NB_A,screened,192,48,2304,1974
+EES_TEES_SEX_AGE_INS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_AGE_JBC_NB_A,screened,192,8,2944,1846
+EES_TEES_SEX_AGE_JBC_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_NB_A,screened,168,10,2528,1296
+EES_TEES_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_EDU_NB_A,screened,4664,3349,21040,9216
+EES_TEES_SEX_ECO_EDU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_GEO_NB_A,screened,168,46,1952,1324
+EES_TEES_SEX_ECO_MTS_NB_A,screened,462,112,5600,3994
+EES_TEES_SEX_ECO_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_DSB_NB_A,screened,168,73,1520,798
+EES_TEES_ECO_OCU_NB_A,screened,1619,986,10128,3152
+EES_TEES_ECO_OCU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_INS_NB_A,screened,617,323,4704,1432
+EES_TEES_SEX_ECO_INS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_INS_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_ECO_EST_NB_A,screened,1176,589,9392,3176
+EES_TEES_SEX_ECO_EST_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EC2_NB_A,screened,459,217,3872,442
+EES_TEES_AGE_EC2_NB_A,screened,459,245,3424,262
+EES_TEES_SEX_OCU_NB_A,screened,87,3,1344,506
+EES_TEES_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_OCU_EDU_NB_A,screened,2418,1721,11152,2966
+EES_TEES_SEX_OCU_EDU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_OCU_GEO_NB_A,screened,347,112,3760,1148
+EES_TEES_SEX_OCU_MTS_NB_A,screened,957,499,7328,2844
+EES_TEES_SEX_OCU_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_OCU_DSB_NB_A,screened,60,20,640,344
+EES_TEES_SEX_OCU_INS_NB_A,screened,344,207,2192,1230
+EES_TEES_SEX_OCU_INS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_OCU_EST_NB_A,screened,555,283,4352,1220
+EES_TEES_SEX_OCU_EST_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_OC2_NB_A,screened,225,16,3344,490
+EES_TEES_AGE_OC2_NB_A,screened,225,25,3200,438
+EES_TEES_SEX_INS_NB_A,screened,12,3,144,126
+EES_TEES_SEX_INS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_INS_GEO_NB_A,screened,48,21,432,324
+EES_TEES_SEX_INS_GEO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_INS_EDU_NB_A,screened,333,181,2432,706
+EES_TEES_SEX_INS_EDU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_INS_MTS_NB_A,screened,132,51,1296,948
+EES_TEES_SEX_INS_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_INS_DSB_NB_A,screened,45,45,0,0
+EES_TEES_SEX_INS_DSB_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EST_NB_A,screened,39,0,624,340
+EES_TEES_SEX_EST_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EST_NB_M,subannual frequency,0,0,0,0
+EES_TEES_SEX_EST_GEO_NB_A,screened,156,43,1808,828
+EES_TEES_SEX_EST_GEO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EST_MTS_NB_A,screened,429,108,5136,2372
+EES_TEES_SEX_EST_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_EST_DSB_NB_A,screened,49,49,0,0
+EES_TEES_SEX_EST_DSB_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_HOW_NB_A,screened,27,0,432,344
+EES_TEES_SEX_HOW_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_MJH_NB_A,screened,12,3,144,126
+EES_TEES_SEX_MJH_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_IFL_EDU_NB_A,screened,252,207,720,254
+EES_TEES_SEX_IFL_EDU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_IFL_GEO_NB_A,screened,36,9,432,144
+EES_TEES_SEX_IFL_GEO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_IFL_MTS_NB_A,screened,99,27,1152,276
+EES_TEES_SEX_IFL_MTS_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_IFL_DSB_NB_A,screened,33,33,0,0
+EES_TEES_SEX_IFL_DSB_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_IFL_ECO_NB_A,screened,504,397,1712,622
+EES_TEES_SEX_IFL_ECO_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_IFL_EC2_NB_A,screened,1361,1361,0,0
+EES_TEES_SEX_IFL_OCU_NB_A,screened,261,221,640,224
+EES_TEES_SEX_IFL_OCU_NB_Q,subannual frequency,0,0,0,0
+EES_TEES_SEX_IFL_INS_NB_A,screened,36,10,416,144
+EES_TEES_SEX_IFL_INS_NB_Q,subannual frequency,0,0,0,0
+EES_XTMP_SEX_NB_A,screened,3,0,48,36
+EES_XTMP_SEX_RT_A,screened,3,0,48,38
+EMP_XPSE_GOV_NB_A,screened,10,2,128,24
+EMP_XTRU_SEX_NB_A,screened,3,0,48,42
+EMP_XTRU_SEX_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_NB_M,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_NB_A,screened,48,0,768,580
+EMP_XTRU_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_EDU_NB_A,screened,162,34,2048,1328
+EMP_XTRU_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_GEO_NB_A,screened,108,28,1280,898
+EMP_XTRU_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_MTS_NB_A,screened,108,27,1296,846
+EMP_XTRU_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_EDU_NB_A,screened,84,47,592,288
+EMP_XTRU_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_EDU_GEO_NB_A,screened,72,27,720,468
+EMP_XTRU_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_EDU_MTS_NB_A,screened,72,27,720,488
+EMP_XTRU_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_GEO_NB_A,screened,12,3,144,108
+EMP_XTRU_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_GEO_MTS_NB_A,screened,45,18,432,214
+EMP_XTRU_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_MTS_NB_A,screened,33,6,432,266
+EMP_XTRU_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_DSB_NB_A,screened,9,3,96,52
+EMP_XTRU_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_OCU_NB_A,screened,80,80,0,0
+EMP_XTRU_SEX_RT_A,screened,3,0,48,42
+EMP_XTRU_SEX_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_RT_M,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_RT_A,screened,48,3,720,544
+EMP_XTRU_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_EDU_RT_A,screened,162,49,1808,1150
+EMP_XTRU_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_GEO_RT_A,screened,105,34,1136,790
+EMP_XTRU_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_AGE_MTS_RT_A,screened,96,24,1152,738
+EMP_XTRU_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_EDU_RT_A,screened,84,47,592,288
+EMP_XTRU_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_EDU_GEO_RT_A,screened,72,27,720,468
+EMP_XTRU_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_EDU_MTS_RT_A,screened,72,27,720,488
+EMP_XTRU_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_GEO_RT_A,screened,12,3,144,108
+EMP_XTRU_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_GEO_MTS_RT_A,screened,45,18,432,214
+EMP_XTRU_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_MTS_RT_A,screened,33,6,432,266
+EMP_XTRU_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_DSB_RT_A,screened,9,3,96,52
+EMP_XTRU_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+EMP_XTRU_SEX_OCU_RT_A,screened,80,80,0,0
+UNE_TUNE_SEX_AGE_NB_A,screened,84,0,1344,1286
+UNE_TUNE_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_EDU_NB_A,screened,1352,597,12080,5392
+UNE_TUNE_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_GEO_NB_A,screened,192,52,2240,1800
+UNE_TUNE_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_MTS_NB_A,screened,528,141,6192,4192
+UNE_TUNE_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_DSB_NB_A,screened,106,44,992,524
+UNE_TUNE_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_CBR_NB_A,screened,108,30,1248,840
+UNE_TUNE_SEX_AGE_CCT_NB_A,screened,108,32,1216,782
+UNE_TUNE_SEX_EDU_NB_A,screened,84,22,992,468
+UNE_TUNE_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_EDU_GEO_NB_A,screened,327,192,2160,1038
+UNE_TUNE_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_EDU_MTS_NB_A,screened,894,607,4592,1694
+UNE_TUNE_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_EDU_DSB_NB_A,screened,69,40,464,254
+UNE_TUNE_SEX_EDU_CBR_NB_A,screened,72,29,688,434
+UNE_TUNE_SEX_EDU_CCT_NB_A,screened,72,32,640,394
+UNE_TUNE_SEX_GEO_NB_A,screened,12,3,144,126
+UNE_TUNE_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_GEO_MTS_NB_A,screened,128,54,1184,752
+UNE_TUNE_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_MTS_NB_A,screened,33,6,432,334
+UNE_TUNE_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_GEO_DSB_NB_A,screened,36,14,352,190
+UNE_TUNE_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_DSB_NB_A,screened,12,3,144,70
+UNE_TUNE_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_MTS_DSB_NB_A,screened,123,68,880,418
+UNE_TUNE_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_DUR_NB_A,screened,674,114,8960,5994
+UNE_TUNE_SEX_AGE_DUR_NB_Q,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_AGE_DUR_NB_M,subannual frequency,0,0,0,0
+UNE_TUNE_SEX_DUR_GEO_NB_A,screened,60,17,688,462
+UNE_TUNE_SEX_DUR_MTS_NB_A,screened,60,16,704,518
+UNE_PUNE_SEX_ECO_NB_A,screened,168,71,1552,482
+UNE_PUNE_SEX_ECO_EDU_NB_A,screened,252,83,2704,1750
+UNE_PUNE_SEX_OCU_NB_A,screened,114,39,1200,292
+UNE_PUNE_SEX_OCU_EDU_NB_A,screened,90,23,1072,610
+UNE_TUNE_SEX_CAT_NB_A,screened,12,3,144,144
+UNE_TUNE_SEX_CAT_NB_Q,subannual frequency,0,0,0,0
+UNE_TUN1_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+UNE_TUN1_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+UNE_TUN1_SEX_AGE_DUR_NB_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_RT_A,screened,84,0,1344,1278
+UNE_DEAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_EDU_RT_A,screened,1350,599,12016,5358
+UNE_DEAP_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_EDU_RT_M,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_GEO_RT_A,screened,192,53,2224,1796
+UNE_DEAP_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_GEO_RT_M,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_MTS_RT_A,screened,528,141,6192,4192
+UNE_DEAP_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_DSB_RT_A,screened,106,44,992,524
+UNE_DEAP_SEX_AGE_DSB_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_AGE_CBR_RT_A,screened,108,30,1248,840
+UNE_DEAP_SEX_AGE_CCT_RT_A,screened,108,32,1216,782
+UNE_DEAP_SEX_EDU_RT_A,screened,84,22,992,468
+UNE_DEAP_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_EDU_RT_M,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_EDU_GEO_RT_A,screened,327,192,2160,1038
+UNE_DEAP_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_EDU_MTS_RT_A,screened,894,607,4592,1694
+UNE_DEAP_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_EDU_DSB_RT_A,screened,69,40,464,254
+UNE_DEAP_SEX_EDU_CBR_RT_A,screened,72,29,688,434
+UNE_DEAP_SEX_EDU_CCT_RT_A,screened,72,32,640,394
+UNE_DEAP_SEX_GEO_RT_A,screened,12,3,144,126
+UNE_DEAP_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_GEO_RT_M,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_GEO_MTS_RT_A,screened,128,54,1184,752
+UNE_DEAP_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_GEO_DSB_RT_A,screened,36,14,352,190
+UNE_DEAP_SEX_GEO_DSB_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_MTS_RT_A,screened,33,6,432,334
+UNE_DEAP_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_MTS_RT_M,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_DSB_RT_A,screened,12,3,144,68
+UNE_DEAP_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+UNE_DEAP_SEX_MTS_DSB_RT_A,screened,123,68,880,418
+UNE_DEAP_SEX_MTS_DSB_RT_Q,subannual frequency,0,0,0,0
+UNE_DEA1_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+UNE_DEA1_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+GED_XLU1_SEX_HHT_CHL_RT_A,screened,120,4,1856,1328
+GED_XLU1_SEX_HHT_GEO_RT_A,screened,72,18,864,642
+LUU_XLU2_SEX_RT_A,screened,3,0,48,36
+LUU_XLU2_SEX_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_RT_M,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_AGE_RT_A,screened,48,3,720,546
+LUU_XLU2_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_AGE_EDU_RT_A,screened,144,24,1920,1258
+LUU_XLU2_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_AGE_GEO_RT_A,screened,105,34,1136,816
+LUU_XLU2_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_AGE_MTS_RT_A,screened,108,27,1296,856
+LUU_XLU2_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_EDU_RT_A,screened,84,42,672,342
+LUU_XLU2_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_EDU_GEO_RT_A,screened,72,27,720,508
+LUU_XLU2_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_EDU_MTS_RT_A,screened,72,27,720,534
+LUU_XLU2_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_GEO_RT_A,screened,12,3,144,108
+LUU_XLU2_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_GEO_MTS_RT_A,screened,45,18,432,324
+LUU_XLU2_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_MTS_RT_A,screened,33,6,432,280
+LUU_XLU2_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU2_SEX_DSB_RT_A,screened,9,1,128,66
+LUU_XLU2_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+GED_XLU2_SEX_HHT_CHL_RT_A,screened,120,4,1856,1312
+GED_XLU2_SEX_HHT_GEO_RT_A,screened,72,18,864,644
+LUU_XLU3_SEX_RT_A,screened,3,0,48,36
+LUU_XLU3_SEX_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_RT_M,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_AGE_RT_A,screened,48,3,720,536
+LUU_XLU3_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_AGE_EDU_RT_A,screened,144,21,1968,1206
+LUU_XLU3_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_AGE_GEO_RT_A,screened,105,33,1152,808
+LUU_XLU3_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_AGE_MTS_RT_A,screened,108,27,1296,868
+LUU_XLU3_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_EDU_RT_A,screened,84,42,672,306
+LUU_XLU3_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_EDU_GEO_RT_A,screened,72,27,720,460
+LUU_XLU3_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_EDU_MTS_RT_A,screened,72,26,736,514
+LUU_XLU3_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_GEO_RT_A,screened,12,3,144,108
+LUU_XLU3_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_GEO_MTS_RT_A,screened,47,20,432,324
+LUU_XLU3_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_MTS_RT_A,screened,33,8,400,246
+LUU_XLU3_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU3_SEX_DSB_RT_A,screened,9,9,0,0
+LUU_XLU3_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+GED_XLU3_SEX_HHT_CHL_RT_A,screened,120,4,1856,1322
+GED_XLU3_SEX_HHT_GEO_RT_A,screened,75,21,864,636
+LUU_XLU4_SEX_NB_A,screened,3,0,48,36
+LUU_XLU4_SEX_NB_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_NB_M,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_RT_A,screened,3,0,48,36
+LUU_XLU4_SEX_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_RT_M,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_AGE_RT_A,screened,48,3,720,540
+LUU_XLU4_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_AGE_EDU_RT_A,screened,144,27,1872,1206
+LUU_XLU4_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_AGE_GEO_RT_A,screened,105,33,1152,836
+LUU_XLU4_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_AGE_MTS_RT_A,screened,108,27,1296,868
+LUU_XLU4_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_EDU_RT_A,screened,84,44,640,302
+LUU_XLU4_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_EDU_GEO_RT_A,screened,72,27,720,464
+LUU_XLU4_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_EDU_MTS_RT_A,screened,72,27,720,502
+LUU_XLU4_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_GEO_RT_A,screened,12,3,144,108
+LUU_XLU4_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_GEO_MTS_RT_A,screened,45,18,432,324
+LUU_XLU4_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_MTS_RT_A,screened,33,9,384,192
+LUU_XLU4_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+LUU_XLU4_SEX_DSB_RT_A,screened,9,9,0,0
+LUU_XLU4_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+GED_XLU4_SEX_HHT_CHL_RT_A,screened,120,4,1856,1294
+GED_XLU4_SEX_HHT_GEO_RT_A,screened,72,18,864,630
+LUU_XLUX_SEX_NB_A,screened,3,0,48,36
+LUU_XLUX_SEX_NB_Q,subannual frequency,0,0,0,0
+LUU_XLUX_SEX_RT_A,screened,3,0,48,36
+LUU_XLUX_SEX_RT_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_AGE_NB_A,screened,48,0,768,496
+EIP_WDIS_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_AGE_EDU_NB_A,screened,162,59,1648,892
+EIP_WDIS_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_AGE_GEO_NB_A,screened,108,35,1168,722
+EIP_WDIS_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_AGE_MTS_NB_A,screened,108,39,1104,738
+EIP_WDIS_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_EDU_GEO_NB_A,screened,72,38,544,314
+EIP_WDIS_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_EDU_MTS_NB_A,screened,72,30,672,344
+EIP_WDIS_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_GEO_NB_A,screened,12,3,144,106
+EIP_WDIS_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_GEO_MTS_NB_A,screened,45,18,432,284
+EIP_WDIS_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_MTS_NB_A,screened,33,10,368,178
+EIP_WDIS_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_WDIS_SEX_DSB_NB_A,screened,9,9,0,0
+EIP_WDIS_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_NB_A,screened,3,0,48,36
+EIP_XPLF_SEX_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_AGE_NB_A,screened,48,0,768,556
+EIP_XPLF_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_AGE_EDU_NB_A,screened,162,40,1952,1224
+EIP_XPLF_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_AGE_GEO_NB_A,screened,108,28,1280,886
+EIP_XPLF_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_AGE_MTS_NB_A,screened,108,31,1232,686
+EIP_XPLF_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_EDU_NB_A,screened,84,48,576,272
+EIP_XPLF_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_EDU_GEO_NB_A,screened,72,31,656,408
+EIP_XPLF_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_EDU_MTS_NB_A,screened,72,29,688,346
+EIP_XPLF_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_GEO_NB_A,screened,12,3,144,108
+EIP_XPLF_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_GEO_MTS_NB_A,screened,45,19,416,70
+EIP_XPLF_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_MTS_NB_A,screened,33,9,384,198
+EIP_XPLF_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_DSB_NB_A,screened,9,9,0,0
+EIP_XPLF_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EIP_XPLF_SEX_RT_A,screened,0,0,0,0
+EIP_XJOB_SEX_NB_A,screened,3,0,48,36
+EIP_XJOB_SEX_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_NB_A,screened,91,7,1344,1344
+EIP_TEIP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_EDU_NB_A,screened,1383,280,17648,8606
+EIP_TEIP_SEX_AGE_EDU_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_EDU_NB_M,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_GEO_NB_A,screened,210,66,2304,2016
+EIP_TEIP_SEX_AGE_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_GEO_NB_M,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_MTS_NB_A,screened,561,136,6800,5336
+EIP_TEIP_SEX_AGE_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_DSB_NB_A,screened,118,41,1232,758
+EIP_TEIP_SEX_AGE_DSB_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_AGE_CBR_NB_A,screened,108,25,1328,972
+EIP_TEIP_SEX_AGE_CCT_NB_A,screened,108,27,1296,950
+EIP_TEIP_SEX_EDU_NB_A,screened,91,18,1168,640
+EIP_TEIP_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_EDU_NB_M,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_EDU_GEO_NB_A,screened,349,165,2944,1448
+EIP_TEIP_SEX_EDU_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_EDU_MTS_NB_A,screened,946,538,6528,2414
+EIP_TEIP_SEX_EDU_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_EDU_DSB_NB_A,screened,76,26,800,360
+EIP_TEIP_SEX_EDU_CBR_NB_A,screened,72,17,880,584
+EIP_TEIP_SEX_EDU_CCT_NB_A,screened,72,20,832,526
+EIP_TEIP_SEX_GEO_NB_A,screened,15,6,144,126
+EIP_TEIP_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_GEO_NB_M,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_GEO_MTS_NB_A,screened,145,64,1296,916
+EIP_TEIP_SEX_GEO_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_GEO_DSB_NB_A,screened,51,24,432,270
+EIP_TEIP_SEX_GEO_DSB_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_MTS_NB_A,screened,39,12,432,360
+EIP_TEIP_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_MTS_NB_M,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_MTS_DSB_NB_A,screened,141,63,1248,700
+EIP_TEIP_SEX_MTS_DSB_NB_Q,subannual frequency,0,0,0,0
+EIP_TEIP_SEX_DSB_NB_A,screened,14,5,144,90
+EIP_TEIP_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EIP_XJOB_SEX_RT_A,screened,3,0,48,36
+EIP_XJOB_SEX_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_RT_A,screened,91,7,1344,1344
+EIP_DWAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_RT_M,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_EDU_RT_A,screened,1383,280,17648,8606
+EIP_DWAP_SEX_AGE_EDU_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_EDU_RT_M,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_GEO_RT_A,screened,210,66,2304,2016
+EIP_DWAP_SEX_AGE_GEO_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_GEO_RT_M,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_MTS_RT_A,screened,561,136,6800,5336
+EIP_DWAP_SEX_AGE_MTS_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_DSB_RT_A,screened,118,41,1232,758
+EIP_DWAP_SEX_AGE_DSB_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_AGE_CBR_RT_A,screened,108,25,1328,972
+EIP_DWAP_SEX_AGE_CCT_RT_A,screened,108,27,1296,950
+EIP_DWAP_SEX_EDU_RT_A,screened,91,18,1168,640
+EIP_DWAP_SEX_EDU_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_EDU_RT_M,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_EDU_GEO_RT_A,screened,349,165,2944,1448
+EIP_DWAP_SEX_EDU_GEO_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_EDU_MTS_RT_A,screened,946,539,6512,2414
+EIP_DWAP_SEX_EDU_MTS_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_EDU_DSB_RT_A,screened,76,26,800,360
+EIP_DWAP_SEX_EDU_CBR_RT_A,screened,72,17,880,584
+EIP_DWAP_SEX_EDU_CCT_RT_A,screened,72,20,832,526
+EIP_DWAP_SEX_GEO_RT_A,screened,15,6,144,126
+EIP_DWAP_SEX_GEO_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_GEO_RT_M,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_GEO_MTS_RT_A,screened,145,64,1296,916
+EIP_DWAP_SEX_GEO_MTS_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_GEO_DSB_RT_A,screened,51,24,432,270
+EIP_DWAP_SEX_GEO_DSB_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_MTS_RT_A,screened,39,12,432,360
+EIP_DWAP_SEX_MTS_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_MTS_RT_M,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_MTS_DSB_RT_A,screened,141,63,1248,700
+EIP_DWAP_SEX_MTS_DSB_RT_Q,subannual frequency,0,0,0,0
+EIP_DWAP_SEX_DSB_RT_A,screened,14,5,144,90
+EIP_DWAP_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+EIP_RCAR_SEX_RT_A,screened,4,1,48,0
+EIP_RCAR_SEX_AGE_RT_A,screened,17,3,224,0
+EIP_RCAR_SEX_EDU_RT_A,screened,20,6,224,0
+EIP_RCAR_SEX_GEO_RT_A,screened,14,14,0,0
+EIP_NEET_SEX_NB_A,screened,3,0,48,42
+EIP_NEET_SEX_NB_Q,subannual frequency,0,0,0,0
+EIP_NEET_SEX_AGE_NB_A,screened,9,0,144,126
+EIP_NEET_SEX_GEO_NB_A,screened,12,3,144,126
+EIP_NEET_SEX_EDU_NB_A,screened,18,1,272,210
+EIP_NEET_SEX_MTS_NB_A,screened,33,10,368,268
+EIP_NEET_SEX_DSB_NB_A,screened,12,6,96,60
+EIP_NEET_SEX_CBR_NB_A,screened,12,3,144,104
+EIP_NEET_SEX_CCT_NB_A,screened,12,3,144,96
+EIP_NEET_SEX_RT_A,screened,3,0,48,42
+EIP_NEET_SEX_RT_Q,subannual frequency,0,0,0,0
+EIP_NEET_SEX_AGE_RT_A,screened,9,0,144,126
+EIP_NEET_SEX_GEO_RT_A,screened,12,3,144,126
+EIP_NEET_SEX_EDU_RT_A,screened,18,1,272,210
+EIP_NEET_SEX_MTS_RT_A,screened,33,10,368,268
+EIP_NEET_SEX_DSB_RT_A,screened,12,6,96,60
+EIP_NEET_SEX_CBR_RT_A,screened,12,3,144,104
+EIP_NEET_SEX_CCT_RT_A,screened,12,3,144,96
+POP_3WAP_SEX_AGE_EDU_NB_A,screened,73,1,1152,862
+POP_3WAP_SEX_AGE_GEO_NB_A,screened,50,14,576,504
+POP_3WAP_SEX_AGE_STU_NB_A,screened,50,10,640,506
+POP_3WAP_SEX_AGE_DSB_NB_A,screened,50,21,464,262
+POP_3WAP_SEX_AGE_LMS_NB_A,screened,50,2,768,672
+POP_3WAP_SEX_AGE_TRS_NB_A,screened,60,12,768,576
+POP_3WAP_SEX_GEO_TRS_NB_A,screened,57,21,576,432
+POP_3WAP_SEX_EDU_TRS_NB_A,screened,90,31,944,620
+POP_3WAP_SEX_AGE_TRA_NB_A,screened,120,12,1728,1252
+POP_3WAP_SEX_GEO_TRA_NB_A,screened,117,36,1296,942
+POP_3WAP_SEX_EDU_TRA_NB_A,screened,180,63,1872,1272
+POP_3TED_SEX_STE_NB_A,screened,33,11,352,226
+POP_3TED_SEX_ECO_NB_A,screened,42,6,576,420
+POP_3TED_SEX_OCU_NB_A,screened,87,43,704,166
+EAP_3EAP_SEX_AGE_EDU_NB_A,screened,72,4,1088,814
+EAP_3EAP_SEX_AGE_GEO_NB_A,screened,48,12,576,504
+EAP_3EAP_SEX_AGE_STU_NB_A,screened,48,12,576,500
+EAP_3EAP_SEX_AGE_DSB_NB_A,screened,48,23,400,240
+EAP_3WAP_SEX_AGE_EDU_RT_A,screened,72,4,1088,814
+EAP_3WAP_SEX_AGE_GEO_RT_A,screened,48,12,576,504
+EAP_3WAP_SEX_AGE_DSB_RT_A,screened,48,23,400,240
+EAP_3WAP_SEX_AGE_STU_RT_A,screened,48,12,576,500
+EMP_3EMP_SEX_AGE_EDU_NB_A,screened,72,5,1072,808
+EMP_3EMP_SEX_AGE_GEO_NB_A,screened,48,12,576,502
+EMP_3EMP_SEX_AGE_DSB_NB_A,screened,48,24,384,232
+EMP_3EMP_SEX_AGE_STU_NB_A,screened,48,12,576,500
+EMP_3EMP_SEX_AGE_STE_NB_A,screened,132,39,1488,1274
+EMP_3EMP_SEX_AGE_ECO_NB_A,screened,674,196,7648,4028
+EMP_3EMP_SEX_AGE_OCU_NB_A,screened,348,50,4768,1738
+EMP_3EMP_SEX_AGE_GAI_NB_A,screened,84,84,0,0
+EMP_3EMP_SEX_AGE_HOW_NB_A,screened,108,2,1696,1348
+EMP_3EMP_SEX_AGE_JBT_NB_A,screened,48,12,576,504
+EMP_3WAP_SEX_AGE_DSB_RT_A,screened,48,24,384,232
+EMP_3WAP_SEX_AGE_EDU_RT_A,screened,72,5,1072,806
+EMP_3WAP_SEX_AGE_GEO_RT_A,screened,48,12,576,502
+EMP_3WAP_SEX_AGE_STU_RT_A,screened,48,12,576,500
+EMP_3TRU_SEX_AGE_GEO_NB_A,screened,48,12,576,396
+EMP_3TRU_SEX_AGE_GEO_RT_A,screened,48,12,576,390
+EMP_3IFL_SEX_AGE_RT_A,screened,12,0,192,72
+EES_3EES_SEX_AGE_JBC_NB_A,screened,48,1,752,444
+UNE_3UNE_SEX_AGE_EDU_NB_A,screened,72,15,912,654
+UNE_3UNE_SEX_AGE_GEO_NB_A,screened,48,12,576,496
+UNE_3UNE_SEX_AGE_STU_NB_A,screened,48,12,576,482
+UNE_3UNE_SEX_AGE_DSB_NB_A,screened,48,24,384,180
+UNE_3EAP_SEX_AGE_DSB_RT_A,screened,48,24,384,180
+UNE_3UNE_SEX_AGE_CAT_NB_A,screened,48,12,576,498
+UNE_3UNE_SEX_AGE_DUR_NB_A,screened,72,13,944,652
+UNE_3EAP_SEX_AGE_GEO_RT_A,screened,48,12,576,496
+UNE_3EAP_SEX_AGE_EDU_RT_A,screened,72,17,880,654
+UNE_3EAP_SEX_AGE_STU_RT_A,screened,48,12,576,482
+UNE_3WAP_SEX_AGE_STU_RT_A,screened,48,12,576,482
+UNE_3WAP_SEX_AGE_DSB_RT_A,screened,48,24,384,180
+UNE_3WAP_SEX_AGE_GEO_RT_A,screened,48,12,576,496
+UNE_3WAP_SEX_AGE_EDU_RT_A,screened,72,17,880,654
+EIP_3EIP_SEX_AGE_GEO_NB_A,screened,49,13,576,504
+EIP_3EIP_SEX_AGE_EDU_NB_A,screened,73,2,1136,818
+EIP_3EIP_SEX_AGE_STU_NB_A,screened,49,12,592,504
+EIP_3EIP_SEX_AGE_DSB_NB_A,screened,50,23,432,246
+EIP_3EET_SEX_AGE_NB_A,screened,12,0,192,168
+EIP_3DIS_SEX_AGE_GEO_NB_A,screened,48,19,464,174
+EIP_3WAP_SEX_AGE_GEO_RT_A,screened,49,13,576,504
+EIP_3WAP_SEX_AGE_EDU_RT_A,screened,73,2,1136,818
+EIP_3WAP_SEX_AGE_STU_RT_A,screened,49,12,592,504
+EIP_3WAP_SEX_AGE_DSB_RT_A,screened,50,23,432,246
+EIP_3EET_SEX_AGE_RT_A,screened,12,0,192,168
+HOW_TEMP_SEX_NB_A,screened,4,1,48,42
+HOW_TEMP_SEX_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_NB_M,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_AGE_NB_A,screened,50,5,720,630
+HOW_TEMP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_AGE_ECO_NB_A,screened,1657,560,17552,12494
+HOW_TEMP_SEX_AGE_ECO_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_AGE_OCU_NB_A,screened,816,107,11344,4964
+HOW_TEMP_SEX_AGE_OCU_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_AGE_INS_NB_A,screened,183,48,2160,1620
+HOW_TEMP_SEX_AGE_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_AGE_JBT_NB_A,screened,145,10,2160,1890
+HOW_TEMP_SEX_AGE_JBT_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_AGE_JBT_NB_M,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_ECO_NB_A,screened,172,20,2432,1278
+HOW_TEMP_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_EC2_NB_A,screened,460,218,3872,474
+HOW_TEMP_SEX_ECO_EDU_NB_A,screened,4648,3496,18432,8994
+HOW_TEMP_SEX_ECO_EDU_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_ECO_GEO_NB_A,screened,167,45,1952,1320
+HOW_TEMP_AGE_EC2_NB_A,screened,459,245,3424,180
+HOW_TEMP_SEX_ECO_MTS_NB_A,screened,472,134,5408,3550
+HOW_TEMP_SEX_ECO_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_ECO_DSB_NB_A,screened,172,172,0,0
+HOW_TEMP_ECO_OCU_NB_A,screened,1569,997,9152,2652
+HOW_TEMP_ECO_OCU_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_ECO_INS_NB_A,screened,656,386,4320,1212
+HOW_TEMP_SEX_ECO_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_ECO_INS_NB_M,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_ECO_EST_NB_A,screened,1176,570,9696,2700
+HOW_TEMP_SEX_ECO_EST_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_OCU_NB_A,screened,91,9,1312,502
+HOW_TEMP_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_OCU_EDU_NB_A,screened,2406,1764,10272,2758
+HOW_TEMP_SEX_OCU_EDU_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_OCU_GEO_NB_A,screened,353,116,3792,1030
+HOW_TEMP_SEX_OCU_MTS_NB_A,screened,958,498,7360,2656
+HOW_TEMP_SEX_OCU_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_OCU_DSB_NB_A,screened,62,62,0,0
+HOW_TEMP_SEX_OCU_INS_NB_A,screened,345,211,2144,1130
+HOW_TEMP_SEX_OCU_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_OCU_EST_NB_A,screened,555,279,4416,950
+HOW_TEMP_SEX_OCU_EST_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_OC2_NB_A,screened,227,19,3328,458
+HOW_TEMP_AGE_OC2_NB_A,screened,225,26,3184,418
+HOW_TEMP_SEX_INS_NB_A,screened,13,4,144,108
+HOW_TEMP_SEX_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_INS_GEO_NB_A,screened,46,19,432,324
+HOW_TEMP_SEX_INS_GEO_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_INS_MTS_NB_A,screened,134,53,1296,914
+HOW_TEMP_SEX_INS_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_INS_DSB_NB_A,screened,38,38,0,0
+HOW_TEMP_SEX_INS_DSB_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_EST_NB_A,screened,39,0,624,282
+HOW_TEMP_SEX_EST_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_EST_NB_M,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_EST_GEO_NB_A,screened,156,48,1728,552
+HOW_TEMP_SEX_EST_GEO_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_EST_MTS_NB_A,screened,429,112,5072,1824
+HOW_TEMP_SEX_EST_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_TEMP_SEX_EST_DSB_NB_A,screened,45,45,0,0
+HOW_TEMP_SEX_EST_DSB_NB_Q,subannual frequency,0,0,0,0
+HOW_UEMP_SEX_NB_A,screened,3,0,48,36
+HOW_XEES_SEX_NB_A,screened,3,0,48,42
+HOW_XEES_SEX_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_NB_M,subannual frequency,0,0,0,0
+HOW_XEES_SEX_AGE_NB_A,screened,45,0,720,626
+HOW_XEES_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+HOW_XEES_SEX_AGE_ECO_NB_A,screened,1638,568,17120,11924
+HOW_XEES_SEX_AGE_ECO_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_AGE_OCU_NB_A,screened,797,125,10752,4392
+HOW_XEES_SEX_AGE_OCU_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_AGE_INS_NB_A,screened,180,45,2160,1620
+HOW_XEES_SEX_AGE_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_AGE_JBC_NB_A,screened,180,11,2704,1686
+HOW_XEES_SEX_AGE_JBC_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_AGE_JBC_NB_M,subannual frequency,0,0,0,0
+HOW_XEES_SEX_EDU_NB_A,screened,84,36,768,436
+HOW_XEES_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_GEO_NB_A,screened,12,3,144,108
+HOW_XEES_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_DSB_NB_A,screened,12,12,0,0
+HOW_XEES_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_MTS_NB_A,screened,33,6,432,354
+HOW_XEES_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_CCT_NB_A,screened,12,3,144,108
+HOW_XEES_SEX_CBR_NB_A,screened,12,3,144,108
+HOW_XEES_SEX_ECO_NB_A,screened,168,17,2416,1262
+HOW_XEES_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+HOW_XEES_SEX_ECO_EDU_NB_A,screened,4609,3508,17616,8440
+HOW_XEES_SEX_ECO_EDU_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_ECO_GEO_NB_A,screened,162,42,1920,1312
+HOW_XEES_SEX_ECO_MTS_NB_A,screened,462,128,5344,3478
+HOW_XEES_SEX_ECO_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_ECO_DSB_NB_A,screened,168,168,0,0
+HOW_XEES_ECO_OCU_NB_A,screened,1559,997,8992,2390
+HOW_XEES_ECO_OCU_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_ECO_INS_NB_A,screened,610,348,4192,1194
+HOW_XEES_SEX_ECO_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_ECO_INS_NB_M,subannual frequency,0,0,0,0
+HOW_XEES_SEX_ECO_EST_NB_A,screened,1175,631,8704,2372
+HOW_XEES_SEX_ECO_EST_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_EC2_NB_A,screened,459,225,3744,240
+HOW_XEES_AGE_EC2_NB_A,screened,459,257,3232,38
+HOW_XEES_SEX_OCU_NB_A,screened,87,5,1312,498
+HOW_XEES_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+HOW_XEES_SEX_OCU_EDU_NB_A,screened,2366,1757,9744,2406
+HOW_XEES_SEX_OCU_EDU_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_OCU_GEO_NB_A,screened,347,113,3744,838
+HOW_XEES_SEX_OCU_MTS_NB_A,screened,944,499,7120,2528
+HOW_XEES_SEX_OCU_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_OCU_DSB_NB_A,screened,60,60,0,0
+HOW_XEES_SEX_OCU_INS_NB_A,screened,323,189,2144,986
+HOW_XEES_SEX_OCU_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_OCU_EST_NB_A,screened,554,288,4256,888
+HOW_XEES_SEX_OCU_EST_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_OC2_NB_A,screened,225,19,3296,326
+EIP_WDIS_SEX_EDU_NB_A,screened,84,56,448,208
+EIP_WDIS_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_AGE_OC2_NB_A,screened,225,31,3104,294
+HOW_XEES_SEX_INS_NB_A,screened,12,3,144,108
+HOW_XEES_SEX_INS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_INS_GEO_NB_A,screened,45,18,432,324
+HOW_XEES_SEX_INS_GEO_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_INS_MTS_NB_A,screened,132,51,1296,912
+HOW_XEES_SEX_INS_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_INS_DSB_NB_A,screened,36,36,0,0
+HOW_XEES_SEX_INS_DSB_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_EST_NB_A,screened,39,0,624,268
+HOW_XEES_SEX_EST_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_EST_NB_M,subannual frequency,0,0,0,0
+HOW_XEES_SEX_EST_GEO_NB_A,screened,156,50,1696,364
+HOW_XEES_SEX_EST_GEO_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_EST_MTS_NB_A,screened,429,125,4864,1636
+HOW_XEES_SEX_EST_MTS_NB_Q,subannual frequency,0,0,0,0
+HOW_XEES_SEX_EST_DSB_NB_A,screened,45,45,0,0
+HOW_XEES_SEX_EST_DSB_NB_Q,subannual frequency,0,0,0,0
+GED_PHOW_SEX_HHT_CHL_NB_A,screened,120,4,1856,1332
+GED_PHOW_SEX_HHT_GEO_NB_A,screened,72,18,864,648
+HOW_UEES_SEX_NB_A,screened,3,0,48,36
+EAR_EHRA_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,36
+EAR_EHRA_SEX_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_NB_M,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRA_SEX_AGE_NB_A,screened with CPI-deflated local earnings,24,0,384,288
+EAR_EHRA_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_AGE_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRA_SEX_EDU_NB_A,screened with CPI-deflated local earnings,87,56,496,192
+EAR_EHRA_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_EDU_CUR_NB_A,screened,9,0,144,90
+EAR_EHRA_SEX_GEO_NB_A,screened with CPI-deflated local earnings,12,3,144,54
+EAR_EHRA_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_GEO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRA_SEX_MTS_NB_A,screened with CPI-deflated local earnings,33,6,432,286
+EAR_EHRA_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_MTS_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRA_SEX_DSB_NB_A,screened with CPI-deflated local earnings,12,12,0,0
+EAR_EHRA_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_DSB_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRA_SEX_ECO_NB_A,screened with CPI-deflated local earnings,168,73,1520,426
+EAR_EHRA_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_ECO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRA_SEX_OCU_NB_A,screened with CPI-deflated local earnings,87,43,704,272
+EAR_EHRA_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+EAR_EHRA_SEX_OCU_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRM_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,36
+EAR_EHRM_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRM_SEX_AGE_NB_A,screened with CPI-deflated local earnings,24,0,384,286
+EAR_EHRM_SEX_AGE_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRM_SEX_EDU_NB_A,screened with CPI-deflated local earnings,87,56,496,192
+EAR_EHRM_SEX_EDU_CUR_NB_A,screened,9,0,144,78
+EAR_EHRM_SEX_GEO_NB_A,screened with CPI-deflated local earnings,12,3,144,54
+EAR_EHRM_SEX_GEO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRM_SEX_MTS_NB_A,screened with CPI-deflated local earnings,33,6,432,240
+EAR_EHRM_SEX_MTS_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRM_SEX_DSB_NB_A,screened with CPI-deflated local earnings,12,12,0,0
+EAR_EHRM_SEX_DSB_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRM_SEX_ECO_NB_A,screened with CPI-deflated local earnings,168,73,1520,424
+EAR_EHRM_SEX_ECO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRM_SEX_OCU_NB_A,screened with CPI-deflated local earnings,87,43,704,212
+EAR_EHRM_SEX_OCU_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EHRG_SEX_NB_A,screened,3,0,48,36
+EAR_EHRG_SEX_AGE_NB_A,screened,24,0,384,286
+EAR_EHRG_SEX_EDU_NB_A,screened,84,55,464,162
+EAR_EHRG_SEX_GEO_NB_A,screened,12,3,144,54
+EAR_EHRG_SEX_MTS_NB_A,screened,33,6,432,240
+EAR_EHRG_SEX_DSB_NB_A,screened,12,12,0,0
+EAR_EHRG_SEX_ECO_NB_A,screened,168,72,1536,424
+EAR_EHRG_SEX_OCU_NB_A,screened,87,42,720,212
+EAR_EMTA_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,36
+EAR_EMTA_SEX_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_NB_M,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_AGE_NB_A,screened with CPI-deflated local earnings,45,0,720,540
+EAR_EMTA_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_AGE_NB_M,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_AGE_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_EDU_NB_A,screened with CPI-deflated local earnings,87,51,576,224
+EAR_EMTA_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_EDU_CUR_NB_A,screened,9,0,144,108
+EAR_EMTA_SEX_GEO_NB_A,screened with CPI-deflated local earnings,12,3,144,108
+EAR_EMTA_SEX_GEO_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_GEO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_MTS_NB_A,screened with CPI-deflated local earnings,33,6,432,324
+EAR_EMTA_SEX_MTS_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_MTS_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_DSB_NB_A,screened with CPI-deflated local earnings,12,3,144,90
+EAR_EMTA_SEX_DSB_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_DSB_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_CCT_NB_A,screened with CPI-deflated local earnings,12,12,0,0
+EAR_EMTA_SEX_CCT_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_CBR_NB_A,screened with CPI-deflated local earnings,12,3,144,0
+EAR_EMTA_SEX_CBR_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_ECO_NB_A,screened with CPI-deflated local earnings,144,42,1632,572
+EAR_EMTA_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_ECO_NB_M,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_ECO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_OCU_NB_A,screened with CPI-deflated local earnings,87,40,752,286
+EAR_EMTA_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_OCU_NB_M,subannual frequency,0,0,0,0
+EAR_EMTA_SEX_OCU_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTM_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,36
+EAR_EMTM_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTM_SEX_AGE_NB_A,screened with CPI-deflated local earnings,45,0,720,540
+EAR_EMTM_SEX_AGE_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTM_SEX_EDU_NB_A,screened with CPI-deflated local earnings,87,51,576,218
+EAR_EMTM_SEX_EDU_CUR_NB_A,screened,9,0,144,108
+EAR_EMTM_SEX_GEO_NB_A,screened with CPI-deflated local earnings,12,3,144,108
+EAR_EMTM_SEX_GEO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTM_SEX_MTS_NB_A,screened with CPI-deflated local earnings,33,6,432,324
+EAR_EMTM_SEX_MTS_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTM_SEX_DSB_NB_A,screened with CPI-deflated local earnings,12,3,144,90
+EAR_EMTM_SEX_DSB_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTM_SEX_ECO_NB_A,screened with CPI-deflated local earnings,111,9,1632,434
+EAR_EMTM_SEX_ECO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTM_SEX_OCU_NB_A,screened with CPI-deflated local earnings,87,40,752,286
+EAR_EMTM_SEX_OCU_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTG_SEX_NB_A,screened,3,0,48,36
+EAR_EMTG_SEX_AGE_NB_A,screened,24,0,384,288
+EAR_EMTG_SEX_EDU_NB_A,screened,84,51,528,180
+EAR_EMTG_SEX_GEO_NB_A,screened,12,3,144,108
+EAR_EMTG_SEX_MTS_NB_A,screened,33,6,432,324
+EAR_EMTG_SEX_DSB_NB_A,screened,12,3,144,90
+EAR_EMTG_SEX_ECO_NB_A,screened,168,66,1632,434
+EAR_EMTG_SEX_OCU_NB_A,screened,87,40,752,286
+GED_PEAR_SEX_HHT_CHL_NB_A,screened with CPI-deflated local earnings,122,122,0,0
+GED_PEAR_SEX_HHT_GEO_NB_A,screened with CPI-deflated local earnings,55,55,0,0
+EAR_INEE_NOC_NB_A,screened with CPI-deflated local earnings,1,0,16,16
+EAR_INEE_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_XTLP_SEX_RT_A,screened,3,0,48,36
+EAR_XFLS_NOC_RT_A,screened,1,0,16,12
+EAR_GGAP_OCU_RT_A,screened,29,14,240,92
+CPI_XCPI_COI_RT_A,screened,13,0,208,208
+CPI_XCPI_COI_RT_Q,subannual frequency,0,0,0,0
+CPI_XCPI_COI_RT_M,subannual frequency,0,0,0,0
+CPI_NCPD_COI_RT_Q,subannual frequency,0,0,0,0
+CPI_NCPD_COI_RT_M,subannual frequency,0,0,0,0
+CPI_NCYR_COI_RT_A,screened,13,0,208,208
+CPI_NCYR_COI_RT_Q,subannual frequency,0,0,0,0
+CPI_NCYR_COI_RT_M,subannual frequency,0,0,0,0
+CPI_NWGT_COI_RT_A,screened,12,0,192,192
+CCF_XOXR_CUR_RT_A,screened,3,1,32,16
+CCF_XPPP_CUR_RT_A,screened,3,1,32,18
+LAC_XEES_NOC_NB_A,screened with CPI-deflated local earnings,1,0,16,0
+LAC_XEES_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+LAC_XEES_ECO_NB_A,screened with CPI-deflated local earnings,54,30,384,16
+LAC_XEES_ECO_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+INJ_DAYS_SEX_MIG_NB_A,screened,12,9,48,2
+INJ_DAYS_ECO_NB_A,screened,50,22,448,14
+INJ_FATL_SEX_MIG_NB_A,screened,12,9,48,24
+INJ_FATL_ECO_NB_A,screened,56,28,448,54
+INJ_NFTL_SEX_MIG_NB_A,screened,13,10,48,28
+INJ_NFTL_ECO_NB_A,screened,50,22,448,48
+INJ_NFTL_INJ_ECO_NB_A,screened,185,164,336,0
+INJ_NFTL_SEX_INJ_MIG_NB_A,screened,36,27,144,0
+INJ_FATL_SEX_MIG_RT_A,screened,9,6,48,6
+INJ_FATL_ECO_RT_A,screened,65,44,336,32
+INJ_NFTL_SEX_MIG_RT_A,screened,9,6,48,4
+INJ_NFTL_ECO_RT_A,screened,65,38,432,48
+LAI_WOPL_NOC_NB_A,screened,1,0,16,0
+LAI_INSP_SEX_NB_A,screened,4,1,48,0
+LAI_VIST_NOC_NB_A,screened,1,0,16,0
+LAI_INDE_NOC_RT_A,screened,1,0,16,0
+LAI_VDIN_NOC_RT_A,screened,1,0,16,0
+ILR_TUMT_NOC_RT_A,screened,1,0,16,12
+ILR_CBCT_NOC_RT_A,screened,1,0,16,4
+STR_TSTR_ECO_NB_A,screened,56,43,208,18
+STR_DAYS_ECO_NB_A,screened,56,45,176,18
+STR_WORK_ECO_NB_A,screened,56,44,192,18
+STR_DAYS_ECO_RT_A,screened,63,59,64,0
+POP_MFRB_SEX_CBR_NB_A,screened,481,481,0,0
+POP_MFRC_SEX_CCT_NB_A,screened,467,467,0,0
+EMP_MFRB_SEX_CBR_NB_A,screened,460,460,0,0
+EMP_MFRC_SEX_CCT_NB_A,screened,436,436,0,0
+POP_MNAS_SEX_CRS_NB_A,screened,184,184,0,0
+POP_MFLB_SEX_CBR_NB_A,screened,436,436,0,0
+POP_MFLC_SEX_CCT_NB_A,screened,461,461,0,0
+POP_MFLB_SEX_EDU_NB_A,screened,54,54,0,0
+POP_MFLC_SEX_EDU_NB_A,screened,54,54,0,0
+POP_MNAR_SEX_CPR_NB_A,screened,348,348,0,0
+EMP_MFLB_SEX_ECO_NB_A,screened,111,111,0,0
+EMP_MFLC_SEX_ECO_NB_A,screened,111,111,0,0
+EMP_MFLB_SEX_OCU_NB_A,screened,87,87,0,0
+EMP_MFLC_SEX_OCU_NB_A,screened,51,51,0,0
+POP_MNAO_SEX_CDS_NB_A,screened,218,218,0,0
+EMP_MNAO_SEX_CDS_NB_A,screened,201,201,0,0
+EMP_MNAO_SEX_EDU_NB_A,screened,54,54,0,0
+EMP_MNAO_SEX_ECO_NB_A,screened,111,111,0,0
+EMP_MNAO_SEX_OCU_NB_A,screened,51,51,0,0
+EMP_TEMP_SEX_CAR_NB_A,screened,20,2,288,142
+EMP_CARE_SEX_AGE_NB_A,screened,27,0,432,216
+EMP_CARE_SEX_EDU_NB_A,screened,18,3,240,114
+EMP_CARE_SEX_MTS_NB_A,screened,12,3,144,72
+EMP_CARE_SEX_GEO_NB_A,screened,12,3,144,54
+EMP_CARE_SEX_CCT_NB_A,screened,12,6,96,0
+EMP_CARE_SEX_CBR_NB_A,screened,12,3,144,0
+EMP_CARE_SEX_STE_NB_A,screened,12,3,144,72
+EMP_CARE_SEX_ECO_NB_A,screened,166,118,768,146
+EMP_CARE_SEX_EC2_NB_A,screened,400,376,384,0
+EMP_CARE_SEX_OCU_NB_A,screened,86,47,624,172
+EMP_CARE_SEX_OC2_NB_A,screened,220,157,1008,64
+EMP_CARE_SEX_HOW_NB_A,screened,27,3,384,132
+EMP_CARE_SEX_JBT_NB_A,screened,12,3,144,72
+EES_CARE_SEX_INS_NB_A,screened,12,3,144,72
+EES_CARE_SEX_JBC_NB_A,screened,12,3,144,0
+EES_XPLV_SEX_RT_A,screened,3,3,0,0
+EMP_CNIF_SEX_NB_A,screened,3,1,32,0
+EMP_CNIF_SEX_RT_A,screened,3,1,32,0
+EMP_CPIF_SEX_NB_A,screened,3,2,16,0
+EMP_CPIF_SEX_RT_A,screened,3,2,16,0
+HOW_EARE_SEX_NB_A,screened,3,0,48,18
+HOW_CARE_SEX_NB_A,screened,3,0,48,18
+EAR_CMTA_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,12
+EAR_CHRA_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,6
+EAR_CMTA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_CHRA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EMP_STEM_SEX_AGE_NB_A,screened,27,1,416,0
+EMP_STEM_SEX_CBR_NB_A,screened,12,12,0,0
+EMP_STEM_SEX_CCT_NB_A,screened,12,12,0,0
+EMP_STEM_SEX_EDU_NB_A,screened,18,6,192,0
+EMP_STEM_SEX_GEO_NB_A,screened,12,12,0,0
+EMP_STEM_SEX_MTS_NB_A,screened,12,3,144,0
+EMP_STEM_SEX_STE_NB_A,screened,12,3,144,0
+EMP_STEM_SEX_ECO_NB_A,screened,93,28,1040,0
+EMP_STEM_SEX_EC2_NB_A,screened,270,199,1136,0
+EMP_STEM_SEX_OCU_NB_A,screened,21,6,240,0
+EMP_STEM_SEX_OC2_NB_A,screened,30,9,336,0
+EMP_STEM_SEX_HOW_NB_A,screened,27,4,368,0
+EMP_STEM_SEX_JBT_NB_A,screened,12,3,144,0
+EES_STEM_SEX_INS_NB_A,screened,12,3,144,0
+EES_STEM_SEX_JBC_NB_A,screened,12,12,0,0
+EMP_SNIF_SEX_NB_A,screened,3,3,0,0
+EMP_SNIF_SEX_RT_A,screened,3,3,0,0
+EMP_SPIF_SEX_NB_A,screened,3,3,0,0
+EMP_SPIF_SEX_RT_A,screened,3,3,0,0
+HOW_STEM_SEX_NB_A,screened,3,0,48,0
+HOW_STEE_SEX_NB_A,screened,3,0,48,0
+EAR_SMTA_SEX_NB_A,screened with CPI-deflated local earnings,3,3,0,0
+EAR_SMTA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_SHRA_SEX_NB_A,screened with CPI-deflated local earnings,3,3,0,0
+EAR_SHRA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EMP_TOUR_SEX_AGE_NB_A,screened,27,27,0,0
+EMP_TOUR_SEX_CBR_NB_A,screened,12,12,0,0
+EMP_TOUR_SEX_CCT_NB_A,screened,10,10,0,0
+EMP_TOUR_SEX_EDU_NB_A,screened,18,18,0,0
+EMP_TOUR_SEX_GEO_NB_A,screened,12,12,0,0
+EMP_TOUR_SEX_MTS_NB_A,screened,12,12,0,0
+EMP_TOUR_SEX_STE_NB_A,screened,12,12,0,0
+EMP_TOUR_SEX_ECO_NB_A,screened,27,27,0,0
+EMP_TOUR_SEX_EC2_NB_A,screened,39,39,0,0
+EMP_TOUR_SEX_OCU_NB_A,screened,86,86,0,0
+EMP_TOUR_SEX_OC2_NB_A,screened,172,172,0,0
+EMP_TOUR_SEX_HOW_NB_A,screened,27,27,0,0
+EMP_TOUR_SEX_JBT_NB_A,screened,11,11,0,0
+EES_TOUR_SEX_INS_NB_A,screened,12,12,0,0
+EES_TOUR_SEX_JBC_NB_A,screened,12,12,0,0
+EMP_TNIF_SEX_NB_A,screened,3,3,0,0
+EMP_TNIF_SEX_RT_A,screened,3,3,0,0
+EMP_TPIF_SEX_NB_A,screened,3,3,0,0
+EMP_TPIF_SEX_RT_A,screened,3,3,0,0
+HOW_TOUR_SEX_NB_A,screened,3,3,0,0
+HOW_TOUE_SEX_NB_A,screened,3,3,0,0
+EAR_TMTA_SEX_NB_A,screened with CPI-deflated local earnings,3,3,0,0
+EAR_TMTA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_THRA_SEX_NB_A,screened with CPI-deflated local earnings,3,3,0,0
+EAR_THRA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EMP_PUBL_SEX_AGE_NB_A,screened,27,0,432,372
+EMP_PUBL_SEX_CBR_NB_A,screened,12,3,144,52
+EMP_PUBL_SEX_EDU_NB_A,screened,18,1,272,198
+EMP_PUBL_SEX_GEO_NB_A,screened,12,3,144,108
+EMP_PUBL_SEX_MTS_NB_A,screened,12,3,144,126
+EMP_PUBL_SEX_ECO_NB_A,screened,168,81,1392,456
+EMP_PUBL_SEX_EC2_NB_A,screened,446,411,560,0
+EMP_PUBL_SEX_OCU_NB_A,screened,87,41,736,388
+EMP_PUBL_SEX_OC2_NB_A,screened,225,138,1392,156
+EMP_PUBL_SEX_STE_NB_A,screened,12,6,96,84
+EMP_PUBL_SEX_HOW_NB_A,screened,27,3,384,288
+EMP_PUBL_SEX_JBT_NB_A,screened,12,3,144,126
+EES_PUBL_SEX_JBC_NB_A,screened,12,2,160,108
+HOW_PUBL_SEX_NB_A,screened,3,0,48,36
+HOW_PUBE_SEX_NB_A,screened,3,0,48,36
+EAR_PMTA_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,36
+EAR_PMTA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_PHRA_SEX_NB_A,screened with CPI-deflated local earnings,3,0,48,30
+EAR_PHRA_SEX_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+POP_2POP_SEX_NB_A,screened,3,0,48,48
+POP_2WAP_SEX_AGE_NB_A,screened,84,0,1344,1344
+CLD_2POP_SEX_AGE_NB_A,screened,12,0,192,192
+POP_2LDR_NOC_RT_A,screened,1,0,16,16
+EAP_2EAP_SEX_AGE_NB_A,screened,27,0,432,432
+EAP_2WAP_SEX_AGE_RT_A,screened,27,0,432,432
+EMP_2EMP_SEX_AGE_NB_A,screened,9,0,144,144
+EMP_2EMP_SEX_STE_NB_A,screened,24,0,384,384
+EMP_2EMP_AGE_STE_NB_A,screened,24,0,384,384
+EMP_2EMP_SEX_ECO_NB_A,screened,102,0,1632,1632
+EMP_2EMP_SEX_OCU_NB_A,screened,39,0,624,624
+EMP_2EMP_SEX_AGE_CLA_NB_A,screened,54,0,864,864
+EMP_2IFL_SEX_NB_A,screened,0,0,0,0
+EMP_2IFL_SEX_RT_A,screened,0,0,0,0
+EMP_2WAP_SEX_AGE_RT_A,screened,9,0,144,144
+EMP_2TRU_SEX_AGE_NB_A,screened,9,0,144,144
+EMP_2TRU_SEX_AGE_RT_A,screened,9,0,144,144
+UNE_2UNE_SEX_AGE_NB_A,screened,9,0,144,144
+UNE_2EAP_SEX_AGE_RT_A,screened,9,0,144,144
+LUU_2LU2_SEX_RT_A,screened,3,0,48,48
+LUU_2LU2_SEX_AGE_RT_A,screened,9,0,144,144
+LUU_2LU3_SEX_RT_A,screened,0,0,0,0
+LUU_2LU4_SEX_NB_A,screened,0,0,0,0
+LUU_2LU4_SEX_RT_A,screened,0,0,0,0
+LUU_2LUX_SEX_NB_A,screened,0,0,0,0
+LUU_2LUX_SEX_RT_A,screened,0,0,0,0
+EIP_2PLF_SEX_NB_A,screened,0,0,0,0
+EIP_2PLF_SEX_RT_A,screened,0,0,0,0
+EIP_2JOB_SEX_NB_A,screened,0,0,0,0
+EIP_2JOB_SEX_RT_A,screened,0,0,0,0
+EIP_2EIP_SEX_AGE_NB_A,screened,27,0,432,432
+EIP_2EET_SEX_NB_A,screened,3,0,48,48
+GDP_2HRW_NOC_NB_A,screened,1,0,16,16
+EIP_2WAP_SEX_AGE_RT_A,screened,27,0,432,432
+EIP_2EET_SEX_RT_A,screened,3,0,48,48
+LAP_2GDP_NOC_RT_A,screened,1,0,16,16
+LAP_2LID_QTL_RT_A,screened,10,0,160,160
+GDP_211P_NOC_NB_A,screened,1,0,16,16
+GDP_2TOT_NOC_NB_A,screened,1,0,16,16
+LAP_2FTM_NOC_RT_A,screened,0,0,0,0
+GDP_205U_NOC_NB_A,screened,1,0,16,16
+GED_2LFP_SEX_HHT_RT_A,screened,0,0,0,0
+GED_2LFP_SEX_HHT_NB_A,screened,0,0,0,0
+EMP_2FTE_SEX_JBF_NB_A,screened,6,0,96,96
+HOW_2TDP_SEX_RT_A,screened,3,0,48,48
+HOW_2TOT_SEX_NB_A,screened,3,0,48,48
+HOW_2EMP_SEX_NB_A,screened,3,0,48,48
+EAP_5EAP_SEX_AGE_NB_A,screened,89,89,0,0
+EAP_5EAP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EAP_5WAP_SEX_AGE_RT_A,screened,86,86,0,0
+EAP_5WAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_5EMP_SEX_AGE_NB_A,screened,89,89,0,0
+EMP_5EMP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_5EMP_SEX_EDU_NB_A,screened,86,86,0,0
+EMP_5EMP_SEX_EDU_NB_Q,subannual frequency,0,0,0,0
+EMP_5EMP_SEX_STE_NB_A,span shorter than ten years,0,0,0,0
+EMP_5EMP_SEX_STE_NB_Q,subannual frequency,0,0,0,0
+EMP_5EMP_SEX_AGE_STE_NB_A,span shorter than ten years,0,0,0,0
+EMP_5EMP_SEX_AGE_STE_NB_Q,subannual frequency,0,0,0,0
+EMP_5EMP_SEX_ECO_NB_A,screened,44,44,0,0
+EMP_5EMP_SEX_ECO_NB_Q,subannual frequency,0,0,0,0
+EMP_5EMP_SEX_OCU_NB_A,screened,73,73,0,0
+EMP_5EMP_SEX_OCU_NB_Q,subannual frequency,0,0,0,0
+EMP_5EMP_SEX_OC2_NB_A,screened,225,225,0,0
+EMP_5EMP_SEX_OC2_NB_Q,subannual frequency,0,0,0,0
+EMP_5NIF_SEX_ECO_RT_A,screened,18,18,0,0
+EMP_5NIF_SEX_ECO_RT_Q,subannual frequency,0,0,0,0
+EMP_5WAP_SEX_AGE_RT_A,screened,85,85,0,0
+EMP_5WAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_5NIF_SEX_AGE_NB_A,screened,13,13,0,0
+EMP_5NIF_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_5PIF_SEX_AGE_NB_A,screened,13,13,0,0
+EMP_5PIF_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_5NIF_SEX_AGE_RT_A,screened,9,9,0,0
+EMP_5NIF_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_5PIF_SEX_AGE_RT_A,screened,9,9,0,0
+EMP_5PIF_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EMP_5TRU_SEX_AGE_NB_A,screened,12,12,0,0
+EMP_5TRU_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EMP_5TRU_SEX_AGE_RT_A,screened,9,9,0,0
+EMP_5TRU_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+UNE_5UNE_SEX_AGE_NB_A,screened,84,84,0,0
+UNE_5UNE_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+UNE_5EAP_SEX_AGE_RT_A,screened,84,84,0,0
+UNE_5EAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+UNE_5EAP_SEX_DSB_RT_A,screened,9,9,0,0
+UNE_5EAP_SEX_DSB_RT_Q,subannual frequency,0,0,0,0
+LUU_5LU2_SEX_AGE_RT_A,screened,9,9,0,0
+LUU_5LU2_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+LUU_5LU3_SEX_AGE_RT_A,screened,9,9,0,0
+LUU_5LU3_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+LUU_5LU4_SEX_AGE_RT_A,screened,9,9,0,0
+LUU_5LU4_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EIP_5PLF_SEX_AGE_NB_A,screened,12,12,0,0
+EIP_5PLF_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EIP_5EIP_SEX_AGE_NB_A,screened,32,32,0,0
+EIP_5EIP_SEX_AGE_NB_Q,subannual frequency,0,0,0,0
+EIP_5WAP_SEX_AGE_RT_A,screened,29,29,0,0
+EIP_5WAP_SEX_AGE_RT_Q,subannual frequency,0,0,0,0
+EIP_5EET_SEX_NB_A,screened,3,3,0,0
+EIP_5EET_SEX_NB_Q,subannual frequency,0,0,0,0
+EIP_5EET_SEX_RT_A,screened,3,3,0,0
+EIP_5EET_SEX_RT_Q,subannual frequency,0,0,0,0
+POP_XVOL_SEX_VOL_NB_A,screened,9,9,0,0
+POP_XVOL_AGE_VOL_NB_A,screened,9,9,0,0
+POP_XVOL_SEX_VOL_RT_A,screened,9,9,0,0
+POP_XVOL_AGE_VOL_RT_A,screened,9,9,0,0
+CLD_TPOP_SEX_AGE_NB_A,screened,12,9,48,0
+CLD_TPOP_SEX_AGE_GEO_NB_A,screened,48,48,0,0
+CLD_TPOP_SEX_AGE_STU_NB_A,screened,48,39,144,0
+CLD_XSNA_SEX_AGE_NB_A,screened,12,11,16,0
+CLD_XSNA_SEX_AGE_GEO_NB_A,screened,48,48,0,0
+CLD_XSNA_SEX_AGE_STU_NB_A,screened,48,47,16,0
+CLD_XSNA_SEX_AGE_ECO_NB_A,screened,72,68,64,0
+CLD_XSNA_SEX_AGE_STE_NB_A,screened,78,77,16,0
+CLD_XCHL_SEX_AGE_NB_A,screened,12,12,0,0
+CLD_XCHL_SEX_AGE_GEO_NB_A,screened,48,48,0,0
+CLD_XCHL_SEX_AGE_STU_NB_A,screened,48,48,0,0
+CLD_XCHL_SEX_AGE_ECO_NB_A,screened,72,69,48,0
+CLD_XCHL_SEX_AGE_STE_NB_A,screened,76,76,0,0
+CLD_XGPB_SEX_AGE_NB_A,screened,12,12,0,0
+CLD_XGPB_SEX_AGE_GEO_NB_A,screened,47,47,0,0
+CLD_XGPB_SEX_AGE_STU_NB_A,screened,48,48,0,0
+CLD_XGPB_SEX_AGE_ECO_NB_A,screened,72,72,0,0
+CLD_XGPB_SEX_AGE_STE_NB_A,screened,62,62,0,0
+CLD_XHAZ_SEX_AGE_NB_A,screened,12,12,0,0
+CLD_XHAZ_SEX_AGE_GEO_NB_A,screened,43,43,0,0
+CLD_XHAZ_SEX_AGE_STU_NB_A,screened,48,48,0,0
+CLD_XHAZ_SEX_AGE_ECO_NB_A,screened,72,69,48,0
+CLD_XHAZ_SEX_AGE_STE_NB_A,screened,74,74,0,0
+CLD_XSNA_SEX_AGE_RT_A,screened,12,11,16,0
+CLD_XSNA_SEX_AGE_GEO_RT_A,screened,48,48,0,0
+CLD_XSNA_SEX_AGE_STU_RT_A,screened,48,47,16,0
+CLD_XCHL_SEX_AGE_RT_A,screened,12,12,0,0
+CLD_XCHL_SEX_AGE_GEO_RT_A,screened,48,48,0,0
+CLD_XCHL_SEX_AGE_STU_RT_A,screened,48,48,0,0
+CLD_XGPB_SEX_AGE_RT_A,screened,12,12,0,0
+CLD_XGPB_SEX_AGE_GEO_RT_A,screened,48,48,0,0
+CLD_XGPB_SEX_AGE_STU_RT_A,screened,48,48,0,0
+CLD_XHAZ_SEX_AGE_RT_A,screened,12,12,0,0
+CLD_XHAZ_SEX_AGE_GEO_RT_A,screened,43,43,0,0
+CLD_XHAZ_SEX_AGE_STU_RT_A,screened,48,48,0,0
+EMP_TEMP_SEX_IND_NB_A,screened,73,4,1104,238
+EMP_TEMP_SEX_IND_EDU_NB_A,screened,433,147,4576,612
+EMP_TEMP_SEX_IND_GEO_NB_A,screened,289,124,2640,0
+EMP_TEMP_SEX_IND_DSB_NB_A,screened,285,285,0,0
+EMP_TEMP_SEX_IND_CBR_NB_A,screened,288,123,2640,0
+EMP_TEMP_SEX_IND_CCT_NB_A,screened,283,175,1728,0
+EMP_TEMP_SEX_IND_STE_NB_A,screened,288,99,3024,546
+EMP_TEMP_SEX_IND_OCU_NB_A,screened,2055,1306,11984,776
+EMP_TEMP_SEX_IND_INS_NB_A,screened,286,120,2656,0
+EMP_TEMP_SEX_IND_EST_NB_A,screened,360,163,3152,0
+EMP_NIFL_SEX_IND_NB_A,screened,73,73,0,0
+EMP_NIFL_SEX_IND_RT_A,screened,73,73,0,0
+EES_TEES_SEX_IND_JBC_NB_A,screened,288,104,2944,0
+HOW_TEMP_SEX_IND_NB_A,screened,73,5,1088,116
+EAR_EHRA_SEX_IND_NB_A,screened with CPI-deflated local earnings,72,14,928,0
+EAR_EHRA_SEX_IND_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_EMTA_SEX_IND_NB_A,screened with CPI-deflated local earnings,72,12,960,0
+EAR_EMTA_SEX_IND_CUR_NB_A,nominal currency; no matched education comparison,0,0,0,0
+EAR_XTLP_SEX_NB_A,screened,3,3,0,0
+INJ_WORK_ECO_NB_A,screened,67,54,208,44
+INJ_WORK_SEX_MIG_NB_A,screened,16,13,48,2

@@ -1,0 +1,17 @@
+mode,stage,direction,estimable,holm_hits,bh_hits,holm_tables
+imputed,CR.1,labour_first,66959,0,0,0
+imputed,CR.1,school_first,66959,0,1,0
+imputed,CR.2,labour_first,83172,0,0,0
+imputed,CR.2,school_first,83172,0,0,0
+imputed,CR.3,labour_first,82736,0,0,0
+imputed,CR.3,school_first,82736,0,0,0
+imputed,GER.5T8,labour_first,19419,0,0,0
+imputed,GER.5T8,school_first,19419,3,3,1
+observed,CR.1,labour_first,47047,28,314,3
+observed,CR.1,school_first,47047,10,332,3
+observed,CR.2,labour_first,63037,0,185,0
+observed,CR.2,school_first,63037,26,557,6
+observed,CR.3,labour_first,58071,0,275,0
+observed,CR.3,school_first,58071,2,187,2
+observed,GER.5T8,labour_first,1552,0,1,0
+observed,GER.5T8,school_first,1552,0,24,0
