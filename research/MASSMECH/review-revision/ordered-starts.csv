@@ -1,0 +1,175 @@
+country,code,first,second,earlier_stage_start,later_stage_start,order
+Albania,ALB,pri,sec,1920.0,1950.0,earlier
+Algeria,DZA,pri,sec,1940.0,1965.0,earlier
+Argentina,ARG,pri,sec,1880.0,1940.0,earlier
+Australia,AUS,pri,sec,1890.0,1935.0,earlier
+Austria,AUT,pri,sec,1860.0,1940.0,earlier
+Bangladesh,BGD,pri,sec,1940.0,1960.0,earlier
+Barbados,BRB,pri,sec,1865.0,1930.0,earlier
+Belgium,BEL,pri,sec,1875.0,1935.0,earlier
+Belize,BLZ,pri,sec,1885.0,1960.0,earlier
+Benin,BEN,pri,sec,1950.0,1990.0,earlier
+Bolivia,BOL,pri,sec,1950.0,1970.0,earlier
+Brazil,BRA,pri,sec,1945.0,1960.0,earlier
+Bulgaria,BGR,pri,sec,1880.0,1935.0,earlier
+Cameroon,CMR,pri,sec,1930.0,1970.0,earlier
+Chile,CHL,pri,sec,1880.0,1950.0,earlier
+China,CHN,pri,sec,1930.0,1940.0,earlier
+Colombia,COL,pri,sec,1890.0,1950.0,earlier
+"Congo, D.R.",COD,pri,sec,1945.0,1965.0,earlier
+Costa Rica,CRI,pri,sec,1860.0,1940.0,earlier
+Cuba,CUB,pri,sec,1870.0,1960.0,earlier
+Cyprus,CYP,pri,sec,1865.0,1940.0,earlier
+Dominican Rep.,DOM,pri,sec,1915.0,1955.0,earlier
+Ecuador,ECU,pri,sec,1880.0,1955.0,earlier
+Egypt,EGY,pri,sec,1910.0,1955.0,earlier
+El Salvador,SLV,pri,sec,1930.0,1990.0,earlier
+Fiji,FJI,pri,sec,1910.0,1955.0,earlier
+Finland,FIN,pri,sec,1865.0,1940.0,earlier
+France,FRA,pri,sec,1855.0,1935.0,earlier
+Gambia,GMB,pri,sec,1990.0,1980.0,reversed
+Germany,DEU,pri,sec,1850.0,1925.0,earlier
+Ghana,GHA,pri,sec,1940.0,1985.0,earlier
+Greece,GRC,pri,sec,1890.0,1945.0,earlier
+Guatemala,GTM,pri,sec,1945.0,1980.0,earlier
+Guyana,GUY,pri,sec,1850.0,1945.0,earlier
+Haiti,HTI,pri,sec,1970.0,1970.0,tie
+Honduras,HND,pri,sec,1925.0,1965.0,earlier
+"Hong Kong, China",HKG,pri,sec,1920.0,1945.0,earlier
+Hungary,HUN,pri,sec,1855.0,1945.0,earlier
+Iceland,ISL,pri,sec,1895.0,1940.0,earlier
+India,IND,pri,sec,1935.0,1965.0,earlier
+Indonesia,IDN,pri,sec,1935.0,1960.0,earlier
+Iran,IRN,pri,sec,1945.0,1955.0,earlier
+Iraq,IRQ,pri,sec,1940.0,1955.0,earlier
+Ireland,IRL,pri,sec,1860.0,1940.0,earlier
+Italy,ITA,pri,sec,1855.0,1945.0,earlier
+Jamaica,JAM,pri,sec,1850.0,1945.0,earlier
+Japan,JPN,pri,sec,1855.0,1910.0,earlier
+Jordan,JOR,pri,sec,1935.0,1940.0,earlier
+Kenya,KEN,pri,sec,1935.0,1965.0,earlier
+Kuwait,KWT,pri,sec,1925.0,1945.0,earlier
+Lesotho,LSO,pri,sec,1910.0,1965.0,earlier
+Liberia,LBR,pri,sec,1955.0,1990.0,earlier
+Libya,LBY,pri,sec,1945.0,1960.0,earlier
+Luxembourg,LUX,pri,sec,1915.0,1945.0,earlier
+Malawi,MWI,pri,sec,1920.0,1985.0,earlier
+Malaysia,MYS,pri,sec,1915.0,1950.0,earlier
+Mali,MLI,pri,sec,1985.0,1990.0,earlier
+Malta,MLT,pri,sec,1870.0,1945.0,earlier
+Mauritius,MUS,pri,sec,1885.0,1945.0,earlier
+Mexico,MEX,pri,sec,1885.0,1950.0,earlier
+Morocco,MAR,pri,sec,1940.0,1970.0,earlier
+Mozambique,MOZ,pri,sec,1940.0,1995.0,earlier
+Myanmar,MMR,pri,sec,1940.0,1985.0,earlier
+Nepal,NPL,pri,sec,1965.0,1975.0,earlier
+Nicaragua,NIC,pri,sec,1925.0,1960.0,earlier
+Pakistan,PAK,pri,sec,1950.0,1985.0,earlier
+Panama,PAN,pri,sec,1895.0,1935.0,earlier
+Paraguay,PRY,pri,sec,1895.0,1955.0,earlier
+Peru,PER,pri,sec,1895.0,1950.0,earlier
+Philippines,PHL,pri,sec,1880.0,1945.0,earlier
+Poland,POL,pri,sec,1915.0,1935.0,earlier
+Portugal,PRT,pri,sec,1865.0,1950.0,earlier
+Republic of Korea,KOR,pri,sec,1920.0,1940.0,earlier
+Reunion,REU,pri,sec,1880.0,1945.0,earlier
+Romania,ROU,pri,sec,1890.0,1955.0,earlier
+Russian Federation,RUS,pri,sec,1885.0,1940.0,earlier
+Serbia,SRB,pri,sec,1905.0,1945.0,earlier
+Sierra Leone,SLE,pri,sec,1950.0,1985.0,earlier
+South Africa,ZAF,pri,sec,1905.0,1975.0,earlier
+Spain,ESP,pri,sec,1850.0,1950.0,earlier
+Sri Lanka,LKA,pri,sec,1890.0,1935.0,earlier
+Sudan,SDN,pri,sec,1955.0,1970.0,earlier
+Swaziland,SWZ,pri,sec,1925.0,1955.0,earlier
+Switzerland,CHE,pri,sec,1875.0,1945.0,earlier
+Syria,SYR,pri,sec,1925.0,1955.0,earlier
+Taiwan,TWN,pri,sec,1895.0,1950.0,earlier
+Thailand,THA,pri,sec,1900.0,1960.0,earlier
+Togo,TGO,pri,sec,1945.0,1965.0,earlier
+Trinidad and Tobago,TTO,pri,sec,1860.0,1945.0,earlier
+Tunisia,TUN,pri,sec,1940.0,1970.0,earlier
+Turkey,TUR,pri,sec,1910.0,1955.0,earlier
+Uganda,UGA,pri,sec,1945.0,1995.0,earlier
+United Kingdom,GBR,pri,sec,1850.0,1910.0,earlier
+Uruguay,URY,pri,sec,1870.0,1945.0,earlier
+Venezuela,VEN,pri,sec,1920.0,1945.0,earlier
+Yemen,YEM,pri,sec,1970.0,1980.0,earlier
+Zambia,ZMB,pri,sec,1925.0,1980.0,earlier
+Albania,ALB,sec,ter,1950.0,1990.0,earlier
+Algeria,DZA,sec,ter,1965.0,1985.0,earlier
+Argentina,ARG,sec,ter,1940.0,1950.0,earlier
+Australia,AUS,sec,ter,1935.0,1960.0,earlier
+Austria,AUT,sec,ter,1940.0,1960.0,earlier
+Barbados,BRB,sec,ter,1930.0,1965.0,earlier
+Belgium,BEL,sec,ter,1935.0,1955.0,earlier
+Belize,BLZ,sec,ter,1960.0,1995.0,earlier
+Bolivia,BOL,sec,ter,1970.0,1975.0,earlier
+Brazil,BRA,sec,ter,1960.0,1965.0,earlier
+Bulgaria,BGR,sec,ter,1935.0,1950.0,earlier
+Canada,CAN,sec,ter,1920.0,1950.0,earlier
+Chile,CHL,sec,ter,1950.0,1960.0,earlier
+China,CHN,sec,ter,1940.0,1990.0,earlier
+Colombia,COL,sec,ter,1950.0,1985.0,earlier
+Costa Rica,CRI,sec,ter,1940.0,1965.0,earlier
+Cuba,CUB,sec,ter,1960.0,1965.0,earlier
+Cyprus,CYP,sec,ter,1940.0,1975.0,earlier
+Czech Republic,CZE,sec,ter,1940.0,1985.0,earlier
+Denmark,DNK,sec,ter,1930.0,1955.0,earlier
+Dominican Rep.,DOM,sec,ter,1955.0,1965.0,earlier
+Ecuador,ECU,sec,ter,1955.0,1965.0,earlier
+Egypt,EGY,sec,ter,1955.0,1985.0,earlier
+El Salvador,SLV,sec,ter,1990.0,1980.0,reversed
+Fiji,FJI,sec,ter,1955.0,1985.0,earlier
+Finland,FIN,sec,ter,1940.0,1955.0,earlier
+France,FRA,sec,ter,1935.0,1950.0,earlier
+Germany,DEU,sec,ter,1925.0,1960.0,earlier
+Greece,GRC,sec,ter,1945.0,1960.0,earlier
+Guatemala,GTM,sec,ter,1980.0,1990.0,earlier
+Guyana,GUY,sec,ter,1945.0,1990.0,earlier
+Honduras,HND,sec,ter,1965.0,1985.0,earlier
+"Hong Kong, China",HKG,sec,ter,1945.0,1975.0,earlier
+Hungary,HUN,sec,ter,1945.0,1990.0,earlier
+Iceland,ISL,sec,ter,1940.0,1965.0,earlier
+India,IND,sec,ter,1965.0,1995.0,earlier
+Indonesia,IDN,sec,ter,1960.0,1995.0,earlier
+Iran,IRN,sec,ter,1955.0,1985.0,earlier
+Ireland,IRL,sec,ter,1940.0,1970.0,earlier
+Italy,ITA,sec,ter,1945.0,1955.0,earlier
+Jamaica,JAM,sec,ter,1945.0,1985.0,earlier
+Japan,JPN,sec,ter,1910.0,1960.0,earlier
+Jordan,JOR,sec,ter,1940.0,1965.0,earlier
+Kuwait,KWT,sec,ter,1945.0,1965.0,earlier
+Lesotho,LSO,sec,ter,1965.0,1995.0,earlier
+Libya,LBY,sec,ter,1960.0,1985.0,earlier
+Malaysia,MYS,sec,ter,1950.0,1985.0,earlier
+Malta,MLT,sec,ter,1945.0,1980.0,earlier
+Mauritius,MUS,sec,ter,1945.0,1990.0,earlier
+Mexico,MEX,sec,ter,1950.0,1990.0,earlier
+Netherlands,NLD,sec,ter,1925.0,1960.0,earlier
+New Zealand,NZL,sec,ter,1940.0,1955.0,earlier
+Nicaragua,NIC,sec,ter,1960.0,1990.0,earlier
+Norway,NOR,sec,ter,1935.0,1960.0,earlier
+Panama,PAN,sec,ter,1935.0,1970.0,earlier
+Paraguay,PRY,sec,ter,1955.0,1990.0,earlier
+Peru,PER,sec,ter,1950.0,1975.0,earlier
+Philippines,PHL,sec,ter,1945.0,1945.0,tie
+Poland,POL,sec,ter,1935.0,1950.0,earlier
+Portugal,PRT,sec,ter,1950.0,1975.0,earlier
+Republic of Korea,KOR,sec,ter,1940.0,1970.0,earlier
+Romania,ROU,sec,ter,1955.0,1985.0,earlier
+Russian Federation,RUS,sec,ter,1940.0,1995.0,earlier
+Serbia,SRB,sec,ter,1945.0,1950.0,earlier
+South Africa,ZAF,sec,ter,1975.0,1980.0,earlier
+Spain,ESP,sec,ter,1950.0,1960.0,earlier
+Sri Lanka,LKA,sec,ter,1935.0,1990.0,earlier
+Sweden,SWE,sec,ter,1935.0,1950.0,earlier
+Switzerland,CHE,sec,ter,1945.0,1975.0,earlier
+Taiwan,TWN,sec,ter,1950.0,1975.0,earlier
+Thailand,THA,sec,ter,1960.0,1970.0,earlier
+Tunisia,TUN,sec,ter,1970.0,1985.0,earlier
+Turkey,TUR,sec,ter,1955.0,1980.0,earlier
+USA,USA,sec,ter,1910.0,1950.0,earlier
+United Kingdom,GBR,sec,ter,1910.0,1970.0,earlier
+Uruguay,URY,sec,ter,1945.0,1965.0,earlier
+Venezuela,VEN,sec,ter,1945.0,1960.0,earlier

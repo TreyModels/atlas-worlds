@@ -1,5 +1,7 @@
 # Global comparative paper versions
 
+Current review revision: [PDF](Massification%20and%20Its%20Mechanisms%20-%20revised.pdf) · [Word](Massification%20and%20Its%20Mechanisms%20-%20revised.docx) · [Calculations, scripts and checksums](../review-revision/README.md).
+
 | Source file | Source modification date | SHA-256 |
 |---|---|---|
 | [Mass schooling - circulation revision.docx](Mass%20schooling%20-%20circulation%20revision.docx) | 2026-12-26 | 8488d75d5bbb27a53554127094009afca3a259e9a307bce4c22992e6fc4d4653 |
