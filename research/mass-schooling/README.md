@@ -1,6 +1,8 @@
 # What started mass schooling, and what kept it expanding?
 
-**Current paper** · [PDF](../MASSMECH/reader-revision/Massification%20and%20Its%20Mechanisms.pdf) · [Word](../MASSMECH/reader-revision/Massification%20and%20Its%20Mechanisms.docx) · [Results and sources](../MASSMECH/reader-revision/RESULTS.md) · [Reproduce the revision](../MASSMECH/reader-revision/README.md)
+**Current paper** · [PDF](../MASSMECH/latex/main.pdf) · [LaTeX source and chart inputs](../MASSMECH/latex/MASSMECH-LaTeX.zip) · [Scripts, forecasts and replication](../MASSMECH/latex/README.md)
+
+**Previous Word edition** · [PDF](../MASSMECH/reader-revision/Massification%20and%20Its%20Mechanisms.pdf) · [Word](../MASSMECH/reader-revision/Massification%20and%20Its%20Mechanisms.docx) · [Results and sources](../MASSMECH/reader-revision/RESULTS.md) · [Reproduce the revision](../MASSMECH/reader-revision/README.md)
 
 Replication index for Trey Menefee’s working paper comparing the origins, continuation and consequences of primary, secondary and tertiary expansion. Follow these links from the commit identified in the manuscript for the corresponding release.
 

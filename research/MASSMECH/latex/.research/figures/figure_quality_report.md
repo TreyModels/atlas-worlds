@@ -1,0 +1,26 @@
+# Figure quality report
+
+All eight charts were checked in a 158 mm working-paper text block. The paired charts on page 12 use 94% of that width. The intended venue is open.
+
+DATA_STATUS: PROVIDED
+
+STYLE_STATUS: UNVERIFIED
+
+REPRODUCIBILITY_STATUS: CODED
+
+EXPORT_STATUS: NEEDS_JOURNAL_CHECK
+
+INTEGRITY_STATUS: PASS_WITH_WARNINGS
+
+| Gate | Result | Notes |
+|---|---|---|
+| Inputs and plotted claims | PASS | Paths, file hashes, chart labels and limitations are recorded in the manifest and figure plan. |
+| Comparisons | PASS | Figure 3a uses pointwise intervals. Figure 3b adjusts over 16 estimates. Figure 5 distinguishes the original and matched samples. |
+| Layout | PASS | Reviewed the rendered manuscript and vector files. The minimum placed chart type is 7.0 pt. The median column in Figure 2 clears the outlying point. |
+| Accessibility | PASS_WITH_WARNINGS | Different markers, dash patterns, text and positions distinguish the series. Descriptions accompany the SVGs and are provided as JSON. The manuscript has bookmarks, but is not a tagged PDF. |
+| Export | PASS | Eight vector PDFs and eight SVGs with editable labels. Rebuild instructions are in README.md. |
+| Interpretation | PASS_WITH_WARNINGS | The forecast horizons were studied after the original comparison. The manuscript reports the common-sample uncertainty. |
+
+## Before journal submission
+
+Check the selected journal’s minimum type size and requested formats at its own column width. The paper uses a single wide text block. Reducing a chart to a narrow column would also reduce its labels.
