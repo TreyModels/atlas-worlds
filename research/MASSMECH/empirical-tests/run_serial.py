@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 jobs = {"matrix": "run_productivity_matrix.py", "forecast": "forecast_productivity.py",
-        "audit": "replay_leads.py"}
+        "mechanisms": "test_mechanisms.py", "audit": "replay_leads.py"}
 parser = argparse.ArgumentParser()
 parser.add_argument("job", choices=jobs)
 job = parser.parse_args().job
