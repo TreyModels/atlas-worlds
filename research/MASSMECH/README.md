@@ -1,5 +1,7 @@
 # MASSMECH
 
+**Current paper** · [PDF](reader-revision/Massification%20and%20Its%20Mechanisms.pdf) · [Word](reader-revision/Massification%20and%20Its%20Mechanisms.docx) · [Results and sources](reader-revision/RESULTS.md) · [Reproduce the revision](reader-revision/README.md)
+
 Massification and Its Mechanisms brings together research on when primary, secondary and tertiary schooling expanded, what sustained expansion and what followed. MASSENG is the modelling subproject.
 
 ## Papers and evidence

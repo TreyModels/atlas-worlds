@@ -1,6 +1,8 @@
 # Global comparative paper versions
 
-Current review revision: [PDF](Massification%20and%20Its%20Mechanisms%20-%20revised.pdf) · [Word](Massification%20and%20Its%20Mechanisms%20-%20revised.docx) · [Calculations, scripts and checksums](../review-revision/README.md).
+**Current paper** · [PDF](../reader-revision/Massification%20and%20Its%20Mechanisms.pdf) · [Word](../reader-revision/Massification%20and%20Its%20Mechanisms.docx) · [Results and sources](../reader-revision/RESULTS.md) · [Reproduce the revision](../reader-revision/README.md)
+
+Previous review revision: [PDF](Massification%20and%20Its%20Mechanisms%20-%20revised.pdf) · [Word](Massification%20and%20Its%20Mechanisms%20-%20revised.docx) · [Calculations, scripts and checksums](../review-revision/README.md).
 
 | Source file | Source modification date | SHA-256 |
 |---|---|---|

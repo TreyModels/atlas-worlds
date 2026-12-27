@@ -1,0 +1,7 @@
+These checks follow review of manuscript 6899f5b3 and use previously inspected data. They are retrospective sensitivities.
+
+Fee abolition: reproduce the archived estimates. Exclude Cameroon, Zambia, Rwanda and Burundi from the comparison group. Repeat using pre-reform baselines at −1, −3 and −5, with the full and restricted donor pools. Separately compare all three baselines on the same treated country/event cells and the same eligible donors with data at all three base dates. Keep eligibility at both dates, the minimum of three donors and equal weight for each available treated system within each event year. Average event years 1–6 equally. Report every case and support. Give country-resampling intervals for the main comparison and qualified alternatives.
+
+Intake: reproduce the archived age-adjusted estimates for both directions, for the three timings within the same windows. Compare original and rolls-excluded imputations on their intersection. Compare both with the published-only series on the subset with all endpoints reported across all three timings. Retain age adjustment, country and anchor effects, prior changes, 100 trajectories and system-clustered pooling. State explicitly when common reported values imply equality by construction.
+
+Historical order: tabulate eligibility disposition including left censoring. Repeat for the 1950 start on the archived series. Report what those restrictions change and avoid interpreting reconstructed starts as verified historical first events.
