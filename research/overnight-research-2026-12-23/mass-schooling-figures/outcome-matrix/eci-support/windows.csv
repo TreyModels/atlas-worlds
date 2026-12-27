@@ -1,0 +1,342 @@
+code,start,end,region,income,membership
+ARM,2000,2020,Europe & Central Asia,L,additional system
+ARM,2001,2021,Europe & Central Asia,L,additional system
+ARM,2002,2022,Europe & Central Asia,L,additional system
+ARM,2003,2023,Europe & Central Asia,L,additional system
+ARM,2004,2024,Europe & Central Asia,L,additional system
+BEN,2001,2021,Sub-Saharan Africa ,L,additional system
+BEN,2002,2022,Sub-Saharan Africa ,L,additional system
+BGD,2000,2020,South Asia,L,additional system
+BGD,2001,2021,South Asia,L,additional system
+BGD,2002,2022,South Asia,L,additional system
+BIH,2000,2020,Europe & Central Asia,LM,additional system
+BIH,2001,2021,Europe & Central Asia,LM,additional system
+BIH,2002,2022,Europe & Central Asia,LM,additional system
+BIH,2003,2023,Europe & Central Asia,LM,additional system
+BOL,1995,2015,Latin America & Caribbean ,LM,new window in original system
+BOL,1996,2016,Latin America & Caribbean ,LM,new window in original system
+BOL,1997,2017,Latin America & Caribbean ,LM,new window in original system
+BOL,1998,2018,Latin America & Caribbean ,LM,new window in original system
+BOL,1999,2019,Latin America & Caribbean ,LM,reported
+BOL,2000,2020,Latin America & Caribbean ,LM,reported
+BOL,2001,2021,Latin America & Caribbean ,LM,reported
+BOL,2002,2022,Latin America & Caribbean ,LM,reported
+BOL,2003,2023,Latin America & Caribbean ,LM,reported
+BOL,2004,2024,Latin America & Caribbean ,LM,reported
+BRA,2001,2021,Latin America & Caribbean ,UM,reported
+BRA,2002,2022,Latin America & Caribbean ,UM,reported
+BRA,2003,2023,Latin America & Caribbean ,UM,reported
+BRA,2004,2024,Latin America & Caribbean ,UM,reported
+CHE,1995,2015,Europe & Central Asia,H,reported
+CHE,1996,2016,Europe & Central Asia,H,reported
+CHE,1997,2017,Europe & Central Asia,H,reported
+CHE,1998,2018,Europe & Central Asia,H,reported
+CHE,1999,2019,Europe & Central Asia,H,reported
+CHE,2000,2020,Europe & Central Asia,H,reported
+CHE,2001,2021,Europe & Central Asia,H,reported
+CHE,2002,2022,Europe & Central Asia,H,reported
+CHE,2003,2023,Europe & Central Asia,H,reported
+CHE,2004,2024,Europe & Central Asia,H,reported
+CHL,1998,2018,Latin America & Caribbean ,UM,additional system
+CHL,1999,2019,Latin America & Caribbean ,UM,additional system
+CHL,2000,2020,Latin America & Caribbean ,UM,additional system
+CHL,2001,2021,Latin America & Caribbean ,UM,additional system
+CHL,2002,2022,Latin America & Caribbean ,UM,additional system
+CHL,2003,2023,Latin America & Caribbean ,UM,additional system
+CHL,2004,2024,Latin America & Caribbean ,UM,additional system
+CIV,1998,2018,Sub-Saharan Africa ,L,additional system
+CIV,1999,2019,Sub-Saharan Africa ,L,additional system
+CIV,2000,2020,Sub-Saharan Africa ,L,additional system
+CIV,2001,2021,Sub-Saharan Africa ,L,additional system
+CIV,2002,2022,Sub-Saharan Africa ,L,additional system
+COD,2001,2021,Sub-Saharan Africa ,L,additional system
+COD,2002,2022,Sub-Saharan Africa ,L,additional system
+COD,2003,2023,Sub-Saharan Africa ,L,additional system
+COL,2000,2020,Latin America & Caribbean ,LM,reported
+COL,2001,2021,Latin America & Caribbean ,LM,new window in original system
+COL,2002,2022,Latin America & Caribbean ,LM,new window in original system
+COL,2003,2023,Latin America & Caribbean ,LM,reported
+COL,2004,2024,Latin America & Caribbean ,LM,reported
+CRI,2000,2020,Latin America & Caribbean ,LM,reported
+CRI,2001,2021,Latin America & Caribbean ,LM,reported
+CRI,2002,2022,Latin America & Caribbean ,LM,reported
+CRI,2003,2023,Latin America & Caribbean ,LM,reported
+CRI,2004,2024,Latin America & Caribbean ,LM,reported
+CZE,1998,2018,Europe & Central Asia,UM,reported
+CZE,1999,2019,Europe & Central Asia,UM,reported
+CZE,2000,2020,Europe & Central Asia,UM,reported
+CZE,2001,2021,Europe & Central Asia,UM,reported
+CZE,2002,2022,Europe & Central Asia,UM,reported
+CZE,2003,2023,Europe & Central Asia,UM,reported
+DEU,1995,2015,Europe & Central Asia,H,new window in original system
+DEU,1996,2016,Europe & Central Asia,H,new window in original system
+DEU,1997,2017,Europe & Central Asia,H,reported
+DEU,1998,2018,Europe & Central Asia,H,new window in original system
+DEU,1999,2019,Europe & Central Asia,H,reported
+DEU,2000,2020,Europe & Central Asia,H,reported
+DEU,2001,2021,Europe & Central Asia,H,reported
+DEU,2002,2022,Europe & Central Asia,H,reported
+DEU,2003,2023,Europe & Central Asia,H,reported
+DOM,2000,2020,Latin America & Caribbean ,LM,reported
+DOM,2001,2021,Latin America & Caribbean ,LM,reported
+DOM,2002,2022,Latin America & Caribbean ,LM,reported
+DOM,2003,2023,Latin America & Caribbean ,LM,reported
+DOM,2004,2024,Latin America & Caribbean ,LM,reported
+ECU,2000,2020,Latin America & Caribbean ,LM,reported
+ECU,2001,2021,Latin America & Caribbean ,LM,reported
+ECU,2002,2022,Latin America & Caribbean ,LM,new window in original system
+ECU,2003,2023,Latin America & Caribbean ,LM,reported
+ECU,2004,2024,Latin America & Caribbean ,LM,new window in original system
+EGY,2000,2020,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+EGY,2001,2021,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+EGY,2002,2022,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+EGY,2003,2023,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+EGY,2004,2024,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+ESP,2001,2021,Europe & Central Asia,H,additional system
+ESP,2002,2022,Europe & Central Asia,H,additional system
+ESP,2003,2023,Europe & Central Asia,H,additional system
+ESP,2004,2024,Europe & Central Asia,H,additional system
+ETH,1999,2019,Sub-Saharan Africa ,L,additional system
+ETH,2000,2020,Sub-Saharan Africa ,L,additional system
+ETH,2001,2021,Sub-Saharan Africa ,L,additional system
+ETH,2002,2022,Sub-Saharan Africa ,L,additional system
+ETH,2003,2023,Sub-Saharan Africa ,L,additional system
+ETH,2004,2024,Sub-Saharan Africa ,L,additional system
+FRA,2000,2020,Europe & Central Asia,H,additional system
+FRA,2001,2021,Europe & Central Asia,H,additional system
+FRA,2002,2022,Europe & Central Asia,H,additional system
+FRA,2003,2023,Europe & Central Asia,H,additional system
+GBR,1995,2015,Europe & Central Asia,H,reported
+GBR,1996,2016,Europe & Central Asia,H,reported
+GBR,1997,2017,Europe & Central Asia,H,reported
+GBR,1998,2018,Europe & Central Asia,H,new window in original system
+GBR,1999,2019,Europe & Central Asia,H,reported
+GBR,2000,2020,Europe & Central Asia,H,reported
+GBR,2001,2021,Europe & Central Asia,H,new window in original system
+GBR,2002,2022,Europe & Central Asia,H,reported
+GBR,2003,2023,Europe & Central Asia,H,reported
+GIN,1996,2016,Sub-Saharan Africa ,L,additional system
+GIN,1997,2017,Sub-Saharan Africa ,L,additional system
+GIN,1998,2018,Sub-Saharan Africa ,L,additional system
+GRC,1995,2015,Europe & Central Asia,UM,reported
+GRC,1996,2016,Europe & Central Asia,UM,reported
+GRC,1997,2017,Europe & Central Asia,UM,reported
+GRC,1998,2018,Europe & Central Asia,UM,reported
+GRC,1999,2019,Europe & Central Asia,UM,reported
+GRC,2000,2020,Europe & Central Asia,UM,reported
+GRC,2001,2021,Europe & Central Asia,UM,reported
+GRC,2002,2022,Europe & Central Asia,UM,reported
+GRC,2003,2023,Europe & Central Asia,UM,reported
+GTM,2000,2020,Latin America & Caribbean ,LM,additional system
+GTM,2001,2021,Latin America & Caribbean ,LM,additional system
+GTM,2002,2022,Latin America & Caribbean ,LM,additional system
+GTM,2003,2023,Latin America & Caribbean ,LM,additional system
+GTM,2004,2024,Latin America & Caribbean ,LM,additional system
+HND,2001,2021,Latin America & Caribbean ,LM,additional system
+HND,2002,2022,Latin America & Caribbean ,LM,additional system
+HND,2003,2023,Latin America & Caribbean ,LM,additional system
+HND,2004,2024,Latin America & Caribbean ,LM,additional system
+HUN,1999,2019,Europe & Central Asia,UM,additional system
+HUN,2000,2020,Europe & Central Asia,UM,additional system
+HUN,2001,2021,Europe & Central Asia,UM,additional system
+HUN,2002,2022,Europe & Central Asia,UM,additional system
+HUN,2003,2023,Europe & Central Asia,UM,additional system
+IDN,1995,2015,East Asia & Pacific,LM,new window in original system
+IDN,1996,2016,East Asia & Pacific,LM,reported
+IDN,1997,2017,East Asia & Pacific,LM,reported
+IDN,1998,2018,East Asia & Pacific,LM,new window in original system
+IDN,1999,2019,East Asia & Pacific,LM,reported
+IDN,2000,2020,East Asia & Pacific,LM,reported
+IDN,2001,2021,East Asia & Pacific,LM,reported
+IDN,2002,2022,East Asia & Pacific,LM,reported
+IDN,2003,2023,East Asia & Pacific,LM,reported
+IND,1995,2015,South Asia,L,additional system
+IND,1996,2016,South Asia,L,additional system
+IND,1997,2017,South Asia,L,additional system
+IND,1998,2018,South Asia,L,additional system
+IND,1999,2019,South Asia,L,additional system
+IND,2000,2020,South Asia,L,additional system
+IND,2001,2021,South Asia,L,additional system
+IND,2002,2022,South Asia,L,additional system
+IND,2003,2023,South Asia,L,additional system
+IND,2004,2024,South Asia,L,additional system
+IRQ,2000,2020,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+IRQ,2001,2021,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+ITA,1998,2018,Europe & Central Asia,H,new window in original system
+ITA,1999,2019,Europe & Central Asia,H,reported
+ITA,2000,2020,Europe & Central Asia,H,reported
+ITA,2001,2021,Europe & Central Asia,H,new window in original system
+ITA,2002,2022,Europe & Central Asia,H,new window in original system
+ITA,2003,2023,Europe & Central Asia,H,new window in original system
+ITA,2004,2024,Europe & Central Asia,H,reported
+JAM,2001,2021,Latin America & Caribbean ,LM,additional system
+JAM,2002,2022,Latin America & Caribbean ,LM,additional system
+JAM,2003,2023,Latin America & Caribbean ,LM,additional system
+JAM,2004,2024,Latin America & Caribbean ,LM,additional system
+JOR,2002,2022,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+JOR,2003,2023,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+KEN,2000,2020,Sub-Saharan Africa ,L,additional system
+KEN,2001,2021,Sub-Saharan Africa ,L,additional system
+KEN,2002,2022,Sub-Saharan Africa ,L,additional system
+KEN,2003,2023,Sub-Saharan Africa ,L,additional system
+KEN,2004,2024,Sub-Saharan Africa ,L,additional system
+KHM,1996,2016,East Asia & Pacific,L,reported
+KHM,1997,2017,East Asia & Pacific,L,new window in original system
+KHM,1998,2018,East Asia & Pacific,L,new window in original system
+KHM,1999,2019,East Asia & Pacific,L,new window in original system
+KHM,2000,2020,East Asia & Pacific,L,reported
+KHM,2001,2021,East Asia & Pacific,L,new window in original system
+KHM,2002,2022,East Asia & Pacific,L,new window in original system
+KHM,2003,2023,East Asia & Pacific,L,new window in original system
+KOR,2000,2020,East Asia & Pacific,UM,reported
+KOR,2001,2021,East Asia & Pacific,UM,reported
+KOR,2002,2022,East Asia & Pacific,UM,reported
+KOR,2003,2023,East Asia & Pacific,UM,reported
+LAO,2000,2020,East Asia & Pacific,L,additional system
+LAO,2001,2021,East Asia & Pacific,L,additional system
+LAO,2002,2022,East Asia & Pacific,L,additional system
+LAO,2003,2023,East Asia & Pacific,L,additional system
+MAR,1995,2015,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+MAR,1996,2016,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+MAR,1997,2017,"Middle East, North Africa, Afghanistan & Pakistan",LM,additional system
+MDA,2000,2020,Europe & Central Asia,L,additional system
+MDA,2001,2021,Europe & Central Asia,L,additional system
+MDA,2002,2022,Europe & Central Asia,L,additional system
+MDA,2003,2023,Europe & Central Asia,L,additional system
+MDA,2004,2024,Europe & Central Asia,L,additional system
+MDG,2000,2020,Sub-Saharan Africa ,L,additional system
+MDG,2001,2021,Sub-Saharan Africa ,L,additional system
+MEX,2000,2020,Latin America & Caribbean ,UM,reported
+MEX,2001,2021,Latin America & Caribbean ,UM,new window in original system
+MEX,2002,2022,Latin America & Caribbean ,UM,reported
+MEX,2003,2023,Latin America & Caribbean ,UM,reported
+MEX,2004,2024,Latin America & Caribbean ,UM,reported
+MLI,2001,2021,Sub-Saharan Africa ,L,additional system
+MLI,2002,2022,Sub-Saharan Africa ,L,additional system
+MLI,2003,2023,Sub-Saharan Africa ,L,additional system
+MLI,2004,2024,Sub-Saharan Africa ,L,additional system
+MNG,2000,2020,East Asia & Pacific,L,additional system
+MNG,2001,2021,East Asia & Pacific,L,additional system
+MNG,2002,2022,East Asia & Pacific,L,additional system
+MNG,2003,2023,East Asia & Pacific,L,additional system
+MNG,2004,2024,East Asia & Pacific,L,additional system
+MWI,2000,2020,Sub-Saharan Africa ,L,additional system
+MWI,2001,2021,Sub-Saharan Africa ,L,additional system
+MWI,2002,2022,Sub-Saharan Africa ,L,additional system
+MWI,2003,2023,Sub-Saharan Africa ,L,additional system
+MWI,2004,2024,Sub-Saharan Africa ,L,additional system
+NER,2000,2020,Sub-Saharan Africa ,L,additional system
+NER,2001,2021,Sub-Saharan Africa ,L,additional system
+NER,2002,2022,Sub-Saharan Africa ,L,additional system
+NGA,2003,2023,Sub-Saharan Africa ,L,additional system
+NGA,2004,2024,Sub-Saharan Africa ,L,additional system
+PAN,1997,2017,Latin America & Caribbean ,LM,reported
+PAN,1998,2018,Latin America & Caribbean ,LM,new window in original system
+PAN,1999,2019,Latin America & Caribbean ,LM,new window in original system
+PAN,2000,2020,Latin America & Caribbean ,LM,new window in original system
+PAN,2001,2021,Latin America & Caribbean ,LM,reported
+PAN,2002,2022,Latin America & Caribbean ,LM,reported
+PAN,2003,2023,Latin America & Caribbean ,LM,reported
+PAN,2004,2024,Latin America & Caribbean ,LM,reported
+PER,1997,2017,Latin America & Caribbean ,LM,reported
+PER,1998,2018,Latin America & Caribbean ,LM,reported
+PER,1999,2019,Latin America & Caribbean ,LM,reported
+PER,2000,2020,Latin America & Caribbean ,LM,reported
+PER,2001,2021,Latin America & Caribbean ,LM,reported
+PER,2002,2022,Latin America & Caribbean ,LM,reported
+PER,2003,2023,Latin America & Caribbean ,LM,reported
+PER,2004,2024,Latin America & Caribbean ,LM,reported
+PHL,1999,2019,East Asia & Pacific,LM,additional system
+PHL,2000,2020,East Asia & Pacific,LM,additional system
+PHL,2001,2021,East Asia & Pacific,LM,additional system
+PHL,2002,2022,East Asia & Pacific,LM,additional system
+PHL,2003,2023,East Asia & Pacific,LM,additional system
+PHL,2004,2024,East Asia & Pacific,LM,additional system
+PRT,1998,2018,Europe & Central Asia,H,reported
+PRT,1999,2019,Europe & Central Asia,H,reported
+PRT,2000,2020,Europe & Central Asia,H,reported
+PRT,2001,2021,Europe & Central Asia,H,reported
+PRT,2002,2022,Europe & Central Asia,H,reported
+PRT,2003,2023,Europe & Central Asia,H,reported
+PRY,1998,2018,Latin America & Caribbean ,LM,reported
+PRY,1999,2019,Latin America & Caribbean ,LM,reported
+PRY,2000,2020,Latin America & Caribbean ,LM,new window in original system
+PRY,2001,2021,Latin America & Caribbean ,LM,reported
+PRY,2002,2022,Latin America & Caribbean ,LM,reported
+PRY,2003,2023,Latin America & Caribbean ,LM,reported
+PRY,2004,2024,Latin America & Caribbean ,LM,reported
+RWA,2000,2020,Sub-Saharan Africa ,L,additional system
+RWA,2001,2021,Sub-Saharan Africa ,L,additional system
+RWA,2002,2022,Sub-Saharan Africa ,L,additional system
+RWA,2003,2023,Sub-Saharan Africa ,L,additional system
+RWA,2004,2024,Sub-Saharan Africa ,L,additional system
+SEN,2000,2020,Sub-Saharan Africa ,L,additional system
+SEN,2001,2021,Sub-Saharan Africa ,L,additional system
+SEN,2002,2022,Sub-Saharan Africa ,L,additional system
+SEN,2003,2023,Sub-Saharan Africa ,L,additional system
+SLV,2000,2020,Latin America & Caribbean ,LM,reported
+SLV,2001,2021,Latin America & Caribbean ,LM,reported
+SLV,2002,2022,Latin America & Caribbean ,LM,reported
+SLV,2003,2023,Latin America & Caribbean ,LM,new window in original system
+SLV,2004,2024,Latin America & Caribbean ,LM,reported
+SWE,1995,2015,Europe & Central Asia,H,reported
+SWE,1996,2016,Europe & Central Asia,H,reported
+SWE,1997,2017,Europe & Central Asia,H,reported
+SWE,1998,2018,Europe & Central Asia,H,reported
+SWE,1999,2019,Europe & Central Asia,H,reported
+SWE,2000,2020,Europe & Central Asia,H,reported
+SWE,2001,2021,Europe & Central Asia,H,reported
+SWE,2002,2022,Europe & Central Asia,H,reported
+SWE,2003,2023,Europe & Central Asia,H,reported
+TGO,2000,2020,Sub-Saharan Africa ,L,additional system
+TGO,2001,2021,Sub-Saharan Africa ,L,additional system
+TGO,2002,2022,Sub-Saharan Africa ,L,additional system
+THA,2000,2020,East Asia & Pacific,LM,additional system
+THA,2001,2021,East Asia & Pacific,LM,additional system
+THA,2002,2022,East Asia & Pacific,LM,additional system
+THA,2003,2023,East Asia & Pacific,LM,additional system
+THA,2004,2024,East Asia & Pacific,LM,additional system
+TTO,2000,2020,Latin America & Caribbean ,UM,additional system
+TTO,2001,2021,Latin America & Caribbean ,UM,additional system
+TTO,2002,2022,Latin America & Caribbean ,UM,additional system
+TUR,2000,2020,Europe & Central Asia,UM,additional system
+TUR,2001,2021,Europe & Central Asia,UM,additional system
+TUR,2002,2022,Europe & Central Asia,UM,additional system
+TZA,2001,2021,Sub-Saharan Africa ,L,additional system
+TZA,2002,2022,Sub-Saharan Africa ,L,additional system
+TZA,2003,2023,Sub-Saharan Africa ,L,additional system
+TZA,2004,2024,Sub-Saharan Africa ,L,additional system
+UGA,2001,2021,Sub-Saharan Africa ,L,additional system
+UGA,2002,2022,Sub-Saharan Africa ,L,additional system
+UGA,2003,2023,Sub-Saharan Africa ,L,additional system
+UGA,2004,2024,Sub-Saharan Africa ,L,additional system
+URY,1998,2018,Latin America & Caribbean ,UM,reported
+URY,1999,2019,Latin America & Caribbean ,UM,reported
+URY,2000,2020,Latin America & Caribbean ,UM,new window in original system
+URY,2001,2021,Latin America & Caribbean ,UM,reported
+URY,2002,2022,Latin America & Caribbean ,UM,new window in original system
+URY,2003,2023,Latin America & Caribbean ,UM,reported
+URY,2004,2024,Latin America & Caribbean ,UM,reported
+USA,1995,2015,North America,H,reported
+USA,1996,2016,North America,H,new window in original system
+USA,1997,2017,North America,H,new window in original system
+USA,1998,2018,North America,H,reported
+USA,1999,2019,North America,H,new window in original system
+USA,2000,2020,North America,H,reported
+USA,2001,2021,North America,H,reported
+USA,2002,2022,North America,H,reported
+USA,2003,2023,North America,H,new window in original system
+USA,2004,2024,North America,H,new window in original system
+VNM,2000,2020,East Asia & Pacific,L,additional system
+VNM,2001,2021,East Asia & Pacific,L,additional system
+ZAF,2000,2020,Sub-Saharan Africa ,LM,additional system
+ZAF,2001,2021,Sub-Saharan Africa ,LM,additional system
+ZAF,2002,2022,Sub-Saharan Africa ,LM,additional system
+ZAF,2003,2023,Sub-Saharan Africa ,LM,additional system
+ZAF,2004,2024,Sub-Saharan Africa ,LM,additional system
+ZMB,1999,2019,Sub-Saharan Africa ,L,additional system
+ZMB,2000,2020,Sub-Saharan Africa ,L,additional system
+ZMB,2001,2021,Sub-Saharan Africa ,L,additional system
+ZMB,2002,2022,Sub-Saharan Africa ,L,additional system
+ZMB,2003,2023,Sub-Saharan Africa ,L,additional system
+ZMB,2004,2024,Sub-Saharan Africa ,L,additional system
