@@ -81,7 +81,7 @@ def estimate(x,y,country,anchor):
     se=np.sqrt(V);lo,hi=np.tanh(z.mean()+np.array([-1,1])*student.ppf(.975,df)*se)
     return dict(r=np.tanh(z.mean()),lo=lo,hi=hi,p=2*student.sf(abs(z.mean()/se),df),fmi=B/V)
 
-def extract(path,row):
+def extract(path,row,real=False):
     keep={'time','source','ref_area','obs_value','obs_status','sex','classif1','classif2','classif3','classif4','classif5'}
     d=pd.read_csv(path,usecols=lambda k:k in keep,low_memory=False)
     keys=[k for k in d if k=='sex' or k.startswith('classif')]
@@ -90,7 +90,15 @@ def extract(path,row):
     attrib=row.unit_measure
     for k in keys:d[k]=d[k].fillna('')
     # Do not use an exchange-rate conversion as a deflator.
-    if attrib in ('LC','CR') or (attrib=='PP' and 'constant' not in row['indicator.label'].lower()):
+    if real:
+        with (cache/'cpi.json').open() as file:
+            records=json.load(file)[1]
+        cpi=pd.DataFrame([(r['countryiso3code'],int(r['date']),r['value']) for r in records if r['value'] and r['value']>0],columns=['ref_area','time','cpi'])
+        d=d.merge(cpi,on=['ref_area','time'],validate='many_to_one')
+        d=d[d.obs_value>0].copy()
+        d['obs_value']=np.log(d.obs_value/d.cpi)
+        d['transform']='real_CPI';keys.append('transform');bounds=(-np.inf,np.inf)
+    elif attrib in ('LC','CR') or (attrib=='PP' and 'constant' not in row['indicator.label'].lower()):
         edu=next((k for k in keys if d[k].str.contains('EDU_',regex=False).any()),None)
         if not edu:return [],'nominal currency; no matched education comparison'
         sub=d[d[edu].str.endswith(('_ADV','_INT','_ADVANCED','_INTERMEDIATE'))].copy()
@@ -122,6 +130,10 @@ def extract(path,row):
 def work(row):
     path=cache/(row.id+'.csv.gz')
     groups,status=extract(path,row)
+    if row.unit_measure=='LC':
+        extra,_=extract(path,row,real=True)
+        groups.extend(extra)
+        status='screened with CPI-deflated local earnings' 
     res=[]; skips=[];validation=[]
     for label,a,bounds in groups:
         if a is None:skips.append((label,'initial coverage'));continue
