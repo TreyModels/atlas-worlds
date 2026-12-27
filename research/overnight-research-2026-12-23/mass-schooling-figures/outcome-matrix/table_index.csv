@@ -1,0 +1,568 @@
+source_table,data_rows,columns
+astra-review/bundle/eligible.csv,47,code | year | electricity_base | electricity_change | electricity_pre | electricity_post | sec_base | sec_change | sec_pre | sec_post | u5mr_base | u5mr_change | u5mr_pre | u5mr_post | fertility_base | fertility_change | fertility_pre | fertility_post | dtp3_base | dtp3_change | dtp3_pre | dtp3_post | wage_emp_base | wage_emp_change | wage_emp_pre | wage_emp_post | emp_agri_base | emp_agri_change | emp_agri_pre | emp_agri_post | gdppc_base | gdppc_change | gdppc_pre | gdppc_post | urban_base | urban_change | urban_pre | urban_post | flfp_base | flfp_change | flfp_pre | flfp_post | category
+astra-review/bundle/pairs_school_year.csv,17,rise_code | stall_code | rise_year | stall_year | distance | rise_electricity_base | stall_electricity_base | rise_electricity_change | stall_electricity_change | rise_electricity_pre | stall_electricity_pre | rise_electricity_post | stall_electricity_post | rise_sec_base | stall_sec_base | rise_sec_change | stall_sec_change | rise_sec_pre | stall_sec_pre | rise_sec_post | stall_sec_post | rise_u5mr_base | stall_u5mr_base | rise_u5mr_change | stall_u5mr_change | rise_u5mr_pre | stall_u5mr_pre | rise_u5mr_post | stall_u5mr_post | rise_fertility_base | stall_fertility_base | rise_fertility_change | stall_fertility_change | rise_fertility_pre | stall_fertility_pre | rise_fertility_post | stall_fertility_post | rise_dtp3_base | stall_dtp3_base | rise_dtp3_change | stall_dtp3_change | rise_dtp3_pre | stall_dtp3_pre | rise_dtp3_post | stall_dtp3_post | rise_wage_emp_base | stall_wage_emp_base | rise_wage_emp_change | stall_wage_emp_change | rise_wage_emp_pre | stall_wage_emp_pre | rise_wage_emp_post | stall_wage_emp_post | rise_emp_agri_base | stall_emp_agri_base | rise_emp_agri_change | stall_emp_agri_change | rise_emp_agri_pre | stall_emp_agri_pre | rise_emp_agri_post | stall_emp_agri_post | rise_gdppc_base | stall_gdppc_base | rise_gdppc_change | stall_gdppc_change | rise_gdppc_pre | stall_gdppc_pre | rise_gdppc_post | stall_gdppc_post | rise_urban_base | stall_urban_base | rise_urban_change | stall_urban_change | rise_urban_pre | stall_urban_pre | rise_urban_post | stall_urban_post | rise_flfp_base | stall_flfp_base | rise_flfp_change | stall_flfp_change | rise_flfp_pre | stall_flfp_pre | rise_flfp_post | stall_flfp_post
+astra-review/bundle/pairs_strict.csv,8,rise_code | stall_code | rise_year | stall_year | distance | rise_electricity_base | stall_electricity_base | rise_electricity_change | stall_electricity_change | rise_electricity_pre | stall_electricity_pre | rise_electricity_post | stall_electricity_post | rise_sec_base | stall_sec_base | rise_sec_change | stall_sec_change | rise_sec_pre | stall_sec_pre | rise_sec_post | stall_sec_post | rise_u5mr_base | stall_u5mr_base | rise_u5mr_change | stall_u5mr_change | rise_u5mr_pre | stall_u5mr_pre | rise_u5mr_post | stall_u5mr_post | rise_fertility_base | stall_fertility_base | rise_fertility_change | stall_fertility_change | rise_fertility_pre | stall_fertility_pre | rise_fertility_post | stall_fertility_post | rise_dtp3_base | stall_dtp3_base | rise_dtp3_change | stall_dtp3_change | rise_dtp3_pre | stall_dtp3_pre | rise_dtp3_post | stall_dtp3_post | rise_wage_emp_base | stall_wage_emp_base | rise_wage_emp_change | stall_wage_emp_change | rise_wage_emp_pre | stall_wage_emp_pre | rise_wage_emp_post | stall_wage_emp_post | rise_emp_agri_base | stall_emp_agri_base | rise_emp_agri_change | stall_emp_agri_change | rise_emp_agri_pre | stall_emp_agri_pre | rise_emp_agri_post | stall_emp_agri_post | rise_gdppc_base | stall_gdppc_base | rise_gdppc_change | stall_gdppc_change | rise_gdppc_pre | stall_gdppc_pre | rise_gdppc_post | stall_gdppc_post | rise_urban_base | stall_urban_base | rise_urban_change | stall_urban_change | rise_urban_pre | stall_urban_pre | rise_urban_post | stall_urban_post | rise_flfp_base | stall_flfp_base | rise_flfp_change | stall_flfp_change | rise_flfp_pre | stall_flfp_pre | rise_flfp_post | stall_flfp_post
+astra-review/country_milestone_index.csv,5532,code | sex | level | threshold | first_year | last_year | n | status | lower | upper | education_status | education_year | fertility_status | fertility_year | u5mr_status | u5mr_year | n_common | largest_gap
+astra-review/directional/errors.csv,3420,country | region | origin | target | model | error
+astra-review/matched_source_pairs.csv,0,code | low_year | high_year | modern_low | modern_high | historical_low | historical_high | historical_low_base | historical_high_base
+astra-review/matched_source_windows.csv,14,code | year | value_modern | end_modern | gain_modern | closed_modern | value_historical | end_historical | gain_historical | closed_historical
+astra-review/nonoverlap_pairs.csv,14,code | low_year | high_year | low_base | high_base | low_closed | high_closed
+astra-review/trajectories/country_windows.csv,45,code | year | girls | boys | endyear | girls_end | boys_end | girls_gain | boys_gain | region | trajectory | fertility_before | fertility_base | fertility_after | fertility_later | fertility_prechange | fertility_postchange | fertility_laterchange | u5mr_before | u5mr_base | u5mr_after | u5mr_later | u5mr_prechange | u5mr_postchange | u5mr_laterchange | electricity_before | electricity_base | electricity_after | electricity_later | electricity_prechange | electricity_postchange | electricity_laterchange | wage_emp_before | wage_emp_base | wage_emp_after | wage_emp_later | wage_emp_prechange | wage_emp_postchange | wage_emp_laterchange | emp_agri_before | emp_agri_base | emp_agri_after | emp_agri_later | emp_agri_prechange | emp_agri_postchange | emp_agri_laterchange | urban_before | urban_base | urban_after | urban_later | urban_prechange | urban_postchange | urban_laterchange | flfp_before | flfp_base | flfp_after | flfp_later | flfp_prechange | flfp_postchange | flfp_laterchange | gdppc_log_before | gdppc_log_base | gdppc_log_after | gdppc_log_later | gdppc_log_prechange | gdppc_log_postchange | gdppc_log_laterchange | ter_base | ter_after | ter_later | ter_during
+astra-review/trajectories/divergent_pairs.csv,15,origin | fast_code | slow_code | fast_region | slow_region | fast_base | slow_base | fast_gain | slow_gain | gain_diff | fast_fertility_base | slow_fertility_base | fast_fertility_prechange | slow_fertility_prechange | fast_fertility_postchange | slow_fertility_postchange | fast_u5mr_base | slow_u5mr_base | fast_u5mr_prechange | slow_u5mr_prechange | fast_u5mr_postchange | slow_u5mr_postchange | fast_electricity_base | slow_electricity_base | fast_electricity_prechange | slow_electricity_prechange | fast_electricity_postchange | slow_electricity_postchange | fast_wage_emp_base | slow_wage_emp_base | fast_wage_emp_prechange | slow_wage_emp_prechange | fast_wage_emp_postchange | slow_wage_emp_postchange | fast_emp_agri_base | slow_emp_agri_base | fast_emp_agri_prechange | slow_emp_agri_prechange | fast_emp_agri_postchange | slow_emp_agri_postchange | fast_urban_base | slow_urban_base | fast_urban_prechange | slow_urban_prechange | fast_urban_postchange | slow_urban_postchange | fast_flfp_base | slow_flfp_base | fast_flfp_prechange | slow_flfp_prechange | fast_flfp_postchange | slow_flfp_postchange | fast_gdppc_log_base | slow_gdppc_log_base | fast_gdppc_log_prechange | slow_gdppc_log_prechange | fast_gdppc_log_postchange | slow_gdppc_log_postchange
+astra-review/trajectories/indicator_summaries.csv,34,variable | n | fast +15pp_n | fast +15pp_median | slow <5pp_n | slow <5pp_median | intermediate 5–15pp_n | intermediate 5–15pp_median
+astra-review/universal/source_matches.csv,6,level | sex | rows | countries | max_absolute_diff | median_absolute_diff
+backcast-followup/calibrated_errors.csv,5892,target | horizon | origin | model | code | actual | prediction | error | covered90 | interval_width
+backcast-followup/cell_errors.csv,4455,target | horizon | origin | model | code | actual | prediction | error | covered90
+comparative-transitions-dec26/age25_29_country_panel.csv,5694,BLcode | year | sex | country | WBcode | primary_or_higher | secondary_or_higher | any_tertiary | completed_tertiary
+comparative-transitions-dec26/age25_29_summary.csv,156,sex | year | measure | n | median | at_least_50 | at_least_90 | maximum
+comparative-transitions-dec26/completion_country_transitions.csv,6507,code | level | sex | cut | status | below | reached | confirmed | n
+comparative-transitions-dec26/completion_coverage.csv,153,sex | level | cut | status | countries
+comparative-transitions-dec26/fee_reform_changes.csv,60,country | reform | start | end | measure | initial | final | change | controls | control_changes | contrast
+comparative-transitions-dec26/historical_country_transitions.csv,1998,code | sex | level | threshold | status | last_below | first_above | confirmed | n | fertility_pre | fertility_base | fertility_high | fertility_post | mortality_pre | mortality_base | mortality_high | mortality_post | gdp_pre | gdp_base | gdp_high | gdp_post | previous_level_at_last_below
+comparative-transitions-dec26/historical_summary.csv,18,sex | level | threshold | countries | bounded | starts_above | previous_level_measured | previous_level_median | previous_level_below_90 | previous_level_below_50 | fertility_n | fertility_pre_median | fertility_post_median | fertility_paired_acceleration_median | fertility_pre_negative | mortality_n | mortality_pre_median | mortality_post_median | mortality_paired_acceleration_median | mortality_pre_negative | gdp_n | gdp_pre_median | gdp_post_median | gdp_paired_acceleration_median | gdp_pre_negative
+comparative-transitions-dec26/latest_tertiary.csv,154,COUNTRY_ID | YEAR | GER.5T8 | EA.5T8.AG25T99
+comparative-transitions-dec26/latest_wealth_completion.csv,359,COUNTRY_ID | YEAR | national | poorest | richest | source | level
+comparative-transitions-dec26/matched_historical_cases.csv,353,level | cut | case | year | control | eligible | initial_diff | prior_gain_diff | case_fertility | case_fertility_pre | case_fertility_post | case_gdp | case_mortality | control_fertility | control_fertility_pre | control_fertility_post | control_gdp | control_mortality | case_previous_level | control_previous_level
+comparative-transitions-dec26/matched_historical_summary.csv,6,level | cut | eligible_events | pairs | distinct_controls | previous_level_n | previous_level_median_difference | fertility_n | fertility_median_difference | fertility_pre_n | fertility_pre_median_difference | fertility_post_n | fertility_post_median_difference | gdp_n | gdp_median_difference | mortality_n | mortality_median_difference
+comparative-transitions-dec26/repeat_summary.csv,12,level | starting_completion | countries | poorest_gain_median | richest_gain_median | paired_difference_median | gap_narrowed | poorest_gained_and_gap_narrowed
+comparative-transitions-dec26/repeat_surveys.csv,245,code | level | programme | start | end | start_source | end_source | national_base | national_end | national_annual_change | poorest_base | poorest_end | poorest_annual_change | richest_base | richest_end | richest_annual_change | poorest_minus_richest_gain
+comparative-transitions-dec26/same_survey_three_levels.csv,351,COUNTRY_ID | YEAR | national | poorest | richest | source | level
+comparative-transitions-dec26/tertiary_crossing_and_attainment.csv,261,code | sex | first_above | offset | year | any_tertiary | completed_tertiary
+comparative-transitions-dec26/wealth_floor_ceiling.csv,12,level | band | restriction | countries | narrowed | gap_change_median
+comparative-transitions-dec26/wealth_summary.csv,12,sample | level | cut | all_countries | national_reached | poorest_below_cut | poorest_below_80 | national_median | poorest_median | richest_median | median_paired_gap
+comparative-transitions-dec26/wealth_survey_observations.csv,2024,COUNTRY_ID | YEAR | national | poorest | richest | source | level
+comparative-transitions-dec26/within_survey_gaps.csv,117,COUNTRY_ID | YEAR | source | CR.1 | CR.2 | CR.3 | upper_minus_primary
+cross-level-dec26/administrative_sources.csv,45,code | eurostat_paired_years | oecd_paired_years | source
+cross-level-dec26/annual_panel.csv.gz,11844,code | year | lower_age | lower_ger | lower_roll | lower_staff | primary_age | tertiary_age | tertiary_roll | tertiary_staff | upper_age | upper_ger | upper_roll | primary_completion | primary_intake | primary_survey | tertiary_ger | upper_completion | upper_survey | primary_final | lower_density | tertiary_density | primary_aligned | primary_survey_aligned | upper_aligned | upper_survey_aligned | foundations | bach | grad | qualgrad | oecd_grad | oecd_bach | admin_grad | admin_bach | ssa | lac | progression | asia
+cross-level-dec26/coverage.csv,337,link | lower | higher | h | gap | variant | sample | systems | windows | first_anchor | last_anchor | codes
+cross-level-dec26/estimates.csv,701,link | lower | higher | h | gap | variant | sample | systems | windows | first_anchor | last_anchor | direction | slope | lo | hi | se
+cross-level-dec26/first_university_events.csv,58,code | first_recorded | baseline | region | named_only | controls | before5 | after5 | after10
+cross-level-dec26/first_university_summary.csv,2,named_only | events | before5 | after5 | after10 | median_after10
+development-bundle/country_holdout_residuals.csv,1349,code | year | region | residual | features_observed | abs_residual
+district-cohorts-dec26/brazil_density.csv,4,outcome | fiscal_state_year | rows | municipalities | estimate | se | low | high
+district-cohorts-dec26/brazil_matched.csv,40,max_ratio | max_baseline_birth_gap | measure | mean | omit_state_min | omit_state_max | pairs | states | distinct_controls
+district-cohorts-dec26/brazil_opening_support.csv,25,max_ratio | max_baseline_birth_gap | year | eligible_openers | eligible_controls | pairs
+district-cohorts-dec26/colombia_exit_exam.csv,12,group | outcome | n_approx | loser_pct | winner_pct | diff_pp | low_pp | high_pp
+district-cohorts-dec26/colombia_lottery.csv,21,group | outcome | n_approx | loser_pct | winner_pct | diff_pp | low_pp | high_pp
+district-cohorts-dec26/kenya_cutoff.csv,54,cutoff | bandwidth_points | group | outcome | n_approx | score_clusters | diff_pp | low_pp | high_pp
+education-onset/history/episodes.csv,666,country | code | start | window | pri_status | pri_year | pri_initial | pri_final | sec_status | sec_year | sec_initial | sec_final | ter_status | ter_year | ter_initial | ter_final | fertility_status | fertility_year | fertility_initial | fertility_final | mortality_status | mortality_year | mortality_initial | mortality_final | income_status | income_year | income_initial | income_final
+education-onset/history/near_universal_errors.csv,75,code | year | base | trend | gain | held | fertility | fertility_trend | mortality | mortality_trend | income | income_trend | loss_history | loss_income | loss_fertility | loss_mortality | loss_all | level
+education-onset/history/near_universal_summary.csv,2,level | n | countries | successes | loss_history | loss_history_gain_lo | loss_history_gain_hi | loss_income | loss_income_gain_lo | loss_income_gain_hi | loss_fertility | loss_fertility_gain_lo | loss_fertility_gain_hi | loss_mortality | loss_mortality_gain_lo | loss_mortality_gain_hi | loss_all | loss_all_gain_lo | loss_all_gain_hi
+education-onset/history/stage_errors.csv,85,level | code | year | base | trend | gain | held | fertility | fertility_trend | income | income_trend | mortality | mortality_trend | error_history | error_income | error_fertility | error_mortality | error_all | stage
+education-onset/history/stage_summary.csv,4,level | stage | n | countries | history | income | fertility | mortality | all | history_gain_low | history_gain_high | income_gain_low | income_gain_high | fertility_gain_low | fertility_gain_high | mortality_gain_low | mortality_gain_high | all_gain_low | all_gain_high
+education-onset/history/summary.csv,54,start | window | school | other | n | school_first | same | other_first
+education-onset/markets/errors.csv,1125,origin | country | target | model | error
+education-onset/nonlinear/all_primary_pri_80_paired.csv,17,code | gain | closed
+education-onset/nonlinear/all_primary_pri_90_paired.csv,30,code | gain | closed
+education-onset/nonlinear/comparison.csv,33,source | level | model | reference | countries | rmse | reference_rmse | mse_gain | se | joint_lo | joint_hi
+education-onset/nonlinear/folds.csv,360,source | level | origin | fold | train | test | ok
+education-onset/nonlinear/history_errors.csv,930,code | year | level | base | trend | gain | gap | children | fold | other_sec | other_ter | fertility | fertility_trend | mortality | mortality_trend | income | income_trend | other_pri | knot_20 | knot_50 | knot_80 | interaction | err_linear | err_curve | err_gap | err_other_levels | err_demography | err_income | err_joint
+education-onset/nonlinear/history_pri_80_paired.csv,14,code | gain | closed
+education-onset/nonlinear/history_pri_90_paired.csv,16,code | gain | closed
+education-onset/nonlinear/history_sec_80_paired.csv,17,code | gain | closed
+education-onset/nonlinear/history_sec_90_paired.csv,4,code | gain | closed
+education-onset/nonlinear/modern_errors.csv,1600,code | year | level | base | trend | gain | gap | children | fold | other_sec | other_ter | fertility | fertility_trend | mortality | mortality_trend | income | income_trend | other_pri | knot_20 | knot_50 | knot_80 | interaction | err_linear | err_curve | err_gap | err_demography | err_income | err_joint
+education-onset/nonlinear/modern_pri_80_paired.csv,9,code | gain | closed
+education-onset/nonlinear/modern_pri_90_paired.csv,16,code | gain | closed
+education-onset/nonlinear/modern_sec_80_paired.csv,2,code | gain | closed
+education-onset/nonlinear/modern_sec_90_paired.csv,3,code | gain | closed
+education-onset/nonlinear/stage_gaps.csv,20,source | level | lo | hi | rows | countries | median_gain | median_fraction_closed | countries_losing_ground
+education-onset/terra/results.csv,2028,indicator | country | window | n_common | first | last | largest_gap | education_status | education_year | fertility_status | fertility_year | u5mr_status | u5mr_year
+education-sequence/event_summary.csv,175,sex | level | horizon | measure | n | pre_decline | post_decline | both_decline | faster_post_decline | pre_change | post_change | change_difference
+education-sequence/event_windows.csv,2624,code | sex | level | year | horizon | measure | before | at | after | pre_change | post_change | change_difference
+education-sequence/milestones.csv,5532,code | sex | level | threshold | first_year | last_year | n | status | lower | upper
+global-goals-dec26/alternative_memberships.csv,160,country | rates_2 | rates_3 | rates_4 | rates_5 | rates_6 | baseline_adjusted_2 | baseline_adjusted_3 | baseline_adjusted_4 | baseline_adjusted_5 | baseline_adjusted_6
+global-goals-dec26/baseline_checks.csv,10,features | k | silhouette | agreement_with_original_two | smallest
+global-goals-dec26/cluster_checks.csv,5,k | silhouette | median_resample_ARI | smallest
+global-goals-dec26/country_groups.csv,160,stage1_2000_2007 | stage1_2007_2014 | stage2_2000_2007 | stage2_2007_2014 | stage3_2000_2007 | stage3_2007_2014 | group | country | baseline_1 | later_1 | baseline_2 | later_2 | baseline_3 | later_3
+global-goals-dec26/direct_survey_check.csv,96,country | level | program | start | center | end | before | after | change
+global-goals-dec26/economic_directions.csv,844,school | economy | direction | lag | forward_years | period | controls | n | countries | first_origin | last_origin | r | low | high
+global-goals-dec26/future_checks.csv,18,group | stage | benchmark | n | mae | central_members
+global-goals-dec26/gender_gaps.csv,6,stage | year | n | pre_gap | at_goal_gap | after_gap | annual_narrowing_pre | annual_narrowing_post | acceleration
+global-goals-dec26/goal_timing.csv,154,sample | source | series | year | width | n | mean_pre | mean_post | mean_change | median_change | pct_accelerated
+global-goals-dec26/group_profiles.csv,2,group | stage1_2000_2007 | stage1_2007_2014 | stage2_2000_2007 | stage2_2007_2014 | stage3_2000_2007 | stage3_2007_2014 | baseline_1 | later_1 | baseline_2 | later_2 | baseline_3 | later_3 | countries
+global-goals-dec26/milestone_timing.csv,12,level | threshold | goal | bounded | reached_pre_goal | bracket_touches_goal | strictly_later | starts_above
+global-goals-dec26/neighbor_dates.csv,170,source | series | goal | width | date | n | mean_change
+global-goals-dec26/residual_group_stability.csv,200,draw | jaccard
+global-goals-dec26/tertiary_group_checks.csv,4,k | n | silhouette | agreement_same_support
+global-goals-dec26/tertiary_group_members.csv,71,country | stage1_2000_2007 | stage1_2007_2014 | stage2_2000_2007 | stage2_2007_2014 | stage3_2000_2007 | stage3_2007_2014 | tertiary_2000 | tertiary_2007 | group_2 | group_3 | group_4 | group_5
+global-history-dec26/decade_growth_by_level.csv,34,sample | stage | initial_band | decades | systems | median_gain | gain_p25 | gain_p75
+global-history-dec26/historical_cells.csv,12987,country | code | year | region | stage | enrolment | source_token | named
+global-history-dec26/historical_membership.csv,111,country | code | region
+global-history-dec26/income_growth.csv,84,start | end | stage | measure | sample | income_group | n | mean_initial | mean_final | mean_gain | median_gain | fell_2pp
+global-history-dec26/income_pairs.csv,1476,region | code | stage | initial | final | named_both | gdp | income_group | start | end | measure | gain
+global-history-dec26/regional_history.csv,1170,region | year | stage | n | named_n | median | named_median | at50 | named_at50
+global-history-dec26/wealth_headroom.csv,18,sample | stage | min_headroom | n | median_poor_gain | median_rich_gain | median_gap_change | median_poor_fraction | median_rich_fraction | median_poor_minus_rich_fraction
+global-history-dec26/wealth_joint.csv,6,sample | threshold | n | primary_narrowed_upper_widened | primary_widened_upper_narrowed
+global-history-dec26/wealth_pairs.csv,417,code | sample | stage | start | end | source_start | source_end | uniform_notes_start | uniform_notes_end | family_start | family_end | poor_start | poor_end | rich_start | rich_end | poor_gain | rich_gain | gap_change
+global-history-dec26/wealth_regions.csv,54,sample | stage | region | systems | median_gap_change | mean_poor_gain | mean_rich_gain
+global-history-dec26/wealth_stage_contrast.csv,2,sample | n | upper_minus_primary_median | systems_positive | resample_p025 | resample_p975
+global-history-dec26/wealth_summary.csv,18,sample | stage | threshold | n | mean_poor_gain | mean_rich_gain | median_gap_start | median_gap_end | median_gap_change | gap_narrowed | gap_widened | rich_up_poor_down | poor_up_rich_down | both_up | both_down | either_flat
+health-chain/country_errors.csv,1680,health | model | year | variable | code | error | standardized_error
+health-chain/timing.csv,168,health | model | code | mortality_observed | mortality_predicted | secondary_ger_observed | secondary_ger_predicted
+historical/exception-followup/country_events.csv,39,country_iso3 | classification | common_year_count | common_start | common_end | dtp3 | u5mr | fertility | secondary_ger | definite_recorded_inversions
+historical/expanded_matrix/cells_final.csv,12144,beta | common_rows | countries | country_CI95 | country_decade_p_min_df | country_decade_p_min_df_BH | country_decade_p_min_df_BY | country_decade_se | country_decade_variance | country_p | country_p_BH | country_p_BY | country_se | decades | mode | n | offset | outcome | pair_index | predictor | rank | status | trend | two_way_p_min_df | two_way_p_min_df_BH | two_way_p_min_df_BY | two_way_se | two_way_variance | years
+historical/expanded_matrix/education_combined_cells.csv,33744,beta | common_rows | countries | country_CI95 | country_decade_p_min_df | country_decade_p_min_df_BH | country_decade_p_min_df_BY | country_decade_se | country_decade_variance | country_p | country_p_BH | country_p_BY | country_se | decades | mode | n | offset | outcome | pair_index | predictor | rank | status | trend | two_way_p_min_df | two_way_p_min_df_BH | two_way_p_min_df_BY | two_way_se | two_way_variance | years
+historical/expanded_matrix/health_cells_final.csv,18144,beta | common_rows | countries | country_CI95 | country_decade_p_min_df | country_decade_p_min_df_BH | country_decade_p_min_df_BY | country_decade_se | country_decade_variance | country_p | country_p_BH | country_p_BY | country_se | decades | mode | n | offset | outcome | pair_index | predictor | rank | status | trend | two_way_p_min_df | two_way_p_min_df_BH | two_way_p_min_df_BY | two_way_se | two_way_variance | years
+historical/grouping_full/fixed_reference_final.csv,1632,variant | x | y | trend | reference_old | reference_joint | real_share | emp_p_up | q_BH_separate_FE | q_BY_separate_FE | draws
+historical/grouping_full/fixed_reference_partial.csv,1632,variant | x | y | trend | reference_old | reference_joint | real_share | emp_p_up | q_BH_separate_FE | q_BY_separate_FE | draws
+historical/grouping_full/heterogeneity_cells_partial_initial.csv,1632,variant | measure | x | y | real_rate | emp_p_up | q_BH272 | q_BY272
+historical/grouping_full/heterogeneity_outcomes_cells_final.csv,1632,variant | measure | x | y | real_rate | emp_p_up | emp_p_down | q_BH272 | q_BY272 | q_down_BH272 | q_down_BY272
+historical/grouping_full/heterogeneity_outcomes_cells_partial.csv,1632,variant | measure | x | y | real_rate | emp_p_up | emp_p_down | q_BH272 | q_BY272 | q_down_BH272 | q_down_BY272
+historical/grouping_full/summary_cells_partial_initial.csv,2720,variant | x | y | trend | real_share | random_mean | emp_p_up | emp_p_down | q_BH_separate_FE | q_BY_separate_FE | q_BH_global544 | q_BY_global544 | both_real | both_emp_p_up | both_q_BH272 | both_q_BY272
+historical/grouping_full/summary_outcomes_cells_final.csv,2720,variant | x | y | trend | real_share | random_mean | emp_p_up | emp_p_down | MC_exceedances | MC_draws | MC_probability_low | MC_probability_high | q_BH_separate_FE | q_BY_separate_FE | q_BH_global544 | q_BY_global544 | both_real | both_emp_p_up | both_q_BH272 | both_q_BY272
+historical/grouping_full/summary_outcomes_cells_partial.csv,2720,variant | x | y | trend | real_share | random_mean | emp_p_up | emp_p_down | MC_exceedances | MC_draws | MC_probability_low | MC_probability_high | q_BH_separate_FE | q_BY_separate_FE | q_BH_global544 | q_BY_global544 | both_real | both_emp_p_up | both_q_BH272 | both_q_BY272
+historical/grouping_sensitivity/archived_edge_table.csv,272,x | y | topic | in_base_survivors | pooled_FE_t | pooled_TR_t | share_TR | share_FE | share_both | null_TR_mean | null_TR_p95 | null_TR_max | n_draws_ge_real | n_draws_le_real | null_TR_bin_se | emp_p_up_TR | emp_p_dn_TR | emp_p_up_both | q_up_BH272 | q_dn_BH272 | q_upB_BH272 | q_up_BH136 | q_dn_BH136 | p_up_normal400 | q_up_normal400_BH272 | q_up_normal400_BH136 | q_upB_normal400_BH272 | q_dn_normal400_BH272 | q_flip_normal400_BH272 | beats_random_tier2 | worse_random_tier2 | flips_more_tier2 | tier2_t_version | old_q_up_TR | old_q_dn_TR | old_q_flip | old_class | fam_min_TR | flip_rate_TR | null_flip_mean | n_draws_flip_le_real | emp_p_flip_le | het_Q_rate_TR | null_Q_mean | emp_p_Q_up | q_Q_BH136 | robust_everywhere | ceil_up | ceil_dn | ceil_up_both | ceil_flip | no_better_up | tags_where_holds | n_tags_ceiling_TR | tags_opposite | verdict_400
+historical/mortality_matrix/cells.csv,432,beta | countries | country_CI95 | country_decade_p_min_df | country_decade_p_min_df_BH | country_decade_p_min_df_BY | country_decade_se | country_decade_variance | country_p | country_p_BH | country_p_BY | country_se | country_trend | decades | n | offset | outcome | rank | status | two_way_p_min_df | two_way_p_min_df_BH | two_way_p_min_df_BY | two_way_se | two_way_variance | x | years
+historical/source_review/expanded/coverage_5year.csv,55,indicator | five_year_start | nonmissing_rows_including_aggregates
+historical/specification_battery/cells.csv.gz,178160,outcome | predictor | fe | control | sample | mode | n | countries | rank | beta | se_CR0 | se_CR1 | p_CR0_normal | p_CR1_t | q_BH | q_BY
+historical/transport_battery/archived_pair_table.csv,342,outcome | predictor | level_b | level_se | level_n | level_countries | change_b | change_se | change_n | change_countries | level_share_neg | level_share_negsig | change_share_neg | change_share_negsig | transport_level_share | transport_change_share
+historical/transport_battery/full_summary_final.csv,1026,archive_share | corrected_CR0_MC_SE | corrected_CR0_den | corrected_CR0_num | corrected_CR0_share | corrected_CR1t_MC_SE | corrected_CR1t_den | corrected_CR1t_num | corrected_CR1t_share | corrected_complete | corrected_invalid_se | corrected_nonidentifiable | corrected_small_sample | legacy_CR0_MC_SE | legacy_CR0_den | legacy_CR0_num | legacy_CR0_share | legacy_eligible | legacy_negative_CR0 | mode | negative_CR0 | negative_CR1t | new_vintage_MYS | outcome | predictor
+historical/transport_battery/full_summary_screened.csv,1026,archive_share | corrected_CR0_MC_SE | corrected_CR0_den | corrected_CR0_num | corrected_CR0_share | corrected_CR1t_MC_SE | corrected_CR1t_den | corrected_CR1t_num | corrected_CR1t_share | corrected_complete | corrected_invalid_se | corrected_nonidentifiable | corrected_small_sample | legacy_CR0_MC_SE | legacy_CR0_den | legacy_CR0_num | legacy_CR0_share | legacy_eligible | legacy_negative_CR0 | mode | negative_CR0 | negative_CR1t | new_vintage_MYS | outcome | predictor | outcome_identical_control
+household/cfps_2020_intentions.csv,12,wave | age | residence | education | n_rounded | weighted_yes | status
+household/cfps_2022_coresident_children.csv,12,age | residence | education | n_rounded | mean_co_resident_under16 | status
+household/cfps_2022_intentions.csv,12,wave | age | residence | education | n_rounded | weighted_yes | status
+household/id_2007_men_benchmark.csv,1,sex | urban_share | se | reference | within_tolerance | ideal_mean | ideal_se | ideal_reference | ideal_se_reference
+household/id_2007_men_ideal_cells.csv,8,age | residence | education | n_rounded | ideal_mean | se | status
+household/id_2007_men_ideal_contrasts.csv,4,age | residence | difference | se | p | status | q_BY
+household/id_2007_women_benchmark.csv,1,sex | urban_share | se | reference | within_tolerance | ideal_mean | ideal_se | ideal_reference | ideal_se_reference
+household/id_2007_women_ideal_cells.csv,8,age | residence | education | n_rounded | ideal_mean | se | status
+household/id_2007_women_ideal_contrasts.csv,4,age | residence | difference | se | p | status | q_BY
+household/id_2012_combined_contrasts.csv,8,age | residence | difference | se | p | status | q_BY | sex | q_BY_combined
+household/id_2012_men_benchmark.csv,1,sex | urban_share | se | reference | within_tolerance | ideal_mean | ideal_se | ideal_reference | ideal_se_reference
+household/id_2012_men_ideal_cells.csv,8,age | residence | education | n_rounded | ideal_mean | se | status
+household/id_2012_men_ideal_contrasts.csv,4,age | residence | difference | se | p | status | q_BY
+household/id_2012_women_benchmark.csv,1,sex | urban_share | se | reference | within_tolerance | ideal_mean | ideal_se | ideal_reference | ideal_se_reference
+household/id_2012_women_ideal_cells.csv,8,age | residence | education | n_rounded | ideal_mean | se | status
+household/id_2012_women_ideal_contrasts.csv,4,age | residence | difference | se | p | status | q_BY
+household/id_2017_men_benchmark.csv,1,sex | urban_share | se | reference | within_tolerance | ideal_mean | ideal_se | ideal_reference | ideal_se_reference
+household/id_2017_men_ideal_cells.csv,8,age | residence | education | n_rounded | ideal_mean | se | status
+household/id_2017_men_ideal_contrasts.csv,4,age | residence | difference | se | p | status | q_BY
+household/id_2017_women_benchmark.csv,1,sex | urban_share | se | reference | within_tolerance | ideal_mean | ideal_se | ideal_reference | ideal_se_reference
+household/id_2017_women_ideal_cells.csv,8,age | residence | education | n_rounded | ideal_mean | se | status
+household/id_2017_women_ideal_contrasts.csv,4,age | residence | difference | se | p | status | q_BY
+household/id_youth_allwaves_contrasts.csv,24,age | residence | difference | se | p | status | q_BY | wave | sex | q_BY_allwaves
+household/id_youth_wave_descriptive.csv,16,sex | age | residence | education | mean_2007 | mean_2012 | mean_2017 | difference_2012_2007 | difference_2017_2012 | status
+household/kh_1998_parity_cells.csv,12,age | residence | school | n_rounded | mean_parity | status
+household/macro_context.csv,7,iso3 | year | survey_population | fertility_period | lower_secondary | secondary | urban_share_pct | gdppc_level_file_named_gdppc_log
+household/vn_ais_benchmark.csv,1,survey | measure | estimate | se | reference | reference_se | within_tolerance
+household/vn_ais_parity_cells.csv,24,age | education | residence | wealth | n_rounded | parity_mean | se | status
+household/vn_ais_parity_contrasts.csv,12,age | residence | wealth | difference | se | p | status | q_BY
+infrastructure-trajectories/episodes.csv,34,country | start | end | stalled | start_level | both_others_jump | change_electricity | change_dtp3 | change_sec | change_u5mr | change_fertility
+mass-schooling-figures/all_sex_cases.csv,350,level | case | year | cap | comparison | eligible | nearest_code | nearest | all_mean
+mass-schooling-figures/budget_influence.csv,69,stage | omitted | pairs_left | median_growth_diff
+mass-schooling-figures/budget_periods.csv,16,stage | subset | pairs | same_total_pairs | positive | median_pre | median_during | median_after5 | median_after10
+mass-schooling-figures/contract_gaps_china_2022.csv,6,spec | comparison | n_rounded | psus | diff_pp | low | high
+mass-schooling-figures/contracts_china_2022.csv,8,residence | education | n_rounded | signed_contract_pct
+mass-schooling-figures/credential_depth_results.csv,12,span | upper | spec | systems | windows | estimate | low | high | p_slope_zero
+mass-schooling-figures/credential_depth_windows.csv,1834,code | source | formal | log_income | region | lower0 | lower1 | upper0 | upper1 | upper2 | year | span | lower | upper
+mass-schooling-figures/dietetics_trends.csv,6,year | graduate_program_enrolled | all_programs_enrolled | graduate_program_graduates | all_programs_graduates
+mass-schooling-figures/direction-111/country_support.csv,111,code | completion_roll | completion_roll_gap | completion_roll_observed | completion_roll_survey_only_imputer | completion_staff | completion_staff_gap | completion_staff_observed | completion_staff_survey_only_imputer | roll | roll_age_only_imputer | roll_gap | roll_gap_same_anchors | roll_observed_intake | roll_on_staff_sample | roll_three_start_dates_0 | roll_three_start_dates_1 | roll_three_start_dates_2 | roll_without_prior_growth | staff | staff_age_only_imputer | staff_gap | staff_gap_same_anchors | staff_imputed | staff_observed_intake | staff_three_start_dates_0 | staff_three_start_dates_1 | staff_three_start_dates_2 | staff_without_prior_growth
+mass-schooling-figures/direction-111/estimates.csv,84,test | systems | windows | first | last | gap | primary_imputed_windows | secondary_imputed_windows | direction | p | missing_variance | mc_se | r | r_low | r_high | effect | low | high | unit | slope | holm_two_asymmetries
+mass-schooling-figures/direction-111/gap_contrasts.csv,6,test | direction | systems | adjacent_minus_separated | low | high
+mass-schooling-figures/direction-111/original_windows.csv,1275,code | anchor
+mass-schooling-figures/direction-111/source.csv.gz,11601,code | year | lower_age | lower_roll | lower_staff | primary_age | primary_intake | primary_survey
+mass-schooling-figures/direction-111/support.csv.gz,15274,code | anchor | test | gap | primary_imputed | secondary_imputed
+mass-schooling-figures/direction-111/validation.csv.gz,1638,code | year | span | truth | pred | lo90 | hi90 | linear | fold | model
+mass-schooling-figures/direction-111/validation_summary.csv,9,model | band | held | systems | coverage | mae | linear_mae | median_abs_relative_error
+mass-schooling-figures/dynamics_family.csv,48,series | timing | prior_growth | p_slope_zero | holm_p
+mass-schooling-figures/dynamics_results.csv,122,series | timing | prior_growth | first | last | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero | x_mean | x_sd | x_median | y_mean | y_sd | y_median
+mass-schooling-figures/economic_intervals.csv,64,school | economy | direction | lag | forward_years | period | controls | n | countries | first_origin | last_origin | r | low | high | includes_zero | within_tenth
+mass-schooling-figures/economic_region_omissions.csv,16,outcome | omitted | systems | windows | slope | low | high
+mass-schooling-figures/endpoint_results.csv,130,signal | sample | exposure | test | countries | windows | slope | lo | hi | r | r_low | r_high
+mass-schooling-figures/endpoint_windows.csv.gz,784,signal | code | year | x | early_x | x_last_year | public_initial | private_initial | feeder_initial | agegain | adj | gap | first | inside | last | difference | before | second | two_year_net | endpoint_spike | teachers_initial
+mass-schooling-figures/entrant-forecast/between_country_eci.csv,6,stage | h | n | b | se | lo | hi | p | holm
+mass-schooling-figures/entrant-forecast/workforce_eci.csv,24,stage | h | direction | n | G | b | se | lo | hi | p | holm
+mass-schooling-figures/entrant-forecast/workforce_thousands.csv,2790,country_code | year | epop | primary | secondary | postsecondary | complete | code
+mass-schooling-figures/entry-duration/admissions_stock.csv,71,code | classification | year | roll | entry | other_enrolled | expected_intake_sum | roll_per_expected_intake | annual_flag | intake_block_flags | fraction_counted_as_new | quality_note
+mass-schooling-figures/entry-duration/cohort_input.csv,3372,name | country_code | year | age | education | sex | epop | code
+mass-schooling-figures/entry-duration/entry_bounds.csv,150,code | expanded | age | start | end | early_upper | early_lower_only | early_population | late_upper | late_lower_only | late_population | change_low_thousands | change_high_thousands | low_after_rounding | high_after_rounding | change_low_pp | change_high_pp | low_pp_after_rounding | high_pp_after_rounding | low_thousands_2pp_stress | high_thousands_2pp_stress
+mass-schooling-figures/entry-duration/eu_input.csv,86,code | year | entry | entry_flag | roll | roll_flag | classification | grad | grad_flag
+mass-schooling-figures/entry-duration/followed_cohorts.csv,4,code | Nplus2_reference_year | finished_by_normal_end_pct | finished_by_two_years_later_pct
+mass-schooling-figures/entry-duration/grad_input.csv,50,code | year | admin_grad | source
+mass-schooling-figures/entry-duration/period_changes.csv,112,code | expanded | metric | start | end | initial | final | change | note
+mass-schooling-figures/entry-duration/repeat_input.csv,67,code | year | measure | count | flag
+mass-schooling-figures/entry-duration/scorecard.csv,29,code | system | expanded | change_low_thousands | change_high_thousands | change_low_pp | change_high_pp | low_thousands_2pp_stress | high_thousands_2pp_stress | entry_count_evidence | completion_change_pp | pupil_change | transition_change_pp_from | transition_change_pp_to | transition_change_pp | general_repeat_change_pp_from | general_repeat_change_pp_to | general_repeat_change_pp | graduate_count_change_from | graduate_count_change_to | graduate_count_change | Nplus2_reference_year | finished_by_normal_end_pct | finished_by_two_years_later_pct | later_finishes_per100_entrants | has_registered_entrants
+mass-schooling-figures/entry-duration/survey_input.csv,21,code | survey | year | completion | completion_n | transition | transition_n
+mass-schooling-figures/entry-duration/uis_input.csv,580,code | year | roll | upper_completion | upper_years | system | expanded
+mass-schooling-figures/entry-validation/annual_registers.csv,589,code | year | classification | count | flag
+mass-schooling-figures/entry-validation/attainment_cells.csv,4620,code | year | sex | education | epop
+mass-schooling-figures/entry-validation/matched_registers.csv,19,code | name | early_years | late_years | pairs | early_mean | late_mean | change | early_flags | late_flags | definition | prediction | result | stress_prediction | stress_result
+mass-schooling-figures/entry-validation/participation.csv,160,code | name | region | prediction | size_change | size_direction | share_low_pp | share_high_pp | share_call | share_call_stress
+mass-schooling-figures/entry-validation/systems.csv,173,code | country_code | name | region | sub-region | original_29 | U2005 | U2020 | L2005 | L2020 | N2005 | N2020 | low | high | stress_low | stress_high | prediction | stress_prediction | main_proxy_status
+mass-schooling-figures/entry-validation/timing_diagnostic.csv,49,code | name | classification | start | end | first | last | change | flags | prediction | result | stress_prediction | stress_result
+mass-schooling-figures/entry-validation/universe.csv,202,country_code | name | code | region | sub-region | original_29
+mass-schooling-figures/family_budget_estimates.csv,142,household | spec | omitted | adjust_budget | countries | intervals | elasticity | low | high | p_fixed_budget | p_constant_per_child
+mass-schooling-figures/family_budget_inputs.csv,316,geo | hhcomp | time | permille | permille_flag | budget | budget_flag | persons | persons_flag | code | children | year | education | per_child
+mass-schooling-figures/family_budget_intervals.csv,349,geo | hhcomp | time | permille | permille_flag | budget | budget_flag | persons | persons_flag | code | children | year | education | per_child | start | x | budget_change | y | edu_change | share_change | spec
+mass-schooling-figures/family_completion_estimates.csv,4,source | stage | countries | points_per_10_percent_fewer_births | low | high | codes
+mass-schooling-figures/feedback_audit_contrasts.csv,4,method | contrast | systems | estimate | first | second | low | high | two_sided_p
+mass-schooling-figures/feedback_audit_girls.csv,9,method | fertility | variant | stage | outcome | leg | systems | pairs | estimate | low | high | p_positive | p_both_positive | holm_three
+mass-schooling-figures/feedback_audit_multiplicity.csv,32,method | fertility | stage | outcome | p_both_positive | holm_both | holm_32_baseline
+mass-schooling-figures/feedback_audit_signs.csv,6,method | within_region | systems | observed | primary_rise | fertility_fall | lower_rise | expected | lo95 | hi95 | right_tail
+mass-schooling-figures/feedback_audit_sources.csv,6,method | fertility | variant | stage | outcome | leg | systems | pairs | estimate | low | high | p_positive | p_both_positive | source
+mass-schooling-figures/feedback_audit_timing.csv,6,outcome | first | last | spec | systems | estimate | low | high | extra_input_sha256
+mass-schooling-figures/feedback_cohorts.csv,1898,code | year | region | primary | secondary | male_primary | male_secondary | post | lifetime | early | late | lower | lower_year | lower_prior | upper | upper_year | upper_prior | base_income | fertility_prior
+mass-schooling-figures/feedback_estimates.csv,489,method | fertility | variant | stage | outcome | leg | systems | pairs | estimate | low | high | p_positive | p_both_positive | holm_both
+mass-schooling-figures/feedback_observed.csv,154,code | region | year | SurveyId | reported | lower | upper | all_women
+mass-schooling-figures/feedback_pairs.csv,2875,code | region | year | base_income | fertility_prior | lower_prior | upper_prior | end | span | primary0 | primary | secondary0 | secondary | male_primary0 | male_primary | male_secondary0 | male_secondary | lower0 | lower | upper0 | upper | post0 | post | fewer | f0 | method | measure | lifetime0 | lifetime | reported0 | reported
+mass-schooling-figures/feedback_survey.csv,282,code | region | year | SurveyId | reported | primary | secondary | male_primary | male_secondary | lower | upper | base_income
+mass-schooling-figures/fertility_budget_summary.csv,6,stage | start | end | systems | per_resident | age_mix | per_eligible | median_age_mix
+mass-schooling-figures/fertility_budget_systems.csv,213,code | region | budget0 | budget1 | share0 | share1 | per_resident | age_mix | per_eligible | stage | start | end
+mass-schooling-figures/fertility_enrolment_summary.csv,126,stage | start | end | units | region | systems | falling_tfr | falling_tfr_growing_cohort | mean_gain | mean_denominator | mean_numerator | median_denominator | smaller_absolute_cohort
+mass-schooling-figures/fertility_enrolment_systems.csv,1704,code | region | n0 | n1 | p0 | p1 | pop0 | pop1 | f0 | f1 | gain | stage | start | end | units | denominator | numerator
+mass-schooling-figures/fertility_household_summary.csv,4,stage | start | end | systems | per_resident | age_mix | per_eligible
+mass-schooling-figures/fertility_household_systems.csv,74,code | q0 | q1 | s0 | s1 | per_resident | age_mix | per_eligible | stage | start | end
+mass-schooling-figures/fertility_long_changes.csv,12,stage | spec | systems | estimate | low | high | partial_r2
+mass-schooling-figures/fertility_long_systems.csv,445,code | y | x | s0 | f0 | income | urban | region | prior | stage
+mass-schooling-figures/fertility_stable_duration.csv,6,stage | start | end | systems | gain | denominator | numerator | falling_tfr | falling_tfr_growing_cohort
+mass-schooling-figures/fertility_timing.csv,32,stage | clock | spec | partial_r2 | estimate | low | high | p_slope_zero | systems | windows | holm_four
+mass-schooling-figures/fertility_windows.csv,5885,code | x | f0 | y | s0 | prior | log_income | urban | region | year | fertility_start | stage | clock
+mass-schooling-figures/fiscal_common_windows.csv,6,outcome | future | systems | windows | slope | low | high
+mass-schooling-figures/floor_formal_cells.csv.gz,14795,code | source | year | occupation | method | ADV | INT | TOTAL | published_formal | classification
+mass-schooling-figures/floor_normative_counts.csv,541,code | source | year | formal | overeducated
+mass-schooling-figures/floor_results.csv,56,rule | stage | outcome | systems | workers_up | workers_up_two | school_up | both_up | median_workers | median_school | slope | low | high | spearman
+mass-schooling-figures/floor_schooling.csv,12141,code | year | secondary | tertiary
+mass-schooling-figures/floor_selected.csv,243,code | source | classification | start | end | duration | method | formal0 | formal1 | growth | check0 | check1 | groups | coverage0 | coverage1 | occupations | secondary0 | secondary5 | secondary8 | secondary10 | tertiary0 | tertiary5 | tertiary8 | tertiary10 | tertiary_workers | secondary_workers | normative_change | years_from_five | is_rate | worker_change | school_change | prior_change | school_acceleration | rule | stage
+mass-schooling-figures/floor_windows.csv,3722,code | source | classification | start | end | duration | method | formal0 | formal1 | growth | check0 | check1 | groups | coverage0 | coverage1 | occupations | secondary0 | secondary5 | secondary8 | secondary10 | tertiary0 | tertiary5 | tertiary8 | tertiary10 | tertiary_workers | secondary_workers | normative_change
+mass-schooling-figures/floor_years_inputs.csv,539,code | survey | year | years | n
+mass-schooling-figures/floor_years_matches.csv,8,code | source | start | end | duration | classification | method | survey | first | last | years0 | years1 | n0 | n1 | change | workers | year_gap | date_gap | is_rate | rule | criterion
+mass-schooling-figures/flow_weights_staff.csv,8,outcome | ages_adjusted | equal_system_weight | systems | windows | slope | low | high | pct_slope | pct_low | pct_high
+mass-schooling-figures/frozen-canada/score.csv,6,grade | label | systems | windows | b | lo | hi | p | holm | pass
+mass-schooling-figures/frozen-canada/slopes.csv,8,grade | label | systems | windows | b | lo | hi | p
+mass-schooling-figures/frozen-canada/source_cells.csv,1448,GEO | year | grade | VALUE | STATUS
+mass-schooling-figures/frozen-canada/windows6.csv,271,GEO | year | x6 | y60 | y61 | x7 | y70 | y71
+mass-schooling-figures/frozen-canada/windows8.csv,271,GEO | year | x8 | y80 | y81 | x9 | y90 | y91
+mass-schooling-figures/funding_provenance.csv,33,country | code | funding | last_below | first_above | status | confirmation | sources | named_left | named_right | named_order
+mass-schooling-figures/jobs_country_inputs.csv,1302,code | region | log_income | primary0 | primary1 | primary2 | lower0 | lower1 | lower2 | upper0 | upper1 | upper2 | primary_gain | staff1 | staff2 | source | jobs0 | jobs1 | start | market
+mass-schooling-figures/jobs_coverage.csv,1302,start | market | code | region | status
+mass-schooling-figures/jobs_pairs.csv,97,start | market | high | low | primary_gain | primary0 | lower0 | upper0 | jobs0 | log_income | job_gain | staff_growth | lower | lower_acceleration | upper | upper_acceleration
+mass-schooling-figures/jobs_results.csv,48,start | market | stage | spec | pairs | estimate | low | high | larger_gain_pairs | mean_jobs_gap | mean_abs_primary_gap
+mass-schooling-figures/kenya_jobs.csv,18,bandwidth_points | outcome | estimand | n | score_clusters | pp | low | high
+mass-schooling-figures/markets_2015.csv,48,stage | market | support | spec | systems | r
+mass-schooling-figures/markets_coverage.csv,182,stage | market | support | region | systems | windows | codes
+mass-schooling-figures/markets_premium_cells.csv,16,market | support | premium_fell | market_share_ge_50 | systems | windows | share_expanding | median_next_change
+mass-schooling-figures/markets_premium_checks.csv,44,spec | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero
+mass-schooling-figures/markets_premium_interaction.csv,4,market | support | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero
+mass-schooling-figures/markets_primary_influence.csv,102,direction | removed | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero | first | last
+mass-schooling-figures/markets_timing.csv,136,stage | market | support | direction | spec | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero | first | last | holm_p_12
+mass-schooling-figures/nine-systems/baseline_cells.csv,2220,country_code | sex | education | epop
+mass-schooling-figures/nine-systems/colombia_fee.csv,30,source | measure | start | end | years | colombia | ecuador | gap
+mass-schooling-figures/nine-systems/coverage.csv,528,source | code | measure | years_observed | years_missing | longest_missing_run | observed_years
+mass-schooling-figures/nine-systems/crossings.csv,2376,source | code | baseline | scale | measure | initial | threshold | earliest_possible | first_observed | status
+mass-schooling-figures/nine-systems/income_1995.csv,153,code | gdp_1995
+mass-schooling-figures/nine-systems/market.csv,162,source | design | case | control | window | early_years | late_years | case_roll_pct | case_staff_pct | case_load_pct | control_roll_pct | control_staff_pct | control_load_pct
+mass-schooling-figures/nine-systems/matches.csv,536,case | control | design | rank | distance | fields | case_primary | control_primary | case_lower | control_lower | case_upper | control_upper | case_cohort | control_cohort | case_gdp_1995 | control_gdp_1995
+mass-schooling-figures/nine-systems/order.csv,3564,source | code | baseline | scale | a | b | first
+mass-schooling-figures/nine-systems/pair_changes.csv,1296,source | design | case | control | window | measure | early_years | late_years | case_change | control_change | contrast
+mass-schooling-figures/nine-systems/panel_cells.csv.gz,10335,COUNTRY_ID | YEAR | series | VALUE | QUALIFIER
+mass-schooling-figures/nine-systems/panel_results.csv,15,spec | pop | windows | systems | term | coefficient | cluster_se | pct_for_10pc | reason
+mass-schooling-figures/nine-systems/panel_results_skip_year.csv,15,spec | pop | windows | systems | term | coefficient | cluster_se | pct_for_10pc | reason
+mass-schooling-figures/nine-systems/panel_windows.csv,837,spec | code | t | lower | teachers | low_age | upper | up_age
+mass-schooling-figures/nine-systems/panel_windows_skip_year.csv,733,spec | code | t | lower | teachers | low_age | upper | up_age
+mass-schooling-figures/nine-systems/policy.csv,16,code | year_start | year_end | kind | level | note | source
+mass-schooling-figures/nine-systems/source_cells.csv,2851,INDICATOR_ID | code | year | value | magnitude | flag | series
+mass-schooling-figures/nine-systems/source_notes.csv.gz,3271,INDICATOR_ID | COUNTRY_ID | YEAR | TYPE | METADATA
+mass-schooling-figures/nine-systems/support.csv,9,case | control | early_survey_years | late_survey_years | primary_survey_contrast | primary_model_contrast | case_baseline_width_pp | case_upper_attainment_change_pp | control_baseline_width_pp | control_upper_attainment_change_pp
+mass-schooling-figures/observed-audit/economic.csv,384,source | stage | economy | direction | timing | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero | first_anchor | last_anchor | x_mean | x_sd | y_mean | y_sd | codes | holm_16
+mass-schooling-figures/observed-audit/goals_mi.csv,288,stage | goal | nearby_date | width | scope | maxgap | systems | mean_acceleration | draw_low | draw_high
+mass-schooling-figures/observed-audit/history_crossings.csv,691,sex | code | level | threshold | year | pre1990 | named3 | prior_named | prior_at_last_below
+mass-schooling-figures/observed-audit/history_geography_named.csv,1703,sex | year | region | level | systems | median
+mass-schooling-figures/observed-audit/history_geography_published.csv,2340,sex | year | region | level | systems | median
+mass-schooling-figures/observed-audit/history_matches.csv,716,sex | level | cap | comparison | case | control | year | case_named | control_named | difference
+mass-schooling-figures/observed-audit/history_rematched.csv,637,sex | level | year | case | cap | comparison | nearest_code | eligible | nearest | all_mean
+mass-schooling-figures/observed-audit/intake_mi.csv,4,gap_cap | systems | windows | imputed_windows | elasticity | percent | lo | hi | df | missing_variance | mc_se_elasticity
+mass-schooling-figures/observed-audit/intake_validation.csv,667,code | year | span | truth | pred | lo90 | hi90 | linear | fold
+mass-schooling-figures/observed-audit/legacy_observed_imputed.csv,1088,family | x | y | trend | draws | obs_b | obs_se | obs_rows | obs_systems | imp_b | imp_se | imp_rows | imp_systems
+mass-schooling-figures/observed-audit/mi_completion_chart.csv,72,maxgap | stage | year | systems | cutoff | mean_count | imputation_low | imputation_high | directly_measured
+mass-schooling-figures/observed-audit/mi_economic.csv,160,stage | economy | maxgap | shift | direction | systems | windows | with_imputed_endpoint | r | low | high | low90 | high90 | r_df | r_se_z | slope | se | df | p | fraction_missing_variance | mc_se_slope | r_mc_se | holm_16
+mass-schooling-figures/observed-audit/mi_validation.csv.gz,6239,code | year | span | truth | pred | lo90 | hi90 | linear | fold | stage | model
+mass-schooling-figures/observed-audit/mi_variance_model.csv,105,stage | model | noise_to_innovation | posterior_weight
+mass-schooling-figures/observed-audit/paired_index.csv,197,path | published_rows | screen_rows | status
+mass-schooling-figures/observed-audit/script_sources.csv,243,script | local missing-value operation | imputation or draw reference | source flag or historical provenance | source model or survey comparison | complete rows or explicit gap rule | source reader
+mass-schooling-figures/observed-audit/source_lines.csv.gz,637,script | line | operation | source
+mass-schooling-figures/observed-audit/study_index.csv,892,path | status
+mass-schooling-figures/observed-audit/test_comparisons.csv.gz,6079,path | specification | effect | published | screen | row_status | published_systems | screen_systems | published_countries | screen_countries | published_pairs | screen_pairs | published_n | screen_n | published_windows | screen_windows
+mass-schooling-figures/observed-audit/validation_summary.csv,51,model | stage | gap | countries | masked_observations | max_anchor_span | mae_points | linear_mae_points | coverage_90
+mass-schooling-figures/oecd-admissions/comparison.csv,2,sample | systems | no_offer_larger_exact | no_offer_larger_by_over_1pp | within_1pp | after_offer_larger_by_over_1pp | no_offer_larger_conditional | median_no_offer_per_100 | median_unused_offer_per_100
+mass-schooling-figures/oecd-admissions/finland-cohort.csv,1,year | spring_matriculation_passers | pct_applied_higher_education | pct_started_higher_education | application_minus_start_pp
+mass-schooling-figures/oecd-admissions/finland-source.csv,10,year | code | item | value
+mass-schooling-figures/oecd-admissions/oecd-source.csv,20,system | year | table_row | column1 | flag1 | column2 | flag2 | column3 | flag3
+mass-schooling-figures/oecd-admissions/system-results.csv,20,system | year | coverage | graduate_application_pct | offer_per_100_applicants | no_offer_per_100_applicants | unused_offer_per_100_applicants | studying_per_100_applicants | studying_per_100_accepted | larger_loss_per_100_applicants | larger_loss_1pp_tie | larger_conditional_loss
+mass-schooling-figures/order_estimates.csv,896,span | stage | job_measure | direction | spec | systems | windows | estimate | correlation_low | correlation_high | p_slope_zero | holm_8
+mass-schooling-figures/order_lower_checks.csv,10,check | systems | windows | correlation
+mass-schooling-figures/order_regions.csv,736,span | stage | job_measure | direction | spec | region | systems | windows | codes
+mass-schooling-figures/order_windows.csv.gz,2965,code | source | jobs0 | jobs1 | jobs2 | method | region | income0 | pop0 | pop1 | pop2 | school0 | school1 | school2 | stage | span | year
+mass-schooling-figures/outcome-matrix/eci_only.csv,77,early | late | gap | sample | systems | windows | z | se | df | draws | r | lo | hi | p | holm
+mass-schooling-figures/outcome-matrix/matrix.csv,616,early | late | gap | sample | systems | windows | z | se | df | draws | r | lo | hi | p | holm
+mass-schooling-figures/outcome-matrix/outcomes.csv,10869,code | year | outcome | value
+mass-schooling-figures/outcome-matrix/survey_pairs.csv,9,stage | outcome | systems | intervals | z | r | se | df | lo | hi | p | holm
+mass-schooling-figures/overnight-matrices/budget_timing_pairs.csv,38,stage | base | higher | comparison | diff_prior5 | diff_during5 | diff_later10 | after_minus_during | after_minus_pre
+mass-schooling-figures/overnight-matrices/budget_timing_summary.csv,8,stage | sample | pairs | countries | after_advantage | after_minus_pre | after_minus_during | widened_after
+mass-schooling-figures/overnight-matrices/ceiling.csv,24,stage | sample | threshold | direction | systems | mean_eligible | mean_events | mean_pct | draw_p025 | draw_p975
+mass-schooling-figures/overnight-matrices/chart_endpoints.csv,60,sample | region | stage | systems | early | late | median_system_change | systems_rising
+mass-schooling-figures/overnight-matrices/completion.csv,54,sample | gap_years | earlier | later | systems | windows | mean_draw_r | draws
+mass-schooling-figures/overnight-matrices/employer_repeat.csv,16,measure | stage | direction | systems | windows | median_years | beta | lo | hi | p | holm
+mass-schooling-figures/overnight-matrices/fertility_region_pairs.csv,22,omitted | systems | school_to_fewer | fewer_to_completion
+mass-schooling-figures/overnight-matrices/fiscal_masked.csv,460,code | year | field | gap | actual | estimate | low | high | linear
+mass-schooling-figures/overnight-matrices/floor_timing.csv,4,stage | direction | systems | rho | p | holm
+mass-schooling-figures/overnight-matrices/floor_timing_systems.csv,11,code | stage | start | end | prior | worker_change | later
+mass-schooling-figures/overnight-matrices/goals_calendar.csv,12,goal_year | level | sample | systems_in_roster | classified | before | after | overlaps_target_year | outside_sample
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/balance.csv,135,stage | service | spec | field | mean_difference | mean_absolute_difference | max_abs
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/imputation_summary.csv,9,service | stage | systems | cells | coverage90 | mae | linear_mae
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/imputation_validation.csv.gz,3590,code | year | span | truth | pred | lo90 | hi90 | linear | fold | stage | service
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/imputed_match.csv,9,service | stage | pairs | systems | variance_positive | pairs_with_imputed_end | estimate | low | high | p | fmi | holm_nine
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/imputed_pairs.csv.gz,1093,a | b | year | x | stage | service
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/overlap.csv,1199,year | stage | service | spec | eligible | has_partner | matched
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/pairs.csv.gz,4059,high | low | year | service | spec | stage | delta_beds | delta_log_income | delta_urban | delta_CR1 | change_CR1 | delta_CR2 | change_CR2 | delta_CR3 | change_CR3 | delta_tertiary | change_tertiary | delta_police | delta_public_admin_employment_share
+mass-schooling-figures/overnight-matrices/luna-administrative-reach/results.csv,108,stage | service | spec | method | records | systems | median_service_gap | estimate | lo | hi | p | residual_service_sd | holm_all | holm_main12
+mass-schooling-figures/overnight-matrices/luna-capacity/chain_check.csv,6,model | max_rhat | countries
+mass-schooling-figures/overnight-matrices/luna-capacity/coverage.csv,48,model | mode | shift | systems | windows | imputed_primary_intake | imputed_lower_roll | imputed_primary_age | imputed_lower_age | imputed_lower_staff | imputed_upper_roll | imputed_tertiary_roll | imputed_upper_age_official | imputed_tertiary_age_official | imputed_tertiary_staff | imputed_grad | imputed_entrant
+mass-schooling-figures/overnight-matrices/luna-capacity/results.csv,96,model | mode | shift | direction | systems | windows | pct_per_10pct | low | high | p | fmi | mc_se_log_slope | holm
+mass-schooling-figures/overnight-matrices/luna-capacity/validation.csv.gz,6385,model | field | code | year | span | truth | estimate | low90 | high90 | linear | fold
+mass-schooling-figures/overnight-matrices/luna-capacity/validation_summary.csv,24,model | field | systems | hidden | coverage90 | median_abs_rel_error | linear_abs_rel_error
+mass-schooling-figures/overnight-matrices/luna-infrastructure/administration_sources.csv,163,ref_area | source | years
+mass-schooling-figures/overnight-matrices/luna-infrastructure/coexpansion.csv,48,stage | indicator | systems | school_rose | resource_rose | resource_flat | both_rose | median_end
+mass-schooling-figures/overnight-matrices/luna-infrastructure/coexpansion_systems.csv.gz,2339,code | stage | indicator | start | end | school_change | resource_change | school_rose | resource_rose | resource_flat | both_rose
+mass-schooling-figures/overnight-matrices/luna-infrastructure/results.csv,420,stage | indicator | sample | gap | direction | systems | windows | r | lo | hi | p | fmi | mc_z | holm
+mass-schooling-figures/overnight-matrices/luna-infrastructure/source_coverage.csv,48,indicator | stage | systems | source_cells | first | last
+mass-schooling-figures/overnight-matrices/luna-infrastructure/source_hashes.csv,9,file | sha256
+mass-schooling-figures/overnight-matrices/luna-infrastructure/unmapped_justice.csv,6,Country
+mass-schooling-figures/overnight-matrices/luna-infrastructure/validation.csv.gz,9258,code | year | span | truth | pred | lo90 | hi90 | linear | fold | stage | indicator
+mass-schooling-figures/overnight-matrices/luna-infrastructure/validation_summary.csv,36,stage | indicator | countries | cells | coverage90 | mae | linear_mae
+mass-schooling-figures/overnight-matrices/luna-joint-fiscal/results.csv,40,sample | gap | school_delta | tax_delta | direction | systems | windows | with_school_imputation | with_tax_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-fiscal/simultaneous_validation.csv,392,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-fiscal/validation.csv,460,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-complexity/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-complexity/simultaneous_validation.csv,373,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-complexity/validation.csv,426,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-log_gdp/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-log_gdp/simultaneous_validation.csv,398,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-log_gdp/validation.csv,460,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-wage_share/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-wage_share/simultaneous_validation.csv,411,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR1-wage_share/validation.csv,492,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-complexity/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-complexity/simultaneous_validation.csv,379,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-complexity/validation.csv,442,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-log_gdp/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-log_gdp/simultaneous_validation.csv,415,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-log_gdp/validation.csv,480,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-wage_share/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-wage_share/simultaneous_validation.csv,435,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR2-wage_share/validation.csv,512,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-complexity/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-complexity/simultaneous_validation.csv,416,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-complexity/validation.csv,454,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-log_gdp/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-log_gdp/simultaneous_validation.csv,460,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-log_gdp/validation.csv,502,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-wage_share/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-wage_share/simultaneous_validation.csv,474,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/CR3-wage_share/validation.csv,538,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-complexity/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-complexity/simultaneous_validation.csv,414,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-complexity/validation.csv,460,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-log_gdp/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-log_gdp/simultaneous_validation.csv,486,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-log_gdp/validation.csv,518,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-wage_share/results.csv,40,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-wage_share/simultaneous_validation.csv,527,code | field | year | truth | lo | hi | covered | fold
+mass-schooling-figures/overnight-matrices/luna-joint-macro/GERter-wage_share/validation.csv,562,code | year | field | span | truth | center | lo | hi | score | linear | inflation | fold | est | cal_lo | cal_hi | raw_cover | cover
+mass-schooling-figures/overnight-matrices/luna-joint-macro/field_coverage.csv,24,stage | economic | field | systems | reported | imputed
+mass-schooling-figures/overnight-matrices/luna-joint-macro/results.csv,480,sample | gap | school_delta | economic_delta | direction | systems | windows | with_school_imputation | with_economic_imputation | slope | low | high | p | fmi | mc_se | holm_all | stage | economic | holm_480 | holm_48_baseline | holm_unique_sensitivity
+mass-schooling-figures/overnight-matrices/luna-joint-macro/validation_summary.csv,24,stage | economic | field | systems | cells | mae | linear_mae | raw_coverage | calibration_coverage | dual_mask_countries | dual_mask_cells | dual_coverage | dispersion_factor
+mass-schooling-figures/overnight-matrices/luna-macro/matrix.csv,170,early | late | gap | sample | systems | windows | z | se | df | draws | r | lo | hi | p | holm
+mass-schooling-figures/overnight-matrices/luna-rural-health/coverage.csv,4,stage | crossings | electric | dpt | joint | reached50 | censored | candidate_pairs | matched_pairs
+mass-schooling-figures/overnight-matrices/luna-rural-health/dhs_rural_dpt.csv,294,code | year | rural_dpt | survey | label
+mass-schooling-figures/overnight-matrices/luna-rural-health/events.csv,129,stage | code | year | previous_year | start | income | electric | dpt_year | dpt | hit | last
+mass-schooling-figures/overnight-matrices/luna-rural-health/matched_pairs.csv,1,stage | high | low | year_high | year_low | elapsed_high | elapsed_low | event_high | event_low
+mass-schooling-figures/overnight-matrices/luna-rural-health/strict_coverage.csv,4,stage | crossings | electric | dpt | joint | reached50 | censored | candidate_pairs | matched_pairs
+mass-schooling-figures/overnight-matrices/luna-rural-health/strict_events.csv,129,stage | code | year | previous_year | start | income | service_year | electric | dpt_year | dpt | hit | last
+mass-schooling-figures/overnight-matrices/luna-rural-health/strict_matched_pairs.csv,2,stage | high | low | year_high | year_low | elapsed_high | elapsed_low | event_high | event_low
+mass-schooling-figures/overnight-matrices/luna-service-reach/balance.csv,81,stage | service | spec | field | mean_difference | mean_absolute_difference | max_abs
+mass-schooling-figures/overnight-matrices/luna-service-reach/country_omissions.csv,314,stage | service | omitted | pairs | estimate
+mass-schooling-figures/overnight-matrices/luna-service-reach/imputation_summary.csv,6,service | stage | systems | cells | coverage90 | mae | linear_mae
+mass-schooling-figures/overnight-matrices/luna-service-reach/imputation_validation.csv.gz,2412,code | year | span | truth | pred | lo90 | hi90 | linear | fold | stage | service
+mass-schooling-figures/overnight-matrices/luna-service-reach/imputed_match.csv,6,service | stage | pairs | systems | variance_positive | pairs_with_imputed_end | estimate | low | high | p | fmi | holm_six
+mass-schooling-figures/overnight-matrices/luna-service-reach/imputed_pairs.csv.gz,351,a | b | year | x | stage | service
+mass-schooling-figures/overnight-matrices/luna-service-reach/momentum.csv,24,stage | service | outcome | pairs | systems | estimate | lo | hi | p | holm24
+mass-schooling-figures/overnight-matrices/luna-service-reach/overlap.csv,1110,year | stage | service | spec | eligible | has_partner | matched
+mass-schooling-figures/overnight-matrices/luna-service-reach/pairs.csv.gz,1420,high | low | year | service | spec | stage | delta_electricity | delta_log_income | delta_urban | delta_CR1 | change_CR1 | delta_CR2 | change_CR2 | delta_CR3 | change_CR3 | delta_tertiary | change_tertiary | delta_dtp3
+mass-schooling-figures/overnight-matrices/luna-service-reach/results.csv,72,stage | service | spec | method | records | systems | median_service_gap | estimate | lo | hi | p | residual_service_sd | holm_all | holm_main8
+mass-schooling-figures/overnight-matrices/luna-service-reach/sources.csv,9,filename | sha256
+mass-schooling-figures/overnight-matrices/luna-urban-sector/formal_sources.csv,122,ref_area | source | years
+mass-schooling-figures/overnight-matrices/luna-urban-sector/results.csv,148,stage | indicator | sample | gap | direction | systems | windows | r | lo | hi | p | fmi | mc_z | holm
+mass-schooling-figures/overnight-matrices/luna-urban-sector/source_hashes.csv,4,file | sha256
+mass-schooling-figures/overnight-matrices/luna-urban-sector/validation.csv.gz,5798,code | year | span | truth | pred | lo90 | hi90 | linear | fold | stage | indicator
+mass-schooling-figures/overnight-matrices/luna-urban-sector/validation_summary.csv,15,stage | indicator | countries | cells | coverage90 | mae | linear_mae
+mass-schooling-figures/overnight-matrices/observed_direction.csv,6,early | late | systems | windows | b | low | high | p | holm_six
+mass-schooling-figures/overnight-matrices/register_coverage.csv,6,rule | direction | calls | verified | hits | misses | unverified | min_possible_agreement | max_possible_agreement
+mass-schooling-figures/overnight-matrices/state_order_cells.csv,144,country | policy | date | left | right | status
+mass-schooling-figures/overnight-matrices/state_order_counts.csv,16,sample | policy | after | before | in_bracket | unbounded | undated
+mass-schooling-figures/overnight-matrices/wage_balance_systems.csv,178,outcome | h | code | widening | narrowing | difference
+mass-schooling-figures/places_country_inputs.csv,481,code | region | primary0 | base_income | f0 | primary | fewer | lower0 | lower | lower_teachers | lower_stage_staff | lower_stage_pupils | lower_all_pupils | lower_age | upper0 | upper | upper_teachers | upper_stage_staff | upper_stage_pupils | upper_all_pupils | upper_age | status | start | end | measure | survey_first | survey_last
+mass-schooling-figures/places_country_regressions.csv,16,start | end | measure | stage | include_secondary_staff | systems | points_per_fewer_birth | low | high
+mass-schooling-figures/places_education_observations.csv,13140,code | year | percent | stage | series
+mass-schooling-figures/places_estimates.csv,608,start | end | measure | design | stage | resource | spec | pairs | favored | mean_fertility_gap | mean_primary_gap | mean_abs_primary_gap | mean_baseline_gap | median_gain_gap | estimate | low | high | min_resource_gap | max_resource_gap
+mass-schooling-figures/places_matches.csv,312,high | low | region_high | region_low | primary | primary0 | f0 | fewer | lower0 | upper0 | base_income | lower | upper | lower_teachers | lower_stage_staff | lower_stage_pupils | lower_all_pupils | lower_age | upper_teachers | upper_stage_staff | upper_stage_pupils | upper_all_pupils | upper_age | start | end | measure | design
+mass-schooling-figures/places_resource_observations.csv,18761,code | observed_year | value | stage | series | target
+mass-schooling-figures/places_roster.csv,5291,start | end | measure | design | code | status
+mass-schooling-figures/places_school_sites.csv,4,code | year_label | category | establishments | source | table | precision
+mass-schooling-figures/regional_demography.csv,8,link | lower | higher | h | gap | variant | sample | systems | windows | first_anchor | last_anchor | direction | slope | lo | hi | se | pct_slope | pct_lo | pct_hi
+mass-schooling-figures/rural-reach/electricity_pairs.csv,16,source | stage | higher | lower | high_year | low_year | coverage_gap | income_ratio | starting_rate_gap | years_diff_min | years_diff_max | years20_diff_min | years20_diff_max | high_reached | low_reached
+mass-schooling-figures/rural-reach/electricity_roster.csv,953,source | stage | code | status | eligible | start | left | baseline | last | elec | elec_year | income | lo | hi | lo20 | hi20 | ever_observed_50
+mass-schooling-figures/rural-reach/electricity_summary.csv,6,source | stage | roster | bounded | eligible | pairs | min_mean_difference | max_mean_difference
+mass-schooling-figures/rural-reach/equal_followup.csv,10,higher | lower | last_common_year_after_start | common_observations | higher_crossed | lower_crossed
+mass-schooling-figures/sector_coverage.csv,1390,level | first | next | spec | span | gap | code | anchors
+mass-schooling-figures/sector_directions.csv,20,level | target | last | group | countries | target_rose | target_slowed | median_target_gain | median_private_gain
+mass-schooling-figures/sector_last_periods.csv,813,code | region0 | year | private_gain | target_gain | prior_gain | level | target | last
+mass-schooling-figures/sector_panel.csv.gz,34650,code | year | roll | priv_share | pub_share | age | feeder | private | public | teachers | region | level
+mass-schooling-figures/sector_results.csv,108,level | first | next | spec | span | gap | systems | windows | r | lo | hi | p | slope | slope_low | slope_high | accel_slope | accel_low | accel_high | holm_family
+mass-schooling-figures/sector_signals.csv,105,level | target | spec | systems | windows | r | low | high
+mass-schooling-figures/sex_series_summary.csv,4,sex | level | dateable | prior_at_least_50 | pairs | positive | negative | tied | nearest | all_eligible
+mass-schooling-figures/shrinking-cohorts/aligned.csv,580,year | code | roll | public | teachers | age | upper_years | upper_completion | outside_rate | region | primary_rate | primary_years | primary_roll | lower_rate | lower_years | lower_roll | expanded | primary_grade_age | primary_last_intake | public_teachers | gov_spend | capital_share | primary_pool_resident | base_cohorts | primary_pool | lower_pool | intake_pool | primary_finishers | private
+mass-schooling-figures/shrinking-cohorts/annual.csv,1276,code | year | roll | public | teachers | age | upper_years | upper_completion | outside_rate | region | primary_rate | primary_years | primary_roll | lower_rate | lower_years | lower_roll | expanded | primary_grade_age | primary_last_intake | public_teachers | gov_spend | capital_share
+mass-schooling-figures/shrinking-cohorts/country_changes.csv,87,code | region | expanded | age_shift | roll_change | roll_loggrowth | age_change | age_loggrowth | public_change | public_loggrowth | teachers_change | public_teachers_change | gov_spend_change | capital_share_change | upper_completion_change | upper_completion_loggrowth | outside_rate_change | outside_rate_loggrowth | private_change | private_loggrowth | primary_finishers_change | primary_finishers_loggrowth | primary_last_intake_change | primary_last_intake_loggrowth | lower_roll_change | lower_roll_loggrowth | primary_rate_change | primary_rate_loggrowth | lower_rate_change | lower_rate_loggrowth | primary_pool_resident_change | primary_pool_resident_loggrowth | base_cohorts_change | base_cohorts_loggrowth | primary_pool_change | primary_pool_loggrowth | lower_pool_change | lower_pool_loggrowth | intake_pool_change | beyond_primary | lower_per_primary | upper_per_lower | primary_rate_component | teachers_loggrowth | gov_spend_loggrowth | capital_share_loggrowth | intake_pool_loggrowth
+mass-schooling-figures/shrinking-cohorts/scorecard.csv,29,code | system | region | expanded | roll_percent_change | primary_pool_percent_change | primary_pool_resident_percent_change | lower_pool_percent_change | teachers_percent_change | public_percent_change | gov_spend_percent_change | primary_finishers_order | lower_roll_order | teachers_order | public_teachers_order | public_order | gov_spend_order | upper_completion_change_pp | lower_completion_change_pp
+mass-schooling-figures/shrinking-cohorts/timing.csv,783,code | expanded | threshold | driver | driver_possible | driver_observed | driver_status | pupils_possible | pupils_observed | pupils_status | order
+mass-schooling-figures/shrinking-cohorts/timing_models.csv,54,sample | driver | own_history | direction | countries | windows | correlation | low | high | p | holm
+mass-schooling-figures/shrinking-cohorts/windows.csv,998,code | year | expanded | driver | early | later | early_pupils | later_pupils | age_gain
+mass-schooling-figures/state-coherence-three/coverage.csv,15,design | rule | eligible_systems | eligible_windows | matched_pairs
+mass-schooling-figures/state-coherence-three/inputs.csv,526,code | year | beds | police | public_admin_employment_share | income | urban | region | score | primary | primary_end | lower | lower_end | upper | upper_end | tertiary | tertiary_end
+mass-schooling-figures/state-coherence-three/pairs.csv,86,design | rule | stage | year | high | low | score_gap | income_diff | urban_diff | initial_diff | gain_diff
+mass-schooling-figures/state-coherence-three/summary.csv,11,rule | stage | pairs | mean_gap | mean_log_income_gap | mean_start_gap | diff | lo | hi | p | holm_12
+mass-schooling-figures/state-coherence/economic_followup.csv,4,outcome | period | systems | windows | joint_windows | adjusted_difference | lower | upper | p | holm
+mass-schooling-figures/state-coherence/followup_inputs.csv,499,code | year | electricity | electricity_base | dtp3 | dtp3_base | sec | sec_base | income_base | income_pre | income_during | income_post | urban_base | urban_pre | urban_during | urban_post
+mass-schooling-figures/state-coherence/historical_reach_inputs.csv,336,code | year | pri | sec | ter | pri_end | sec_end | ter_end | income | urban | power | dtp | reach
+mass-schooling-figures/state-coherence/historical_reach_pairs.csv,164,design | stage | year | higher | lower | reach_gap | power_gap | dtp_gap | log_income_gap | urban_gap | school_gap | gain_difference
+mass-schooling-figures/state-coherence/historical_reach_summary.csv,12,design | outcome | n | mean | lo | hi | p | mean_reach_gap | mean_school_gap | holm
+mass-schooling-figures/state-coherence/joint_expansion.csv,6,sample | min_gain | windows | systems | all_three | expected_if_independent
+mass-schooling-figures/state-coherence/paired.csv,32,sample | measure | period | n | positive | ties | median_difference | p | holm
+mass-schooling-figures/state-coherence/service_windows.csv,499,code | year | electricity | electricity_base | dtp3 | dtp3_base | sec | sec_base
+mass-schooling-figures/teacher_cycle_estimates.csv,4,span | link | systems | windows | estimate | correlation_low | correlation_high | p_slope_zero
+mass-schooling-figures/teacher_cycle_windows.csv,1168,code | year | upper0 | staff0 | lower0 | upper1 | staff1 | staff2 | lower2 | lower3 | span
+mass-schooling-figures/textbook_macro_audit.csv,40,outcome | stage | version | direction | flagged_windows | flagged_systems | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero
+mass-schooling-figures/textbook_macro_family.csv,32,family | stage | outcome | p_slope_zero | holm_p | bh_q
+mass-schooling-figures/textbook_macro_support.csv,6,outcome | specification | systems | windows | estimate | low | high | correlation_low | correlation_high | correlation_90_low | correlation_90_high | p_slope_zero
+mass-schooling-figures/textbook_progression.csv,4,specification | systems | windows | estimate | low | high | percent_estimate | percent_low | percent_high
+mass-schooling-figures/threshold_cases.csv,366,level | case | year | cap | comparison | eligible | nearest_code | nearest | all_mean
+mass-schooling-figures/threshold_common_cases.csv,8,level | method | geography | cases | median
+mass-schooling-figures/threshold_summary.csv,12,level | comparison | cap | cases | distinct_nearest | nearest_median | all_median | positive | tied | negative
+mass-schooling-figures/upper-tertiary-direction/chain_diagnostics.csv,12,model | parameter | mean | chain_rhat
+mass-schooling-figures/upper-tertiary-direction/country_support.csv,179,pair | direct_access | direct_access | direct_access_official | eu_all | eu_all_official | flow | flow | flow | flow | flow | flow | flow | flow | flow | flow | flow | flow | flow | flow | flow | flow_official | flow_official | flow_official | flow_official | flow_official | flow_official | flow_official | flow_official | flow_official | flow_official | flow_staff | flow_staff_official | prior_level | prior_level | stock | stock | stock | stock | stock | stock | stock | stock | stock | stock | stock | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_official | stock_staff | stock_staff_official
+mass-schooling-figures/upper-tertiary-direction/estimates.csv,152,pair | test | shift | horizon | systems | windows | gap_cap | age_controls | prior_growth | lower_filled | higher_filled | any_filled | first | last | residual_df | direction | p | missing_variance | mc_se | percent | low | high | slope | r | r_low | r_high | holm_two | holm_two_official_sensitivity
+mass-schooling-figures/upper-tertiary-direction/providers.csv,45,code | Eurostat | OECD | selected
+mass-schooling-figures/upper-tertiary-direction/reported_flows.csv.gz,2042,code | year | provider | measure | value | flag
+mass-schooling-figures/upper-tertiary-direction/source.csv.gz,12320,code | year | tertiary_age | tertiary_roll | tertiary_staff | upper_age | upper_roll | grad | entrant | eligible_grad | eu_entrant | eu_grad | flow_segment | direct_access_segment | eu_all_segment | upper_age_official | tertiary_age_official
+mass-schooling-figures/upper-tertiary-direction/validation.csv.gz,1051,model | series | code | year | span | truth | prediction | low90 | high90 | linear | fold
+mass-schooling-figures/upper-tertiary-direction/validation_summary.csv,8,model | series | held | systems | coverage | median_relative_error | linear_median_relative_error
+mass-schooling-figures/upper-tertiary-direction/windows.csv.gz,42031,code | anchor | lower_filled | higher_filled | pair | test
+mass-schooling-figures/urban_long_timing.csv,72,stage | horizon | direction | sample | baseline | systems | windows | estimate | low | high | p_slope_zero | holm_p_9
+mass-schooling-figures/urban_residence_pairs.csv,582,stage | gap_min | code | survey | region | first | last | span | urban_pp | rural_pp | total_pp | place_mix_pp | within_places_pp | all_age_wdi_mix_pp
+mass-schooling-figures/urban_residence_summary.csv,80,stage | gap_min | region | systems | first | last | median_span | both_rise | total_rise | avg_gain_pp | avg_mix_pp | avg_within_pp | mix_fraction_of_mean_gain | wdi_systems | avg_wdi_mix_pp | wdi_mix_fraction_of_mean_gain
+mass-schooling-figures/youth_2000_2019.csv,9,level | sample | countries | more_pupils | fewer_outside | lower_outside_rate | higher_completion | age_change_thousands | pupil_change_thousands
+mass-schooling-figures/youth_age_comparison.csv,16,level | population | prior | countries | windows | slope | low | high | p | first | last
+mass-schooling-figures/youth_count_changes.csv,288,code | region | level | age_change | pupil_change | pupils_above_constant_ratio | gross_ratio_change_pp
+mass-schooling-figures/youth_exit_events.csv,2,group | windows | systems | raised
+mass-schooling-figures/youth_historical_crossings.csv,235,stage | code | last_below | first_at_or_above | named_at_crossing
+mass-schooling-figures/youth_neet_input.csv,14190,code | year | neet
+mass-schooling-figures/youth_neet_results.csv,32,level | metric | gap | anchors | countries | windows | slope | low | high | p | first | last
+mass-schooling-figures/youth_panel.csv.gz,63640,code | year | children | youth | population | roll | staff | age | duration | outside | completion | outside_rate | public | exit_age | region | historical | level | participation
+mass-schooling-figures/youth_results.csv,240,level | metric | spec | gap | countries | windows | slope | low | high | p | first | last | holm_main
+mass-schooling-figures/youth_windows.csv.gz,23320,code | year | x | y | y0 | pop0 | level | metric | spec | past_age
+mass-schooling-figures/youth_world.csv,74,year | children | youth | population
+masseng-standup/series-audit/country_changes.csv,92,Code | value_2005 | value_2010 | change | sex
+modernization-pilot/errors.csv,13536,origin | mode | country | stage | variable | model | error
+mortality-rivals/errors.csv,3330,origin | mode | model | code | error
+pair-origins-dec26/approval_summary.csv,12,stage | phase | role | systems | with_approval | project_approvals
+pair-origins-dec26/bank_project_windows.csv,204,pair | role | code | stage | phase | first_year | last_year | count | project_ids
+pair-origins-dec26/bank_projects.csv,369,stage | code | approval | project | name | status | url
+pair-origins-dec26/common_offset_pairs.csv,353,pair | stage | metric | period | start_offset | end_offset | rise_annual | stall_annual | difference
+pair-origins-dec26/common_offset_summary.csv,41,stage | metric | period | n | positive | median_annual_diff
+pair-origins-dec26/completion_headroom.csv,13,code | stage | cutoff | early | near | early_completion | near_completion | early_fraction_closed | near_fraction_closed
+pair-origins-dec26/denominator_check.csv,34,pair | role | code | pupil_log_change | population_log_change | ger_log_change | unexplained_log_points
+pair-origins-dec26/episode_changes.csv,6018,pair | role | code | origin | stage | metric | period | start | end | first | last | change
+pair-origins-dec26/indicators.csv,42,source | indicator | stage | measure | label
+pair-origins-dec26/matched_summary.csv,354,sample | stage | metric | period | n | rise_median | stall_median | paired_median | rise_larger | loo_min | loo_max
+pair-origins-dec26/order_summary.csv,102,stage | threshold | role | indicator | complete | both_crossed | indicator_first | same_year | pupils_first | indicator_only | pupils_only
+pair-origins-dec26/outcome_audit.csv,34,pair | role | code | start | original_ger_change | uis_ger_change | uis_same_rule | uis_start_ger | uis_start_in_original_band | duration_changes
+pair-origins-dec26/pair_differences.csv,3009,pair | stage | metric | period | rise | stall | rise_less_stall
+pair-origins-dec26/pair_interpretations.csv,17,pair | comparison | rise_code | rise_years | rise_ger_change_pp | rise_pupils_before_pct | rise_pupils_during_pct | rise_teachers_per_100_age_before_pct | rise_teachers_per_100_age_during_pct | rise_public_spend_before_pct | rise_public_spend_during_pct | rise_feeder_count_before_pct | rise_feeder_count_during_pct | rise_pupils_10pct_date | rise_teachers_10pct_date | rise_source_links | stall_code | stall_years | stall_ger_change_pp | stall_pupils_before_pct | stall_pupils_during_pct | stall_teachers_per_100_age_before_pct | stall_teachers_per_100_age_during_pct | stall_public_spend_before_pct | stall_public_spend_during_pct | stall_feeder_count_before_pct | stall_feeder_count_during_pct | stall_pupils_10pct_date | stall_teachers_10pct_date | stall_source_links
+pair-origins-dec26/primary_staffing_decomposition.csv,16,pair | period | start_offset | end_offset | density_diff | rise_teachers | stall_teachers | teachers_diff | rise_cohort_size | stall_cohort_size | cohort_size_diff
+pair-origins-dec26/source_events.csv,41,code | period | stage | kind | observation | limit | url
+pair-origins-dec26/staffing_pair_balance.csv,8,pair | period | start_offset | end_offset | density_diff | rise_teachers | stall_teachers | teachers_diff | rise_cohort_size | stall_cohort_size | cohort_size_diff | rise_electricity_base | stall_electricity_base | rise_dtp3_base | stall_dtp3_base | rise_code | stall_code | both_baselines_within_15pp
+pair-origins-dec26/threshold_dates.csv,2244,pair | role | code | origin | stage | metric | threshold | annual_complete | first_year | relative_year
+pair-origins-dec26/universal_coverage.csv,272,cutoff | code | stage | observed_windows | any_lower | any_near | ordered
+pair-origins-dec26/universal_summary.csv,10,cutoff | stage | metric | n | early_median | near_median | paired_median
+pair-origins-dec26/universal_survey_checks.csv,26,cutoff | stage | code | phase | model_year | model_completion | survey_year | survey_completion | in_same_band
+pair-origins-dec26/universal_windows.csv,65,cutoff | code | stage | metric | early | near | early_change | near_change | near_minus_early
+pair-origins-dec26/wdi_input_observations.csv,2139,code | year | variable | value
+pair-origins-dec26/wdi_spending.csv,136,pair | role | code | metric | phase | start | end | start_constant_2015_usd | end_constant_2015_usd | growth_pct
+pair-origins-dec26/wdi_summary.csv,4,metric | phase | complete_pairs | median_paired_growth_diff
+secondary-followup-dec26/all_headcounts.csv,99,code | year | duration_0 | entry_age_0 | ger_0 | population_0 | pupils_0 | teachers_0 | duration_flag_0 | entry_age_flag_0 | ger_flag_0 | population_flag_0 | pupils_flag_0 | teachers_flag_0 | duration_1 | entry_age_1 | ger_1 | population_1 | pupils_1 | teachers_1 | duration_flag_1 | entry_age_flag_1 | ger_flag_1 | population_flag_1 | pupils_flag_1 | teachers_flag_1 | closure_0 | closure_1 | usable | same_definition | pupil_growth_pct | population_growth_pct | teacher_growth_pct | ger_change | pupil_points | population_points | role
+secondary-followup-dec26/forecast_predictions.csv,696,code | year | region | target | actual | persistence | drift | own | cross | health | both
+secondary-followup-dec26/forecast_scores.csv,16,target | region | countries | periods | persistence_rmse | persistence_mae | drift_rmse | drift_mae | own_rmse | own_mae | cross_rmse | cross_mae | health_rmse | health_mae | both_rmse | both_mae | countries_lower_cross_mse
+secondary-followup-dec26/paired_headcounts.csv,34,code | year | sec_base | sec_change | pair_id | role | duration_0 | entry_age_0 | ger_0 | population_0 | pupils_0 | teachers_0 | duration_flag_0 | entry_age_flag_0 | ger_flag_0 | population_flag_0 | pupils_flag_0 | teachers_flag_0 | duration_1 | entry_age_1 | ger_1 | population_1 | pupils_1 | teachers_1 | duration_flag_1 | entry_age_flag_1 | ger_flag_1 | population_flag_1 | pupils_flag_1 | teachers_flag_1 | closure_0 | closure_1 | usable | same_definition | pupil_growth_pct | population_growth_pct | teacher_growth_pct | ger_change | pupil_points | population_points
+sequence-robustness/inversion_sensitivity.csv,181,iso3 | proposed_earlier | proposed_later | inversion_scenarios | total_scenarios | smallest_gap_years | largest_gap_years | primary_case
+seven-systems-dec26/atoll_growth.csv,4,start | end | addu_start | addu_end | other_start | other_end | addu_growth | other_growth | gap_points | new_school_roll | gap_excluding_school
+seven-systems-dec26/benchmarks.csv,560,code | series | target | year | value
+seven-systems-dec26/case_timing.csv,21,code | outcome | windows | first_mid | last_mid | rank_sec_then_pri | rank_pri_then_sec
+seven-systems-dec26/completion_by_sex.csv,42,code | year | level | female | male | difference_points
+seven-systems-dec26/group_tests.csv,36,group | outcome | sample | n | countries | sec_then_pri | pri_then_sec | estimable_omissions | leave_one_min | leave_one_max
+seven-systems-dec26/matched_stage_systems.csv,160,COUNTRY_ID | 2000_primary_completion | 2000_lower_completion | 2000_upper_completion | 2020_primary_completion | 2020_lower_completion | 2020_upper_completion
+seven-systems-dec26/matched_timing.csv,8,group | outcome | n | countries | sec_then_pri | pri_then_sec
+seven-systems-dec26/regional_peers.csv,3,region | codes | windows | countries | sec_then_pri | pri_then_sec
+seven-systems-dec26/seven_annual.csv,4949,INDICATOR_ID | COUNTRY_ID | YEAR | VALUE | MAGNITUDE | QUALIFIER | series
+seven-systems-dec26/seven_windows.csv,162,code | mid | outcome | group | complete_definitions | prior_sec | next_sec | prior_pri | next_pri | start_pri | start_sec
+seven-systems-dec26/source_records.csv,27,code | period | measure | observation | source | url
+seven-systems-dec26/stage_changes.csv,6,sample | level | systems | median_2000 | median_2020 | median_paired_gain | higher_2020 | at90_2000 | at90_2020 | at95_2000 | at95_2020
+seven-systems-dec26/tertiary_changes.csv,3,sample | systems | median_2000 | median_2020 | median_paired_gain | higher_2020
+seven-systems-dec26/tertiary_matched_systems.csv,83,COUNTRY_ID | 2000 | 2020 | gain
+spending-growth-dec26/pairs.csv,51,stage | variant | base | higher | comparison | distance | high_income | low_income | diff_income | high_lower_ger | low_lower_ger | diff_lower_ger | high_prior5 | low_prior5 | diff_prior5 | high_earlier5 | low_earlier5 | diff_earlier5 | high_spending_growth | low_spending_growth | diff_spending_growth | high_all_before | low_all_before | diff_all_before | high_during5 | low_during5 | diff_during5 | high_later5 | low_later5 | diff_later5 | high_later10 | low_later10 | diff_later10 | high_cumulative15 | low_cumulative15 | diff_cumulative15 | high_primary_before | low_primary_before | diff_primary_before | high_secondary_before | low_secondary_before | diff_secondary_before | high_tertiary_before | low_tertiary_before | diff_tertiary_before
+spending-growth-dec26/panel.csv.gz,9309,code | year | lower_ger | primary | secondary | tertiary | all | population | income | budget_gdp
+spending-growth-dec26/summary.csv,84,stage | variant | country_disjoint | measure | pairs | positive | mean | median | minimum | maximum
+spending-growth-dec26/support.csv,24,stage | variant | base | observed | high | low | pairs
+surplus-actors-dec26/employer_ph.csv,8,source | date | denominator | base | measure | numerator | percent
+surplus-actors-dec26/excluded_tax_values.csv,35,Country Code |  | reported_tax_pct_gdp
+surplus-actors-dec26/external_cases.csv,7,actor | stage | setting | observable | design | source
+surplus-actors-dec26/family_offer.csv,12,measure | unit | subgroup | comparison | offered | difference | low | high | n_rounded
+surplus-actors-dec26/family_wages.csv,24,outcome | h | gap_fell | systems | windows | median_next_change | share_expanding
+surplus-actors-dec26/funding_comparisons.csv,50,code | funding | base | caliper | status | control | baseline_enrolment | both_named_endpoints | own_gain | comparison_gain | difference
+surplus-actors-dec26/modern_estimates.csv,376,actor | measure | outcome | h | future | phase | country_fe | systems | windows | slope | low | high
+surplus-actors-dec26/modern_windows.csv.gz,48174,code | year | y | y_pre | baseline | income | x | source | high_rising | actor | measure | outcome | h | future
+surplus-actors-dec26/origin_coverage.csv,9,stage | threshold | bounded | firm_surveys | wage_gaps | funding_dates
+surplus-actors-dec26/origin_coverage_country.csv,640,stage | code | threshold | first_above | firm_survey | wage_gap | central_primary_funding_date_known
+surplus-actors-dec26/state_crossings.csv,792,country | code | threshold | policy | date | classification | last_below | first_above | named
+surplus-actors-dec26/state_dates.csv,33,country | code | page | funding | administration | universal_provision | compulsory | free_poor | certification | teacher_training | curriculum
+surplus-actors-dec26/state_summary.csv,48,threshold | policy | after | before | in_bracket | sample
+survey-attendance/comparison.csv,57,country | wave | sex | status | n_rounded | estimate | se | missing_pct | year | code | indicator | unesco | survey_minus_unesco
+survey-attendance/estimates.csv,64,country | wave | sex | status | n_rounded | estimate | se | missing_pct
+upper-secondary-mechanisms-dec26/associations.csv,22,selection | timing | indicator | n | regions | gap_r | poor_gain_r | rich_gain_r
+upper-secondary-mechanisms-dec26/baseline_sensitivity.csv,48,sample | region | starting_rich_cut | side | n | widened_over_2 | narrowed_over_2 | median_gap_change | codes
+upper-secondary-mechanisms-dec26/cohort_alignment.csv,99,sample | region | code | start | end | stable_observed_definition | target_start | used_start | target_end | used_end | lower_change | upper_change | additional_change
+upper-secondary-mechanisms-dec26/cohort_summary.csv,12,sample | region | restriction | n_available | total | mean_lower | mean_upper | mean_additional
+upper-secondary-mechanisms-dec26/coverage.csv,144,sample | timing | indicator | region | available | possible | median_change | distinct_changes
+upper-secondary-mechanisms-dec26/endpoint_pairs.csv,420,code | region | last | start | end | stage | change
+upper-secondary-mechanisms-dec26/endpoint_sensitivity.csv,20,sample | last | region | systems | median_primary | median_lower | median_upper | median_paired_upper_minus_primary | upper_minus_primary_positive
+upper-secondary-mechanisms-dec26/latin_household_budget_shares.csv,12,code | budget_year | bottom_income_pct_budget | top_income_pct_budget | start | end | gap_change
+upper-secondary-mechanisms-dec26/reform_evidence.csv,10,system | mechanism | design_or_date | result | scope | source
+upper-secondary-mechanisms-dec26/resource_matches.csv,2376,sample | code | region | indicator | timing | survey_start | survey_end | years | start_years_used | end_years_used | n_start | n_end | baseline | final | change | upper_gap_change | upper_poor_gain | upper_rich_gain | poor_start | rich_start | stable_observed_definition
+upper-secondary-mechanisms-dec26/stage_comparison.csv,99,code | sample | stage | start | end | source_start | source_end | uniform_notes_start | uniform_notes_end | family_start | family_end | poor_start | poor_end | rich_start | rich_end | poor_gain | rich_gain | gap_change | region | lower_gap_change | lower_poor_gain | lower_rich_gain | additional_gap_change | years
+upper-secondary-mechanisms-dec26/stages_by_region.csv,18,sample | region | baseline | n | early_rich_median | early_poor_median | mean_upper_poor_gain | mean_upper_rich_gain | mean_lower_gap_change | mean_upper_gap_change | mean_additional_gap_change | median_lower_gap_change | median_upper_gap_change | median_additional_gap_change | countries_narrowing | countries_widening
+upper-secondary-mechanisms-dec26/starting_level_pairs.csv,56,sample | region | caliper | latin | other | latin_poor | other_poor | latin_rich | other_rich | latin_change | other_change | change_difference | difference_per_decade
+upper-secondary-mechanisms-dec26/starting_level_summary.csv,12,sample | region | caliper | pairs | unmatched_region_mean_difference | matched_mean_difference | matched_median_difference | matched_mean_difference_per_decade
+upper-secondary-mechanisms-dec26/wide_transition_changes.csv,24,code | region | min_n | start | end | start_survey | end_survey | transition_gap_change | upper_completion_gap_change
+upper-secondary-mechanisms-dec26/wide_transition_regions.csv,6,region | min_n | n | median_survey_year | median_transition_gap | mean_transition_gap | count_rich_higher | codes
+upper-secondary-mechanisms-dec26/wide_transition_surveys.csv,75,code | year | survey | trans_lowsec_m_poor | trans_lowsec_m_rich | trans_lowsec_no_poor | trans_lowsec_no_rich | comp_upsec_v2_m_poor | comp_upsec_v2_m_rich | comp_lowsec_v2_m_poor | comp_lowsec_v2_m_rich | trans_lowsec_gap | comp_upsec_v2_gap | comp_lowsec_v2_gap | region | start | end | inside_interval | min_n
+wealth-definition-audit-dec26/design_cells.csv,96,code | wave | definition | age_shift | stage | wealth | finishing_grade | first_interview_age | n_rounded | estimate_pp | uis_pp | strata_variable | design_se_pp | singleton_strata | psus | design_df
+wealth-definition-audit-dec26/design_contrasts.csv,24,code | definition | age_shift | metric | estimate_pp | se_pp | lo95 | hi95
+wealth-definition-audit-dec26/design_validation.csv,3,code | estimate_pp | se_pp
+wealth-definition-audit-dec26/endpoint_grade_sensitivity.csv,40,last | region | grade_filter | n | metric | median_pp | positive
+wealth-definition-audit-dec26/error_bounds.csv,180,group | metric | n | max_cell_error_pp | median_low | median_high | guaranteed_positive | guaranteed_negative | tipping_cell_error_pp
+wealth-definition-audit-dec26/full_sample_sensitivity.csv,90,metric | group | n | assumed_system_se | cross_system_error_correlation | observed_median | simulated_median_p025 | simulated_median_p975
+wealth-definition-audit-dec26/grade_summary.csv,36,group | metric | n | positive | median_pp | mean_pp
+wealth-definition-audit-dec26/survey_matches.csv,158,code | endpoint | uis_year | uis_source | wide_year | survey | max_abs_difference_pp | matched | n_p_q1 | n_p_q5 | n_u_q1 | n_u_q5
+wealth-definition-audit-dec26/survey_sensitivity.csv,162,group | metric | n | assumed_design_effect | covariance | matched_median | simulated_median_p025 | simulated_median_p975 | positive_95_intervals | negative_95_intervals
+wealth-definition-audit-dec26/system_sensitivity.csv,180,code | metric | assumed_design_effect | covariance | estimate_pp | scenario_se
+wealth-definition-audit-dec26/systems.csv,79,code | region | start | end | contrast | primary_change | upper_change | grade_status | grade_age_status | cohort_grade_status | whole_interval_complete | matched_counts | p_grade_history | u_grade_history | p_age_history | u_age_history

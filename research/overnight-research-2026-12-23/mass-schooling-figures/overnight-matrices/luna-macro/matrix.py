@@ -5,6 +5,11 @@ from zipfile import ZipFile
 import numpy as np
 import pandas as pd
 import subprocess
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--extended", type=Path, help="Directory with additional country-year outcomes and outputs")
+args = parser.parse_args()
 
 here=Path(__file__).resolve().parent
 draws=here.parents[1]/'observed-audit/draws'
@@ -43,7 +48,7 @@ def school(stage,key):
     return vals,np.where(observed[:,:,None],vals[:,:,:1],np.nan)
 rows=[]
 def run(a,b,label_a,label_b,sample):
-    for gap in [-5,0,5]:
+    for gap in ([-5,0,5,10,15,20] if args.extended else [-5,0,5]):
         # -5 denotes concurrent changes; the following start equals the previous start.
         t=np.arange(len(years)-10-gap)
         later=t+5+gap
@@ -79,14 +84,20 @@ def run(a,b,label_a,label_b,sample):
             frac=(1+1/M)*B/V
             df=G-1 if M==1 else 1/(frac**2/(M-1)+1/((G-1)*G/(G+2)*(1-frac)))
             item.update(z=z.mean(),se=np.sqrt(V),df=df,draws=M,r=np.tanh(z.mean()))
+if args.extended:
+    extra = pd.read_csv(args.extended/'outcomes.csv')
+    econ = {'eci_sitc': econ['eci_sitc']}
+    for key, frame in extra.groupby('outcome'):
+        econ[key] = aligned(frame.pivot(index='code', columns='year', values='value'))
 for key,e in econ.items():
     for stage in ('CR.1','CR.2','CR.3'):
-        imp,obs=school(stage,key)
+        imp,obs=school(stage,key if key=="eci_sitc" or not args.extended else "chart")
         for label,s in [('imputed',imp),('reported',obs)]:
             run(s,e,stage,key,label)
     run(ter,e,'GER.5T8',key,'unflagged')
-for a,b in combinations(econ,2):
+for a,b in ([] if args.extended else combinations(econ,2)):
     run(econ[a],econ[b],a,b,'source')
 d=pd.DataFrame(rows)
-d.to_csv(here/'matrix.csv',index=False)
-subprocess.run(['Rscript',str(here/'intervals.R'),str(here/'matrix.csv')],check=True)
+dest = args.extended or here
+d.to_csv(dest/'matrix.csv',index=False)
+subprocess.run(['Rscript',str(here/'intervals.R'),str(dest/'matrix.csv')],check=True)
