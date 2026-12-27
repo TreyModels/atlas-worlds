@@ -32,3 +32,9 @@ Massification and Its Mechanisms brings together research on when primary, secon
 ## November research and drafts
 
 [Branch and archive index](november.md) links the original panels, imputation runs, survey analyses, simulations, audits and paper drafts at fixed commits. In a sparse checkout, use Git to read archived files directly, for example `git show HEAD:research/massification/README.md`.
+
+## Frozen mechanism test and leads audit
+
+- [Four-way state and household recovery, individual calls and misses](recovery-four/README.md)
+- [Empirical leads under stronger tests](leads-audit.md)
+- [November simulation checks](november-lead-checks.md)
