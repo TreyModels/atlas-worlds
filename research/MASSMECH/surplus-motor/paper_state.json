@@ -15,7 +15,7 @@
     "status": "compiled",
     "command": "tectonic --only-cached main.tex",
     "pdf": "main.pdf",
-    "sha256": "6127f78bb238529901cb18ab1c0aa11f93ab09774c1e64474e5f6e6897fc4207",
-    "pages": 42
+    "sha256": "b7d35d265f0e680c1649d61b1be90a7e4d871929631e38e6eb882376eea34166",
+    "pages": 45
   }
 }

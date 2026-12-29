@@ -62,7 +62,7 @@ for y,q in zip([144,109,74,39],[.05,.10,.20,.30]):
         assert len(a)==16
         xs=75+2.64*a
         ax.plot([xs.min(),xs.max()],[y+dy]*2,color=c,alpha=.6,lw=.85)
-        ax.scatter(xs,np.full(16,y+dy),color=c,marker='|',s=31,lw=.9,alpha=.8)
+        ax.plot(np.quantile(xs,[.25,.75]),[y+dy]*2,color=c,lw=3.3,solid_capstyle='butt')
         ax.scatter(75+2.64*a.mean(),y+dy,marker=m,s=42,edgecolor='white',linewidth=.9,color=c,zorder=4)
         label(ax,418,y+dy,f'{a.mean():.1f}%',c,8.6,'right','bold')
 save(fig,'06b-power')
