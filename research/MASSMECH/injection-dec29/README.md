@@ -1,0 +1,30 @@
+# MASSMECH | Can the searches recover a known association?
+Protocol 41b8bf77. This is a conditional simulation on previously examined data. No historical effect is identified. The November exercise replays one directed link through the change arm of transport and the corrected grouping search. It does not rerun 95,712,009 fits or estimate their collective false-negative rate.
+
+## What happened
+The country and decade model detected 103, 200 and 200 positive slopes in 200 simulations per dose. A ten-point difference in secondary gross enrolment was assigned 2%, 5% or 10% more growth in GDP per person over ten years. The country-trend model detected 75, 199 and 200. Under zero, either sign was significant 12 and 13 times. Monte Carlo error for 103/200 is 3.5 percentage points. A boundary count of zero in 200 has a one-sided 95% upper limit of 1.49% under independent draws.
+
+With 10% assigned to five-year-earlier exposure, the current exposure model detected 190/200, falling to 33/200 with trends. Earlier enrolment is missing on 31.3% of rows. The scenario assigns zero deviation there and also on singleton histories. This mixes delay and incomplete exposure. Under opposite signs in Asia and Africa the pooled model without trends detected neither sign in any draw. Under opposite signs by income the pooled model flagged 18%, all negative. A regression given the exact signed exposure and common slope detected both contrasts in all 200 draws. This is an optimistic benchmark. It does not show such contrasts exist in history. Income groups use each country's mean across baseline dates and are retrospective. Geographic assignment uses the archive's continent function.
+
+The grouping test asks whether named groups beat random groups on the share of significant estimates in the pooled direction. With 10% uniform gains, both model variants passed together in a family-weighted 94.2% of named cells and 96.3% of random cells. Same-group BH could never select the injected link: even p=1/401 yields minimum adjusted p=.06783 when the other 271 are fixed. Thus zero selections provides no information about signal strength. Separate BH screens selected the income split scenario 97.5% without trends and 100% with trends. Membership and other p values are held fixed, even for groupings that used economic data. This is a test of an isolated link, not a counterfactual reconstruction of all groupings or GDP histories.
+
+The older transport model omits decade effects. On its 82,800 cells per panel, 27.7% were significantly positive on average with zero imposed school coefficient. The generated outcomes retain the decade effects. Removing only that component in an additional check reduced positive flags to 5.9% and negative flags were 6.2%. These are descriptive group frequencies, not independent false discovery rates. The original transport code counted negative hits. Both signs are tabulated here.
+
+## Table A3
+With one active association at a time, the 16 comparisons recovered positive targets .05, .10, .20 and .30 an average 2.5%, 11.6%, 58.8% and 91.6% of the time after Holm. At .10, individual outcomes ranged from 6.0% to 28.5%. These standardized inputs set signal relative to observed residual dispersion. They are not assumed economic returns. With all inputs null, 221/2000 panels produced one or more Holm positives. A second set produced 220/2000. This is a concern about input t probabilities under the simulated errors, not a defect in Holm or an estimate of the actual historical error rate. The additional simulation-calibrated check yielded 88/2000 and recovered a single .10 target 13.0% of the time. Calibration uses the first 2,000 null draws as the reference for absolute t in the second seed. Conditional on the calibration draws, the Monte Carlo SE on 4.4% is 0.46 percentage points.
+
+The design retains fixed observed regressors, sample masks, repeated windows, modelled inputs and residual patterns within countries. Independent country signs break common international error dependence. Simulations impose no new imputation, changes to later covariates, survey error or intertemporal accounting identities. Power and error rates depend on those choices. Evaluation draws are independent randomizations of the same histories.
+
+## Reproduce
+Use Python 3.10 with ../diagnostics-dec29/requirements.txt, windows.csv.gz and precision.csv. Run from this directory with a single BLAS thread.
+
+    python3 replay.py group
+    python3 replay.py transport
+    python3 macro.py
+    python3 verify.py
+    python3 followup.py macro
+    python3 followup.py transport
+
+The last two commands are additional diagnostics prompted by elevated null counts. No frozen outputs are replaced. The group run writes scores.npz and macro.py writes macro_draws.npz. verify.py checks direct fits for one draw and all seven scenarios across designs and matches archived real shares and empirical p values. validation.csv gives the untouched replay. pooled.csv covers pooled and known-exposure tests. grouping.csv reports screen selection (either pooled sign) and shares. transport.csv averages splits within each draw. macro.csv is per link. calibration.csv includes the post-protocol independent-sign evaluation. A zero estimated Monte Carlo SE at a boundary is not certainty.
+
+Optional prepare.py refreshes panel.csv, groups.npz and archive.csv from historical/grouping_full/gm_core.py and summary_outcomes_cells_final.csv plus the November mirror via GM_DATA. It is unnecessary for replay. Groups use 217 systems in the roster, 197 with data, 4,532 windows. Transport uses the original sorted roster, six equal-as-possible random groups, seeds 90210 through 104009 and country-demeaned baseline income and urbanization controls. Grouping uses 400 random partitions per grouping, archived seeds 1001–1400, cluster t with country df minus one, plus-one empirical probabilities and BH separately over 272. Direct pooled and known-exposure tests are individual two-sided 5% tests, with direction separately recorded.
