@@ -1,0 +1,4 @@
+level,systems,regions,periods,expanding_with_ratio_down,eligible,missing_or_unusable,missing_only,min_down,max_down
+primary,127,7,1004,371,155,216,201,0.10242587601078167,0.6846361185983828
+lower,76,7,450,220,85,135,129,0.07727272727272727,0.6909090909090909
+upper,70,7,397,200,82,118,113,0.085,0.675
