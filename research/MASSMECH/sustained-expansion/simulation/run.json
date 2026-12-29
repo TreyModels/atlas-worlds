@@ -1,0 +1,15 @@
+{
+  "python": "3.10.2",
+  "numpy": "1.24.3",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "root": 29122026,
+  "n": 1024,
+  "settings": 108,
+  "independent_histories": 110592,
+  "arm_paths": 3096576,
+  "annual_steps": 29,
+  "precision_misses": [],
+  "excluded": 0,
+  "bridge_protocol": "e4e8ca0c-e119-46cf-b42b-f507609cf25a"
+}

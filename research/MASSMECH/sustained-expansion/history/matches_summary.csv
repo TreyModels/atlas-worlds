@@ -1,0 +1,4 @@
+stage,eligible,observed,rise,share,other_share,matched,paired_observed,unique_donors,paired_up,donor_up,greater_change,median_gap
+primary,11,10,4,0.4,0.51786764,7,7,7,2,5,1,-3.972507646
+secondary,12,9,5,0.5555555556,0.7145602041,8,5,5,3,5,2,-13.14235168
+tertiary,17,15,14,0.9333333333,0.7881931385,15,13,9,12,8,7,2.349540707

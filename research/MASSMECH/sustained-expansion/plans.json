@@ -1,0 +1,30 @@
+[
+  {
+    "protocol": "simulation/PROTOCOL.md",
+    "sha256": "7650371b6b788ef9217b01b20b8d103689fe9c0725a02b4bd245b5e6f551844e",
+    "message": "e4e8ca0c-e119-46cf-b42b-f507609cf25a",
+    "ts": "2026-12-29T13:45:05.734Z",
+    "subject": "MASSMECH | Sustained expansion | Four-year stimulus and 25 years after withdrawal. Frozen simulation plan"
+  },
+  {
+    "protocol": "countries/PROTOCOL.md",
+    "sha256": "6444dc295e5e981c5caefbb503fa13c544024d2d43f79c9e181a8abb69c81405",
+    "message": "9a8234d4-3184-4e30-a135-e5554464ad11",
+    "ts": "2026-12-29T13:45:23.938Z",
+    "subject": "MASSMECH | Sustained expansion | International enrolment forecasts and reverse comparisons. Frozen evaluation plan"
+  },
+  {
+    "protocol": "history/PROTOCOL.md",
+    "sha256": "8394cf7c6dd2651483f089a5f530c76026184b478bb30f800eedbf6df9b68187",
+    "message": "221d1b6a-71b5-42f0-884e-2b83fd636948",
+    "ts": "2026-12-29T13:46:04.047Z",
+    "subject": "MASSMECH | Sustained expansion | Historical reversals and household survey cross-check. Frozen descriptive plan"
+  },
+  {
+    "protocol": "history/FOLLOWUP.md",
+    "sha256": "066c5936028b9e28c5b42e008c05dc17795a8819e8a29c1628f95141813501d0",
+    "message": "ab6c568e-1f5d-413a-8ea2-f38727a4868c",
+    "ts": "2026-12-29T13:48:45.716Z",
+    "subject": "MASSMECH | Sustained expansion | Post-results checks of same-date comparisons and model arithmetic"
+  }
+]
