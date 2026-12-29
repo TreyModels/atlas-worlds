@@ -1,0 +1,31 @@
+numpy 1.24.3 frame verified False exclusions [] eligible 202 47
+aid signs [(-1, 95), (1, 107)] reported zero years 0
+history frequencies [(1, 8), (2, 15), (3, 8), (4, 1), (5, 3), (6, 1), (7, 1), (8, 1), (10, 3), (11, 2), (12, 4)]
+staff_per_child rows aid -,0,+ ; columns outcome -,0,+
+before [[18, 0, 77], [0, 0, 0], [25, 0, 82]] raw matches 100 pct 50.5579349728
+after [[25, 0, 70], [0, 0, 0], [32, 0, 75]] raw matches 100 pct 50.3645113751
+difference pp -0.1934235977
+staff rows aid -,0,+ ; columns outcome -,0,+
+before [[22, 0, 73], [0, 0, 0], [26, 0, 81]] raw matches 103 pct 53.9589665653
+after [[22, 0, 73], [0, 0, 0], [29, 0, 78]] raw matches 100 pct 52.376116791
+difference pp -1.5828497743
+pupils rows aid -,0,+ ; columns outcome -,0,+
+before [[34, 0, 61], [0, 0, 0], [39, 0, 68]] raw matches 102 pct 48.7075158884
+after [[37, 0, 58], [0, 0, 0], [38, 0, 69]] raw matches 106 pct 53.2997144699
+difference pp 4.5921985816
+population rows aid -,0,+ ; columns outcome -,0,+
+before [[38, 0, 57], [0, 0, 0], [39, 0, 68]] raw matches 106 pct 55.712673851
+after [[33, 0, 62], [0, 0, 0], [33, 0, 74]] raw matches 107 pct 54.7165423229
+difference pp -0.996131528
+pupils_per_child rows aid -,0,+ ; columns outcome -,0,+
+before [[38, 0, 57], [0, 0, 0], [47, 0, 60]] raw matches 98 pct 47.6662521875
+after [[50, 0, 45], [0, 0, 0], [44, 0, 63]] raw matches 113 pct 53.8010039606
+difference pp 6.134751773
+later staffing per child up 145 without more staff 24
+system differences signs Counter({0: 22, -1: 14, 1: 11})
+95% pp [-12.357350096711798, 12.253384912959381] exact linear interpolation [Fraction(-25555, 2068), Fraction(6335, 517)]
+omit minimum -2.371541502 ['CHN', 'KHM', 'PAK', 'PHL'] maximum 1.976284585 ['KIR', 'TZA']
+disjoint 58 47 before after 60.6382978723 55.3191489362 diff pp -5.3191489362
+year counts [(2003, 26), (2004, 26), (2005, 16), (2006, 13), (2007, 13), (2008, 14), (2009, 14), (2010, 14), (2011, 14), (2012, 15), (2013, 15), (2014, 22)]
+common 202 47 raw, reference, adjusted pp -0.1934235977 0.9812072089 -1.1746308065
+positive mean False clear per plan False

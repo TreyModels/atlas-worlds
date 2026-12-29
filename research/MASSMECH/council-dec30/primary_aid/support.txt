@@ -1,0 +1,12 @@
+Dates / systems / systems with multiple dates
+aid_pairs 1667/142/140
+endpoint staff_and_pupils 741/96/86
+endpoint age_too 532/72/63
+endpoint stable_structure 483/72/62
+endpoint common_staff_roll_source 257/56/45
+endpoint also_common_full_age_source 257/56/45
+all_dates staff_and_pupils 565/77/68
+all_dates age_too 406/57/50
+all_dates stable_structure 371/56/49
+all_dates common_staff_roll_source 202/47/39
+all_dates also_common_full_age_source 202/47/39
