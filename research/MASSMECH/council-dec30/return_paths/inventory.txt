@@ -1,0 +1,22 @@
+Coverage only, positive counts and stable reporting at required dates
+Level / offsets / complete periods / systems / systems with disjoint periods
+primary (0, 3, 6) 1460 163 101
+primary (0, 3, 6, 9) 958 138 63
+primary (-3, 0, 3, 6, 9) 623 88 9
+primary (0, 1, 2, 3, 4, 5, 6) 1226 147 82
+primary (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) 746 110 38
+lower (0, 3, 6) 789 111 52
+lower (0, 3, 6, 9) 487 86 24
+lower (-3, 0, 3, 6, 9) 296 48 2
+lower (0, 1, 2, 3, 4, 5, 6) 632 90 38
+lower (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) 359 61 17
+upper (0, 3, 6) 748 105 48
+upper (0, 3, 6, 9) 479 75 25
+upper (-3, 0, 3, 6, 9) 314 49 2
+upper (0, 1, 2, 3, 4, 5, 6) 603 83 35
+upper (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) 363 49 19
+tertiary (0, 3, 6) 990 115 67
+tertiary (0, 3, 6, 9) 674 93 40
+tertiary (-3, 0, 3, 6, 9) 448 62 1
+tertiary (0, 1, 2, 3, 4, 5, 6) 849 95 53
+tertiary (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) 570 73 25

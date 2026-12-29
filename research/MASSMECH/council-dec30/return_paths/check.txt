@@ -1,0 +1,8 @@
+November 2026 OPRI national aggregates. Coverage only.
+Level / offsets / complete periods / systems / systems with disjoint periods
+primary (-3, 0, 3, 6, 9) 623 88 9
+lower (-3, 0, 3, 6, 9) 296 48 2
+upper (-3, 0, 3, 6, 9) 314 49 2
+tertiary (-3, 0, 3, 6, 9) 448 62 1
+All four rows agree with inventory.txt.
+Disjoint spans require 2000-2012 and 2013-2025. The last column is an upper bound before classifying paths.

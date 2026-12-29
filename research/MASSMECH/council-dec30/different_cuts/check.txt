@@ -1,0 +1,173 @@
+2015 constant PPP dollars per resident (oecd) or nationally (national). Direct payments to institutions.
+g government, h household. First payer defines cut. P primary, S combined secondary, T tertiary.
+The roster recovered from original accounts equals the archived set.
+Endpoints, changes, growth, rounding and accounting flags checked.
+matched windows 73 systems 16 start years [(2005, 1), (2008, 1), (2009, 1), (2010, 2), (2011, 1), (2012, 10), (2013, 12), (2014, 12), (2015, 11), (2016, 11), (2017, 11)]
+strict_three windows 37 systems 9 start years [(2008, 1), (2009, 1), (2010, 1), (2011, 1), (2012, 6), (2013, 5), (2014, 6), (2015, 5), (2016, 5), (2017, 6)]
+complete_three windows 21 systems 5 start years [(2012, 3), (2013, 3), (2014, 4), (2015, 4), (2016, 3), (2017, 4)]
+First payer determines eligibility. It is not known who moved first.
+A lead can accompany a fall. Full compares dollar amounts. Total uses reported all sources.
+Household payments can be grant-financed. The denominator counts residents, not payers.
+Sample, cut payer, compared levels, cut level, windows, systems, leads, rises, full replacements, total rises, equal-system lead share, verdict
+Signs oecd g ST ++=33 +-=10 +0=0 -+=10 --=20 -0=0 0+=0 0-=0 00=0
+oecd g ST cut_S 10 7 5 6 1 2 0.571428571429 above
+  country leads/windows ARG=1/1 AUT=0/1 CHL=1/1 EST=2/2 FRA=0/1 GBR=0/3 LTU=1/1
+  code:start lead/rose/full/total ARG:2014=1101 AUT:2017=0100 CHL:2012=1000 EST:2012=1100 EST:2013=1111 FRA:2012=0100 GBR:2014=0000 GBR:2015=0000 GBR:2017=0000 LTU:2010=1100
+oecd g ST cut_T 10 8 3 3 3 3 0.375000000000 at_or_below
+  country leads/windows CZE=1/1 EST=0/2 FRA=1/1 GBR=1/1 LTU=0/1 LUX=0/1 LVA=0/1 USA=0/2
+  code:start lead/rose/full/total CZE:2014=1000 EST:2014=0000 EST:2016=0001 FRA:2013=1110 GBR:2012=1111 LTU:2015=0000 LUX:2015=0000 LVA:2013=0000 USA:2012=0000 USA:2013=0111
+Both oecd g ST 4 ['EST', 'FRA', 'GBR', 'LTU'] alignment False
+Signs oecd h ST ++=24 +-=17 +0=0 -+=18 --=14 -0=0 0+=0 0-=0 00=0
+oecd h ST cut_S 18 8 6 6 6 7 0.458333333333 at_or_below
+  country leads/windows AUT=1/2 EST=1/1 FRA=1/2 GBR=1/6 ISL=0/2 LUX=1/1 SVN=0/2 USA=1/2
+  code:start lead/rose/full/total AUT:2014=1000 AUT:2015=0000 EST:2017=1111 FRA:2013=1111 FRA:2017=0000 GBR:2012=1111 GBR:2013=0000 GBR:2014=0000 GBR:2015=0000 GBR:2016=0000 GBR:2017=0000 ISL:2013=0111 ISL:2014=0111 LUX:2014=1001 SVN:2013=0000 SVN:2017=0111 USA:2008=0000 USA:2010=1000
+oecd h ST cut_T 17 8 10 11 10 11 0.450000000000 at_or_below
+  country leads/windows BGR=3/3 CZE=2/2 EST=2/2 LTU=3/5 LUX=0/1 LVA=0/1 TUR=0/1 USA=0/2
+  code:start lead/rose/full/total BGR:2014=1111 BGR:2015=1111 BGR:2016=1111 CZE:2015=1111 CZE:2016=1111 EST:2012=1111 EST:2013=1100 LTU:2010=1111 LTU:2012=1001 LTU:2013=0000 LTU:2015=0000 LTU:2016=1111 LUX:2015=0000 LVA:2013=0000 TUR:2013=0111 USA:2012=0000 USA:2015=0111
+Both oecd h ST 3 ['EST', 'LUX', 'USA'] alignment False
+Signs oecd g PS ++=41 +-=17 +0=0 -+=2 --=13 -0=0 0+=0 0-=0 00=0
+oecd g PS cut_P 2 2 0 2 0 1 0.000000000000 thin
+  country leads/windows LUX=0/1 LVA=0/1
+  code:start lead/rose/full/total LUX:2015=0100 LVA:2016=0101
+oecd g PS cut_S 17 7 2 9 0 1 0.166666666667 at_or_below
+  country leads/windows ARG=1/1 AUT=1/6 CZE=0/2 EST=0/1 FRA=0/2 GBR=0/3 LTU=0/2
+  code:start lead/rose/full/total ARG:2014=1101 AUT:2012=0100 AUT:2013=0100 AUT:2014=0000 AUT:2015=0000 AUT:2016=0100 AUT:2017=1100 CZE:2012=0000 CZE:2013=0000 EST:2012=0100 FRA:2012=0100 FRA:2017=0000 GBR:2013=0000 GBR:2016=0000 GBR:2017=0000 LTU:2012=0100 LTU:2013=0100
+Both oecd g PS 0 [] alignment False
+Signs oecd h PS ++=33 +-=11 +0=0 -+=8 --=21 -0=0 0+=0 0-=0 00=0
+oecd h PS cut_P 8 5 2 6 6 6 0.266666666667 at_or_below
+  country leads/windows AUT=1/1 BGR=0/1 CZE=0/2 ROU=0/1 USA=1/3
+  code:start lead/rose/full/total AUT:2017=1111 BGR:2017=0111 CZE:2015=0111 CZE:2016=0111 ROU:2015=0111 USA:2009=0000 USA:2011=0000 USA:2015=1111
+oecd h PS cut_S 11 8 4 6 6 7 0.375000000000 at_or_below
+  country leads/windows AUT=0/2 CZE=0/1 FRA=0/1 GBR=0/1 ISL=2/2 LUX=1/1 ROU=1/1 SVN=0/2
+  code:start lead/rose/full/total AUT:2014=0000 AUT:2015=0000 CZE:2014=0111 FRA:2013=0111 GBR:2014=0000 ISL:2013=1111 ISL:2014=1111 LUX:2014=1001 ROU:2012=1111 SVN:2013=0000 SVN:2016=0111
+Both oecd h PS 3 ['AUT', 'CZE', 'ROU'] alignment False
+Signs oecd g PT ++=37 +-=21 +0=0 -+=6 --=9 -0=0 0+=0 0-=0 00=0
+oecd g PT cut_P 6 5 4 4 1 2 0.800000000000 above
+  country leads/windows CHL=1/1 EST=1/1 GBR=0/2 LTU=1/1 LVA=1/1
+  code:start lead/rose/full/total CHL:2012=1000 EST:2013=1111 GBR:2014=0100 GBR:2015=0000 LTU:2010=1100 LVA:2016=1101
+oecd g PT cut_T 21 8 9 11 7 11 0.350000000000 at_or_below
+  country leads/windows AUT=4/5 CZE=0/3 EST=1/2 FRA=1/2 GBR=3/3 LTU=0/3 LVA=0/1 USA=0/2
+  code:start lead/rose/full/total AUT:2012=1100 AUT:2013=1111 AUT:2014=0101 AUT:2015=1101 AUT:2016=1111 CZE:2012=0000 CZE:2013=0000 CZE:2014=0000 EST:2014=0000 EST:2016=1001 FRA:2013=0110 FRA:2017=1101 GBR:2012=1111 GBR:2013=1111 GBR:2016=1111 LTU:2012=0001 LTU:2013=0000 LTU:2015=0000 LVA:2013=0000 USA:2012=0000 USA:2013=0111
+Both oecd g PT 4 ['EST', 'GBR', 'LTU', 'LVA'] alignment False
+Signs oecd h PT ++=27 +-=17 +0=0 -+=15 --=14 -0=0 0+=0 0-=0 00=0
+oecd h PT cut_P 15 8 9 10 8 9 0.637500000000 above
+  country leads/windows AUT=1/1 BGR=1/1 EST=1/1 FRA=1/1 GBR=3/5 ROU=0/1 SVN=0/1 USA=2/4
+  code:start lead/rose/full/total AUT:2017=1111 BGR:2017=1111 EST:2017=1111 FRA:2017=1111 GBR:2012=1111 GBR:2013=1111 GBR:2015=0000 GBR:2016=1101 GBR:2017=0100 ROU:2015=0111 SVN:2017=0111 USA:2008=0000 USA:2009=0000 USA:2010=1000 USA:2011=1000
+oecd h PT cut_T 17 10 10 10 8 10 0.540000000000 above
+  country leads/windows BGR=3/3 CZE=0/1 EST=2/2 LTU=2/5 LUX=0/1 LVA=0/1 ROU=1/1 SVN=1/1 TUR=1/1 USA=0/1
+  code:start lead/rose/full/total BGR:2014=1111 BGR:2015=1111 BGR:2016=1111 CZE:2014=0000 EST:2012=1111 EST:2013=1100 LTU:2010=1111 LTU:2012=0001 LTU:2013=0000 LTU:2015=0000 LTU:2016=1111 LUX:2015=0000 LVA:2013=0000 ROU:2012=1101 SVN:2016=1111 TUR:2013=1111 USA:2012=0000
+Both oecd h PT 5 ['BGR', 'EST', 'ROU', 'SVN', 'USA'] alignment True
+Signs national g ST ++=40 +-=9 +0=0 -+=12 --=12 -0=0 0+=0 0-=0 00=0
+national g ST cut_S 12 6 4 8 1 2 0.500000000000 at_or_below
+national g ST cut_T 9 7 3 3 1 2 0.285714285714 at_or_below
+Both national g ST 4 ['EST', 'GBR', 'LTU', 'USA'] alignment False
+Signs national h ST ++=33 +-=15 +0=0 -+=14 --=11 -0=0 0+=0 0-=0 00=0
+national h ST cut_S 14 7 4 6 5 5 0.380952380952 at_or_below
+national h ST cut_T 15 7 10 10 9 10 0.621428571429 above
+Both national h ST 3 ['CZE', 'EST', 'SVN'] alignment False
+Signs national g PS ++=44 +-=13 +0=0 -+=5 --=11 -0=0 0+=0 0-=0 00=0
+national g PS cut_P 5 4 3 4 0 1 0.625000000000 thin
+national g PS cut_S 13 7 2 8 0 1 0.171428571429 at_or_below
+Both national g PS 0 [] alignment False
+Signs national h PS ++=38 +-=6 +0=0 -+=10 --=19 -0=0 0+=0 0-=0 00=0
+national h PS cut_P 10 5 1 7 7 7 0.200000000000 at_or_below
+national h PS cut_S 6 5 1 3 3 3 0.200000000000 at_or_below
+Both national h PS 3 ['AUT', 'CZE', 'ROU'] alignment False
+Signs national g PT ++=43 +-=14 +0=0 -+=9 --=7 -0=0 0+=0 0-=0 00=0
+national g PT cut_P 9 8 5 6 1 3 0.625000000000 above
+national g PT cut_T 14 7 5 6 4 6 0.357142857143 at_or_below
+Both national g PT 5 ['EST', 'GBR', 'LTU', 'LVA', 'USA'] alignment False
+Signs national h PT ++=31 +-=13 +0=0 -+=16 --=13 -0=0 0+=0 0-=0 00=0
+national h PT cut_P 16 8 8 11 10 10 0.500000000000 at_or_below
+national h PT cut_T 13 7 8 8 6 8 0.628571428571 above
+Both national h PT 3 ['EST', 'ROU', 'SVN'] alignment False
+earliest g ST cut_S 7 7 4 5 0 1 0.571428571429 above
+earliest g ST cut_T 8 8 3 2 2 1 0.375000000000 at_or_below
+Both earliest g ST 4 ['EST', 'FRA', 'GBR', 'LTU'] alignment False
+earliest h ST cut_S 8 8 5 4 4 5 0.625000000000 above
+earliest h ST cut_T 8 8 4 5 5 5 0.500000000000 at_or_below
+Both earliest h ST 3 ['EST', 'LUX', 'USA'] alignment False
+earliest g PS cut_P 2 2 0 2 0 1 0.000000000000 thin
+earliest g PS cut_S 7 7 1 5 0 1 0.142857142857 at_or_below
+Both earliest g PS 0 [] alignment False
+earliest h PS cut_P 5 5 1 4 4 4 0.200000000000 at_or_below
+earliest h PS cut_S 8 8 3 4 4 5 0.375000000000 at_or_below
+Both earliest h PS 3 ['AUT', 'CZE', 'ROU'] alignment False
+earliest g PT cut_P 5 5 4 4 1 2 0.800000000000 above
+earliest g PT cut_T 8 8 2 3 2 2 0.250000000000 at_or_below
+Both earliest g PT 4 ['EST', 'GBR', 'LTU', 'LVA'] alignment False
+earliest h PT cut_P 8 8 5 7 7 7 0.625000000000 above
+earliest h PT cut_T 10 10 6 6 5 6 0.600000000000 above
+Both earliest h PT 5 ['BGR', 'EST', 'ROU', 'SVN', 'USA'] alignment True
+strict_three g ST cut_S 4 4 3 3 0 1 0.750000000000 thin
+strict_three g ST cut_T 3 2 1 1 1 1 0.500000000000 thin
+Both strict_three g ST 0 [] alignment False
+strict_three h ST cut_S 6 4 3 1 1 1 0.500000000000 thin
+strict_three h ST cut_T 8 4 6 7 7 7 0.750000000000 thin
+Both strict_three h ST 2 ['EST', 'USA'] alignment False
+strict_three g PS cut_P 0 0 0 0 0 0 NA thin
+strict_three g PS cut_S 11 5 2 6 0 1 0.233333333333 at_or_below
+Both strict_three g PS 0 [] alignment False
+strict_three h PS cut_P 8 5 2 6 6 6 0.266666666667 at_or_below
+strict_three h PS cut_S 3 2 0 1 1 1 0.000000000000 thin
+Both strict_three h PS 2 ['AUT', 'CZE'] alignment False
+strict_three g PT cut_P 1 1 1 0 0 0 1.000000000000 thin
+strict_three g PT cut_T 11 4 5 7 4 6 0.450000000000 thin
+Both strict_three g PT 0 [] alignment False
+strict_three h PT cut_P 9 6 6 5 5 5 0.750000000000 above
+strict_three h PT cut_T 6 4 4 4 4 4 0.500000000000 thin
+Both strict_three h PT 3 ['BGR', 'EST', 'USA'] alignment False
+complete_three g ST cut_S 1 1 1 1 0 0 1.000000000000 thin
+complete_three g ST cut_T 2 2 1 0 0 0 0.500000000000 thin
+Both complete_three g ST 1 ['EST'] alignment False
+complete_three h ST cut_S 2 2 1 1 1 1 0.500000000000 thin
+complete_three h ST cut_T 6 3 6 6 6 6 1.000000000000 thin
+Both complete_three h ST 1 ['EST'] alignment False
+complete_three g PS cut_P 0 0 0 0 0 0 NA thin
+complete_three g PS cut_S 4 3 0 1 0 0 0.000000000000 thin
+Both complete_three g PS 0 [] alignment False
+complete_three h PS cut_P 4 3 0 4 4 4 0.000000000000 thin
+complete_three h PS cut_S 1 1 0 1 1 1 0.000000000000 thin
+Both complete_three h PS 1 ['CZE'] alignment False
+complete_three g PT cut_P 0 0 0 0 0 0 NA thin
+complete_three g PT cut_T 5 3 1 1 1 1 0.333333333333 thin
+Both complete_three g PT 0 [] alignment False
+complete_three h PT cut_P 4 4 3 4 4 4 0.750000000000 thin
+complete_three h PT cut_T 5 3 4 4 4 4 0.666666666667 thin
+Both complete_three h PT 2 ['BGR', 'EST'] alignment False
+rounding g ST cut_S 10 7 5 6 1 2 0.571428571429 above
+rounding g ST cut_T 9 8 3 3 3 2 0.375000000000 at_or_below
+Both rounding g ST 4 ['EST', 'FRA', 'GBR', 'LTU'] alignment False
+rounding h ST cut_S 16 7 6 4 4 5 0.523809523810 above
+rounding h ST cut_T 16 8 9 10 9 10 0.450000000000 at_or_below
+Both rounding h ST 3 ['EST', 'LUX', 'USA'] alignment False
+rounding g PS cut_P 2 2 0 2 0 1 0.000000000000 thin
+rounding g PS cut_S 16 7 2 8 0 1 0.171428571429 at_or_below
+Both rounding g PS 0 [] alignment False
+rounding h PS cut_P 7 4 2 5 5 5 0.333333333333 thin
+rounding h PS cut_S 5 4 0 2 2 2 0.000000000000 thin
+Both rounding h PS 2 ['AUT', 'CZE'] alignment False
+rounding g PT cut_P 6 5 4 4 1 2 0.800000000000 above
+rounding g PT cut_T 21 8 9 11 7 11 0.350000000000 at_or_below
+Both rounding g PT 4 ['EST', 'GBR', 'LTU', 'LVA'] alignment False
+rounding h PT cut_P 14 7 9 9 7 8 0.728571428571 above
+rounding h PT cut_T 14 9 7 7 6 7 0.488888888889 at_or_below
+Both rounding h PT 4 ['BGR', 'EST', 'SVN', 'USA'] alignment False
+cut5 g ST cut_S 5 4 2 3 0 0 0.500000000000 thin
+cut5 g ST cut_T 7 6 1 1 1 2 0.166666666667 at_or_below
+Both cut5 g ST 3 ['EST', 'GBR', 'LTU'] alignment False
+cut5 h ST cut_S 13 7 4 3 3 4 0.380952380952 at_or_below
+cut5 h ST cut_T 11 5 7 6 5 6 0.520000000000 above
+Both cut5 h ST 2 ['EST', 'LUX'] alignment False
+cut5 g PS cut_P 1 1 0 1 0 0 0.000000000000 thin
+cut5 g PS cut_S 5 4 1 3 0 0 0.250000000000 thin
+Both cut5 g PS 0 [] alignment False
+cut5 h PS cut_P 4 4 1 3 3 3 0.250000000000 thin
+cut5 h PS cut_S 5 4 2 1 1 2 0.500000000000 thin
+Both cut5 h PS 1 ['AUT'] alignment False
+cut5 g PT cut_P 4 4 3 2 1 1 0.750000000000 thin
+cut5 g PT cut_T 10 6 3 2 2 3 0.250000000000 at_or_below
+Both cut5 g PT 3 ['EST', 'GBR', 'LTU'] alignment False
+cut5 h PT cut_P 13 7 8 9 7 8 0.704761904762 above
+cut5 h PT cut_T 13 7 8 8 6 8 0.628571428571 above
+Both cut5 h PT 3 ['BGR', 'EST', 'SVN'] alignment True

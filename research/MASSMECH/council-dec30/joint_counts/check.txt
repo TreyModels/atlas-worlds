@@ -1,0 +1,121 @@
+Four hashes, 8184 eligibility keys and outcome categories, 2701 main pairs, 1336 discordant verified.
+Eligibility rebuilt with positive starting income and pupils and age counts at the four original dates. No rematching.
+Counts use roll divided by official stage age population. Missing or nonpositive staff remain unknown.
+Bounds use all qualifying windows or ranked pairs. Only an eligible pupil change permits an unknown joint success.
+Flags count endpoint occurrences in windows, including repeats.
+primary [('age/NAT_EST', 1298), ('roll/NAT_EST', 9), ('roll/UIS_EST', 14), ('staff/NAT_EST', 26), ('staff/UIS_EST', 71)]
+lower [('age/NAT_EST', 1272), ('roll/NAT_EST', 8), ('roll/UIS_EST', 41), ('staff/NAT_EST', 28), ('staff/UIS_EST', 77)]
+upper [('age/NAT_EST', 1264), ('roll/NAT_EST', 7), ('roll/UIS_EST', 90), ('staff/NAT_EST', 26), ('staff/UIS_EST', 58)]
+tertiary [('age/NAT_EST', 1108), ('roll/NAT_EST', 16), ('roll/UIS_EST', 19), ('staff/NAT_EST', 14), ('staff/UIS_EST', 20)]
+Clean needs unflagged endpoints and four annual positive stable durations and entry ages.
+Structure carries no separate flags. Upper secondary is only a proxy for tertiary structure.
+
+Individuals: periods systems both pupil-only staff-only neither missing-staff
+then joint 2% growth lower upper, joint 2% fall lower upper, growth bounds averaged by system.
+primary/all 2449 183 671 186 446 663 483 671 876 250 402 0.270641 0.367792
+primary/pause 1413 169 337 110 281 396 289 337 461 121 183 0.248303 0.348879
+primary/nonpositive 1366 172 246 73 293 469 285 246 334 188 308 0.184959 0.266205
+primary/nonpositive_ageUp 816 150 246 73 140 175 182 246 334 51 79 0.266514 0.378131
+primary/stable_nonpositive 718 119 165 50 189 314 0 165 165 128 128 0.224430 0.224430
+primary/stable_pause 656 110 207 76 145 228 0 207 207 71 71 0.322839 0.322839
+primary/to2019_pause 1058 163 258 80 207 285 228 258 362 98 151 0.259887 0.370825
+primary/to2019_nonpositive 1024 165 190 49 218 331 236 190 266 143 244 0.193790 0.286638
+primary/up 475 127 254 51 44 49 77 254 314 16 28 0.473181 0.601425
+primary/down 561 133 80 25 121 218 117 80 101 113 191 0.145692 0.186699
+primary/matched 1818 177 433 133 350 518 384 433 577 197 320 0.277799 0.363918
+primary/unmatched 631 130 238 53 96 145 99 238 299 53 82 0.259669 0.369170
+primary/clean 1361 132 495 140 284 442 0 495 495 172 172 0.356283 0.356283
+primary/to2019 1858 176 534 125 328 478 393 534 712 196 320 0.287998 0.399895
+lower/all 2132 173 374 135 216 363 1044 374 935 172 490 0.161956 0.460574
+lower/pause 1088 153 182 75 124 238 469 182 395 102 244 0.148177 0.386776
+lower/nonpositive 874 152 86 43 123 221 401 86 217 115 316 0.094231 0.264551
+lower/nonpositive_ageUp 495 130 86 43 55 75 236 86 217 21 68 0.169910 0.412427
+lower/stable_nonpositive 217 65 37 23 73 84 0 37 37 45 45 0.190093 0.190093
+lower/stable_pause 250 67 88 46 55 61 0 88 88 26 26 0.339171 0.339171
+lower/to2019_pause 783 142 97 30 97 182 377 97 248 86 212 0.121802 0.348150
+lower/to2019_nonpositive 598 138 35 12 90 158 303 35 119 88 253 0.063547 0.218697
+lower/up 693 145 177 50 34 33 399 177 487 15 69 0.227736 0.667632
+lower/down 351 112 15 10 58 92 176 15 53 55 177 0.040823 0.168428
+lower/matched 1410 160 225 101 153 269 662 225 549 128 353 0.170047 0.453296
+lower/unmatched 722 146 149 34 63 94 382 149 386 44 137 0.165712 0.501619
+lower/clean 564 87 231 87 118 128 0 231 231 60 60 0.396619 0.396619
+lower/to2019 1609 161 255 66 163 271 854 255 697 139 409 0.157012 0.452208
+upper/all 1863 164 322 119 195 319 908 322 891 160 380 0.173148 0.521729
+upper/pause 681 143 93 31 91 151 315 93 277 66 135 0.150571 0.451109
+upper/nonpositive 611 140 43 20 103 183 262 43 110 98 244 0.069576 0.200333
+upper/nonpositive_ageUp 362 113 43 20 67 65 167 43 110 15 68 0.100183 0.286076
+upper/stable_nonpositive 152 53 18 11 60 63 0 18 18 29 29 0.128796 0.128796
+upper/stable_pause 160 58 56 19 47 38 0 56 56 12 12 0.339778 0.339778
+upper/to2019_pause 484 134 70 12 64 105 233 70 213 51 105 0.165498 0.469972
+upper/to2019_nonpositive 396 119 32 6 67 116 175 32 73 66 172 0.081162 0.211785
+upper/up 829 146 215 79 36 68 431 215 575 36 75 0.243504 0.701537
+upper/down 353 108 14 9 68 100 162 14 39 58 170 0.043724 0.119180
+upper/matched 1068 149 158 68 126 221 495 158 455 114 239 0.143736 0.496825
+upper/unmatched 795 151 164 51 69 98 413 164 436 46 141 0.193292 0.539306
+upper/clean 451 76 198 56 107 90 0 198 198 36 36 0.446409 0.446409
+upper/to2019 1398 155 246 69 140 221 722 246 722 121 292 0.177970 0.554101
+tertiary/all 1740 147 617 152 179 241 551 617 1001 148 261 0.339325 0.582906
+tertiary/pause 737 131 250 57 94 103 233 250 393 56 117 0.291022 0.489821
+tertiary/nonpositive 431 102 42 9 77 161 142 42 69 119 205 0.136547 0.209563
+tertiary/nonpositive_ageUp 240 82 42 9 49 52 88 42 69 28 61 0.211706 0.318152
+tertiary/stable_nonpositive 149 50 27 6 36 80 0 27 27 64 64 0.254857 0.254857
+tertiary/stable_pause 337 74 197 42 49 49 0 197 197 31 31 0.534910 0.534910
+tertiary/to2019_pause 531 119 193 36 65 62 175 193 307 38 81 0.306478 0.526939
+tertiary/to2019_nonpositive 302 82 35 4 54 115 94 35 53 88 141 0.160046 0.223403
+tertiary/up 810 115 362 93 61 37 257 362 595 14 23 0.432230 0.724514
+tertiary/down 193 62 5 2 24 101 61 5 13 78 121 0.043548 0.086559
+tertiary/matched 1106 134 388 85 116 136 381 388 660 88 161 0.397006 0.622283
+tertiary/unmatched 634 124 229 67 63 105 170 229 341 60 100 0.284336 0.539834
+tertiary/clean 721 88 427 102 81 111 0 427 427 78 78 0.578979 0.578979
+tertiary/to2019 1263 134 466 104 121 165 407 466 765 113 182 0.354010 0.621051
+
+Pairs: ranked systems ratio-ties both pupil-only staff-only neither missing-either
+then joint lead bounds, reverse joint lead bounds, higher partner actual 2% joint growth bounds, majority.
+main/primary/all 909 177 0 234 136 85 109 345 234 449 109 239 265 336 no
+  omission min/max lower then upper 0.250836 0.262921 0.487640 0.501680
+main/primary/discordant 395 163 0 122 63 35 37 138 122 218 37 79 135 162 open
+  omission min/max lower then upper 0.300518 0.317708 0.542636 0.561358
+main/lower/all 705 160 0 82 47 30 39 507 82 423 39 205 129 327 open
+  omission min/max lower then upper 0.109827 0.119360 0.593343 0.608128
+main/lower/discordant 350 145 0 36 21 9 17 267 36 231 17 89 62 177 open
+  omission min/max lower then upper 0.093842 0.107143 0.649852 0.669643
+main/upper/all 534 149 0 68 41 13 35 377 68 353 35 127 114 299 open
+  omission min/max lower then upper 0.114723 0.132039 0.652591 0.673704
+main/upper/discordant 311 142 0 37 28 7 17 222 37 218 17 58 67 185 open
+  omission min/max lower then upper 0.108197 0.123333 0.691030 0.716667
+main/tertiary/all 553 134 0 137 72 13 17 314 137 380 17 88 237 394 open
+  omission min/max lower then upper 0.238447 0.256075 0.680297 0.697417
+main/tertiary/discordant 280 111 0 79 39 3 6 153 79 207 6 31 122 196 open
+  omission min/max lower then upper 0.265683 0.292593 0.726592 0.752727
+clean/primary/all 282 112 0 127 79 37 39 0 127 127 39 39 121 121 no
+clean/primary/discordant 154 96 0 79 41 18 16 0 79 79 16 16 75 75 yes
+clean/lower/all 65 46 0 29 19 10 7 0 29 29 7 7 23 23 no
+clean/lower/discordant 33 36 0 15 9 4 5 0 15 15 5 5 11 11 no
+clean/upper/all 32 35 0 20 9 2 1 0 20 20 1 1 22 22 yes
+clean/upper/discordant 21 32 0 13 7 0 1 0 13 13 1 1 15 15 yes
+clean/tertiary/all 98 65 0 64 25 3 6 0 64 64 6 6 74 74 yes
+clean/tertiary/discordant 45 43 0 32 10 1 2 0 32 32 2 2 34 34 yes
+to2019/primary/all 677 169 0 165 97 61 80 274 165 337 80 182 197 260 no
+to2019/primary/discordant 285 142 0 87 37 23 26 112 87 164 26 61 98 122 open
+to2019/lower/all 526 150 0 45 30 15 24 412 45 326 24 155 80 237 open
+to2019/lower/discordant 268 134 0 21 11 2 12 222 21 183 12 72 42 132 open
+to2019/upper/all 410 138 0 48 35 11 25 291 48 264 25 100 87 234 open
+to2019/upper/discordant 238 131 0 26 24 6 11 171 26 163 11 45 48 140 open
+to2019/tertiary/all 416 121 0 101 50 10 15 240 101 287 15 69 182 305 open
+to2019/tertiary/discordant 207 99 0 58 26 1 5 117 58 156 5 24 93 154 open
+tight/primary/all 759 171 0 184 106 71 97 301 184 370 97 212 208 277 no
+tight/primary/discordant 311 152 0 90 50 31 31 109 90 166 31 64 95 118 open
+tight/lower/all 526 146 0 65 35 27 25 374 65 302 25 162 98 236 open
+tight/lower/discordant 254 131 0 28 17 8 9 192 28 163 9 66 46 123 open
+tight/upper/all 357 139 0 51 25 12 20 249 51 229 20 91 76 201 open
+tight/upper/discordant 207 131 0 32 19 6 8 142 32 143 8 39 50 129 open
+tight/tertiary/all 393 123 0 95 51 15 11 221 95 257 11 70 158 273 open
+tight/tertiary/discordant 199 105 0 56 32 4 4 103 56 140 4 23 81 134 open
+region/primary/all 592 148 0 157 92 53 77 213 157 282 77 165 173 210 no
+region/primary/discordant 225 131 0 74 34 17 15 85 74 127 15 47 73 92 open
+region/lower/all 401 117 0 63 22 27 29 260 63 232 29 120 69 171 open
+region/lower/discordant 166 109 0 18 11 7 8 122 18 108 8 40 25 86 open
+region/upper/all 299 109 0 42 26 7 29 195 42 183 29 83 42 149 open
+region/upper/discordant 176 96 0 22 18 4 15 117 22 114 15 40 26 100 open
+region/tertiary/all 315 104 0 100 42 10 6 157 100 231 6 32 144 226 open
+region/tertiary/discordant 140 72 0 48 20 3 3 66 48 103 3 14 65 90 open

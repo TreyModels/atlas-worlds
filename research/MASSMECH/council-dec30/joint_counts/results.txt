@@ -1,0 +1,40 @@
+primary down 1 561 133 80 101 117
+primary down -1 561 133 113 191 117
+primary flat 1 1413 169 337 461 289
+primary flat -1 1413 169 121 183 289
+primary nonpositive 1 1366 172 246 334 285
+primary nonpositive -1 1366 172 188 308 285
+primary up 1 475 127 254 314 77
+primary up -1 475 127 16 28 77
+lower down 1 351 112 15 53 176
+lower down -1 351 112 55 177 176
+lower flat 1 1088 153 182 395 469
+lower flat -1 1088 153 102 244 469
+lower nonpositive 1 874 152 86 217 401
+lower nonpositive -1 874 152 115 316 401
+lower up 1 693 145 177 487 399
+lower up -1 693 145 15 69 399
+upper down 1 353 108 14 39 162
+upper down -1 353 108 58 170 162
+upper flat 1 681 143 93 277 315
+upper flat -1 681 143 66 135 315
+upper nonpositive 1 611 140 43 110 262
+upper nonpositive -1 611 140 98 244 262
+upper up 1 829 146 215 575 431
+upper up -1 829 146 36 75 431
+tertiary down 1 193 62 5 13 61
+tertiary down -1 193 62 78 121 61
+tertiary flat 1 737 131 250 393 233
+tertiary flat -1 737 131 56 117 233
+tertiary nonpositive 1 431 102 42 69 142
+tertiary nonpositive -1 431 102 119 205 142
+tertiary up 1 810 115 362 595 257
+tertiary up -1 810 115 14 23 257
+primary all 909 909 177 345 234 449 109 133 below
+primary different 395 395 163 138 122 218 37 74 open
+lower all 705 705 160 507 82 423 39 45 open
+lower different 350 350 145 267 36 231 17 17 open
+upper all 534 534 149 377 68 353 35 34 open
+upper different 311 311 142 222 37 218 17 22 open
+tertiary all 553 553 134 314 137 380 17 113 open
+tertiary different 280 280 111 153 79 207 6 65 open
