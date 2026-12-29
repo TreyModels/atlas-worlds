@@ -1,0 +1,3 @@
+# Timing check against direct institutional accounts
+
+After the original timing estimates and preliminary OECD replacement counts, but before consulting the timing of the OECD results, I added a descriptive check. Apply the same timing contrasts to the OECD direct payments per resident, initially to all eligible dates and then to the intersection of the Eurostat/UIS and OECD panels. In the intersection each source defines public cuts and household increases independently. Also keep the same countries with both cuts and comparison windows in both sources. These checks use no additional significance tests. Different payer definitions, dates and populations can change the result. A small sample, or positive or negative signs alone, cannot settle the cause.

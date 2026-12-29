@@ -1,0 +1,37 @@
+source,sample,scope,stage,windows,countries,systems,government_up,cuts,household_up,none,partial,full,subtotal_up,total_up
+oecd,allfunds_three,all,primary,73,16,ARG AUT BGR CHL CZE EST FRA GBR ISL LTU LUX LVA ROU SVN TUR USA,58,15,44,6,8,1,57,60
+oecd,allfunds_three,all,secondary,73,16,ARG AUT BGR CHL CZE EST FRA GBR ISL LTU LUX LVA ROU SVN TUR USA,43,30,41,15,14,1,44,48
+oecd,allfunds_three,all,tertiary,73,16,ARG AUT BGR CHL CZE EST FRA GBR ISL LTU LUX LVA ROU SVN TUR USA,43,30,42,11,10,9,49,55
+oecd,allfunds_three,three_declines,primary,8,4,LUX LVA SVN USA,0,8,4,4,4,0,0,1
+oecd,allfunds_three,three_declines,secondary,8,4,LUX LVA SVN USA,0,8,4,4,4,0,0,3
+oecd,allfunds_three,three_declines,tertiary,8,4,LUX LVA SVN USA,0,8,8,0,6,2,2,4
+oecd,strict_three,all,primary,37,9,ARG AUT BGR CHL CZE EST GBR ROU USA,32,5,17,5,0,0,32,32
+oecd,strict_three,all,secondary,37,9,ARG AUT BGR CHL CZE EST GBR ROU USA,21,16,22,8,8,0,21,22
+oecd,strict_three,all,tertiary,37,9,ARG AUT BGR CHL CZE EST GBR ROU USA,22,15,20,4,5,6,27,31
+oecd,strict_three,three_declines,primary,4,1,USA,0,4,0,4,0,0,0,0
+oecd,strict_three,three_declines,secondary,4,1,USA,0,4,2,2,2,0,0,0
+oecd,strict_three,three_declines,tertiary,4,1,USA,0,4,4,0,2,2,2,4
+oecd,complete_three,all,primary,21,5,BGR CZE EST GBR ROU,21,0,8,0,0,0,21,21
+oecd,complete_three,all,secondary,21,5,BGR CZE EST GBR ROU,17,4,11,3,1,0,17,17
+oecd,complete_three,all,tertiary,21,5,BGR CZE EST GBR ROU,16,5,7,4,0,1,17,17
+oecd,complete_three,three_declines,primary,0,0,,0,0,0,0,0,0,0,0
+oecd,complete_three,three_declines,secondary,0,0,,0,0,0,0,0,0,0,0
+oecd,complete_three,three_declines,tertiary,0,0,,0,0,0,0,0,0,0,0
+national,allfunds_three,all,primary,73,16,ARG AUT BGR CHL CZE EST FRA GBR ISL LTU LUX LVA ROU SVN TUR USA,57,16,44,6,9,1,57,60
+national,allfunds_three,all,secondary,73,16,ARG AUT BGR CHL CZE EST FRA GBR ISL LTU LUX LVA ROU SVN TUR USA,49,24,48,9,14,1,47,48
+national,allfunds_three,all,tertiary,73,16,ARG AUT BGR CHL CZE EST FRA GBR ISL LTU LUX LVA ROU SVN TUR USA,52,21,47,9,5,7,56,58
+national,allfunds_three,three_declines,primary,6,3,LVA SVN USA,0,6,3,3,3,0,0,1
+national,allfunds_three,three_declines,secondary,6,3,LVA SVN USA,0,6,5,1,5,0,0,0
+national,allfunds_three,three_declines,tertiary,6,3,LVA SVN USA,0,6,6,0,3,3,3,3
+national,strict_three,all,primary,37,9,ARG AUT BGR CHL CZE EST GBR ROU USA,32,5,17,5,0,0,32,32
+national,strict_three,all,secondary,37,9,ARG AUT BGR CHL CZE EST GBR ROU USA,24,13,24,4,9,0,22,23
+national,strict_three,all,tertiary,37,9,ARG AUT BGR CHL CZE EST GBR ROU USA,29,8,24,2,2,4,32,32
+national,strict_three,three_declines,primary,3,1,USA,0,3,0,3,0,0,0,0
+national,strict_three,three_declines,secondary,3,1,USA,0,3,3,0,3,0,0,0
+national,strict_three,three_declines,tertiary,3,1,USA,0,3,3,0,0,3,3,3
+national,complete_three,all,primary,21,5,BGR CZE EST GBR ROU,21,0,7,0,0,0,21,21
+national,complete_three,all,secondary,21,5,BGR CZE EST GBR ROU,18,3,11,2,1,0,17,17
+national,complete_three,all,tertiary,21,5,BGR CZE EST GBR ROU,16,5,8,3,1,1,17,17
+national,complete_three,three_declines,primary,0,0,,0,0,0,0,0,0,0,0
+national,complete_three,three_declines,secondary,0,0,,0,0,0,0,0,0,0,0
+national,complete_three,three_declines,tertiary,0,0,,0,0,0,0,0,0,0,0

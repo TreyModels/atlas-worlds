@@ -1,0 +1,19 @@
+measure,stage,cut,windows,countries,household_up,full,full_countries,total_up,codes
+oecd,primary,all,15,8,9,1,1,3,EST:1
+oecd,primary,at_least_5pct,10,7,5,1,1,1,EST:1
+oecd,primary,clear_signs,15,8,9,1,1,3,EST:1
+oecd,secondary,all,30,12,15,1,1,5,EST:1
+oecd,secondary,at_least_5pct,12,6,5,0,0,0,
+oecd,secondary,clear_signs,30,12,15,1,1,5,EST:1
+oecd,tertiary,all,30,10,19,9,4,15,AUT:2 FRA:1 GBR:3 USA:3
+oecd,tertiary,at_least_5pct,17,8,8,2,1,5,GBR:2
+oecd,tertiary,clear_signs,30,10,19,9,4,15,AUT:2 FRA:1 GBR:3 USA:3
+national,primary,all,16,9,10,1,1,4,EST:1
+national,primary,at_least_5pct,9,6,6,1,1,1,EST:1
+national,primary,clear_signs,15,8,9,0,0,3,
+national,secondary,all,24,10,15,1,1,2,EST:1
+national,secondary,at_least_5pct,11,6,7,0,0,0,
+national,secondary,clear_signs,24,10,15,1,1,2,EST:1
+national,tertiary,all,21,9,12,7,3,9,FRA:1 GBR:3 USA:3
+national,tertiary,at_least_5pct,16,8,8,4,2,5,GBR:2 USA:2
+national,tertiary,clear_signs,21,9,12,7,3,9,FRA:1 GBR:3 USA:3
