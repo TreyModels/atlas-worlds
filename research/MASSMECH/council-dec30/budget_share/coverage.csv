@@ -1,0 +1,1145 @@
+code,start,end,price,missing,reason,subnational_change
+AFG,2009,2012,wdi,2009,missing,
+AFG,2009,2012,weo,2009,missing,
+AFG,2010,2013,wdi,,eligible,0
+AFG,2010,2013,weo,,eligible,0
+AFG,2011,2014,wdi,,eligible,0
+AFG,2011,2014,weo,,eligible,0
+AFG,2012,2015,wdi,,eligible,0
+AFG,2012,2015,weo,,eligible,0
+AFG,2013,2016,wdi,,eligible,0
+AFG,2013,2016,weo,,eligible,0
+AFG,2014,2017,wdi,,eligible,0
+AFG,2014,2017,weo,,eligible,0
+AFG,2015,2018,wdi,,eligible,0
+AFG,2015,2018,weo,,eligible,0
+AFG,2016,2019,wdi,,eligible,0
+AFG,2016,2019,weo,,eligible,0
+AFG,2017,2020,wdi,,eligible,0
+AFG,2017,2020,weo,,eligible,0
+AFG,2018,2021,wdi,2021,missing,
+AFG,2018,2021,weo,2021,missing,
+AFG,2019,2022,wdi,2021 2022,missing,
+AFG,2019,2022,weo,2021 2022,missing,
+AGO,2009,2012,wdi,,eligible,0
+AGO,2009,2012,weo,,price,
+AGO,2010,2013,wdi,,eligible,0
+AGO,2010,2013,weo,,eligible,0
+AGO,2011,2014,wdi,,eligible,0
+AGO,2011,2014,weo,,eligible,0
+AGO,2012,2015,wdi,,eligible,0
+AGO,2012,2015,weo,,eligible,0
+AGO,2013,2016,wdi,,eligible,0
+AGO,2013,2016,weo,,eligible,0
+AGO,2014,2017,wdi,,eligible,0
+AGO,2014,2017,weo,,eligible,0
+AGO,2015,2018,wdi,,eligible,0
+AGO,2015,2018,weo,,eligible,0
+AGO,2016,2019,wdi,,eligible,0
+AGO,2016,2019,weo,,eligible,0
+AGO,2017,2020,wdi,,eligible,0
+AGO,2017,2020,weo,,eligible,0
+AGO,2018,2021,wdi,,eligible,0
+AGO,2018,2021,weo,,eligible,0
+AGO,2019,2022,wdi,,eligible,0
+AGO,2019,2022,weo,,eligible,0
+ALB,2009,2012,wdi,2009,missing,
+ALB,2009,2012,weo,2009,missing,
+ALB,2010,2013,wdi,,eligible,0
+ALB,2010,2013,weo,,eligible,0
+ALB,2011,2014,wdi,,eligible,0
+ALB,2011,2014,weo,,eligible,0
+ALB,2012,2015,wdi,,eligible,0
+ALB,2012,2015,weo,,eligible,0
+ALB,2013,2016,wdi,,eligible,0
+ALB,2013,2016,weo,,eligible,0
+ALB,2014,2017,wdi,,eligible,0
+ALB,2014,2017,weo,,eligible,0
+ALB,2015,2018,wdi,,eligible,0
+ALB,2015,2018,weo,,eligible,0
+ALB,2016,2019,wdi,,eligible,0
+ALB,2016,2019,weo,,eligible,0
+ALB,2017,2020,wdi,,eligible,0
+ALB,2017,2020,weo,,eligible,0
+ALB,2018,2021,wdi,,eligible,0
+ALB,2018,2021,weo,,eligible,0
+ALB,2019,2022,wdi,,eligible,0
+ALB,2019,2022,weo,,eligible,0
+ARG,2009,2012,wdi,,eligible,0
+ARG,2009,2012,weo,,price,
+ARG,2010,2013,wdi,,eligible,0
+ARG,2010,2013,weo,,eligible,0
+ARG,2011,2014,wdi,,eligible,0
+ARG,2011,2014,weo,,eligible,0
+ARG,2012,2015,wdi,,eligible,0
+ARG,2012,2015,weo,,eligible,0
+ARG,2013,2016,wdi,,eligible,0
+ARG,2013,2016,weo,,eligible,0
+ARG,2014,2017,wdi,,eligible,0
+ARG,2014,2017,weo,,eligible,0
+ARG,2015,2018,wdi,,eligible,0
+ARG,2015,2018,weo,,eligible,0
+ARG,2016,2019,wdi,,eligible,0
+ARG,2016,2019,weo,,eligible,0
+ARG,2017,2020,wdi,,eligible,0
+ARG,2017,2020,weo,,eligible,0
+ARG,2018,2021,wdi,,eligible,0
+ARG,2018,2021,weo,,eligible,0
+ARG,2019,2022,wdi,,eligible,0
+ARG,2019,2022,weo,,eligible,0
+BEN,2009,2012,wdi,,eligible,0
+BEN,2009,2012,weo,,price,
+BEN,2010,2013,wdi,,eligible,0
+BEN,2010,2013,weo,,eligible,0
+BEN,2011,2014,wdi,,eligible,0
+BEN,2011,2014,weo,,eligible,0
+BEN,2012,2015,wdi,,eligible,0
+BEN,2012,2015,weo,,eligible,0
+BEN,2013,2016,wdi,,eligible,0
+BEN,2013,2016,weo,,eligible,0
+BEN,2014,2017,wdi,,eligible,0
+BEN,2014,2017,weo,,eligible,0
+BEN,2015,2018,wdi,,eligible,0
+BEN,2015,2018,weo,,eligible,0
+BEN,2016,2019,wdi,,eligible,0
+BEN,2016,2019,weo,,eligible,0
+BEN,2017,2020,wdi,,eligible,0
+BEN,2017,2020,weo,,eligible,0
+BEN,2018,2021,wdi,,eligible,0
+BEN,2018,2021,weo,,eligible,0
+BEN,2019,2022,wdi,,eligible,0
+BEN,2019,2022,weo,,eligible,0
+BFA,2009,2012,wdi,,eligible,0
+BFA,2009,2012,weo,,price,
+BFA,2010,2013,wdi,,eligible,0
+BFA,2010,2013,weo,,eligible,0
+BFA,2011,2014,wdi,,eligible,0
+BFA,2011,2014,weo,,eligible,0
+BFA,2012,2015,wdi,,eligible,0
+BFA,2012,2015,weo,,eligible,0
+BFA,2013,2016,wdi,2016,missing,
+BFA,2013,2016,weo,2016,missing,
+BFA,2014,2017,wdi,2016 2017,missing,
+BFA,2014,2017,weo,2016 2017,missing,
+BFA,2015,2018,wdi,2016 2017 2018,missing,
+BFA,2015,2018,weo,2016 2017 2018,missing,
+BFA,2016,2019,wdi,2016 2017 2018 2019,missing,
+BFA,2016,2019,weo,2016 2017 2018 2019,missing,
+BFA,2017,2020,wdi,2017 2018 2019 2020,missing,
+BFA,2017,2020,weo,2017 2018 2019 2020,missing,
+BFA,2018,2021,wdi,2018 2019 2020 2021,missing,
+BFA,2018,2021,weo,2018 2019 2020 2021,missing,
+BFA,2019,2022,wdi,2019 2020 2021 2022,missing,
+BFA,2019,2022,weo,2019 2020 2021 2022,missing,
+BGR,2009,2012,wdi,,eligible,0
+BGR,2009,2012,weo,,price,
+BGR,2010,2013,wdi,,eligible,0
+BGR,2010,2013,weo,,eligible,0
+BGR,2011,2014,wdi,,eligible,0
+BGR,2011,2014,weo,,eligible,0
+BGR,2012,2015,wdi,,eligible,0
+BGR,2012,2015,weo,,eligible,0
+BGR,2013,2016,wdi,,eligible,0
+BGR,2013,2016,weo,,eligible,0
+BGR,2014,2017,wdi,,eligible,0
+BGR,2014,2017,weo,,eligible,0
+BGR,2015,2018,wdi,,eligible,0
+BGR,2015,2018,weo,,eligible,0
+BGR,2016,2019,wdi,,eligible,0
+BGR,2016,2019,weo,,eligible,0
+BGR,2017,2020,wdi,,eligible,0
+BGR,2017,2020,weo,,eligible,0
+BGR,2018,2021,wdi,,eligible,0
+BGR,2018,2021,weo,,eligible,0
+BGR,2019,2022,wdi,,eligible,0
+BGR,2019,2022,weo,,eligible,0
+BLZ,2009,2012,wdi,2009 2010 2011 2012,missing,
+BLZ,2009,2012,weo,2009 2010 2011 2012,missing,
+BLZ,2010,2013,wdi,2010 2011 2012 2013,missing,
+BLZ,2010,2013,weo,2010 2011 2012 2013,missing,
+BLZ,2011,2014,wdi,2011 2012 2013 2014,missing,
+BLZ,2011,2014,weo,2011 2012 2013 2014,missing,
+BLZ,2012,2015,wdi,2012 2013 2014,missing,
+BLZ,2012,2015,weo,2012 2013 2014,missing,
+BLZ,2013,2016,wdi,2013 2014,missing,
+BLZ,2013,2016,weo,2013 2014,missing,
+BLZ,2014,2017,wdi,2014,missing,
+BLZ,2014,2017,weo,2014,missing,
+BLZ,2015,2018,wdi,,eligible,0
+BLZ,2015,2018,weo,,eligible,0
+BLZ,2016,2019,wdi,,eligible,0
+BLZ,2016,2019,weo,,eligible,0
+BLZ,2017,2020,wdi,,eligible,0
+BLZ,2017,2020,weo,,eligible,0
+BLZ,2018,2021,wdi,,eligible,0
+BLZ,2018,2021,weo,,eligible,0
+BLZ,2019,2022,wdi,,eligible,0
+BLZ,2019,2022,weo,,eligible,0
+BTN,2009,2012,wdi,2009 2010,missing,
+BTN,2009,2012,weo,2009 2010,missing,
+BTN,2010,2013,wdi,2010,missing,
+BTN,2010,2013,weo,2010,missing,
+BTN,2011,2014,wdi,,eligible,0
+BTN,2011,2014,weo,,eligible,0
+BTN,2012,2015,wdi,,eligible,0
+BTN,2012,2015,weo,,eligible,0
+BTN,2013,2016,wdi,,eligible,0
+BTN,2013,2016,weo,,eligible,0
+BTN,2014,2017,wdi,,eligible,0
+BTN,2014,2017,weo,,eligible,0
+BTN,2015,2018,wdi,,eligible,0
+BTN,2015,2018,weo,,eligible,0
+BTN,2016,2019,wdi,,eligible,0
+BTN,2016,2019,weo,,eligible,0
+BTN,2017,2020,wdi,,eligible,0
+BTN,2017,2020,weo,,eligible,0
+BTN,2018,2021,wdi,,eligible,0
+BTN,2018,2021,weo,,eligible,0
+BTN,2019,2022,wdi,2022,missing,
+BTN,2019,2022,weo,2022,missing,
+CMR,2009,2012,wdi,2012,missing,
+CMR,2009,2012,weo,2012,missing,
+CMR,2010,2013,wdi,2012,missing,
+CMR,2010,2013,weo,2012,missing,
+CMR,2011,2014,wdi,2012,missing,
+CMR,2011,2014,weo,2012,missing,
+CMR,2012,2015,wdi,2012,missing,
+CMR,2012,2015,weo,2012,missing,
+CMR,2013,2016,wdi,2016,missing,
+CMR,2013,2016,weo,2016,missing,
+CMR,2014,2017,wdi,2016,missing,
+CMR,2014,2017,weo,2016,missing,
+CMR,2015,2018,wdi,2016,missing,
+CMR,2015,2018,weo,2016,missing,
+CMR,2016,2019,wdi,2016,missing,
+CMR,2016,2019,weo,2016,missing,
+CMR,2017,2020,wdi,,eligible,0
+CMR,2017,2020,weo,,eligible,0
+CMR,2018,2021,wdi,,eligible,0
+CMR,2018,2021,weo,,eligible,0
+CMR,2019,2022,wdi,2022,missing,
+CMR,2019,2022,weo,2022,missing,
+CPV,2009,2012,wdi,2009 2010 2011,missing,
+CPV,2009,2012,weo,2009 2010 2011,missing,
+CPV,2010,2013,wdi,2010 2011,missing,
+CPV,2010,2013,weo,2010 2011,missing,
+CPV,2011,2014,wdi,2011,missing,
+CPV,2011,2014,weo,2011,missing,
+CPV,2012,2015,wdi,,eligible,0
+CPV,2012,2015,weo,,eligible,0
+CPV,2013,2016,wdi,,eligible,0
+CPV,2013,2016,weo,,eligible,0
+CPV,2014,2017,wdi,,eligible,0
+CPV,2014,2017,weo,,eligible,0
+CPV,2015,2018,wdi,,eligible,0
+CPV,2015,2018,weo,,eligible,0
+CPV,2016,2019,wdi,,eligible,0
+CPV,2016,2019,weo,,eligible,0
+CPV,2017,2020,wdi,,eligible,0
+CPV,2017,2020,weo,,eligible,0
+CPV,2018,2021,wdi,,eligible,0
+CPV,2018,2021,weo,,eligible,0
+CPV,2019,2022,wdi,,eligible,0
+CPV,2019,2022,weo,,eligible,0
+CRI,2009,2012,wdi,,eligible,0
+CRI,2009,2012,weo,,price,
+CRI,2010,2013,wdi,,eligible,0
+CRI,2010,2013,weo,,eligible,0
+CRI,2011,2014,wdi,,eligible,0
+CRI,2011,2014,weo,,eligible,0
+CRI,2012,2015,wdi,,eligible,1
+CRI,2012,2015,weo,,eligible,1
+CRI,2013,2016,wdi,,eligible,1
+CRI,2013,2016,weo,,eligible,1
+CRI,2014,2017,wdi,,eligible,1
+CRI,2014,2017,weo,,eligible,1
+CRI,2015,2018,wdi,,eligible,0
+CRI,2015,2018,weo,,eligible,0
+CRI,2016,2019,wdi,,eligible,0
+CRI,2016,2019,weo,,eligible,0
+CRI,2017,2020,wdi,2020,missing,
+CRI,2017,2020,weo,2020,missing,
+CRI,2018,2021,wdi,2020 2021,missing,
+CRI,2018,2021,weo,2020 2021,missing,
+CRI,2019,2022,wdi,2020 2021 2022,missing,
+CRI,2019,2022,weo,2020 2021 2022,missing,
+DOM,2009,2012,wdi,,eligible,0
+DOM,2009,2012,weo,,price,
+DOM,2010,2013,wdi,,eligible,0
+DOM,2010,2013,weo,,eligible,0
+DOM,2011,2014,wdi,,eligible,0
+DOM,2011,2014,weo,,eligible,0
+DOM,2012,2015,wdi,,eligible,0
+DOM,2012,2015,weo,,eligible,0
+DOM,2013,2016,wdi,,eligible,0
+DOM,2013,2016,weo,,eligible,0
+DOM,2014,2017,wdi,,eligible,1
+DOM,2014,2017,weo,,eligible,1
+DOM,2015,2018,wdi,,eligible,1
+DOM,2015,2018,weo,,eligible,1
+DOM,2016,2019,wdi,,eligible,1
+DOM,2016,2019,weo,,eligible,1
+DOM,2017,2020,wdi,,eligible,0
+DOM,2017,2020,weo,,eligible,0
+DOM,2018,2021,wdi,,eligible,0
+DOM,2018,2021,weo,,eligible,0
+DOM,2019,2022,wdi,,eligible,0
+DOM,2019,2022,weo,,eligible,0
+ETH,2009,2012,wdi,,eligible,0
+ETH,2009,2012,weo,,price,
+ETH,2010,2013,wdi,,eligible,0
+ETH,2010,2013,weo,,eligible,0
+ETH,2011,2014,wdi,,eligible,0
+ETH,2011,2014,weo,,eligible,0
+ETH,2012,2015,wdi,,eligible,0
+ETH,2012,2015,weo,,eligible,0
+ETH,2013,2016,wdi,2016,missing,
+ETH,2013,2016,weo,2016,missing,
+ETH,2014,2017,wdi,2016,missing,
+ETH,2014,2017,weo,2016,missing,
+ETH,2015,2018,wdi,2016,missing,
+ETH,2015,2018,weo,2016,missing,
+ETH,2016,2019,wdi,2016,missing,
+ETH,2016,2019,weo,2016,missing,
+ETH,2017,2020,wdi,,eligible,0
+ETH,2017,2020,weo,,eligible,0
+ETH,2018,2021,wdi,,eligible,0
+ETH,2018,2021,weo,,eligible,0
+ETH,2019,2022,wdi,,eligible,0
+ETH,2019,2022,weo,,eligible,0
+GEO,2009,2012,wdi,,eligible,0
+GEO,2009,2012,weo,,price,
+GEO,2010,2013,wdi,,eligible,0
+GEO,2010,2013,weo,,eligible,0
+GEO,2011,2014,wdi,,eligible,0
+GEO,2011,2014,weo,,eligible,0
+GEO,2012,2015,wdi,,eligible,1
+GEO,2012,2015,weo,,eligible,1
+GEO,2013,2016,wdi,,eligible,1
+GEO,2013,2016,weo,,eligible,1
+GEO,2014,2017,wdi,,eligible,1
+GEO,2014,2017,weo,,eligible,1
+GEO,2015,2018,wdi,,eligible,0
+GEO,2015,2018,weo,,eligible,0
+GEO,2016,2019,wdi,,eligible,0
+GEO,2016,2019,weo,,eligible,0
+GEO,2017,2020,wdi,,eligible,0
+GEO,2017,2020,weo,,eligible,0
+GEO,2018,2021,wdi,,eligible,0
+GEO,2018,2021,weo,,eligible,0
+GEO,2019,2022,wdi,,eligible,0
+GEO,2019,2022,weo,,eligible,0
+GHA,2009,2012,wdi,2009 2010 2011 2012,missing,
+GHA,2009,2012,weo,2009 2010 2011 2012,missing,
+GHA,2010,2013,wdi,2010 2011 2012 2013,missing,
+GHA,2010,2013,weo,2010 2011 2012 2013,missing,
+GHA,2011,2014,wdi,2011 2012 2013 2014,missing,
+GHA,2011,2014,weo,2011 2012 2013 2014,missing,
+GHA,2012,2015,wdi,2012 2013 2014 2015,missing,
+GHA,2012,2015,weo,2012 2013 2014 2015,missing,
+GHA,2013,2016,wdi,2013 2014 2015 2016,missing,
+GHA,2013,2016,weo,2013 2014 2015 2016,missing,
+GHA,2014,2017,wdi,2014 2015 2016,missing,
+GHA,2014,2017,weo,2014 2015 2016,missing,
+GHA,2015,2018,wdi,2015 2016,missing,
+GHA,2015,2018,weo,2015 2016,missing,
+GHA,2016,2019,wdi,2016,missing,
+GHA,2016,2019,weo,2016,missing,
+GHA,2017,2020,wdi,,eligible,0
+GHA,2017,2020,weo,,eligible,0
+GHA,2018,2021,wdi,,eligible,0
+GHA,2018,2021,weo,,eligible,0
+GHA,2019,2022,wdi,2022,missing,
+GHA,2019,2022,weo,2022,missing,
+GMB,2009,2012,wdi,2009 2010 2011 2012,missing,
+GMB,2009,2012,weo,2009 2010 2011 2012,missing,
+GMB,2010,2013,wdi,2010 2011 2012 2013,missing,
+GMB,2010,2013,weo,2010 2011 2012 2013,missing,
+GMB,2011,2014,wdi,2011 2012 2013,missing,
+GMB,2011,2014,weo,2011 2012 2013,missing,
+GMB,2012,2015,wdi,2012 2013,missing,
+GMB,2012,2015,weo,2012 2013,missing,
+GMB,2013,2016,wdi,2013,missing,
+GMB,2013,2016,weo,2013,missing,
+GMB,2014,2017,wdi,,eligible,0
+GMB,2014,2017,weo,,eligible,0
+GMB,2015,2018,wdi,,eligible,0
+GMB,2015,2018,weo,,eligible,0
+GMB,2016,2019,wdi,2019,missing,
+GMB,2016,2019,weo,2019,missing,
+GMB,2017,2020,wdi,2019 2020,missing,
+GMB,2017,2020,weo,2019 2020,missing,
+GMB,2018,2021,wdi,2019 2020 2021,missing,
+GMB,2018,2021,weo,2019 2020 2021,missing,
+GMB,2019,2022,wdi,2019 2020 2021 2022,missing,
+GMB,2019,2022,weo,2019 2020 2021 2022,missing,
+GNB,2009,2012,wdi,2009,missing,
+GNB,2009,2012,weo,2009,missing,
+GNB,2010,2013,wdi,,eligible,0
+GNB,2010,2013,weo,,eligible,0
+GNB,2011,2014,wdi,,eligible,0
+GNB,2011,2014,weo,,eligible,0
+GNB,2012,2015,wdi,,eligible,0
+GNB,2012,2015,weo,,eligible,0
+GNB,2013,2016,wdi,,eligible,0
+GNB,2013,2016,weo,,eligible,0
+GNB,2014,2017,wdi,,eligible,0
+GNB,2014,2017,weo,,eligible,0
+GNB,2015,2018,wdi,,eligible,0
+GNB,2015,2018,weo,,eligible,0
+GNB,2016,2019,wdi,,eligible,0
+GNB,2016,2019,weo,,eligible,0
+GNB,2017,2020,wdi,,eligible,0
+GNB,2017,2020,weo,,eligible,0
+GNB,2018,2021,wdi,,eligible,0
+GNB,2018,2021,weo,,eligible,0
+GNB,2019,2022,wdi,,eligible,0
+GNB,2019,2022,weo,,eligible,0
+GTM,2009,2012,wdi,,eligible,0
+GTM,2009,2012,weo,,price,
+GTM,2010,2013,wdi,,eligible,0
+GTM,2010,2013,weo,,eligible,0
+GTM,2011,2014,wdi,,eligible,0
+GTM,2011,2014,weo,,eligible,0
+GTM,2012,2015,wdi,,eligible,0
+GTM,2012,2015,weo,,eligible,0
+GTM,2013,2016,wdi,,eligible,0
+GTM,2013,2016,weo,,eligible,0
+GTM,2014,2017,wdi,,eligible,0
+GTM,2014,2017,weo,,eligible,0
+GTM,2015,2018,wdi,,eligible,0
+GTM,2015,2018,weo,,eligible,0
+GTM,2016,2019,wdi,,eligible,0
+GTM,2016,2019,weo,,eligible,0
+GTM,2017,2020,wdi,,eligible,0
+GTM,2017,2020,weo,,eligible,0
+GTM,2018,2021,wdi,,eligible,0
+GTM,2018,2021,weo,,eligible,0
+GTM,2019,2022,wdi,,eligible,0
+GTM,2019,2022,weo,,eligible,0
+HND,2009,2012,wdi,2009 2010 2011 2012,missing,
+HND,2009,2012,weo,2009 2010 2011 2012,missing,
+HND,2010,2013,wdi,2010 2011 2012 2013,missing,
+HND,2010,2013,weo,2010 2011 2012 2013,missing,
+HND,2011,2014,wdi,2011 2012 2013 2014,missing,
+HND,2011,2014,weo,2011 2012 2013 2014,missing,
+HND,2012,2015,wdi,2012 2013 2014 2015,missing,
+HND,2012,2015,weo,2012 2013 2014 2015,missing,
+HND,2013,2016,wdi,2013 2014 2015,missing,
+HND,2013,2016,weo,2013 2014 2015,missing,
+HND,2014,2017,wdi,2014 2015,missing,
+HND,2014,2017,weo,2014 2015,missing,
+HND,2015,2018,wdi,2015,missing,
+HND,2015,2018,weo,2015,missing,
+HND,2016,2019,wdi,,eligible,0
+HND,2016,2019,weo,,eligible,0
+HND,2017,2020,wdi,,eligible,0
+HND,2017,2020,weo,,eligible,0
+HND,2018,2021,wdi,,eligible,0
+HND,2018,2021,weo,,eligible,0
+HND,2019,2022,wdi,,eligible,0
+HND,2019,2022,weo,,eligible,0
+HRV,2009,2012,wdi,2009 2010 2011 2012,missing,
+HRV,2009,2012,weo,2009 2010 2011 2012,missing,
+HRV,2010,2013,wdi,2010 2011 2012 2013,missing,
+HRV,2010,2013,weo,2010 2011 2012 2013,missing,
+HRV,2011,2014,wdi,2011 2012 2013 2014,missing,
+HRV,2011,2014,weo,2011 2012 2013 2014,missing,
+HRV,2012,2015,wdi,2012 2013 2014 2015,missing,
+HRV,2012,2015,weo,2012 2013 2014 2015,missing,
+HRV,2013,2016,wdi,2013 2014 2015,missing,
+HRV,2013,2016,weo,2013 2014 2015,missing,
+HRV,2014,2017,wdi,2014 2015,missing,
+HRV,2014,2017,weo,2014 2015,missing,
+HRV,2015,2018,wdi,2015,missing,
+HRV,2015,2018,weo,2015,missing,
+HRV,2016,2019,wdi,,eligible,0
+HRV,2016,2019,weo,,eligible,0
+HRV,2017,2020,wdi,,eligible,0
+HRV,2017,2020,weo,,eligible,0
+HRV,2018,2021,wdi,,eligible,0
+HRV,2018,2021,weo,,eligible,0
+HRV,2019,2022,wdi,,eligible,0
+HRV,2019,2022,weo,,eligible,0
+JAM,2009,2012,wdi,2009 2010 2011 2012,missing,
+JAM,2009,2012,weo,2009 2010 2011 2012,missing,
+JAM,2010,2013,wdi,2010 2011 2012 2013,missing,
+JAM,2010,2013,weo,2010 2011 2012 2013,missing,
+JAM,2011,2014,wdi,2011 2012 2013 2014,missing,
+JAM,2011,2014,weo,2011 2012 2013 2014,missing,
+JAM,2012,2015,wdi,2012 2013 2014 2015,missing,
+JAM,2012,2015,weo,2012 2013 2014 2015,missing,
+JAM,2013,2016,wdi,2013 2014 2015 2016,missing,
+JAM,2013,2016,weo,2013 2014 2015 2016,missing,
+JAM,2014,2017,wdi,2014 2015 2016 2017,missing,
+JAM,2014,2017,weo,2014 2015 2016 2017,missing,
+JAM,2015,2018,wdi,2015 2016 2017 2018,missing,
+JAM,2015,2018,weo,2015 2016 2017 2018,missing,
+JAM,2016,2019,wdi,2016 2017 2018 2019,missing,
+JAM,2016,2019,weo,2016 2017 2018 2019,missing,
+JAM,2017,2020,wdi,2017 2018 2019 2020,missing,
+JAM,2017,2020,weo,2017 2018 2019 2020,missing,
+JAM,2018,2021,wdi,2018 2019 2020,missing,
+JAM,2018,2021,weo,2018 2019 2020,missing,
+JAM,2019,2022,wdi,2019 2020,missing,
+JAM,2019,2022,weo,2019 2020,missing,
+KEN,2009,2012,wdi,2009 2010 2011 2012,missing,
+KEN,2009,2012,weo,2009 2010 2011 2012,missing,
+KEN,2010,2013,wdi,2010 2011 2012 2013,missing,
+KEN,2010,2013,weo,2010 2011 2012 2013,missing,
+KEN,2011,2014,wdi,2011 2012 2013 2014,missing,
+KEN,2011,2014,weo,2011 2012 2013 2014,missing,
+KEN,2012,2015,wdi,2012 2013 2014,missing,
+KEN,2012,2015,weo,2012 2013 2014,missing,
+KEN,2013,2016,wdi,2013 2014,missing,
+KEN,2013,2016,weo,2013 2014,missing,
+KEN,2014,2017,wdi,2014,missing,
+KEN,2014,2017,weo,2014,missing,
+KEN,2015,2018,wdi,,eligible,0
+KEN,2015,2018,weo,,eligible,0
+KEN,2016,2019,wdi,,eligible,0
+KEN,2016,2019,weo,,eligible,0
+KEN,2017,2020,wdi,,eligible,0
+KEN,2017,2020,weo,,eligible,0
+KEN,2018,2021,wdi,,eligible,0
+KEN,2018,2021,weo,,eligible,0
+KEN,2019,2022,wdi,,eligible,0
+KEN,2019,2022,weo,,eligible,0
+KGZ,2009,2012,wdi,2012,missing,
+KGZ,2009,2012,weo,2012,missing,
+KGZ,2010,2013,wdi,2012 2013,missing,
+KGZ,2010,2013,weo,2012 2013,missing,
+KGZ,2011,2014,wdi,2012 2013 2014,missing,
+KGZ,2011,2014,weo,2012 2013 2014,missing,
+KGZ,2012,2015,wdi,2012 2013 2014 2015,missing,
+KGZ,2012,2015,weo,2012 2013 2014 2015,missing,
+KGZ,2013,2016,wdi,2013 2014 2015 2016,missing,
+KGZ,2013,2016,weo,2013 2014 2015 2016,missing,
+KGZ,2014,2017,wdi,2014 2015 2016 2017,missing,
+KGZ,2014,2017,weo,2014 2015 2016 2017,missing,
+KGZ,2015,2018,wdi,2015 2016 2017 2018,missing,
+KGZ,2015,2018,weo,2015 2016 2017 2018,missing,
+KGZ,2016,2019,wdi,2016 2017 2018 2019,missing,
+KGZ,2016,2019,weo,2016 2017 2018 2019,missing,
+KGZ,2017,2020,wdi,2017 2018 2019 2020,missing,
+KGZ,2017,2020,weo,2017 2018 2019 2020,missing,
+KGZ,2018,2021,wdi,2018 2019 2020 2021,missing,
+KGZ,2018,2021,weo,2018 2019 2020 2021,missing,
+KGZ,2019,2022,wdi,2019 2020 2021 2022,missing,
+KGZ,2019,2022,weo,2019 2020 2021 2022,missing,
+LBN,2009,2012,wdi,2009,missing,
+LBN,2009,2012,weo,2009,missing,
+LBN,2010,2013,wdi,,eligible,0
+LBN,2010,2013,weo,,eligible,0
+LBN,2011,2014,wdi,,eligible,0
+LBN,2011,2014,weo,,eligible,0
+LBN,2012,2015,wdi,,eligible,0
+LBN,2012,2015,weo,,eligible,0
+LBN,2013,2016,wdi,,eligible,0
+LBN,2013,2016,weo,,eligible,0
+LBN,2014,2017,wdi,,eligible,0
+LBN,2014,2017,weo,,eligible,0
+LBN,2015,2018,wdi,,eligible,0
+LBN,2015,2018,weo,,eligible,0
+LBN,2016,2019,wdi,2019,missing,
+LBN,2016,2019,weo,2019,missing,
+LBN,2017,2020,wdi,2019 2020,missing,
+LBN,2017,2020,weo,2019 2020,missing,
+LBN,2018,2021,wdi,2019 2020 2021,missing,
+LBN,2018,2021,weo,2019 2020 2021,missing,
+LBN,2019,2022,wdi,2019 2020 2021 2022,missing,
+LBN,2019,2022,weo,2019 2020 2021 2022,missing,
+LCA,2009,2012,wdi,2009 2010 2011 2012,missing,
+LCA,2009,2012,weo,2009 2010 2011 2012,missing,
+LCA,2010,2013,wdi,2010 2011 2012 2013,missing,
+LCA,2010,2013,weo,2010 2011 2012 2013,missing,
+LCA,2011,2014,wdi,2011 2012 2013 2014,missing,
+LCA,2011,2014,weo,2011 2012 2013 2014,missing,
+LCA,2012,2015,wdi,2012 2013 2014,missing,
+LCA,2012,2015,weo,2012 2013 2014,missing,
+LCA,2013,2016,wdi,2013 2014 2016,missing,
+LCA,2013,2016,weo,2013 2014 2016,missing,
+LCA,2014,2017,wdi,2014 2016 2017,missing,
+LCA,2014,2017,weo,2014 2016 2017,missing,
+LCA,2015,2018,wdi,2016 2017 2018,missing,
+LCA,2015,2018,weo,2016 2017 2018,missing,
+LCA,2016,2019,wdi,2016 2017 2018 2019,missing,
+LCA,2016,2019,weo,2016 2017 2018 2019,missing,
+LCA,2017,2020,wdi,2017 2018 2019 2020,missing,
+LCA,2017,2020,weo,2017 2018 2019 2020,missing,
+LCA,2018,2021,wdi,2018 2019 2020 2021,missing,
+LCA,2018,2021,weo,2018 2019 2020 2021,missing,
+LCA,2019,2022,wdi,2019 2020 2021 2022,missing,
+LCA,2019,2022,weo,2019 2020 2021 2022,missing,
+LSO,2009,2012,wdi,2009 2010,missing,
+LSO,2009,2012,weo,2009 2010,missing,
+LSO,2010,2013,wdi,2010,missing,
+LSO,2010,2013,weo,2010,missing,
+LSO,2011,2014,wdi,,eligible,0
+LSO,2011,2014,weo,,eligible,0
+LSO,2012,2015,wdi,,eligible,0
+LSO,2012,2015,weo,,eligible,0
+LSO,2013,2016,wdi,,eligible,0
+LSO,2013,2016,weo,,eligible,0
+LSO,2014,2017,wdi,,eligible,0
+LSO,2014,2017,weo,,eligible,0
+LSO,2015,2018,wdi,,eligible,0
+LSO,2015,2018,weo,,eligible,0
+LSO,2016,2019,wdi,,eligible,0
+LSO,2016,2019,weo,,eligible,0
+LSO,2017,2020,wdi,,eligible,0
+LSO,2017,2020,weo,,eligible,0
+LSO,2018,2021,wdi,,eligible,0
+LSO,2018,2021,weo,,eligible,0
+LSO,2019,2022,wdi,,eligible,0
+LSO,2019,2022,weo,,eligible,0
+MDG,2009,2012,wdi,2009 2010 2011 2012,missing,
+MDG,2009,2012,weo,2009 2010 2011 2012,missing,
+MDG,2010,2013,wdi,2010 2011 2012 2013,missing,
+MDG,2010,2013,weo,2010 2011 2012 2013,missing,
+MDG,2011,2014,wdi,2011 2012 2013 2014,missing,
+MDG,2011,2014,weo,2011 2012 2013 2014,missing,
+MDG,2012,2015,wdi,2012 2013 2014 2015,missing,
+MDG,2012,2015,weo,2012 2013 2014 2015,missing,
+MDG,2013,2016,wdi,2013 2014 2015 2016,missing,
+MDG,2013,2016,weo,2013 2014 2015 2016,missing,
+MDG,2014,2017,wdi,2014 2015 2016,missing,
+MDG,2014,2017,weo,2014 2015 2016,missing,
+MDG,2015,2018,wdi,2015 2016,missing,
+MDG,2015,2018,weo,2015 2016,missing,
+MDG,2016,2019,wdi,2016,missing,
+MDG,2016,2019,weo,2016,missing,
+MDG,2017,2020,wdi,,eligible,0
+MDG,2017,2020,weo,,eligible,0
+MDG,2018,2021,wdi,2021,missing,
+MDG,2018,2021,weo,2021,missing,
+MDG,2019,2022,wdi,2021 2022,missing,
+MDG,2019,2022,weo,2021 2022,missing,
+MDV,2009,2012,wdi,2009 2010 2011 2012,missing,
+MDV,2009,2012,weo,2009 2010 2011 2012,missing,
+MDV,2010,2013,wdi,2010 2011 2012 2013,missing,
+MDV,2010,2013,weo,2010 2011 2012 2013,missing,
+MDV,2011,2014,wdi,2011 2012 2013 2014,missing,
+MDV,2011,2014,weo,2011 2012 2013 2014,missing,
+MDV,2012,2015,wdi,2012 2013 2014 2015,missing,
+MDV,2012,2015,weo,2012 2013 2014 2015,missing,
+MDV,2013,2016,wdi,2013 2014 2015 2016,missing,
+MDV,2013,2016,weo,2013 2014 2015 2016,missing,
+MDV,2014,2017,wdi,2014 2015 2016,missing,
+MDV,2014,2017,weo,2014 2015 2016,missing,
+MDV,2015,2018,wdi,2015 2016,missing,
+MDV,2015,2018,weo,2015 2016,missing,
+MDV,2016,2019,wdi,2016,missing,
+MDV,2016,2019,weo,2016,missing,
+MDV,2017,2020,wdi,,eligible,0
+MDV,2017,2020,weo,,eligible,0
+MDV,2018,2021,wdi,,eligible,0
+MDV,2018,2021,weo,,eligible,0
+MDV,2019,2022,wdi,,eligible,0
+MDV,2019,2022,weo,,eligible,0
+MKD,2009,2012,wdi,2009 2010,missing,
+MKD,2009,2012,weo,2009 2010,missing,
+MKD,2010,2013,wdi,2010,missing,
+MKD,2010,2013,weo,2010,missing,
+MKD,2011,2014,wdi,,eligible,0
+MKD,2011,2014,weo,,eligible,0
+MKD,2012,2015,wdi,,eligible,0
+MKD,2012,2015,weo,,eligible,0
+MKD,2013,2016,wdi,,eligible,0
+MKD,2013,2016,weo,,eligible,0
+MKD,2014,2017,wdi,,eligible,0
+MKD,2014,2017,weo,,eligible,0
+MKD,2015,2018,wdi,,eligible,0
+MKD,2015,2018,weo,,eligible,0
+MKD,2016,2019,wdi,,eligible,0
+MKD,2016,2019,weo,,eligible,0
+MKD,2017,2020,wdi,,eligible,0
+MKD,2017,2020,weo,,eligible,0
+MKD,2018,2021,wdi,,eligible,0
+MKD,2018,2021,weo,,eligible,0
+MKD,2019,2022,wdi,,eligible,0
+MKD,2019,2022,weo,,eligible,0
+MLI,2009,2012,wdi,,eligible,0
+MLI,2009,2012,weo,,price,
+MLI,2010,2013,wdi,,eligible,0
+MLI,2010,2013,weo,,eligible,0
+MLI,2011,2014,wdi,,eligible,0
+MLI,2011,2014,weo,,eligible,0
+MLI,2012,2015,wdi,,eligible,0
+MLI,2012,2015,weo,,eligible,0
+MLI,2013,2016,wdi,,eligible,0
+MLI,2013,2016,weo,,eligible,0
+MLI,2014,2017,wdi,,eligible,0
+MLI,2014,2017,weo,,eligible,0
+MLI,2015,2018,wdi,,eligible,0
+MLI,2015,2018,weo,,eligible,0
+MLI,2016,2019,wdi,2019,missing,
+MLI,2016,2019,weo,2019,missing,
+MLI,2017,2020,wdi,2019 2020,missing,
+MLI,2017,2020,weo,2019 2020,missing,
+MLI,2018,2021,wdi,2019 2020 2021,missing,
+MLI,2018,2021,weo,2019 2020 2021,missing,
+MLI,2019,2022,wdi,2019 2020 2021 2022,missing,
+MLI,2019,2022,weo,2019 2020 2021 2022,missing,
+MOZ,2009,2012,wdi,,eligible,0
+MOZ,2009,2012,weo,,price,
+MOZ,2010,2013,wdi,,eligible,0
+MOZ,2010,2013,weo,,eligible,0
+MOZ,2011,2014,wdi,,eligible,0
+MOZ,2011,2014,weo,,eligible,0
+MOZ,2012,2015,wdi,,eligible,0
+MOZ,2012,2015,weo,,eligible,0
+MOZ,2013,2016,wdi,,eligible,0
+MOZ,2013,2016,weo,,eligible,0
+MOZ,2014,2017,wdi,,eligible,0
+MOZ,2014,2017,weo,,eligible,0
+MOZ,2015,2018,wdi,2018,missing,
+MOZ,2015,2018,weo,2018,missing,
+MOZ,2016,2019,wdi,2018 2019,missing,
+MOZ,2016,2019,weo,2018 2019,missing,
+MOZ,2017,2020,wdi,2018 2019 2020,missing,
+MOZ,2017,2020,weo,2018 2019 2020,missing,
+MOZ,2018,2021,wdi,2018 2019 2020 2021,missing,
+MOZ,2018,2021,weo,2018 2019 2020 2021,missing,
+MOZ,2019,2022,wdi,2019 2020 2021 2022,missing,
+MOZ,2019,2022,weo,2019 2020 2021 2022,missing,
+MRT,2009,2012,wdi,2009,missing,
+MRT,2009,2012,weo,2009,missing,
+MRT,2010,2013,wdi,,eligible,0
+MRT,2010,2013,weo,,eligible,0
+MRT,2011,2014,wdi,,eligible,0
+MRT,2011,2014,weo,,eligible,0
+MRT,2012,2015,wdi,,eligible,0
+MRT,2012,2015,weo,,eligible,0
+MRT,2013,2016,wdi,,eligible,0
+MRT,2013,2016,weo,,eligible,0
+MRT,2014,2017,wdi,,eligible,0
+MRT,2014,2017,weo,,eligible,0
+MRT,2015,2018,wdi,,eligible,0
+MRT,2015,2018,weo,,eligible,0
+MRT,2016,2019,wdi,,eligible,0
+MRT,2016,2019,weo,,eligible,0
+MRT,2017,2020,wdi,,eligible,0
+MRT,2017,2020,weo,,eligible,0
+MRT,2018,2021,wdi,,eligible,0
+MRT,2018,2021,weo,,eligible,0
+MRT,2019,2022,wdi,,eligible,0
+MRT,2019,2022,weo,,eligible,0
+MWI,2009,2012,wdi,2009 2010 2011 2012,missing,
+MWI,2009,2012,weo,2009 2010 2011 2012,missing,
+MWI,2010,2013,wdi,2010 2011 2012,missing,
+MWI,2010,2013,weo,2010 2011 2012,missing,
+MWI,2011,2014,wdi,2011 2012 2014,missing,
+MWI,2011,2014,weo,2011 2012 2014,missing,
+MWI,2012,2015,wdi,2012 2014,missing,
+MWI,2012,2015,weo,2012 2014,missing,
+MWI,2013,2016,wdi,2014,missing,
+MWI,2013,2016,weo,2014,missing,
+MWI,2014,2017,wdi,2014,missing,
+MWI,2014,2017,weo,2014,missing,
+MWI,2015,2018,wdi,,eligible,0
+MWI,2015,2018,weo,,eligible,0
+MWI,2016,2019,wdi,2019,missing,
+MWI,2016,2019,weo,2019,missing,
+MWI,2017,2020,wdi,2019 2020,missing,
+MWI,2017,2020,weo,2019 2020,missing,
+MWI,2018,2021,wdi,2019 2020 2021,missing,
+MWI,2018,2021,weo,2019 2020 2021,missing,
+MWI,2019,2022,wdi,2019 2020 2021 2022,missing,
+MWI,2019,2022,weo,2019 2020 2021 2022,missing,
+NER,2009,2012,wdi,,eligible,0
+NER,2009,2012,weo,,price,
+NER,2010,2013,wdi,,eligible,0
+NER,2010,2013,weo,,eligible,0
+NER,2011,2014,wdi,,eligible,0
+NER,2011,2014,weo,,eligible,0
+NER,2012,2015,wdi,,eligible,0
+NER,2012,2015,weo,,eligible,0
+NER,2013,2016,wdi,,eligible,0
+NER,2013,2016,weo,,eligible,0
+NER,2014,2017,wdi,,eligible,0
+NER,2014,2017,weo,,eligible,0
+NER,2015,2018,wdi,2018,missing,
+NER,2015,2018,weo,2018,missing,
+NER,2016,2019,wdi,2018 2019,missing,
+NER,2016,2019,weo,2018 2019,missing,
+NER,2017,2020,wdi,2018 2019 2020,missing,
+NER,2017,2020,weo,2018 2019 2020,missing,
+NER,2018,2021,wdi,2018 2019 2020 2021,missing,
+NER,2018,2021,weo,2018 2019 2020 2021,missing,
+NER,2019,2022,wdi,2019 2020 2021 2022,missing,
+NER,2019,2022,weo,2019 2020 2021 2022,missing,
+NIC,2009,2012,wdi,2009,missing,
+NIC,2009,2012,weo,2009,missing,
+NIC,2010,2013,wdi,,eligible,0
+NIC,2010,2013,weo,,eligible,0
+NIC,2011,2014,wdi,,eligible,0
+NIC,2011,2014,weo,,eligible,0
+NIC,2012,2015,wdi,,eligible,0
+NIC,2012,2015,weo,,eligible,0
+NIC,2013,2016,wdi,,eligible,0
+NIC,2013,2016,weo,,eligible,0
+NIC,2014,2017,wdi,,eligible,0
+NIC,2014,2017,weo,,eligible,0
+NIC,2015,2018,wdi,,eligible,0
+NIC,2015,2018,weo,,eligible,0
+NIC,2016,2019,wdi,,eligible,0
+NIC,2016,2019,weo,,eligible,0
+NIC,2017,2020,wdi,,eligible,0
+NIC,2017,2020,weo,,eligible,0
+NIC,2018,2021,wdi,2021,missing,
+NIC,2018,2021,weo,2021,missing,
+NIC,2019,2022,wdi,2021 2022,missing,
+NIC,2019,2022,weo,2021 2022,missing,
+PLW,2009,2012,wdi,2009 2010 2011,missing,
+PLW,2009,2012,weo,2009 2010 2011,missing,
+PLW,2010,2013,wdi,2010 2011,missing,
+PLW,2010,2013,weo,2010 2011,missing,
+PLW,2011,2014,wdi,2011,missing,
+PLW,2011,2014,weo,2011,missing,
+PLW,2012,2015,wdi,,eligible,0
+PLW,2012,2015,weo,,eligible,0
+PLW,2013,2016,wdi,,eligible,0
+PLW,2013,2016,weo,,eligible,0
+PLW,2014,2017,wdi,,eligible,0
+PLW,2014,2017,weo,,eligible,0
+PLW,2015,2018,wdi,,eligible,0
+PLW,2015,2018,weo,,eligible,0
+PLW,2016,2019,wdi,,eligible,0
+PLW,2016,2019,weo,,eligible,0
+PLW,2017,2020,wdi,,eligible,0
+PLW,2017,2020,weo,,eligible,0
+PLW,2018,2021,wdi,,eligible,0
+PLW,2018,2021,weo,,eligible,0
+PLW,2019,2022,wdi,2022,missing,
+PLW,2019,2022,weo,2022,missing,
+PNG,2009,2012,wdi,2009 2010 2011,missing,
+PNG,2009,2012,weo,2009 2010 2011,missing,
+PNG,2010,2013,wdi,2010 2011,missing,
+PNG,2010,2013,weo,2010 2011,missing,
+PNG,2011,2014,wdi,2011,missing,
+PNG,2011,2014,weo,2011,missing,
+PNG,2012,2015,wdi,,eligible,0
+PNG,2012,2015,weo,,eligible,0
+PNG,2013,2016,wdi,,eligible,0
+PNG,2013,2016,weo,,eligible,0
+PNG,2014,2017,wdi,,eligible,0
+PNG,2014,2017,weo,,eligible,0
+PNG,2015,2018,wdi,,eligible,0
+PNG,2015,2018,weo,,eligible,0
+PNG,2016,2019,wdi,,eligible,0
+PNG,2016,2019,weo,,eligible,0
+PNG,2017,2020,wdi,,eligible,0
+PNG,2017,2020,weo,,eligible,0
+PNG,2018,2021,wdi,,eligible,0
+PNG,2018,2021,weo,,eligible,0
+PNG,2019,2022,wdi,,eligible,0
+PNG,2019,2022,weo,,eligible,0
+POL,2009,2012,wdi,,eligible,0
+POL,2009,2012,weo,,price,
+POL,2010,2013,wdi,,eligible,0
+POL,2010,2013,weo,,eligible,0
+POL,2011,2014,wdi,,eligible,0
+POL,2011,2014,weo,,eligible,0
+POL,2012,2015,wdi,,eligible,0
+POL,2012,2015,weo,,eligible,0
+POL,2013,2016,wdi,,eligible,0
+POL,2013,2016,weo,,eligible,0
+POL,2014,2017,wdi,,eligible,0
+POL,2014,2017,weo,,eligible,0
+POL,2015,2018,wdi,,eligible,0
+POL,2015,2018,weo,,eligible,0
+POL,2016,2019,wdi,,eligible,0
+POL,2016,2019,weo,,eligible,0
+POL,2017,2020,wdi,,eligible,0
+POL,2017,2020,weo,,eligible,0
+POL,2018,2021,wdi,,eligible,0
+POL,2018,2021,weo,,eligible,0
+POL,2019,2022,wdi,,eligible,0
+POL,2019,2022,weo,,eligible,0
+PRY,2009,2012,wdi,,eligible,0
+PRY,2009,2012,weo,,price,
+PRY,2010,2013,wdi,,eligible,0
+PRY,2010,2013,weo,,eligible,0
+PRY,2011,2014,wdi,,eligible,0
+PRY,2011,2014,weo,,eligible,0
+PRY,2012,2015,wdi,,eligible,0
+PRY,2012,2015,weo,,eligible,0
+PRY,2013,2016,wdi,,eligible,0
+PRY,2013,2016,weo,,eligible,0
+PRY,2014,2017,wdi,,eligible,0
+PRY,2014,2017,weo,,eligible,0
+PRY,2015,2018,wdi,,eligible,0
+PRY,2015,2018,weo,,eligible,0
+PRY,2016,2019,wdi,,eligible,0
+PRY,2016,2019,weo,,eligible,0
+PRY,2017,2020,wdi,,eligible,0
+PRY,2017,2020,weo,,eligible,0
+PRY,2018,2021,wdi,,eligible,0
+PRY,2018,2021,weo,,eligible,0
+PRY,2019,2022,wdi,,eligible,0
+PRY,2019,2022,weo,,eligible,0
+ROU,2009,2012,wdi,,eligible,0
+ROU,2009,2012,weo,,price,
+ROU,2010,2013,wdi,,eligible,0
+ROU,2010,2013,weo,,eligible,0
+ROU,2011,2014,wdi,2014,missing,
+ROU,2011,2014,weo,2014,missing,
+ROU,2012,2015,wdi,2014 2015,missing,
+ROU,2012,2015,weo,2014 2015,missing,
+ROU,2013,2016,wdi,2014 2015 2016,missing,
+ROU,2013,2016,weo,2014 2015 2016,missing,
+ROU,2014,2017,wdi,2014 2015 2016 2017,missing,
+ROU,2014,2017,weo,2014 2015 2016 2017,missing,
+ROU,2015,2018,wdi,2015 2016 2017 2018,missing,
+ROU,2015,2018,weo,2015 2016 2017 2018,missing,
+ROU,2016,2019,wdi,2016 2017 2018 2019,missing,
+ROU,2016,2019,weo,2016 2017 2018 2019,missing,
+ROU,2017,2020,wdi,2017 2018 2019 2020,missing,
+ROU,2017,2020,weo,2017 2018 2019 2020,missing,
+ROU,2018,2021,wdi,2018 2019 2020 2021,missing,
+ROU,2018,2021,weo,2018 2019 2020 2021,missing,
+ROU,2019,2022,wdi,2019 2020 2021 2022,missing,
+ROU,2019,2022,weo,2019 2020 2021 2022,missing,
+RWA,2009,2012,wdi,2009 2010 2011 2012,missing,
+RWA,2009,2012,weo,2009 2010 2011 2012,missing,
+RWA,2010,2013,wdi,2010 2011 2012 2013,missing,
+RWA,2010,2013,weo,2010 2011 2012 2013,missing,
+RWA,2011,2014,wdi,2011 2012 2013 2014,missing,
+RWA,2011,2014,weo,2011 2012 2013 2014,missing,
+RWA,2012,2015,wdi,2012 2013 2014 2015,missing,
+RWA,2012,2015,weo,2012 2013 2014 2015,missing,
+RWA,2013,2016,wdi,2013 2014 2015 2016,missing,
+RWA,2013,2016,weo,2013 2014 2015 2016,missing,
+RWA,2014,2017,wdi,2014 2015 2016,missing,
+RWA,2014,2017,weo,2014 2015 2016,missing,
+RWA,2015,2018,wdi,2015 2016,missing,
+RWA,2015,2018,weo,2015 2016,missing,
+RWA,2016,2019,wdi,2016,missing,
+RWA,2016,2019,weo,2016,missing,
+RWA,2017,2020,wdi,,eligible,0
+RWA,2017,2020,weo,,eligible,0
+RWA,2018,2021,wdi,,eligible,0
+RWA,2018,2021,weo,,eligible,0
+RWA,2019,2022,wdi,2022,missing,
+RWA,2019,2022,weo,2022,missing,
+SLB,2009,2012,wdi,,eligible,0
+SLB,2009,2012,weo,,price,
+SLB,2010,2013,wdi,,eligible,0
+SLB,2010,2013,weo,,eligible,0
+SLB,2011,2014,wdi,,eligible,0
+SLB,2011,2014,weo,,eligible,0
+SLB,2012,2015,wdi,,eligible,0
+SLB,2012,2015,weo,,eligible,0
+SLB,2013,2016,wdi,,eligible,0
+SLB,2013,2016,weo,,eligible,0
+SLB,2014,2017,wdi,,eligible,0
+SLB,2014,2017,weo,,eligible,0
+SLB,2015,2018,wdi,,eligible,0
+SLB,2015,2018,weo,,eligible,0
+SLB,2016,2019,wdi,,eligible,0
+SLB,2016,2019,weo,,eligible,0
+SLB,2017,2020,wdi,,eligible,0
+SLB,2017,2020,weo,,eligible,0
+SLB,2018,2021,wdi,,eligible,0
+SLB,2018,2021,weo,,eligible,0
+SLB,2019,2022,wdi,2022,missing,
+SLB,2019,2022,weo,2022,missing,
+STP,2009,2012,wdi,,STP,
+STP,2009,2012,weo,,STP,
+STP,2010,2013,wdi,,STP,
+STP,2010,2013,weo,,STP,
+STP,2011,2014,wdi,,STP,
+STP,2011,2014,weo,,STP,
+STP,2012,2015,wdi,,STP,
+STP,2012,2015,weo,,STP,
+STP,2013,2016,wdi,,STP,
+STP,2013,2016,weo,,STP,
+STP,2014,2017,wdi,,STP,
+STP,2014,2017,weo,,STP,
+STP,2015,2018,wdi,,STP,
+STP,2015,2018,weo,,STP,
+STP,2016,2019,wdi,,STP,
+STP,2016,2019,weo,,STP,
+STP,2017,2020,wdi,,STP,
+STP,2017,2020,weo,,STP,
+STP,2018,2021,wdi,2021,STP,
+STP,2018,2021,weo,2021,STP,
+STP,2019,2022,wdi,2021 2022,STP,
+STP,2019,2022,weo,2021 2022,STP,
+SWZ,2009,2012,wdi,2009 2010 2011 2012,missing,
+SWZ,2009,2012,weo,2009 2010 2011 2012,missing,
+SWZ,2010,2013,wdi,2010 2011 2012 2013,missing,
+SWZ,2010,2013,weo,2010 2011 2012 2013,missing,
+SWZ,2011,2014,wdi,2011 2012 2013 2014,missing,
+SWZ,2011,2014,weo,2011 2012 2013 2014,missing,
+SWZ,2012,2015,wdi,2012 2013 2014 2015,missing,
+SWZ,2012,2015,weo,2012 2013 2014 2015,missing,
+SWZ,2013,2016,wdi,2013 2014 2015,missing,
+SWZ,2013,2016,weo,2013 2014 2015,missing,
+SWZ,2014,2017,wdi,2014 2015,missing,
+SWZ,2014,2017,weo,2014 2015,missing,
+SWZ,2015,2018,wdi,2015,missing,
+SWZ,2015,2018,weo,2015,missing,
+SWZ,2016,2019,wdi,,eligible,0
+SWZ,2016,2019,weo,,eligible,0
+SWZ,2017,2020,wdi,,eligible,0
+SWZ,2017,2020,weo,,eligible,0
+SWZ,2018,2021,wdi,,eligible,0
+SWZ,2018,2021,weo,,eligible,0
+SWZ,2019,2022,wdi,,eligible,0
+SWZ,2019,2022,weo,,eligible,0
+SYC,2009,2012,wdi,,eligible,0
+SYC,2009,2012,weo,,price,
+SYC,2010,2013,wdi,,eligible,0
+SYC,2010,2013,weo,,eligible,0
+SYC,2011,2014,wdi,2014,missing,
+SYC,2011,2014,weo,2014,missing,
+SYC,2012,2015,wdi,2014,missing,
+SYC,2012,2015,weo,2014,missing,
+SYC,2013,2016,wdi,2014,missing,
+SYC,2013,2016,weo,2014,missing,
+SYC,2014,2017,wdi,2014,missing,
+SYC,2014,2017,weo,2014,missing,
+SYC,2015,2018,wdi,,eligible,0
+SYC,2015,2018,weo,,eligible,0
+SYC,2016,2019,wdi,,eligible,0
+SYC,2016,2019,weo,,eligible,0
+SYC,2017,2020,wdi,,eligible,0
+SYC,2017,2020,weo,,eligible,0
+SYC,2018,2021,wdi,,eligible,0
+SYC,2018,2021,weo,,eligible,0
+SYC,2019,2022,wdi,,eligible,0
+SYC,2019,2022,weo,,eligible,0
+TLS,2009,2012,wdi,,eligible,0
+TLS,2009,2012,weo,,price,
+TLS,2010,2013,wdi,,eligible,0
+TLS,2010,2013,weo,,eligible,0
+TLS,2011,2014,wdi,,eligible,0
+TLS,2011,2014,weo,,eligible,0
+TLS,2012,2015,wdi,,eligible,0
+TLS,2012,2015,weo,,eligible,0
+TLS,2013,2016,wdi,,eligible,0
+TLS,2013,2016,weo,,eligible,0
+TLS,2014,2017,wdi,,eligible,1
+TLS,2014,2017,weo,,eligible,1
+TLS,2015,2018,wdi,,eligible,1
+TLS,2015,2018,weo,,eligible,1
+TLS,2016,2019,wdi,,eligible,1
+TLS,2016,2019,weo,,eligible,1
+TLS,2017,2020,wdi,,eligible,0
+TLS,2017,2020,weo,,eligible,0
+TLS,2018,2021,wdi,,eligible,0
+TLS,2018,2021,weo,,eligible,0
+TLS,2019,2022,wdi,,eligible,0
+TLS,2019,2022,weo,,eligible,0
+TON,2009,2012,wdi,2009 2010 2011,missing,
+TON,2009,2012,weo,2009 2010 2011,missing,
+TON,2010,2013,wdi,2010 2011,missing,
+TON,2010,2013,weo,2010 2011,missing,
+TON,2011,2014,wdi,2011,missing,
+TON,2011,2014,weo,2011,missing,
+TON,2012,2015,wdi,,eligible,0
+TON,2012,2015,weo,,eligible,0
+TON,2013,2016,wdi,,eligible,0
+TON,2013,2016,weo,,eligible,0
+TON,2014,2017,wdi,,eligible,0
+TON,2014,2017,weo,,eligible,0
+TON,2015,2018,wdi,,eligible,0
+TON,2015,2018,weo,,eligible,0
+TON,2016,2019,wdi,,eligible,0
+TON,2016,2019,weo,,eligible,0
+TON,2017,2020,wdi,,eligible,0
+TON,2017,2020,weo,,eligible,0
+TON,2018,2021,wdi,,eligible,0
+TON,2018,2021,weo,,eligible,0
+TON,2019,2022,wdi,2022,missing,
+TON,2019,2022,weo,2022,missing,
+TUN,2009,2012,wdi,,eligible,0
+TUN,2009,2012,weo,,price,
+TUN,2010,2013,wdi,,eligible,0
+TUN,2010,2013,weo,,eligible,0
+TUN,2011,2014,wdi,,eligible,0
+TUN,2011,2014,weo,,eligible,0
+TUN,2012,2015,wdi,,eligible,0
+TUN,2012,2015,weo,,eligible,0
+TUN,2013,2016,wdi,,eligible,0
+TUN,2013,2016,weo,,eligible,0
+TUN,2014,2017,wdi,,eligible,0
+TUN,2014,2017,weo,,eligible,0
+TUN,2015,2018,wdi,,eligible,0
+TUN,2015,2018,weo,,eligible,0
+TUN,2016,2019,wdi,,eligible,0
+TUN,2016,2019,weo,,eligible,0
+TUN,2017,2020,wdi,2020,missing,
+TUN,2017,2020,weo,2020,missing,
+TUN,2018,2021,wdi,2020,missing,
+TUN,2018,2021,weo,2020,missing,
+TUN,2019,2022,wdi,2020,missing,
+TUN,2019,2022,weo,2020,missing,
+URY,2009,2012,wdi,2009 2010,missing,
+URY,2009,2012,weo,2009 2010,missing,
+URY,2010,2013,wdi,2010,missing,
+URY,2010,2013,weo,2010,missing,
+URY,2011,2014,wdi,,eligible,0
+URY,2011,2014,weo,,eligible,0
+URY,2012,2015,wdi,,eligible,0
+URY,2012,2015,weo,,eligible,0
+URY,2013,2016,wdi,,eligible,0
+URY,2013,2016,weo,,eligible,0
+URY,2014,2017,wdi,,eligible,0
+URY,2014,2017,weo,,eligible,0
+URY,2015,2018,wdi,,eligible,0
+URY,2015,2018,weo,,eligible,0
+URY,2016,2019,wdi,,eligible,0
+URY,2016,2019,weo,,eligible,0
+URY,2017,2020,wdi,,eligible,0
+URY,2017,2020,weo,,eligible,0
+URY,2018,2021,wdi,,eligible,0
+URY,2018,2021,weo,,eligible,0
+URY,2019,2022,wdi,,eligible,0
+URY,2019,2022,weo,,eligible,0
+WSM,2009,2012,wdi,2009,missing,
+WSM,2009,2012,weo,2009,missing,
+WSM,2010,2013,wdi,,eligible,0
+WSM,2010,2013,weo,,eligible,0
+WSM,2011,2014,wdi,,eligible,0
+WSM,2011,2014,weo,,eligible,0
+WSM,2012,2015,wdi,,eligible,0
+WSM,2012,2015,weo,,eligible,0
+WSM,2013,2016,wdi,,eligible,0
+WSM,2013,2016,weo,,eligible,0
+WSM,2014,2017,wdi,,eligible,0
+WSM,2014,2017,weo,,eligible,0
+WSM,2015,2018,wdi,,eligible,0
+WSM,2015,2018,weo,,eligible,0
+WSM,2016,2019,wdi,,eligible,0
+WSM,2016,2019,weo,,eligible,0
+WSM,2017,2020,wdi,,eligible,0
+WSM,2017,2020,weo,,eligible,0
+WSM,2018,2021,wdi,,eligible,0
+WSM,2018,2021,weo,,eligible,0
+WSM,2019,2022,wdi,2022,missing,
+WSM,2019,2022,weo,2022,missing,
+XKX,2009,2012,wdi,,eligible,0
+XKX,2009,2012,weo,,price,
+XKX,2010,2013,wdi,,eligible,0
+XKX,2010,2013,weo,,eligible,0
+XKX,2011,2014,wdi,,eligible,0
+XKX,2011,2014,weo,,eligible,0
+XKX,2012,2015,wdi,,eligible,0
+XKX,2012,2015,weo,,eligible,0
+XKX,2013,2016,wdi,,eligible,0
+XKX,2013,2016,weo,,eligible,0
+XKX,2014,2017,wdi,,eligible,0
+XKX,2014,2017,weo,,eligible,0
+XKX,2015,2018,wdi,,eligible,0
+XKX,2015,2018,weo,,eligible,0
+XKX,2016,2019,wdi,,eligible,0
+XKX,2016,2019,weo,,eligible,0
+XKX,2017,2020,wdi,,eligible,0
+XKX,2017,2020,weo,,eligible,0
+XKX,2018,2021,wdi,,eligible,0
+XKX,2018,2021,weo,,eligible,0
+XKX,2019,2022,wdi,,eligible,0
+XKX,2019,2022,weo,,eligible,0

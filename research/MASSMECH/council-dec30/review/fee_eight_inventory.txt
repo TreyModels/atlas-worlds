@@ -1,0 +1,10 @@
+Rows present with unflagged national entries. Years t-2,t-1,t. No comparisons of levels.
+system anchor ETOIP.1.PR ETOIP.1.PU 20062 20162 SAP.1
+MWI 1994 0 0 3 0 3
+ETH 1995 3 0 3 3 3
+UGA 1997 2 0 3 3 3
+LSO 2000 3 3 3 2 3
+TZA 2001 2 2 3 2 3
+KEN 2003 0 0 3 3 3
+MOZ 2004 0 0 2 2 3
+GHA 2005 3 3 3 3 3

@@ -1,0 +1,10 @@
+Original matched education and government sector records 1346 WDI 116/164 in 347 reproduced
+Original frame Counter({('wdi', 'eligible'): 347, ('weo', 'eligible'): 326, ('wdi', 'missing'): 214, ('weo', 'missing'): 214, ('weo', 'price'): 21, ('wdi', 'STP'): 11, ('weo', 'STP'): 11})
+Price pairs 326 [('foreign', 1), ('actual', 4), ('fixed', 6), ('other', 3), ('gap', 0), ('total_share', 0)]
+WDI 347 48 small 0 perimeter changes 12
+perimeter 335 48 small 0 perimeter changes 0
+pre2020 247 43 small 0 perimeter changes 12
+material 173 35 small 0 perimeter changes 2
+disjoint 104 48 small 0 perimeter changes 2
+WDI_common 326 48 small 0 perimeter changes 12
+IMF_common 326 48 small 0 perimeter changes 12

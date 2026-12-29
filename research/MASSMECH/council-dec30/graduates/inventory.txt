@@ -1,0 +1,6 @@
+all six allow d False complete 126 systems 27
+all six allow d True complete 146 systems 29
+before and after allow d False complete 129 systems 28
+before and after allow d True complete 148 systems 30
+single year allow d False complete 271 systems 33
+single year allow d True complete 298 systems 36
