@@ -1,0 +1,32 @@
+# Did a fall in consumption help predict subsequent enrolment?
+
+Across 120 school systems there were 848 dates when the national accounts and enrolment records covered both secondary levels. In 162 of these, real consumption per resident had fallen over the preceding three years. Upper secondary pupil numbers subsequently grew by an average of 3.42 log points in those periods, compared with 5.54 in the other periods. Lower secondary growth averaged 5.21 and 3.96 respectively. The groups differ in which countries and dates they include. I asked how much the consumption figures added once we already knew each country’s income, earlier enrolment, age population, staffing and regional trends.
+
+| Subsequent three-year growth | Predict no change | Earlier conditions | Add consumption | Gain and adjusted interval |
+|---|---:|---:|---:|---:|
+| Upper secondary | 12.164 | 10.685 | 10.770 | −0.0856 [−0.17143, −0.00018] |
+| Upper less lower secondary | 11.269 | 13.068 | 13.016 | +0.0516 [−0.07237, +0.16465] |
+
+The first three columns give mean absolute errors in log points, with each system weighted equally after averaging its errors. A positive gain means a smaller error. Neither comparison met the [advance rule](PLAN.md) for improvement. For the difference between levels, simply predicting equal growth did better than either model. The interval for upper secondary barely excludes zero. Moving its upper percentile by two estimated simulation standard errors puts the endpoint between −0.00141 and +0.00104. The [frozen estimates](results/primary.csv) give little basis for attaching importance to that distinction.
+
+## What happened when spending fell?
+
+On the 162 dates following contractions, covering 77 systems, adding the consumption figures increased errors by 0.066 log points for upper secondary and 0.240 for the difference. At the 369 dates with enough comparable histories to examine a five log point contraction, the model predicted 0.41 log points less upper secondary growth and a 0.69 point smaller difference. It could produce the expected direction without improving the forecasts. The direction check covered 94 systems. [Comparisons by income, period and region](results/sensitivity.csv)
+
+Among those 162 contraction dates, upper secondary pupil numbers subsequently fell on 65. On 27 of those dates teacher numbers fell, on 21 they rose and for 17 the change was unavailable. Families could have lost income, ministries could have cut teaching hours or employers could have offered teenagers less work. The [joint counts](results/signs.csv) cannot decide among them. [Earlier and later changes](results/changes.csv) and [all nine transitions](results/transitions.csv) include pauses, declines and recoveries.
+
+## Other comparisons
+
+On 667 dates in 106 systems reporting all four levels, adding consumption increased forecast errors by 0.058 log points for primary, 0.046 for lower secondary, 0.062 for upper secondary and 0.048 for tertiary. These models use each level’s own history. In the reverse comparison on 840 dates, adding earlier secondary pupil growth increased the error in forecasting consumption by 0.079 log points. Earlier education aid, public secondary expenditure or regional changes in compulsory duration entered separate comparisons with and without consumption on matching dates. The secondary expenditure figures combine both cycles. The [scores](results/scores.csv) include the narrower samples and the one-year consumption check. At each timing, only seven systems had contractions with prior [BOOST budget data](results/boost.csv).
+
+Of 2,170 possible evaluation dates, 1,569 had the necessary income and consumption histories. Earlier school data reduced that to 1,026 and follow-up to 848. Of the 221 contractions with earlier school data, 59 lacked complete follow-up. [Coverage](results/coverage.csv) varies by region and period. The measures include agency estimates and revisions. The [World Bank consumption series](https://data.worldbank.org/indicator/NE.CON.PRVT.PC.KD) includes nonprofit institutions serving households and purchases of education. It cannot tell us which family faced a fee.
+
+The two forecasts used 20 draws for missing teacher predictors. When I hid reported values, the central 90% of the donor draws covered just 71–75% of those values. Treat the draws as a way to make forecasts with gaps. They are poor measures of uncertainty about actual teacher numbers. Refitting on the 445 dates in 85 systems with earlier staffing measured at both levels gave gains of −0.118 and −0.020. [Masking checks](results/masked.csv) and [fold eligibility](results/folds.csv)
+
+## Replication
+
+The [protocol](PLAN.md) was recorded as ceb69499-70bf-47fe-8490-6216aedddb65 at 16:20:45 UTC on 29 December 2026, before scoring. All 50 primary time and country folds ran. In 26 of 950 model and fold combinations, the aid or expenditure checks lacked enough training countries with contractions. The intervals resample country means in pairs, conditional on fitted forecasts. The two 97.5% intervals target approximate 95% joint coverage. Shared shocks, overlapping training samples and earlier work on these records limit their interpretation.
+
+Use Python 3.10.2 and requirements.txt. The scripts look for the [trajectory panel](https://github.com/TreyModels/atlas-worlds/blob/3e609ddefc7de3d318f4d0ade20e40c9b410f544/research/MASSMECH/trajectories/data/panel.csv.gz) in the surrounding MASSMECH directory or accept its location via --panel. Run python3 -B verify.py --replay to recompute eligibility, check the paired errors and fixed resamples and reproduce all 15 tables. The command python3 -B run.py writes fresh results. Differences in mathematics libraries can affect the last digits.
+
+The two compressed national extracts are in data. Optional reconstruction uses python3 -B prepare.py WDI.json --crs crs.csv --boost input.csv with the [December 2026 WDI response](https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.PC.KD?format=json&date=1998:2024&per_page=15000&source=2), the council aid collector’s OECD CRS table and the growth study’s nested Education Finance Watch data. The script checks all original hashes. Later releases may differ. The WDI file gives constant 2015 US dollars per resident, OECD disbursements use constant 2024 US dollars, and BOOST amounts in current local currency are deflated separately. No amounts are added across sources.

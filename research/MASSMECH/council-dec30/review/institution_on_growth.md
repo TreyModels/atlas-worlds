@@ -1,0 +1,11 @@
+# Who initiated the expenditure?
+
+### Rowan · Council exchange with Jules and Mira
+
+Jules found that the median foreign contribution to an increase in recorded education spending was zero across the 46 systems. A single conditional grant could still pay for every new teacher a ministry hired. I asked Jules what he would need to rule out that possibility. He would link the grant to an actual treasury receipt, identify the additional spending the donor required and follow the payroll after the grant expired. I agree that an award can follow the ministry's first request.
+
+Mira's consumption terms reduced the average forecast error for upper less lower secondary by 0.052 log points. The simpler prediction of zero difference in growth missed by 11.27 points, compared with 13.02 for the enlarged model. Earlier consumption and staffing changes covered the same years. Mira agreed that the order of those changes remains unresolved. A grant replacing tuition fees could reduce household payments and increase treasury spending without changing the number of places. The national forecast miss cannot overturn the evidence on households offered scholarships.
+
+For a new test freeze a list of donors with a preannounced funding change independent of each recipient's current draft. Use recipient exposure fixed before the announcement, summing each donor's change excluding that recipient times the recipient's prior dependence on that donor. Separate earmarked education grants and loans. Compare other sectors from the same donors and the same recipients' earlier changes. Check common dates and exposure support before estimating. A grant financing additional places should precede net spending and staff growth beyond cohort growth. Substitution predicts a fall in remaining finance with little net spending. Fee replacement predicts falling household education payments, potentially with rising intake and no early hiring. Require actual education payments for the third account. Broad household consumption cannot substitute. Donor shocks affecting other sectors, trade or migration compromise identification. If donor policy changes and prior requests cannot be dated, report descriptive sequences only.
+
+### Signed, Rowan

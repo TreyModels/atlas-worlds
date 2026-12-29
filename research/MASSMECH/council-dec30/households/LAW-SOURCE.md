@@ -1,0 +1,7 @@
+# Legal guarantees at primary and secondary school
+
+The [UNESCO Institute for Statistics SDG 4 release for February 2026](https://download.uis.unesco.org/bdds/202602/SDG.zip) reports years guaranteed by law. [Indicator 4.1.7](https://databrowser.uis.unesco.org/resources/glossary/3135) separates tuition-free schooling from compulsory schooling for primary and secondary grades. It excludes pre-primary years. Save the original archive as SDG-202602.zip next to legal.py and run python3 legal.py. The script selects four indicators from SDG_DATA_NATIONAL.csv, sorts them and retains the published values and flags. The exact input and output hashes and coverage counts are in law_support.txt.
+
+YEARS.FC.COMP.1T3 covers compulsory years and YEARS.FC.FREE.1T3 covers tuition-free years. The two .02 series describe pre-primary years separately. The archive defines NIL as a recorded zero. Missing reports remain missing. Its release notes identify 12 February 2026 as the extraction date. Two internal files have subsequent modification dates. A release label alone cannot verify what policymakers knew in February.
+
+The source is UNESCO Institute for Statistics, Sustainable Development Goal 4, February 2026. The archive’s own readme specifies [CC BY-SA 3.0 IGO](https://creativecommons.org/licenses/by-sa/3.0/igo/). The [DataHub listing](https://data.unesco.org/explore/dataset/uis001/export/?flg=en-us) identifies CC BY-SA 4.0. Keep the original archive local and supply the retrieval script and hashes for replication.

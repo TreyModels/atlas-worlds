@@ -1,0 +1,28 @@
+code,year,region,prior,new,confirm,stop_at_nine,prior_cycle_end,at_prior_end,cycle_end_now,changed_boundary,free_years,free_at_least_12,below_nine_within_three_years,missing_followup,match
+KOR,2004,East Asia & Pacific,8,9,9,1,9,1,9,0,9,0,no,0,
+MUS,2004,Sub-Saharan Africa,6,11,11,0,9,0,9,0,13,1,no,0,RWA
+RUS,2004,Europe & Central Asia,8,9,9,1,8,0,9,1,11,0,no,0,SRB
+SEN,2004,Sub-Saharan Africa,6,11,11,0,10,0,10,0,11,0,no,0,BEN
+SVN,2004,Europe & Central Asia,8,9,9,1,8,0,9,1,13,1,no,0,
+BIH,2005,Europe & Central Asia,8,9,9,1,8,0,8,0,9,0,no,0,
+GEO,2005,Europe & Central Asia,6,9,9,1,9,1,9,0,11,0,no,0,
+MNG,2006,East Asia & Pacific,8,11,11,0,9,0,9,0,11,0,no,0,
+TCD,2006,Sub-Saharan Africa,6,10,10,0,10,1,10,0,10,0,no,0,BEN
+AFG,2008,"Middle East, North Africa, Afghanistan & Pakistan",6,9,9,1,9,1,9,0,12,1,no,0,IRQ
+MKD,2008,Europe & Central Asia,8,9,9,1,8,0,9,1,9,0,no,0,SRB
+MSR,2008,,7,11,12,0,,,,,11,0,no,0,
+TLS,2008,East Asia & Pacific,6,9,9,1,9,1,9,0,9,0,no,0,
+BOL,2009,Latin America & Caribbean,8,12,12,0,8,0,8,0,12,1,no,0,
+CPV,2010,Sub-Saharan Africa,6,10,10,0,9,0,9,0,8,0,no,0,
+DOM,2010,Latin America & Caribbean,8,12,12,0,8,0,8,0,12,1,no,0,
+MNE,2011,Europe & Central Asia,8,9,9,1,8,0,9,1,9,0,no,0,SRB
+ALB,2012,Europe & Central Asia,8,9,9,1,9,1,9,0,12,1,no,0,
+ARE,2012,"Middle East, North Africa, Afghanistan & Pakistan",6,12,12,0,9,0,9,0,12,1,no,0,
+TUR,2012,Europe & Central Asia,8,12,12,0,8,0,8,0,12,1,no,0,
+BRA,2013,Latin America & Caribbean,8,12,12,0,9,0,9,0,12,1,no,0,
+IRN,2013,"Middle East, North Africa, Afghanistan & Pakistan",8,9,9,1,8,0,8,0,9,0,no,0,
+KEN,2013,Sub-Saharan Africa,8,12,12,0,8,0,8,0,12,1,no,0,SDN
+MHL,2014,East Asia & Pacific,8,12,12,0,8,0,8,0,12,1,no,0,
+TON,2014,East Asia & Pacific,8,13,13,0,11,0,11,0,8,0,no,0,
+AGO,2016,Sub-Saharan Africa,6,9,9,1,9,1,9,0,9,0,no,0,
+TUV,2018,East Asia & Pacific,8,9,9,1,10,0,10,0,,,no,0,
