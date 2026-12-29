@@ -1,0 +1,3 @@
+Coverage 278 118 7
+First failure Counter({'ok': 278, 'GTVP.3.GPV_absent': 245, 'GTVP.3.V_NA': 56, 'different_sources': 44, 'GTVP.3.V_absent': 6, '999975_change': 5, '999976_change': 4, 'GTVP.3.GPV_UIS_EST': 4, 'GTVP.3.GPV_NA': 3, 'GTVP.3.V_NIL': 2, '999978_change': 2, 'sum': 2})
+Age Counter({'ok': 267, 'absent': 11}) Staff Counter({'ok': 187, 'absent': 90, 'source_change': 1})

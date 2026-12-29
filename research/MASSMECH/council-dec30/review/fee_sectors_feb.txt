@@ -1,0 +1,43 @@
+feb 7e35482e817d63b0cf638fb695f8a9fd2df9139ae830c0d13f2eba4706d50eca
+MWI 1994 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - - sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 - - - - - - sources [-2,-1,0] [[], [], []]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+UGA 1997 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR + + - + - - sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+KEN 2003 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - + sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - + sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"]]
+20162 + + + + + +UIS_EST sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"]]
+SAP.1 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE"], ["Country's submission to UIS SFE"], ["Country's submission to UIS SFE"]]
+GHA 2005 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR + + + + + +UIS_EST sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU + + + + + +UIS_EST sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"]]
+20162 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"]]
+SAP.1 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE"], ["Country's submission to UIS SFE"], ["Country's submission to UIS SFE"]]
+MWI 1991 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - - sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 - - - - - - sources [-2,-1,0] [[], [], []]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+GHA 2003 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR + + + + + + sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU + + + + + + sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"]]
+20162 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"], ["Country's submission to UIS SFE Questionnaire A"]]
+SAP.1 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE"], ["Country's submission to UIS SFE"], ["Country's submission to UIS SFE"]]
+MWI 1995 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - - sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + - sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 - - - - - - sources [-2,-1,0] [[], [], []]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]

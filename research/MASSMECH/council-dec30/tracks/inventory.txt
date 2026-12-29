@@ -1,0 +1,19 @@
+GTVP.3.GPV statuses Counter({('', ''): 1751, ('NA', ''): 12, ('', 'UIS_EST'): 11, ('', 'NAT_EST'): 3})
+unflagged 1751 number of decimal places Counter({5: 895, 14: 284, 0: 244, 8: 181, 4: 103, 7: 19, 3: 14, 9: 5, 6: 4, 2: 2})
+most common sources [(("Country's submission to UIS SFE Questionnaire A/B/C",), 796), (("Country's submission to UNESCO OECD Eurostat (UOE) joint data collection",), 562), (('Source: UIS Dynamic template based on data provided by country',), 118)]
+GTVP.3.V statuses Counter({('', ''): 1517, ('NA', ''): 246, ('NIL', ''): 11, ('', 'UIS_EST'): 7, ('', 'NAT_EST'): 3})
+unflagged 1517 number of decimal places Counter({5: 1017, 8: 143, 4: 111, 9: 95, 14: 60, 15: 28, 6: 19, 3: 14, 0: 12, 7: 11, 16: 5, 2: 2})
+most common sources [(("Country's submission to UIS SFE Questionnaire A/B/C",), 686), (("Country's submission to UNESCO OECD Eurostat (UOE) joint data collection",), 542), (('Source: UIS Dynamic template based on data provided by country',), 91)]
+20070 statuses Counter({('', ''): 1809, ('', 'UIS_EST'): 11, ('', 'NAT_EST'): 3})
+unflagged 1809 number of decimal places Counter({0: 1717, 5: 56, 3: 12, 2: 10, 4: 9, 1: 3, 11: 1, 10: 1})
+most common sources [(("Country's submission to UIS SFE Questionnaire A/B/C",), 844), (("Country's submission to UNESCO OECD Eurostat (UOE) joint data collection",), 568), (('Source: UIS Dynamic template based on data provided by country',), 119)]
+20170 statuses Counter({('', ''): 1255, ('', 'UIS_EST'): 5, ('', 'NAT_EST'): 3})
+unflagged 1255 number of decimal places Counter({0: 1118, 9: 23, 8: 22, 6: 18, 7: 15, 10: 12, 4: 10, 5: 10, 11: 10, 12: 7, 3: 5, 1: 2, 13: 1, 14: 1, 2: 1})
+most common sources [(("Country's submission to UIS SFE Questionnaire A/B/C",), 547), (("Country's submission to UNESCO OECD Eurostat (UOE) joint data collection",), 463), (('Source: UIS Dynamic template based on UIS Education Survey',), 93)]
+SAP.3 statuses Counter({('', ''): 1606, ('', 'NAT_EST'): 825})
+unflagged 1606 number of decimal places Counter({0: 1606})
+most common sources [(("Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024",), 1562), ((), 32), (("Country's submission to UNESCO OECD Eurostat (UOE) joint data collection / POPULATION DATA: UN-DESA WPP 2024",), 12)]
+unflagged shares and total 1505 166
+sum check abs pp [(Decimal('0.00000'), 1051), (Decimal('1E-14'), 302), (Decimal('4E-9'), 19), (Decimal('2E-9'), 16), (Decimal('1E-15'), 15), (Decimal('5E-9'), 14), (Decimal('1E-9'), 12), (Decimal('3E-9'), 11)]
+same source two shares / same as total Counter({(True, True): 1497, (True, False): 6, (False, False): 2})
+first differing source texts [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ['Source: UIS Dynamic template based on UIS Education Survey']]

@@ -1,0 +1,7 @@
+population,route,starts_minus_midline,low,high,direction
+youth,total,0.163,0.03379604,0.29220396,positive
+youth,formal,0.222,0.11901958,0.32498042,positive
+youth,traditional,-0.060,-0.15132552,0.03132552,uncertain
+firm,total,0.467,-0.64412973,1.57812973,uncertain
+firm,formal,0.611,0.13797634,1.08402366,positive
+firm,traditional,-0.144,-1.10070223,0.81270223,uncertain

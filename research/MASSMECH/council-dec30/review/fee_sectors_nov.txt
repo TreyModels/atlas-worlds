@@ -1,0 +1,43 @@
+nov eac7b6f4ae6544974337d65e444330508b44ce94885b74364e59787be659bdac
+MWI 1994 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - - sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 - - - - - - sources [-2,-1,0] [[], [], []]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA / POPULATION DATA: UN-DESA WPP 2024'], ['NA / POPULATION DATA: UN-DESA WPP 2024'], ['NA / POPULATION DATA: UN-DESA WPP 2024']]
+UGA 1997 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR + + - + - - sources [-2,-1,0] [['NA'], [], ['NA']]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA / POPULATION DATA: National population estimates provided in UIS DEM optional module'], ['NA / POPULATION DATA: National population estimates provided in UIS DEM optional module'], ['NA / POPULATION DATA: National population estimates provided in UIS DEM optional module']]
+KEN 2003 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - + sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - + sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+20162 + + + + + +UIS_EST sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+SAP.1 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"], ["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"], ["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"]]
+GHA 2005 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR + + + + + +UIS_EST sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+ETOIP.1.PU + + + + + +UIS_EST sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+20062 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+20162 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+SAP.1 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"], ["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"], ["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"]]
+MWI 1991 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - - sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + + sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 - - - - - - sources [-2,-1,0] [[], [], []]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA / POPULATION DATA: UN-DESA WPP 2024'], ['NA / POPULATION DATA: UN-DESA WPP 2024'], ['NA / POPULATION DATA: UN-DESA WPP 2024']]
+GHA 2003 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+ETOIP.1.PU + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+20062 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+20162 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"], ["Country's submission to UIS SFE Questionnaire A/B/C"]]
+SAP.1 + + + + + + sources [-2,-1,0] [["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"], ["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"], ["Country's submission to UIS SFE / POPULATION DATA: UN-DESA WPP 2024"]]
+MWI 1995 offsets -3 -2 -1 0 1 2
+ETOIP.1.PR - - - - - - sources [-2,-1,0] [[], [], []]
+ETOIP.1.PU - - - - - - sources [-2,-1,0] [[], [], []]
+20062 + + + + + - sources [-2,-1,0] [['NA'], ['NA'], ['NA']]
+20162 - - - - - - sources [-2,-1,0] [[], [], []]
+SAP.1 + + + + + + sources [-2,-1,0] [['NA / POPULATION DATA: UN-DESA WPP 2024'], ['NA / POPULATION DATA: UN-DESA WPP 2024'], ['NA / POPULATION DATA: UN-DESA WPP 2024']]

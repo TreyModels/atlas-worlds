@@ -1,0 +1,19 @@
+Critical values 1.9599639845400536 2.913726318334338
+youth started formal/traditional/total positive negative positive
+full offset contradicted True
+b total minus component sum 0.001 rounding compatible True
+control total minus component sum 0.000 rounding compatible True
+youth midline formal/traditional/total positive negative positive
+full offset contradicted True
+b total minus component sum 0.000 rounding compatible True
+control total minus component sum 0.000 rounding compatible True
+firm started formal/traditional/total positive uncertain positive
+full offset contradicted True
+b total minus component sum 0.000 rounding compatible True
+control total minus component sum 0.000 rounding compatible True
+firm midline formal/traditional/total positive uncertain positive
+full offset contradicted True
+b total minus component sum 0.000 rounding compatible True
+control total minus component sum 0.000 rounding compatible True
+whole roster minus newcomers and incumbents
+b total minus component sum 0.005 rounding compatible False

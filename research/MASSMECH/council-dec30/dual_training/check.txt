@@ -1,0 +1,72 @@
+Jules | published aggregate replay | https://doi.org/10.1093/restud/rdae094
+Table 2. Youth units are probability differences, firm units are apprentices per firm.
+Current means participation at midline for youth, post-assignment arrivals still present for firms.
+Starts count entry by midline including entrants who left. Both are assignment comparisons.
+Pointwise z 1.9599639845400536 simultaneous z 2.913726318334338 effects 14
+Pointwise intervals use printed estimates and SEs. Joint intervals pad both by half a thousandth.
+Reported FWER applies within the published families. Printed 0.000 values are rounded.
+Row N_source control_mean effect SE FWER pointwise95 joint95 direction
+current/youth/formal/col1 1661 0.018 0.490 0.018 0.000 [+0.454720648, +0.525279352] [+0.435596063, +0.544403937] rise
+current/youth/traditional/col2 1661 0.161 -0.125 0.014 0.000 [-0.152439496, -0.097560504] [-0.167749032, -0.082250968] fall
+current/youth/total/col3 1661 0.179 0.365 0.022 0.000 [+0.321880792, +0.408119208] [+0.298941158, +0.431058842] rise
+current/firm/formal/col4 674 0.058 0.787 0.065 0.000 [+0.659602341, +0.914397659] [+0.595650926, +0.978349074] rise
+current/firm/traditional/col5 674 1.512 -0.174 0.149 0.218 [-0.466034634, +0.118034634] [-0.610102085, +0.262102085] unresolved
+current/firm/total/col6 674 1.570 0.613 0.172 0.001 [+0.275886195, +0.950113805] [+0.109882210, +1.116117790] rise
+starts/youth/formal/col1 1661 0.038 0.712 0.016 0.000 [+0.680640576, +0.743359424] [+0.663423516, +0.760576484] rise
+starts/youth/traditional/col2 1661 0.225 -0.185 0.016 0.000 [-0.216359424, -0.153640576] [-0.233576484, -0.136423516] fall
+starts/youth/total/col3 1661 0.263 0.528 0.021 0.000 [+0.486840756, +0.569159244] [+0.464854884, +0.591145116] rise
+starts/firm/formal/col4 674 0.188 1.398 0.096 0.000 [+1.209843457, +1.586156543] [+1.116325410, +1.679674590] rise
+starts/firm/traditional/col5 674 1.942 -0.318 0.178 0.095 [-0.666873589, +0.030873589] [-0.838600148, +0.202600148] unresolved
+starts/firm/total/col6 674 2.130 1.080 0.208 0.000 [+0.672327491, +1.487672509] [+0.471988063, +1.688011937] rise
+A11/firm/all-at-midline/col3 674 3.693 0.464 0.362 - [-0.245506962, +1.173506962] [-0.592725790, +1.520725790] unresolved
+note33/firm/pre-existing-still-present - - -0.154 0.239 - [-0.622431392, +0.314431392] [-0.852337453, +0.544337453] unresolved
+
+Joint decision. Full replacement contradicted if formal and total both rise.
+current youth rise fall rise contradicted
+current firm rise unresolved rise contradicted
+starts youth rise fall rise contradicted
+starts firm rise unresolved rise contradicted
+
+Starts minus current, Table 2. Difference and joint bounds, opposite endpoints.
+youth formal 0.222 [+0.119019579, +0.324980421] rise
+youth traditional -0.060 [-0.151325516, +0.031325516] unresolved
+youth total 0.163 [+0.033796042, +0.292203958] rise
+firm formal 0.611 [+0.137976336, +1.084023664] rise
+firm traditional -0.144 [-1.100702232, +0.812702232] unresolved
+firm total 0.467 [-0.644129727, +1.578129727] unresolved
+These are contrasts of assignment effects, not leaver counts or conditional retention.
+
+Rounding check. Total, first, second, total minus both, tolerance 0.0015.
+current/youth/effect 0.365 0.490 -0.125 0.000 within
+current/youth/mean 0.179 0.018 0.161 0.000 within
+current/firm/effect 0.613 0.787 -0.174 0.000 within
+current/firm/mean 1.570 0.058 1.512 0.000 within
+starts/youth/effect 0.528 0.712 -0.185 0.001 within
+starts/youth/mean 0.263 0.038 0.225 0.000 within
+starts/firm/effect 1.080 1.398 -0.318 0.000 within
+starts/firm/mean 2.130 0.188 1.942 0.000 within
+A11 minus Table 2 upper col6 and note 33 0.464 0.613 -0.154 0.005 OUTSIDE
+
+The roster estimate and the two effects in note 33 fail this arithmetic check.
+The employer module measures the whole roster. Table 2 uses apprentice histories.
+No corrected value or additional outcome is inferred.
+
+Article sections 2, 4 and 5 and notes 7-8, 16, 18, 22 and 28-34.
+Seven urban sites. Firms volunteered positions. Applicants passed a motivation screen.
+Of 1,842 eligible youth, 10 had deterministic assignment by trade and locality
+and were excluded. Section 2 reports 911 assigned treatment and note 8 reports
+921 controls. Note 16 instead mentions 914 treated. Of 731 firms, 361 were selected.
+Midline in March-June 2016 averaged 20 months after launch. Duration varied
+between 12 and 24 months. Finishing a short course need not mean dropping out.
+Response rates were 90.7% for youth and 92.2% for firms. Closures and lost
+baseline information complicate follow-up despite balanced response rates.
+Table 2 and A11 report 674 firms as survey sources. Section 4.5 says 667 in OLS.
+Note 33 gives no independent denominator. Exact regression samples remain unclear.
+Youth estimates use inverse assignment weights and trade-by-locality strata.
+Firm estimates adjust for locality and sector. Both use robust standard errors.
+Youth formal status includes PEJEDEC or AGEFOP. Firm histories identify formal
+apprentices. Control firms also report some such entries. The measures do not
+identify the same people. Recall and crossovers may affect the comparisons.
+The normal intervals do not correct for survey loss, spillovers or shared markets.
+The experiment bundled matching, subsidy, training and certification.
+It does not isolate a price effect, family spending or a nationwide increase.

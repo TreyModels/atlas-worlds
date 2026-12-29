@@ -1,0 +1,5 @@
+Eligible 64 excluded ['Albania']
+Critical values {'estimate': 0, 'marginal': 1.9599639845400536, 'joint': 3.8298812189924734}
+all opposite raw signs 24
+OECD opposite raw signs 11
+partner opposite raw signs 13

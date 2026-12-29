@@ -1,0 +1,145 @@
+Archive and both frame digests matched. Systems 217
+First failed check in data, sum, source, structure order [('999975', 5), ('999976', 4), ('999978', 2), ('data', 316), ('ok', 278), ('source', 44), ('sum', 2)]
+Annual, teachers, population masks [((False, False, True), 3), ((False, True, True), 9), ((True, False, False), 2), ((True, False, True), 86), ((True, True, False), 9), ((True, True, True), 169)]
+Periods, systems, regions (278, 118, 7)
+Support 20170 [('data', 90), ('ok', 187), ('source', 1)]
+Support SAP.3 [('data', 11), ('ok', 267)]
+Age passes with changed prefix 0
+Endpoint share and total status across all dates (empty=missing value, clear=number with no flag)
+GTVP.3.GPV [('NA', 4), ('UIS_EST', 4), ('clear', 579), ('empty', 281)]
+GTVP.3.V [('NA', 81), ('NIL', 2), ('UIS_EST', 3), ('clear', 504), ('empty', 278)]
+20070 [('UIS_EST', 4), ('clear', 600), ('empty', 264)]
+Nonzero total change minus route changes, minimum and maximum 118 -0.00499151 0.0032593999803803
+Signs G V total. '?' includes ties. Each block begins with periods, systems, regions.
+Conditional rows show growing route, periods, systems, both growing, total + - ?
+full 278 118 7
+Observed triples [('+++', 98), ('+-+', 41), ('+--', 23), ('-++', 20), ('-+-', 24), ('---', 72)]
+  G 162 97 98 139 23 0
+  V 142 90 98 118 24 0
+printed 278 118 7
+  G 162 97 98 139 23 0
+  V 142 90 98 118 24 0
+balanced 192 64 6
+  G 106 55 61 87 19 0
+  V 91 49 61 77 14 0
+annual 266 115 7
+  G 155 95 95 133 22 0
+  V 138 86 95 115 23 0
+staff 187 82 7
+  G 102 67 66 88 14 0
+  V 99 64 66 81 18 0
+age 267 115 7
+  G 154 94 93 131 23 0
+  V 136 85 93 113 23 0
+common 178 79 7
+Observed triples [('+++', 62), ('+-+', 20), ('+--', 14), ('-++', 15), ('-+-', 17), ('---', 50)]
+  G 96 64 62 82 14 0
+  V 94 60 62 77 17 0
+larger 278 118 7
+  G 120 83 75 113 7 0
+  V 68 56 48 61 7 0
+larger common 178 79 7
+  G 74 50 52 70 4 0
+  V 46 38 32 41 5 0
+2015 93 93 7
+  G 50 50 27 41 9 0
+  V 38 38 27 32 6 0
+2018 93 93 6
+  G 53 53 34 43 10 0
+  V 53 53 34 45 8 0
+2021 92 92 7
+  G 59 59 37 55 4 0
+  V 51 51 37 41 10 0
+EAS 36 17 1
+  G 19 14 12 19 0 0
+  V 17 13 12 14 3 0
+ECS 136 51 1
+  G 74 42 36 54 20 0
+  V 58 34 36 50 8 0
+LCN 40 16 1
+  G 19 10 14 17 2 0
+  V 23 14 14 16 7 0
+MEA 31 16 1
+  G 26 15 19 26 0 0
+  V 21 13 19 20 1 0
+NAC 3 1 1
+  G 1 1 1 1 0 0
+  V 2 1 1 1 1 0
+SAS 6 4 1
+  G 4 4 3 4 0 0
+  V 4 3 3 3 1 0
+SSF 26 13 1
+  G 19 11 13 18 1 0
+  V 17 12 13 14 3 0
+Transitions including unresolved signs, last column gives strict reversals.
+G 2015 76 [('++', 26), ('+-', 12), ('-+', 14), ('--', 24)] 26
+G 2018 78 [('++', 32), ('+-', 12), ('-+', 19), ('--', 15)] 31
+V 2015 76 [('++', 19), ('+-', 7), ('-+', 26), ('--', 24)] 33
+V 2018 78 [('++', 26), ('+-', 20), ('-+', 14), ('--', 18)] 34
+Common subset: total pupils, teachers, pupils per age resident
+[('+++', 45), ('++-', 22), ('+-+', 22), ('+--', 8), ('-++', 11), ('-+-', 27), ('--+', 14), ('---', 29)]
+Equal system weight among systems with growth. Mean and omit-one extremes.
+G both 0.604810997 0.600694444 0.611111111
+G total+ 0.867697595 0.866319444 0.876736111
+G total- 0.132302405 0.123263889 0.133680556
+G total? 0.000000000 0.000000000 0.000000000
+V both 0.662962963 0.659176030 0.670411985
+V total+ 0.824074074 0.822097378 0.833333333
+V total- 0.175925926 0.166666667 0.177902622
+V total? 0.000000000 0.000000000 0.000000000
+Audit keys. Codes grouped by G,V,total and annual,staff,age (1 present, 0 absent).
+2015 +++ 101 AND BGD CIV COL EST IDN IND KAZ LBN MLI URY
+2015 +++ 110 DJI
+2015 +++ 111 BLZ CRI ESP GHA ISR LUX MEX MRT NLD NOR PAK QAT SDN SWE TLS
+2015 +-+ 011 AFG
+2015 +-+ 100 MCO
+2015 +-+ 101 BFA FRA LAO LKA PRT RUS RWA
+2015 +-+ 111 BHR ECU GRC ITA SAU
+2015 +-- 101 CHE SYC
+2015 +-- 111 AUT BEL BLR CHL CZE DNK TUR
+2015 -++ 101 GTM MLT
+2015 -++ 111 CUB FIN SVN
+2015 -+- 011 ERI
+2015 -+- 101 MUS MYS
+2015 -+- 111 BRA CYP HUN
+2015 --- 011 ARM MKD
+2015 --- 101 AUS CPV GBR HKG ISL KGZ UKR ZAF
+2015 --- 111 ALB BIH CAN CHN DEU GEO HRV JPN KOR LIE LTU LVA MAC MNE NZL POL ROU SLV SRB SVK TCD UZB
+2018 +++ 011 RWA TCD
+2018 +++ 100 VGB
+2018 +++ 101 AND AUS CIV COL FJI KGZ LBN OMN URY
+2018 +++ 110 MCO
+2018 +++ 111 ARM AUT BFA BLZ CHL CHN CPV CRI CZE EGY ESP EST GHA IDN ISR JOR LIE PSE QAT SAU SWE
+2018 +-+ 101 ITA UKR VNM ZAF
+2018 +-+ 110 MDA
+2018 +-+ 111 GEO MAR PHL TUR
+2018 +-- 101 BEL CHE GBR IRL
+2018 +-- 111 AZE FIN LUX SMR SRB UZB
+2018 -++ 101 FRA ISL SYC
+2018 -++ 111 DNK GRC MKD NLD NOR NZL ROU THA
+2018 -+- 101 DOM
+2018 -+- 110 BLR
+2018 -+- 111 BRA CAN CUB CYP ECU LVA
+2018 --- 101 ABW HKG MLT PRT RUS SLV
+2018 --- 110 DJI
+2018 --- 111 ALB BGR BIH DEU GTM HRV JPN KOR LTU MAC MEX MNE SVK SVN
+2021 +++ 011 ARE
+2021 +++ 101 AUS BEL CIV FRA HND ISL KAZ KHM OMN SYC URY
+2021 +++ 110 MCO MDA
+2021 +++ 111 ARM CAN CHN CYP EGY ESP EST FIN FJI HUN ISR JOR LTU LUX LVA MAC MAR MEX NPL PHL POL SVK SVN
+2021 +-+ 001 VGB
+2021 +-+ 011 SAU
+2021 +-+ 101 AND CHE GBR HKG SYR ZAF
+2021 +-+ 110 BLR
+2021 +-+ 111 AZE CHL GRC KOR NZL QAT SMR TCD THA
+2021 +-- 001 UKR
+2021 +-- 101 ITA PRT
+2021 +-- 111 GTM
+2021 -++ 111 BGR CZE HRV NOR
+2021 -+- 101 BRN LAO PRY
+2021 -+- 111 BFA BGD BRA GEO NLD PSE SWE
+2021 --- 001 COL
+2021 --- 011 SRB
+2021 --- 101 BIH DOM LBN SLV TJK
+2021 --- 110 ECU
+2021 --- 111 ALB AUT BLZ CRI CUB DEU DNK IND JPN ROU TUR

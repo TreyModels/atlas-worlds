@@ -1,0 +1,15 @@
+source,column,population,measure,route,n,b,se,control,fwer
+Table 2 lower,1,youth,started,formal,1661,0.712,0.016,0.038,0.000
+Table 2 lower,2,youth,started,traditional,1661,-0.185,0.016,0.225,0.000
+Table 2 lower,3,youth,started,total,1661,0.528,0.021,0.263,0.000
+Table 2 lower,4,firm,started,formal,674,1.398,0.096,0.188,0.000
+Table 2 lower,5,firm,started,traditional,674,-0.318,0.178,1.942,0.095
+Table 2 lower,6,firm,started,total,674,1.080,0.208,2.130,0.000
+Table 2 upper,1,youth,midline,formal,1661,0.490,0.018,0.018,0.000
+Table 2 upper,2,youth,midline,traditional,1661,-0.125,0.014,0.161,0.000
+Table 2 upper,3,youth,midline,total,1661,0.365,0.022,0.179,0.000
+Table 2 upper,4,firm,midline,formal,674,0.787,0.065,0.058,0.000
+Table 2 upper,5,firm,midline,traditional,674,-0.174,0.149,1.512,0.218
+Table 2 upper,6,firm,midline,total,674,0.613,0.172,1.570,0.001
+Table A11,3,firm,roster,total,674,0.464,0.362,3.693,
+Note 33,,firm,incumbents,total,,-0.154,0.239,,

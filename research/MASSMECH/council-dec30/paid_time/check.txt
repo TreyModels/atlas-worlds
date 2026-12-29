@@ -1,0 +1,114 @@
+Table IV.3.28 (web) 905e0de4cc1a4de86b9057977886de2eade64db5a2b9f1a05e7a28e7c192dfe4
+Excluded 52 Partners Albania CH52='m' CI52='m' CJ52='m' CK52='m' CL52='m' CM52='m' CN52='m' CO52='m' B52='m' C52='m' D52='m' E52='m' F52='m' G52='m' H52='m' I52='m' BF52='m' BG52='m' BH52='m' BI52='m' BJ52='m' BK52='m' BL52='m' BM52='m'
+Original systems 65 eligible 64 Bonferroni slots 390
+Marginal multipliers {'raw': 0.0, 'marginal': 1.96, 'simultaneous': 3.8298812189924734}
+Signs in order C H T cross hours (0 exact zero, ? includes zero)
+Cross uses (hours/week)^2. The other contrasts use hours/week.
+Sign differences using exact 97.5th percentile instead of 1.96 []
+Group N contrast median raw(+,-,0) marginal(+,-,?) simultaneous(+,-,?) compatible_positive_min_max
+All 64 C 0.146512202856 (48, 16, 0) (22, 2, 40) (12, 0, 52) (12, 64)
+All 64 H 1.58305931231 (63, 1, 0) (56, 0, 8) (35, 0, 29) (35, 64)
+All 64 T 0.21727763478 (50, 14, 0) (27, 1, 36) (14, 0, 50) (14, 64)
+All 64 cross -0.115189080361 (28, 36, 0) (7, 4, 53) (0, 0, 64) (0, 64)
+All 64 hours -1.27170928767 (4, 60, 0) (1, 39, 24) (0, 14, 50) (0, 50)
+OECD 34 C 0.0921306412627 (24, 10, 0) (7, 0, 27) (4, 0, 30) (4, 34)
+OECD 34 H 1.49643528133 (33, 1, 0) (30, 0, 4) (20, 0, 14) (20, 34)
+OECD 34 T 0.132486397673 (26, 8, 0) (11, 1, 22) (5, 0, 29) (5, 34)
+OECD 34 cross -0.196061362838 (13, 21, 0) (2, 1, 31) (0, 0, 34) (0, 34)
+OECD 34 hours -1.27170928767 (2, 32, 0) (1, 24, 9) (0, 11, 23) (0, 23)
+Partners 30 C 0.336106374845 (24, 6, 0) (15, 2, 13) (8, 0, 22) (8, 30)
+Partners 30 H 1.76511787734 (30, 0, 0) (26, 0, 4) (15, 0, 15) (15, 30)
+Partners 30 T 0.3652767155 (24, 6, 0) (16, 0, 14) (9, 0, 21) (9, 30)
+Partners 30 cross 0.0217673068044 (15, 15, 0) (5, 3, 22) (0, 0, 30) (0, 30)
+Partners 30 hours -1.23638494851 (2, 28, 0) (0, 15, 15) (0, 3, 27) (0, 27)
+Opposing raw cross and hours signs 24
+21 OECD Czech Republic + -
+23 OECD Estonia + -
+24 OECD Finland + -
+30 OECD Ireland + -
+33 OECD Japan + -
+37 OECD Netherlands + -
+40 OECD Poland + -
+41 OECD Portugal + -
+43 OECD Slovenia + -
+44 OECD Spain + -
+45 OECD Sweden + -
+54 Partners Brazil + -
+60 Partners Hong Kong-China + -
+64 Partners Latvia + -
+66 Partners Lithuania + -
+67 Partners Macao-China + -
+69 Partners Montenegro + -
+73 Partners Russian Federation + -
+74 Partners Serbia + -
+75 Partners Shanghai-China + -
+76 Partners Singapore + -
+77 Partners Chinese Taipei + -
+78 Partners Thailand + -
+81 Partners Uruguay + -
+Worksheet row, raw, marginal, simultaneous, reporting system
+16 +++-- ?++?- ?+??- Australia
+17 +++-- ?++?- ????? Austria
+18 -++-- ?+??- ?+??- Belgium
+19 +++-- ?+??- ?+??- Canada
+20 -++-- ?+??- ????? Chile
+21 ++++- ?+??- ?+??? Czech Republic
+22 -+--- ?+??? ????? Denmark
+23 ++++- ??+?? ????? Estonia
+24 ++-+- ?+-?? ????? Finland
+25 -++-- ?+??- ?+??- France
+26 +++-- ?++?? ????? Germany
+27 +++-- +++?? ?++?? Greece
+28 +++-- ?++?- ?+??- Hungary
+29 -+--- ????? ????? Iceland
+30 ++++- ?+??- ?+??? Ireland
+31 -+--- ?+??- ????? Israel
+32 +++-- ?++-- ?++?- Italy
+33 ++++- ++??- ++??? Japan
+34 +++++ +++?? +++?? Korea
+35 +++-- ?++?- ?+??- Luxembourg
+36 ++--- ?+??- ?+??- Mexico
+37 ++++- ?+??- ????? Netherlands
+38 +++-- ?+??- ?+??- New Zealand
+39 -+--- ?+??- ?+??? Norway
+40 ++++- +?++? +?+?? Poland
+41 ++++- ?++?- ?++?? Portugal
+42 ++--- ?+??- ????? Slovak Republic
+43 ++++- ++??? ????? Slovenia
+44 ++++- ++??- ++??? Spain
+45 ++++- ?+??- ?+??? Sweden
+46 -++-- ?+??- ????? Switzerland
+47 +-+++ +??++ ????? Turkey
+48 -++-- ?+??- ?+??- United Kingdom
+49 -+--- ?+??- ?+??- United States
+53 -+--- ?+??? ????? Argentina
+54 ++-+- ++??? ?+??? Brazil
+55 +++-- +++?- ?+??? Bulgaria
+56 +++-- ?+??- ????? Colombia
+57 +++-- ?+??? ????? Costa Rica
+58 +++-- ?++?- ?+??? Croatia
+59 -+--- ?+?-- ?+??- Cyprus2, 3
+60 ++++- ++++? +?+?? Hong Kong-China
+61 +++-- ?++?? ????? Indonesia
+62 -+--- ????? ????? Jordan
+63 +++-- ?+??- ????? Kazakhstan
+64 ++++- ++++? +++?? Latvia
+65 +++-- ????? ????? Liechtenstein
+66 ++++- ++??- ?+??? Lithuania
+67 ++++- +++?- ?++?? Macao-China
+68 +++-- ++??- ?+??? Malaysia
+69 ++++- ?++?? ????? Montenegro
+70 +++++ ++?+? +???? Peru
+71 -+--- -+?-- ?+??- Qatar
+72 +++-- ?++?- ?++?- Romania
+73 ++++- +++?- ?++?? Russian Federation
+74 ++++- ????? ????? Serbia
+75 ++++- ++++- +++?? Shanghai-China
+76 ++++- +++?- +++?? Singapore
+77 ++++- +++?- ++??? Chinese Taipei
+78 ++++- ++++? +++?? Thailand
+79 -++-- ??+?? ??+?? Tunisia
+80 -+--- -+?-- ????? United Arab Emirates
+81 ++++- +++?? ????? Uruguay
+82 +++++ +++?? +???? Viet Nam
+See OECD Volume IV territorial notes on Israel and Cyprus and sheet rows 86–87.
