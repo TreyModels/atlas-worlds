@@ -1,0 +1,9 @@
+check,countries,windows,primary_narrow,middle_narrow,higher_narrow,violations,countries_with_violation,perfect_nesting_if_exchangeable,codes
+all_three,33,33,23,6,2,0,0,0.0025892880,NNN 2|NNW 4|NWW 17|WWW 10
+outer_quintiles,33,33,23,7,3,0,0,,NNN 3|NNW 4|NWW 16|WWW 10
+at_least_five,33,33,14,4,0,2,2,,... 1|..W 3|.N. 2|.W. 1|.WW 5|N.W 3|NN. 1|NNW 1|NW. 1|NWW 8|W.. 1|W.W 1|WW. 1|WWW 4
+lower_secondary,33,33,23,11,2,0,0,,NNN 2|NNW 9|NWW 12|WWW 10
+four_years,33,33,23,6,1,0,0,,NNN 1|NNW 5|NWW 17|WWW 10
+current_attendance,33,33,23,6,7,4,4,,NNN 3|NNW 3|NWN 2|NWW 15|WWN 2|WWW 8
+latest_two,33,33,18,7,3,2,2,,NNN 2|NNW 4|NWW 12|WNW 1|WWN 1|WWW 13
+successive,33,60,36,12,5,5,4,,NNN 2|NNW 8|NWN 1|NWW 25|WNW 2|WWN 2|WWW 20

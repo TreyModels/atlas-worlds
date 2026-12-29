@@ -1,0 +1,17 @@
+iso3,country,group,age,pair,valid_waves,periods,common_waves,same_conditional,status
+IDN,Indonesia,comparison,25-34,primary_secondary,4,2002-03|2007|2012|2017,4,1,included
+KHM,Cambodia,comparison,25-34,primary_secondary,3,2010|2014|2021-22,2,1,included
+PHL,Philippines,discovery,25-34,primary_secondary,6,1993|2003|2008|2013|2017|2022,6,1,included
+VNM,Vietnam,comparison,25-34,primary_secondary,2,1997|2002,0,1,included
+IDN,Indonesia,comparison,25-34,secondary_higher,4,2002-03|2007|2012|2017,4,1,included
+KHM,Cambodia,comparison,25-34,secondary_higher,2,2014|2021-22,2,0,included
+PHL,Philippines,discovery,25-34,secondary_higher,6,1993|2003|2008|2013|2017|2022,6,1,included
+VNM,Vietnam,comparison,25-34,secondary_higher,0,,0,0,fewer than two comparable waves
+IDN,Indonesia,comparison,30-39,primary_secondary,4,2002-03|2007|2012|2017,4,1,included
+KHM,Cambodia,comparison,30-39,primary_secondary,4,2005|2010|2014|2021-22,1,1,included
+PHL,Philippines,discovery,30-39,primary_secondary,6,1993|2003|2008|2013|2017|2022,6,1,included
+VNM,Vietnam,comparison,30-39,primary_secondary,2,1997|2002,0,1,included
+IDN,Indonesia,comparison,30-39,secondary_higher,4,2002-03|2007|2012|2017,4,1,included
+KHM,Cambodia,comparison,30-39,secondary_higher,1,2021-22,1,0,fewer than two comparable waves
+PHL,Philippines,discovery,30-39,secondary_higher,6,1993|2003|2008|2013|2017|2022,6,1,included
+VNM,Vietnam,comparison,30-39,secondary_higher,0,,0,0,fewer than two comparable waves

@@ -1,0 +1,7 @@
+source,age,pair,n_narrow,n_other,if_narrow,narrow_lo,narrow_hi,if_other,other_lo,other_hi,difference_pp,conservative_lo,conservative_hi
+local,25-34,primary_secondary,2,1,100.000000,11.180340,100.000000,100.000000,1.250000,100.000000,0.000000,-88.819660,98.750000
+local,25-34,secondary_higher,0,2,,,,100.000000,11.180340,100.000000,,,
+local,30-39,primary_secondary,3,0,100.000000,23.207944,100.000000,,,,,,
+local,30-39,secondary_higher,0,1,,,,100.000000,1.250000,100.000000,,,
+WIDE,mixed,primary_secondary,26,10,76.923077,53.555068,92.301562,100.000000,64.519501,100.000000,-23.076923,-46.444932,27.782061
+WIDE,mixed,secondary_higher,6,27,66.666667,18.392059,96.994466,100.000000,85.018842,100.000000,-33.333333,-81.607941,11.975624

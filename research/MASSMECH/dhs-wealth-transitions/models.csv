@@ -1,0 +1,17 @@
+pair,age,annual,adjusted,n,slope,se_hc3,lo,hi,status
+primary_secondary,25-34,0,0,3,,,,,fewer than 20 countries
+primary_secondary,25-34,0,1,3,,,,,fewer than 20 countries
+primary_secondary,25-34,1,0,3,,,,,fewer than 20 countries
+primary_secondary,25-34,1,1,3,,,,,fewer than 20 countries
+secondary_higher,25-34,0,0,2,,,,,fewer than 20 countries
+secondary_higher,25-34,0,1,2,,,,,fewer than 20 countries
+secondary_higher,25-34,1,0,2,,,,,fewer than 20 countries
+secondary_higher,25-34,1,1,2,,,,,fewer than 20 countries
+primary_secondary,30-39,0,0,3,,,,,fewer than 20 countries
+primary_secondary,30-39,0,1,3,,,,,fewer than 20 countries
+primary_secondary,30-39,1,0,3,,,,,fewer than 20 countries
+primary_secondary,30-39,1,1,3,,,,,fewer than 20 countries
+secondary_higher,30-39,0,0,1,,,,,fewer than 20 countries
+secondary_higher,30-39,0,1,1,,,,,fewer than 20 countries
+secondary_higher,30-39,1,0,1,,,,,fewer than 20 countries
+secondary_higher,30-39,1,1,1,,,,,fewer than 20 countries

@@ -1,0 +1,9 @@
+pair,age,annual,adjusted,n,slope,se_hc3,lo,hi,status
+primary_secondary,mixed,0,0,36,-0.1377138,0.1671374,-0.4773779,0.2019503,ok
+primary_secondary,mixed,0,1,36,-0.2998220,0.1490196,-0.6046013,0.0049574,ok
+primary_secondary,mixed,1,0,36,-0.1955550,0.1351975,-0.4703093,0.0791994,ok
+primary_secondary,mixed,1,1,36,-0.2897732,0.2290489,-0.7582307,0.1786844,ok
+secondary_higher,mixed,0,0,33,-0.2546065,0.0914692,-0.4411592,-0.0680538,ok
+secondary_higher,mixed,0,1,33,-0.2145770,0.1446784,-0.5119677,0.0828138,ok
+secondary_higher,mixed,1,0,33,-0.1397461,0.0981946,-0.3400153,0.0605231,ok
+secondary_higher,mixed,1,1,33,-0.2704435,0.1723127,-0.6246374,0.0837504,ok

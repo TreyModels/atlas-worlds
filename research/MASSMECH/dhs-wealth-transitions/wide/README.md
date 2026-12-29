@@ -1,0 +1,22 @@
+# Did wealth gaps narrow at one level and widen at the next?
+
+In Bangladesh between 2004 and 2022, primary completion increased by 40.3 percentage points in the two poorest quintiles and 11.5 points in the two richest. At upper secondary the poorer group also gained, by 11.1 points. The richer group gained 25.2. In Egypt between 2005 and 2014 the gap narrowed at both levels.
+
+These figures come from the [World Inequality Database on Education](https://www.education-inequalities.org/indicators) (WIDE). The [April 2026 file](https://www.datocms-assets.com/41369/1779962350-wide_2026_apr_v2.csv) has 218 DHS country-years with published wealth estimates across 69 countries. The two main comparisons exclude the Philippines, where the question arose. For the first, 26 other countries had just one eligible survey and six had none. For the second, 26 had one and nine had none. The median span was 13 and 12 years, respectively.
+
+| Earlier and later levels | Countries | Later gap widened where earlier gap narrowed | Later gap widened elsewhere | Difference in rates | Holm p |
+|---|---:|---:|---:|---:|---:|
+| Primary and upper secondary | 36 | 20/26 | 10/10 | −23.1 points | .157 |
+| Upper secondary and two years of higher education | 33 | 4/6 | 27/27 | −33.3 points | .057 |
+
+The clearest regularity was how often the gap widened at the higher level, even where the gap below it also widened. The poorer group's completion rate rose in 27 of the 30 countries in which the upper secondary gap widened. Its rate of completing two years of higher education rose in 27 of the 31 countries in which that gap widened. Albania, Bolivia, Colombia and Sierra Leone had both a narrowing upper secondary gap and a widening higher education gap. The Philippines, considered separately over 2008–2022, also showed this pattern (−3.23 and +7.44 points).
+
+Comparing primary with lower secondary at the same ages gave 13/26 and 10/10. An additional comparison requested after inspecting the main results gave 8/13 and 22/23 for lower and upper secondary. The definition of change also matters. Requiring a primary gap reduction of at least five points and an upper secondary increase of at least five points gave 12/18 and 10/18. That percentage difference runs in the other direction. At the start, the poorer group's upper secondary rate was below 5% in 26 of 36 countries. Its rate for two years of higher education was below 5% in 29 of 33. Requiring every starting rate to be between 5% and 95% left only four countries for each main comparison.
+
+## Definitions and reproduction
+
+Run `python3 supplement.py /path/to/wide_apr2026.csv` with pandas, NumPy and SciPy. The script checks the file hash, retains only DHS wealth rows, and corrects a mixed-encoding issue in the name Côte d'Ivoire. [The plan](protocol.md) precedes the new direction counts. The additional lower-to-upper comparison is marked `posthoc_lower_upper`. The project has used WIDE in earlier work. All results are exploratory.
+
+Each group rate averages two published quintile rates with equal weights. Individual survey weights for combining the quintiles are unavailable here. [Indicator definitions](https://www.education-inequalities.org/indicators) and the [WIDE data note, page 1](https://www.datocms-assets.com/41369/1611507907-about-wide.pdf) explain the measures. These are primary and lower secondary completion at ages 15–24, upper secondary completion at 20–29 and completion of at least two or four years of higher education at 25–29. Current higher education attendance at ages 18–22 is a separate check. Two completed years need not confer a degree. WIDE measures different age bands in the same survey. Neither comparison follows individuals or establishes that growth at one level came first.
+
+[cells.csv](cells.csv) retains the quintile estimates and counts of available rates and denominators. A missing minimum means that a required rate or denominator was unavailable. [endpoints.csv](endpoints.csv) gives country-specific dates, eligibility and changes. [summary.csv](summary.csv) includes the sensitivity checks. Two-sided Fisher tests give p = .157 and .028 before adjustment. Holm adjustment covers the two planned comparisons in this supplement. The tests treat each country's observed direction as fixed. The data lack the sampling design and covariances for confidence intervals on the country changes. A small change may readily switch signs.

@@ -1,0 +1,292 @@
+check,iso3,country,start,end,stages,primary_change,middle_change,higher_change,directions,violation
+all_three,ALB,Albania,2009,2017,primary|secondary|higher,-0.215000,-18.720000,4.655000,NNW,0
+outer_quintiles,ALB,Albania,2009,2017,primary|secondary|higher,-0.710000,-28.160000,-3.900000,NNN,0
+at_least_five,ALB,Albania,2009,2017,primary|secondary|higher,-0.215000,-18.720000,4.655000,.N.,1
+lower_secondary,ALB,Albania,2009,2017,primary|lower|higher,-0.215000,-31.945000,4.655000,NNW,0
+four_years,ALB,Albania,2009,2017,primary|secondary|four,-0.215000,-18.720000,10.495000,NNW,0
+current_attendance,ALB,Albania,2009,2017,primary|secondary|attendance,-0.215000,-18.720000,-35.260000,NNN,0
+latest_two,ALB,Albania,2009,2017,primary|secondary|higher,-0.215000,-18.720000,4.655000,NNW,0
+successive,ALB,Albania,2009,2017,primary|secondary|higher,-0.215000,-18.720000,4.655000,NNW,0
+all_three,BFA,Burkina Faso,2003,2021,primary|secondary|higher,6.205000,12.710000,9.150000,WWW,0
+outer_quintiles,BFA,Burkina Faso,2003,2021,primary|secondary|higher,-0.550000,19.320000,16.930000,NWW,0
+at_least_five,BFA,Burkina Faso,2003,2021,primary|secondary|higher,6.205000,12.710000,9.150000,WWW,0
+lower_secondary,BFA,Burkina Faso,2003,2021,primary|lower|higher,6.205000,16.960000,9.150000,WWW,0
+four_years,BFA,Burkina Faso,2003,2021,primary|secondary|four,6.205000,12.710000,10.375000,WWW,0
+current_attendance,BFA,Burkina Faso,2003,2021,primary|secondary|attendance,6.205000,12.710000,6.755000,WWW,0
+latest_two,BFA,Burkina Faso,2010,2021,primary|secondary|higher,4.080000,13.795000,8.260000,WWW,0
+successive,BFA,Burkina Faso,2003,2010,primary|secondary|higher,2.125000,-1.085000,0.890000,WNW,1
+successive,BFA,Burkina Faso,2010,2021,primary|secondary|higher,4.080000,13.795000,8.260000,WWW,0
+all_three,BGD,Bangladesh,2004,2022,primary|secondary|higher,-28.785000,14.005000,9.940000,NWW,0
+outer_quintiles,BGD,Bangladesh,2004,2022,primary|secondary|higher,-36.680000,22.290000,15.440000,NWW,0
+at_least_five,BGD,Bangladesh,2004,2022,primary|secondary|higher,-28.785000,14.005000,9.940000,NWW,0
+lower_secondary,BGD,Bangladesh,2004,2022,primary|lower|higher,-28.785000,-16.730000,9.940000,NNW,0
+four_years,BGD,Bangladesh,2004,2022,primary|secondary|four,-28.785000,14.005000,20.185000,NWW,0
+current_attendance,BGD,Bangladesh,2004,2022,primary|secondary|attendance,-28.785000,14.005000,7.895000,NWW,0
+latest_two,BGD,Bangladesh,2014,2022,primary|secondary|higher,-11.725000,7.955000,17.700000,NWW,0
+successive,BGD,Bangladesh,2004,2007,primary|secondary|higher,-10.080000,0.350000,1.680000,NWW,0
+successive,BGD,Bangladesh,2007,2011,primary|secondary|higher,0.015000,3.655000,-1.845000,WWN,1
+successive,BGD,Bangladesh,2011,2014,primary|secondary|higher,-6.995000,2.045000,-7.595000,NWN,1
+successive,BGD,Bangladesh,2014,2022,primary|secondary|higher,-11.725000,7.955000,17.700000,NWW,0
+all_three,BOL,Bolivia,2003,2008,primary|secondary|higher,-15.170000,-2.230000,6.710000,NNW,0
+outer_quintiles,BOL,Bolivia,2003,2008,primary|secondary|higher,-20.260000,-3.180000,8.430000,NNW,0
+at_least_five,BOL,Bolivia,2003,2008,primary|secondary|higher,-15.170000,-2.230000,6.710000,N.W,0
+lower_secondary,BOL,Bolivia,2003,2008,primary|lower|higher,-15.170000,-12.435000,6.710000,NNW,0
+four_years,BOL,Bolivia,2003,2008,primary|secondary|four,-15.170000,-2.230000,2.430000,NNW,0
+current_attendance,BOL,Bolivia,2003,2008,primary|secondary|attendance,-15.170000,-2.230000,7.975000,NNW,0
+latest_two,BOL,Bolivia,2003,2008,primary|secondary|higher,-15.170000,-2.230000,6.710000,NNW,0
+successive,BOL,Bolivia,2003,2008,primary|secondary|higher,-15.170000,-2.230000,6.710000,NNW,0
+all_three,CIV,Côte d'Ivoire,2012,2021,primary|secondary|higher,-4.370000,8.175000,7.305000,NWW,0
+outer_quintiles,CIV,Côte d'Ivoire,2012,2021,primary|secondary|higher,-8.120000,9.740000,10.640000,NWW,0
+at_least_five,CIV,Côte d'Ivoire,2012,2021,primary|secondary|higher,-4.370000,8.175000,7.305000,.WW,0
+lower_secondary,CIV,Côte d'Ivoire,2012,2021,primary|lower|higher,-4.370000,9.830000,7.305000,NWW,0
+four_years,CIV,Côte d'Ivoire,2012,2021,primary|secondary|four,-4.370000,8.175000,18.385000,NWW,0
+current_attendance,CIV,Côte d'Ivoire,2012,2021,primary|secondary|attendance,-4.370000,8.175000,2.540000,NWW,0
+latest_two,CIV,Côte d'Ivoire,2012,2021,primary|secondary|higher,-4.370000,8.175000,7.305000,NWW,0
+successive,CIV,Côte d'Ivoire,2012,2021,primary|secondary|higher,-4.370000,8.175000,7.305000,NWW,0
+all_three,CMR,Cameroon,2004,2011,primary|secondary|higher,-3.100000,8.275000,3.025000,NWW,0
+outer_quintiles,CMR,Cameroon,2004,2011,primary|secondary|higher,6.870000,12.490000,7.640000,WWW,0
+at_least_five,CMR,Cameroon,2004,2011,primary|secondary|higher,-3.100000,8.275000,3.025000,.W.,0
+lower_secondary,CMR,Cameroon,2004,2011,primary|lower|higher,-3.100000,10.455000,3.025000,NWW,0
+four_years,CMR,Cameroon,2004,2011,primary|secondary|four,-3.100000,8.275000,1.490000,NWW,0
+current_attendance,CMR,Cameroon,2004,2011,primary|secondary|attendance,-3.100000,8.275000,7.510000,NWW,0
+latest_two,CMR,Cameroon,2004,2011,primary|secondary|higher,-3.100000,8.275000,3.025000,NWW,0
+successive,CMR,Cameroon,2004,2011,primary|secondary|higher,-3.100000,8.275000,3.025000,NWW,0
+all_three,COD,D. R. Congo,2007,2023,primary|secondary|higher,-17.585000,15.670000,10.570000,NWW,0
+outer_quintiles,COD,D. R. Congo,2007,2023,primary|secondary|higher,-24.640000,22.450000,16.140000,NWW,0
+at_least_five,COD,D. R. Congo,2007,2023,primary|secondary|higher,-17.585000,15.670000,10.570000,NWW,0
+lower_secondary,COD,D. R. Congo,2007,2023,primary|lower|higher,-17.585000,-0.745000,10.570000,NNW,0
+four_years,COD,D. R. Congo,2007,2023,primary|secondary|four,-17.585000,15.670000,14.445000,NWW,0
+current_attendance,COD,D. R. Congo,2007,2023,primary|secondary|attendance,-17.585000,15.670000,3.920000,NWW,0
+latest_two,COD,D. R. Congo,2013,2023,primary|secondary|higher,-5.425000,12.970000,7.835000,NWW,0
+successive,COD,D. R. Congo,2007,2013,primary|secondary|higher,-12.160000,2.700000,2.735000,NWW,0
+successive,COD,D. R. Congo,2013,2023,primary|secondary|higher,-5.425000,12.970000,7.835000,NWW,0
+all_three,COL,Colombia,2005,2015,primary|secondary|higher,-10.405000,-8.995000,5.065000,NNW,0
+outer_quintiles,COL,Colombia,2005,2015,primary|secondary|higher,-15.210000,-12.420000,0.890000,NNW,0
+at_least_five,COL,Colombia,2005,2015,primary|secondary|higher,-10.405000,-8.995000,5.065000,NNW,0
+lower_secondary,COL,Colombia,2005,2015,primary|lower|higher,-10.405000,-14.295000,5.065000,NNW,0
+four_years,COL,Colombia,2005,2015,primary|secondary|four,-10.405000,-8.995000,0.435000,NNW,0
+current_attendance,COL,Colombia,2005,2015,primary|secondary|attendance,-10.405000,-8.995000,6.975000,NNW,0
+latest_two,COL,Colombia,2010,2015,primary|secondary|higher,-2.990000,-4.140000,3.715000,NNW,0
+successive,COL,Colombia,2005,2010,primary|secondary|higher,-7.415000,-4.855000,1.350000,NNW,0
+successive,COL,Colombia,2010,2015,primary|secondary|higher,-2.990000,-4.140000,3.715000,NNW,0
+all_three,DOM,Dominican Rep.,2007,2013,primary|secondary|higher,-7.170000,2.045000,15.075000,NWW,0
+outer_quintiles,DOM,Dominican Rep.,2007,2013,primary|secondary|higher,-10.360000,1.920000,14.260000,NWW,0
+at_least_five,DOM,Dominican Rep.,2007,2013,primary|secondary|higher,-7.170000,2.045000,15.075000,N.W,0
+lower_secondary,DOM,Dominican Rep.,2007,2013,primary|lower|higher,-7.170000,-9.900000,15.075000,NNW,0
+four_years,DOM,Dominican Rep.,2007,2013,primary|secondary|four,-7.170000,2.045000,10.305000,NWW,0
+current_attendance,DOM,Dominican Rep.,2007,2013,primary|secondary|attendance,-7.170000,2.045000,-2.840000,NWN,1
+latest_two,DOM,Dominican Rep.,2007,2013,primary|secondary|higher,-7.170000,2.045000,15.075000,NWW,0
+successive,DOM,Dominican Rep.,2007,2013,primary|secondary|higher,-7.170000,2.045000,15.075000,NWW,0
+all_three,EGY,Egypt,2005,2014,primary|secondary|higher,-19.865000,-9.255000,-2.980000,NNN,0
+outer_quintiles,EGY,Egypt,2005,2014,primary|secondary|higher,-27.070000,-13.050000,-7.770000,NNN,0
+at_least_five,EGY,Egypt,2005,2014,primary|secondary|higher,-19.865000,-9.255000,-2.980000,NN.,0
+lower_secondary,EGY,Egypt,2005,2014,primary|lower|higher,-19.865000,-17.775000,-2.980000,NNN,0
+four_years,EGY,Egypt,2005,2014,primary|secondary|four,-19.865000,-9.255000,-7.210000,NNN,0
+current_attendance,EGY,Egypt,2005,2014,primary|secondary|attendance,-19.865000,-9.255000,-4.020000,NNN,0
+latest_two,EGY,Egypt,2005,2014,primary|secondary|higher,-19.865000,-9.255000,-2.980000,NNN,0
+successive,EGY,Egypt,2005,2014,primary|secondary|higher,-19.865000,-9.255000,-2.980000,NNN,0
+all_three,ETH,Ethiopia,2005,2011,primary|secondary|higher,7.055000,3.440000,9.390000,WWW,0
+outer_quintiles,ETH,Ethiopia,2005,2011,primary|secondary|higher,5.700000,3.570000,15.400000,WWW,0
+at_least_five,ETH,Ethiopia,2005,2011,primary|secondary|higher,7.055000,3.440000,9.390000,W.W,0
+lower_secondary,ETH,Ethiopia,2005,2011,primary|lower|higher,7.055000,6.000000,9.390000,WWW,0
+four_years,ETH,Ethiopia,2005,2011,primary|secondary|four,7.055000,3.440000,6.005000,WWW,0
+current_attendance,ETH,Ethiopia,2005,2011,primary|secondary|attendance,7.055000,3.440000,3.630000,WWW,0
+latest_two,ETH,Ethiopia,2005,2011,primary|secondary|higher,7.055000,3.440000,9.390000,WWW,0
+successive,ETH,Ethiopia,2005,2011,primary|secondary|higher,7.055000,3.440000,9.390000,WWW,0
+all_three,GHA,Ghana,2003,2022,primary|secondary|higher,-9.020000,32.035000,13.675000,NWW,0
+outer_quintiles,GHA,Ghana,2003,2022,primary|secondary|higher,-12.940000,42.760000,20.580000,NWW,0
+at_least_five,GHA,Ghana,2003,2022,primary|secondary|higher,-9.020000,32.035000,13.675000,NWW,0
+lower_secondary,GHA,Ghana,2003,2022,primary|lower|higher,-9.020000,2.390000,13.675000,NWW,0
+four_years,GHA,Ghana,2003,2022,primary|secondary|four,-9.020000,32.035000,16.835000,NWW,0
+current_attendance,GHA,Ghana,2003,2022,primary|secondary|attendance,-9.020000,32.035000,7.925000,NWW,0
+latest_two,GHA,Ghana,2014,2022,primary|secondary|higher,-1.050000,16.405000,2.665000,NWW,0
+successive,GHA,Ghana,2003,2014,primary|secondary|higher,-7.970000,15.630000,11.010000,NWW,0
+successive,GHA,Ghana,2014,2022,primary|secondary|higher,-1.050000,16.405000,2.665000,NWW,0
+all_three,JOR,Jordan,2007,2023,primary|secondary|higher,2.395000,12.310000,21.555000,WWW,0
+outer_quintiles,JOR,Jordan,2007,2023,primary|secondary|higher,4.200000,11.640000,25.180000,WWW,0
+at_least_five,JOR,Jordan,2007,2023,primary|secondary|higher,2.395000,12.310000,21.555000,.WW,0
+lower_secondary,JOR,Jordan,2007,2023,primary|lower|higher,2.395000,9.740000,21.555000,WWW,0
+four_years,JOR,Jordan,2007,2023,primary|secondary|four,2.395000,12.310000,28.245000,WWW,0
+current_attendance,JOR,Jordan,2007,2023,primary|secondary|attendance,2.395000,12.310000,7.720000,WWW,0
+latest_two,JOR,Jordan,2017,2023,primary|secondary|higher,0.085000,3.085000,8.545000,WWW,0
+successive,JOR,Jordan,2007,2012,primary|secondary|higher,-0.015000,4.915000,7.295000,NWW,0
+successive,JOR,Jordan,2012,2017,primary|secondary|higher,2.325000,4.310000,5.715000,WWW,0
+successive,JOR,Jordan,2017,2023,primary|secondary|higher,0.085000,3.085000,8.545000,WWW,0
+all_three,KEN,Kenya,2003,2022,primary|secondary|higher,-16.070000,5.885000,23.000000,NWW,0
+outer_quintiles,KEN,Kenya,2003,2022,primary|secondary|higher,-23.070000,9.170000,33.210000,NWW,0
+at_least_five,KEN,Kenya,2003,2022,primary|secondary|higher,-16.070000,5.885000,23.000000,NWW,0
+lower_secondary,KEN,Kenya,2003,2022,primary|lower|higher,-16.070000,-8.310000,23.000000,NNW,0
+four_years,KEN,Kenya,2003,2022,primary|secondary|four,-16.070000,5.885000,32.150000,NWW,0
+current_attendance,KEN,Kenya,2003,2022,primary|secondary|attendance,-16.070000,5.885000,19.460000,NWW,0
+latest_two,KEN,Kenya,2014,2022,primary|secondary|higher,-9.155000,-8.855000,12.565000,NNW,0
+successive,KEN,Kenya,2003,2014,primary|secondary|higher,-6.915000,14.740000,10.435000,NWW,0
+successive,KEN,Kenya,2014,2022,primary|secondary|higher,-9.155000,-8.855000,12.565000,NNW,0
+all_three,KHM,Cambodia,2005,2021,primary|secondary|higher,-21.320000,16.255000,17.800000,NWW,0
+outer_quintiles,KHM,Cambodia,2005,2021,primary|secondary|higher,-22.680000,23.690000,30.240000,NWW,0
+at_least_five,KHM,Cambodia,2005,2021,primary|secondary|higher,-21.320000,16.255000,17.800000,NWW,0
+lower_secondary,KHM,Cambodia,2005,2021,primary|lower|higher,-21.320000,1.715000,17.800000,NWW,0
+four_years,KHM,Cambodia,2005,2021,primary|secondary|four,-21.320000,16.255000,19.625000,NWW,0
+current_attendance,KHM,Cambodia,2005,2021,primary|secondary|attendance,-21.320000,16.255000,9.965000,NWW,0
+latest_two,KHM,Cambodia,2014,2021,primary|secondary|higher,-13.380000,4.580000,4.735000,NWW,0
+successive,KHM,Cambodia,2005,2010,primary|secondary|higher,-4.515000,8.235000,7.660000,NWW,0
+successive,KHM,Cambodia,2010,2014,primary|secondary|higher,-3.425000,3.440000,5.405000,NWW,0
+successive,KHM,Cambodia,2014,2021,primary|secondary|higher,-13.380000,4.580000,4.735000,NWW,0
+all_three,LBR,Liberia,2007,2019,primary|secondary|higher,3.875000,20.025000,10.835000,WWW,0
+outer_quintiles,LBR,Liberia,2007,2019,primary|secondary|higher,1.380000,25.210000,12.910000,WWW,0
+at_least_five,LBR,Liberia,2007,2019,primary|secondary|higher,3.875000,20.025000,10.835000,.WW,0
+lower_secondary,LBR,Liberia,2007,2019,primary|lower|higher,3.875000,15.860000,10.835000,WWW,0
+four_years,LBR,Liberia,2007,2019,primary|secondary|four,3.875000,20.025000,14.750000,WWW,0
+current_attendance,LBR,Liberia,2007,2019,primary|secondary|attendance,3.875000,20.025000,-2.030000,WWN,1
+latest_two,LBR,Liberia,2013,2019,primary|secondary|higher,-0.745000,5.000000,3.785000,NWW,0
+successive,LBR,Liberia,2007,2013,primary|secondary|higher,4.620000,15.025000,7.050000,WWW,0
+successive,LBR,Liberia,2013,2019,primary|secondary|higher,-0.745000,5.000000,3.785000,NWW,0
+all_three,LSO,Lesotho,2009,2024,primary|secondary|higher,-18.585000,24.045000,23.980000,NWW,0
+outer_quintiles,LSO,Lesotho,2009,2024,primary|secondary|higher,-20.630000,26.420000,31.630000,NWW,0
+at_least_five,LSO,Lesotho,2009,2024,primary|secondary|higher,-18.585000,24.045000,23.980000,NWW,0
+lower_secondary,LSO,Lesotho,2009,2024,primary|lower|higher,-18.585000,10.120000,23.980000,NWW,0
+four_years,LSO,Lesotho,2009,2024,primary|secondary|four,-18.585000,24.045000,31.230000,NWW,0
+current_attendance,LSO,Lesotho,2009,2024,primary|secondary|attendance,-18.585000,24.045000,8.810000,NWW,0
+latest_two,LSO,Lesotho,2014,2024,primary|secondary|higher,-10.590000,31.645000,16.020000,NWW,0
+successive,LSO,Lesotho,2009,2014,primary|secondary|higher,-7.995000,-7.600000,7.960000,NNW,0
+successive,LSO,Lesotho,2014,2024,primary|secondary|higher,-10.590000,31.645000,16.020000,NWW,0
+all_three,MDG,Madagascar,2004,2021,primary|secondary|higher,-2.270000,4.215000,12.270000,NWW,0
+outer_quintiles,MDG,Madagascar,2004,2021,primary|secondary|higher,-4.030000,6.450000,19.760000,NWW,0
+at_least_five,MDG,Madagascar,2004,2021,primary|secondary|higher,-2.270000,4.215000,12.270000,..W,0
+lower_secondary,MDG,Madagascar,2004,2021,primary|lower|higher,-2.270000,13.430000,12.270000,NWW,0
+four_years,MDG,Madagascar,2004,2021,primary|secondary|four,-2.270000,4.215000,14.825000,NWW,0
+current_attendance,MDG,Madagascar,2004,2021,primary|secondary|attendance,-2.270000,4.215000,-2.710000,NWN,1
+latest_two,MDG,Madagascar,2009,2021,primary|secondary|higher,0.365000,14.770000,9.890000,WWW,0
+successive,MDG,Madagascar,2004,2009,primary|secondary|higher,-2.635000,-10.555000,2.380000,NNW,0
+successive,MDG,Madagascar,2009,2021,primary|secondary|higher,0.365000,14.770000,9.890000,WWW,0
+all_three,MLI,Mali,2006,2024,primary|secondary|higher,20.485000,12.870000,8.885000,WWW,0
+outer_quintiles,MLI,Mali,2006,2024,primary|secondary|higher,12.930000,17.900000,12.330000,WWW,0
+at_least_five,MLI,Mali,2006,2024,primary|secondary|higher,20.485000,12.870000,8.885000,WWW,0
+lower_secondary,MLI,Mali,2006,2024,primary|lower|higher,20.485000,17.985000,8.885000,WWW,0
+four_years,MLI,Mali,2006,2024,primary|secondary|four,20.485000,12.870000,10.260000,WWW,0
+current_attendance,MLI,Mali,2006,2024,primary|secondary|attendance,20.485000,12.870000,6.020000,WWW,0
+latest_two,MLI,Mali,2006,2024,primary|secondary|higher,20.485000,12.870000,8.885000,WWW,0
+successive,MLI,Mali,2006,2024,primary|secondary|higher,20.485000,12.870000,8.885000,WWW,0
+all_three,MOZ,Mozambique,2003,2022,primary|secondary|higher,36.120000,27.425000,3.495000,WWW,0
+outer_quintiles,MOZ,Mozambique,2003,2022,primary|secondary|higher,36.220000,38.300000,6.760000,WWW,0
+at_least_five,MOZ,Mozambique,2003,2022,primary|secondary|higher,36.120000,27.425000,3.495000,WW.,0
+lower_secondary,MOZ,Mozambique,2003,2022,primary|lower|higher,36.120000,35.600000,3.495000,WWW,0
+four_years,MOZ,Mozambique,2003,2022,primary|secondary|four,36.120000,27.425000,4.160000,WWW,0
+current_attendance,MOZ,Mozambique,2003,2022,primary|secondary|attendance,36.120000,27.425000,4.655000,WWW,0
+latest_two,MOZ,Mozambique,2011,2022,primary|secondary|higher,8.540000,18.710000,0.805000,WWW,0
+successive,MOZ,Mozambique,2003,2011,primary|secondary|higher,27.580000,8.715000,2.690000,WWW,0
+successive,MOZ,Mozambique,2011,2022,primary|secondary|higher,8.540000,18.710000,0.805000,WWW,0
+all_three,MWI,Malawi,2004,2024,primary|secondary|higher,-2.070000,4.255000,10.810000,NWW,0
+outer_quintiles,MWI,Malawi,2004,2024,primary|secondary|higher,-1.370000,3.590000,19.060000,NWW,0
+at_least_five,MWI,Malawi,2004,2024,primary|secondary|higher,-2.070000,4.255000,10.810000,..W,0
+lower_secondary,MWI,Malawi,2004,2024,primary|lower|higher,-2.070000,2.310000,10.810000,NWW,0
+four_years,MWI,Malawi,2004,2024,primary|secondary|four,-2.070000,4.255000,11.685000,NWW,0
+current_attendance,MWI,Malawi,2004,2024,primary|secondary|attendance,-2.070000,4.255000,1.885000,NWW,0
+latest_two,MWI,Malawi,2010,2024,primary|secondary|higher,-3.855000,0.120000,6.910000,NWW,0
+successive,MWI,Malawi,2004,2010,primary|secondary|higher,1.785000,4.135000,3.900000,WWW,0
+successive,MWI,Malawi,2010,2024,primary|secondary|higher,-3.855000,0.120000,6.910000,NWW,0
+all_three,NAM,Namibia,2007,2013,primary|secondary|higher,-1.815000,3.825000,6.885000,NWW,0
+outer_quintiles,NAM,Namibia,2007,2013,primary|secondary|higher,-6.130000,-1.290000,8.530000,NNW,0
+at_least_five,NAM,Namibia,2007,2013,primary|secondary|higher,-1.815000,3.825000,6.885000,..W,0
+lower_secondary,NAM,Namibia,2007,2013,primary|lower|higher,-1.815000,0.540000,6.885000,NWW,0
+four_years,NAM,Namibia,2007,2013,primary|secondary|four,-1.815000,3.825000,6.875000,NWW,0
+current_attendance,NAM,Namibia,2007,2013,primary|secondary|attendance,-1.815000,3.825000,12.590000,NWW,0
+latest_two,NAM,Namibia,2007,2013,primary|secondary|higher,-1.815000,3.825000,6.885000,NWW,0
+successive,NAM,Namibia,2007,2013,primary|secondary|higher,-1.815000,3.825000,6.885000,NWW,0
+all_three,NER,Niger,2006,2012,primary|secondary|higher,3.030000,0.965000,0.625000,WWW,0
+outer_quintiles,NER,Niger,2006,2012,primary|secondary|higher,5.760000,2.250000,1.370000,WWW,0
+at_least_five,NER,Niger,2006,2012,primary|secondary|higher,3.030000,0.965000,0.625000,...,0
+lower_secondary,NER,Niger,2006,2012,primary|lower|higher,3.030000,1.990000,0.625000,WWW,0
+four_years,NER,Niger,2006,2012,primary|secondary|four,3.030000,0.965000,0.240000,WWW,0
+current_attendance,NER,Niger,2006,2012,primary|secondary|attendance,3.030000,0.965000,0.450000,WWW,0
+latest_two,NER,Niger,2006,2012,primary|secondary|higher,3.030000,0.965000,0.625000,WWW,0
+successive,NER,Niger,2006,2012,primary|secondary|higher,3.030000,0.965000,0.625000,WWW,0
+all_three,NGA,Nigeria,2003,2013,primary|secondary|higher,17.965000,17.760000,10.660000,WWW,0
+outer_quintiles,NGA,Nigeria,2003,2013,primary|secondary|higher,20.630000,18.730000,13.980000,WWW,0
+at_least_five,NGA,Nigeria,2003,2013,primary|secondary|higher,17.965000,17.760000,10.660000,WWW,0
+lower_secondary,NGA,Nigeria,2003,2013,primary|lower|higher,17.965000,16.785000,10.660000,WWW,0
+four_years,NGA,Nigeria,2003,2013,primary|secondary|four,17.965000,17.760000,5.530000,WWW,0
+current_attendance,NGA,Nigeria,2003,2013,primary|secondary|attendance,17.965000,17.760000,5.975000,WWW,0
+latest_two,NGA,Nigeria,2008,2013,primary|secondary|higher,8.495000,4.840000,4.930000,WWW,0
+successive,NGA,Nigeria,2003,2008,primary|secondary|higher,9.470000,12.920000,5.730000,WWW,0
+successive,NGA,Nigeria,2008,2013,primary|secondary|higher,8.495000,4.840000,4.930000,WWW,0
+all_three,NPL,Nepal,2006,2022,primary|secondary|higher,-19.520000,20.160000,3.735000,NWW,0
+outer_quintiles,NPL,Nepal,2006,2022,primary|secondary|higher,-25.250000,30.820000,8.490000,NWW,0
+at_least_five,NPL,Nepal,2006,2022,primary|secondary|higher,-19.520000,20.160000,3.735000,NW.,0
+lower_secondary,NPL,Nepal,2006,2022,primary|lower|higher,-19.520000,-10.830000,3.735000,NNW,0
+four_years,NPL,Nepal,2006,2022,primary|secondary|four,-19.520000,20.160000,3.735000,NWW,0
+current_attendance,NPL,Nepal,2006,2022,primary|secondary|attendance,-19.520000,20.160000,25.260000,NWW,0
+latest_two,NPL,Nepal,2016,2022,primary|secondary|higher,3.450000,6.615000,-10.620000,WWN,1
+successive,NPL,Nepal,2006,2011,primary|secondary|higher,-3.795000,10.260000,8.790000,NWW,0
+successive,NPL,Nepal,2011,2016,primary|secondary|higher,-19.175000,3.285000,5.565000,NWW,0
+successive,NPL,Nepal,2016,2022,primary|secondary|higher,3.450000,6.615000,-10.620000,WWN,1
+all_three,RWA,Rwanda,2005,2020,primary|secondary|higher,16.045000,23.940000,14.120000,WWW,0
+outer_quintiles,RWA,Rwanda,2005,2020,primary|secondary|higher,13.360000,32.710000,24.050000,WWW,0
+at_least_five,RWA,Rwanda,2005,2020,primary|secondary|higher,16.045000,23.940000,14.120000,WWW,0
+lower_secondary,RWA,Rwanda,2005,2020,primary|lower|higher,16.045000,20.440000,14.120000,WWW,0
+four_years,RWA,Rwanda,2005,2020,primary|secondary|four,16.045000,23.940000,15.445000,WWW,0
+current_attendance,RWA,Rwanda,2005,2020,primary|secondary|attendance,16.045000,23.940000,-0.010000,WWN,1
+latest_two,RWA,Rwanda,2015,2020,primary|secondary|higher,2.575000,6.810000,4.615000,WWW,0
+successive,RWA,Rwanda,2005,2010,primary|secondary|higher,11.385000,7.045000,3.010000,WWW,0
+successive,RWA,Rwanda,2010,2015,primary|secondary|higher,2.085000,10.085000,6.495000,WWW,0
+successive,RWA,Rwanda,2015,2020,primary|secondary|higher,2.575000,6.810000,4.615000,WWW,0
+all_three,SEN,Senegal,2014,2023,primary|secondary|higher,-2.935000,6.835000,7.565000,NWW,0
+outer_quintiles,SEN,Senegal,2014,2023,primary|secondary|higher,-5.400000,8.440000,7.550000,NWW,0
+at_least_five,SEN,Senegal,2014,2023,primary|secondary|higher,-2.935000,6.835000,7.565000,.WW,0
+lower_secondary,SEN,Senegal,2014,2023,primary|lower|higher,-2.935000,2.865000,7.565000,NWW,0
+four_years,SEN,Senegal,2014,2023,primary|secondary|four,-2.935000,6.835000,12.710000,NWW,0
+current_attendance,SEN,Senegal,2014,2023,primary|secondary|attendance,-2.935000,6.835000,6.825000,NWW,0
+latest_two,SEN,Senegal,2014,2023,primary|secondary|higher,-2.935000,6.835000,7.565000,NWW,0
+successive,SEN,Senegal,2014,2023,primary|secondary|higher,-2.935000,6.835000,7.565000,NWW,0
+all_three,SLE,Sierra Leone,2008,2019,primary|secondary|higher,-9.745000,-4.555000,8.435000,NNW,0
+outer_quintiles,SLE,Sierra Leone,2008,2019,primary|secondary|higher,-16.340000,-9.690000,10.620000,NNW,0
+at_least_five,SLE,Sierra Leone,2008,2019,primary|secondary|higher,-9.745000,-4.555000,8.435000,N.W,0
+lower_secondary,SLE,Sierra Leone,2008,2019,primary|lower|higher,-9.745000,13.305000,8.435000,NWW,0
+four_years,SLE,Sierra Leone,2008,2019,primary|secondary|four,-9.745000,-4.555000,16.205000,NNW,0
+current_attendance,SLE,Sierra Leone,2008,2019,primary|secondary|attendance,-9.745000,-4.555000,-2.780000,NNN,0
+latest_two,SLE,Sierra Leone,2013,2019,primary|secondary|higher,2.425000,-12.910000,7.635000,WNW,1
+successive,SLE,Sierra Leone,2008,2013,primary|secondary|higher,-12.170000,8.355000,0.800000,NWW,0
+successive,SLE,Sierra Leone,2013,2019,primary|secondary|higher,2.425000,-12.910000,7.635000,WNW,1
+all_three,TJK,Tajikistan,2012,2023,primary|secondary|higher,-2.815000,-13.330000,-1.375000,NNN,0
+outer_quintiles,TJK,Tajikistan,2012,2023,primary|secondary|higher,-4.130000,-20.540000,-3.390000,NNN,0
+at_least_five,TJK,Tajikistan,2012,2023,primary|secondary|higher,-2.815000,-13.330000,-1.375000,.N.,1
+lower_secondary,TJK,Tajikistan,2012,2023,primary|lower|higher,-2.815000,-7.940000,-1.375000,NNN,0
+four_years,TJK,Tajikistan,2012,2023,primary|secondary|four,-2.815000,-13.330000,4.245000,NNW,0
+current_attendance,TJK,Tajikistan,2012,2023,primary|secondary|attendance,-2.815000,-13.330000,0.070000,NNW,0
+latest_two,TJK,Tajikistan,2017,2023,primary|secondary|higher,-0.600000,-9.100000,-1.470000,NNN,0
+successive,TJK,Tajikistan,2012,2017,primary|secondary|higher,-2.215000,-4.230000,0.095000,NNW,0
+successive,TJK,Tajikistan,2017,2023,primary|secondary|higher,-0.600000,-9.100000,-1.470000,NNN,0
+all_three,TZA,U. R. Tanzania,2004,2022,primary|secondary|higher,-5.475000,9.650000,7.755000,NWW,0
+outer_quintiles,TZA,U. R. Tanzania,2004,2022,primary|secondary|higher,-5.680000,13.160000,11.770000,NWW,0
+at_least_five,TZA,U. R. Tanzania,2004,2022,primary|secondary|higher,-5.475000,9.650000,7.755000,NWW,0
+lower_secondary,TZA,U. R. Tanzania,2004,2022,primary|lower|higher,-5.475000,22.955000,7.755000,NWW,0
+four_years,TZA,U. R. Tanzania,2004,2022,primary|secondary|four,-5.475000,9.650000,6.680000,NWW,0
+current_attendance,TZA,U. R. Tanzania,2004,2022,primary|secondary|attendance,-5.475000,9.650000,1.125000,NWW,0
+latest_two,TZA,U. R. Tanzania,2015,2022,primary|secondary|higher,5.265000,2.860000,4.580000,WWW,0
+successive,TZA,U. R. Tanzania,2004,2015,primary|secondary|higher,-10.740000,6.790000,3.175000,NWW,0
+successive,TZA,U. R. Tanzania,2015,2022,primary|secondary|higher,5.265000,2.860000,4.580000,WWW,0
+all_three,UGA,Uganda,2006,2011,primary|secondary|higher,5.120000,4.965000,1.445000,WWW,0
+outer_quintiles,UGA,Uganda,2006,2011,primary|secondary|higher,3.340000,9.110000,3.470000,WWW,0
+at_least_five,UGA,Uganda,2006,2011,primary|secondary|higher,5.120000,4.965000,1.445000,W..,0
+lower_secondary,UGA,Uganda,2006,2011,primary|lower|higher,5.120000,6.995000,1.445000,WWW,0
+four_years,UGA,Uganda,2006,2011,primary|secondary|four,5.120000,4.965000,0.280000,WWW,0
+current_attendance,UGA,Uganda,2006,2011,primary|secondary|attendance,5.120000,4.965000,2.905000,WWW,0
+latest_two,UGA,Uganda,2006,2011,primary|secondary|higher,5.120000,4.965000,1.445000,WWW,0
+successive,UGA,Uganda,2006,2011,primary|secondary|higher,5.120000,4.965000,1.445000,WWW,0
+all_three,ZMB,Zambia,2007,2024,primary|secondary|higher,-7.255000,15.100000,12.970000,NWW,0
+outer_quintiles,ZMB,Zambia,2007,2024,primary|secondary|higher,-10.100000,15.220000,19.580000,NWW,0
+at_least_five,ZMB,Zambia,2007,2024,primary|secondary|higher,-7.255000,15.100000,12.970000,NWW,0
+lower_secondary,ZMB,Zambia,2007,2024,primary|lower|higher,-7.255000,5.555000,12.970000,NWW,0
+four_years,ZMB,Zambia,2007,2024,primary|secondary|four,-7.255000,15.100000,22.800000,NWW,0
+current_attendance,ZMB,Zambia,2007,2024,primary|secondary|attendance,-7.255000,15.100000,1.910000,NWW,0
+latest_two,ZMB,Zambia,2013,2024,primary|secondary|higher,1.845000,5.765000,8.960000,WWW,0
+successive,ZMB,Zambia,2007,2013,primary|secondary|higher,-9.100000,9.335000,4.010000,NWW,0
+successive,ZMB,Zambia,2013,2024,primary|secondary|higher,1.845000,5.765000,8.960000,WWW,0
+all_three,ZWE,Zimbabwe,2005,2015,primary|secondary|higher,-2.500000,13.980000,7.825000,NWW,0
+outer_quintiles,ZWE,Zimbabwe,2005,2015,primary|secondary|higher,-3.240000,22.260000,13.800000,NWW,0
+at_least_five,ZWE,Zimbabwe,2005,2015,primary|secondary|higher,-2.500000,13.980000,7.825000,.WW,0
+lower_secondary,ZWE,Zimbabwe,2005,2015,primary|lower|higher,-2.500000,-5.820000,7.825000,NNW,0
+four_years,ZWE,Zimbabwe,2005,2015,primary|secondary|four,-2.500000,13.980000,5.415000,NWW,0
+current_attendance,ZWE,Zimbabwe,2005,2015,primary|secondary|attendance,-2.500000,13.980000,1.535000,NWW,0
+latest_two,ZWE,Zimbabwe,2010,2015,primary|secondary|higher,1.650000,5.545000,6.245000,WWW,0
+successive,ZWE,Zimbabwe,2005,2010,primary|secondary|higher,-4.150000,8.435000,1.580000,NWW,0
+successive,ZWE,Zimbabwe,2010,2015,primary|secondary|higher,1.650000,5.545000,6.245000,WWW,0
