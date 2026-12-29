@@ -1,0 +1,5 @@
+rank_rule,evidence,rank_n,rank_only_min,rank_only_max,also_other_min,also_other_max
+yes,margins,19,0,2,17,19
+partly_or_yes,margins,30,0,2,28,30
+yes,margins_and_scores,19,0,0,19,19
+partly_or_yes,margins_and_scores,30,0,1,29,30

@@ -1,0 +1,13 @@
+rank_rule,rank_n,other,other_any_n,both_min,both_max
+yes,19,reading,35,17,19
+yes,19,mathematics,32,14,19
+yes,19,science,32,14,19
+yes,19,trend,26,8,19
+yes,19,equity,27,9,19
+yes,19,engagement,24,6,19
+partly_or_yes,30,reading,35,28,30
+partly_or_yes,30,mathematics,32,25,30
+partly_or_yes,30,science,32,25,30
+partly_or_yes,30,trend,26,19,26
+partly_or_yes,30,equity,27,20,27
+partly_or_yes,30,engagement,24,17,24
