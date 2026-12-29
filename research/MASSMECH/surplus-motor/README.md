@@ -33,7 +33,7 @@ The scripts regenerate the numerical exhibits. Narrative and typeset table value
 | Figure 3b | [Timing protocol](timing/protocol.md), [code](timing/check.py), [all forecast errors](timing/origin-losses.csv), [estimates](timing/scores.csv), [paired comparisons](timing/horizon-contrasts.csv) |
 | Figure 4 | Matched 160-system completion panel, with a step at each observed threshold |
 | Figure 5 | Original reform-year curve and [baseline comparisons](https://github.com/TreyModels/atlas-worlds/blob/massmech-reader-revision-2026-12-27/research/MASSMECH/reader-revision/fee-estimates.csv) |
-| Figure 6 | [All timing estimates](https://github.com/TreyModels/atlas-worlds/blob/massmech-reader-revision-2026-12-27/research/MASSMECH/review-revision/figure6-estimates.csv) |
+| Figure 6a | [All timing estimates](https://github.com/TreyModels/atlas-worlds/blob/massmech-reader-revision-2026-12-27/research/MASSMECH/review-revision/figure6-estimates.csv) |
 | Figure 6b | [16-model simulation](checks/macro.csv), [paired precision](checks/paired.csv) and [chart](checks/chart.py) |
 | Figure 7 | [Paired draws and Monte Carlo precision](checks/paired.csv), [calculation](checks/audit.py), [chart](checks/chart.py) |
 | Figure A1 | Eleven total-spending comparisons from spending-growth-dec26/pairs.csv |

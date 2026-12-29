@@ -17,3 +17,5 @@ Each chart occupies the working paper’s text width, 158 mm, except 3a and 3b a
 Compare pooled detection with and without country trends on identical draws. Paired dot plot, percentages from checks/paired.csv, seven scenarios. Separate opposing signs from uniform gains and false alarms.
 
 Figure 6b adds all 16 estimates as ticks with their means and observed range. The range is across comparisons, not an uncertainty interval. Figure 7 shows pooled conditional detection rates including opposite directions. PDF, SVG and PNG rendered from the archived CSVs.
+
+Figures 2, 4 and 5 revised. Median diamonds have white edges, the 95% reference is dashed and the fee panels share one vertical scale. Verified full interval range from −7.24 to +47.52 points fits inside −12 to +52. Figure 6a and Figure 6b are paired.
