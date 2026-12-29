@@ -1,0 +1,8 @@
+National update 2026-12-16 status Counter({'': 17556})
+Population reports 6747 1990 2024
+Sources 4576 Counter({1: 4576}) [("Country's submission to UNESCO OECD Eurostat (UOE) joint data collection", 1790), ("Country's submission to UIS SFE Questionnaire A/B/C", 1777), ('Source: UIS Dynamic template based on data provided by country', 429), ('Source: UIS Dynamic template based on UIS Education Survey', 293), ('Source: UIS Dynamic templateData from UIS Education Survey', 24), ('Source: UIS Dynamic templateUDISE+ and NIOS (https://dashboard.udiseplus.gov.in/#/reportDashboard/sReport https://www.nios.ac.in/default.aspx)', 15)]
+School reports 4577 2000 2026 Counter({('', ''): 4508, ('', 'UIS_EST'): 53, ('', 'NAT_EST'): 15, ('NA', ''): 1})
+Structure 68860
+Five-year pairs 1 Counter({'both': 740, 'valid': 740, 'common': 610, 'structure': 579, 'unflagged': 579})
+Five-year pairs 2 Counter({'both': 665, 'valid': 664, 'common': 590, 'structure': 549, 'unflagged': 548, 'NAT_EST': 1})
+Five-year pairs 3 Counter({'both': 633, 'valid': 633, 'common': 554, 'structure': 515, 'unflagged': 514, 'NAT_EST': 1})

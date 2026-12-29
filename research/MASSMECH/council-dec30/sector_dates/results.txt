@@ -1,0 +1,19 @@
+Max fractional sector sum error 3.04e-15 over 714 totals.
+all 1 eq 101 31 22 46 3 30 24 30 10
+all 1 ev 101 31 38 30 3 30 19 9 7
+all 1 qv 101 31 23 2 18 58 12 23 6
+all 0 eq 69 27 12 22 2 33 16 19 5
+all 0 ev 69 27 16 18 3 32 16 8 5
+all 0 qv 69 27 10 4 9 46 9 17 3
+room 1 eq 88 27 22 44 3 19 24 24 10
+room 1 ev 88 27 38 28 3 19 19 9 7
+room 1 qv 88 27 23 2 18 45 12 17 6
+room 0 eq 46 20 12 21 2 11 16 9 5
+room 0 ev 46 20 16 17 3 10 16 7 5
+room 0 qv 46 20 10 4 9 23 9 8 3
+alternate 1 eq 62 31 14 30 1 17 21 19 4
+alternate 1 ev 62 31 26 18 0 18 16 5 4
+alternate 1 qv 62 31 14 1 12 35 11 16 2
+alternate 0 eq 40 24 9 10 2 19 10 12 4
+alternate 0 ev 40 24 10 9 1 20 9 5 4
+alternate 0 qv 40 24 8 3 3 26 5 11 2

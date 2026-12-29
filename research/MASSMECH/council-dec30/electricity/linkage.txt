@@ -1,0 +1,3 @@
+Linked school rows by national status [('C', 811), ('E', 1780), ('M', 1673)]
+No comparison by year [('2025', 275), ('2026', 38)]
+Differences at school rows (system, year, level, UN, WDI) [('ECU', '2020', '1', '98.9', '98.8'), ('ECU', '2020', '2', '98.9', '98.8'), ('ECU', '2020', '3', '98.9', '98.8')]

@@ -1,0 +1,140 @@
+UN EG_ACS_ELEC national rows by Nature and source Counter({('M', 'World Bank'): 2523, ('E', 'World Bank'): 1531, ('C', 'World Bank'): 1271})
+Roster systems lacking UN rows ['ASM', 'CHI', 'XKX']
+UIS school rows by source label count, magnitude, qualifier Counter({('1', '', ''): 4508, ('1', '', 'UIS_EST'): 53, ('1', '', 'NAT_EST'): 15, ('0', 'NA', ''): 1})
+All UIS rows with empty WDI, entry, duration fields 313 24 24
+Rows show N systems -- -0 -+ 0- 00 0+ +- +0 ++ opposite systemsWithOpposite oppositeBothAtLeast1pp national(- 0 +) school(- 0 +)
+First sign is population. WDI rows use the same UN-selected dates where available. Nature applies only to UN.
+
+Stage 1 first applicable reason Counter({'missing UIS endpoint': 3600, 'eligible': 579, 'changed source': 127, 'changed structure': 31, 'qualifier': 3})
+CC UN 31 16 0 0 1 0 4 1 3 4 18 4 4 2 1 5 25 3 8 20
+CC WDI 31 16 0 0 1 0 4 1 3 4 18 4 4 2 1 5 25 3 8 20 missing 0 opposite in both 4
+CC.first UN 16 16 0 0 0 0 1 1 3 4 7 3 3 2 0 2 14 3 5 8
+CC.first WDI 16 16 0 0 0 0 1 1 3 4 7 3 3 2 0 2 14 3 5 8 missing 0 opposite in both 3
+CC.start100(UN,school)=00 UN 22 10 0 0 1 0 0 1 2 0 18 3 3 1 1 1 20 2 0 20
+CC.start100(UN,school)=01 UN 5 5 0 0 0 0 0 0 1 4 0 1 1 1 0 0 5 1 4 0
+CC.start100(UN,school)=10 UN 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+CC.start100(UN,school)=11 UN 4 1 0 0 0 0 4 0 0 0 0 0 0 0 0 4 0 0 4 0
+All UN 579 97 1 9 8 8 423 7 13 39 71 21 16 8 18 438 123 22 471 86
+All WDI 579 97 1 9 8 8 423 7 13 39 71 21 16 8 18 438 123 22 471 86 missing 0 opposite in both 21
+All.first UN 97 97 0 3 2 2 45 0 7 11 27 9 9 4 5 47 45 9 59 29
+All.first WDI 97 97 0 3 2 2 45 0 7 11 27 9 9 4 5 47 45 9 59 29 missing 0 opposite in both 9
+All.start100(UN,school)=00 UN 88 35 0 0 5 0 0 3 9 0 71 14 11 6 5 3 80 9 0 79
+All.start100(UN,school)=01 UN 48 21 1 4 0 0 0 0 4 39 0 4 3 2 5 0 43 5 43 0
+All.start100(UN,school)=10 UN 12 6 0 0 3 5 0 4 0 0 0 3 3 0 3 9 0 5 0 7
+All.start100(UN,school)=11 UN 431 52 0 5 0 3 423 0 0 0 0 0 0 0 5 426 0 3 428 0
+UN-date-group.CC UN 31 16 0 0 1 0 4 1 3 4 18 4 4 2 1 5 25 3 8 20
+UN-date-group.CC WDI 31 16 0 0 1 0 4 1 3 4 18 4 4 2 1 5 25 3 8 20 missing 0 opposite in both 4
+UN-date-group.CE UN 4 3 0 0 0 0 1 0 1 2 0 1 1 0 0 1 3 1 3 0
+UN-date-group.CE WDI 4 3 0 0 0 0 1 0 1 2 0 1 1 0 0 1 3 1 3 0 missing 0 opposite in both 1
+UN-date-group.CM UN 54 34 0 0 2 0 10 4 5 12 21 7 6 4 2 14 38 5 22 27
+UN-date-group.CM WDI 54 34 0 0 2 0 10 4 5 12 21 7 6 4 2 14 38 5 22 27 missing 0 opposite in both 7
+UN-date-group.EC UN 1 1 0 0 1 0 0 0 0 0 0 1 1 0 1 0 0 0 0 1
+UN-date-group.EC WDI 1 1 0 0 1 0 0 0 0 0 0 1 1 0 1 0 0 0 0 1 missing 0 opposite in both 1
+UN-date-group.EE UN 320 42 0 0 0 1 319 0 0 0 0 0 0 0 0 320 0 1 319 0
+UN-date-group.EE WDI 320 42 0 0 0 1 319 0 0 0 0 0 0 0 0 320 0 1 319 0 missing 0 opposite in both 0
+UN-date-group.EM UN 71 39 0 0 0 2 68 1 0 0 0 0 0 0 0 71 0 2 68 1
+UN-date-group.EM WDI 71 39 0 0 0 2 68 1 0 0 0 0 0 0 0 71 0 2 68 1 missing 0 opposite in both 0
+UN-date-group.MC UN 19 14 0 2 4 0 1 0 2 1 9 6 6 2 6 1 12 2 4 13
+UN-date-group.MC WDI 19 14 0 2 4 0 1 0 2 1 9 6 6 2 6 1 12 2 4 13 missing 0 opposite in both 6
+UN-date-group.ME UN 19 5 0 0 0 1 11 0 0 7 0 0 0 0 0 12 7 1 18 0
+UN-date-group.ME WDI 19 5 0 0 0 1 11 0 0 7 0 0 0 0 0 12 7 1 18 0 missing 0 opposite in both 0
+UN-date-group.MM UN 60 33 1 7 0 4 9 1 2 13 23 2 2 0 8 14 38 7 29 24
+UN-date-group.MM WDI 60 33 1 7 0 4 9 1 2 13 23 2 2 0 8 14 38 7 29 24 missing 0 opposite in both 2
+UIS_EST UN endpoint types Counter()
+UIS_EST UN 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UIS_EST WDI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 missing 0 opposite in both 0
+NAT_EST UN endpoint types Counter()
+NAT_EST UN 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+NAT_EST WDI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 missing 0 opposite in both 0
+
+Stage 2 first applicable reason Counter({'missing UIS endpoint': 3675, 'eligible': 548, 'changed source': 67, 'changed structure': 41, 'qualifier': 7, 'invalid or magnitude': 1, 'NAT_EST': 1})
+CC UN 27 14 0 0 1 0 4 1 3 4 14 4 3 1 1 5 21 3 8 16
+CC WDI 27 14 0 0 1 0 4 1 3 4 14 4 3 1 1 5 21 3 8 16 missing 0 opposite in both 4
+CC.first UN 14 14 0 0 0 0 1 1 1 4 7 1 1 1 0 2 12 1 5 8
+CC.first WDI 14 14 0 0 0 0 1 1 1 4 7 1 1 1 0 2 12 1 5 8 missing 0 opposite in both 1
+CC.start100(UN,school)=00 UN 18 8 0 0 1 0 0 1 2 0 14 3 2 0 1 1 16 2 0 16
+CC.start100(UN,school)=01 UN 5 5 0 0 0 0 0 0 1 4 0 1 1 1 0 0 5 1 4 0
+CC.start100(UN,school)=10 UN 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+CC.start100(UN,school)=11 UN 4 1 0 0 0 0 4 0 0 0 0 0 0 0 0 4 0 0 4 0
+All UN 548 93 4 7 2 8 426 8 14 41 38 16 10 9 13 442 93 26 474 48
+All WDI 548 93 4 7 2 8 426 8 14 41 38 16 10 9 13 442 93 26 474 48 missing 0 opposite in both 16
+All.first UN 93 93 1 3 0 2 48 2 5 14 18 5 5 4 4 52 37 8 65 20
+All.first WDI 93 93 1 3 0 2 48 2 5 14 18 5 5 4 4 52 37 8 65 20 missing 0 opposite in both 5
+All.start100(UN,school)=00 UN 53 23 2 0 2 0 0 3 8 0 38 10 7 4 4 3 46 10 0 43
+All.start100(UN,school)=01 UN 51 24 0 4 0 0 0 0 6 41 0 6 4 5 4 0 47 6 45 0
+All.start100(UN,school)=10 UN 12 6 2 0 0 5 0 5 0 0 0 0 0 0 2 10 0 7 0 5
+All.start100(UN,school)=11 UN 432 56 0 3 0 3 426 0 0 0 0 0 0 0 3 429 0 3 429 0
+UN-date-group.CC UN 27 14 0 0 1 0 4 1 3 4 14 4 3 1 1 5 21 3 8 16
+UN-date-group.CC WDI 27 14 0 0 1 0 4 1 3 4 14 4 3 1 1 5 21 3 8 16 missing 0 opposite in both 4
+UN-date-group.CE UN 4 3 0 0 0 0 1 0 0 3 0 0 0 0 0 1 3 0 4 0
+UN-date-group.CE WDI 4 3 0 0 0 0 1 0 0 3 0 0 0 0 0 1 3 0 4 0 missing 0 opposite in both 0
+UN-date-group.CM UN 43 28 1 0 1 0 10 3 7 11 10 8 7 5 2 13 28 8 21 14
+UN-date-group.CM WDI 43 28 1 0 1 0 10 3 7 11 10 8 7 5 2 13 28 8 21 14 missing 0 opposite in both 8
+UN-date-group.EC UN 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0
+UN-date-group.EC WDI 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 missing 0 opposite in both 0
+UN-date-group.EE UN 322 43 0 0 0 1 320 1 0 0 0 0 0 0 0 322 0 1 320 1
+UN-date-group.EE WDI 322 43 0 0 0 1 320 1 0 0 0 0 0 0 0 322 0 1 320 1 missing 0 opposite in both 0
+UN-date-group.EM UN 71 39 0 0 0 2 69 0 0 0 0 0 0 0 0 71 0 2 69 0
+UN-date-group.EM WDI 71 39 0 0 0 2 69 0 0 0 0 0 0 0 0 71 0 2 69 0 missing 0 opposite in both 0
+UN-date-group.MC UN 14 12 2 2 0 0 1 0 1 2 6 1 1 1 4 1 9 3 5 6
+UN-date-group.MC WDI 14 12 2 2 0 0 1 0 1 2 6 1 1 1 4 1 9 3 5 6 missing 0 opposite in both 1
+UN-date-group.ME UN 19 5 0 0 0 1 11 0 0 7 0 0 0 0 0 12 7 1 18 0
+UN-date-group.ME WDI 19 5 0 0 0 1 11 0 0 7 0 0 0 0 0 12 7 1 18 0 missing 0 opposite in both 0
+UN-date-group.MM UN 47 27 0 5 0 4 10 3 3 14 8 3 2 2 5 17 25 7 29 11
+UN-date-group.MM WDI 47 27 0 5 0 4 10 3 3 14 8 3 2 2 5 17 25 7 29 11 missing 0 opposite in both 3
+UIS_EST UN endpoint types Counter()
+UIS_EST UN 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UIS_EST WDI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 missing 0 opposite in both 0
+NAT_EST UN endpoint types Counter({'CC': 1})
+NAT_EST UN 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1
+NAT_EST WDI 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 missing 0 opposite in both 0
+
+Stage 3 first applicable reason Counter({'missing UIS endpoint': 3707, 'eligible': 514, 'changed source': 72, 'changed structure': 39, 'qualifier': 7, 'NAT_EST': 1})
+CC UN 25 13 0 0 1 0 5 1 8 4 6 9 4 1 1 6 18 8 9 8
+CC WDI 25 13 0 0 1 0 5 1 8 4 6 9 4 1 1 6 18 8 9 8 missing 0 opposite in both 9
+CC.first UN 13 13 0 0 0 0 1 1 2 4 5 2 2 1 0 2 11 2 5 6
+CC.first WDI 13 13 0 0 0 0 1 1 2 4 5 2 2 1 0 2 11 2 5 6 missing 0 opposite in both 2
+CC.start100(UN,school)=00 UN 15 7 0 0 1 0 0 1 7 0 6 8 3 0 1 1 13 7 0 8
+CC.start100(UN,school)=01 UN 5 5 0 0 0 0 0 0 1 4 0 1 1 1 0 0 5 1 4 0
+CC.start100(UN,school)=10 UN 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+CC.start100(UN,school)=11 UN 5 1 0 0 0 0 5 0 0 0 0 0 0 0 0 5 0 0 5 0
+All UN 514 95 3 9 2 12 391 6 25 45 21 27 15 14 14 409 91 40 445 29
+All WDI 514 95 3 9 2 12 391 6 25 45 21 27 15 14 14 409 91 40 445 29 missing 0 opposite in both 27
+All.first UN 95 95 0 3 0 3 47 0 10 19 13 10 10 9 3 50 42 13 69 13
+All.first WDI 95 95 0 3 0 3 47 0 10 19 13 10 10 9 3 50 42 13 69 13 missing 0 opposite in both 10
+All.start100(UN,school)=00 UN 46 21 1 0 2 2 0 1 19 0 21 21 12 9 3 3 40 22 0 24
+All.start100(UN,school)=01 UN 58 31 0 6 0 0 1 0 6 45 0 6 5 5 6 1 51 6 52 0
+All.start100(UN,school)=10 UN 12 7 2 0 0 5 0 5 0 0 0 0 0 0 2 10 0 7 0 5
+All.start100(UN,school)=11 UN 398 54 0 3 0 5 390 0 0 0 0 0 0 0 3 395 0 5 393 0
+UN-date-group.CC UN 25 13 0 0 1 0 5 1 8 4 6 9 4 1 1 6 18 8 9 8
+UN-date-group.CC WDI 25 13 0 0 1 0 5 1 8 4 6 9 4 1 1 6 18 8 9 8 missing 0 opposite in both 9
+UN-date-group.CE UN 3 3 0 0 0 0 1 0 0 2 0 0 0 0 0 1 2 0 3 0
+UN-date-group.CE WDI 3 3 0 0 0 0 1 0 0 2 0 0 0 0 0 1 2 0 3 0 missing 0 opposite in both 0
+UN-date-group.CM UN 43 29 2 0 0 3 9 2 9 11 7 9 7 6 2 14 27 14 20 9
+UN-date-group.CM WDI 43 29 2 0 0 3 9 2 9 11 7 9 7 6 2 14 27 14 20 9 missing 0 opposite in both 9
+UN-date-group.EC UN 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0
+UN-date-group.EC WDI 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 missing 0 opposite in both 0
+UN-date-group.EE UN 289 41 0 0 0 1 287 1 0 0 0 0 0 0 0 289 0 1 287 1
+UN-date-group.EE WDI 289 41 0 0 0 1 287 1 0 0 0 0 0 0 0 289 0 1 287 1 missing 0 opposite in both 0
+UN-date-group.EM UN 69 38 0 0 0 2 67 0 0 0 0 0 0 0 0 69 0 2 67 0
+UN-date-group.EM WDI 69 38 0 0 0 2 67 0 0 0 0 0 0 0 0 69 0 2 67 0 missing 0 opposite in both 0
+UN-date-group.MC UN 14 12 0 3 1 0 1 0 4 2 3 5 5 4 4 1 9 4 6 4
+UN-date-group.MC WDI 14 12 0 3 1 0 1 0 4 2 3 5 5 4 4 1 9 4 6 4 missing 0 opposite in both 5
+UN-date-group.ME UN 19 5 0 0 0 1 11 0 0 7 0 0 0 0 0 12 7 1 18 0
+UN-date-group.ME WDI 19 5 0 0 0 1 11 0 0 7 0 0 0 0 0 12 7 1 18 0 missing 0 opposite in both 0
+UN-date-group.MM UN 51 30 0 6 0 5 10 2 4 19 5 4 3 3 6 17 28 9 35 7
+UN-date-group.MM WDI 51 30 0 6 0 5 10 2 4 19 5 4 3 3 6 17 28 9 35 7 missing 0 opposite in both 4
+UIS_EST UN endpoint types Counter()
+UIS_EST UN 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UIS_EST WDI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 missing 0 opposite in both 0
+NAT_EST UN endpoint types Counter({'CC': 1})
+NAT_EST UN 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1
+NAT_EST WDI 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 missing 0 opposite in both 0
+
+Shared CC dates before source check 23 after 23 systems 12
+Stage alignment Counter({'strict conflict': 8, 'all tied': 8, 'all up': 6, 'all down': 1})
+Signs by primary, lower secondary, upper secondary [('+++', 6), ('++-', 6), ('+--', 1), ('-++', 1), ('---', 1), ('000', 8)]
+Opposite stages 1 2 2
+Opposite stages 1 3 8
+Opposite stages 2 3 6
+Systems with any strict conflict 3

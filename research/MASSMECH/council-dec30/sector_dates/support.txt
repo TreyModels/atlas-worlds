@@ -1,0 +1,17 @@
+Systems with an agricultural sector and positive total by measure
+Variable
+EMP       42
+VA        43
+VA_Q05    41
+VA_Q10     1
+VA_Q91     1
+Measures ['EMP', 'VA'] on school grid with both endpoints
+Systems with at least n candidate decades [(1, 34), (2, 34), (3, 34), (4, 33), (5, 33), (6, 33), (7, 29)]
+Each year and number covered [(1950, 6), (1955, 8), (1960, 17), (1965, 19), (1970, 29), (1975, 33), (1980, 33), (1985, 33), (1990, 34), (1995, 34), (2000, 34)]
+Measures ['EMP', 'VA', 'VA_Q05'] on school grid with both endpoints
+Systems with at least n candidate decades [(1, 34), (2, 34), (3, 34), (4, 33), (5, 33), (6, 33), (7, 23)]
+Each year and number covered [(1950, 6), (1955, 8), (1960, 17), (1965, 19), (1970, 29), (1975, 33), (1980, 33), (1985, 33), (1990, 34), (1995, 34), (2000, 27)]
+Above, unaltered codes. Below, map MOR (GGDC Morocco) to MAR.
+Every fifth year 1970 2005 30
+Every fifth year 1975 2005 34
+Every fifth year 1980 2000 34
