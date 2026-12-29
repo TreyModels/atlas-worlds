@@ -1,0 +1,13 @@
+Flags Counter({('COMP.1T3', '', ''): 5195, ('FREE.1T3', '', ''): 4792, ('COMP.02', 'NIL', ''): 4571, ('FREE.02', 'NIL', ''): 2601, ('FREE.02', '', ''): 2152, ('COMP.02', '', ''): 1166, ('COMP.1T3', 'NIL', ''): 530, ('FREE.02', 'NA', ''): 54, ('FREE.1T3', 'NA', ''): 54, ('COMP.1T3', '', 'UIS_EST'): 1})
+COMP.02 metadata [('Source:Data sources', "Country's submission to UIS SFE", 4187), ('Source:Data sources', "Country's submission to UNESCO OECD Eurostat (UOE) joint data collection", 1355), ('Source:Data sources', 'NA', 177)]
+COMP.1T3 metadata [('Source:Data sources', "Country's submission to UIS SFE", 4184), ('Source:Data sources', "Country's submission to UNESCO OECD Eurostat (UOE) joint data collection", 1355), ('Source:Data sources', 'NA', 177)]
+FREE.02 metadata [('Source:Data sources', "Country's submission to UIS SFE", 3402), ('Source:Data sources', "Country's submission to UNESCO OECD Eurostat (UOE) joint data collection", 1263), ('Source:Data sources', 'NA', 88)]
+FREE.1T3 metadata [('Source:Data sources', "Country's submission to UIS SFE", 3402), ('Source:Data sources', "Country's submission to UNESCO OECD Eurostat (UOE) joint data collection", 1302), ('Source:Data sources', 'NA', 88)]
+1T3 1970 1999 same years 252 systems 129 complete systems 0
+1T3 2000 2009 same years 1531 systems 169 complete systems 135
+1T3 2010 2019 same years 1791 systems 184 complete systems 172
+1T3 2020 2025 same years 1107 systems 186 complete systems 181
+02 1970 1999 same years 37 systems 20 complete systems 0
+02 2000 2009 same years 222 systems 29 complete systems 17
+02 2010 2019 same years 381 systems 45 complete systems 26
+02 2020 2025 same years 296 systems 51 complete systems 45

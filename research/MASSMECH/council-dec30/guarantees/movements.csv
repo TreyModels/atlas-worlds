@@ -1,0 +1,13 @@
+level,focus,sample,windows,increase,temporary,same,shorter_retained,shorter_other
+1T3,COMP,main,4115,74,0,4036,5,0
+1T3,COMP,nov,4144,77,0,4061,6,0
+1T3,COMP,feb,4140,76,0,4059,5,0
+1T3,FREE,main,4115,67,0,4042,6,0
+1T3,FREE,nov,4144,68,0,4070,6,0
+1T3,FREE,feb,4140,68,0,4066,6,0
+02,COMP,main,4089,40,1,4041,7,0
+02,COMP,nov,4118,42,1,4067,8,0
+02,COMP,feb,4104,41,1,4055,7,0
+02,FREE,main,4089,41,0,4036,12,0
+02,FREE,nov,4118,45,0,4061,12,0
+02,FREE,feb,4104,42,0,4050,12,0
