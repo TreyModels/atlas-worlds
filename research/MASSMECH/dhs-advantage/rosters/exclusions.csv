@@ -1,0 +1,5 @@
+spec,iso3,country,pair,age,start,end,reason
+main,KHM,Cambodia,secondary_higher,25-34,2014,2021-22,earlier survey screen suppressed higher_given_secondary at 2014
+main,KHM,Cambodia,secondary_higher,30-39,,,no matched pair of dates with both cumulative thresholds
+main,VNM,Vietnam,secondary_higher,25-34,,,no matched pair of dates with both cumulative thresholds
+main,VNM,Vietnam,secondary_higher,30-39,,,no matched pair of dates with both cumulative thresholds
