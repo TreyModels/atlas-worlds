@@ -1,0 +1,23 @@
+iso3,country,age,route,survey,year,reason,unavailable
+IDN,Indonesia,both,both,1987,1987,no unique PR roster,all standard DHS comparisons
+IDN,Indonesia,both,both,1991,1991,no HV103 de facto indicator | no DHS wealth quintile or corresponding WI file,all standard DHS comparisons
+IDN,Indonesia,both,both,1994,1994,no HV103 de facto indicator | no DHS wealth quintile or corresponding WI file,all standard DHS comparisons
+IDN,Indonesia,both,both,1997,1997,no HV103 de facto indicator,all standard DHS comparisons
+KHM,Cambodia,25-34,primary_secondary,2005,2005,sparse cell or PSU support,secondary secondary_given_primary
+KHM,Cambodia,25-34,secondary_higher,2005,2005,sparse cell or PSU support,secondary higher higher_given_secondary
+KHM,Cambodia,25-34,secondary_higher,2010,2010,sparse cell or PSU support,higher higher_given_secondary
+KHM,Cambodia,25-34,secondary_higher,2014,2014,sparse cell or PSU support,higher_given_secondary
+KHM,Cambodia,30-39,secondary_higher,2005,2005,sparse cell or PSU support,higher higher_given_secondary
+KHM,Cambodia,30-39,secondary_higher,2010,2010,sparse cell or PSU support,higher higher_given_secondary
+KHM,Cambodia,30-39,secondary_higher,2014,2014,sparse cell or PSU support,higher higher_given_secondary
+KHM,Cambodia,both,both,1998,1998,no unique PR roster,all standard DHS comparisons
+KHM,Cambodia,both,both,2000,2000,no DHS wealth quintile or corresponding WI file,all standard DHS comparisons
+PHL,Philippines,25-34,primary_secondary,1998,1998,rare or missing attainment category,secondary secondary_given_primary
+PHL,Philippines,25-34,secondary_higher,1998,1998,rare or missing attainment category,secondary higher_given_secondary
+PHL,Philippines,30-39,primary_secondary,1998,1998,rare or missing attainment category,secondary secondary_given_primary
+PHL,Philippines,30-39,secondary_higher,1998,1998,rare or missing attainment category,secondary higher_given_secondary
+VNM,Vietnam,25-34,secondary_higher,1997,1997,sparse cell or PSU support,higher higher_given_secondary
+VNM,Vietnam,25-34,secondary_higher,2002,2002,sparse cell or PSU support,higher higher_given_secondary
+VNM,Vietnam,30-39,secondary_higher,1997,1997,sparse cell or PSU support,higher higher_given_secondary
+VNM,Vietnam,30-39,secondary_higher,2002,2002,sparse cell or PSU support,higher higher_given_secondary
+VNM,Vietnam,both,both,2005ais,2005,separate AIS,all standard DHS comparisons

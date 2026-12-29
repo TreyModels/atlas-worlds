@@ -1,0 +1,17 @@
+iso3,age,route,n,eligible,triples,disjoint
+IDN,25-34,primary_secondary,4,2002-03 | 2007 | 2012 | 2017,2,1
+IDN,25-34,secondary_higher,4,2002-03 | 2007 | 2012 | 2017,2,1
+IDN,30-39,primary_secondary,4,2002-03 | 2007 | 2012 | 2017,2,1
+IDN,30-39,secondary_higher,4,2002-03 | 2007 | 2012 | 2017,2,1
+KHM,25-34,primary_secondary,3,2010 | 2014 | 2021-22,1,0
+KHM,25-34,secondary_higher,1,2021-22,0,0
+KHM,30-39,primary_secondary,4,2005 | 2010 | 2014 | 2021-22,2,1
+KHM,30-39,secondary_higher,1,2021-22,0,0
+PHL,25-34,primary_secondary,6,1993 | 2003 | 2008 | 2013 | 2017 | 2022,4,3
+PHL,25-34,secondary_higher,6,1993 | 2003 | 2008 | 2013 | 2017 | 2022,4,3
+PHL,30-39,primary_secondary,6,1993 | 2003 | 2008 | 2013 | 2017 | 2022,4,3
+PHL,30-39,secondary_higher,6,1993 | 2003 | 2008 | 2013 | 2017 | 2022,4,3
+VNM,25-34,primary_secondary,2,1997 | 2002,0,0
+VNM,25-34,secondary_higher,0,,0,0
+VNM,30-39,primary_secondary,2,1997 | 2002,0,0
+VNM,30-39,secondary_higher,0,,0,0

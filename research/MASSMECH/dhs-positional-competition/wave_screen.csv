@@ -1,0 +1,873 @@
+route,iso3,year,country,status
+conditional,AFG,2015,Afghanistan,eligible
+conditional,AGO,2015,Angola,eligible
+conditional,AGO,2023,Angola,eligible
+conditional,AGO,2024,Angola,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ALB,2009,Albania,eligible
+conditional,ALB,2017,Albania,eligible
+conditional,ARM,2005,Armenia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ARM,2010,Armenia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ARM,2011,Armenia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ARM,2016,Armenia,eligible
+conditional,AZE,2006,Azerbaijan,eligible
+conditional,BDI,2010,Burundi,eligible
+conditional,BDI,2017,Burundi,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,BEN,2006,Benin,eligible
+conditional,BEN,2011,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,BEN,2012,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,BEN,2017,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,BEN,2018,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,BFA,2003,Burkina Faso,eligible
+conditional,BFA,2010,Burkina Faso,eligible
+conditional,BFA,2021,Burkina Faso,eligible
+conditional,BGD,2004,Bangladesh,eligible
+conditional,BGD,2007,Bangladesh,eligible
+conditional,BGD,2011,Bangladesh,eligible
+conditional,BGD,2014,Bangladesh,eligible
+conditional,BGD,2022,Bangladesh,eligible
+conditional,BOL,2003,Bolivia,eligible
+conditional,BOL,2008,Bolivia,eligible
+conditional,CIV,2012,Côte d'Ivoire,eligible
+conditional,CIV,2021,Côte d'Ivoire,eligible
+conditional,CIV,2022,Côte d'Ivoire,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,CMR,2004,Cameroon,eligible
+conditional,CMR,2011,Cameroon,eligible
+conditional,CMR,2018,Cameroon,eligible
+conditional,COD,2007,D. R. Congo,eligible
+conditional,COD,2013,D. R. Congo,eligible
+conditional,COD,2023,D. R. Congo,eligible
+conditional,COD,2024,D. R. Congo,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,COG,2005,Congo,eligible
+conditional,COG,2011,Congo,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,COG,2012,Congo,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,COL,2005,Colombia,eligible
+conditional,COL,2010,Colombia,eligible
+conditional,COL,2015,Colombia,eligible
+conditional,COM,2012,Comoros,eligible
+conditional,DOM,2007,Dominican Rep.,eligible
+conditional,DOM,2013,Dominican Rep.,eligible
+conditional,EGY,2005,Egypt,eligible
+conditional,EGY,2008,Egypt,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,EGY,2009,Egypt,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,EGY,2014,Egypt,eligible
+conditional,ETH,2005,Ethiopia,eligible
+conditional,ETH,2011,Ethiopia,eligible
+conditional,ETH,2016,Ethiopia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ETH,2019,Ethiopia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,GAB,2012,Gabon,eligible
+conditional,GAB,2020,Gabon,eligible
+conditional,GAB,2021,Gabon,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,GHA,2003,Ghana,eligible
+conditional,GHA,2008,Ghana,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,GHA,2009,Ghana,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,GHA,2014,Ghana,eligible
+conditional,GHA,2022,Ghana,eligible
+conditional,GIN,2005,Guinea,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,GIN,2012,Guinea,eligible
+conditional,GIN,2018,Guinea,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,GMB,2013,Gambia,eligible
+conditional,GMB,2020,Gambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,GTM,2015,Guatemala,eligible
+conditional,GUY,2009,Guyana,eligible
+conditional,HND,2006,Honduras,eligible
+conditional,HND,2011,Honduras,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,HND,2012,Honduras,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,HTI,2005,Haiti,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,HTI,2006,Haiti,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,HTI,2012,Haiti,eligible
+conditional,HTI,2017,Haiti,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IDN,2002,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IDN,2003,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IDN,2007,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IDN,2008,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IDN,2012,Indonesia,eligible
+conditional,IDN,2017,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IND,2006,India,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IND,2015,India,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IND,2016,India,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,IND,2020,India,eligible
+conditional,JOR,2007,Jordan,eligible
+conditional,JOR,2012,Jordan,eligible
+conditional,JOR,2017,Jordan,eligible
+conditional,JOR,2018,Jordan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,JOR,2023,Jordan,eligible
+conditional,KEN,2003,Kenya,eligible
+conditional,KEN,2008,Kenya,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,KEN,2009,Kenya,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,KEN,2014,Kenya,eligible
+conditional,KEN,2021,Kenya,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,KEN,2022,Kenya,eligible
+conditional,KGZ,2012,Kyrgyzstan,eligible
+conditional,KHM,2005,Cambodia,eligible
+conditional,KHM,2010,Cambodia,eligible
+conditional,KHM,2014,Cambodia,eligible
+conditional,KHM,2020,Cambodia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,KHM,2021,Cambodia,eligible
+conditional,LBR,2007,Liberia,eligible
+conditional,LBR,2013,Liberia,eligible
+conditional,LBR,2019,Liberia,eligible
+conditional,LKA,2006,Sri Lanka,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,LSO,2004,Lesotho,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,LSO,2005,Lesotho,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,LSO,2009,Lesotho,eligible
+conditional,LSO,2014,Lesotho,eligible
+conditional,LSO,2023,Lesotho,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,LSO,2024,Lesotho,eligible
+conditional,MAR,2003,Morocco,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MAR,2004,Morocco,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MDA,2005,Rep. Moldova,eligible
+conditional,MDG,2004,Madagascar,eligible
+conditional,MDG,2009,Madagascar,eligible
+conditional,MDG,2021,Madagascar,eligible
+conditional,MDV,2008,Maldives,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MDV,2009,Maldives,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MDV,2017,Maldives,eligible
+conditional,MLI,2006,Mali,eligible
+conditional,MLI,2012,Mali,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MLI,2013,Mali,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MLI,2018,Mali,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MLI,2024,Mali,eligible
+conditional,MMR,2016,Myanmar,eligible
+conditional,MOZ,2003,Mozambique,eligible
+conditional,MOZ,2011,Mozambique,eligible
+conditional,MOZ,2022,Mozambique,eligible
+conditional,MRT,2020,Mauritania,eligible
+conditional,MRT,2021,Mauritania,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MWI,2004,Malawi,eligible
+conditional,MWI,2010,Malawi,eligible
+conditional,MWI,2015,Malawi,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MWI,2016,Malawi,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,MWI,2024,Malawi,eligible
+conditional,NAM,2007,Namibia,eligible
+conditional,NAM,2013,Namibia,eligible
+conditional,NER,2006,Niger,eligible
+conditional,NER,2012,Niger,eligible
+conditional,NGA,2003,Nigeria,eligible
+conditional,NGA,2008,Nigeria,eligible
+conditional,NGA,2013,Nigeria,eligible
+conditional,NGA,2018,Nigeria,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,NPL,2006,Nepal,eligible
+conditional,NPL,2007,Nepal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,NPL,2011,Nepal,eligible
+conditional,NPL,2016,Nepal,eligible
+conditional,NPL,2021,Nepal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,NPL,2022,Nepal,eligible
+conditional,PAK,2006,Pakistan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,PAK,2007,Pakistan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,PAK,2012,Pakistan,eligible
+conditional,PAK,2018,Pakistan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,PHL,2003,Philippines,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,PHL,2004,Philippines,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,PHL,2008,Philippines,eligible
+conditional,PHL,2013,Philippines,eligible
+conditional,PHL,2017,Philippines,eligible
+conditional,PHL,2018,Philippines,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,PHL,2022,Philippines,eligible
+conditional,PNG,2018,Papua N. Guinea,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,RWA,2005,Rwanda,eligible
+conditional,RWA,2010,Rwanda,eligible
+conditional,RWA,2015,Rwanda,eligible
+conditional,RWA,2020,Rwanda,eligible
+conditional,SEN,2005,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SEN,2011,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SEN,2014,Senegal,eligible
+conditional,SEN,2015,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SEN,2016,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SEN,2017,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SEN,2018,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SEN,2019,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SEN,2023,Senegal,eligible
+conditional,SLE,2008,Sierra Leone,eligible
+conditional,SLE,2013,Sierra Leone,eligible
+conditional,SLE,2019,Sierra Leone,eligible
+conditional,STP,2008,S. Tome/Principe,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,STP,2009,S. Tome/Principe,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,SWZ,2006,Eswatini,eligible
+conditional,TCD,2004,Chad,eligible
+conditional,TCD,2014,Chad,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,TCD,2015,Chad,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,TGO,2014,Togo,eligible
+conditional,TJK,2012,Tajikistan,eligible
+conditional,TJK,2017,Tajikistan,eligible
+conditional,TJK,2023,Tajikistan,eligible
+conditional,TLS,2009,Timor-Leste,lower rate missing
+conditional,TLS,2016,Timor-Leste,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,TUR,2004,Turkey,eligible
+conditional,TUR,2008,Turkey,eligible
+conditional,TUR,2013,Turkey,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,TUR,2014,Turkey,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,TUR,2018,Turkey,eligible
+conditional,TZA,2004,U. R. Tanzania,eligible
+conditional,TZA,2010,U. R. Tanzania,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,TZA,2015,U. R. Tanzania,eligible
+conditional,TZA,2022,U. R. Tanzania,eligible
+conditional,UGA,2006,Uganda,eligible
+conditional,UGA,2011,Uganda,eligible
+conditional,UGA,2016,Uganda,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,UKR,2007,Ukraine,eligible
+conditional,YEM,2013,Yemen,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ZAF,2016,South Africa,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ZMB,2001,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ZMB,2002,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ZMB,2007,Zambia,eligible
+conditional,ZMB,2013,Zambia,eligible
+conditional,ZMB,2018,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ZMB,2023,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+conditional,ZMB,2024,Zambia,eligible
+conditional,ZWE,2005,Zimbabwe,eligible
+conditional,ZWE,2010,Zimbabwe,eligible
+conditional,ZWE,2015,Zimbabwe,eligible
+lower,AFG,2015,Afghanistan,eligible
+lower,AGO,2015,Angola,eligible
+lower,AGO,2023,Angola,eligible
+lower,AGO,2024,Angola,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ALB,2009,Albania,eligible
+lower,ALB,2017,Albania,eligible
+lower,ARM,2005,Armenia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ARM,2010,Armenia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ARM,2011,Armenia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ARM,2016,Armenia,eligible
+lower,AZE,2006,Azerbaijan,eligible
+lower,BDI,2010,Burundi,eligible
+lower,BDI,2017,Burundi,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,BEN,2006,Benin,eligible
+lower,BEN,2011,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,BEN,2012,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,BEN,2017,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,BEN,2018,Benin,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,BFA,2003,Burkina Faso,eligible
+lower,BFA,2010,Burkina Faso,eligible
+lower,BFA,2021,Burkina Faso,eligible
+lower,BGD,2004,Bangladesh,eligible
+lower,BGD,2007,Bangladesh,eligible
+lower,BGD,2011,Bangladesh,eligible
+lower,BGD,2014,Bangladesh,eligible
+lower,BGD,2022,Bangladesh,eligible
+lower,BOL,2003,Bolivia,eligible
+lower,BOL,2008,Bolivia,eligible
+lower,CIV,2012,Côte d'Ivoire,eligible
+lower,CIV,2021,Côte d'Ivoire,eligible
+lower,CIV,2022,Côte d'Ivoire,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,CMR,2004,Cameroon,eligible
+lower,CMR,2011,Cameroon,eligible
+lower,CMR,2018,Cameroon,eligible
+lower,COD,2007,D. R. Congo,eligible
+lower,COD,2013,D. R. Congo,eligible
+lower,COD,2023,D. R. Congo,eligible
+lower,COD,2024,D. R. Congo,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,COG,2005,Congo,eligible
+lower,COG,2011,Congo,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,COG,2012,Congo,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,COL,2005,Colombia,eligible
+lower,COL,2010,Colombia,eligible
+lower,COL,2015,Colombia,eligible
+lower,COM,2012,Comoros,eligible
+lower,DOM,2007,Dominican Rep.,eligible
+lower,DOM,2013,Dominican Rep.,eligible
+lower,EGY,2005,Egypt,eligible
+lower,EGY,2008,Egypt,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,EGY,2009,Egypt,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,EGY,2014,Egypt,eligible
+lower,ETH,2005,Ethiopia,eligible
+lower,ETH,2011,Ethiopia,eligible
+lower,ETH,2016,Ethiopia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ETH,2019,Ethiopia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,GAB,2012,Gabon,eligible
+lower,GAB,2020,Gabon,eligible
+lower,GAB,2021,Gabon,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,GHA,2003,Ghana,eligible
+lower,GHA,2008,Ghana,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,GHA,2009,Ghana,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,GHA,2014,Ghana,eligible
+lower,GHA,2022,Ghana,eligible
+lower,GIN,2005,Guinea,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,GIN,2012,Guinea,eligible
+lower,GIN,2018,Guinea,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,GMB,2013,Gambia,eligible
+lower,GMB,2020,Gambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,GTM,2015,Guatemala,eligible
+lower,GUY,2009,Guyana,eligible
+lower,HND,2006,Honduras,eligible
+lower,HND,2011,Honduras,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,HND,2012,Honduras,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,HTI,2005,Haiti,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,HTI,2006,Haiti,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,HTI,2012,Haiti,eligible
+lower,HTI,2017,Haiti,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IDN,2002,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IDN,2003,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IDN,2007,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IDN,2008,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IDN,2012,Indonesia,eligible
+lower,IDN,2017,Indonesia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IND,2006,India,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IND,2015,India,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IND,2016,India,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,IND,2020,India,eligible
+lower,JOR,2007,Jordan,eligible
+lower,JOR,2012,Jordan,eligible
+lower,JOR,2017,Jordan,eligible
+lower,JOR,2018,Jordan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,JOR,2023,Jordan,eligible
+lower,KEN,2003,Kenya,eligible
+lower,KEN,2008,Kenya,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,KEN,2009,Kenya,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,KEN,2014,Kenya,eligible
+lower,KEN,2021,Kenya,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,KEN,2022,Kenya,eligible
+lower,KGZ,2012,Kyrgyzstan,eligible
+lower,KHM,2005,Cambodia,eligible
+lower,KHM,2010,Cambodia,eligible
+lower,KHM,2014,Cambodia,eligible
+lower,KHM,2020,Cambodia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,KHM,2021,Cambodia,eligible
+lower,LBR,2007,Liberia,eligible
+lower,LBR,2013,Liberia,eligible
+lower,LBR,2019,Liberia,eligible
+lower,LKA,2006,Sri Lanka,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,LSO,2004,Lesotho,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,LSO,2005,Lesotho,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,LSO,2009,Lesotho,eligible
+lower,LSO,2014,Lesotho,eligible
+lower,LSO,2023,Lesotho,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,LSO,2024,Lesotho,eligible
+lower,MAR,2003,Morocco,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MAR,2004,Morocco,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MDA,2005,Rep. Moldova,eligible
+lower,MDG,2004,Madagascar,eligible
+lower,MDG,2009,Madagascar,eligible
+lower,MDG,2021,Madagascar,eligible
+lower,MDV,2008,Maldives,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MDV,2009,Maldives,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MDV,2017,Maldives,eligible
+lower,MLI,2006,Mali,eligible
+lower,MLI,2012,Mali,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MLI,2013,Mali,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MLI,2018,Mali,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MLI,2024,Mali,eligible
+lower,MMR,2016,Myanmar,eligible
+lower,MOZ,2003,Mozambique,eligible
+lower,MOZ,2011,Mozambique,eligible
+lower,MOZ,2022,Mozambique,eligible
+lower,MRT,2020,Mauritania,eligible
+lower,MRT,2021,Mauritania,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MWI,2004,Malawi,eligible
+lower,MWI,2010,Malawi,eligible
+lower,MWI,2015,Malawi,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MWI,2016,Malawi,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,MWI,2024,Malawi,eligible
+lower,NAM,2007,Namibia,eligible
+lower,NAM,2013,Namibia,eligible
+lower,NER,2006,Niger,eligible
+lower,NER,2012,Niger,eligible
+lower,NGA,2003,Nigeria,eligible
+lower,NGA,2008,Nigeria,eligible
+lower,NGA,2013,Nigeria,eligible
+lower,NGA,2018,Nigeria,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,NPL,2006,Nepal,eligible
+lower,NPL,2007,Nepal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,NPL,2011,Nepal,eligible
+lower,NPL,2016,Nepal,eligible
+lower,NPL,2021,Nepal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,NPL,2022,Nepal,eligible
+lower,PAK,2006,Pakistan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,PAK,2007,Pakistan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,PAK,2012,Pakistan,eligible
+lower,PAK,2018,Pakistan,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,PHL,2003,Philippines,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,PHL,2004,Philippines,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,PHL,2008,Philippines,eligible
+lower,PHL,2013,Philippines,eligible
+lower,PHL,2017,Philippines,eligible
+lower,PHL,2018,Philippines,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,PHL,2022,Philippines,eligible
+lower,PNG,2018,Papua N. Guinea,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,RWA,2005,Rwanda,eligible
+lower,RWA,2010,Rwanda,eligible
+lower,RWA,2015,Rwanda,eligible
+lower,RWA,2020,Rwanda,eligible
+lower,SEN,2005,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SEN,2011,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SEN,2014,Senegal,eligible
+lower,SEN,2015,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SEN,2016,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SEN,2017,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SEN,2018,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SEN,2019,Senegal,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SEN,2023,Senegal,eligible
+lower,SLE,2008,Sierra Leone,eligible
+lower,SLE,2013,Sierra Leone,eligible
+lower,SLE,2019,Sierra Leone,eligible
+lower,STP,2008,S. Tome/Principe,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,STP,2009,S. Tome/Principe,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,SWZ,2006,Eswatini,eligible
+lower,TCD,2004,Chad,eligible
+lower,TCD,2014,Chad,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,TCD,2015,Chad,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,TGO,2014,Togo,eligible
+lower,TJK,2012,Tajikistan,eligible
+lower,TJK,2017,Tajikistan,eligible
+lower,TJK,2023,Tajikistan,eligible
+lower,TLS,2009,Timor-Leste,lower rate missing
+lower,TLS,2016,Timor-Leste,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,TUR,2004,Turkey,eligible
+lower,TUR,2008,Turkey,eligible
+lower,TUR,2013,Turkey,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,TUR,2014,Turkey,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,TUR,2018,Turkey,eligible
+lower,TZA,2004,U. R. Tanzania,eligible
+lower,TZA,2010,U. R. Tanzania,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,TZA,2015,U. R. Tanzania,eligible
+lower,TZA,2022,U. R. Tanzania,eligible
+lower,UGA,2006,Uganda,eligible
+lower,UGA,2011,Uganda,eligible
+lower,UGA,2016,Uganda,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,UKR,2007,Ukraine,eligible
+lower,YEM,2013,Yemen,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ZAF,2016,South Africa,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ZMB,2001,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ZMB,2002,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ZMB,2007,Zambia,eligible
+lower,ZMB,2013,Zambia,eligible
+lower,ZMB,2018,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ZMB,2023,Zambia,"lower denominator missing, lower rate missing, primary denominator missing, primary rate missing"
+lower,ZMB,2024,Zambia,eligible
+lower,ZWE,2005,Zimbabwe,eligible
+lower,ZWE,2010,Zimbabwe,eligible
+lower,ZWE,2015,Zimbabwe,eligible
+upper,AFG,2015,Afghanistan,eligible
+upper,AGO,2015,Angola,eligible
+upper,AGO,2023,Angola,eligible
+upper,AGO,2024,Angola,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ALB,2009,Albania,eligible
+upper,ALB,2017,Albania,eligible
+upper,ARM,2005,Armenia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ARM,2010,Armenia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ARM,2011,Armenia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ARM,2016,Armenia,eligible
+upper,AZE,2006,Azerbaijan,eligible
+upper,BDI,2010,Burundi,eligible
+upper,BDI,2017,Burundi,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,BEN,2006,Benin,eligible
+upper,BEN,2011,Benin,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,BEN,2012,Benin,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,BEN,2017,Benin,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,BEN,2018,Benin,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,BFA,2003,Burkina Faso,eligible
+upper,BFA,2010,Burkina Faso,eligible
+upper,BFA,2021,Burkina Faso,eligible
+upper,BGD,2004,Bangladesh,eligible
+upper,BGD,2007,Bangladesh,eligible
+upper,BGD,2011,Bangladesh,eligible
+upper,BGD,2014,Bangladesh,eligible
+upper,BGD,2022,Bangladesh,eligible
+upper,BOL,2003,Bolivia,eligible
+upper,BOL,2008,Bolivia,eligible
+upper,CIV,2012,Côte d'Ivoire,eligible
+upper,CIV,2021,Côte d'Ivoire,eligible
+upper,CIV,2022,Côte d'Ivoire,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,CMR,2004,Cameroon,eligible
+upper,CMR,2011,Cameroon,eligible
+upper,CMR,2018,Cameroon,eligible
+upper,COD,2007,D. R. Congo,eligible
+upper,COD,2013,D. R. Congo,eligible
+upper,COD,2023,D. R. Congo,eligible
+upper,COD,2024,D. R. Congo,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,COG,2005,Congo,eligible
+upper,COG,2011,Congo,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,COG,2012,Congo,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,COL,2005,Colombia,eligible
+upper,COL,2010,Colombia,eligible
+upper,COL,2015,Colombia,eligible
+upper,COM,2012,Comoros,eligible
+upper,DOM,2007,Dominican Rep.,eligible
+upper,DOM,2013,Dominican Rep.,eligible
+upper,EGY,2005,Egypt,eligible
+upper,EGY,2008,Egypt,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,EGY,2009,Egypt,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,EGY,2014,Egypt,eligible
+upper,ETH,2005,Ethiopia,eligible
+upper,ETH,2011,Ethiopia,eligible
+upper,ETH,2016,Ethiopia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ETH,2019,Ethiopia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,GAB,2012,Gabon,eligible
+upper,GAB,2020,Gabon,eligible
+upper,GAB,2021,Gabon,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,GHA,2003,Ghana,eligible
+upper,GHA,2008,Ghana,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,GHA,2009,Ghana,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,GHA,2014,Ghana,eligible
+upper,GHA,2022,Ghana,eligible
+upper,GIN,2005,Guinea,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,GIN,2012,Guinea,eligible
+upper,GIN,2018,Guinea,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,GMB,2013,Gambia,eligible
+upper,GMB,2020,Gambia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,GTM,2015,Guatemala,eligible
+upper,GUY,2009,Guyana,eligible
+upper,HND,2006,Honduras,eligible
+upper,HND,2011,Honduras,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,HND,2012,Honduras,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,HTI,2005,Haiti,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,HTI,2006,Haiti,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,HTI,2012,Haiti,eligible
+upper,HTI,2017,Haiti,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IDN,2002,Indonesia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IDN,2003,Indonesia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IDN,2007,Indonesia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IDN,2008,Indonesia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IDN,2012,Indonesia,eligible
+upper,IDN,2017,Indonesia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IND,2006,India,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IND,2015,India,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IND,2016,India,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,IND,2020,India,eligible
+upper,JOR,2007,Jordan,eligible
+upper,JOR,2012,Jordan,eligible
+upper,JOR,2017,Jordan,eligible
+upper,JOR,2018,Jordan,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,JOR,2023,Jordan,eligible
+upper,KEN,2003,Kenya,eligible
+upper,KEN,2008,Kenya,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,KEN,2009,Kenya,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,KEN,2014,Kenya,eligible
+upper,KEN,2021,Kenya,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,KEN,2022,Kenya,eligible
+upper,KGZ,2012,Kyrgyzstan,eligible
+upper,KHM,2005,Cambodia,eligible
+upper,KHM,2010,Cambodia,eligible
+upper,KHM,2014,Cambodia,eligible
+upper,KHM,2020,Cambodia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,KHM,2021,Cambodia,eligible
+upper,LBR,2007,Liberia,eligible
+upper,LBR,2013,Liberia,eligible
+upper,LBR,2019,Liberia,eligible
+upper,LKA,2006,Sri Lanka,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,LSO,2004,Lesotho,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,LSO,2005,Lesotho,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,LSO,2009,Lesotho,eligible
+upper,LSO,2014,Lesotho,eligible
+upper,LSO,2023,Lesotho,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,LSO,2024,Lesotho,eligible
+upper,MAR,2003,Morocco,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MAR,2004,Morocco,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MDA,2005,Rep. Moldova,eligible
+upper,MDG,2004,Madagascar,eligible
+upper,MDG,2009,Madagascar,eligible
+upper,MDG,2021,Madagascar,eligible
+upper,MDV,2008,Maldives,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MDV,2009,Maldives,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MDV,2017,Maldives,eligible
+upper,MLI,2006,Mali,eligible
+upper,MLI,2012,Mali,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MLI,2013,Mali,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MLI,2018,Mali,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MLI,2024,Mali,eligible
+upper,MMR,2016,Myanmar,eligible
+upper,MOZ,2003,Mozambique,eligible
+upper,MOZ,2011,Mozambique,eligible
+upper,MOZ,2022,Mozambique,eligible
+upper,MRT,2020,Mauritania,eligible
+upper,MRT,2021,Mauritania,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MWI,2004,Malawi,eligible
+upper,MWI,2010,Malawi,eligible
+upper,MWI,2015,Malawi,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MWI,2016,Malawi,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,MWI,2024,Malawi,eligible
+upper,NAM,2007,Namibia,eligible
+upper,NAM,2013,Namibia,eligible
+upper,NER,2006,Niger,eligible
+upper,NER,2012,Niger,eligible
+upper,NGA,2003,Nigeria,eligible
+upper,NGA,2008,Nigeria,eligible
+upper,NGA,2013,Nigeria,eligible
+upper,NGA,2018,Nigeria,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,NPL,2006,Nepal,eligible
+upper,NPL,2007,Nepal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,NPL,2011,Nepal,eligible
+upper,NPL,2016,Nepal,eligible
+upper,NPL,2021,Nepal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,NPL,2022,Nepal,eligible
+upper,PAK,2006,Pakistan,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,PAK,2007,Pakistan,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,PAK,2012,Pakistan,eligible
+upper,PAK,2018,Pakistan,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,PHL,2003,Philippines,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,PHL,2004,Philippines,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,PHL,2008,Philippines,eligible
+upper,PHL,2013,Philippines,eligible
+upper,PHL,2017,Philippines,eligible
+upper,PHL,2018,Philippines,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,PHL,2022,Philippines,eligible
+upper,PNG,2018,Papua N. Guinea,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,RWA,2005,Rwanda,eligible
+upper,RWA,2010,Rwanda,eligible
+upper,RWA,2015,Rwanda,eligible
+upper,RWA,2020,Rwanda,eligible
+upper,SEN,2005,Senegal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SEN,2011,Senegal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SEN,2014,Senegal,eligible
+upper,SEN,2015,Senegal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SEN,2016,Senegal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SEN,2017,Senegal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SEN,2018,Senegal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SEN,2019,Senegal,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SEN,2023,Senegal,eligible
+upper,SLE,2008,Sierra Leone,eligible
+upper,SLE,2013,Sierra Leone,eligible
+upper,SLE,2019,Sierra Leone,eligible
+upper,STP,2008,S. Tome/Principe,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,STP,2009,S. Tome/Principe,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,SWZ,2006,Eswatini,eligible
+upper,TCD,2004,Chad,eligible
+upper,TCD,2014,Chad,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,TCD,2015,Chad,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,TGO,2014,Togo,eligible
+upper,TJK,2012,Tajikistan,eligible
+upper,TJK,2017,Tajikistan,eligible
+upper,TJK,2023,Tajikistan,eligible
+upper,TLS,2009,Timor-Leste,eligible
+upper,TLS,2016,Timor-Leste,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,TUR,2004,Turkey,eligible
+upper,TUR,2008,Turkey,eligible
+upper,TUR,2013,Turkey,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,TUR,2014,Turkey,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,TUR,2018,Turkey,eligible
+upper,TZA,2004,U. R. Tanzania,eligible
+upper,TZA,2010,U. R. Tanzania,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,TZA,2015,U. R. Tanzania,eligible
+upper,TZA,2022,U. R. Tanzania,eligible
+upper,UGA,2006,Uganda,eligible
+upper,UGA,2011,Uganda,eligible
+upper,UGA,2016,Uganda,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,UKR,2007,Ukraine,eligible
+upper,YEM,2013,Yemen,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ZAF,2016,South Africa,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ZMB,2001,Zambia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ZMB,2002,Zambia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ZMB,2007,Zambia,eligible
+upper,ZMB,2013,Zambia,eligible
+upper,ZMB,2018,Zambia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ZMB,2023,Zambia,"primary denominator missing, primary rate missing, secondary denominator missing, secondary rate missing"
+upper,ZMB,2024,Zambia,eligible
+upper,ZWE,2005,Zimbabwe,eligible
+upper,ZWE,2010,Zimbabwe,eligible
+upper,ZWE,2015,Zimbabwe,eligible
+higher,AFG,2015,Afghanistan,eligible
+higher,AGO,2015,Angola,"higher denominator missing, higher rate missing"
+higher,AGO,2023,Angola,eligible
+higher,AGO,2024,Angola,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ALB,2009,Albania,eligible
+higher,ALB,2017,Albania,eligible
+higher,ARM,2005,Armenia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ARM,2010,Armenia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ARM,2011,Armenia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ARM,2016,Armenia,"higher denominator missing, higher rate missing"
+higher,AZE,2006,Azerbaijan,eligible
+higher,BDI,2010,Burundi,eligible
+higher,BDI,2017,Burundi,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,BEN,2006,Benin,eligible
+higher,BEN,2011,Benin,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,BEN,2012,Benin,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,BEN,2017,Benin,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,BEN,2018,Benin,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,BFA,2003,Burkina Faso,eligible
+higher,BFA,2010,Burkina Faso,eligible
+higher,BFA,2021,Burkina Faso,eligible
+higher,BGD,2004,Bangladesh,eligible
+higher,BGD,2007,Bangladesh,eligible
+higher,BGD,2011,Bangladesh,eligible
+higher,BGD,2014,Bangladesh,eligible
+higher,BGD,2022,Bangladesh,eligible
+higher,BOL,2003,Bolivia,eligible
+higher,BOL,2008,Bolivia,eligible
+higher,CIV,2012,Côte d'Ivoire,eligible
+higher,CIV,2021,Côte d'Ivoire,eligible
+higher,CIV,2022,Côte d'Ivoire,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,CMR,2004,Cameroon,eligible
+higher,CMR,2011,Cameroon,eligible
+higher,CMR,2018,Cameroon,"higher denominator missing, higher rate missing"
+higher,COD,2007,D. R. Congo,eligible
+higher,COD,2013,D. R. Congo,eligible
+higher,COD,2023,D. R. Congo,eligible
+higher,COD,2024,D. R. Congo,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,COG,2005,Congo,eligible
+higher,COG,2011,Congo,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,COG,2012,Congo,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,COL,2005,Colombia,eligible
+higher,COL,2010,Colombia,eligible
+higher,COL,2015,Colombia,eligible
+higher,COM,2012,Comoros,eligible
+higher,DOM,2007,Dominican Rep.,eligible
+higher,DOM,2013,Dominican Rep.,eligible
+higher,EGY,2005,Egypt,eligible
+higher,EGY,2008,Egypt,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,EGY,2009,Egypt,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,EGY,2014,Egypt,eligible
+higher,ETH,2005,Ethiopia,eligible
+higher,ETH,2011,Ethiopia,eligible
+higher,ETH,2016,Ethiopia,"secondary denominator missing, secondary rate missing"
+higher,ETH,2019,Ethiopia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,GAB,2012,Gabon,"higher denominator missing, higher rate missing"
+higher,GAB,2020,Gabon,eligible
+higher,GAB,2021,Gabon,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,GHA,2003,Ghana,eligible
+higher,GHA,2008,Ghana,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,GHA,2009,Ghana,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,GHA,2014,Ghana,eligible
+higher,GHA,2022,Ghana,eligible
+higher,GIN,2005,Guinea,"secondary denominator missing, secondary rate missing"
+higher,GIN,2012,Guinea,eligible
+higher,GIN,2018,Guinea,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,GMB,2013,Gambia,eligible
+higher,GMB,2020,Gambia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,GTM,2015,Guatemala,eligible
+higher,GUY,2009,Guyana,eligible
+higher,HND,2006,Honduras,eligible
+higher,HND,2011,Honduras,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,HND,2012,Honduras,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,HTI,2005,Haiti,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,HTI,2006,Haiti,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,HTI,2012,Haiti,eligible
+higher,HTI,2017,Haiti,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IDN,2002,Indonesia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IDN,2003,Indonesia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IDN,2007,Indonesia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IDN,2008,Indonesia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IDN,2012,Indonesia,eligible
+higher,IDN,2017,Indonesia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IND,2006,India,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IND,2015,India,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IND,2016,India,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,IND,2020,India,eligible
+higher,JOR,2007,Jordan,eligible
+higher,JOR,2012,Jordan,eligible
+higher,JOR,2017,Jordan,eligible
+higher,JOR,2018,Jordan,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,JOR,2023,Jordan,eligible
+higher,KEN,2003,Kenya,eligible
+higher,KEN,2008,Kenya,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,KEN,2009,Kenya,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,KEN,2014,Kenya,eligible
+higher,KEN,2021,Kenya,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,KEN,2022,Kenya,eligible
+higher,KGZ,2012,Kyrgyzstan,eligible
+higher,KHM,2005,Cambodia,eligible
+higher,KHM,2010,Cambodia,eligible
+higher,KHM,2014,Cambodia,eligible
+higher,KHM,2020,Cambodia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,KHM,2021,Cambodia,eligible
+higher,LBR,2007,Liberia,eligible
+higher,LBR,2013,Liberia,eligible
+higher,LBR,2019,Liberia,eligible
+higher,LKA,2006,Sri Lanka,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,LSO,2004,Lesotho,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,LSO,2005,Lesotho,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,LSO,2009,Lesotho,eligible
+higher,LSO,2014,Lesotho,eligible
+higher,LSO,2023,Lesotho,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,LSO,2024,Lesotho,eligible
+higher,MAR,2003,Morocco,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MAR,2004,Morocco,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MDA,2005,Rep. Moldova,eligible
+higher,MDG,2004,Madagascar,eligible
+higher,MDG,2009,Madagascar,eligible
+higher,MDG,2021,Madagascar,eligible
+higher,MDV,2008,Maldives,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MDV,2009,Maldives,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MDV,2017,Maldives,"higher denominator missing, higher rate missing"
+higher,MLI,2006,Mali,eligible
+higher,MLI,2012,Mali,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MLI,2013,Mali,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MLI,2018,Mali,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MLI,2024,Mali,eligible
+higher,MMR,2016,Myanmar,"higher denominator missing, higher rate missing"
+higher,MOZ,2003,Mozambique,eligible
+higher,MOZ,2011,Mozambique,eligible
+higher,MOZ,2022,Mozambique,eligible
+higher,MRT,2020,Mauritania,eligible
+higher,MRT,2021,Mauritania,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MWI,2004,Malawi,eligible
+higher,MWI,2010,Malawi,eligible
+higher,MWI,2015,Malawi,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MWI,2016,Malawi,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,MWI,2024,Malawi,eligible
+higher,NAM,2007,Namibia,eligible
+higher,NAM,2013,Namibia,eligible
+higher,NER,2006,Niger,eligible
+higher,NER,2012,Niger,eligible
+higher,NGA,2003,Nigeria,eligible
+higher,NGA,2008,Nigeria,eligible
+higher,NGA,2013,Nigeria,eligible
+higher,NGA,2018,Nigeria,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,NPL,2006,Nepal,eligible
+higher,NPL,2007,Nepal,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,NPL,2011,Nepal,eligible
+higher,NPL,2016,Nepal,eligible
+higher,NPL,2021,Nepal,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,NPL,2022,Nepal,eligible
+higher,PAK,2006,Pakistan,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,PAK,2007,Pakistan,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,PAK,2012,Pakistan,eligible
+higher,PAK,2018,Pakistan,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,PHL,2003,Philippines,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,PHL,2004,Philippines,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,PHL,2008,Philippines,eligible
+higher,PHL,2013,Philippines,eligible
+higher,PHL,2017,Philippines,eligible
+higher,PHL,2018,Philippines,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,PHL,2022,Philippines,eligible
+higher,PNG,2018,Papua N. Guinea,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,RWA,2005,Rwanda,eligible
+higher,RWA,2010,Rwanda,eligible
+higher,RWA,2015,Rwanda,eligible
+higher,RWA,2020,Rwanda,eligible
+higher,SEN,2005,Senegal,"secondary denominator missing, secondary rate missing"
+higher,SEN,2011,Senegal,"secondary denominator missing, secondary rate missing"
+higher,SEN,2014,Senegal,eligible
+higher,SEN,2015,Senegal,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,SEN,2016,Senegal,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,SEN,2017,Senegal,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,SEN,2018,Senegal,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,SEN,2019,Senegal,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,SEN,2023,Senegal,eligible
+higher,SLE,2008,Sierra Leone,eligible
+higher,SLE,2013,Sierra Leone,eligible
+higher,SLE,2019,Sierra Leone,eligible
+higher,STP,2008,S. Tome/Principe,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,STP,2009,S. Tome/Principe,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,SWZ,2006,Eswatini,eligible
+higher,TCD,2004,Chad,eligible
+higher,TCD,2014,Chad,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,TCD,2015,Chad,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,TGO,2014,Togo,eligible
+higher,TJK,2012,Tajikistan,eligible
+higher,TJK,2017,Tajikistan,eligible
+higher,TJK,2023,Tajikistan,eligible
+higher,TLS,2009,Timor-Leste,eligible
+higher,TLS,2016,Timor-Leste,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,TUR,2004,Turkey,"higher denominator missing, higher rate missing"
+higher,TUR,2008,Turkey,"higher denominator missing, higher rate missing"
+higher,TUR,2013,Turkey,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,TUR,2014,Turkey,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,TUR,2018,Turkey,eligible
+higher,TZA,2004,U. R. Tanzania,eligible
+higher,TZA,2010,U. R. Tanzania,"secondary denominator missing, secondary rate missing"
+higher,TZA,2015,U. R. Tanzania,eligible
+higher,TZA,2022,U. R. Tanzania,eligible
+higher,UGA,2006,Uganda,eligible
+higher,UGA,2011,Uganda,eligible
+higher,UGA,2016,Uganda,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,UKR,2007,Ukraine,eligible
+higher,YEM,2013,Yemen,"secondary denominator missing, secondary rate missing"
+higher,ZAF,2016,South Africa,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ZMB,2001,Zambia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ZMB,2002,Zambia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ZMB,2007,Zambia,eligible
+higher,ZMB,2013,Zambia,eligible
+higher,ZMB,2018,Zambia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ZMB,2023,Zambia,"higher denominator missing, higher rate missing, secondary denominator missing, secondary rate missing"
+higher,ZMB,2024,Zambia,eligible
+higher,ZWE,2005,Zimbabwe,eligible
+higher,ZWE,2010,Zimbabwe,eligible
+higher,ZWE,2015,Zimbabwe,eligible

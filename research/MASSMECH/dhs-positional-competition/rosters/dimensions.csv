@@ -1,0 +1,37 @@
+breakdown,indicator,category,surveys,cells,category_labels_except_regions
+ALL,ED_EDAT_B_CPR,Household members age,303,3939,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+ALL,ED_EDAT_B_CPR,Region,301,4263,many labels
+ALL,ED_EDAT_B_CPR,Residence,303,606,Rural | Urban
+ALL,ED_EDAT_B_CPR,Total,303,303,Total
+ALL,ED_EDAT_B_CPR,Wealth quintile,296,1480,Fourth | Highest | Lowest | Middle | Second
+ALL,ED_EDAT_B_CSC,Household members age,299,3887,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+ALL,ED_EDAT_B_CSC,Region,297,4213,many labels
+ALL,ED_EDAT_B_CSC,Residence,299,598,Rural | Urban
+ALL,ED_EDAT_B_CSC,Total,299,299,Total
+ALL,ED_EDAT_B_CSC,Wealth quintile,292,1460,Fourth | Highest | Lowest | Middle | Second
+ALL,ED_EDAT_B_HGH,Household members age,303,3939,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+ALL,ED_EDAT_B_HGH,Region,301,4263,many labels
+ALL,ED_EDAT_B_HGH,Residence,303,606,Rural | Urban
+ALL,ED_EDAT_B_HGH,Total,303,303,Total
+ALL,ED_EDAT_B_HGH,Wealth quintile,296,1480,Fourth | Highest | Lowest | Middle | Second
+ALL,ED_EDAT_B_NUM,Household members age,303,3939,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+ALL,ED_EDAT_B_NUM,Region,301,4263,many labels
+ALL,ED_EDAT_B_NUM,Residence,303,606,Rural | Urban
+ALL,ED_EDAT_B_NUM,Total,303,303,Total
+ALL,ED_EDAT_B_NUM,Wealth quintile,296,1480,Fourth | Highest | Lowest | Middle | Second
+background,ED_EDAT_B_CPR,Household members age,303,3939,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+background,ED_EDAT_B_CPR,Region,301,4263,many labels
+background,ED_EDAT_B_CPR,Residence,303,606,Rural | Urban
+background,ED_EDAT_B_CPR,Wealth quintile,296,1480,Fourth | Highest | Lowest | Middle | Second
+background,ED_EDAT_B_CSC,Household members age,299,3887,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+background,ED_EDAT_B_CSC,Region,297,4213,many labels
+background,ED_EDAT_B_CSC,Residence,299,598,Rural | Urban
+background,ED_EDAT_B_CSC,Wealth quintile,292,1460,Fourth | Highest | Lowest | Middle | Second
+background,ED_EDAT_B_HGH,Household members age,303,3939,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+background,ED_EDAT_B_HGH,Region,301,4263,many labels
+background,ED_EDAT_B_HGH,Residence,303,606,Rural | Urban
+background,ED_EDAT_B_HGH,Wealth quintile,296,1480,Fourth | Highest | Lowest | Middle | Second
+background,ED_EDAT_B_NUM,Household members age,303,3939,10-14 | 15-19 | 20-24 | 25-29 | 30-34 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 6-9 | 60-64 | 65+
+background,ED_EDAT_B_NUM,Region,301,4263,many labels
+background,ED_EDAT_B_NUM,Residence,303,606,Rural | Urban
+background,ED_EDAT_B_NUM,Wealth quintile,296,1480,Fourth | Highest | Lowest | Middle | Second

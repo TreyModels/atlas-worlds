@@ -1,0 +1,277 @@
+route,iso3,country,n,years,status
+conditional,AFG,Afghanistan,1,2015,too few surveys
+conditional,AGO,Angola,2,2015 2023,too few surveys
+conditional,ALB,Albania,2,2009 2017,too few surveys
+conditional,ARM,Armenia,1,2016,too few surveys
+conditional,AZE,Azerbaijan,1,2006,too few surveys
+conditional,BDI,Burundi,1,2010,too few surveys
+conditional,BEN,Benin,1,2006,too few surveys
+conditional,BFA,Burkina Faso,3,2003 2010 2021,eligible
+conditional,BGD,Bangladesh,5,2004 2007 2011 2014 2022,eligible
+conditional,BOL,Bolivia,2,2003 2008,too few surveys
+conditional,CIV,Côte d'Ivoire,2,2012 2021,too few surveys
+conditional,CMR,Cameroon,3,2004 2011 2018,eligible
+conditional,COD,D. R. Congo,3,2007 2013 2023,eligible
+conditional,COG,Congo,1,2005,too few surveys
+conditional,COL,Colombia,3,2005 2010 2015,eligible
+conditional,COM,Comoros,1,2012,too few surveys
+conditional,DOM,Dominican Rep.,2,2007 2013,too few surveys
+conditional,EGY,Egypt,2,2005 2014,too few surveys
+conditional,ETH,Ethiopia,2,2005 2011,too few surveys
+conditional,GAB,Gabon,2,2012 2020,too few surveys
+conditional,GHA,Ghana,3,2003 2014 2022,eligible
+conditional,GIN,Guinea,1,2012,too few surveys
+conditional,GMB,Gambia,1,2013,too few surveys
+conditional,GTM,Guatemala,1,2015,too few surveys
+conditional,GUY,Guyana,1,2009,too few surveys
+conditional,HND,Honduras,1,2006,too few surveys
+conditional,HTI,Haiti,1,2012,too few surveys
+conditional,IDN,Indonesia,1,2012,too few surveys
+conditional,IND,India,1,2020,too few surveys
+conditional,JOR,Jordan,4,2007 2012 2017 2023,eligible
+conditional,KEN,Kenya,3,2003 2014 2022,eligible
+conditional,KGZ,Kyrgyzstan,1,2012,too few surveys
+conditional,KHM,Cambodia,4,2005 2010 2014 2021,eligible
+conditional,LBR,Liberia,3,2007 2013 2019,eligible
+conditional,LKA,Sri Lanka,0,,too few surveys
+conditional,LSO,Lesotho,3,2009 2014 2024,eligible
+conditional,MAR,Morocco,0,,too few surveys
+conditional,MDA,Rep. Moldova,1,2005,too few surveys
+conditional,MDG,Madagascar,3,2004 2009 2021,eligible
+conditional,MDV,Maldives,1,2017,too few surveys
+conditional,MLI,Mali,2,2006 2024,too few surveys
+conditional,MMR,Myanmar,1,2016,too few surveys
+conditional,MOZ,Mozambique,3,2003 2011 2022,eligible
+conditional,MRT,Mauritania,1,2020,too few surveys
+conditional,MWI,Malawi,3,2004 2010 2024,eligible
+conditional,NAM,Namibia,2,2007 2013,too few surveys
+conditional,NER,Niger,2,2006 2012,too few surveys
+conditional,NGA,Nigeria,3,2003 2008 2013,eligible
+conditional,NPL,Nepal,4,2006 2011 2016 2022,eligible
+conditional,PAK,Pakistan,1,2012,too few surveys
+conditional,PHL,Philippines,4,2008 2013 2017 2022,discovery
+conditional,PNG,Papua N. Guinea,0,,too few surveys
+conditional,RWA,Rwanda,4,2005 2010 2015 2020,eligible
+conditional,SEN,Senegal,2,2014 2023,too few surveys
+conditional,SLE,Sierra Leone,3,2008 2013 2019,eligible
+conditional,STP,S. Tome/Principe,0,,too few surveys
+conditional,SWZ,Eswatini,1,2006,too few surveys
+conditional,TCD,Chad,1,2004,too few surveys
+conditional,TGO,Togo,1,2014,too few surveys
+conditional,TJK,Tajikistan,3,2012 2017 2023,eligible
+conditional,TLS,Timor-Leste,0,,too few surveys
+conditional,TUR,Turkey,3,2004 2008 2018,eligible
+conditional,TZA,U. R. Tanzania,3,2004 2015 2022,eligible
+conditional,UGA,Uganda,2,2006 2011,too few surveys
+conditional,UKR,Ukraine,1,2007,too few surveys
+conditional,YEM,Yemen,0,,too few surveys
+conditional,ZAF,South Africa,0,,too few surveys
+conditional,ZMB,Zambia,3,2007 2013 2024,eligible
+conditional,ZWE,Zimbabwe,3,2005 2010 2015,eligible
+higher,AFG,Afghanistan,1,2015,too few surveys
+higher,AGO,Angola,1,2023,too few surveys
+higher,ALB,Albania,2,2009 2017,too few surveys
+higher,ARM,Armenia,0,,too few surveys
+higher,AZE,Azerbaijan,1,2006,too few surveys
+higher,BDI,Burundi,1,2010,too few surveys
+higher,BEN,Benin,1,2006,too few surveys
+higher,BFA,Burkina Faso,3,2003 2010 2021,eligible
+higher,BGD,Bangladesh,5,2004 2007 2011 2014 2022,eligible
+higher,BOL,Bolivia,2,2003 2008,too few surveys
+higher,CIV,Côte d'Ivoire,2,2012 2021,too few surveys
+higher,CMR,Cameroon,2,2004 2011,too few surveys
+higher,COD,D. R. Congo,3,2007 2013 2023,eligible
+higher,COG,Congo,1,2005,too few surveys
+higher,COL,Colombia,3,2005 2010 2015,eligible
+higher,COM,Comoros,1,2012,too few surveys
+higher,DOM,Dominican Rep.,2,2007 2013,too few surveys
+higher,EGY,Egypt,2,2005 2014,too few surveys
+higher,ETH,Ethiopia,2,2005 2011,too few surveys
+higher,GAB,Gabon,1,2020,too few surveys
+higher,GHA,Ghana,3,2003 2014 2022,eligible
+higher,GIN,Guinea,1,2012,too few surveys
+higher,GMB,Gambia,1,2013,too few surveys
+higher,GTM,Guatemala,1,2015,too few surveys
+higher,GUY,Guyana,1,2009,too few surveys
+higher,HND,Honduras,1,2006,too few surveys
+higher,HTI,Haiti,1,2012,too few surveys
+higher,IDN,Indonesia,1,2012,too few surveys
+higher,IND,India,1,2020,too few surveys
+higher,JOR,Jordan,4,2007 2012 2017 2023,eligible
+higher,KEN,Kenya,3,2003 2014 2022,eligible
+higher,KGZ,Kyrgyzstan,1,2012,too few surveys
+higher,KHM,Cambodia,4,2005 2010 2014 2021,eligible
+higher,LBR,Liberia,3,2007 2013 2019,eligible
+higher,LKA,Sri Lanka,0,,too few surveys
+higher,LSO,Lesotho,3,2009 2014 2024,eligible
+higher,MAR,Morocco,0,,too few surveys
+higher,MDA,Rep. Moldova,1,2005,too few surveys
+higher,MDG,Madagascar,3,2004 2009 2021,eligible
+higher,MDV,Maldives,0,,too few surveys
+higher,MLI,Mali,2,2006 2024,too few surveys
+higher,MMR,Myanmar,0,,too few surveys
+higher,MOZ,Mozambique,3,2003 2011 2022,eligible
+higher,MRT,Mauritania,1,2020,too few surveys
+higher,MWI,Malawi,3,2004 2010 2024,eligible
+higher,NAM,Namibia,2,2007 2013,too few surveys
+higher,NER,Niger,2,2006 2012,too few surveys
+higher,NGA,Nigeria,3,2003 2008 2013,eligible
+higher,NPL,Nepal,4,2006 2011 2016 2022,eligible
+higher,PAK,Pakistan,1,2012,too few surveys
+higher,PHL,Philippines,4,2008 2013 2017 2022,discovery
+higher,PNG,Papua N. Guinea,0,,too few surveys
+higher,RWA,Rwanda,4,2005 2010 2015 2020,eligible
+higher,SEN,Senegal,2,2014 2023,too few surveys
+higher,SLE,Sierra Leone,3,2008 2013 2019,eligible
+higher,STP,S. Tome/Principe,0,,too few surveys
+higher,SWZ,Eswatini,1,2006,too few surveys
+higher,TCD,Chad,1,2004,too few surveys
+higher,TGO,Togo,1,2014,too few surveys
+higher,TJK,Tajikistan,3,2012 2017 2023,eligible
+higher,TLS,Timor-Leste,1,2009,too few surveys
+higher,TUR,Turkey,1,2018,too few surveys
+higher,TZA,U. R. Tanzania,3,2004 2015 2022,eligible
+higher,UGA,Uganda,2,2006 2011,too few surveys
+higher,UKR,Ukraine,1,2007,too few surveys
+higher,YEM,Yemen,0,,too few surveys
+higher,ZAF,South Africa,0,,too few surveys
+higher,ZMB,Zambia,3,2007 2013 2024,eligible
+higher,ZWE,Zimbabwe,3,2005 2010 2015,eligible
+lower,AFG,Afghanistan,1,2015,too few surveys
+lower,AGO,Angola,2,2015 2023,too few surveys
+lower,ALB,Albania,2,2009 2017,too few surveys
+lower,ARM,Armenia,1,2016,too few surveys
+lower,AZE,Azerbaijan,1,2006,too few surveys
+lower,BDI,Burundi,1,2010,too few surveys
+lower,BEN,Benin,1,2006,too few surveys
+lower,BFA,Burkina Faso,3,2003 2010 2021,eligible
+lower,BGD,Bangladesh,5,2004 2007 2011 2014 2022,eligible
+lower,BOL,Bolivia,2,2003 2008,too few surveys
+lower,CIV,Côte d'Ivoire,2,2012 2021,too few surveys
+lower,CMR,Cameroon,3,2004 2011 2018,eligible
+lower,COD,D. R. Congo,3,2007 2013 2023,eligible
+lower,COG,Congo,1,2005,too few surveys
+lower,COL,Colombia,3,2005 2010 2015,eligible
+lower,COM,Comoros,1,2012,too few surveys
+lower,DOM,Dominican Rep.,2,2007 2013,too few surveys
+lower,EGY,Egypt,2,2005 2014,too few surveys
+lower,ETH,Ethiopia,2,2005 2011,too few surveys
+lower,GAB,Gabon,2,2012 2020,too few surveys
+lower,GHA,Ghana,3,2003 2014 2022,eligible
+lower,GIN,Guinea,1,2012,too few surveys
+lower,GMB,Gambia,1,2013,too few surveys
+lower,GTM,Guatemala,1,2015,too few surveys
+lower,GUY,Guyana,1,2009,too few surveys
+lower,HND,Honduras,1,2006,too few surveys
+lower,HTI,Haiti,1,2012,too few surveys
+lower,IDN,Indonesia,1,2012,too few surveys
+lower,IND,India,1,2020,too few surveys
+lower,JOR,Jordan,4,2007 2012 2017 2023,eligible
+lower,KEN,Kenya,3,2003 2014 2022,eligible
+lower,KGZ,Kyrgyzstan,1,2012,too few surveys
+lower,KHM,Cambodia,4,2005 2010 2014 2021,eligible
+lower,LBR,Liberia,3,2007 2013 2019,eligible
+lower,LKA,Sri Lanka,0,,too few surveys
+lower,LSO,Lesotho,3,2009 2014 2024,eligible
+lower,MAR,Morocco,0,,too few surveys
+lower,MDA,Rep. Moldova,1,2005,too few surveys
+lower,MDG,Madagascar,3,2004 2009 2021,eligible
+lower,MDV,Maldives,1,2017,too few surveys
+lower,MLI,Mali,2,2006 2024,too few surveys
+lower,MMR,Myanmar,1,2016,too few surveys
+lower,MOZ,Mozambique,3,2003 2011 2022,eligible
+lower,MRT,Mauritania,1,2020,too few surveys
+lower,MWI,Malawi,3,2004 2010 2024,eligible
+lower,NAM,Namibia,2,2007 2013,too few surveys
+lower,NER,Niger,2,2006 2012,too few surveys
+lower,NGA,Nigeria,3,2003 2008 2013,eligible
+lower,NPL,Nepal,4,2006 2011 2016 2022,eligible
+lower,PAK,Pakistan,1,2012,too few surveys
+lower,PHL,Philippines,4,2008 2013 2017 2022,discovery
+lower,PNG,Papua N. Guinea,0,,too few surveys
+lower,RWA,Rwanda,4,2005 2010 2015 2020,eligible
+lower,SEN,Senegal,2,2014 2023,too few surveys
+lower,SLE,Sierra Leone,3,2008 2013 2019,eligible
+lower,STP,S. Tome/Principe,0,,too few surveys
+lower,SWZ,Eswatini,1,2006,too few surveys
+lower,TCD,Chad,1,2004,too few surveys
+lower,TGO,Togo,1,2014,too few surveys
+lower,TJK,Tajikistan,3,2012 2017 2023,eligible
+lower,TLS,Timor-Leste,0,,too few surveys
+lower,TUR,Turkey,3,2004 2008 2018,eligible
+lower,TZA,U. R. Tanzania,3,2004 2015 2022,eligible
+lower,UGA,Uganda,2,2006 2011,too few surveys
+lower,UKR,Ukraine,1,2007,too few surveys
+lower,YEM,Yemen,0,,too few surveys
+lower,ZAF,South Africa,0,,too few surveys
+lower,ZMB,Zambia,3,2007 2013 2024,eligible
+lower,ZWE,Zimbabwe,3,2005 2010 2015,eligible
+upper,AFG,Afghanistan,1,2015,too few surveys
+upper,AGO,Angola,2,2015 2023,too few surveys
+upper,ALB,Albania,2,2009 2017,too few surveys
+upper,ARM,Armenia,1,2016,too few surveys
+upper,AZE,Azerbaijan,1,2006,too few surveys
+upper,BDI,Burundi,1,2010,too few surveys
+upper,BEN,Benin,1,2006,too few surveys
+upper,BFA,Burkina Faso,3,2003 2010 2021,eligible
+upper,BGD,Bangladesh,5,2004 2007 2011 2014 2022,eligible
+upper,BOL,Bolivia,2,2003 2008,too few surveys
+upper,CIV,Côte d'Ivoire,2,2012 2021,too few surveys
+upper,CMR,Cameroon,3,2004 2011 2018,eligible
+upper,COD,D. R. Congo,3,2007 2013 2023,eligible
+upper,COG,Congo,1,2005,too few surveys
+upper,COL,Colombia,3,2005 2010 2015,eligible
+upper,COM,Comoros,1,2012,too few surveys
+upper,DOM,Dominican Rep.,2,2007 2013,too few surveys
+upper,EGY,Egypt,2,2005 2014,too few surveys
+upper,ETH,Ethiopia,2,2005 2011,too few surveys
+upper,GAB,Gabon,2,2012 2020,too few surveys
+upper,GHA,Ghana,3,2003 2014 2022,eligible
+upper,GIN,Guinea,1,2012,too few surveys
+upper,GMB,Gambia,1,2013,too few surveys
+upper,GTM,Guatemala,1,2015,too few surveys
+upper,GUY,Guyana,1,2009,too few surveys
+upper,HND,Honduras,1,2006,too few surveys
+upper,HTI,Haiti,1,2012,too few surveys
+upper,IDN,Indonesia,1,2012,too few surveys
+upper,IND,India,1,2020,too few surveys
+upper,JOR,Jordan,4,2007 2012 2017 2023,eligible
+upper,KEN,Kenya,3,2003 2014 2022,eligible
+upper,KGZ,Kyrgyzstan,1,2012,too few surveys
+upper,KHM,Cambodia,4,2005 2010 2014 2021,eligible
+upper,LBR,Liberia,3,2007 2013 2019,eligible
+upper,LKA,Sri Lanka,0,,too few surveys
+upper,LSO,Lesotho,3,2009 2014 2024,eligible
+upper,MAR,Morocco,0,,too few surveys
+upper,MDA,Rep. Moldova,1,2005,too few surveys
+upper,MDG,Madagascar,3,2004 2009 2021,eligible
+upper,MDV,Maldives,1,2017,too few surveys
+upper,MLI,Mali,2,2006 2024,too few surveys
+upper,MMR,Myanmar,1,2016,too few surveys
+upper,MOZ,Mozambique,3,2003 2011 2022,eligible
+upper,MRT,Mauritania,1,2020,too few surveys
+upper,MWI,Malawi,3,2004 2010 2024,eligible
+upper,NAM,Namibia,2,2007 2013,too few surveys
+upper,NER,Niger,2,2006 2012,too few surveys
+upper,NGA,Nigeria,3,2003 2008 2013,eligible
+upper,NPL,Nepal,4,2006 2011 2016 2022,eligible
+upper,PAK,Pakistan,1,2012,too few surveys
+upper,PHL,Philippines,4,2008 2013 2017 2022,discovery
+upper,PNG,Papua N. Guinea,0,,too few surveys
+upper,RWA,Rwanda,4,2005 2010 2015 2020,eligible
+upper,SEN,Senegal,2,2014 2023,too few surveys
+upper,SLE,Sierra Leone,3,2008 2013 2019,eligible
+upper,STP,S. Tome/Principe,0,,too few surveys
+upper,SWZ,Eswatini,1,2006,too few surveys
+upper,TCD,Chad,1,2004,too few surveys
+upper,TGO,Togo,1,2014,too few surveys
+upper,TJK,Tajikistan,3,2012 2017 2023,eligible
+upper,TLS,Timor-Leste,1,2009,too few surveys
+upper,TUR,Turkey,3,2004 2008 2018,eligible
+upper,TZA,U. R. Tanzania,3,2004 2015 2022,eligible
+upper,UGA,Uganda,2,2006 2011,too few surveys
+upper,UKR,Ukraine,1,2007,too few surveys
+upper,YEM,Yemen,0,,too few surveys
+upper,ZAF,South Africa,0,,too few surveys
+upper,ZMB,Zambia,3,2007 2013 2024,eligible
+upper,ZWE,Zimbabwe,3,2005 2010 2015,eligible
