@@ -8,7 +8,7 @@ Trey Menefee · Comparative education working paper · December 2026
 
 ## Typeset the paper
 
-The nine vector PDFs in [figures](figures/) are ready to use. Open main.tex with XeLaTeX in Overleaf or run the command below from this folder. The full references, equations, eleven tables and captions are in main.tex. The manuscript uses TeX Gyre Pagella and Heros. Tectonic 0.17.0 was used for the release. Its initial build needs access to the TeX package server.
+The ten vector PDFs in [figures](figures/) are ready to use. Open main.tex with XeLaTeX in Overleaf or run the command below from this folder. The full references, equations, eleven tables and captions are in main.tex. The manuscript uses TeX Gyre Pagella and Heros. Tectonic 0.17.0 was used for the release. Its initial build needs access to the TeX package server.
 
     tectonic main.tex
 
@@ -34,6 +34,7 @@ The scripts regenerate the numerical exhibits. Narrative and typeset table value
 | Figure 4 | Matched 160-system completion panel, with a step at each observed threshold |
 | Figure 5 | Original reform-year curve and [baseline comparisons](https://github.com/TreyModels/atlas-worlds/blob/massmech-reader-revision-2026-12-27/research/MASSMECH/reader-revision/fee-estimates.csv) |
 | Figure 6 | [All timing estimates](https://github.com/TreyModels/atlas-worlds/blob/massmech-reader-revision-2026-12-27/research/MASSMECH/review-revision/figure6-estimates.csv) |
+| Figure 6b | [16-model simulation](checks/macro.csv), [paired precision](checks/paired.csv) and [chart](checks/chart.py) |
 | Figure 7 | [Paired draws and Monte Carlo precision](checks/paired.csv), [calculation](checks/audit.py), [chart](checks/chart.py) |
 | Figure A1 | Eleven total-spending comparisons from spending-growth-dec26/pairs.csv |
 | Tables 1–2, A1–A8 | [Analysis and source index](https://github.com/TreyModels/atlas-worlds/blob/massmech-reader-revision-2026-12-27/research/MASSMECH/reader-revision/RESULTS.md) |

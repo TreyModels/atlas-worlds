@@ -1,1 +1,1 @@
-December 29. Checked archived shares, simulation unit, paired uncertainty, null calibration and alternative explanations. Rebuilt the manuscript with the new Figure 7. Earlier chart inputs preserved. See checks/METHODS.md for scope and unresolved identification issues.
+December 29. Checked archived shares, simulation unit, paired uncertainty, null calibration and alternative explanations. Rebuilt the manuscript with Figures 6b and 7. Earlier chart inputs preserved. See checks/METHODS.md for scope and unresolved identification issues.

@@ -143,11 +143,21 @@
     },
     {
       "figure_id": "07-recovery",
-      "panel": "Five conditional scenarios, paired country sign draws",
+      "panel": "Seven pooled comparisons including opposite signs and false alarms",
       "sources": [
         {
           "path": "checks/paired.csv",
           "sha256": "851f89e1f4040913aec431b3c3ce430f1e7450959a64fd5860ad0d0641df59a2"
+        }
+      ]
+    },
+    {
+      "figure_id": "06b-power",
+      "panel": "16 directed comparisons before and after Holm adjustment",
+      "sources": [
+        {
+          "path": "checks/macro.csv",
+          "sha256": "f3a0f2be421f24b0eed487a0b843341afab815d2fac7d25274688b007937f6df"
         }
       ]
     }

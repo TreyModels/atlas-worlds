@@ -14,4 +14,6 @@ Each chart occupies the working paper’s text width, 158 mm, except 3a and 3b a
 | A1 | Eleven named pairs show the range of subsequent growth differences. | The first member had the larger spending increase. A matched difference cannot by itself isolate a fiscal return. |
 
 ## December 29
-Compare pooled detection with and without country trends on identical draws. Paired dot plot, percentages from checks/paired.csv, five pre-defined scenarios. Opposing signs are treated separately in the text.
+Compare pooled detection with and without country trends on identical draws. Paired dot plot, percentages from checks/paired.csv, seven scenarios. Separate opposing signs from uniform gains and false alarms.
+
+Figure 6b adds all 16 estimates as ticks with their means and observed range. The range is across comparisons, not an uncertainty interval. Figure 7 shows pooled conditional detection rates including opposite directions. PDF, SVG and PNG rendered from the archived CSVs.

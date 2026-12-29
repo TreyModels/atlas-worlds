@@ -1,39 +1,68 @@
+"""Vector figures for the two simulation designs. All values are percentages."""
 from pathlib import Path
-import pandas as pd
 import numpy as np
+import pandas as pd
 import matplotlib as mpl
-mpl.use("Agg")
+mpl.use('Agg')
 import matplotlib.pyplot as plt
 P=Path(__file__).resolve().parent
-mpl.rcParams.update({'font.size':9,'font.family':'DejaVu Sans','pdf.fonttype':42,'svg.fonttype':'none','svg.hashsalt':'motor'})
-ink='#162E42';teal='#09655D';gold='#9A421E'
-df=pd.read_csv(P/'paired.csv').query("run=='additional'")
-fig=plt.figure(figsize=(6.18,3.08))
-ax=fig.add_axes([.26,.14,.51,.69])
-ax.set(xlim=(-2,102),ylim=(-.55,4.6),yticks=[],xticks=[0,25,50,75,100])
-ax.tick_params(length=0,pad=6,colors=ink,labelsize=8)
-ax.set_xticklabels(['0','25','50','75','100%'])
-ax.grid(axis='x',color='#d6e0e2',lw=.6)
-for s in ax.spines.values():s.set_visible(False)
-def txt(x,y,s,**kw): ax.text(x,y,s,transform=ax.get_yaxis_transform(),va='center',clip_on=False,**kw)
-txt(-.49,5.25,'Assigned gain',color=ink,weight='bold')
-txt(.50,5.25,'Share flagged (percent)',ha='center',weight='bold',color=ink)
-for x,c,lab in [(1.15,teal,'Without'),(1.41,gold,'With')]:
-    txt(x,5.25,lab,ha='right',color=c,weight='bold')
-for y,(key,title) in zip([4,3,2,.7,-.18],[('2pct','2%'),('5pct','5%'),('10pct','10%'),('delayed','10% delayed'),('zero','False alarms')]):
-    txt(-.49,y,title,color=ink)
-    a=df[df.scenario==key].set_index('metric')
-    ax.plot(100*a.loc[['base','trend'],'mean'],[y+.115,y-.115],lw=1,color='#899da3',zorder=2)
-    for k,c,m,x,dy in [('base',teal,'o',1.15,.115),('trend',gold,'s',1.41,-.115)]:
-        v=a.loc[k]
-        ax.plot([100*v.lo,100*v.hi],[y+dy]*2,color=c,lw=1.2)
-        ax.plot(100*v['mean'],y+dy,marker=m,color=c,ms=4.9)
-        txt(x,y,f"{v['mean']*100:.2f}",ha='right',color=c)
-ax.axhline(.26,color='#b7c6ca',lw=.7)
-ax.axhline(1.35,color='#b7c6ca',lw=.7)
-ax.plot(.13,-.17,'o',color=teal,transform=ax.transAxes,clip_on=False,ms=5)
-ax.plot(.73,-.17,'s',color=gold,transform=ax.transAxes,clip_on=False,ms=5)
-for x,c,l in [(.17,teal,'Without country trends'),(.77,gold,'With country trends')]:
-    ax.text(x,-.17,l,color=c,transform=ax.transAxes,va='center',fontsize=8)
-for ext in ['pdf','svg','png']:
-    fig.savefig(P.parent/'figures'/('07-recovery.'+ext),dpi=175,bbox_inches='tight',pad_inches=.05)
+out=P.parent/'figures'
+ink='#182F42'; blue='#165884'; rust='#A63E1E'; gray='#516678'
+mpl.rcParams.update({'pdf.fonttype':42,'svg.fonttype':'none','svg.hashsalt':'motor','font.family':'DejaVu Sans','font.size':8.6,'text.color':ink})
+def save(fig,name):
+    for ext in ('svg','pdf','png'):
+        fig.savefig(out/(name+'.'+ext),dpi=200,facecolor='white')
+    plt.close(fig)
+def label(ax,x,y,s,c=ink,size=8.6,ha='left',weight='normal'):
+    ax.text(x,y,s,ha=ha,va='center',color=c,fontsize=size,fontweight=weight,clip_on=False)
+def canvas(height,top):
+    fig=plt.figure(figsize=(6.2,height))
+    ax=fig.add_axes([0,0,1,1],xlim=(0,446),ylim=(0,top))
+    ax.axis('off')
+    return fig,ax
+d=pd.read_csv(P/'paired.csv').query('run=="additional"').set_index(['scenario','metric'])
+fig,ax=canvas(3.73,269)
+for x,c,mark,txt in [(113,blue,'o','Without country trends'),(277,rust,'s','With country trends')]:
+    ax.scatter(x,259,marker=mark,s=24,color=c)
+    label(ax,x+8,259,txt,c,8.6)
+for y,txt in [(230,'A    Same direction across countries'),(108,'B    Opposite directions across groups'),(42,'C    No assigned effect')]:
+    ax.axhspan(y-9,y+9,color='#EDF3F5',lw=0)
+    label(ax,4,y,txt,ink,8.8,weight='bold')
+for q in [0,25,50,75,100]:
+    x=142+1.90*q
+    label(ax,x,245,str(q)+'%',gray,7.6,'center')
+    for a,b in [(118,220),(52,98),(5,32)]:ax.plot([x,x],[a,b],color='#D5DFE4',lw=.65,zorder=0)
+for k,y,title in [('2pct',208,'2% gain'),('5pct',183,'5% gain'),('10pct',158,'10% gain'),('delayed',132,'10% gain, five-year lag'),('regional',86,'Asia and Africa'),('income',63,'Lower and higher income'),('zero',17,'False alarms')]:
+    label(ax,4,y,title)
+    for key,c,mark,dy,col in [('base',blue,'o',3.6,389),('trend',rust,'s',-3.6,444)]:
+        v=d.loc[(k,key)]
+        x=142+190*v['mean']
+        ax.plot([142,x],[y+dy]*2,color=c,alpha=.7,lw=1.7,solid_capstyle='butt')
+        ax.scatter(x,y+dy,s=17,marker=mark,color=c,zorder=3)
+        label(ax,col,y,f"{100*v['mean']:.2f}%",c,8.3,'right','bold')
+for x,c,mark in [(370,blue,'o'),(425,rust,'s')]:ax.scatter(x,245,s=21,marker=mark,color=c)
+save(fig,'07-recovery')
+d=pd.read_csv(P/'macro.csv').query('target>0')
+fig,ax=canvas(2.85,206)
+for x,c,mark,txt in [(78,blue,'o','Individual test'),(228,rust,'s','After Holm adjustment')]:
+    ax.scatter(x,196,s=22,color=c,marker=mark)
+    label(ax,x+9,196,txt,c)
+label(ax,2,173,'Assigned r',weight='bold')
+label(ax,207,173,'Share detected',ha='center',weight='bold')
+label(ax,395,173,'Mean',ha='center',weight='bold')
+for q in [0,25,50,75,100]:
+    x=75+2.64*q
+    label(ax,x,10,str(q)+'%',gray,8,'center')
+    ax.plot([x,x],[21,160],lw=.65,color='#CBD7DF')
+for y,q in zip([144,109,74,39],[.05,.10,.20,.30]):
+    label(ax,25,y,f'{q:.2f}',ha='center',size=9,weight='bold' if q==.10 else 'normal')
+    if q==.10: ax.axhspan(y-17,y+17,color='#EDF3F5',lw=0,zorder=-1)
+    for method,c,m,dy in [('individual',blue,'o',7),('Holm_one',rust,'s',-7)]:
+        a=d.loc[(d.method==method)&(d.target==q),'fraction'].values*100
+        assert len(a)==16
+        xs=75+2.64*a
+        ax.plot([xs.min(),xs.max()],[y+dy]*2,color=c,alpha=.6,lw=.85)
+        ax.scatter(xs,np.full(16,y+dy),color=c,marker='|',s=31,lw=.9,alpha=.8)
+        ax.scatter(75+2.64*a.mean(),y+dy,marker=m,s=42,edgecolor='white',linewidth=.9,color=c,zorder=4)
+        label(ax,418,y+dy,f'{a.mean():.1f}%',c,8.6,'right','bold')
+save(fig,'06b-power')
