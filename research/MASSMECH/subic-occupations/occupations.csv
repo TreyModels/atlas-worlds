@@ -1,0 +1,101 @@
+year,occupation,n,college,degree,narrow_degree,level,high,shs,trade_floor,known,exp_signal,shs_mention,degree_mention,college_mention,label
+2015,-1,787,433,322,281,111,75,0,88,598,485,0,395,535,Unresolved
+2015,1,91,73,70,65,3,0,0,0,73,76,0,73,75,Managers
+2015,2,384,187,169,151,18,1,0,3,198,218,0,195,207,Professionals
+2015,3,422,261,233,207,28,7,0,48,316,312,0,268,302,Technicians and associate professionals
+2015,4,508,380,316,314,64,12,0,13,405,313,0,347,413,Clerical support workers
+2015,5,510,233,63,63,170,57,0,43,333,397,0,116,324,Service and sales workers
+2015,7,292,9,3,3,6,97,0,86,194,250,0,14,64,Craft and related trades workers
+2015,8,156,14,1,1,13,72,0,8,94,114,0,7,31,Plant and machine operators and assemblers
+2015,9,248,70,2,2,68,60,0,61,191,156,0,39,128,Elementary occupations
+2016,-1,932,447,318,310,129,96,0,60,606,574,0,438,569,Unresolved
+2016,1,108,66,65,59,1,0,0,0,66,90,0,71,72,Managers
+2016,2,494,298,282,245,16,2,0,13,317,318,0,318,335,Professionals
+2016,3,454,218,199,179,19,11,0,45,274,322,0,263,284,Technicians and associate professionals
+2016,4,595,423,356,354,67,21,0,18,462,376,0,409,471,Clerical support workers
+2016,5,572,226,67,66,159,74,0,46,346,441,0,166,362,Service and sales workers
+2016,7,359,28,14,13,14,84,0,98,211,309,0,35,93,Craft and related trades workers
+2016,8,172,15,0,0,15,83,0,11,109,120,0,3,35,Plant and machine operators and assemblers
+2016,9,284,61,14,14,47,93,0,45,200,185,0,42,132,Elementary occupations
+2017,-1,963,393,285,271,108,132,3,86,619,537,3,433,565,Unresolved
+2017,1,111,60,58,58,2,0,0,1,61,97,0,71,73,Managers
+2017,2,468,235,219,187,16,0,0,4,246,302,0,261,276,Professionals
+2017,3,397,191,169,152,22,12,0,43,246,287,0,209,241,Technicians and associate professionals
+2017,4,668,448,369,367,79,14,0,20,482,356,0,442,510,Clerical support workers
+2017,5,491,177,53,53,124,75,0,44,296,337,0,139,277,Service and sales workers
+2017,7,290,2,1,1,1,86,0,80,168,232,0,24,45,Craft and related trades workers
+2017,8,222,19,1,1,18,98,0,25,142,140,0,9,68,Plant and machine operators and assemblers
+2017,9,227,37,9,9,28,101,1,23,165,131,1,21,81,Elementary occupations
+2018,-1,873,337,264,258,73,142,6,97,587,471,15,332,458,Unresolved
+2018,1,107,57,56,56,1,0,0,0,57,91,0,64,65,Managers
+2018,2,534,265,260,229,5,13,0,24,314,385,1,335,342,Professionals
+2018,3,432,224,183,177,41,2,0,48,274,308,1,238,280,Technicians and associate professionals
+2018,4,615,391,326,325,65,17,0,19,429,343,0,391,449,Clerical support workers
+2018,5,547,139,39,38,100,113,2,49,304,382,3,127,265,Service and sales workers
+2018,7,241,6,2,1,4,73,0,46,126,178,0,10,27,Craft and related trades workers
+2018,8,205,6,1,1,5,104,0,32,144,115,1,14,66,Plant and machine operators and assemblers
+2018,9,305,51,27,27,24,125,1,47,228,179,1,54,123,Elementary occupations
+2019,-1,825,350,288,275,62,115,3,78,549,529,9,365,448,Unresolved
+2019,1,113,63,61,57,2,1,0,0,64,98,0,71,72,Managers
+2019,2,550,299,293,276,6,6,0,17,346,401,0,353,358,Professionals
+2019,3,461,226,193,184,33,16,0,29,271,339,0,257,286,Technicians and associate professionals
+2019,4,518,339,280,279,59,24,2,28,393,313,2,340,379,Clerical support workers
+2019,5,541,167,65,64,102,126,1,24,321,408,5,162,299,Service and sales workers
+2019,7,210,6,0,0,6,58,0,52,116,168,2,8,20,Craft and related trades workers
+2019,8,206,22,12,12,10,93,1,21,139,111,12,24,63,Plant and machine operators and assemblers
+2019,9,227,49,25,25,24,83,0,30,165,152,0,35,90,Elementary occupations
+2020,-1,374,166,133,129,33,52,2,24,246,228,5,162,205,Unresolved
+2020,1,51,30,29,29,1,0,0,0,30,45,0,30,31,Managers
+2020,2,216,115,104,92,11,3,0,1,126,143,0,127,132,Professionals
+2020,3,202,91,77,73,14,5,0,15,111,144,0,94,110,Technicians and associate professionals
+2020,4,185,110,89,88,21,9,0,2,122,115,1,118,134,Clerical support workers
+2020,5,152,45,15,15,30,36,1,11,94,107,4,43,91,Service and sales workers
+2020,7,117,3,2,2,1,53,0,23,80,95,2,6,12,Craft and related trades workers
+2020,8,61,7,4,4,3,31,1,3,42,35,3,4,10,Plant and machine operators and assemblers
+2020,9,91,8,3,3,5,52,1,3,64,45,1,4,16,Elementary occupations
+2021,-1,317,160,136,130,24,35,0,17,212,210,1,159,196,Unresolved
+2021,1,42,21,19,18,2,0,0,0,21,37,0,26,28,Managers
+2021,2,242,137,127,111,10,1,0,8,146,154,0,148,154,Professionals
+2021,3,205,89,78,70,11,8,0,24,121,161,0,107,122,Technicians and associate professionals
+2021,4,233,122,107,107,15,12,0,5,143,149,0,136,150,Clerical support workers
+2021,5,99,24,13,13,11,12,0,8,45,78,2,26,42,Service and sales workers
+2021,7,146,5,1,1,4,42,0,46,93,118,0,5,15,Craft and related trades workers
+2021,8,70,4,2,2,2,30,2,6,42,49,5,5,12,Plant and machine operators and assemblers
+2021,9,76,3,1,1,2,40,0,6,51,49,0,1,9,Elementary occupations
+2022,-1,578,281,238,225,43,61,3,37,384,362,7,269,335,Unresolved
+2022,1,57,35,35,34,0,0,0,1,36,52,0,44,44,Managers
+2022,2,414,213,209,185,4,3,0,11,227,272,0,237,245,Professionals
+2022,3,342,151,131,126,20,10,0,62,223,253,0,185,210,Technicians and associate professionals
+2022,4,488,262,230,230,32,9,2,20,294,323,3,312,340,Clerical support workers
+2022,5,252,75,33,33,42,29,0,22,136,211,4,53,106,Service and sales workers
+2022,7,185,9,7,7,2,75,0,42,126,137,0,9,31,Craft and related trades workers
+2022,8,102,2,1,1,1,50,1,17,74,70,7,3,14,Plant and machine operators and assemblers
+2022,9,141,20,3,3,17,43,2,12,77,90,7,7,33,Elementary occupations
+2023,-1,695,314,275,266,39,100,1,64,485,404,5,337,426,Unresolved
+2023,1,64,38,38,38,0,0,0,0,38,51,0,41,41,Managers
+2023,2,459,247,246,209,1,0,0,7,255,241,1,294,295,Professionals
+2023,3,504,300,283,267,17,15,0,43,358,397,1,326,354,Technicians and associate professionals
+2023,4,577,293,263,263,30,16,3,12,328,358,3,365,396,Clerical support workers
+2023,5,256,74,46,46,28,58,5,14,163,172,8,57,107,Service and sales workers
+2023,6,1,0,0,0,0,1,0,0,1,0,0,0,0,"Skilled agricultural, forestry and fishery workers"
+2023,7,228,9,9,8,0,53,0,73,135,173,0,22,50,Craft and related trades workers
+2023,8,153,9,3,3,6,62,3,9,90,98,10,7,34,Plant and machine operators and assemblers
+2023,9,128,12,4,4,8,47,0,11,74,83,1,5,18,Elementary occupations
+2024,-1,631,259,225,222,34,74,5,59,407,356,21,254,337,Unresolved
+2024,1,50,29,28,28,1,0,0,0,29,45,0,31,32,Managers
+2024,2,435,233,220,198,13,0,0,2,235,251,0,260,272,Professionals
+2024,3,486,230,208,204,22,32,1,48,312,400,7,238,312,Technicians and associate professionals
+2024,4,458,212,182,182,30,14,4,19,255,284,6,255,291,Clerical support workers
+2024,5,208,35,22,22,13,30,1,19,91,141,10,34,56,Service and sales workers
+2024,7,315,7,4,4,3,112,0,92,214,237,0,22,57,Craft and related trades workers
+2024,8,189,23,0,0,23,76,6,10,122,92,14,2,40,Plant and machine operators and assemblers
+2024,9,134,12,9,9,3,39,4,7,67,92,8,10,21,Elementary occupations
+2025,-1,439,155,133,132,22,68,1,43,281,260,24,164,223,Unresolved
+2025,1,48,29,29,29,0,2,0,0,31,41,0,33,33,Managers
+2025,2,368,225,212,175,13,2,0,3,230,148,12,243,255,Professionals
+2025,3,374,178,173,162,5,34,0,66,278,276,8,203,220,Technicians and associate professionals
+2025,4,413,154,149,149,5,26,5,24,209,253,6,221,233,Clerical support workers
+2025,5,221,23,20,20,3,37,3,18,94,143,13,30,52,Service and sales workers
+2025,7,231,11,11,11,0,66,0,59,143,148,0,24,40,Craft and related trades workers
+2025,8,203,4,1,1,3,107,1,14,131,123,11,2,22,Plant and machine operators and assemblers
+2025,9,138,10,5,5,5,32,6,11,64,95,15,6,26,Elementary occupations

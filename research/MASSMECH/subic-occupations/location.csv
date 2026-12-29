@@ -1,0 +1,7 @@
+period,site,college,degree,narrow_degree,level,high,shs,trade_floor,known,exp_signal,shs_mention,degree_mention,college_mention,n
+post,local_signal,367,315,309,52,91,3,64,527,660,11,377,448,924
+post,unmarked,6467,5527,5252,940,2235,68,1368,10323,10953,255,7044,8637,16571
+pre,local_signal,11,9,9,2,1,0,0,12,12,0,11,13,23
+pre,unmarked,1649,1170,1078,479,380,0,350,2390,2309,0,1443,2066,3375
+transition,local_signal,111,103,93,8,8,0,13,132,142,3,119,126,187
+transition,unmarked,4709,3534,3358,1175,1563,13,1011,7347,7464,23,4800,6438,11479
