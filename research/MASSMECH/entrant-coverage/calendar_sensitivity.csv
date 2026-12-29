@@ -1,0 +1,9 @@
+level,years,training_delay,windows,systems,eligible_windows,eligible_systems,origins
+secondary,3,0,63,22,0,0,
+secondary,3,1,63,22,0,0,
+secondary,5,0,21,12,0,0,
+secondary,5,1,21,12,0,0,
+tertiary,3,0,162,34,36,27,"2020,2021"
+tertiary,3,1,162,34,9,9,2021
+tertiary,5,0,101,32,0,0,
+tertiary,5,1,101,32,0,0,
