@@ -1,0 +1,18 @@
+row,jurisdiction,status,types,reason
+1,Australia,M,-,Tracks a proficiency share without a target for the share.
+2,Belgium (Flemish Community),M,-,The broad social aim uses a literacy measure for monitoring only.
+3,Belgium (French Community),A,EFU,Fewer weak results and smaller internal disparities are explicit. The OECD mean has no specified vintage.
+4,Canada,A,FR,Provincial examples cover gains in scores and in rank. They need not belong to one province.
+5,Denmark,A,R,Success requires a place among the five leaders.
+6,Finland,A,F,Legislators approved score intervals for each subject.
+7,France,A,F,A numerical share of struggling readers defines success.
+8,Ireland,A,F,The strategy specifies changes in shares at two proficiency thresholds.
+9,Israel,A,FR,I read relative position as ordinal. The distributional aims concern changes within the country.
+10,Japan,A,FRU,A leading position and changes in the domestic distribution are explicit. The benchmark for positive attitudes is unspecified.
+11,Mexico,A,EF,A numerical score and proficiency objective accompany a domestic disparity goal.
+12,Poland,A,F,The strategy seeks fewer pupils below a proficiency benchmark.
+13,Netherlands,A,F,Domestic scores and counts at high proficiency are to rise.
+14,Slovak Republic,A,C,I read the next cycle as specifying when both the OECD mean and domestic result are measured.
+15,Slovenia,P,R,A policy paper proposes a relative position while the row denies an official target.
+16,Turkey,A,U,Targets are set but the benchmark year and how the two performance measures determine success are unclear.
+17,Wales,U,F,The minister wants better domestic results. Status as a current objective is unclear.

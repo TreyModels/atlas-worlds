@@ -1,0 +1,18 @@
+row,jurisdiction,reader1,reader2,status_agreement,exact,joint
+1,Australia,monitoring,monitoring,1,1,monitoring
+2,Belgium (Flemish Community),monitoring,monitoring,1,1,monitoring
+3,Belgium (French Community),unclear,unclear,1,1,unclear
+4,Canada,mixed,mixed,1,1,mixed
+5,Denmark,peer,peer,1,1,peer
+6,Finland,independent,independent,1,1,independent
+7,France,independent,independent,1,1,independent
+8,Ireland,independent,independent,1,1,independent
+9,Israel,mixed,unclear,1,0,disputed
+10,Japan,unclear,unclear,1,1,unclear
+11,Mexico,independent,independent,1,1,independent
+12,Poland,independent,independent,1,1,independent
+13,Netherlands,independent,independent,1,1,independent
+14,Slovak Republic,peer,unclear,1,0,disputed
+15,Slovenia,proposal,proposal,1,1,proposal
+16,Turkey,unclear,unclear,0,0,disputed
+17,Wales,unclear,unclear,1,1,unclear

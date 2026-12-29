@@ -1,0 +1,18 @@
+row,jurisdiction,status,types,reason
+1,Australia,M,-,A Level 3 attainment share tracks performance without a specified goal.
+2,Belgium (Flemish Community),M,-,The literacy measure tracks broader social aims without its own PISA target.
+3,Belgium (French Community),A,EFU,Domestic goals cover school disparities and fewer struggling pupils. The OECD comparison lacks a reference year.
+4,Canada,A,FR,Provincial examples seek higher scores or a better rank. The examples need not concern the same province.
+5,Denmark,A,R,The stated goal requires finishing fifth or higher.
+6,Finland,A,F,Parliament approved subject score bands in the budget. Their endpoints are omitted.
+7,France,A,F,The 2012 goal specifies a domestic share of struggling readers.
+8,Ireland,A,F,The strategy specifies changes in domestic shares at two proficiency thresholds by 2020.
+9,Israel,A,FU,The distribution should shift upward. Relative standing lacks a specified reference or ordering rule.
+10,Japan,A,FRU,The strategy seeks a place among leaders and domestic shifts in attainment. The attitude average lacks a clear reference.
+11,Mexico,A,EF,An absolute score objective accompanies a proficiency goal and a commitment to close a domestic gap.
+12,Poland,A,F,The strategy seeks fewer pupils below a common proficiency standard. Peer results do not set that standard.
+13,Netherlands,A,F,Higher domestic means and more pupils attaining advanced proficiency suffice.
+14,Slovak Republic,A,U,The next assessment sets a deadline. The description does not explicitly date the OECD mean used for comparison.
+15,Slovenia,P,R,The white paper recommends a relative position. The description denies official adoption.
+16,Turkey,U,U,Domestic scores and an undated OECD mean inform target setting. The criterion for success is missing.
+17,Wales,U,F,A minister expressed a wish for domestic improvement. Its status as a current objective is uncertain.
