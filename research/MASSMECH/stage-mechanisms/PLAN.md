@@ -1,0 +1,27 @@
+# Which explanations predict each part of massification?
+
+29 December 2026. Follow-up after extensive earlier work in these archives, including the regional timing analysis. Lock before new scores. This is a retrospective comparison of predictive implications. Neither predictive success nor changing ranks identifies a causal mechanism.
+
+## Outcomes
+* Policy adoption. In a system reporting positive compulsory duration, predict an increase of at least one year next year, retained the year after. Use all available annual origins 2012–23 for scoring. This is an extension of an existing mandate. It cannot date the creation of a school system. Use Brier loss (squared probability error).
+* Expansion. At primary, upper secondary and tertiary, predict change in the gross ratio over three years, 2012–21 origins. Score in absolute percentage points. Also check student count growth in log points.
+* Persistence. Where the ratio rose in the prior three years, predict whether it rises again over the following three. Score Brier loss. In this sample, separately count what happened when the preceding three-year adjacent earnings ratio fell by at least five log points, compared with other measured premia. Use only source- and note-consistent pay. Also measure how often real government spending per resident, household purchases per resident and the ratio rose after that compression irrespective of prior expansion. Check whether compression persisted and whether the pay premium itself was low. Report system counts and all abstentions, without filling pay episodes, laws or outcomes.
+* Separately link policy extensions with three-year changes in enrolment. Compare the same calendar years, region and schooling level with systems without an immediate extension. Adjust for starting ratios, previous change, income and age population trends. Check earlier trends. This is an exploratory comparison of reported policy dates, not a natural experiment.
+
+## Competing explanations
+Start with log PPP income and its change plus the starting level of the outcome, its square and earlier movement. Add each of nine blocks separately, then all together. Fit the full model without each block in turn. The definitions precede exposure to the new estimates.
+
+1. Demography. Fertility, school-age population level and growth, fertility change.
+2. Structural transformation. Urbanisation, wage employment, farming share and urban and wage share changes.
+3. State reach. Tax share, electricity, childhood immunisation and public administration employment.
+4. Human capital. Relative employee pay, its change, output per worker and its change.
+5. Credential competition. Earlier adult attainment, prevalence in wage employment and a falling premium in a credentialled population. These are indirect measures of entry barriers.
+6. Institutional momentum. Enrolment and prior growth at adjacent levels, private share. For the single law outcome use primary and upper-secondary series.
+7. International norms. Prevalence and movement of requirements elsewhere outside the region, or outside enrolment levels and growth for the schooling tests. Adoption of a common form captures only one implication of world society theory.
+8. Local diffusion. Earlier expansion or legal extensions among bordering systems and non-border language peers in the same region, and the regional level gap. Distinguish domestic conditions from externally supplied information.
+9. Surplus motor. Joint and separate pay, household funding and public spending signals. Also compare this block with its additive components alone to test whether the interaction contributes. Expenditure cannot reveal motives. No direct hiring rules.
+
+## Estimation
+For each origin hold out the entire test country's SHA256 fold out of five. Fit only on earlier windows ending strictly before that origin, starting no earlier than 2002. Use at least 40 training rows from 12 systems. Use the same countries, years and loss across alternatives within each comparison. Require observed core outcome history and income. Use concurrent and earlier data only for predictors. Do not manufacture a missing policy date. Average predictions over 20 repeated predictive donor completions of auxiliary predictors from other training systems, sharing donor ranks and seeds across models. Include actual coverage and masked error. Test a simple training-median alternative and restrict the scoring of the actor model to systems reporting the three actor inputs. Do not treat imputations as observations. Constant, unchanged and earlier-trend forecasts where defined provide additional benchmarks.
+
+Use equal-country ridge (penalty .10, weighted scaling clipped to three standard deviations, unpenalised intercept) and clip probabilities to [0,1]. Aggregate errors first by country then across countries. Primary family equals 7 outcomes times 10 gains versus the starting model (nine blocks and the combination), plus 7 interaction gains over the additive motor. Use 50,000 whole-country paired bootstrap draws with Bonferroni intervals covering the 77 comparisons. Report performance by region omission and earlier versus later origins. Reused years, shared shocks and uncertainty in fitted models limit inference. Other checks are exploratory. A stage-specific interpretation needs improvement over the baseline, reasonable support, and stability to coverage and time. Ranks alone do not decide the question. Show losses as well as gains.

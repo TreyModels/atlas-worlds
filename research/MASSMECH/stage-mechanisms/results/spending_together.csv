@@ -1,0 +1,13 @@
+stage,group,systems,both,public_only,household_only,neither
+primary,compression,9,3,5,1,0
+primary,stable,7,0,5,1,1
+primary,sustained,3,1,2,0,0
+primary,persistent_low,1,0,1,0,0
+secondary,compression,17,2,2,7,6
+secondary,stable,27,9,1,5,12
+secondary,sustained,12,3,3,3,3
+secondary,persistent_low,1,0,0,0,1
+tertiary,compression,19,5,8,3,3
+tertiary,stable,29,16,6,3,4
+tertiary,sustained,11,2,3,4,2
+tertiary,persistent_low,0,0,0,0,0

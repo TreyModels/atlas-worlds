@@ -1,0 +1,188 @@
+stage,treated,year,region,candidates,selected
+primary,AFG,2008,"Middle East, North Africa, Afghanistan & Pakistan",13,3
+primary,ALB,2012,Europe & Central Asia,38,3
+primary,ARG,2006,Latin America & Caribbean,24,3
+primary,ARG,2015,Latin America & Caribbean,21,3
+primary,ARM,2011,Europe & Central Asia,38,3
+primary,ARM,2012,Europe & Central Asia,38,3
+primary,AUT,2011,Europe & Central Asia,38,3
+primary,AUT,2017,Europe & Central Asia,36,3
+primary,BEL,2021,Europe & Central Asia,40,3
+primary,BGR,2011,Europe & Central Asia,38,3
+primary,BGR,2017,Europe & Central Asia,36,3
+primary,BGR,2021,Europe & Central Asia,40,3
+primary,BLR,2022,Europe & Central Asia,26,3
+primary,BOL,2009,Latin America & Caribbean,25,3
+primary,COL,2015,Latin America & Caribbean,21,3
+primary,CPV,2010,Sub-Saharan Africa,27,3
+primary,CRI,2011,Latin America & Caribbean,22,3
+primary,CYP,2005,Europe & Central Asia,37,3
+primary,CZE,2017,Europe & Central Asia,36,3
+primary,DNK,2010,Europe & Central Asia,39,3
+primary,DOM,2010,Latin America & Caribbean,18,3
+primary,ECU,2010,Latin America & Caribbean,18,3
+primary,EGY,2015,"Middle East, North Africa, Afghanistan & Pakistan",13,3
+primary,FIN,2016,Europe & Central Asia,41,3
+primary,FIN,2022,Europe & Central Asia,26,3
+primary,FRA,2020,Europe & Central Asia,40,3
+primary,GEO,2005,Europe & Central Asia,37,3
+primary,GHA,2007,Sub-Saharan Africa,25,3
+primary,GRC,2008,Europe & Central Asia,40,3
+primary,HND,2011,Latin America & Caribbean,22,3
+primary,HUN,2015,Europe & Central Asia,41,3
+primary,IRN,2005,"Middle East, North Africa, Afghanistan & Pakistan",12,3
+primary,IRN,2013,"Middle East, North Africa, Afghanistan & Pakistan",10,3
+primary,ISR,2009,"Middle East, North Africa, Afghanistan & Pakistan",13,3
+primary,ISR,2016,"Middle East, North Africa, Afghanistan & Pakistan",11,3
+primary,KEN,2013,Sub-Saharan Africa,29,3
+primary,KGZ,2014,Europe & Central Asia,39,3
+primary,KOR,2004,East Asia & Pacific,13,3
+primary,LAO,2016,East Asia & Pacific,14,3
+primary,LBN,2013,"Middle East, North Africa, Afghanistan & Pakistan",10,3
+primary,LKA,2016,South Asia,2,2
+primary,LTU,2017,Europe & Central Asia,36,3
+primary,LUX,2009,Europe & Central Asia,39,3
+primary,MEX,2012,Latin America & Caribbean,24,3
+primary,MKD,2010,Europe & Central Asia,39,3
+primary,MNG,2006,East Asia & Pacific,15,3
+primary,MUS,2004,Sub-Saharan Africa,21,3
+primary,NIC,2006,Latin America & Caribbean,24,3
+primary,PER,2012,Latin America & Caribbean,24,3
+primary,PHL,2018,East Asia & Pacific,17,3
+primary,POL,2005,Europe & Central Asia,37,3
+primary,PRT,2009,Europe & Central Asia,39,3
+primary,QAT,2021,"Middle East, North Africa, Afghanistan & Pakistan",9,3
+primary,RUS,2004,Europe & Central Asia,15,3
+primary,RUS,2013,Europe & Central Asia,40,3
+primary,SDN,2010,Sub-Saharan Africa,27,3
+primary,SEN,2004,Sub-Saharan Africa,21,3
+primary,SLV,2013,Latin America & Caribbean,23,3
+primary,SLV,2014,Latin America & Caribbean,24,3
+primary,SVK,2021,Europe & Central Asia,40,3
+primary,SWE,2019,Europe & Central Asia,41,3
+primary,SYC,2016,Sub-Saharan Africa,25,3
+primary,TCD,2006,Sub-Saharan Africa,28,3
+primary,TON,2012,East Asia & Pacific,13,3
+primary,TUR,2012,Europe & Central Asia,38,3
+primary,UKR,2003,Europe & Central Asia,11,3
+primary,URY,2008,Latin America & Caribbean,25,3
+primary,UZB,2011,Europe & Central Asia,38,3
+primary,VNM,2005,East Asia & Pacific,15,3
+primary,VNM,2015,East Asia & Pacific,13,3
+secondary,AFG,2008,"Middle East, North Africa, Afghanistan & Pakistan",12,3
+secondary,ALB,2012,Europe & Central Asia,33,3
+secondary,ARG,2006,Latin America & Caribbean,20,3
+secondary,ARG,2015,Latin America & Caribbean,18,3
+secondary,ARM,2011,Europe & Central Asia,33,3
+secondary,ARM,2012,Europe & Central Asia,33,3
+secondary,AUT,2011,Europe & Central Asia,33,3
+secondary,AUT,2017,Europe & Central Asia,35,3
+secondary,BEL,2021,Europe & Central Asia,38,3
+secondary,BGR,2011,Europe & Central Asia,33,3
+secondary,BGR,2017,Europe & Central Asia,35,3
+secondary,BGR,2021,Europe & Central Asia,38,3
+secondary,BLR,2022,Europe & Central Asia,26,3
+secondary,BOL,2009,Latin America & Caribbean,22,3
+secondary,COL,2015,Latin America & Caribbean,18,3
+secondary,CPV,2010,Sub-Saharan Africa,12,3
+secondary,CRI,2011,Latin America & Caribbean,20,3
+secondary,CYP,2005,Europe & Central Asia,34,3
+secondary,CZE,2017,Europe & Central Asia,35,3
+secondary,DNK,2010,Europe & Central Asia,35,3
+secondary,ECU,2010,Latin America & Caribbean,16,3
+secondary,EGY,2015,"Middle East, North Africa, Afghanistan & Pakistan",9,3
+secondary,FIN,2016,Europe & Central Asia,40,3
+secondary,FIN,2022,Europe & Central Asia,26,3
+secondary,FRA,2020,Europe & Central Asia,38,3
+secondary,GEO,2005,Europe & Central Asia,34,3
+secondary,GHA,2007,Sub-Saharan Africa,12,3
+secondary,GRC,2008,Europe & Central Asia,38,3
+secondary,HND,2011,Latin America & Caribbean,20,3
+secondary,HUN,2015,Europe & Central Asia,39,3
+secondary,IRN,2005,"Middle East, North Africa, Afghanistan & Pakistan",10,3
+secondary,ISR,2009,"Middle East, North Africa, Afghanistan & Pakistan",13,3
+secondary,ISR,2016,"Middle East, North Africa, Afghanistan & Pakistan",7,3
+secondary,KGZ,2014,Europe & Central Asia,36,3
+secondary,KOR,2004,East Asia & Pacific,9,3
+secondary,LAO,2016,East Asia & Pacific,10,3
+secondary,LBN,2013,"Middle East, North Africa, Afghanistan & Pakistan",5,3
+secondary,LKA,2016,South Asia,3,3
+secondary,LTU,2017,Europe & Central Asia,35,3
+secondary,LUX,2009,Europe & Central Asia,36,3
+secondary,MEX,2012,Latin America & Caribbean,21,3
+secondary,MUS,2004,Sub-Saharan Africa,12,3
+secondary,NIC,2006,Latin America & Caribbean,20,3
+secondary,PER,2012,Latin America & Caribbean,21,3
+secondary,PHL,2012,East Asia & Pacific,10,3
+secondary,PHL,2018,East Asia & Pacific,11,3
+secondary,POL,2005,Europe & Central Asia,34,3
+secondary,PRT,2009,Europe & Central Asia,36,3
+secondary,QAT,2021,"Middle East, North Africa, Afghanistan & Pakistan",7,3
+secondary,RUS,2013,Europe & Central Asia,35,3
+secondary,SDN,2010,Sub-Saharan Africa,12,3
+secondary,SLV,2013,Latin America & Caribbean,20,3
+secondary,SLV,2014,Latin America & Caribbean,21,3
+secondary,SVK,2021,Europe & Central Asia,38,3
+secondary,SWE,2019,Europe & Central Asia,42,3
+secondary,SYC,2016,Sub-Saharan Africa,15,3
+secondary,TCD,2006,Sub-Saharan Africa,14,3
+secondary,TUR,2012,Europe & Central Asia,33,3
+secondary,UKR,2003,Europe & Central Asia,6,3
+secondary,URY,2008,Latin America & Caribbean,22,3
+secondary,UZB,2011,Europe & Central Asia,33,3
+tertiary,ALB,2012,Europe & Central Asia,33,3
+tertiary,ARG,2006,Latin America & Caribbean,9,3
+tertiary,ARG,2015,Latin America & Caribbean,10,3
+tertiary,ARM,2011,Europe & Central Asia,33,3
+tertiary,ARM,2012,Europe & Central Asia,33,3
+tertiary,AUT,2011,Europe & Central Asia,33,3
+tertiary,AUT,2017,Europe & Central Asia,35,3
+tertiary,BEL,2021,Europe & Central Asia,40,3
+tertiary,BGR,2011,Europe & Central Asia,33,3
+tertiary,BGR,2017,Europe & Central Asia,35,3
+tertiary,BGR,2021,Europe & Central Asia,40,3
+tertiary,BIH,2005,Europe & Central Asia,33,3
+tertiary,BLR,2022,Europe & Central Asia,26,3
+tertiary,COL,2015,Latin America & Caribbean,10,3
+tertiary,CPV,2010,Sub-Saharan Africa,12,3
+tertiary,CYP,2005,Europe & Central Asia,33,3
+tertiary,CZE,2017,Europe & Central Asia,35,3
+tertiary,DNK,2010,Europe & Central Asia,35,3
+tertiary,EGY,2015,"Middle East, North Africa, Afghanistan & Pakistan",11,3
+tertiary,FIN,2016,Europe & Central Asia,39,3
+tertiary,FIN,2022,Europe & Central Asia,26,3
+tertiary,FRA,2020,Europe & Central Asia,40,3
+tertiary,GEO,2005,Europe & Central Asia,33,3
+tertiary,GRC,2008,Europe & Central Asia,35,3
+tertiary,HUN,2015,Europe & Central Asia,37,3
+tertiary,IRN,2005,"Middle East, North Africa, Afghanistan & Pakistan",9,3
+tertiary,IRN,2013,"Middle East, North Africa, Afghanistan & Pakistan",11,3
+tertiary,ISR,2009,"Middle East, North Africa, Afghanistan & Pakistan",11,3
+tertiary,ISR,2016,"Middle East, North Africa, Afghanistan & Pakistan",12,3
+tertiary,KGZ,2014,Europe & Central Asia,36,3
+tertiary,KOR,2004,East Asia & Pacific,7,3
+tertiary,LAO,2016,East Asia & Pacific,10,3
+tertiary,LBN,2013,"Middle East, North Africa, Afghanistan & Pakistan",11,3
+tertiary,LKA,2016,South Asia,2,2
+tertiary,LTU,2017,Europe & Central Asia,35,3
+tertiary,MEX,2012,Latin America & Caribbean,10,3
+tertiary,MKD,2010,Europe & Central Asia,35,3
+tertiary,MNG,2006,East Asia & Pacific,9,3
+tertiary,MUS,2004,Sub-Saharan Africa,6,3
+tertiary,PHL,2012,East Asia & Pacific,11,3
+tertiary,PHL,2018,East Asia & Pacific,12,3
+tertiary,POL,2005,Europe & Central Asia,33,3
+tertiary,QAT,2021,"Middle East, North Africa, Afghanistan & Pakistan",10,3
+tertiary,RUS,2004,Europe & Central Asia,13,3
+tertiary,RUS,2013,Europe & Central Asia,37,3
+tertiary,SDN,2010,Sub-Saharan Africa,12,3
+tertiary,SLV,2013,Latin America & Caribbean,13,3
+tertiary,SLV,2014,Latin America & Caribbean,12,3
+tertiary,SVK,2021,Europe & Central Asia,40,3
+tertiary,SWE,2019,Europe & Central Asia,41,3
+tertiary,SYC,2016,Sub-Saharan Africa,16,3
+tertiary,TUR,2012,Europe & Central Asia,33,3
+tertiary,UKR,2003,Europe & Central Asia,10,3
+tertiary,URY,2008,Latin America & Caribbean,10,3
+tertiary,UZB,2011,Europe & Central Asia,33,3
+tertiary,VNM,2015,East Asia & Pacific,11,3
