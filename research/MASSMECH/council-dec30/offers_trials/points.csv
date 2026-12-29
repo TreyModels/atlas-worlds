@@ -1,0 +1,10 @@
+id,population,horizon,measure,estimate_type,difference_pp,published_se_pp,table_n
+GH_YEAR,"Ghana, both sexes (annual N unspecified)",2008/09 academic year,"SHS enrolment, annual phone reports","assignment groups, rounded rates",55.0,,
+GH_F,"Ghana, female respondents",April–August 2013,ever enrolled in SHS,unadjusted assignment coefficient,33.4,3.2,1000
+GH_M,"Ghana, male respondents",April–August 2013,ever enrolled in SHS,unadjusted assignment coefficient,35.8,2.9,980
+CO_BOG_START,"Bogotá 1995, respondents",grade 6 entry recalled in 1998,started grade 6 privately,basic-controls assignment coefficient,5.7,1.7,1147
+CO_BOG_ANY,"Bogotá 1995, respondents",1998 survey,in school at survey,basic-controls assignment coefficient,0.7,2.0,1147
+CO_BOG_PRIVATE,"Bogotá 1995, respondents",1998 survey,in private school at survey,basic-controls assignment coefficient,15.3,2.7,1147
+CO_COMB_START,"Bogotá 1995 and 1997, Jamundí 1993, respondents",grade 6 entry recalled in 1998,started grade 6 privately,published combined basic-controls assignment coefficient,6.6,1.6,1577
+CO_COMB_ANY,"Bogotá 1995 and 1997, Jamundí 1993, respondents",1998 survey,in school at survey,published combined basic-controls assignment coefficient,-0.2,1.6,1577
+CO_COMB_PRIVATE,"Bogotá 1995 and 1997, Jamundí 1993, respondents",1998 survey,in private school at survey,published combined basic-controls assignment coefficient,15.2,2.3,1577

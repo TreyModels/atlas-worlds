@@ -1,0 +1,6 @@
+comparison,source_location,applicants_or_screened,pre_assignment_excluded,offer,control,followup_attempted,completed_contacts_or_interviews,table_n,offer_response_rate,control_response_rate,notes
+GH_YEAR,GH16 pp. 8–9 and 28–30,2246,182,682,1382,,,,,,No assignment-arm response denominators recovered for this annual figure
+GH_CALL,GH16 pp. 29–30,2246,182,682,1382,,1686,,,,Callback only
+GH_2013,GH16 Table F2 panels A and B,2246,182,682,1382,2050,1980,1980,,,14 deceased excluded before follow-up
+CO_BOG,CO02 Tables 1 and 3,4044,,,,2249,1176,1147,0.528,0.518,Bogotá 1995
+CO_COMB,CO02 Tables 1 and 3,6156,,,,2985,1618,1577,0.553,0.531,Includes Bogotá 1995 and two other cohorts
