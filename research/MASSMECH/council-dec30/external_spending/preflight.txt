@@ -1,0 +1,16 @@
+{'_T': 'All modalities', 'A02': 'Sector budget support', 'E01': 'Scholarships/training in donor country', 'E02': 'Imputed student costs', 'B03': 'Contributions to specific-purpose programmes and funds managed by implementing partners', 'A01': 'General budget support'}
+A01 4 4 2017 2017
+A02 781 95 2002 2025
+B03 1040 132 2009 2025
+E01 2703 145 2006 2025
+E02 2647 144 2006 2025
+_T 3348 149 2002 2025
+total with ('E01', 'E02') gap 0 pairs 2583 systems 144
+total with ('E01', 'E02') gap 1 pairs 2407 systems 142
+total with ('E01', 'E02') gap 3 pairs 2128 systems 138
+total with ('E01', 'E02', 'A02') gap 0 pairs 654 systems 90
+total with ('E01', 'E02', 'A02') gap 1 pairs 472 systems 69
+total with ('E01', 'E02', 'A02') gap 3 pairs 364 systems 62
+total with ('E01', 'E02', 'A02', 'B03') gap 0 pairs 361 systems 71
+total with ('E01', 'E02', 'A02', 'B03') gap 1 pairs 228 systems 47
+total with ('E01', 'E02', 'A02', 'B03') gap 3 pairs 162 systems 36

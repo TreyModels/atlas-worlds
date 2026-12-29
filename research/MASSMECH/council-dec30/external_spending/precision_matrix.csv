@@ -1,0 +1,17 @@
+total,balance,periods
+up,up,808
+up,flat,0
+up,near,0
+up,down,101
+flat,up,0
+flat,flat,0
+flat,near,0
+flat,down,0
+near,up,0
+near,flat,0
+near,near,0
+near,down,0
+down,up,47
+down,flat,1
+down,near,1
+down,down,712
