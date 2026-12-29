@@ -1,0 +1,11 @@
+id,setting,source,page,location,reporter,outcome,baseline,n,sign,less,morocco_mother_minus_father,conditional,morocco_conditional_mother,p
+M1,Morocco,morocco,21,5_A1,household,attending,ages_6_to_15,11074,1,0.074,0.004,-0.019,-0.021,0.01
+M2,Morocco,morocco,21,5_B1,school,dropout,grades_1_to_4,35755,-1,-0.051,0.006,0.004,-0.002,0.54
+B1,Burkina Faso,burkina,45,4_col1,parent,enrolled,ages_7_to_15,5686,1,0.012,,0.095,,0.021
+B2,Burkina Faso,burkina,45,4_col4,roster,enrolled,ages_7_to_15,4425,1,0.136,,0.179,,0.307
+Z1,Malawi,zomba,44,III_A6,self,enrolled,schoolgirls_at_baseline,2087,1,0.101,,0.061,,0.098
+Z2,Malawi,zomba,44,III_B6,teacher,enrolled,schoolgirls_at_baseline,852,1,0.033,,0.113,,0.020
+M3,Morocco,morocco,21,5_A2,household,dropout,grades_1_to_4,5998,-1,-0.076,-0.005,0.014,0.004,0.012
+M4,Morocco,morocco,21,5_A3,household,attending,prior_dropouts,1264,1,0.121,0.005,-0.058,-0.044,0.061
+B3,Burkina Faso,burkina,56,appendix_3_B1,roster,enrolled,enrolled_at_baseline,1261,1,0.134,,0.125,,0.819
+B4,Burkina Faso,burkina,56,appendix_3_B2,roster,enrolled,out_at_baseline,1904,1,0.092,,0.151,,0.213

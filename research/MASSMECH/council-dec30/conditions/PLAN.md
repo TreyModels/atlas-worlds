@@ -1,0 +1,17 @@
+# Did imposing an attendance condition increase participation?
+
+This is a retrospective comparison of published experiments, selected because they assigned both a conditional and a less conditional cash offer. It follows inspection of designs and table layouts and precedes transcription and arithmetic. Retain all three experiments and ten contrasts. No pooled effect across settings. Do not identify the effect of monitoring alone when offers also differed in fees, amount, registration or timing.
+
+The comparison in each experiment is the assignment to a more conditional offer minus the alternative cash offer. Sign all changes towards more schooling, reversing the sign of dropout. Use the original authors' direct equality test for each pair. Never subtract separate standard errors. Report the point difference in percentage points when it is available. Where both recipient sexes are distinguished in Morocco, give both separate differences plus their simple mean as a descriptive contrast. Report column 7 as the authors' overall conditional-versus-labelled test. Do not attach it to either sex-specific contrast. Distinguish unknown exact weights from an equal-weight reconstruction. Report the effect of the less conditional offer versus control as context without testing it, using the mean of both Moroccan transfer-recipient arms.
+
+Compare six outcomes at the end of the programme, two per study. Keep school and family sources separate.
+
+1. Morocco, Benhassine et al. (2015), Table 5. Panel A, first row, household participation for children 6–15 at baseline. Panel B, first row, avoidance of cumulative dropout among baseline grades 1–4 from school sources. The populations and measures differ. Columns 2–5 and 7.
+2. Burkina Faso, Akresh et al., WPS 6340, Table 4. Round three only, parental and school roster enrolment ages 7–15, columns 1 and 4, direct round-three p-values.
+3. Malawi, Baird et al., 23 February 2011 version Table III. Column 6 (final term of the programme) Panels A and B, self and teacher reports for pupils in school at baseline. This does not include a randomized unconditional offer for prior dropouts.
+
+Four additional comparisons address prior school status. Use Morocco Table 5 panel A second and third rows (avoidance of dropout among initial grades 1–4 and participation of prior dropouts). Use Burkina Faso Appendix Table 3 panel B columns 1 and 2 (school roster, round three, enrolled versus out of school at baseline). Do not equate first enrolment with re-entry or treat a difference in significance as a subgroup interaction.
+
+Apply Holm's two-sided familywise correction to all ten direct equality tests together at 5%. Recalculate at the lower and upper ends of the final printed half-unit for every p-value, truncated to [0,1]. If an inequality is printed, use its full interval. Missing or incompatible tests occupy their slots with p=1 and no positive claim. Report whether any sign is unclear after printed coefficient rounding. Require a secure sign and a worst-rounding adjusted p at or below .05 for evidence of a difference. Retain narrow misses and do not infer equivalence. These checks cannot undo prior study selection or multiplicity in the original papers.
+
+Report the setting and implementation limits, including verification, payment schedules, sample loss and eligibility. Stop at the published programme-level contrast. No child records, retrofitted microdata, imputation or pseudo-independent replication.
