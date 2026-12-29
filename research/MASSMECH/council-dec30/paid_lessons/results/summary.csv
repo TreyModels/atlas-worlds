@@ -1,0 +1,7 @@
+method,missing_pct,critical,pairs,same,reversed,unresolved,excluded
+rounding,0,0.0000000,91,46,2,43,0
+rounding,10,0.0000000,91,34,1,56,0
+rounding,25,0.0000000,91,21,0,70,0
+simultaneous,0,3.3222779,91,19,0,72,0
+simultaneous,10,3.3222779,91,13,0,78,0
+simultaneous,25,3.3222779,91,9,0,82,0

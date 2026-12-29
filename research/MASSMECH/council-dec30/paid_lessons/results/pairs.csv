@@ -1,0 +1,547 @@
+method,missing_pct,first,second,any_order,paid_order,result
+rounding,0,Botswana,Kenya,second higher,second higher,same
+rounding,0,Botswana,Lesotho,first higher,unresolved,unresolved
+rounding,0,Botswana,Malawi,second higher,unresolved,unresolved
+rounding,0,Botswana,Mauritius,second higher,second higher,same
+rounding,0,Botswana,Mozambique,second higher,unresolved,unresolved
+rounding,0,Botswana,Namibia,first higher,unresolved,unresolved
+rounding,0,Botswana,Seychelles,first higher,unresolved,unresolved
+rounding,0,Botswana,South Africa,second higher,unresolved,unresolved
+rounding,0,Botswana,Swaziland,first higher,unresolved,unresolved
+rounding,0,Botswana,Tanzania,second higher,second higher,same
+rounding,0,Botswana,Uganda,second higher,second higher,same
+rounding,0,Botswana,Zambia,second higher,second higher,same
+rounding,0,Botswana,Zanzibar,second higher,second higher,same
+rounding,0,Kenya,Lesotho,first higher,first higher,same
+rounding,0,Kenya,Malawi,first higher,unresolved,unresolved
+rounding,0,Kenya,Mauritius,first higher,second higher,reversed
+rounding,0,Kenya,Mozambique,first higher,first higher,same
+rounding,0,Kenya,Namibia,first higher,first higher,same
+rounding,0,Kenya,Seychelles,first higher,first higher,same
+rounding,0,Kenya,South Africa,first higher,first higher,same
+rounding,0,Kenya,Swaziland,first higher,first higher,same
+rounding,0,Kenya,Tanzania,first higher,first higher,same
+rounding,0,Kenya,Uganda,first higher,unresolved,unresolved
+rounding,0,Kenya,Zambia,first higher,first higher,same
+rounding,0,Kenya,Zanzibar,first higher,first higher,same
+rounding,0,Lesotho,Malawi,second higher,unresolved,unresolved
+rounding,0,Lesotho,Mauritius,second higher,second higher,same
+rounding,0,Lesotho,Mozambique,second higher,unresolved,unresolved
+rounding,0,Lesotho,Namibia,first higher,unresolved,unresolved
+rounding,0,Lesotho,Seychelles,first higher,unresolved,unresolved
+rounding,0,Lesotho,South Africa,second higher,unresolved,unresolved
+rounding,0,Lesotho,Swaziland,first higher,first higher,same
+rounding,0,Lesotho,Tanzania,second higher,second higher,same
+rounding,0,Lesotho,Uganda,second higher,second higher,same
+rounding,0,Lesotho,Zambia,second higher,second higher,same
+rounding,0,Lesotho,Zanzibar,second higher,unresolved,unresolved
+rounding,0,Malawi,Mauritius,second higher,second higher,same
+rounding,0,Malawi,Mozambique,first higher,unresolved,unresolved
+rounding,0,Malawi,Namibia,first higher,unresolved,unresolved
+rounding,0,Malawi,Seychelles,first higher,unresolved,unresolved
+rounding,0,Malawi,South Africa,first higher,unresolved,unresolved
+rounding,0,Malawi,Swaziland,first higher,unresolved,unresolved
+rounding,0,Malawi,Tanzania,second higher,unresolved,unresolved
+rounding,0,Malawi,Uganda,second higher,unresolved,unresolved
+rounding,0,Malawi,Zambia,first higher,unresolved,unresolved
+rounding,0,Malawi,Zanzibar,first higher,unresolved,unresolved
+rounding,0,Mauritius,Mozambique,first higher,first higher,same
+rounding,0,Mauritius,Namibia,first higher,first higher,same
+rounding,0,Mauritius,Seychelles,first higher,first higher,same
+rounding,0,Mauritius,South Africa,first higher,first higher,same
+rounding,0,Mauritius,Swaziland,first higher,first higher,same
+rounding,0,Mauritius,Tanzania,unresolved,first higher,unresolved
+rounding,0,Mauritius,Uganda,first higher,first higher,same
+rounding,0,Mauritius,Zambia,first higher,first higher,same
+rounding,0,Mauritius,Zanzibar,first higher,first higher,same
+rounding,0,Mozambique,Namibia,first higher,unresolved,unresolved
+rounding,0,Mozambique,Seychelles,first higher,unresolved,unresolved
+rounding,0,Mozambique,South Africa,first higher,unresolved,unresolved
+rounding,0,Mozambique,Swaziland,first higher,first higher,same
+rounding,0,Mozambique,Tanzania,second higher,second higher,same
+rounding,0,Mozambique,Uganda,second higher,second higher,same
+rounding,0,Mozambique,Zambia,first higher,second higher,reversed
+rounding,0,Mozambique,Zanzibar,first higher,unresolved,unresolved
+rounding,0,Namibia,Seychelles,second higher,unresolved,unresolved
+rounding,0,Namibia,South Africa,second higher,unresolved,unresolved
+rounding,0,Namibia,Swaziland,first higher,unresolved,unresolved
+rounding,0,Namibia,Tanzania,second higher,second higher,same
+rounding,0,Namibia,Uganda,second higher,second higher,same
+rounding,0,Namibia,Zambia,second higher,second higher,same
+rounding,0,Namibia,Zanzibar,second higher,unresolved,unresolved
+rounding,0,Seychelles,South Africa,second higher,unresolved,unresolved
+rounding,0,Seychelles,Swaziland,first higher,first higher,same
+rounding,0,Seychelles,Tanzania,second higher,second higher,same
+rounding,0,Seychelles,Uganda,second higher,second higher,same
+rounding,0,Seychelles,Zambia,second higher,second higher,same
+rounding,0,Seychelles,Zanzibar,second higher,unresolved,unresolved
+rounding,0,South Africa,Swaziland,first higher,first higher,same
+rounding,0,South Africa,Tanzania,second higher,unresolved,unresolved
+rounding,0,South Africa,Uganda,second higher,second higher,same
+rounding,0,South Africa,Zambia,first higher,unresolved,unresolved
+rounding,0,South Africa,Zanzibar,first higher,unresolved,unresolved
+rounding,0,Swaziland,Tanzania,second higher,second higher,same
+rounding,0,Swaziland,Uganda,second higher,second higher,same
+rounding,0,Swaziland,Zambia,second higher,second higher,same
+rounding,0,Swaziland,Zanzibar,second higher,second higher,same
+rounding,0,Tanzania,Uganda,first higher,unresolved,unresolved
+rounding,0,Tanzania,Zambia,first higher,unresolved,unresolved
+rounding,0,Tanzania,Zanzibar,first higher,unresolved,unresolved
+rounding,0,Uganda,Zambia,first higher,first higher,same
+rounding,0,Uganda,Zanzibar,first higher,unresolved,unresolved
+rounding,0,Zambia,Zanzibar,second higher,unresolved,unresolved
+rounding,10,Botswana,Kenya,second higher,second higher,same
+rounding,10,Botswana,Lesotho,first higher,unresolved,unresolved
+rounding,10,Botswana,Malawi,second higher,unresolved,unresolved
+rounding,10,Botswana,Mauritius,second higher,second higher,same
+rounding,10,Botswana,Mozambique,second higher,unresolved,unresolved
+rounding,10,Botswana,Namibia,first higher,unresolved,unresolved
+rounding,10,Botswana,Seychelles,first higher,unresolved,unresolved
+rounding,10,Botswana,South Africa,second higher,unresolved,unresolved
+rounding,10,Botswana,Swaziland,first higher,unresolved,unresolved
+rounding,10,Botswana,Tanzania,second higher,second higher,same
+rounding,10,Botswana,Uganda,second higher,second higher,same
+rounding,10,Botswana,Zambia,second higher,second higher,same
+rounding,10,Botswana,Zanzibar,second higher,unresolved,unresolved
+rounding,10,Kenya,Lesotho,first higher,first higher,same
+rounding,10,Kenya,Malawi,first higher,unresolved,unresolved
+rounding,10,Kenya,Mauritius,first higher,second higher,reversed
+rounding,10,Kenya,Mozambique,first higher,first higher,same
+rounding,10,Kenya,Namibia,first higher,first higher,same
+rounding,10,Kenya,Seychelles,first higher,first higher,same
+rounding,10,Kenya,South Africa,first higher,first higher,same
+rounding,10,Kenya,Swaziland,first higher,first higher,same
+rounding,10,Kenya,Tanzania,first higher,unresolved,unresolved
+rounding,10,Kenya,Uganda,first higher,unresolved,unresolved
+rounding,10,Kenya,Zambia,first higher,first higher,same
+rounding,10,Kenya,Zanzibar,first higher,first higher,same
+rounding,10,Lesotho,Malawi,second higher,unresolved,unresolved
+rounding,10,Lesotho,Mauritius,second higher,second higher,same
+rounding,10,Lesotho,Mozambique,second higher,unresolved,unresolved
+rounding,10,Lesotho,Namibia,first higher,unresolved,unresolved
+rounding,10,Lesotho,Seychelles,first higher,unresolved,unresolved
+rounding,10,Lesotho,South Africa,second higher,unresolved,unresolved
+rounding,10,Lesotho,Swaziland,first higher,unresolved,unresolved
+rounding,10,Lesotho,Tanzania,second higher,second higher,same
+rounding,10,Lesotho,Uganda,second higher,second higher,same
+rounding,10,Lesotho,Zambia,second higher,unresolved,unresolved
+rounding,10,Lesotho,Zanzibar,second higher,unresolved,unresolved
+rounding,10,Malawi,Mauritius,second higher,unresolved,unresolved
+rounding,10,Malawi,Mozambique,first higher,unresolved,unresolved
+rounding,10,Malawi,Namibia,first higher,unresolved,unresolved
+rounding,10,Malawi,Seychelles,first higher,unresolved,unresolved
+rounding,10,Malawi,South Africa,first higher,unresolved,unresolved
+rounding,10,Malawi,Swaziland,first higher,unresolved,unresolved
+rounding,10,Malawi,Tanzania,second higher,unresolved,unresolved
+rounding,10,Malawi,Uganda,second higher,unresolved,unresolved
+rounding,10,Malawi,Zambia,first higher,unresolved,unresolved
+rounding,10,Malawi,Zanzibar,first higher,unresolved,unresolved
+rounding,10,Mauritius,Mozambique,first higher,first higher,same
+rounding,10,Mauritius,Namibia,first higher,first higher,same
+rounding,10,Mauritius,Seychelles,first higher,first higher,same
+rounding,10,Mauritius,South Africa,first higher,first higher,same
+rounding,10,Mauritius,Swaziland,first higher,first higher,same
+rounding,10,Mauritius,Tanzania,unresolved,first higher,unresolved
+rounding,10,Mauritius,Uganda,first higher,first higher,same
+rounding,10,Mauritius,Zambia,first higher,first higher,same
+rounding,10,Mauritius,Zanzibar,first higher,first higher,same
+rounding,10,Mozambique,Namibia,first higher,unresolved,unresolved
+rounding,10,Mozambique,Seychelles,first higher,unresolved,unresolved
+rounding,10,Mozambique,South Africa,first higher,unresolved,unresolved
+rounding,10,Mozambique,Swaziland,first higher,first higher,same
+rounding,10,Mozambique,Tanzania,second higher,unresolved,unresolved
+rounding,10,Mozambique,Uganda,second higher,second higher,same
+rounding,10,Mozambique,Zambia,first higher,unresolved,unresolved
+rounding,10,Mozambique,Zanzibar,first higher,unresolved,unresolved
+rounding,10,Namibia,Seychelles,second higher,unresolved,unresolved
+rounding,10,Namibia,South Africa,second higher,unresolved,unresolved
+rounding,10,Namibia,Swaziland,first higher,unresolved,unresolved
+rounding,10,Namibia,Tanzania,second higher,unresolved,unresolved
+rounding,10,Namibia,Uganda,second higher,second higher,same
+rounding,10,Namibia,Zambia,second higher,unresolved,unresolved
+rounding,10,Namibia,Zanzibar,second higher,unresolved,unresolved
+rounding,10,Seychelles,South Africa,second higher,unresolved,unresolved
+rounding,10,Seychelles,Swaziland,first higher,unresolved,unresolved
+rounding,10,Seychelles,Tanzania,second higher,unresolved,unresolved
+rounding,10,Seychelles,Uganda,second higher,second higher,same
+rounding,10,Seychelles,Zambia,second higher,unresolved,unresolved
+rounding,10,Seychelles,Zanzibar,second higher,unresolved,unresolved
+rounding,10,South Africa,Swaziland,first higher,first higher,same
+rounding,10,South Africa,Tanzania,second higher,unresolved,unresolved
+rounding,10,South Africa,Uganda,second higher,unresolved,unresolved
+rounding,10,South Africa,Zambia,first higher,unresolved,unresolved
+rounding,10,South Africa,Zanzibar,first higher,unresolved,unresolved
+rounding,10,Swaziland,Tanzania,second higher,second higher,same
+rounding,10,Swaziland,Uganda,second higher,second higher,same
+rounding,10,Swaziland,Zambia,second higher,second higher,same
+rounding,10,Swaziland,Zanzibar,second higher,second higher,same
+rounding,10,Tanzania,Uganda,first higher,unresolved,unresolved
+rounding,10,Tanzania,Zambia,first higher,unresolved,unresolved
+rounding,10,Tanzania,Zanzibar,first higher,unresolved,unresolved
+rounding,10,Uganda,Zambia,first higher,first higher,same
+rounding,10,Uganda,Zanzibar,first higher,unresolved,unresolved
+rounding,10,Zambia,Zanzibar,second higher,unresolved,unresolved
+rounding,25,Botswana,Kenya,second higher,second higher,same
+rounding,25,Botswana,Lesotho,first higher,unresolved,unresolved
+rounding,25,Botswana,Malawi,second higher,unresolved,unresolved
+rounding,25,Botswana,Mauritius,second higher,second higher,same
+rounding,25,Botswana,Mozambique,second higher,unresolved,unresolved
+rounding,25,Botswana,Namibia,first higher,unresolved,unresolved
+rounding,25,Botswana,Seychelles,first higher,unresolved,unresolved
+rounding,25,Botswana,South Africa,second higher,unresolved,unresolved
+rounding,25,Botswana,Swaziland,first higher,unresolved,unresolved
+rounding,25,Botswana,Tanzania,second higher,unresolved,unresolved
+rounding,25,Botswana,Uganda,second higher,second higher,same
+rounding,25,Botswana,Zambia,second higher,unresolved,unresolved
+rounding,25,Botswana,Zanzibar,second higher,unresolved,unresolved
+rounding,25,Kenya,Lesotho,first higher,first higher,same
+rounding,25,Kenya,Malawi,first higher,unresolved,unresolved
+rounding,25,Kenya,Mauritius,first higher,unresolved,unresolved
+rounding,25,Kenya,Mozambique,first higher,first higher,same
+rounding,25,Kenya,Namibia,first higher,first higher,same
+rounding,25,Kenya,Seychelles,first higher,first higher,same
+rounding,25,Kenya,South Africa,first higher,unresolved,unresolved
+rounding,25,Kenya,Swaziland,first higher,first higher,same
+rounding,25,Kenya,Tanzania,first higher,unresolved,unresolved
+rounding,25,Kenya,Uganda,first higher,unresolved,unresolved
+rounding,25,Kenya,Zambia,first higher,unresolved,unresolved
+rounding,25,Kenya,Zanzibar,first higher,unresolved,unresolved
+rounding,25,Lesotho,Malawi,second higher,unresolved,unresolved
+rounding,25,Lesotho,Mauritius,second higher,second higher,same
+rounding,25,Lesotho,Mozambique,second higher,unresolved,unresolved
+rounding,25,Lesotho,Namibia,first higher,unresolved,unresolved
+rounding,25,Lesotho,Seychelles,first higher,unresolved,unresolved
+rounding,25,Lesotho,South Africa,second higher,unresolved,unresolved
+rounding,25,Lesotho,Swaziland,first higher,unresolved,unresolved
+rounding,25,Lesotho,Tanzania,second higher,unresolved,unresolved
+rounding,25,Lesotho,Uganda,second higher,second higher,same
+rounding,25,Lesotho,Zambia,second higher,unresolved,unresolved
+rounding,25,Lesotho,Zanzibar,second higher,unresolved,unresolved
+rounding,25,Malawi,Mauritius,second higher,unresolved,unresolved
+rounding,25,Malawi,Mozambique,first higher,unresolved,unresolved
+rounding,25,Malawi,Namibia,first higher,unresolved,unresolved
+rounding,25,Malawi,Seychelles,first higher,unresolved,unresolved
+rounding,25,Malawi,South Africa,first higher,unresolved,unresolved
+rounding,25,Malawi,Swaziland,first higher,unresolved,unresolved
+rounding,25,Malawi,Tanzania,second higher,unresolved,unresolved
+rounding,25,Malawi,Uganda,second higher,unresolved,unresolved
+rounding,25,Malawi,Zambia,first higher,unresolved,unresolved
+rounding,25,Malawi,Zanzibar,first higher,unresolved,unresolved
+rounding,25,Mauritius,Mozambique,first higher,first higher,same
+rounding,25,Mauritius,Namibia,first higher,first higher,same
+rounding,25,Mauritius,Seychelles,first higher,first higher,same
+rounding,25,Mauritius,South Africa,first higher,first higher,same
+rounding,25,Mauritius,Swaziland,first higher,first higher,same
+rounding,25,Mauritius,Tanzania,unresolved,first higher,unresolved
+rounding,25,Mauritius,Uganda,first higher,unresolved,unresolved
+rounding,25,Mauritius,Zambia,first higher,first higher,same
+rounding,25,Mauritius,Zanzibar,first higher,first higher,same
+rounding,25,Mozambique,Namibia,first higher,unresolved,unresolved
+rounding,25,Mozambique,Seychelles,first higher,unresolved,unresolved
+rounding,25,Mozambique,South Africa,first higher,unresolved,unresolved
+rounding,25,Mozambique,Swaziland,first higher,unresolved,unresolved
+rounding,25,Mozambique,Tanzania,second higher,unresolved,unresolved
+rounding,25,Mozambique,Uganda,second higher,unresolved,unresolved
+rounding,25,Mozambique,Zambia,first higher,unresolved,unresolved
+rounding,25,Mozambique,Zanzibar,first higher,unresolved,unresolved
+rounding,25,Namibia,Seychelles,second higher,unresolved,unresolved
+rounding,25,Namibia,South Africa,second higher,unresolved,unresolved
+rounding,25,Namibia,Swaziland,first higher,unresolved,unresolved
+rounding,25,Namibia,Tanzania,second higher,unresolved,unresolved
+rounding,25,Namibia,Uganda,second higher,second higher,same
+rounding,25,Namibia,Zambia,second higher,unresolved,unresolved
+rounding,25,Namibia,Zanzibar,second higher,unresolved,unresolved
+rounding,25,Seychelles,South Africa,second higher,unresolved,unresolved
+rounding,25,Seychelles,Swaziland,first higher,unresolved,unresolved
+rounding,25,Seychelles,Tanzania,second higher,unresolved,unresolved
+rounding,25,Seychelles,Uganda,second higher,unresolved,unresolved
+rounding,25,Seychelles,Zambia,second higher,unresolved,unresolved
+rounding,25,Seychelles,Zanzibar,second higher,unresolved,unresolved
+rounding,25,South Africa,Swaziland,first higher,unresolved,unresolved
+rounding,25,South Africa,Tanzania,second higher,unresolved,unresolved
+rounding,25,South Africa,Uganda,second higher,unresolved,unresolved
+rounding,25,South Africa,Zambia,first higher,unresolved,unresolved
+rounding,25,South Africa,Zanzibar,first higher,unresolved,unresolved
+rounding,25,Swaziland,Tanzania,second higher,second higher,same
+rounding,25,Swaziland,Uganda,second higher,second higher,same
+rounding,25,Swaziland,Zambia,second higher,second higher,same
+rounding,25,Swaziland,Zanzibar,second higher,unresolved,unresolved
+rounding,25,Tanzania,Uganda,first higher,unresolved,unresolved
+rounding,25,Tanzania,Zambia,first higher,unresolved,unresolved
+rounding,25,Tanzania,Zanzibar,first higher,unresolved,unresolved
+rounding,25,Uganda,Zambia,first higher,unresolved,unresolved
+rounding,25,Uganda,Zanzibar,first higher,unresolved,unresolved
+rounding,25,Zambia,Zanzibar,second higher,unresolved,unresolved
+simultaneous,0,Botswana,Kenya,second higher,second higher,same
+simultaneous,0,Botswana,Lesotho,unresolved,unresolved,unresolved
+simultaneous,0,Botswana,Malawi,second higher,unresolved,unresolved
+simultaneous,0,Botswana,Mauritius,second higher,second higher,same
+simultaneous,0,Botswana,Mozambique,unresolved,unresolved,unresolved
+simultaneous,0,Botswana,Namibia,unresolved,unresolved,unresolved
+simultaneous,0,Botswana,Seychelles,unresolved,unresolved,unresolved
+simultaneous,0,Botswana,South Africa,unresolved,unresolved,unresolved
+simultaneous,0,Botswana,Swaziland,unresolved,unresolved,unresolved
+simultaneous,0,Botswana,Tanzania,second higher,unresolved,unresolved
+simultaneous,0,Botswana,Uganda,second higher,second higher,same
+simultaneous,0,Botswana,Zambia,unresolved,unresolved,unresolved
+simultaneous,0,Botswana,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,0,Kenya,Lesotho,first higher,first higher,same
+simultaneous,0,Kenya,Malawi,unresolved,unresolved,unresolved
+simultaneous,0,Kenya,Mauritius,unresolved,second higher,unresolved
+simultaneous,0,Kenya,Mozambique,first higher,first higher,same
+simultaneous,0,Kenya,Namibia,first higher,first higher,same
+simultaneous,0,Kenya,Seychelles,first higher,first higher,same
+simultaneous,0,Kenya,South Africa,first higher,unresolved,unresolved
+simultaneous,0,Kenya,Swaziland,first higher,first higher,same
+simultaneous,0,Kenya,Tanzania,unresolved,unresolved,unresolved
+simultaneous,0,Kenya,Uganda,unresolved,unresolved,unresolved
+simultaneous,0,Kenya,Zambia,first higher,unresolved,unresolved
+simultaneous,0,Kenya,Zanzibar,first higher,unresolved,unresolved
+simultaneous,0,Lesotho,Malawi,second higher,unresolved,unresolved
+simultaneous,0,Lesotho,Mauritius,second higher,second higher,same
+simultaneous,0,Lesotho,Mozambique,unresolved,unresolved,unresolved
+simultaneous,0,Lesotho,Namibia,unresolved,unresolved,unresolved
+simultaneous,0,Lesotho,Seychelles,unresolved,unresolved,unresolved
+simultaneous,0,Lesotho,South Africa,unresolved,unresolved,unresolved
+simultaneous,0,Lesotho,Swaziland,unresolved,unresolved,unresolved
+simultaneous,0,Lesotho,Tanzania,second higher,unresolved,unresolved
+simultaneous,0,Lesotho,Uganda,second higher,unresolved,unresolved
+simultaneous,0,Lesotho,Zambia,unresolved,unresolved,unresolved
+simultaneous,0,Lesotho,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,0,Malawi,Mauritius,unresolved,unresolved,unresolved
+simultaneous,0,Malawi,Mozambique,unresolved,unresolved,unresolved
+simultaneous,0,Malawi,Namibia,first higher,unresolved,unresolved
+simultaneous,0,Malawi,Seychelles,first higher,unresolved,unresolved
+simultaneous,0,Malawi,South Africa,unresolved,unresolved,unresolved
+simultaneous,0,Malawi,Swaziland,first higher,unresolved,unresolved
+simultaneous,0,Malawi,Tanzania,unresolved,unresolved,unresolved
+simultaneous,0,Malawi,Uganda,unresolved,unresolved,unresolved
+simultaneous,0,Malawi,Zambia,first higher,unresolved,unresolved
+simultaneous,0,Malawi,Zanzibar,first higher,unresolved,unresolved
+simultaneous,0,Mauritius,Mozambique,first higher,first higher,same
+simultaneous,0,Mauritius,Namibia,first higher,first higher,same
+simultaneous,0,Mauritius,Seychelles,first higher,first higher,same
+simultaneous,0,Mauritius,South Africa,first higher,first higher,same
+simultaneous,0,Mauritius,Swaziland,first higher,first higher,same
+simultaneous,0,Mauritius,Tanzania,unresolved,first higher,unresolved
+simultaneous,0,Mauritius,Uganda,unresolved,first higher,unresolved
+simultaneous,0,Mauritius,Zambia,first higher,first higher,same
+simultaneous,0,Mauritius,Zanzibar,first higher,first higher,same
+simultaneous,0,Mozambique,Namibia,first higher,unresolved,unresolved
+simultaneous,0,Mozambique,Seychelles,first higher,unresolved,unresolved
+simultaneous,0,Mozambique,South Africa,unresolved,unresolved,unresolved
+simultaneous,0,Mozambique,Swaziland,first higher,unresolved,unresolved
+simultaneous,0,Mozambique,Tanzania,second higher,unresolved,unresolved
+simultaneous,0,Mozambique,Uganda,second higher,unresolved,unresolved
+simultaneous,0,Mozambique,Zambia,unresolved,unresolved,unresolved
+simultaneous,0,Mozambique,Zanzibar,first higher,unresolved,unresolved
+simultaneous,0,Namibia,Seychelles,unresolved,unresolved,unresolved
+simultaneous,0,Namibia,South Africa,unresolved,unresolved,unresolved
+simultaneous,0,Namibia,Swaziland,unresolved,unresolved,unresolved
+simultaneous,0,Namibia,Tanzania,second higher,unresolved,unresolved
+simultaneous,0,Namibia,Uganda,second higher,unresolved,unresolved
+simultaneous,0,Namibia,Zambia,unresolved,unresolved,unresolved
+simultaneous,0,Namibia,Zanzibar,second higher,unresolved,unresolved
+simultaneous,0,Seychelles,South Africa,unresolved,unresolved,unresolved
+simultaneous,0,Seychelles,Swaziland,unresolved,unresolved,unresolved
+simultaneous,0,Seychelles,Tanzania,second higher,unresolved,unresolved
+simultaneous,0,Seychelles,Uganda,second higher,second higher,same
+simultaneous,0,Seychelles,Zambia,unresolved,unresolved,unresolved
+simultaneous,0,Seychelles,Zanzibar,second higher,unresolved,unresolved
+simultaneous,0,South Africa,Swaziland,unresolved,unresolved,unresolved
+simultaneous,0,South Africa,Tanzania,second higher,unresolved,unresolved
+simultaneous,0,South Africa,Uganda,second higher,unresolved,unresolved
+simultaneous,0,South Africa,Zambia,unresolved,unresolved,unresolved
+simultaneous,0,South Africa,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,0,Swaziland,Tanzania,second higher,second higher,same
+simultaneous,0,Swaziland,Uganda,second higher,second higher,same
+simultaneous,0,Swaziland,Zambia,unresolved,unresolved,unresolved
+simultaneous,0,Swaziland,Zanzibar,second higher,unresolved,unresolved
+simultaneous,0,Tanzania,Uganda,unresolved,unresolved,unresolved
+simultaneous,0,Tanzania,Zambia,first higher,unresolved,unresolved
+simultaneous,0,Tanzania,Zanzibar,first higher,unresolved,unresolved
+simultaneous,0,Uganda,Zambia,first higher,unresolved,unresolved
+simultaneous,0,Uganda,Zanzibar,first higher,unresolved,unresolved
+simultaneous,0,Zambia,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,Kenya,second higher,second higher,same
+simultaneous,10,Botswana,Lesotho,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,Malawi,second higher,unresolved,unresolved
+simultaneous,10,Botswana,Mauritius,second higher,second higher,same
+simultaneous,10,Botswana,Mozambique,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,Namibia,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,Seychelles,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,South Africa,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,Swaziland,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,Tanzania,second higher,unresolved,unresolved
+simultaneous,10,Botswana,Uganda,second higher,unresolved,unresolved
+simultaneous,10,Botswana,Zambia,unresolved,unresolved,unresolved
+simultaneous,10,Botswana,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,10,Kenya,Lesotho,first higher,unresolved,unresolved
+simultaneous,10,Kenya,Malawi,unresolved,unresolved,unresolved
+simultaneous,10,Kenya,Mauritius,unresolved,unresolved,unresolved
+simultaneous,10,Kenya,Mozambique,first higher,unresolved,unresolved
+simultaneous,10,Kenya,Namibia,first higher,unresolved,unresolved
+simultaneous,10,Kenya,Seychelles,first higher,first higher,same
+simultaneous,10,Kenya,South Africa,first higher,unresolved,unresolved
+simultaneous,10,Kenya,Swaziland,first higher,first higher,same
+simultaneous,10,Kenya,Tanzania,unresolved,unresolved,unresolved
+simultaneous,10,Kenya,Uganda,unresolved,unresolved,unresolved
+simultaneous,10,Kenya,Zambia,first higher,unresolved,unresolved
+simultaneous,10,Kenya,Zanzibar,first higher,unresolved,unresolved
+simultaneous,10,Lesotho,Malawi,second higher,unresolved,unresolved
+simultaneous,10,Lesotho,Mauritius,second higher,second higher,same
+simultaneous,10,Lesotho,Mozambique,unresolved,unresolved,unresolved
+simultaneous,10,Lesotho,Namibia,unresolved,unresolved,unresolved
+simultaneous,10,Lesotho,Seychelles,unresolved,unresolved,unresolved
+simultaneous,10,Lesotho,South Africa,unresolved,unresolved,unresolved
+simultaneous,10,Lesotho,Swaziland,unresolved,unresolved,unresolved
+simultaneous,10,Lesotho,Tanzania,second higher,unresolved,unresolved
+simultaneous,10,Lesotho,Uganda,second higher,unresolved,unresolved
+simultaneous,10,Lesotho,Zambia,unresolved,unresolved,unresolved
+simultaneous,10,Lesotho,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,10,Malawi,Mauritius,unresolved,unresolved,unresolved
+simultaneous,10,Malawi,Mozambique,unresolved,unresolved,unresolved
+simultaneous,10,Malawi,Namibia,first higher,unresolved,unresolved
+simultaneous,10,Malawi,Seychelles,first higher,unresolved,unresolved
+simultaneous,10,Malawi,South Africa,unresolved,unresolved,unresolved
+simultaneous,10,Malawi,Swaziland,first higher,unresolved,unresolved
+simultaneous,10,Malawi,Tanzania,unresolved,unresolved,unresolved
+simultaneous,10,Malawi,Uganda,unresolved,unresolved,unresolved
+simultaneous,10,Malawi,Zambia,first higher,unresolved,unresolved
+simultaneous,10,Malawi,Zanzibar,first higher,unresolved,unresolved
+simultaneous,10,Mauritius,Mozambique,first higher,first higher,same
+simultaneous,10,Mauritius,Namibia,first higher,first higher,same
+simultaneous,10,Mauritius,Seychelles,first higher,first higher,same
+simultaneous,10,Mauritius,South Africa,first higher,first higher,same
+simultaneous,10,Mauritius,Swaziland,first higher,first higher,same
+simultaneous,10,Mauritius,Tanzania,unresolved,first higher,unresolved
+simultaneous,10,Mauritius,Uganda,unresolved,unresolved,unresolved
+simultaneous,10,Mauritius,Zambia,first higher,first higher,same
+simultaneous,10,Mauritius,Zanzibar,first higher,first higher,same
+simultaneous,10,Mozambique,Namibia,first higher,unresolved,unresolved
+simultaneous,10,Mozambique,Seychelles,first higher,unresolved,unresolved
+simultaneous,10,Mozambique,South Africa,unresolved,unresolved,unresolved
+simultaneous,10,Mozambique,Swaziland,first higher,unresolved,unresolved
+simultaneous,10,Mozambique,Tanzania,second higher,unresolved,unresolved
+simultaneous,10,Mozambique,Uganda,second higher,unresolved,unresolved
+simultaneous,10,Mozambique,Zambia,unresolved,unresolved,unresolved
+simultaneous,10,Mozambique,Zanzibar,first higher,unresolved,unresolved
+simultaneous,10,Namibia,Seychelles,unresolved,unresolved,unresolved
+simultaneous,10,Namibia,South Africa,unresolved,unresolved,unresolved
+simultaneous,10,Namibia,Swaziland,unresolved,unresolved,unresolved
+simultaneous,10,Namibia,Tanzania,second higher,unresolved,unresolved
+simultaneous,10,Namibia,Uganda,second higher,unresolved,unresolved
+simultaneous,10,Namibia,Zambia,unresolved,unresolved,unresolved
+simultaneous,10,Namibia,Zanzibar,second higher,unresolved,unresolved
+simultaneous,10,Seychelles,South Africa,unresolved,unresolved,unresolved
+simultaneous,10,Seychelles,Swaziland,unresolved,unresolved,unresolved
+simultaneous,10,Seychelles,Tanzania,second higher,unresolved,unresolved
+simultaneous,10,Seychelles,Uganda,second higher,unresolved,unresolved
+simultaneous,10,Seychelles,Zambia,unresolved,unresolved,unresolved
+simultaneous,10,Seychelles,Zanzibar,second higher,unresolved,unresolved
+simultaneous,10,South Africa,Swaziland,unresolved,unresolved,unresolved
+simultaneous,10,South Africa,Tanzania,second higher,unresolved,unresolved
+simultaneous,10,South Africa,Uganda,second higher,unresolved,unresolved
+simultaneous,10,South Africa,Zambia,unresolved,unresolved,unresolved
+simultaneous,10,South Africa,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,10,Swaziland,Tanzania,second higher,unresolved,unresolved
+simultaneous,10,Swaziland,Uganda,second higher,second higher,same
+simultaneous,10,Swaziland,Zambia,unresolved,unresolved,unresolved
+simultaneous,10,Swaziland,Zanzibar,second higher,unresolved,unresolved
+simultaneous,10,Tanzania,Uganda,unresolved,unresolved,unresolved
+simultaneous,10,Tanzania,Zambia,first higher,unresolved,unresolved
+simultaneous,10,Tanzania,Zanzibar,first higher,unresolved,unresolved
+simultaneous,10,Uganda,Zambia,first higher,unresolved,unresolved
+simultaneous,10,Uganda,Zanzibar,first higher,unresolved,unresolved
+simultaneous,10,Zambia,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,Kenya,second higher,unresolved,unresolved
+simultaneous,25,Botswana,Lesotho,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,Malawi,second higher,unresolved,unresolved
+simultaneous,25,Botswana,Mauritius,second higher,second higher,same
+simultaneous,25,Botswana,Mozambique,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,Namibia,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,Seychelles,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,South Africa,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,Swaziland,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,Tanzania,second higher,unresolved,unresolved
+simultaneous,25,Botswana,Uganda,second higher,unresolved,unresolved
+simultaneous,25,Botswana,Zambia,unresolved,unresolved,unresolved
+simultaneous,25,Botswana,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,25,Kenya,Lesotho,first higher,unresolved,unresolved
+simultaneous,25,Kenya,Malawi,unresolved,unresolved,unresolved
+simultaneous,25,Kenya,Mauritius,unresolved,unresolved,unresolved
+simultaneous,25,Kenya,Mozambique,first higher,unresolved,unresolved
+simultaneous,25,Kenya,Namibia,first higher,unresolved,unresolved
+simultaneous,25,Kenya,Seychelles,first higher,unresolved,unresolved
+simultaneous,25,Kenya,South Africa,first higher,unresolved,unresolved
+simultaneous,25,Kenya,Swaziland,first higher,first higher,same
+simultaneous,25,Kenya,Tanzania,unresolved,unresolved,unresolved
+simultaneous,25,Kenya,Uganda,unresolved,unresolved,unresolved
+simultaneous,25,Kenya,Zambia,first higher,unresolved,unresolved
+simultaneous,25,Kenya,Zanzibar,first higher,unresolved,unresolved
+simultaneous,25,Lesotho,Malawi,second higher,unresolved,unresolved
+simultaneous,25,Lesotho,Mauritius,second higher,second higher,same
+simultaneous,25,Lesotho,Mozambique,unresolved,unresolved,unresolved
+simultaneous,25,Lesotho,Namibia,unresolved,unresolved,unresolved
+simultaneous,25,Lesotho,Seychelles,unresolved,unresolved,unresolved
+simultaneous,25,Lesotho,South Africa,unresolved,unresolved,unresolved
+simultaneous,25,Lesotho,Swaziland,unresolved,unresolved,unresolved
+simultaneous,25,Lesotho,Tanzania,second higher,unresolved,unresolved
+simultaneous,25,Lesotho,Uganda,second higher,unresolved,unresolved
+simultaneous,25,Lesotho,Zambia,unresolved,unresolved,unresolved
+simultaneous,25,Lesotho,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,25,Malawi,Mauritius,unresolved,unresolved,unresolved
+simultaneous,25,Malawi,Mozambique,unresolved,unresolved,unresolved
+simultaneous,25,Malawi,Namibia,first higher,unresolved,unresolved
+simultaneous,25,Malawi,Seychelles,first higher,unresolved,unresolved
+simultaneous,25,Malawi,South Africa,unresolved,unresolved,unresolved
+simultaneous,25,Malawi,Swaziland,first higher,unresolved,unresolved
+simultaneous,25,Malawi,Tanzania,unresolved,unresolved,unresolved
+simultaneous,25,Malawi,Uganda,unresolved,unresolved,unresolved
+simultaneous,25,Malawi,Zambia,first higher,unresolved,unresolved
+simultaneous,25,Malawi,Zanzibar,first higher,unresolved,unresolved
+simultaneous,25,Mauritius,Mozambique,first higher,first higher,same
+simultaneous,25,Mauritius,Namibia,first higher,first higher,same
+simultaneous,25,Mauritius,Seychelles,first higher,first higher,same
+simultaneous,25,Mauritius,South Africa,first higher,unresolved,unresolved
+simultaneous,25,Mauritius,Swaziland,first higher,first higher,same
+simultaneous,25,Mauritius,Tanzania,unresolved,unresolved,unresolved
+simultaneous,25,Mauritius,Uganda,unresolved,unresolved,unresolved
+simultaneous,25,Mauritius,Zambia,first higher,first higher,same
+simultaneous,25,Mauritius,Zanzibar,first higher,first higher,same
+simultaneous,25,Mozambique,Namibia,first higher,unresolved,unresolved
+simultaneous,25,Mozambique,Seychelles,first higher,unresolved,unresolved
+simultaneous,25,Mozambique,South Africa,unresolved,unresolved,unresolved
+simultaneous,25,Mozambique,Swaziland,first higher,unresolved,unresolved
+simultaneous,25,Mozambique,Tanzania,second higher,unresolved,unresolved
+simultaneous,25,Mozambique,Uganda,second higher,unresolved,unresolved
+simultaneous,25,Mozambique,Zambia,unresolved,unresolved,unresolved
+simultaneous,25,Mozambique,Zanzibar,first higher,unresolved,unresolved
+simultaneous,25,Namibia,Seychelles,unresolved,unresolved,unresolved
+simultaneous,25,Namibia,South Africa,unresolved,unresolved,unresolved
+simultaneous,25,Namibia,Swaziland,unresolved,unresolved,unresolved
+simultaneous,25,Namibia,Tanzania,second higher,unresolved,unresolved
+simultaneous,25,Namibia,Uganda,second higher,unresolved,unresolved
+simultaneous,25,Namibia,Zambia,unresolved,unresolved,unresolved
+simultaneous,25,Namibia,Zanzibar,second higher,unresolved,unresolved
+simultaneous,25,Seychelles,South Africa,unresolved,unresolved,unresolved
+simultaneous,25,Seychelles,Swaziland,unresolved,unresolved,unresolved
+simultaneous,25,Seychelles,Tanzania,second higher,unresolved,unresolved
+simultaneous,25,Seychelles,Uganda,second higher,unresolved,unresolved
+simultaneous,25,Seychelles,Zambia,unresolved,unresolved,unresolved
+simultaneous,25,Seychelles,Zanzibar,second higher,unresolved,unresolved
+simultaneous,25,South Africa,Swaziland,unresolved,unresolved,unresolved
+simultaneous,25,South Africa,Tanzania,second higher,unresolved,unresolved
+simultaneous,25,South Africa,Uganda,second higher,unresolved,unresolved
+simultaneous,25,South Africa,Zambia,unresolved,unresolved,unresolved
+simultaneous,25,South Africa,Zanzibar,unresolved,unresolved,unresolved
+simultaneous,25,Swaziland,Tanzania,second higher,unresolved,unresolved
+simultaneous,25,Swaziland,Uganda,second higher,unresolved,unresolved
+simultaneous,25,Swaziland,Zambia,unresolved,unresolved,unresolved
+simultaneous,25,Swaziland,Zanzibar,second higher,unresolved,unresolved
+simultaneous,25,Tanzania,Uganda,unresolved,unresolved,unresolved
+simultaneous,25,Tanzania,Zambia,first higher,unresolved,unresolved
+simultaneous,25,Tanzania,Zanzibar,first higher,unresolved,unresolved
+simultaneous,25,Uganda,Zambia,first higher,unresolved,unresolved
+simultaneous,25,Uganda,Zanzibar,first higher,unresolved,unresolved
+simultaneous,25,Zambia,Zanzibar,unresolved,unresolved,unresolved
