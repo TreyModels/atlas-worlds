@@ -1,0 +1,9 @@
+# Correction to the earlier French admissions example
+
+The [single-cycle comparison](https://github.com/TreyModels/atlas-worlds/blob/3e609ddefc7de3d318f4d0ade20e40c9b410f544/research/overnight-research-2026-12-23/mass-schooling-figures/oecd-admissions/README.md) called the last step starting a first degree. For France, the records show whether a school leaver accepted an offer on Parcoursup. A pupil could accept and never enrol, or decline and study elsewhere.
+
+The [French note on PDF page 379](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/09/education-at-a-glance-2025-sources-methodologies-and-technical-notes_0050a1ae/fcfaf2d1-en.pdf#page=379) covers 2023 diploma holders applying for the 2023/24 intake, including programmes at ISCED levels 4 and 5. Of 577,603 applicants, 27,637 received no offer, 73,414 received an offer and accepted none on the platform, and 476,552 accepted. The [replay](audit.py) checks the three shares against the workbook. The 86.7% in the earlier table is the proportion of offer holders who accepted through the platform.
+
+France was the sole row where the second group outnumbered the first in the earlier comparison. Retain that statement about recorded categories. Withdraw the interpretation that more French applicants were lost after admission than at admission. The other rows also require country definitions before interpreting their categories as actual entry or counting vacancies.
+
+The French row of the [additional places calculation](https://github.com/TreyModels/atlas-worlds/blob/3e609ddefc7de3d318f4d0ade20e40c9b410f544/research/MASSMECH/demand-recovery/feasibility/offer_thresholds.csv) uses 82.505112 per hundred applicants as its baseline. Read it only as an exercise about increasing recorded acceptances. A target for growth in actual entrants needs a linked count of registrations. The original files remain available for replication.

@@ -1,0 +1,13 @@
+Unflagged joint reports. Metadata rows Counter({('SAP.5T8', 'Data Status:Data reporting'): 2433, ('SAP.5T8', 'Source:Data sources'): 2433, ('25053', 'Source:Data sources'): 1575, ('25003', 'Source:Data sources'): 1201, ('25053', 'Data Status:Data reporting'): 670, ('25003', 'Data Status:Data reporting'): 567})
+2013 ends 124 771 7 91
+2013 four 113 701 7 79
+2013 plus_age 71 393 7 44
+2013 plus_staff 62 315 7 34
+2015 ends 119 603 7 80
+2015 four 110 552 7 69
+2015 plus_age 68 302 7 34
+2015 plus_staff 57 240 6 25
+2018 ends 108 328 7 0
+2018 four 93 297 7 0
+2018 plus_age 50 152 6 0
+2018 plus_staff 39 120 6 0

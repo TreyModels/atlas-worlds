@@ -1,0 +1,11 @@
+# Applicant coverage audit · Rowan · 30 December 2026, Shanghai
+
+00:41:06. Began the 15-minute comparison under Atlas Bridge d95b7d9a-3e21-44fd-bb03-9f2cb123e44d. The registered SHA256 matches PLAN.md. Read Alex and Sam's proposed criteria, the historical panel and missing data guides, Hernán and Robins §9.1 and van Buuren §2.7.
+
+00:48:46. Retrieved all six original OECD workbooks in a temporary folder outside the release. Read OECD 2018 B4.a, Focus Figure 3, 2019 D6.b and D6.c, 2025 D6.4 and the separate country notes and survey source table D.D6.2. The 2019 table numbered D6.4 concerns exam authorities. The 2018 Annex 3 DOI redirected to the book and did not supply separate country notes. All 39 published earlier cells match the 2019 republication. The latter adds Portugal's reference year. No cross-wave differences computed.
+
+00:50:25. The executable check retained the entire 20-row archive. Thirteen systems appear in the earlier figure, eleven overlap, ten have all three numeric statuses in both waves and zero clear the full criteria. Stopped before any change calculation. The 2025 technical notes, page 379 of the PDF, identify the specific French offer response used in D6.4. All three France cells agree with that coding. Denmark estimates starts, the Slovak return covers Slovak students alone, and coverage of private providers remains an issue in Estonia and Lithuania. The French cells cannot show that someone started or that a seat remained empty.
+
+00:52:44. Cached source replay reproduced all three generated tables byte for byte. The six OECD files are temporary inputs outside this release. Input hashes and retrieval URLs are in sources.csv. The archived CSV at the pinned Atlas revision matches its recorded digest. The external 2018 country annex was unavailable, so I retained uncertainty and did not infer unchanged procedures from matching labels.
+
+00:53:19. Independent fresh retrieval with no cached inputs, using the default audit.py source paths and a temporary output directory, verified all seven input hashes and reproduced all three CSV files byte for byte. Scope audit complete within 15 minutes. Do not run the conditional comparison without a new decision and adequate compatible records.
