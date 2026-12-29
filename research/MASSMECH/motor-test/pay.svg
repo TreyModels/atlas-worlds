@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.6pt" height="211.68pt" viewBox="0 0 453.6 211.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>Private gross enrolment rose in 64.0% versus 61.3% of upper-secondary windows and 74.5% versus 72.9% of tertiary windows. All eight differences have intervals spanning zero.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 211.68
+L 453.6 211.68
+L 453.6 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 274.8816 196.533286
+L 274.8816 18.699647
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #d4e0e6; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 316.6128 196.533286
+L 316.6128 18.699647
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #d4e0e6; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 358.344 196.533286
+L 358.344 18.699647
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #4d6473; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 400.0752 196.533286
+L 400.0752 18.699647
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #d4e0e6; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 441.8064 196.533286
+L 441.8064 18.699647
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #d4e0e6; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 330.687665 43.009187
+L 408.550908 43.009187
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #205884; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 286.804944 59.838869
+L 377.347237 59.838869
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #205884; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 316.419692 76.668551
+L 396.430819 76.668551
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #205884; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 289.067329 93.498233
+L 384.753928 93.498233
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #a34520; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 319.265851 136.50742
+L 411.060099 136.50742
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #205884; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 303.948062 153.337102
+L 388.077655 153.337102
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #205884; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 296.801556 170.166784
+L 373.996518 170.166784
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #205884; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 298.046284 186.996466
+L 402.742958 186.996466
+" clip-path="url(#pcf172c27bc)" style="fill: none; stroke: #a34520; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Arial'; text-anchor: start; fill: #4d6473" x="2.7216" y="11.579105" transform="rotate(-0 2.7216 11.579105)">Measure</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="11.575073" transform="rotate(-0 167.832 11.575073)">Systems</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="213.192" y="11.579105" transform="rotate(-0 213.192 11.579105)">Narrower</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="263.088" y="11.579105" transform="rotate(-0 263.088 11.579105)">Wider</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="358.344" y="11.631511" transform="rotate(-0 358.344 11.631511)">Difference in points</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.7px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="274.8816" y="207.010217" transform="rotate(-0 274.8816 207.010217)">−20</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.7px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="316.6128" y="207.010217" transform="rotate(-0 316.6128 207.010217)">−10</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.7px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="358.344" y="207.010217" transform="rotate(-0 358.344 207.010217)">0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.7px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="400.0752" y="207.010217" transform="rotate(-0 400.0752 207.010217)">+10</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.7px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="441.8064" y="207.010217" transform="rotate(-0 441.8064 207.010217)">+20</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #006e60" x="2.7216" y="28.57974" transform="rotate(-0 2.7216 28.57974)">Upper secondary</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #205884" x="2.7216" y="45.465086" transform="rotate(-0 2.7216 45.465086)">Private enrolment</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="45.465086" transform="rotate(-0 167.832 45.465086)">53</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="45.465086" transform="rotate(-0 213.192 45.465086)">64.0%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="45.465086" transform="rotate(-0 263.088 45.465086)">61.3%</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m0a812833f6" d="M 0 2.54951
+C 0.676138 2.54951 1.324674 2.280877 1.802776 1.802776
+C 2.280877 1.324674 2.54951 0.676138 2.54951 0
+C 2.54951 -0.676138 2.280877 -1.324674 1.802776 -1.802776
+C 1.324674 -2.280877 0.676138 -2.54951 0 -2.54951
+C -0.676138 -2.54951 -1.324674 -2.280877 -1.802776 -1.802776
+C -2.280877 -1.324674 -2.54951 -0.676138 -2.54951 0
+C -2.54951 0.676138 -2.280877 1.324674 -1.802776 1.802776
+C -1.324674 2.280877 -0.676138 2.54951 0 2.54951
+z
+" style="stroke: #ffffff; stroke-width: 0.7"/>
+    </defs>
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m0a812833f6" x="369.619286" y="43.009187" style="fill: #205884; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #205884" x="2.7216" y="62.294768" transform="rotate(-0 2.7216 62.294768)">Public enrolment</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="62.294768" transform="rotate(-0 167.832 62.294768)">53</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="62.294768" transform="rotate(-0 213.192 62.294768)">49.0%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="62.294768" transform="rotate(-0 263.088 62.294768)">55.3%</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m0a812833f6" x="332.076091" y="59.838869" style="fill: #205884; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #205884" x="2.7216" y="79.068786" transform="rotate(-0 2.7216 79.068786)">Both sectors together</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="79.12445" transform="rotate(-0 167.832 79.12445)">53</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="79.12445" transform="rotate(-0 213.192 79.12445)">57.0%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="79.12445" transform="rotate(-0 263.088 79.12445)">57.5%</text>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m0a812833f6" x="356.425256" y="76.668551" style="fill: #205884; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #a34520" x="2.7216" y="95.954132" transform="rotate(-0 2.7216 95.954132)">Household purchases</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="95.954132" transform="rotate(-0 167.832 95.954132)">28</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="95.954132" transform="rotate(-0 213.192 95.954132)">51.7%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="95.954132" transform="rotate(-0 263.088 95.954132)">56.9%</text>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m5fa160426e" d="M -0 3.605551
+L 3.605551 0
+L 0 -3.605551
+L -3.605551 -0
+z
+" style="stroke: #ffffff; stroke-width: 0.7"/>
+    </defs>
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m5fa160426e" x="336.910629" y="93.498233" style="fill: #a34520; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #006e60" x="2.7216" y="122.077973" transform="rotate(-0 2.7216 122.077973)">Tertiary</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #205884" x="2.7216" y="138.963319" transform="rotate(-0 2.7216 138.963319)">Private enrolment</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="138.963319" transform="rotate(-0 167.832 138.963319)">41</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="138.963319" transform="rotate(-0 213.192 138.963319)">74.5%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="138.963319" transform="rotate(-0 263.088 138.963319)">72.9%</text>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m0a812833f6" x="365.162975" y="136.50742" style="fill: #205884; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #205884" x="2.7216" y="155.793001" transform="rotate(-0 2.7216 155.793001)">Public enrolment</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="155.793001" transform="rotate(-0 167.832 155.793001)">41</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="155.793001" transform="rotate(-0 213.192 155.793001)">74.2%</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="155.793001" transform="rotate(-0 263.088 155.793001)">77.1%</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m0a812833f6" x="346.012859" y="153.337102" style="fill: #205884; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #205884" x="2.7216" y="172.567019" transform="rotate(-0 2.7216 172.567019)">Both sectors together</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="172.622683" transform="rotate(-0 167.832 172.622683)">41</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="172.622683" transform="rotate(-0 213.192 172.622683)">77.4%</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="172.622683" transform="rotate(-0 263.088 172.622683)">82.9%</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m0a812833f6" x="335.399037" y="170.166784" style="fill: #205884; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #a34520" x="2.7216" y="189.452365" transform="rotate(-0 2.7216 189.452365)">Household purchases</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d6473" x="167.832" y="189.452365" transform="rotate(-0 167.832 189.452365)">26</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="213.192" y="189.452365" transform="rotate(-0 213.192 189.452365)">62.1%</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #152f42" x="263.088" y="189.452365" transform="rotate(-0 263.088 189.452365)">64.0%</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#pcf172c27bc)">
+     <use xlink:href="#m5fa160426e" x="350.394621" y="186.996466" style="fill: #a34520; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcf172c27bc">
+   <rect x="0" y="0" width="453.6" height="211.68"/>
+  </clipPath>
+ </defs>
+</svg>

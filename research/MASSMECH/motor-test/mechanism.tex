@@ -1,0 +1,144 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=16pt,headsep=9mm]{geometry}
+\usepackage{fontspec,amsmath,booktabs,tabularx,graphicx,xcolor,fancyhdr,needspace,placeins}
+\usepackage[unicode,hidelinks]{hyperref}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=0.94]
+\definecolor{ink}{HTML}{162E42}
+\definecolor{accent}{HTML}{12665E}
+\definecolor{muted}{HTML}{4D6270}
+\definecolor{linegray}{HTML}{C7D3D9}
+\hypersetup{pdftitle={What keeps mass schooling going?},pdfauthor={Trey Menefee},bookmarksopen=false}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8}{10}\selectfont\color{muted}MASSMECH    ·    RESEARCH NOTE}
+\fancyhead[R]{\sffamily\fontsize{8}{10}\selectfont\color{muted}29 DECEMBER 2026}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.25pt}
+\setlength{\parskip}{4.7pt plus 1pt minus .7pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.4em}
+\setlength{\textfloatsep}{14pt plus 3pt minus 3pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{.94}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.65}
+\widowpenalty=9000\clubpenalty=9000\raggedbottom
+\newcommand{\major}[1]{\par\Needspace{6\baselineskip}\vspace{7pt}\phantomsection\addcontentsline{toc}{section}{#1}{\raggedright\sffamily\bfseries\color{ink}\fontsize{16}{19}\selectfont #1\par}\nobreak}
+\newcommand{\minor}[1]{\par\Needspace{4\baselineskip}\vspace{4pt}\phantomsection\addcontentsline{toc}{subsection}{#1}{\raggedright\sffamily\bfseries\color{accent}\fontsize{11.5}{14}\selectfont #1\par}\nobreak}
+\newcommand{\citehref}[2]{\href{#1}{\textcolor{accent}{#2}}}
+\newcommand{\fig}[3]{\par\vspace{3pt}\includegraphics[width=\linewidth]{#1.pdf}\par{\raggedright\fontsize{9.2}{11.3}\selectfont{\sffamily\bfseries\color{accent}Figure #2.}\enspace #3\par}\vspace{3pt}}
+\begin{document}
+{\sffamily\color{ink}\bfseries\fontsize{21}{25}\selectfont In Search of the Surplus Motor\par}
+{\sffamily\color{accent}\fontsize{13}{16}\selectfont What keeps mass schooling going?\par}
+\medskip
+
+States want F-16s, households want rice, and firms want people they can hire. I had in mind three quite different reasons for wanting more out of an economy. Why should the pursuit of any of them lead a country to keep children in school for another two years?
+
+Suppose a firm takes on school leavers to do work it used to give to the relatives of its employees. It now hires strangers. It can teach them the job, but finding out which applicants can learn it takes time. Once enough applicants have finished secondary school, the firm can afford to turn away those who have not. A family whose child would have qualified last year now has a reason to pay for another year of school, even at the same starting wage.
+
+A government that expects a larger, more productive economy to widen its choices has a reason to help pay for the school. It might use the additional revenue to buy aircraft. Would the future use it could make of a better educated population warrant giving up something else today? Buying the aircraft is one use of the money. Having people who can maintain them and learn to use their replacements is another reason to educate a generation in advance.
+
+I call the interaction of these three interests the surplus motor. They can develop in any order. I am interested here in what keeps expansion going once a school system is in place. The model describes the incentives facing each actor. It leaves open how much a ministry anticipated and how much it learned by watching its neighbours.
+
+\minor{The decision to continue}
+For a given qualification let \(s_t\) be the share of potential hires who hold it. Holding the work itself fixed, a firm adopts the requirement when the expected saving in recruitment costs \(R_j\), plus any gain in output net of wages \(Y_j\), covers the cost \(L_j\) of excluding otherwise suitable applicants. Let \(q_t\) be the share of vacancies subject to the requirement, weighting employers by their vacancies.
+\[
+ q_t=\Pr_j\{R_j(s_t)+Y_j(s_t)\geq L_j(s_t)\}.
+\]
+As more people qualify, a firm may find it cheaper to insist on the diploma. For a household, let \(H_i\) be the value of skills acquired, \(P_i\) the extra advantage over other eligible applicants, and \(E_i(q_t)\) the value of remaining eligible. Value each increment once, relative to the child's next best option. The family continues if the expected gain covers the full cost \(C_i\), including earnings forgone, and it can meet the bills \(f_i\) from cash or credit \(b_i\).
+\[
+ D_t=N_t\Pr_i\{H_i+P_i+E_i(q_t)\geq C_i,\quad f_i\leq b_i\}.
+\]
+Here \(D_t\) is the number willing and able to continue out of \(N_t\) potential students. A diploma can lose much of its advantage over other applicants just as it becomes indispensable to getting an interview. I call the minimum qualification for admission to the pool of applicants the \emph{relational floor}. Rank matters once the applicant is in the pool. The value of knowing how to do the work can outlast a change in the hiring rule.
+
+\newpage
+\major{When would one cohort make the next larger?}
+Let \(T\) be the increase in collectible revenue from an extra publicly supported place and \(A\) the value of any additional administrative or strategic capacity, expressed in the same units. Exclude from the second term any gains already counted in the first. Let \(d\) discount future benefits, \(c\) be the current cost and \(\lambda\) the value of a unit of public money in its best alternative use. The state has an incentive to add the place when
+\[
+ d\,\mathrm{E}_t[T+A] \geq \lambda c .
+\]
+The state still has to find the money, staff and buildings. With \(K_t\) usable places across all providers, actual enrolment is at most \(\min(D_t,K_t)\). If pupils can reach a suitable school and schools can admit them, enrolment equals that minimum. Private schools can take students whom the public schools cannot accommodate. A government voucher can make a private place affordable. A student who changes schools can raise the private count without adding a pupil to the system.
+
+Write \(a_t\) for the fraction of enrolled students who qualify and eventually enter the relevant labour market, \(M_t\) for the number of new potential hires and \(\rho\) for the fraction of the applicant pool they replace. Assume that those leaving the pool are representative of it. In a simple case with no other route to the diploma,
+\[
+ s_{t+1}=(1-\rho)s_t+\rho\,a_t\min(D_t,K_t)/M_t .
+\]
+One step here spans the time it takes students to reach the labour market. The share of qualified applicants rises when their share among new potential hires exceeds their share in the existing pool. If firms then raise the threshold, the next cohort has more to lose by leaving school. If public and private capacity are fixed and full, additional demand can change who gets a place while leaving total enrolment unchanged.
+
+Suppose the firms start requiring a diploma once the qualified share reaches \(s^*\). For the rule to persist when the pool is exactly at that threshold, at least \(s^*M_t/a_t\) students have to enrol, assuming \(a_t>0\) and some turnover. If schools can take fewer, the pool falls below the threshold even when enough families want their children to continue.
+
+\minor{What would count as evidence of growth?}
+Imagine the same number of people doing the same work after the firm changes its hiring rule. The firm saves money screening applicants. The family that secures a job earns more than it otherwise would. Another family may have lost that job. To establish a gain for the economy I would have to count the resources saved in hiring and any increase in production against the cost of schooling and the work pupils gave up. The state can also collect more from existing production if work becomes easier to tax.
+
+In the earlier international comparison, a rise of roughly 10.5\% in public education spending per resident over five years preceded an estimated 0.53 log points of additional growth in real tax receipts per resident over twenty years in 48 systems. The 95\% interval ran from \(-0.08\) to \(+1.14\). At twenty-five years the estimate was \(+0.20\) in 29 systems, with an interval from \(-1.42\) to \(+1.83\). These figures concern one possible fiscal return. Neither the government's expectation when it opened the school nor its subsequent use of the money appears in this comparison.
+
+\newpage
+\major{Did expansion continue as the pay gap narrowed?}
+For tertiary education I compared the average monthly earnings of employees with advanced education with those of employees with intermediate education. For upper secondary I used the intermediate-to-basic ratio. I measured the change in each ratio over three years and allowed a year to pass before measuring the next three years of enrolment. Figure 1 compares the same systems after their pay ratios fell and after they rose. The ratio can fall even when both groups earn more. Average earnings among employees exclude the young person who could find no paid work without a diploma.
+
+\fig{pay}{1}{\textbf{How often did enrolment or spending rise?} Each column gives the mean across systems of the percentage of periods with an increase. The dots show the difference, narrower less wider, with pointwise 95\% intervals across paired systems. Enrolment is per 100 people of official age. Eurostat measures real household purchases per resident in a separate European sample. Its secondary category covers both secondary levels. Sources include UIS national reports and estimates, ILOSTAT and Eurostat.}
+
+In 41 systems with both kinds of episode, private tertiary enrolment rose about three times out of four under either condition. The difference was 1.6 percentage points, with a 95\% interval from \(-9.4\) to \(+12.6\). Counting students without dividing by the official age group gave 72.6\% after a narrowing and 74.0\% after a widening. Private enrolment often continued to grow as relative pay fell. The stronger prediction in my earlier manuscript, that families would intensify their investment, fares less well. Real purchases of tertiary education rose in 62.1\% of periods after a narrowing and 64.0\% after a widening.
+
+How often did household spending and private enrolment move together? Over the same three years the household contribution to education as a share of GDP moved in the same direction as private enrolment in 55\% of comparisons at primary, 49\% at lower secondary, 56\% at upper secondary and 52\% at tertiary. The accounts cover all levels together. An increase in private enrolment gives me little basis for estimating how much extra the family paid.
+
+I also checked the order of changes in pay, spending and enrolment in both directions. I allowed for differences between countries, common shifts by year and changes in income per person, urbanisation, fertility and the wage and salary share of employment. None of the 44 adjusted comparisons passed Holm's 5\% threshold. Those tests address the timing of changes in national series. They leave room for large responses in particular occupations.
+
+\newpage
+\major{Where the difference arose in the Philippines}
+The Philippines added two years of senior high school. A pupil leaving after Grade 10 under the old system could have a high school diploma. Under the new system the same pupil would have two years to go. I wanted to know how much of the difference between poorer and better-off young people outside school without a diploma lay in those two years.
+
+I divided young people in the 2022 Philippine National Demographic and Health Survey into two groups by household assets. Of those aged 18–20 in the bottom two wealth quintiles, 23.6\% had neither attended school that school year nor completed secondary school. In the upper three quintiles the figure was 9.3\%. Figure 2 divides this 14.3-point difference according to the last grade completed.
+
+\fig{floor}{2}{\textbf{Out of school without a secondary qualification.} Each entry is a percentage of the whole age and wealth group with sufficient information. Former high school graduates count as qualified. The differences compare the bottom two quintiles with the upper three. Lines give pointwise 95\% intervals allowing for weights, strata and sampling clusters. Source — \citehref{https://www.dhsprogram.com/pubs/pdf/FR381/FR381.pdf}{Philippines NDHS 2022}, household member file.}
+
+Young people who had yet to complete Grade 10 accounted for 12.8 of the 14.3 points, or 89.7\% of the gap (95\% interval 79.9–99.4\%). The corresponding share at ages 21–22 was also 89.7\% (81.9–97.5\%). The two groups were interviewed in the same survey. The older group gives a second view of the distribution at a different age.
+
+What happened among young people who had reached the point where the rules changed? Among 18–20-year-olds who had completed at least that grade, 7.2\% in the lower wealth group were outside school without a secondary qualification, compared with 3.9\% in the upper group. The difference was 3.2 points (1.3–5.1). This comparison leaves out the young people who had already fallen behind. It is one reason the answer changes so much with the denominator.
+
+I cannot tell when these young people left, whether they would return or whether they took up another recognised qualification. The cost of two more years might even have affected decisions taken before Grade 10. This survey locates the disparity. Estimating the effect of the reform would require a comparison with what would have happened under the earlier rules.
+
+\newpage
+\major{Who paid and where did the students go?}
+In 2016 the Philippine government subsidised the additional years of high school in institutions outside the Department of Education. By the end of that year, the \citehref{https://bukidnon.deped.gov.ph/2017/02/21/p3-95-billion-worth-senior-high-school-vouchers-granted-deped/}{Department} reported payments of 3.95 billion pesos under the programme. A \citehref{https://pidswebs.pids.gov.ph/CDN/PUBLICATIONS/pidsdps1913.pdf}{Philippine Institute for Development Studies review} puts 1.29 million senior high students in private schools through the voucher programme in 2017–18. A voucher puts the decisions of the family and the state in the same enrolment count.
+
+\minor{The interruption in first-year college enrolment}
+A university that normally took students straight from the old high school had to wait for the new Grade 11 class to finish Grade 12. The Commission on Higher Education reported the following numbers in the first year of bachelor's programmes. Each academic year below links to the original return.
+
+\smallskip
+{\sffamily\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+Academic year & Private & Other institutions & All & Private share\\ \midrule
+\citehref{https://legacy.ched.gov.ph/first-year-enrollment-sex-institution-type-ay-2016-17/}{2016–17} & 340,470 & 237,737 & 578,207 & 58.9\%\\
+\citehref{https://legacy.ched.gov.ph/first-year-enrollment-by-region-and-institution-type-ay-2017-18/}{2017–18} & 220,598 & 156,427 & 377,025 & 58.5\%\\
+\citehref{https://legacy.ched.gov.ph/first-year-enrollment-by-sex-and-institution-type-ay-2018-19/}{2018–19} & 551,210 & 507,702 & 1,058,912 & 52.1\%\\ \bottomrule
+\end{tabular*}\par}
+\smallskip
+Private enrolment in the first year more than doubled from the trough. Its share of the total fell as the other institutions grew faster. The first senior high school graduates arrived as \citehref{https://pidswebs.pids.gov.ph/CDN/document/pidsbk2025-Education.pdf}{public tuition policy also changed}. The series I verified starts during the transition. First-year enrolment can include repeaters. I can document the trough and recovery here, but cannot estimate how many entrants the two years of reform displaced.
+
+\minor{What the household surveys add}
+Between the 2017 and 2022 surveys, the percentage of 18–20-year-olds who attended school during the school year rose from 51.3 to 73.7. Secondary attendance rose from 18.8 to 41.5. The percentage attending higher education was 32.2 in the first survey and 32.0 in the second. The two surveys caught different cohorts at different points in their education.
+
+In 2022 I compared young people aged 18–20 in the bottom two wealth quintiles according to whether anyone in the household was a beneficiary of the Pantawid Pamilyang Pilipino Program (4Ps). Giving each of the six combinations of age and quintile equal weight in both groups, I found secondary attendance 9.0 points higher in beneficiary households (95\% interval 4.2–13.7). For higher education the difference was \(-0.3\) points (\(-4.1\) to \(+3.5\)). Eligibility and earlier progress through school could affect both membership and attendance. The comparison cannot establish what the transfer itself did.
+
+\minor{The employer's decision}
+In 2018, researchers found that 185 of 235 PhilJobNet listings for high school graduates required experience. Only one specified senior high school. The portal was still adapting its categories to the two types of diploma (\citehref{https://pidswebs.pids.gov.ph/CDN/PUBLICATIONS/pidsrp1904.pdf}{PIDS, Table 5}). A school leaver looking for a first job could rule out most of those listings on experience alone. They leave us guessing how many employers would have rejected an otherwise identical applicant with the older qualification.
+
+\newpage
+\major{What would distinguish the explanations?}
+Across nineteen development indicators in the international archive, the strongest common pattern (the first principal component) accounted for 44\% of the variation in their levels and 16\% in their ten-year changes through 2000. Income, urbanisation, wage employment and schooling often distinguished the same countries. There was considerably more room for their paths to diverge over a decade. The available samples differ, and the earlier exercise filled missing indicators with their medians.
+
+\citehref{https://doi.org/10.2307/2112679}{Meyer, Ramirez and Soysal (1992)} documented a marked acceleration in mass education after World War II. \citehref{https://doi.org/10.1086/231174}{Meyer and colleagues (1997)} allowed governments to adopt similar institutions and to differ in what they did with them. \citehref{https://doi.org/10.1177/000312240507000602}{Schofer and Meyer (2005)} also found faster growth in higher education where secondary enrolment was high. A succession of similar laws or a rise in enrolment across levels is quite compatible with this account.
+
+\minor{A comparison on which the explanations could differ}
+Suppose a destination country changes the qualification required for a job. Before examining subsequent enrolment, identify the programmes covered by the rule and the places that had supplied workers to that destination. Compare their applications, first enrolments and completions with those in other programmes in the same places and the same programmes elsewhere. Check earlier trends, prior capacity, changes in fees, simultaneous reforms and substitution from other courses.
+
+An increase concentrated in the newly eligible course, greatest where recruitment ties were already strongest, would be difficult to explain by a national reform common to all courses. If the job opportunity changed substantially and affordable places were available, a precise absence of any such difference would count against this version of the household response. \citehref{https://doi.org/10.1162/rest_a_01131}{Abarcar and Theoharides (2024)} show that changes in US demand for nurses affected nursing enrolment and graduation in the Philippines. A change in access to employment and a change in the diploma required for the same work are separate tests.
+
+\minor{Two papers}
+In the global paper I would ask how far the decisions of each cohort alter the conditions faced by the next. I would keep primary, secondary and tertiary education together, follow the timing of progression and the response to costs, and use the international accounts to test the proposed returns. For example, adding growth in entry to the final primary grade reduced mean squared error in forecasts of next year’s lower-secondary enrolment by 10.8\% across 116 systems. On the 80 systems available for both horizons, the reduction was 7.7\% over one year and the error rose by 2.7\% over three. Both intervals included zero after adjustment. A school can plan around a class already on its way. How long that pressure lasts is a separate empirical question.
+
+In the Philippines paper I would ask who could reach a qualification when the government changed what it took to earn one. The distribution in Figure 2 gives that question a different starting point. A study confined to pupils at the end of Grade 10 would miss most of the disparity visible by age twenty.
+
+\end{document}
