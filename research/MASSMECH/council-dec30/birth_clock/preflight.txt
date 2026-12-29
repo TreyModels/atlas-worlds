@@ -1,0 +1,13 @@
+National rows 2200 systems 110 systems with single-age returns 110
+SAP.1 rows 2200 systems 110
+  1640 UN-DESA World Population Prospects 2024
+  460 National population estimates provided in UIS DEM optional module
+  100 Eurostat, Population and Demography Database
+SAP.2 rows 2199 systems 110
+  1639 UN-DESA World Population Prospects 2024
+  460 National population estimates provided in UIS DEM optional module
+  100 Eurostat, Population and Demography Database
+SAP.3 rows 2195 systems 110
+  1635 UN-DESA World Population Prospects 2024
+  460 National population estimates provided in UIS DEM optional module
+  100 Eurostat, Population and Demography Database

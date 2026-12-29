@@ -1,0 +1,15 @@
+OECD orientation check, excluded 4.186432463569746 -23.10881622026777 6.852384777656443
+1 all 16 14 10 12 14 15 None None
+1 OECD 8 7 5 5 8 8 None None
+1 partners 8 7 5 7 6 7 None None
+1 unflagged 9 8 7 8 8 8 None None
+32 all 16 14 7 10 12 13 None None
+32 OECD 8 7 5 5 8 8 None None
+32 partners 8 7 2 5 4 5 None None
+32 unflagged 9 8 5 6 7 6 None None
+Clear paired signs Colombia Italy Korea Latvia* Portugal Hong Kong (China)* Macao (China)
+48 all 16 14 7 10 12 13 0 0
+48 OECD 8 7 5 5 8 8 0 0
+48 partners 8 7 2 5 4 5 0 0
+48 unflagged 8 7 5 6 6 5 0 0
+Clear paired signs Colombia Italy Korea Latvia* Portugal Hong Kong (China)* Macao (China)

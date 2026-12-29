@@ -1,0 +1,186 @@
+PISA 2022 | Table II.B1.6.25 | a664b8c06cec44722b01426da97a11dbcbfe817056faec1ce0872597462d7b84
+R reputation, C low expenses, A high academic achievement
+Advantaged minus disadvantaged in percentage points
+OECD average for orientation only (R C A): 4.186432 -23.108816 6.852385
+Coverage symbols: blank >=75%, † 50% to <75%, ‡ <50%, * sampling warning
+Frame and inputs. Each item shows estimate / SE / symbol. Dots denote blank fields.
+11 OECD Australia* R=m/m/. C=m/m/. A=m/m/.
+12 OECD Austria R=m/m/. C=m/m/. A=m/m/.
+13 OECD Belgium R=2.5061574/1.6598935/‡ C=-30.9630606/2.1488001/‡ A=15.7702894/2.5083264/‡
+14 OECD Canada* R=m/m/. C=m/m/. A=m/m/.
+15 OECD Chile R=m/m/. C=m/m/. A=m/m/.
+16 OECD Colombia R=7.8523130/1.2706227/. C=-14.3993984/1.9096027/. A=11.0478522/1.3462539/.
+17 OECD Costa Rica R=m/m/. C=m/m/. A=m/m/.
+18 OECD Czech Republic R=m/m/. C=m/m/. A=m/m/.
+19 OECD Denmark* R=m/m/. C=m/m/. A=m/m/.
+20 OECD Estonia R=m/m/. C=m/m/. A=m/m/.
+21 OECD Finland R=m/m/. C=m/m/. A=m/m/.
+22 OECD France R=m/m/. C=m/m/. A=m/m/.
+23 OECD Germany R=-1.5283182/2.7628319/‡ C=-20.6850539/2.6022792/‡ A=-9.7242170/3.0111593/‡
+24 OECD Greece R=m/m/. C=m/m/. A=m/m/.
+25 OECD Hungary R=m/m/. C=m/m/. A=m/m/.
+26 OECD Iceland R=m/m/. C=m/m/. A=m/m/.
+27 OECD Ireland* R=2.1218805/1.2169748/. C=-29.4098919/1.9612499/. A=6.3018947/1.2658890/.
+28 OECD Israel R=m/m/. C=m/m/. A=m/m/.
+29 OECD Italy R=4.3718406/1.2595326/. C=-15.5311375/1.8057128/. A=6.6514411/1.7013656/.
+30 OECD Japan R=m/m/. C=m/m/. A=m/m/.
+31 OECD Korea R=8.1977127/1.5364205/. C=-18.7399931/2.8129248/. A=9.8507744/1.2372879/.
+32 OECD Latvia* R=4.9061083/1.0040744/† C=-27.8234351/2.2560449/† A=10.7072118/1.5964956/†
+33 OECD Lithuania R=m/m/. C=m/m/. A=m/m/.
+34 OECD Mexico R=m/m/. C=m/m/. A=m/m/.
+35 OECD Netherlands* R=m/m/. C=m/m/. A=m/m/.
+36 OECD New Zealand* R=m/m/. C=m/m/. A=m/m/.
+37 OECD Norway R=m/m/. C=m/m/. A=m/m/.
+38 OECD Poland R=m/m/. C=m/m/. A=m/m/.
+39 OECD Portugal R=5.0637655/1.1393800/. C=-27.3185591/1.8489508/. A=4.2138318/1.2602382/.
+40 OECD Slovak Republic R=m/m/. C=m/m/. A=m/m/.
+41 OECD Slovenia R=m/m/. C=m/m/. A=m/m/.
+42 OECD Spain R=m/m/. C=m/m/. A=m/m/.
+43 OECD Sweden R=m/m/. C=m/m/. A=m/m/.
+44 OECD Switzerland R=m/m/. C=m/m/. A=m/m/.
+45 OECD Türkiye R=m/m/. C=m/m/. A=m/m/.
+46 OECD United Kingdom* R=m/m/. C=m/m/. A=m/m/.
+47 OECD United States* R=m/m/. C=m/m/. A=m/m/.
+50 partner Albania R=m/m/. C=m/m/. A=m/m/.
+51 partner Argentina R=m/m/. C=m/m/. A=m/m/.
+52 partner Baku (Azerbaijan) R=m/m/. C=m/m/. A=m/m/.
+53 partner Brazil R=6.6235972/0.9512692/† C=-3.1069209/1.9044631/† A=7.6439378/0.8671816/†
+54 partner Brunei Darussalam R=m/m/. C=m/m/. A=m/m/.
+55 partner Bulgaria R=m/m/. C=m/m/. A=m/m/.
+56 partner Cambodia R=m/m/. C=m/m/. A=m/m/.
+57 partner Croatia R=4.2231309/1.8342814/. C=-15.1384195/2.1401806/. A=8.4527221/1.8082353/†
+58 partner Cyprus R=m/m/. C=m/m/. A=m/m/.
+59 partner Dominican Republic R=8.6739728/1.3108372/. C=2.8908175/1.9808064/. A=10.6012906/1.4269039/.
+60 partner El Salvador R=m/m/. C=m/m/. A=m/m/.
+61 partner Georgia R=1.6983654/1.5297185/. C=-9.2430958/1.9992757/. A=5.5142178/1.3827550/.
+62 partner Guatemala R=m/m/. C=m/m/. A=m/m/.
+63 partner Hong Kong (China)* R=6.9539561/1.2013432/† C=-18.4225468/1.9780396/† A=10.2122220/2.1163046/†
+64 partner Indonesia R=m/m/. C=m/m/. A=m/m/.
+65 partner Jamaica* R=m/m/. C=m/m/. A=m/m/.
+66 partner Jordan R=m/m/. C=m/m/. A=m/m/.
+67 partner Kazakhstan R=m/m/. C=m/m/. A=m/m/.
+68 partner Kosovo R=m/m/. C=m/m/. A=m/m/.
+69 partner Macao (China) R=6.0574197/1.5844564/. C=-18.7061487/2.0161669/. A=2.6374451/1.6261778/.
+70 partner Malaysia R=m/m/. C=m/m/. A=m/m/.
+71 partner Malta R=m/m/. C=m/m/. A=m/m/.
+72 partner Moldova R=m/m/. C=m/m/. A=m/m/.
+73 partner Mongolia R=m/m/. C=m/m/. A=m/m/.
+74 partner Montenegro R=m/m/. C=m/m/. A=m/m/.
+75 partner Morocco R=m/m/. C=m/m/. A=m/m/.
+76 partner North Macedonia R=m/m/. C=m/m/. A=m/m/.
+77 partner Palestinian Authority R=m/m/. C=m/m/. A=m/m/.
+78 partner Panama* R=13.7434407/2.9014365/† C=-9.2799324/3.7804397/† A=12.1679360/2.3767115/†
+79 partner Paraguay R=m/m/. C=m/m/. A=m/m/.
+80 partner Peru R=m/m/. C=m/m/. A=m/m/.
+81 partner Philippines R=m/m/. C=m/m/. A=m/m/.
+82 partner Qatar R=m/m/. C=m/m/. A=m/m/.
+83 partner Romania R=m/m/. C=m/m/. A=m/m/.
+84 partner Saudi Arabia R=3.1877373/1.1553848/. C=-4.9093811/1.7991407/. A=5.9010827/1.7714164/.
+85 partner Serbia R=m/m/. C=m/m/. A=m/m/.
+86 partner Singapore R=m/m/. C=m/m/. A=m/m/.
+87 partner Chinese Taipei R=m/m/. C=m/m/. A=m/m/.
+88 partner Thailand R=m/m/. C=m/m/. A=m/m/.
+89 partner Ukrainian regions (18 of 27) R=m/m/. C=m/m/. A=m/m/.
+90 partner United Arab Emirates R=m/m/. C=m/m/. A=m/m/.
+91 partner Uruguay R=m/m/. C=m/m/. A=m/m/.
+92 partner Uzbekistan R=m/m/. C=m/m/. A=m/m/.
+93 partner Viet Nam R=m/m/. C=m/m/. A=m/m/.
+
+RC | pointwise | slots=1 | z=1.959963984540
+all n 16 | point [+- -+ ++ -- ties] 14 0 1 1 0 | both clear [+- -+ ++ --] unresolved 10 0 0 0 6
+  count order [+ - ? NA] R=12/0/4/0 C=0/14/2/0 R-C=15/0/1/0
+all OECD n 8 | point [+- -+ ++ -- ties] 7 0 0 1 0 | both clear [+- -+ ++ --] unresolved 5 0 0 0 3
+  count order [+ - ? NA] R=5/0/3/0 C=0/8/0/0 R-C=8/0/0/0
+all partner n 8 | point [+- -+ ++ -- ties] 7 0 1 0 0 | both clear [+- -+ ++ --] unresolved 5 0 0 0 3
+  count order [+ - ? NA] R=7/0/1/0 C=0/6/2/0 R-C=7/0/1/0
+unflagged n 9 | point [+- -+ ++ -- ties] 8 0 1 0 0 | both clear [+- -+ ++ --] unresolved 7 0 0 0 2
+  count order [+ - ? NA] R=8/0/1/0 C=0/8/1/0 R-C=8/0/1/0
+unflagged OECD n 4 | point [+- -+ ++ -- ties] 4 0 0 0 0 | both clear [+- -+ ++ --] unresolved 4 0 0 0 0
+  count order [+ - ? NA] R=4/0/0/0 C=0/4/0/0 R-C=4/0/0/0
+unflagged partner n 5 | point [+- -+ ++ -- ties] 4 0 1 0 0 | both clear [+- -+ ++ --] unresolved 3 0 0 0 2
+  count order [+ - ? NA] R=4/0/1/0 C=0/4/1/0 R-C=4/0/1/0
+Both clear in predicted directions: Colombia, Italy, Korea, Latvia*, Portugal, Croatia, Hong Kong (China)*, Macao (China), Panama*, Saudi Arabia
+Rows with included items, marginal intervals and endpoint differences
+13 Belgium flagged R=?[-0.74717,5.75949] C=-[-35.17463,-26.75149] R-C=+[26.00432,40.93412]
+16 Colombia unflagged R=+[5.36194,10.34269] C=-[-18.14215,-10.65665] R-C=+[16.01858,28.48484]
+23 Germany flagged R=?[-6.94337,3.88673] C=-[-25.78543,-15.58468] R-C=+[8.64131,29.67216]
+27 Ireland* flagged R=?[-0.26335,4.50711] C=-[-33.25387,-25.56591] R-C=+[25.30257,37.76098]
+29 Italy unflagged R=+[1.90320,6.84048] C=-[-19.07027,-11.99201] R-C=+[13.89521,25.91075]
+31 Korea unflagged R=+[5.18638,11.20904] C=-[-24.25322,-13.22676] R-C=+[18.41315,35.46227]
+32 Latvia* flagged R=+[2.93816,6.87406] C=-[-32.24520,-23.40167] R-C=+[26.33983,39.11926]
+39 Portugal unflagged R=+[2.83062,7.29691] C=-[-30.94244,-23.69468] R-C=+[26.52530,38.23935]
+53 Brazil flagged R=+[4.75914,8.48805] C=?[-6.83960,0.62576] R-C=+[4.13339,15.32765]
+57 Croatia unflagged R=+[0.62801,7.81826] C=-[-19.33310,-10.94374] R-C=+[11.57175,27.15135]
+59 Dominican Republic unflagged R=+[6.10478,11.24317] C=?[-0.99149,6.77313] R-C=?[-0.66835,12.23466]
+61 Georgia unflagged R=?[-1.29983,4.69656] C=-[-13.16160,-5.32459] R-C=+[4.02476,17.85816]
+63 Hong Kong (China)* flagged R=+[4.59937,9.30855] C=-[-22.29943,-14.54566] R-C=+[19.14503,31.60798]
+69 Macao (China) unflagged R=+[2.95194,9.16290] C=-[-22.65776,-14.75453] R-C=+[17.70648,31.82066]
+78 Panama* flagged R=+[8.05673,19.43015] C=-[-16.68946,-1.87041] R-C=+[9.92714,36.11961]
+84 Saudi Arabia unflagged R=+[0.92322,5.45225] C=-[-8.43563,-1.38313] R-C=+[2.30635,13.88788]
+
+RC | Bonferroni | slots=32 | z=3.162817965621
+all n 16 | point [+- -+ ++ -- ties] 14 0 1 1 0 | both clear [+- -+ ++ --] unresolved 7 0 0 0 9
+  count order [+ - ? NA] R=10/0/6/0 C=0/12/4/0 R-C=13/0/3/0
+all OECD n 8 | point [+- -+ ++ -- ties] 7 0 0 1 0 | both clear [+- -+ ++ --] unresolved 5 0 0 0 3
+  count order [+ - ? NA] R=5/0/3/0 C=0/8/0/0 R-C=8/0/0/0
+all partner n 8 | point [+- -+ ++ -- ties] 7 0 1 0 0 | both clear [+- -+ ++ --] unresolved 2 0 0 0 6
+  count order [+ - ? NA] R=5/0/3/0 C=0/4/4/0 R-C=5/0/3/0
+unflagged n 9 | point [+- -+ ++ -- ties] 8 0 1 0 0 | both clear [+- -+ ++ --] unresolved 5 0 0 0 4
+  count order [+ - ? NA] R=6/0/3/0 C=0/7/2/0 R-C=6/0/3/0
+unflagged OECD n 4 | point [+- -+ ++ -- ties] 4 0 0 0 0 | both clear [+- -+ ++ --] unresolved 4 0 0 0 0
+  count order [+ - ? NA] R=4/0/0/0 C=0/4/0/0 R-C=4/0/0/0
+unflagged partner n 5 | point [+- -+ ++ -- ties] 4 0 1 0 0 | both clear [+- -+ ++ --] unresolved 1 0 0 0 4
+  count order [+ - ? NA] R=2/0/3/0 C=0/3/2/0 R-C=2/0/3/0
+Both clear in predicted directions: Colombia, Italy, Korea, Latvia*, Portugal, Hong Kong (China)*, Macao (China)
+Rows with included items, marginal intervals and endpoint differences
+13 Belgium flagged R=?[-2.74378,7.75610] C=-[-37.75932,-24.16680] R-C=+[21.42301,45.51542]
+16 Colombia unflagged R=+[3.83356,11.87106] C=-[-20.43912,-8.35967] R-C=+[12.19324,32.31019]
+23 Germany flagged R=?[-10.26665,7.21002] C=-[-28.91559,-12.45452] R-C=+[2.18787,36.12561]
+27 Ireland* flagged R=?[-1.72719,5.97095] C=-[-35.61297,-23.20682] R-C=+[21.47963,41.58392]
+29 Italy unflagged R=+[0.38817,8.35551] C=-[-21.24228,-9.82000] R-C=+[10.20816,29.59779]
+31 Korea unflagged R=+[3.33829,13.05713] C=-[-27.63676,-9.84322] R-C=+[13.18152,40.69389]
+32 Latvia* flagged R=+[1.73040,8.08181] C=-[-34.95889,-20.68798] R-C=+[22.41838,43.04071]
+39 Portugal unflagged R=+[1.46011,8.66742] C=-[-33.16645,-21.47066] R-C=+[22.93078,41.83387]
+53 Brazil flagged R=+[3.61491,9.63229] C=?[-9.13039,2.91655] R-C=+[0.69836,18.76268]
+57 Croatia unflagged R=?[-1.57837,10.02463] C=-[-21.90742,-8.36942] R-C=+[6.79105,31.93205]
+59 Dominican Republic unflagged R=+[4.52803,12.81991] C=?[-3.37411,9.15575] R-C=?[-4.62771,16.19402]
+61 Georgia unflagged R=?[-3.13986,6.53659] C=-[-15.56644,-2.91975] R-C=?[-0.22011,22.10303]
+63 Hong Kong (China)* flagged R=+[3.15433,10.75359] C=-[-24.67873,-12.16637] R-C=+[15.32069,35.43231]
+69 Macao (China) unflagged R=+[1.04607,11.06877] C=-[-25.08292,-12.32938] R-C=+[13.37545,36.15168]
+78 Panama* flagged R=+[4.56673,22.92016] C=?[-21.23677,2.67691] R-C=+[1.88981,44.15693]
+84 Saudi Arabia unflagged R=?[-0.46653,6.84201] C=?[-10.59974,0.78097] R-C=?[-1.24751,17.44174]
+
+RCA | Bonferroni | slots=48 | z=3.279024297718
+all n 16 | point [+- -+ ++ -- ties] 14 0 1 1 0 | both clear [+- -+ ++ --] unresolved 7 0 0 0 9
+  count order [+ - ? NA] R=10/0/6/0 C=0/12/4/0 A=14/0/2/0 R-C=13/0/3/0 R-A=0/0/16/0
+all OECD n 8 | point [+- -+ ++ -- ties] 7 0 0 1 0 | both clear [+- -+ ++ --] unresolved 5 0 0 0 3
+  count order [+ - ? NA] R=5/0/3/0 C=0/8/0/0 A=7/0/1/0 R-C=8/0/0/0 R-A=0/0/8/0
+all partner n 8 | point [+- -+ ++ -- ties] 7 0 1 0 0 | both clear [+- -+ ++ --] unresolved 2 0 0 0 6
+  count order [+ - ? NA] R=5/0/3/0 C=0/4/4/0 A=7/0/1/0 R-C=5/0/3/0 R-A=0/0/8/0
+unflagged n 8 | point [+- -+ ++ -- ties] 7 0 1 0 0 | both clear [+- -+ ++ --] unresolved 5 0 0 0 3
+  count order [+ - ? NA] R=6/0/2/0 C=0/6/2/0 A=7/0/1/0 R-C=5/0/3/0 R-A=0/0/8/0
+unflagged OECD n 4 | point [+- -+ ++ -- ties] 4 0 0 0 0 | both clear [+- -+ ++ --] unresolved 4 0 0 0 0
+  count order [+ - ? NA] R=4/0/0/0 C=0/4/0/0 A=4/0/0/0 R-C=4/0/0/0 R-A=0/0/4/0
+unflagged partner n 4 | point [+- -+ ++ -- ties] 3 0 1 0 0 | both clear [+- -+ ++ --] unresolved 1 0 0 0 3
+  count order [+ - ? NA] R=2/0/2/0 C=0/2/2/0 A=3/0/1/0 R-C=1/0/3/0 R-A=0/0/4/0
+Both clear in predicted directions: Colombia, Italy, Korea, Latvia*, Portugal, Hong Kong (China)*, Macao (China)
+Rows with included items, marginal intervals and endpoint differences
+13 Belgium flagged R=?[-2.93667,7.94899] C=-[-38.00903,-23.91709] A=+[7.54543,23.99515] R-C=+[20.98042,45.95802] R-A=?[-26.93183,0.40356]
+16 Colombia unflagged R=+[3.68591,12.01872] C=-[-20.66103,-8.13776] A=+[6.63345,15.46225] R-C=+[11.82368,32.67975] R-A=?[-11.77634,5.38526]
+23 Germany flagged R=?[-10.58771,7.53107] C=-[-29.21799,-12.15212] A=?[-19.59788,0.14945] R-C=+[1.56441,36.74907] R-A=?[-10.73716,27.12896]
+27 Ireland* flagged R=?[-1.86861,6.11237] C=-[-35.84088,-22.97891] A=+[2.15101,10.45278] R-C=+[21.11030,41.95325] R-A=?[-12.32138,3.96136]
+29 Italy unflagged R=+[0.24180,8.50188] C=-[-21.45211,-9.61016] A=+[1.07262,12.23026] R-C=+[9.85196,29.95399] R-A=?[-11.98846,7.42926]
+31 Korea unflagged R=+[3.15975,13.23567] C=-[-27.96364,-9.51634] A=+[5.79368,13.90787] R-C=+[12.67610,41.19931] R-A=?[-10.74812,7.44200]
+32 Latvia* flagged R=+[1.61372,8.19849] C=-[-35.22106,-20.42581] A=+[5.47226,15.94216] R-C=+[22.03953,43.41955] R-A=?[-14.32844,2.72623]
+39 Portugal unflagged R=+[1.32771,8.79982] C=-[-33.38131,-21.25580] A=+[0.08148,8.34618] R-C=+[22.58352,42.18113] R-A=?[-7.01847,8.71834]
+53 Brazil flagged R=+[3.50436,9.74283] C=?[-9.35170,3.13786] A=+[4.80043,10.48745] R-C=+[0.36650,19.09453] R-A=?[-6.98308,4.94240]
+57 Croatia flagged R=?[-1.79152,10.23778] C=-[-22.15612,-8.12072] A=+[2.52347,14.38197] R-C=+[6.32919,32.39391] R-A=?[-16.17349,7.71431]
+59 Dominican Republic unflagged R=+[4.37571,12.97224] C=?[-3.60429,9.38593] A=+[5.92244,15.28014] R-C=?[-5.01022,16.57653] R-A=?[-10.90444,7.04980]
+61 Georgia unflagged R=?[-3.31762,6.71435] C=-[-15.79877,-2.68742] A=+[0.98013,10.04831] R-C=?[-0.63020,22.51312] R-A=?[-13.36592,5.73422]
+63 Hong Kong (China)* flagged R=+[3.01472,10.89319] C=-[-24.90859,-11.93651] A=+[3.27281,17.15164] R-C=+[14.95123,35.80178] R-A=?[-14.13691,7.62038]
+69 Macao (China) unflagged R=+[0.86195,11.25289] C=-[-25.31721,-12.09509] A=?[-2.69483,7.96972] R-C=+[12.95704,36.57010] R-A=?[-7.10777,13.94772]
+78 Panama* flagged R=+[4.22956,23.25732] C=?[-21.67609,3.11622] A=+[4.37464,19.96123] R-C=+[1.11334,44.93341] R-A=?[-15.73167,18.88268]
+84 Saudi Arabia unflagged R=?[-0.60080,6.97627] C=?[-10.80881,0.99004] A=+[0.09257,11.70960] R-C=?[-1.59084,17.78508] R-A=?[-12.31040,6.88371]
+
+? includes zero. Differences use interval endpoints without a covariance assumption.
+Each item was rated separately. These responses cannot identify a trade-off in enrolment.

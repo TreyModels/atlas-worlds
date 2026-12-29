@@ -1,0 +1,13 @@
+family,group,n,point_pair_expected,point_pair_opposite,point_pair_positive,point_pair_negative,point_pair_tied_or_open,pair_expected,pair_opposite,pair_positive,pair_negative,pair_tied_or_open,cost_positive,cost_negative,cost_open,reputation_positive,reputation_negative,reputation_open,attainment_positive,attainment_negative,attainment_open,relative_cost_positive,relative_cost_negative,relative_cost_open,relative_attainment_positive,relative_attainment_negative,relative_attainment_open
+1,all,16,14,0,1,1,0,10,0,0,0,6,0,14,2,12,0,4,,,,15,0,1,,,
+1,OECD,8,7,0,0,1,0,5,0,0,0,3,0,8,0,5,0,3,,,,8,0,0,,,
+1,partners,8,7,0,1,0,0,5,0,0,0,3,0,6,2,7,0,1,,,,7,0,1,,,
+1,unflagged,9,8,0,1,0,0,7,0,0,0,2,0,8,1,8,0,1,,,,8,0,1,,,
+32,all,16,14,0,1,1,0,7,0,0,0,9,0,12,4,10,0,6,,,,13,0,3,,,
+32,OECD,8,7,0,0,1,0,5,0,0,0,3,0,8,0,5,0,3,,,,8,0,0,,,
+32,partners,8,7,0,1,0,0,2,0,0,0,6,0,4,4,5,0,3,,,,5,0,3,,,
+32,unflagged,9,8,0,1,0,0,5,0,0,0,4,0,7,2,6,0,3,,,,6,0,3,,,
+48,all,16,14,0,1,1,0,7,0,0,0,9,0,12,4,10,0,6,14,0,2,13,0,3,0,0,16
+48,OECD,8,7,0,0,1,0,5,0,0,0,3,0,8,0,5,0,3,7,0,1,8,0,0,0,0,8
+48,partners,8,7,0,1,0,0,2,0,0,0,6,0,4,4,5,0,3,7,0,1,5,0,3,0,0,8
+48,unflagged,8,7,0,1,0,0,5,0,0,0,3,0,6,2,6,0,2,7,0,1,5,0,3,0,0,8

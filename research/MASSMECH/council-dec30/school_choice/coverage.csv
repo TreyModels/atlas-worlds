@@ -1,0 +1,82 @@
+row,system,group,warning,reputation,reputation_se,reputation_coverage,reputation_available,cost,cost_se,cost_coverage,cost_available,attainment,attainment_se,attainment_coverage,attainment_available,eligible,unflagged2,unflagged3
+11,Australia*,OECD,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+12,Austria,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+13,Belgium,OECD,0,2.50615735996,1.65989347267,‡,1,-30.963060553,2.14880012105,‡,1,15.7702893639,2.50832644466,‡,1,1,0,0
+14,Canada*,OECD,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+15,Chile,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+16,Colombia,OECD,0,7.85231302115,1.27062272018,,1,-14.3993984321,1.90960270015,,1,11.0478521758,1.34625392795,,1,1,1,1
+17,Costa Rica,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+18,Czech Republic,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+19,Denmark*,OECD,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+20,Estonia,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+21,Finland,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+22,France,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+23,Germany,OECD,0,-1.52831824562,2.76283188266,‡,1,-20.6850539385,2.60227924096,‡,1,-9.72421704594,3.01115930786,‡,1,1,0,0
+24,Greece,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+25,Hungary,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+26,Iceland,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+27,Ireland*,OECD,1,2.12188048756,1.21697481003,,1,-29.4098919335,1.96124990556,,1,6.30189470344,1.26588895652,,1,1,0,0
+28,Israel,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+29,Italy,OECD,0,4.37184060083,1.25953257098,,1,-15.531137529,1.80571283741,,1,6.65144110037,1.70136563156,,1,1,1,1
+30,Japan,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+31,Korea,OECD,0,8.1977126826,1.53642052012,,1,-18.7399931424,2.81292482648,,1,9.85077437351,1.23728787612,,1,1,1,1
+32,Latvia*,OECD,1,4.90610826686,1.00407440543,†,1,-27.823435141,2.25604491108,†,1,10.7072117813,1.59649563308,†,1,1,0,0
+33,Lithuania,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+34,Mexico,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+35,Netherlands*,OECD,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+36,New Zealand*,OECD,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+37,Norway,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+38,Poland,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+39,Portugal,OECD,0,5.06376553522,1.13937999509,,1,-27.3185590928,1.84895080701,,1,4.21383176877,1.26023815914,,1,1,1,1
+40,Slovak Republic,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+41,Slovenia,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+42,Spain,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+43,Sweden,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+44,Switzerland,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+45,Türkiye,OECD,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+46,United Kingdom*,OECD,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+47,United States*,OECD,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+50,Albania,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+51,Argentina,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+52,Baku (Azerbaijan),partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+53,Brazil,partners,0,6.62359722067,0.95126919737,†,1,-3.106920905,1.90446310183,†,1,7.64393776925,0.867181590043,†,1,1,0,0
+54,Brunei Darussalam,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+55,Bulgaria,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+56,Cambodia,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+57,Croatia,partners,0,4.22313091258,1.83428135001,,1,-15.1384194506,2.14018055453,,1,8.45272207047,1.80823531905,†,1,1,1,0
+58,Cyprus,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+59,Dominican Republic,partners,0,8.67397282654,1.31083720304,,1,2.89081748059,1.98080638841,,1,10.601290593,1.42690389195,,1,1,1,1
+60,El Salvador,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+61,Georgia,partners,0,1.69836541626,1.52971847966,,1,-9.24309578444,1.99927570851,,1,5.51421780042,1.38275501117,,1,1,1,1
+62,Guatemala,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+63,Hong Kong (China)*,partners,1,6.95395609585,1.20134321974,†,1,-18.4225468283,1.97803959432,†,1,10.2122220168,2.116304621,†,1,1,0,0
+64,Indonesia,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+65,Jamaica*,partners,1,m,m,,0,m,m,,0,m,m,,0,0,0,0
+66,Jordan,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+67,Kazakhstan,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+68,Kosovo,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+69,Macao (China),partners,0,6.05741969412,1.58445639784,,1,-18.7061487393,2.01616691736,,1,2.63744508086,1.62617783828,,1,1,1,1
+70,Malaysia,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+71,Malta,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+72,Moldova,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+73,Mongolia,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+74,Montenegro,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+75,Morocco,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+76,North Macedonia,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+77,Palestinian Authority,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+78,Panama*,partners,1,13.7434406878,2.90143649561,†,1,-9.27993235011,3.7804397005,†,1,12.1679360375,2.37671152715,†,1,1,0,0
+79,Paraguay,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+80,Peru,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+81,Philippines,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+82,Qatar,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+83,Romania,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+84,Saudi Arabia,partners,0,3.18773734863,1.15538483895,,1,-4.90938106185,1.79914065881,,1,5.90108269593,1.77141644902,,1,1,1,1
+85,Serbia,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+86,Singapore,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+87,Chinese Taipei,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+88,Thailand,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+89,Ukrainian regions (18 of 27),partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+90,United Arab Emirates,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+91,Uruguay,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+92,Uzbekistan,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0
+93,Viet Nam,partners,0,m,m,,0,m,m,,0,m,m,,0,0,0,0

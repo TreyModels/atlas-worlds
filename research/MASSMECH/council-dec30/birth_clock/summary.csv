@@ -1,0 +1,13 @@
+stage,sample,threshold,n,old_both,old_birth_only,old_resident_only,old_neither,old_births,old_residents,old_close,new_both,new_birth_only,new_resident_only,new_neither,new_births,new_residents,new_close,changed,lost_date,added_date,lost_close,added_close
+1,verified,0.95,59,23,2,2,32,25,25,19,23,2,2,32,25,25,17,17,0,0,3,1
+1,verified,1.0,59,28,5,1,25,33,29,20,27,5,2,25,32,29,22,9,1,0,1,3
+1,assume_nominal,0.95,83,33,5,3,42,38,36,28,33,4,3,43,37,36,26,28,1,0,3,1
+1,assume_nominal,1.0,83,43,9,3,28,52,46,31,42,9,4,28,51,46,35,22,1,0,2,6
+2,verified,0.95,50,17,3,3,27,20,20,8,17,3,3,27,20,20,6,15,0,0,3,1
+2,verified,1.0,50,20,7,1,22,27,21,12,19,4,2,25,23,21,12,17,4,0,2,2
+2,assume_nominal,0.95,72,25,6,4,37,31,29,11,25,6,4,37,31,29,14,23,0,0,3,6
+2,assume_nominal,1.0,72,29,12,2,29,41,31,17,28,7,3,34,35,31,18,26,6,0,3,4
+3,verified,0.95,48,14,8,2,24,22,16,4,13,8,3,24,21,16,8,18,1,0,0,4
+3,verified,1.0,48,18,4,3,23,22,21,13,18,5,3,22,23,21,11,17,0,1,4,2
+3,assume_nominal,0.95,71,19,12,3,37,31,22,8,19,12,3,37,31,22,13,25,1,1,0,5
+3,assume_nominal,1.0,71,28,7,4,32,35,32,19,28,10,4,29,38,32,19,26,0,3,4,4
