@@ -1,0 +1,32 @@
+# MASSMECH | Opposing associations and the limits of the national comparisons
+
+Protocol committed before fitting at 91e5a298. These are diagnostics on known data. The tests cannot recover independent confirmation after earlier searches. No new imputation. The published completion estimates already include modelling. Missing moderator values exclude rows only from that split.
+
+## Results
+Of 136 planned comparisons, 122 had sufficient coverage. Seventy had opposite estimated signs (31 schooling first, 39 reverse, including the pipeline in the denominators). These comparisons share observations. Counting signs cannot establish cancellation. One difference survived Holm correction across 136. None met the stricter requirement for evidence of both directions and the difference after correction.
+
+* In windows below the sample median of initial income, a five-year rise in tax revenue as a share of GDP preceded larger ten-year gains in lower-secondary completion, conditional r .155 (pointwise 95% interval .022 to .288, 59 systems). Above or at the median the estimate was −.214 (−.318 to −.110, 48 systems). Fifteen systems appear in both, giving 92 distinct systems. High minus low was −.369 (cluster SE .084, Holm p .0082). The split concerns starting income in each window. These are not official income groups. The tax ratio can move with GDP. The design cannot attribute changes to education spending or isolate state capacity.
+* After separate adjustment, contributions of +.119 and −.048 sum to .071. They offset 58% of their combined absolute magnitude. With the same rows and common controls the correlation was .099. The 58% describes a decomposition of residual cross-products, not a fraction of the published effect explained.
+* Lower-secondary completion followed by export complexity gave −.103 below the median wage employment share and +.229 above or at it. The contributions offset 97% but the difference missed correction (Holm p .101). Wage employment does not measure formal status directly.
+* Primary final-grade intake followed by lower-secondary enrolment gave positive estimates on both sides of all four splits. Overall r .340 versus .059 in reverse (159 systems). These adjacent three-year windows share a date. They describe enrolment stocks and intake. They do not demonstrate additional admissions or resolve the earlier gap and forecasting checks.
+
+## Other diagnostics
+* No equivalence finding survived across 32 tests. For schooling first, median approximate detectable |r| at 80% power was .173 for individual tests and .250 with Bonferroni protection. The ±.10 yardstick has different economic implications across outcomes. These local estimates hold SE fixed.
+* Both initial-schooling restrictions could be estimated for 30/32 models. Tax and primary completion had only 26 or 27 systems in either direction. Upper-secondary completion followed by GDP per person rose from .152 to .218 below 70% completion and .223 when initially below 70% (103 systems each). The corresponding complexity estimates were .097, .081 and .097. These descriptive changes include sample changes. First observed status cannot date the start of expansion.
+* For lower and upper secondary, the observed forward-minus-reverse productivity rank gaps were .452 and .433. Distinct persistence produced means .036 and .030. None of 2,000 draws per scenario per secondary level reached the observed gap. For zero exceedances the one-sided 95% binomial upper limit is about .0015 per scenario. The plug-in MCSE of zero at this boundary is uninformative. The simulation assumes fixed Gaussian country traits, independent date noise and no shared time-varying trends. It matches three rank correlations approximately. More complex common causes, correlated measurement errors and unequal trends remain possible.
+
+## Replay
+Run in this directory with Python 3.10.2 and the versions in requirements.txt. No network required with dependencies installed.
+
+    python3 audit.py
+    python3 simulate.py
+    python3 verify.py
+
+The audit checks 32 estimates and primary intake against reference.csv. The simulation checks all four rank gaps against paired_ranks.csv. Verification independently uses pivoted QR for the strongest contrast. For optional reconstruction of windows.csv.gz run prepare.py from the repo with the original local archives at the specified paths. It uses the parent's textbook_audit.py and global-goals-dec26/analysis.py. The first preparation attempt created empty rows when joining moderator data to empty windows. These failed estimation and were removed before successful fitting. No change to criteria.
+
+Sources at parent fb6566e6 under research/overnight-research-2026-12-23 include cross-level-dec26/annual_panel.csv.gz (school counts, age populations, staffing), mass-schooling-figures/dynamics_results.csv (reference), and its outcome-matrix/rank-entry/stocks.csv and productivity/productivity.csv.gz. Rank reference from research/MASSMECH/empirical-tests. See the parent manuscript and prepare.py for the UIS SDG release, Maddison GDP, Harvard SITC complexity and WDI series. This package includes analysis inputs, not complete upstream provider archives.
+
+## Files and interpretation
+In windows.csv.gz s and e refer to schooling and economic levels at t−5, t and t+10 (anchors 2000–2014). For pipeline they denote 100 log final primary intake and lower-secondary rolls at t−3, t and t+3. Channels se and es give temporal order. CR.MOD.1/2/3 indicate primary, lower and upper secondary completion. GER.5T8 indicates tertiary gross enrolment. GDP is log real GDP per person. Wages and taxes are shares in percent. Staff is lower-secondary teachers per lower-secondary-age resident.
+
+precision.csv and pipeline.csv give country and year fixed-effect partial correlations after removing starting levels and prior outcome change. Pipeline additionally adjusts for age-population growth in both periods. splits.csv includes unavailable arms, overlaps, residual sums, pointwise intervals, Holm differences and joint cancellation tests. Blank tests count as p=1 in correction. Country influence scores are paired across arms with the smaller cluster count minus one for t inference. Shared international shocks and dynamic panel bias may remain. exposure.csv gives both restrictions. simulation.csv compares equal and distinct persistence, with 95% simulation ranges for gaps, not confidence intervals on causal effects.
