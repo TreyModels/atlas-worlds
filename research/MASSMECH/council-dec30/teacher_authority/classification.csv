@@ -1,0 +1,49 @@
+jurisdiction,personnel_row,resource_row,hire,hire_mode,hire_detail,pay,pay_mode,pay_detail,allocate,allocate_mode,allocate_detail,use,use_mode,use_detail,complete,hire_vs_pay,hire_vs_allocate,hire_vs_use
+Australia,15,14,state,consult,consult:school,state,full,,state,full,,school,rules,rule:state,1,same,same,different
+Austria,16,15,school,consult,consult:state,central,full,,state,rules,rule:central,school,consult,consult:state,1,different,different,same
+Canada,17,16,local,full,,state,full,,local,rules,rule:state,local,full,,1,different,same,same
+Chile,18,17,local,rules,rule:central,central,full,,local,rules,rule:central,local,rules,rule:central,1,different,same,same
+Czech Republic,19,18,school,full,,school,rules,rule:central,local,rules,rule:central,school,rules,rule:central,1,same,different,same
+Denmark,20,19,school,rules,rule:local,multi,other,,local,consult,consult:school,school,consult,consult:local,1,unresolved,different,same
+Estonia,21,20,school,rules,rule:central,school,rules,rule:central,multi,rules,rule:central,school,full,,1,same,unresolved,same
+Finland,22,21,multi,full,,multi,other,,local,full,,multi,full,,1,unresolved,unresolved,unresolved
+France,23,22,central,consult,consult:regional,central,full,,central,full,,region,rules,rule:central,1,same,same,different
+Germany,24,23,subregion,full,,state,full,,state,full,,subregion,rules,rule:state,1,different,different,same
+Greece,25,24,central,other,,central,full,,central,consult,unknown,central,consult,unknown,1,same,same,same
+Hungary,26,25,subregion,consult,consult:school,multi,rules,rule:central,subregion,full,,multi,rules,rule:central,1,unresolved,same,unresolved
+Iceland,27,26,school,full,,local,other,,local,full,,school,full,,1,different,different,same
+Ireland,28,27,school,rules,rule:central,central,full,,central,full,,school,rules,rule:central,1,different,different,same
+Israel,29,28,region,consult,consult:school,central,full,,central,consult,consult:regional,school,full,,1,different,different,different
+Italy,30,29,region,rules,rule:central,central,consult,unknown,central,full,,multi,rules,rule:central,1,different,different,unresolved
+Japan,31,30,region,consult,consult:local,region,full,,region,full,,region,full,,1,same,same,same
+Korea,32,31,region,rules,rule:central,central,rules,rule:central,central,rules,rule:central,region,rules,rule:central,1,different,different,same
+Latvia,33,32,school,rules,rule:central,school,rules,rule:central,central,consult,consult:local,school,rules,rule:central,1,same,different,same
+Luxembourg,34,33,central,full,,central,full,,central,full,,central,full,,1,same,same,same
+Mexico,35,34,state,consult,consult:central,central,full,,central,full,,central,full,,1,different,different,different
+Netherlands,36,35,school,rules,rule:central,multi,other,,school,full,,school,full,,1,unresolved,same,same
+New Zealand,37,36,school,rules,rule:central,central,rules,rule:central,multi,rules,rule:central,school,rules,rule:central,1,different,unresolved,same
+Norway,38,37,local,rules,rule:central,multi,other,,local,rules,rule:central,school,rules,rule:central,1,unresolved,same,different
+Poland,39,38,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+Portugal,40,39,central,full,,central,full,,central,full,,central,rules,rule:central,1,same,same,same
+Slovak Republic,41,40,school,full,,central,full,,central,consult,consult:local,school,consult,consult:local,1,different,different,same
+Slovenia,42,41,school,rules,rule:central,multi,other,,central,consult,consult:school,school,rules,rule:central,1,unresolved,different,same
+Spain,43,42,state,rules,rule:central,multi,full,,state,full,,region,consult,consult:school,1,unresolved,same,different
+Sweden,44,43,school,full,,multi,full,,local,full,,school,full,,1,unresolved,different,same
+Switzerland,45,44,local,consult,consult:school,state,full,,multi,full,,local,consult,consult:school,1,different,unresolved,same
+Turkey,46,45,central,full,,central,full,,central,full,,central,full,,1,same,same,same
+United States,47,46,school,consult,consult:local,multi,consult,unknown,local,consult,consult:multi,local,consult,consult:multi,1,unresolved,different,different
+Flemish comm. (Belgium),50,49,school,rules,rule:state,state,full,,state,full,,school,rules,rule:state,1,different,different,same
+French comm. (Belgium),51,50,multi,rules,rule:state,state,full,,state,full,,school,rules,rule:state,1,unresolved,unresolved,unresolved
+England (UK),52,51,school,full,,school,rules,rule:central,local,full,,school,full,,1,same,different,same
+Scotland (UK),53,52,school,rules,rule:local,multi,consult,consult:local,local,full,,school,rules,rule:local,1,unresolved,different,same
+Argentina,56,55,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+Brazil,57,56,missing,missing,,multi,missing,,missing,missing,,multi,missing,,0,missing,missing,missing
+China,58,57,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+Colombia,59,58,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+Costa Rica,60,59,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+India,61,60,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+Indonesia,62,61,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+Lithuania,63,62,school,full,,central,full,,local,rules,rule:central,school,full,,1,different,different,same
+Russian Federation,64,63,school,full,,school,full,,region,full,,school,full,,1,same,different,same
+Saudi Arabia,65,64,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing
+South Africa,66,65,missing,missing,,missing,missing,,missing,missing,,missing,missing,,0,missing,missing,missing

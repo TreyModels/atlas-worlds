@@ -1,0 +1,39 @@
+Reported jurisdictions 48 matched 38
+Incomplete: Poland, Argentina, Brazil, China, Colombia, Costa Rica, India, Indonesia, Saudi Arabia, South Africa
+all 38
+  hire central 5, local 4, multi 2, region 4, school 18, state 3, subregion 2 | consult 9, full 13, other 1, rules 15
+  pay central 15, local 1, multi 10, region 1, school 5, state 6 | consult 3, full 22, other 6, rules 7
+  allocate central 13, local 12, multi 3, region 2, school 1, state 6, subregion 1 | consult 7, full 22, rules 9
+  use central 5, local 4, multi 3, region 4, school 21, subregion 1 | consult 7, full 14, rules 17
+hire at school 18
+  hire school 18 | consult 2, full 7, rules 9
+  pay central 5, local 1, multi 6, school 5, state 1 | consult 2, full 7, other 4, rules 5
+  allocate central 4, local 8, multi 2, region 1, school 1, state 2 | consult 5, full 8, rules 5
+  use local 1, school 17 | consult 4, full 7, rules 7
+hire at school with autonomy 7
+  hire school 7 | full 7
+  pay central 2, local 1, multi 1, school 3 | full 4, other 1, rules 2
+  allocate central 1, local 5, region 1 | consult 1, full 4, rules 2
+  use school 7 | consult 1, full 5, rules 1
+pay at school 5
+  hire school 5 | full 3, rules 2
+  pay school 5 | full 1, rules 4
+  allocate central 1, local 2, multi 1, region 1 | consult 1, full 2, rules 2
+  use school 5 | full 3, rules 2
+pay at school with autonomy 1
+  hire school 1 | full 1
+  pay school 1 | full 1
+  allocate region 1 | full 1
+  use school 1 | full 1
+pay different 15, same 12, unresolved 11
+hire school and pay other single 7
+pay school and hire other single 0
+allocate different 20, same 13, unresolved 5
+hire school and allocate other single 15
+allocate school and hire other single 0
+use different 7, same 27, unresolved 4
+hire school and use other single 1
+use school and hire other single 3
+School hires, other single levels allocate and set salary 6 Austria, Iceland, Ireland, Slovak Republic, Flemish comm. (Belgium), Lithuania
+All four school 0 —
+All four school autonomous 0 —

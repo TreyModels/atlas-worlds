@@ -1,0 +1,30 @@
+Field, total, equal, both known, equal known: access 46 46 46 46
+Field, total, equal, both known, equal known: education 46 46 42 42
+Field, total, equal, both known, equal known: scope 46 46 38 38
+Field, total, equal, both known, equal known: registration 46 42 46 42
+Field, total, equal, both known, equal known: certificate 46 46 45 45
+Field, total, equal, both known, equal known: late 46 45 45 45
+Field, total, equal, both known, equal known: substitute 46 46 0 0
+Resolved differences: 5
+conditional free mixed 1
+listed charged first_charge 1
+listed charged free 2
+listed charged general_charge 1
+listed charged mixed 3
+listed free first_charge 1
+listed free free 21
+listed free general_charge 6
+listed mixed general_charge 2
+omitted free free 3
+omitted free unknown 1
+unknown free free 2
+unknown free mixed 1
+unknown mixed free 1
+Excluded: () Eligible: 28 {'first_charge': 1, 'free': 21, 'general_charge': 6}
+Excluded: ('SOMALIA', 'SUDAN') Eligible: 26 {'first_charge': 1, 'free': 19, 'general_charge': 6}
+first_charge ['UGANDA']
+general_charge ['COMOROS', 'CÔTE D’IVOIRE', 'KENYA', 'MALAWI', 'MAURITANIA', 'MOZAMBIQUE']
+free ['ANGOLA', 'BENIN', 'BOTSWANA', 'CABO VERDE', 'CAMEROON', 'CONGO', 'GABON', 'GAMBIA', 'MADAGASCAR', 'MALI', 'NAMIBIA', 'NIGER', 'NIGERIA', 'RWANDA', 'SAO TOME AND PRINCIPE', 'SENEGAL', 'SIERRA LEONE', 'SOMALIA', 'SOUTH AFRICA', 'SUDAN', 'ZIMBABWE']
+mixed []
+unknown []
+Verified all reader agreement cells, adjudicated categories, margins and focal lists.

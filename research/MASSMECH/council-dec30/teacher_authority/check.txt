@@ -1,0 +1,82 @@
+Version 2 - Last updated: 05-Sep-2018 SHA256 1cab45d1d2e97ed826de16281fa0df5ce1f521a43433a8141e57d2a38445132f openpyxl 3.1.5
+all labels 48
+eligible 38 excluded 10
+level order ('Central', 'State', 'Regional', 'Sub-regional', 'Local', 'School', 'Multiple levels') mode order ('In full autonomy', 'After consultation', 'Within framework', 'Other')
+hire missing level/mode 10 10
+hire eligible levels [5, 3, 4, 2, 4, 18, 2]
+hire eligible modes [13, 9, 15, 1]
+pay missing level/mode 9 10
+pay eligible levels [15, 6, 1, 0, 1, 5, 10]
+pay eligible modes [22, 3, 7, 6]
+unspecified other body Italy pay After consultation '(m)'
+unspecified other body United States pay After consultation ''
+allocate missing level/mode 10 10
+allocate eligible levels [13, 6, 2, 1, 12, 1, 3]
+allocate eligible modes [22, 7, 9, 0]
+unspecified other body Greece allocate After consultation '(m)'
+use missing level/mode 9 10
+use eligible levels [5, 0, 4, 1, 4, 21, 3]
+use eligible modes [14, 7, 17, 0]
+unspecified other body Greece use After consultation '(m)'
+hire x pay row/column order ('Central', 'State', 'Regional', 'Sub-regional', 'Local', 'School', 'Multiple levels')
+Central [5, 0, 0, 0, 0, 0, 0]
+State [1, 1, 0, 0, 0, 0, 1]
+Regional [3, 0, 1, 0, 0, 0, 0]
+Sub-regional [0, 1, 0, 0, 0, 0, 1]
+Local [1, 2, 0, 0, 0, 0, 1]
+School [5, 1, 0, 0, 1, 5, 6]
+Multiple levels [0, 1, 0, 0, 0, 0, 1]
+same, distinct, multiple 12 15 11
+school to other single, other single to school 7 0
+hire x allocate row/column order ('Central', 'State', 'Regional', 'Sub-regional', 'Local', 'School', 'Multiple levels')
+Central [5, 0, 0, 0, 0, 0, 0]
+State [1, 2, 0, 0, 0, 0, 0]
+Regional [3, 0, 1, 0, 0, 0, 0]
+Sub-regional [0, 1, 0, 1, 0, 0, 0]
+Local [0, 0, 0, 0, 3, 0, 1]
+School [4, 2, 1, 0, 8, 1, 2]
+Multiple levels [0, 1, 0, 0, 1, 0, 0]
+same, distinct, multiple 13 20 5
+school to other single, other single to school 15 0
+hire x use row/column order ('Central', 'State', 'Regional', 'Sub-regional', 'Local', 'School', 'Multiple levels')
+Central [4, 0, 1, 0, 0, 0, 0]
+State [1, 0, 1, 0, 0, 1, 0]
+Regional [0, 0, 2, 0, 0, 1, 1]
+Sub-regional [0, 0, 0, 1, 0, 0, 1]
+Local [0, 0, 0, 0, 3, 1, 0]
+School [0, 0, 0, 0, 1, 17, 0]
+Multiple levels [0, 0, 0, 0, 0, 1, 1]
+same, distinct, multiple 27 7 4
+school to other single, other single to school 1 3
+school hire full only False n 18
+other item pay by level [5, 1, 0, 0, 1, 5, 6]
+own mode [7, 2, 9, 0]
+In full autonomy [2, 0, 0, 0, 1, 3, 1]
+After consultation [1, 0, 0, 0, 0, 0, 1]
+Within framework [2, 1, 0, 0, 0, 2, 4]
+Other [0, 0, 0, 0, 0, 0, 0]
+school hire full only True n 7
+other item pay by level [2, 0, 0, 0, 1, 3, 1]
+own mode [7, 0, 0, 0]
+In full autonomy [2, 0, 0, 0, 1, 3, 1]
+After consultation [0, 0, 0, 0, 0, 0, 0]
+Within framework [0, 0, 0, 0, 0, 0, 0]
+Other [0, 0, 0, 0, 0, 0, 0]
+school pay full only False n 5
+other item hire by level [0, 0, 0, 0, 0, 5, 0]
+own mode [1, 0, 4, 0]
+In full autonomy [0, 0, 0, 0, 0, 1, 0]
+After consultation [0, 0, 0, 0, 0, 0, 0]
+Within framework [0, 0, 0, 0, 0, 4, 0]
+Other [0, 0, 0, 0, 0, 0, 0]
+school pay full only True n 1
+other item hire by level [0, 0, 0, 0, 0, 1, 0]
+own mode [1, 0, 0, 0]
+In full autonomy [0, 0, 0, 0, 0, 1, 0]
+After consultation [0, 0, 0, 0, 0, 0, 0]
+Within framework [0, 0, 0, 0, 0, 0, 0]
+Other [0, 0, 0, 0, 0, 0, 0]
+school hire, pay and allocation elsewhere 6 ['Austria', 'Iceland', 'Ireland', 'Slovak Republic', 'Flemish comm. (Belgium)', 'Lithuania']
+school all four 0 []
+school fully autonomous all four 0 []
+Jurisdictions without a complete classification ['Poland', 'Argentina', 'Brazil', 'China', 'Colombia', 'Costa Rica', 'India', 'Indonesia', 'Saudi Arabia', 'South Africa']

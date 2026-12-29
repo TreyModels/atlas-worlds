@@ -1,0 +1,6 @@
+directory_name,field,decision,reason
+BURUNDI,registration,mixed,"The registration row says no fee. A separate provision for children born abroad names a fixed fee and investigation costs under the nationality code. Keep the two routes distinct. The domestic-only reading is free."
+EQUATORIAL GUINEA,registration,mixed,"The registration fee field is negative. The provision for births abroad explicitly describes a costlier process. The ordinary domestic route is free."
+GUINEA,registration,charged,"The registration row reports a charge and the waiver row calls this a registration tax. The council can waive it during campaigns. Retain the charge as the default. The separate certificate entry conflicts with the stated object of the charge."
+GUINEA-BISSAU,registration,mixed,"Ordinary timely registration is free. Recording an overseas birth incurs a transcription cost. The form does not say whether schools accept the free short certificate."
+SIERRA LEONE,late,conditional,"The penalty row refers to the older act. The form describes campaign waivers and no specific penalty in the newer act. Retain the qualified report of a penalty without inferring the law now in force."

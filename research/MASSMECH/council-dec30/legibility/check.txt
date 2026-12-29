@@ -1,0 +1,19 @@
+birth records, systems, pairs, systems, systems 5-7 591 180 302 138 109
+2019 1 strict 29 22 10
+2019 1 expanded 72 52 16
+2025 1 strict 41 29 15
+2025 1 expanded 109 66 39
+2019 2 strict 27 20 9
+2019 2 expanded 49 41 13
+2025 2 strict 44 29 17
+2025 2 expanded 90 57 22
+2019 3 strict 22 15 6
+2019 3 expanded 42 34 12
+main statuses [('absent or flagged 20062', 37), ('absent or flagged 20162', 34), ('absent or flagged SAP.1', 2), ('incomplete or inconsistent 299905', 4), ('incomplete or inconsistent 299932', 1), ('inconsistent flag SAP.1', 1), ('national estimate', 20), ('outside', 154), ('source change 20062', 27), ('unflagged', 22)]
+main gap frequencies [(3, 14), (4, 14), (5, 5), (6, 7), (7, 2)]
+2025 3 strict 32 21 11
+2025 3 expanded 75 48 18
+2019 4 strict 17 12 6
+2019 4 expanded 33 28 7
+2025 4 strict 27 17 10
+2025 4 expanded 63 40 13

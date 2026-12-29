@@ -1,0 +1,31 @@
+frame d86e033ea5b5a36e6328a14777f5a6376f562f03257e76d0997ec6ca7a6e359f
+SP.REG.BRTH.ZS 2026-12-16 2eb19550cfa88b02104aecbf20679239b0d77e90919e35b102289ae4ba600467
+first last records systems 2+ 3+ 5+ 2000 2022 591 180 158 127 24
+dates [(2000, 11), (2001, 3), (2002, 1), (2003, 6), (2004, 6), (2005, 26), (2006, 46), (2007, 20), (2008, 15), (2009, 18), (2010, 40), (2011, 51), (2012, 41), (2013, 26), (2014, 66), (2015, 20), (2016, 21), (2017, 59), (2018, 32), (2019, 23), (2020, 21), (2021, 5), (2022, 34)]
+status Counter({'': 591})
+adjacent calendar-year pairs (41, 27)
+primary consecutive reports (120, 61) gap3to7 (90, 53) 3to7 all school years pre2020 (66, 47) gap1 (9, 5)
+lower consecutive reports (52, 29) gap3to7 (37, 24) 3to7 all school years pre2020 (27, 21) gap1 (6, 4)
+upper consecutive reports (38, 21) gap3to7 (28, 18) 3to7 all school years pre2020 (20, 16) gap1 (4, 4)
+tertiary consecutive reports (61, 33) gap3to7 (43, 29) 3to7 all school years pre2020 (26, 20) gap1 (12, 7)
+all consecutive reports (15, 9) gap3to7 (11, 8) 3to7 all school years pre2020 (5, 3) gap1 (1, 1)
+SP.REG.DTHS.ZS 2026-12-16 3f7f5df95db9aa716d3d717ab58a2116b9a3d0548a0494cd35827dc10396f204
+first last records systems 2+ 3+ 5+ 1992 2017 604 122 119 109 88
+dates [(1992, 93), (1997, 97), (2002, 99), (2005, 3), (2006, 6), (2007, 10), (2008, 24), (2009, 39), (2010, 50), (2011, 62), (2012, 15), (2013, 8), (2014, 15), (2015, 23), (2016, 47), (2017, 13)]
+status Counter({'': 604})
+adjacent calendar-year pairs (50, 47)
+primary consecutive reports (76, 38) gap3to7 (56, 37) 3to7 all school years pre2020 (56, 37) gap1 (6, 6)
+lower consecutive reports (25, 14) gap3to7 (22, 13) 3to7 all school years pre2020 (22, 13) gap1 (1, 1)
+upper consecutive reports (27, 16) gap3to7 (21, 15) 3to7 all school years pre2020 (21, 15) gap1 (3, 3)
+tertiary consecutive reports (47, 27) gap3to7 (35, 25) 3to7 all school years pre2020 (35, 25) gap1 (6, 6)
+all consecutive reports (8, 5) gap3to7 (6, 5) 3to7 all school years pre2020 (6, 5) gap1 (1, 1)
+IQ.SPI.PIL4 2026-12-16 c6dfc1d4a4152e08f23a1978a0f51a39b54d44c08116e789f2bf2282c1f82c78
+first last records systems 2+ 3+ 5+ 2015 2024 1749 189 188 188 182
+dates [(2015, 123), (2016, 172), (2017, 175), (2018, 175), (2019, 175), (2020, 182), (2021, 182), (2022, 188), (2023, 188), (2024, 189)]
+status Counter({'': 1749})
+adjacent calendar-year pairs (1560, 188)
+primary consecutive reports (409, 91) gap3to7 (0, 0) 3to7 all school years pre2020 (0, 0) gap1 (409, 91)
+lower consecutive reports (209, 54) gap3to7 (0, 0) 3to7 all school years pre2020 (0, 0) gap1 (209, 54)
+upper consecutive reports (171, 49) gap3to7 (0, 0) 3to7 all school years pre2020 (0, 0) gap1 (171, 49)
+tertiary consecutive reports (250, 60) gap3to7 (0, 0) 3to7 all school years pre2020 (0, 0) gap1 (250, 60)
+all consecutive reports (99, 30) gap3to7 (0, 0) 3to7 all school years pre2020 (0, 0) gap1 (99, 30)

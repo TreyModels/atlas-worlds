@@ -1,0 +1,47 @@
+directory_name,url,access,education,scope,registration,certificate,late,substitute,comparison
+ANGOLA,https://data.unicef.org/crvs/angola/,read,listed,general,free,free,yes,unknown,free
+BENIN,https://data.unicef.org/crvs/benin/,read,listed,general,free,free,yes,unknown,free
+BOTSWANA,https://data.unicef.org/crvs/botswana/,read,listed,general,free,free,yes,unknown,free
+BURKINA FASO,https://data.unicef.org/crvs/burkina-faso/,read,listed,general,charged,mixed,yes,unknown,outside
+BURUNDI,https://data.unicef.org/crvs/burundi/,read,listed,general,mixed,general_charge,yes,unknown,outside
+CABO VERDE,https://data.unicef.org/crvs/cabo-verde/,read,listed,general,free,free,no,unknown,free
+CAMEROON,https://data.unicef.org/crvs/cameroon/,read,listed,general,free,free,yes,unknown,free
+CENTRAL AFRICAN REPUBLIC,https://data.unicef.org/crvs/central-african-republic/,read,listed,general,charged,mixed,yes,unknown,outside
+CHAD,https://data.unicef.org/crvs/chad/,read,unknown,unknown,free,free,yes,unknown,outside
+COMOROS,https://data.unicef.org/crvs/comoros/,read,listed,general,free,general_charge,yes,unknown,general_charge
+CONGO,https://data.unicef.org/crvs/congo/,read,listed,general,free,free,yes,unknown,free
+CÔTE D’IVOIRE,https://data.unicef.org/crvs/cote-divoire/,read,listed,general,free,general_charge,yes,unknown,general_charge
+DEMOCRATIC REPUBLIC OF THE CONGO,https://data.unicef.org/crvs/democratic-republic-congo/,read,conditional,enrolment,free,mixed,yes,unknown,outside
+DJIBOUTI,https://data.unicef.org/crvs/djibouti/,read,listed,general,charged,general_charge,yes,unknown,outside
+EQUATORIAL GUINEA,https://data.unicef.org/crvs/equatorial-guinea/,read,listed,general,mixed,general_charge,yes,unknown,outside
+ERITREA,https://data.unicef.org/crvs/eritrea/,read,unknown,unknown,free,free,yes,unknown,outside
+ETHIOPIA,https://data.unicef.org/crvs/ethiopia/,read,unknown,unknown,free,mixed,yes,unknown,outside
+GABON,https://data.unicef.org/crvs/gabon/,read,listed,general,free,free,no,unknown,free
+GAMBIA,https://data.unicef.org/crvs/gambia/,read,listed,general,free,free,yes,unknown,free
+GHANA,https://data.unicef.org/crvs/ghana/,read,omitted,unknown,free,free,yes,unknown,outside
+GUINEA,https://data.unicef.org/crvs/guinea/,read,listed,general,charged,mixed,no,unknown,outside
+GUINEA-BISSAU,https://data.unicef.org/crvs/guinea-bissau/,read,unknown,unknown,mixed,free,yes,unknown,outside
+KENYA,https://data.unicef.org/crvs/kenya/,read,listed,general,free,general_charge,yes,unknown,general_charge
+LESOTHO,https://data.unicef.org/crvs/lesotho/,read,omitted,unknown,free,free,yes,unknown,outside
+LIBERIA,https://data.unicef.org/crvs/liberia/,read,omitted,unknown,free,unknown,yes,unknown,outside
+MADAGASCAR,https://data.unicef.org/crvs/madagascar/,read,listed,general,free,free,conditional,unknown,free
+MALAWI,https://data.unicef.org/crvs/malawi/,read,listed,general,free,general_charge,yes,unknown,general_charge
+MALI,https://data.unicef.org/crvs/mali/,read,listed,general,free,free,yes,unknown,free
+MAURITANIA,https://data.unicef.org/crvs/mauritania/,read,listed,enrolment,free,general_charge,yes,unknown,general_charge
+MOZAMBIQUE,https://data.unicef.org/crvs/mozambique/,read,listed,general,free,general_charge,yes,unknown,general_charge
+NAMIBIA,https://data.unicef.org/crvs/namibia/,read,listed,general,free,free,no,unknown,free
+NIGER,https://data.unicef.org/crvs/niger/,read,listed,general,free,free,yes,unknown,free
+NIGERIA,https://data.unicef.org/crvs/nigeria/,read,listed,general,free,free,yes,unknown,free
+RWANDA,https://data.unicef.org/crvs/rwanda/,read,listed,general,free,free,yes,unknown,free
+SAO TOME AND PRINCIPE,https://data.unicef.org/crvs/sao-tome-principe/,read,listed,general,free,free,yes,unknown,free
+SENEGAL,https://data.unicef.org/crvs/senegal/,read,listed,general,free,free,yes,unknown,free
+SIERRA LEONE,https://data.unicef.org/crvs/sierra-leone/,read,listed,general,free,free,conditional,unknown,free
+SOMALIA,https://data.unicef.org/crvs/somalia/,read,listed,general,free,free,no,unknown,free
+SOUTH AFRICA,https://data.unicef.org/crvs/south-africa/,read,listed,both,free,free,yes,unknown,free
+SUDAN,https://data.unicef.org/crvs/sudan/,read,listed,general,free,free,no,unknown,free
+SWAZILAND,https://data.unicef.org/crvs/swaziland/,read,listed,general,charged,free,yes,unknown,outside
+TOGO,https://data.unicef.org/crvs/togo/,read,listed,general,charged,first_charge,yes,unknown,outside
+UGANDA,https://data.unicef.org/crvs/uganda/,read,listed,general,free,first_charge,conditional,unknown,first_charge
+UNITED REPUBLIC OF TANZANIA,https://data.unicef.org/crvs/united-republic-tanzania/,read,listed,general,charged,free,yes,unknown,outside
+ZAMBIA,https://data.unicef.org/crvs/zambia/,read,omitted,unknown,free,free,yes,unknown,outside
+ZIMBABWE,https://data.unicef.org/crvs/zimbabwe/,read,listed,general,free,free,no,unknown,free

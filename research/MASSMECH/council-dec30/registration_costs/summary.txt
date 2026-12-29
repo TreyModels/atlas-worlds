@@ -1,0 +1,30 @@
+directory 46
+  access read=46
+  education conditional=1, listed=37, omitted=4, unknown=4
+  scope both=1, enrolment=2, general=35, unknown=8
+  registration charged=7, free=36, mixed=3
+  certificate first_charge=2, free=29, general_charge=9, mixed=5, unknown=1
+  late conditional=3, no=7, yes=36
+  substitute unknown=46
+education listed 37
+  access read=37
+  education listed=37
+  scope both=1, enrolment=1, general=35
+  registration charged=7, free=28, mixed=2
+  certificate first_charge=2, free=23, general_charge=9, mixed=3
+  late conditional=3, no=7, yes=27
+  substitute unknown=37
+education listed and ordinary registration free 28
+  access read=28
+  education listed=28
+  scope both=1, enrolment=1, general=26
+  registration free=28
+  certificate first_charge=1, free=21, general_charge=6
+  late conditional=3, no=6, yes=19
+  substitute unknown=28
+first_charge 1 UGANDA
+general_charge 6 COMOROS, CÔTE D’IVOIRE, KENYA, MALAWI, MAURITANIA, MOZAMBIQUE
+free 21 ANGOLA, BENIN, BOTSWANA, CABO VERDE, CAMEROON, CONGO, GABON, GAMBIA, MADAGASCAR, MALI, NAMIBIA, NIGER, NIGERIA, RWANDA, SAO TOME AND PRINCIPE, SENEGAL, SIERRA LEONE, SOMALIA, SOUTH AFRICA, SUDAN, ZIMBABWE
+mixed 0 —
+unknown 0 —
+All listed-education cases with initial filing free are classified above.

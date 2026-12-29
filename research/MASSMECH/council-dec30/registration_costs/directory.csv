@@ -1,0 +1,47 @@
+directory_name,directory_url,short_url,short_route,registration_label,certificate_label,late_label,uses_label
+ANGOLA,https://data.unicef.org/resources/crvs/angola/,https://data.unicef.org/crvs/angola/,read,seen,seen,seen,
+BENIN,https://data.unicef.org/resources/crvs/benin/,https://data.unicef.org/crvs/benin/,read,seen,seen,seen,
+BOTSWANA,https://data.unicef.org/resources/crvs/botswana/,https://data.unicef.org/crvs/botswana/,read,,,,
+BURKINA FASO,https://data.unicef.org/resources/crvs/burkina-faso/,https://data.unicef.org/crvs/burkina-faso/,read,seen,seen,seen,
+BURUNDI,https://data.unicef.org/resources/crvs/burundi/,https://data.unicef.org/crvs/burundi/,read,seen,seen,seen,
+CABO VERDE,https://data.unicef.org/resources/crvs/cabo-verde/,https://data.unicef.org/crvs/cabo-verde/,read,seen,seen,seen,
+CAMEROON,https://data.unicef.org/resources/crvs/cameroon/,https://data.unicef.org/crvs/cameroon/,read,seen,seen,seen,
+CENTRAL AFRICAN REPUBLIC,https://data.unicef.org/resources/crvs/central-african-republic/,https://data.unicef.org/crvs/central-african-republic/,read,seen,seen,seen,seen
+CHAD,https://data.unicef.org/resources/crvs/chad/,https://data.unicef.org/crvs/chad/,read,seen,seen,seen,
+COMOROS,https://data.unicef.org/resources/crvs/comoros/,https://data.unicef.org/crvs/comoros/,read,seen,seen,seen,
+CONGO,https://data.unicef.org/resources/crvs/congo/,https://data.unicef.org/crvs/congo/,read,seen,seen,seen,seen
+CÔTE D’IVOIRE,https://data.unicef.org/resources/crvs/cote-divoire/,https://data.unicef.org/crvs/cote-divoire/,read,seen,seen,seen,seen
+DEMOCRATIC REPUBLIC OF THE CONGO,https://data.unicef.org/resources/crvs/democratic-republic-congo/,https://data.unicef.org/crvs/democratic-republic-congo/,read,seen,seen,seen,seen
+DJIBOUTI,https://data.unicef.org/resources/crvs/djibouti/,https://data.unicef.org/crvs/djibouti/,read,seen,seen,seen,seen
+EQUATORIAL GUINEA,https://data.unicef.org/resources/crvs/equatorial-guinea/,https://data.unicef.org/crvs/equatorial-guinea/,unverified,,,,
+ERITREA,https://data.unicef.org/resources/crvs/eritrea/,https://data.unicef.org/crvs/eritrea/,read,seen,seen,seen,seen
+ETHIOPIA,https://data.unicef.org/resources/crvs/ethiopia/,https://data.unicef.org/crvs/ethiopia/,read,seen,seen,seen,
+GABON,https://data.unicef.org/resources/crvs/gabon/,https://data.unicef.org/crvs/gabon/,read,seen,seen,seen,
+GAMBIA,https://data.unicef.org/resources/crvs/gambia/,https://data.unicef.org/crvs/gambia/,read,seen,seen,seen,seen
+GHANA,https://data.unicef.org/resources/crvs/ghana/,https://data.unicef.org/crvs/ghana/,read,seen,seen,seen,seen
+GUINEA,https://data.unicef.org/resources/crvs/guinea/,https://data.unicef.org/crvs/guinea/,read,seen,seen,seen,
+GUINEA-BISSAU,https://data.unicef.org/resources/crvs/guinea-bissau/,https://data.unicef.org/crvs/guinea-bissau/,read,seen,seen,seen,
+KENYA,https://data.unicef.org/resources/crvs/kenya/,https://data.unicef.org/crvs/kenya/,read,,,,
+LESOTHO,https://data.unicef.org/resources/crvs/lesotho/,https://data.unicef.org/crvs/lesotho/,read,seen,seen,seen,
+LIBERIA,https://data.unicef.org/resources/crvs/liberia/,https://data.unicef.org/crvs/liberia/,read,seen,seen,seen,seen
+MADAGASCAR,https://data.unicef.org/resources/crvs/madagascar/,https://data.unicef.org/crvs/madagascar/,read,seen,seen,seen,seen
+MALAWI,https://data.unicef.org/resources/crvs/malawi/,https://data.unicef.org/crvs/malawi/,read,,,,
+MALI,https://data.unicef.org/resources/crvs/mali/,https://data.unicef.org/crvs/mali/,read,seen,seen,seen,seen
+MAURITANIA,https://data.unicef.org/resources/crvs/mauritania/,https://data.unicef.org/crvs/mauritania/,read,seen,seen,seen,seen
+MOZAMBIQUE,https://data.unicef.org/resources/crvs/mozambique/,https://data.unicef.org/crvs/mozambique/,read,seen,seen,seen,
+NAMIBIA,https://data.unicef.org/resources/crvs/namibia/,https://data.unicef.org/crvs/namibia/,read,seen,seen,seen,seen
+NIGER,https://data.unicef.org/resources/crvs/niger/,https://data.unicef.org/crvs/niger/,read,seen,seen,,
+NIGERIA,https://data.unicef.org/resources/crvs/nigeria/,https://data.unicef.org/crvs/nigeria/,read,seen,seen,seen,seen
+RWANDA,https://data.unicef.org/resources/crvs/rwanda/,https://data.unicef.org/crvs/rwanda/,read,,,,
+SAO TOME AND PRINCIPE,https://data.unicef.org/resources/crvs/sao-tome-principe/,https://data.unicef.org/crvs/sao-tome-principe/,read,seen,seen,seen,
+SENEGAL,https://data.unicef.org/resources/crvs/senegal/,https://data.unicef.org/crvs/senegal/,read,seen,seen,seen,seen
+SIERRA LEONE,https://data.unicef.org/resources/crvs/sierra-leone/,https://data.unicef.org/crvs/sierra-leone/,read,,,,
+SOMALIA,https://data.unicef.org/resources/crvs/somalia/,https://data.unicef.org/crvs/somalia/,read,seen,seen,seen,seen
+SOUTH AFRICA,https://data.unicef.org/resources/crvs/south-africa/,https://data.unicef.org/crvs/south-africa/,read,seen,seen,seen,seen
+SUDAN,https://data.unicef.org/resources/crvs/sudan/,https://data.unicef.org/crvs/sudan/,read,seen,seen,seen,seen
+SWAZILAND,https://data.unicef.org/resources/crvs/swaziland/,https://data.unicef.org/crvs/swaziland/,read,seen,seen,seen,seen
+TOGO,https://data.unicef.org/resources/crvs/togo/,https://data.unicef.org/crvs/togo/,read,,,,
+UGANDA,https://data.unicef.org/resources/crvs/uganda/,https://data.unicef.org/crvs/uganda/,read,seen,seen,seen,seen
+UNITED REPUBLIC OF TANZANIA,https://data.unicef.org/resources/crvs/united-republic-tanzania/,https://data.unicef.org/crvs/united-republic-tanzania/,read,seen,seen,seen,seen
+ZAMBIA,https://data.unicef.org/resources/crvs/zambia/,https://data.unicef.org/crvs/zambia/,read,seen,seen,seen,seen
+ZIMBABWE,https://data.unicef.org/resources/crvs/zimbabwe/,https://data.unicef.org/crvs/zimbabwe/,read,seen,seen,seen,seen
