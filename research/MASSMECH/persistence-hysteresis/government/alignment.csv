@@ -1,0 +1,49 @@
+rows,sample,stage,outcome,n,n_up,n_retained,median,systems
+post,first,primary,after,21,11,13,0.16300318326,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SVN SWZ URY
+post,first,secondary,after,21,11,13,1.7131649609,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SVN SWZ URY
+post,first,tertiary,after,21,14,14,3.1584757475,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SVN SWZ URY
+post,first,all,after,21,13,14,3.0553148851,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SVN SWZ URY
+post,continued,primary,after,13,5,7,-4.3521248901,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL SVN
+post,continued,secondary,after,13,6,6,-5.3078488679,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL SVN
+post,continued,tertiary,after,13,6,6,-6.5408445907,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL SVN
+post,continued,all,after,13,7,8,1.6063983227,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL SVN
+post,recovered,primary,after,6,6,6,16.692456562,CRI DNK ISR LVA SVK SWZ
+post,recovered,secondary,after,6,4,6,6.9109601953,CRI DNK ISR LVA SVK SWZ
+post,recovered,tertiary,after,6,6,6,13.864345232,CRI DNK ISR LVA SVK SWZ
+post,recovered,all,after,6,5,5,8.6312656798,CRI DNK ISR LVA SVK SWZ
+during_and_post,first,primary,during,19,13,14,4.7278246139,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,primary,after,19,11,13,1.1398641744,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,primary,end,19,13,14,4.0686157561,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,secondary,during,19,9,12,-0.046529783413,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,secondary,after,19,11,13,1.7631582835,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,secondary,end,19,9,11,-1.8682528835,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,tertiary,during,19,12,14,8.3108899577,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,tertiary,after,19,13,13,5.7468726781,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,tertiary,end,19,12,12,8.7661147717,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,all,during,19,12,13,7.3423366055,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,all,after,19,13,14,4.4581042732,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,first,all,end,19,13,16,1.8652804231,ARG CRI CYP DNK ESP GBR GHA GTM IRL ISL ISR LTU LVA MEX MYS NOR PHL SVK SWZ
+during_and_post,continued,primary,during,12,10,10,4.9209387436,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,primary,after,12,5,7,-3.854785196,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,primary,end,12,7,8,2.2945857039,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,secondary,during,12,6,8,2.0185479105,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,secondary,after,12,6,6,-1.7973419535,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,secondary,end,12,4,6,-4.9618495436,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,tertiary,during,12,8,9,9.272834749,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,tertiary,after,12,6,6,-2.1231456719,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,tertiary,end,12,7,7,5.8830189515,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,all,during,12,8,9,4.8604897144,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,all,after,12,7,8,2.2271554613,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,continued,all,end,12,9,9,2.9353204057,ARG CYP ESP GBR GHA IRL ISL LTU MEX MYS NOR PHL
+during_and_post,recovered,primary,during,6,3,4,3.3871683589,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,primary,after,6,6,6,16.692456562,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,primary,end,6,6,6,27.327550461,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,secondary,during,6,3,4,3.5175587537,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,secondary,after,6,4,6,6.9109601953,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,secondary,end,6,4,4,8.1511590667,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,tertiary,during,6,3,4,2.5532391245,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,tertiary,after,6,6,6,13.864345232,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,tertiary,end,6,4,4,15.176707081,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,all,during,6,4,4,9.075530051,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,all,after,6,5,5,8.6312656798,CRI DNK ISR LVA SVK SWZ
+during_and_post,recovered,all,end,6,4,6,9.0679026592,CRI DNK ISR LVA SVK SWZ

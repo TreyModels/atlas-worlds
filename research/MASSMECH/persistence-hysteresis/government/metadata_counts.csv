@@ -1,0 +1,17 @@
+INDICATOR_ID,TYPE,METADATA,n
+X.PPPCONST.1.FSGOV,Data Status:Data reporting,,2370
+X.PPPCONST.1.FSGOV,Source:Data sources,Country's submission to UIS SFE Questionnaire B,1184
+X.PPPCONST.1.FSGOV,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection,978
+X.PPPCONST.1.FSGOV,Source:Data sources,,208
+X.PPPCONST.2T3.FSGOV,Data Status:Data reporting,,2364
+X.PPPCONST.2T3.FSGOV,Source:Data sources,Country's submission to UIS SFE Questionnaire B,1168
+X.PPPCONST.2T3.FSGOV,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection,988
+X.PPPCONST.2T3.FSGOV,Source:Data sources,,208
+X.PPPCONST.5T8.FSGOV,Data Status:Data reporting,,2567
+X.PPPCONST.5T8.FSGOV,Source:Data sources,Country's submission to UIS SFE Questionnaire B,1238
+X.PPPCONST.5T8.FSGOV,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection,1068
+X.PPPCONST.5T8.FSGOV,Source:Data sources,,261
+X.PPPCONST.FSGOV,Data Status:Data reporting,,3125
+X.PPPCONST.FSGOV,Source:Data sources,Country's submission to UIS SFE Questionnaire B,1722
+X.PPPCONST.FSGOV,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection,1106
+X.PPPCONST.FSGOV,Source:Data sources,,297

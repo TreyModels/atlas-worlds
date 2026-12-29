@@ -1,0 +1,10 @@
+outcome,definition,stage,rule,denom,check,window,eligible,n,missing,positive,tie,negative,contraction_5,exact_minus5,retain_ge95,retain_gt95,median,bound_low,bound_high,share,ci_low,ci_high,test_n,p,holm_reserved,holm
+government,monthly_primary,primary,main,level,first,after,14,6,8,6,0,0,0,0,6,6,10.856883726,0.42857142857,1,1,0.54074187356,1,6,,1,
+government,monthly_secondary,secondary,main,level,first,after,26,13,13,5,0,8,3,0,10,10,-1.5521090806,0.38461538462,0.88461538462,0.76923076923,0.46186846077,0.94961892651,13,0.09228515625,0.73828125,0.73828125
+government,monthly_tertiary,tertiary,main,level,first,after,14,7,7,5,0,2,2,0,5,5,3.1421614466,0.35714285714,0.85714285714,0.71428571429,0.29042086374,0.96330743382,7,,1,
+household,monthly_primary,primary,main,level,first,after,14,5,9,3,0,2,2,0,3,3,0.26640237448,0.21428571429,0.85714285714,0.6,0.14663279963,0.94725504947,5,,1,
+household,monthly_secondary,secondary,main,level,first,after,26,11,15,10,0,1,1,0,10,10,4.883514144,0.38461538462,0.96153846154,0.90909090909,0.58722008301,0.99770102779,11,0.01171875,0.10546875,0.10546875
+household,monthly_tertiary,tertiary,main,level,first,after,14,8,6,5,0,3,2,0,6,6,4.6926699951,0.42857142857,0.85714285714,0.75,0.34914420559,0.96814597375,8,,1,
+student,monthly_primary,primary,main,level,first,after,14,4,10,3,0,1,1,0,3,3,15.640298156,0.21428571429,0.92857142857,0.75,0.19412044968,0.99369053679,4,,1,
+student,monthly_secondary,secondary,main,level,first,after,26,3,23,1,0,2,2,0,1,1,-17.92885481,0.038461538462,0.92307692308,0.33333333333,0.0084037586596,0.90570067595,3,,1,
+student,monthly_tertiary,tertiary,main,level,first,after,14,2,12,0,0,2,1,0,1,1,-18.817739986,0.071428571429,0.92857142857,0.5,0.012579117093,0.98742088291,2,,1,
