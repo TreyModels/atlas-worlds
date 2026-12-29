@@ -1,0 +1,21 @@
+{
+  "schema_version": "ai-research-writing/paper-state-v1",
+  "mode": "major-revision",
+  "stage": "working-paper",
+  "target_venue": "Comparative education working paper",
+  "main_tex": "main.tex",
+  "bibliography": "main.tex",
+  "required_artifacts": [
+    "main.pdf",
+    "figures/07-recovery.pdf",
+    "checks/audit.py"
+  ],
+  "blockers": [],
+  "build": {
+    "status": "compiled",
+    "command": "tectonic --only-cached main.tex",
+    "pdf": "main.pdf",
+    "sha256": "856a8adb386c652684cef971f08c6d63028bc23e58ec5f0d9c5b2930643dde6b",
+    "pages": 42
+  }
+}

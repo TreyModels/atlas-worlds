@@ -1,0 +1,884 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=16pt,headsep=9mm]{geometry}
+\usepackage{fontspec,amsmath,booktabs,tabularx,graphicx,xcolor,fancyhdr,needspace,placeins}
+\usepackage[unicode,hidelinks]{hyperref}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=0.94]
+\definecolor{ink}{HTML}{162E42}
+\definecolor{accent}{HTML}{12665E}
+\definecolor{muted}{HTML}{4D6270}
+\definecolor{linegray}{HTML}{C7D3D9}
+\hypersetup{pdftitle={In Search of the Surplus Motor},pdfauthor={Trey Menefee},bookmarksopen=false}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8}{10}\selectfont\color{muted}IN SEARCH OF THE SURPLUS MOTOR}
+\fancyhead[R]{\sffamily\fontsize{8}{10}\selectfont\color{muted}TREY MENEFEE}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.25pt}
+\setlength{\parskip}{4.7pt plus 1pt minus .7pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.4em}
+\setlength{\textfloatsep}{14pt plus 3pt minus 3pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{.94}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.65}
+\widowpenalty=9000\clubpenalty=9000\raggedbottom
+\newcommand{\major}[1]{\par\Needspace{6\baselineskip}\vspace{7pt}\phantomsection\addcontentsline{toc}{section}{#1}{\raggedright\sffamily\bfseries\color{ink}\fontsize{16}{19}\selectfont #1\par}\nobreak}
+\newcommand{\minor}[1]{\par\Needspace{4\baselineskip}\vspace{4pt}\phantomsection\addcontentsline{toc}{subsection}{#1}{\raggedright\sffamily\bfseries\color{accent}\fontsize{11.5}{14}\selectfont #1\par}\nobreak}
+\newcommand{\plotwidth}{\linewidth}
+\newcommand{\plate}[4]{\begin{figure}[!htbp]\centering
+\includegraphics[width=\plotwidth]{figures/#1.pdf}\par\vspace{4pt}
+\begin{minipage}{\linewidth}\raggedright\fontsize{9.3}{11.6}\selectfont
+{\sffamily\bfseries\color{accent}Figure #2.}\enspace\textbf{#3} #4\end{minipage}\end{figure}}
+\newcommand{\sourceentry}[1]{\par\hangindent=1.25em\hangafter=1 #1\par}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\color{accent}\fontsize{9}{12}\selectfont COMPARATIVE EDUCATION\hfill WORKING PAPER\quad /\quad DECEMBER 2026\par}
+{\color{accent}\rule{\linewidth}{1.1pt}}\par
+\vspace{8pt}
+{\fontsize{26}{31}\selectfont\bfseries\color{ink}In Search of the Surplus Motor\par}
+{\sffamily\fontsize{13}{17}\selectfont\color{muted}What started mass schooling, what sustained it, and who gained?\par}
+\vspace{3pt}
+{\sffamily\bfseries Trey Menefee\par}
+\vspace{7pt}
+
+
+\minor{Abstract}\begingroup\fontsize{10.3}{13.2}\selectfont
+
+Would educating one generation help pay for the education of the next? I proposed that families would keep children in school to improve their prospects of employment, that firms would put their skills to productive use, and that governments would spend part of the resulting tax revenue on schools. I examine how much of this proposed cycle can be traced in international records. In 67 of the 69 systems for which I could date sustained growth in girls’ enrolment at all three levels, primary expansion came first, followed by secondary and then tertiary expansion. The order tells us little about who initiated the process. Once schools were in place, an increase in the number reaching the final primary grade helped predict lower-secondary enrolment the following year. It gave little guidance over longer periods. Local openings and fee changes help explain why some families continued. I could not trace the additional revenue attributable to one cohort’s schooling through to expenditure on the next. I then introduced known relationships into the country data. When I assigned every country a 5\% gain in income per person for a ten-point rise in secondary enrolment, the pooled model detected it in 9,999 of 10,000 simulations. With opposing regional responses it flagged eight of 10,000. In the observed data, the association between tax receipts as a share of GDP and subsequent lower-secondary completion varied by initial income. Evidence that opposing responses generally account for weak national associations remains limited.
+
+\par\endgroup
+
+\major{Starting a system and sustaining its expansion}
+
+If a government builds a secondary school this year, where will it find the money to build the next one? It can draw on revenue it already collects, borrow, charge fees or wait for a further increase in public revenue. I was interested in a particular possibility. By the time the children attending the first school had gone to work, would their education have contributed enough to the national income, and enough of that income have reached the treasury, to help educate their children?
+
+I proposed a three-way “surplus motor” in a manuscript on the Philippines (Menefee, undated). A family keeps a child in school because a qualification opens better jobs. Firms hire graduates and use what they learned to produce more. If the government collects tax on that additional production and spends some of the proceeds on schools, another cohort can attend. That last decision closes the proposed cycle. A family can still benefit from a diploma that keeps a job open to applicants even when employers create no additional jobs or the treasury receives no additional revenue.
+
+Which countries appear to have caught up depends on the level of schooling one follows. I divided systems into income thirds in 1950, then formed new groups in 1980. For each period I used starting GDP per person and the historical enrolment ratios for both sexes. Between 1950 and 1980, mean primary enrolment rose by 26.5 percentage points in the poorer group and 7.1 in the richer one. At secondary level the gains were 21.5 and 46.5 points. Between 1980 and 2010 secondary enrolment rose by 31.1 points in the poorest third, 39.1 in the middle third and 24.3 in the richest. At tertiary level the richest third gained 40.9 points and the poorest 7.5. The comparisons require Maddison Project income at the start and Lee and Lee enrolment at both dates. The first comparison covers 104 systems and the second 106, with 35 in each extreme group in 1950 and 35 and 36 in 1980.
+
+The Philippines manuscript distinguished three values of a diploma. A graduate who learns to read a technical drawing can use that skill at work. That is its human-capital value. When applicants compete for a fixed number of vacancies, the qualification can also improve a graduate’s position relative to other applicants. The third value arises when an employer requires the diploma before it will consider an application. I call that minimum a relational floor. Even if most applicants have the diploma and the wage premium falls, a family whose child is considering leaving school still has reason to ask which jobs would remain open.
+
+I follow these decisions at three points in a system’s history. Who committed resources when schooling still reached a minority? Once a substantial share of children reached the end of primary school, what changed the chance that they would continue? What happened when systems approached universal completion? Family costs, hiring rules and public budgets provide different ways of answering these questions. For example, a new credential requirement might affect who could apply for an existing vacancy, while contributing little to growth in the total number of jobs.
+
+To test the proposed mechanism, I follow the comparison as far as the records allow. An appropriation dates a government decision. A forecast tests whether primary intake adds information about later secondary rolls. A change in the price of an available place can reveal a family’s response. Each comparison addresses a different part of the account.
+
+\major{Why countries built schools}
+
+Comparative education has a long history of asking why widely different societies adopted much the same institution. Boli, Ramirez, and Meyer (1985) asked why the individual child became the object of a universal educational obligation. Ramirez and Boli (1987) traced that obligation to the formation of national states. One implication is that schooling can expand well ahead of local demand for qualified workers. A government may accept responsibility for educating every child while its economy still offers few jobs requiring a diploma. It can declare that responsibility years before a village acquires a school. An enrolment series records the village much later than a history of legislation records the declaration.
+
+Two historical comparisons show why the period matters. Benavot and Riddle (1988) assembled primary enrolment estimates for 126 nations and colonies between 1870 and 1940. Before the Second World War, expansion was uneven and local social, political, and religious conditions mattered considerably. Following more than 120 countries through 1980, Meyer, Ramirez, and Soysal (1992) found a marked postwar acceleration and modest explanatory power for domestic modernization. The same institution could travel internationally while depending for its early reach on who was willing to supply a building, pay a teacher, and send a child. Both findings bear directly on a comparison that spans decolonization and the postwar expansion of national school systems. Paglayan (2024, chapter 1, figure 1.3) already compares the worldwide trajectories at all three levels using Lee and Lee, and counts just nine countries with non-extrapolated observations before 1870. The comparison I add asks a different historical question. Among systems at much the same point in secondary or tertiary expansion, with much the same recent pace, was enrolment at the preceding level higher in the system that next reached 50\% and stayed at or above it five years later?
+
+Who paid depended in part on who had political voice. Lindert (2004) asks when taxpayers came to subsidize the schooling of other people’s children. Ansell and Lindvall (2013) distinguish three decisions that a single budget series can conceal. A state could centralize authority, secularize instruction, or subsidize a religious provider. Political and religious coalitions differed across those decisions. Paglayan (2021, 2022, 2026) shows why histories beginning with democratization miss much of the institution they seek to explain. Rulers sometimes had reason to extend primary schooling to populations whose political demands they wished to contain. Aghion, Jaravel, Persson, and Rouzet (2019) identify a further incentive in external military rivalry. All are reasons to find government money before mass enrolment. Only some require officials to expect a fiscal dividend from educating a child.
+
+The category of employer also contains people with opposing interests. Galor and Moav (2006) describe industrial capitalists who gain from a more educated workforce and therefore have reason to support public schooling. Galor, Moav, and Vollrath (2009) argue that concentrated landownership could delay such provision when landowners had less to gain from workers’ education. A national average can combine an industrial employer seeking a trained recruit, a landowner concerned about losing labour, and a small enterprise willing to hire a teenager immediately. A count of firms reporting a skills shortage captures little of their relative influence on an education budget.
+
+The historical evidence outside western Europe makes it particularly hard to identify the state with the provider. In colonial sub-Saharan Africa, Frankema (2012) finds that mission schooling often expanded through the work of African converts where families wanted schools. Government accounts captured little of the work involved. In British India, Chaudhary (2009) finds fewer privately managed primary schools in districts with greater caste and religious diversity. Comparing Brazil, Russia, India, and China around 1910, Chaudhary et al. (2012) show how local political voice and the interests of elites shaped large differences within countries that all had low average provision. To a historian following the central appropriation, an African teacher’s work may disappear. To one following a colonial department’s total expenditure, a shift in spending from primary to secondary institutions may look like greater support for elementary schooling.
+
+At secondary level it was often necessary to persuade people who already had a primary school to pay for something quite different. Goldin and Katz (1999) find that high private returns to American high school coexisted with pronounced differences in which communities built one. Wealth, its distribution, and the stability of a community helped explain where expansion came early. Frankema (2009) documents a different contrast in twentieth-century Latin America. Primary enrolment rose rapidly, progression through the grades lagged, and public spending continued to favour tertiary education disproportionately.
+
+\major{From a place in school to a place in society}
+
+Families might value more schooling even if the tasks performed in the economy scarcely changed. For Spence (1973), education can help an employer infer differences among applicants whose productivity is difficult to observe. Collins (1971) asks instead whose cultural standards come to govern entry to occupations. Dore (1976), comparing Britain, Japan, Sri Lanka, and Kenya, describes what can happen once formal qualifications become a routine means of recruitment. A family may then need another certificate to compete for a job an earlier generation entered with fewer years of school. All three accounts can produce rising enrolment and a wage premium. They disagree over whether employers gain better information, a group secures privileged access, or competition obliges applicants to spend longer qualifying for much the same work.
+
+A government and a family can consequently disagree about what the next school is for. In Tanzania, Nyerere (1967) argued that primary education should prepare children for a livelihood and responsibilities in their communities, since most would leave before secondary school. From the pupil’s perspective, an accessible secondary school could change precisely that calculation. In the Dominican Republic, Jensen (2010) found that eighth-grade boys underestimated the earnings associated with secondary schooling. Giving students information about measured earnings changed how long they stayed. In rural Afghanistan, Burde and Linden (2013) found that placing a school in a village raised enrolment for boys and girls and eliminated the enrolment gap between them in the study sample. A family described as having little demand for education may face a long journey, a poorly understood return, or a next level that is effectively closed.
+
+The final few points of participation pose a further problem. Raftery and Hout (1993) argued from Irish evidence that privileged families can absorb expanding opportunities until participation at a level approaches saturation for their own children. Lucas (2001) showed how distinctions among courses and tracks can preserve advantage even where transition to the next level is nearly universal. The modern UIS completion rate records whether young people finished the final grade of a level. It cannot establish that the last pupils admitted took courses that qualified them for the same occupations or universities as earlier entrants.
+
+This distinction becomes especially important in higher education. Trow (1973) described elite, mass, and universal access as institutional transitions that alter admissions, teaching, and purposes. The 50\% threshold used here dates a change in enrolment volume. It does not date all those institutional changes. Schofer and Meyer (2005) explain the postwar worldwide expansion of universities partly through the growing authority of scientific knowledge and the international legitimacy of higher education. Marginson (2016) locates a continuing source of demand in families seeking to maintain or improve their position. His earlier comparison of East Asian systems identifies a concrete way that demand can become enrolment: public authorities shape the institutions and examinations while households finance an appreciable part of participation (Marginson, 2011). These explanations can coexist. They predict different responses if families face higher fees, a university opens nearby, or access to a desirable occupation begins to depend on a degree.
+
+\major{What a comparative history can distinguish}
+
+Consider a manufacturing firm deciding whether to locate in a district where adolescents can leave school after grade nine. If its jobs require a secondary diploma, their arrival may give families a reason to keep a child in school. If the firm hires at grade nine, it increases what the family gives up by keeping the child in class. Both developments count as growth in formal employment. They predict opposite changes in upper-secondary participation. The same distinction applies to the state. A government may expect a fiscal return, value political order, or regard a national school system as an obligation of statehood. A budget appropriation is consistent with all three.
+
+Lee and Lee (2016) reconstruct primary, secondary and tertiary enrolment every five years from 1820 to 2010 for 111 systems. The ratio relates pupils enrolled at a level to the population of the relevant school ages. Their historical series adjusts for grade repetition. A value of 50 means an adjusted volume of 50 pupils per 100 people of the relevant ages. It does not establish that half the children completed the level. I use the published ratios without imposing a new cap. I date growth from a fifteen-year gain of at least ten points with a rise at every five-year observation. Separately, I date a sustained crossing when the ratio rises from below a threshold to at least that threshold and remains there five years later. A system already above it at the first observation has no dateable crossing. I use 20\% for early participation, 50\% for mass participation, and 80\% or 90\% for later stages.
+
+The evidentiary basis of the reconstruction changes over time. Of the 111 primary values assigned to 1820, only two have a named source in the chart for that cell. By 1950, 105 of the 111 secondary cells have one. Even a named source may be a retrospective compilation. I therefore distinguish the appearance of a regular sequence in the reconstruction from an estimate of what a dated reform changed. The latter requires credible observations on both sides of the event and some account of what would otherwise have happened.
+
+Three comparisons supply most of the evidence. First, I compare systems approaching the same enrolment threshold in the same year, using their prior level and pace of change to find cases that were similarly placed. Second, I use UNESCO Institute for Statistics series to ask whether a change at one level preceded change at the next within the same system. Third, I examine local reforms that changed the price or availability of schooling for identifiable groups. A voucher lottery compares families offered assistance with other applicants. How far the comparison extends depends in part on which applicants the researchers could reach. A national series can establish how widely a sequence recurred. I use each design to answer the question for which it supplies a comparison. The national data observe a school place more readily than the teaching a pupil received in it. They are therefore better suited to a history of access and progression than to a history of learning.
+
+Levine and Renelt (1992) showed how sensitive cross-country growth relationships could be to the choice of controls. Sala-i-Martin (1997) examined the distribution of coefficients across nearly two million regressions. Simonsohn, Simmons, and Nelson (2020) explain why related specifications need to be interpreted together.
+
+I began by asking whether countries with a common history or similar economic conditions also shared a relationship between schooling and development. Two searches recorded 95,712,009 regression fits. Most used the same national histories repeatedly, changing the countries grouped together. I compared the frequency with which an association appeared in those groups with its frequency when I reassigned countries at random. A relationship common to all countries could appear just as often after reassignment. I return to this possibility below by giving every country the same gain from schooling and repeating the comparison.
+
+From that search and the historical comparisons I selected 28 substantive leads about origins, progression, and economic or demographic consequences. The replication index records which could be tested and which lacked the necessary measures. I chose the sixteen macroeconomic comparisons in Table A3 after seeing the wider panel. For the forecasts I specified how to score held-out systems before computing the scores, using series already examined in the project.
+
+\major{The historical geography of expansion}
+
+\plate{01-history}{1}{The spread of enrolment across three levels, 1950–2010.}{Each line follows the median adjusted enrolment ratio for the systems in one region at five-year intervals. The same 111 systems contribute at every date and level. Parentheses give regional counts. Shading covers the middle half of systems in regions with at least five. The 111-system Lee–Lee reconstruction includes two systems in Northern America and three in Oceania. In Northern America the primary dip in 1965 includes Canada at 69\%, and the 1975 dip the United States at 72\%. From 1995 to 2000 tertiary enrolment fell from 91\% to 59\% in Canada and 81\% to 68\% in the United States. In Oceania the primary median fell from 94\% in 1955 to 77\% in 1960 and was 78\% in 1965. These are features of the reconstructed country series. The source chart does not assign them a common cause.}
+
+Median secondary enrolment across the 111 systems in Table A1 rose from 4\% to 82\% over sixty years. Figure 1 puts the secondary transition alongside primary and tertiary enrolment in each region. The differences within Asia alone were considerable. In the six Southern Asian systems, the median was about 9\% in 1950, close to the Eastern Asian median. By 1980 the two medians were 17\% and 69\%. Latin America and the Caribbean occupied an intermediate position in 1980 and reached a median above 80\% by 2010. Sub-Saharan Africa also saw sustained expansion from an exceptionally low starting point. Its 2010 median was close to the median for the entire sample thirty years earlier.
+
+The timing places a limit on what international targets could have initiated. Of the dateable crossings of 50\% enrolment for both sexes combined, 95 of 103 at primary level and 50 of 79 at secondary level occurred before the 1990 Jomtien conference. Only three of 29 tertiary crossings occurred that early. These counts leave room for the later agreements to influence finance, accelerate completion, or change who was entitled to attend. Jomtien dates a particular set of international targets. The nineteenth-century diffusion of national school systems and the post-1945 institutional changes described by Meyer, Ramirez, and Soysal (1992) occurred much earlier. Chabbott (2003) traces the international organizations and education professionals who had already made universal education a common development objective by the time the delegates met. The crossing dates put most observed primary and secondary transitions past 50\% by Jomtien. The same historical claim would be difficult to sustain for higher education.
+
+The later agreements permit a more direct comparison with the pace of completion. In the 164 systems with UIS modelled primary completion at all three dates (1996, 2000 and 2004), completion rose by an average of 0.47 percentage points per year in 1996–2000 and 0.61 in 2000–04, around the time of Dakar and the Millennium Development Goals. Moving the dividing date to 1999 produced almost the same acceleration. Around the adoption of the Sustainable Development Goals in 2015, average gains in primary, lower-secondary, and upper-secondary completion continued through 2019 at slightly slower rates than in the preceding four years. The timing is consistent with an international contribution to an ongoing effort around 2000.
+
+McArthur and Rasmussen (2018) also found faster primary completion during the Millennium Development Goal period. Changes in financing, population and national policy over the same years make the contribution of the international agreement difficult to isolate.
+
+\FloatBarrier
+
+\major{Who can be seen at the start of expansion?}
+
+Paglayan (2021) dates the first central funding of primary schools in European, Latin American and Caribbean histories. Eighteen systems have both a funding date and a five-year interval in which enrolment crossed 20\%. Funding came before that interval in 17. Greece was the exception. Fourteen of the 18 are in Latin America and the Caribbean. Of the other 15 policy histories examined, seven were already above 20\% at the first observation, six lacked a funding date, and two historical territories could not be joined.
+
+How many of those dates have documentary support? Seven of the 18 have a named enrolment source immediately before the crossing, at the crossing and five years later. Funding came first in all seven. Searching farther back for a sourced value below 20\%, and forward for two sourced values in the same run above 20\%, gives ten clearly ordered cases in total. Portugal’s funding date falls inside its wider interval. Seven histories lose a bound, including Greece. Nine of the ten clear cases are in Latin America and the Caribbean, and the tenth is Finland. Bolivia authorized funding in 1826 and crossed 20\% between 1905 and 1910. The date tells us when officials accepted a financial obligation. It gives no measure of the sums spent in the intervening decades (Table A5).
+
+Did the first central appropriation accelerate expansion? Nine newly funded systems could be paired with a system in the same broad region whose central government had yet to fund schools by the end of the comparison. Each pair began within five points in both primary enrolment and its preceding five-year gain. Five of the nine newly funded systems subsequently gained more. The median advantage was 0.02 percentage points in cumulative primary enrolment gain over the decade. Widening the allowable differences from five to ten points supplied eleven matches and left the median at 0.02. Only five distinct controls supplied the original nine matches. None of the nine selected pairs had named historical sources at all six observations used to establish their starting trajectories and later outcomes. Some of the enrolment changes in the comparison therefore depend on historical reconstruction. The ten years begin at the last five-year observation strictly before the appropriation. Newly funded systems therefore contribute between five and nine years under the new funding arrangement.
+
+Historical cases help recover the reasons officials gave and the costs they allocated. In Japan, the 1872 national plan expected districts to draw on local taxes, donations, and parental fees. Families were expected to supply a substantial share of the revenue (Ministry of Education, Japan, n.d.). Ordinary elementary tuition was generally abolished under the 1900 order, by which time attendance was already rising (Ministry of Education, Japan, 1999). In Chile, archival evidence and the distribution of new public provision after the civil war of 1859 support a political explanation. The central government expanded primary schooling in rebel provinces and its officials explicitly valued the teaching of obedience (Paglayan, 2022).
+
+A second series illustrates the uncertainty in the dates. Paglayan (2022, online appendix, figure A6 and table A1) uses the population aged 5–14 as its denominator. In Chile her series remains below 20\% into 1890, after the 1860 appropriation. In Peru it is still below 20\% at the beginning of the prewar decade in 1922, long after the 1862 appropriation and the 1900–05 Lee–Lee bracket. The published plots cover selected periods around civil wars. They document later observations and cannot establish first crossings throughout all 18 histories.
+
+Could the records date household or employer decisions around the point when a secondary qualification first became available to a substantial minority? I examined the five years ending at the last observation below 20\% secondary enrolment in 108 systems. Only one history had earnings for employees with both intermediate and basic education in the same survey. None had a survey asking firms about an inadequately educated workforce in that period. By the time these comparable measures become common, most systems already have secondary schools.
+
+I could date the 20\% primary enrolment crossing in 98 systems, but only 18 had a usable funding date. The following bounds use the broader dating rule under which 17 of those 18 funded schools before the crossing. If none of the other 80 governments funded schools before the crossing, the share would be 17\%. If all 80 did, it would be 99\%. A separate comparison asks whether girls’ primary enrolment began to rise before fertility began to fall. I counted a fertility decline when period fertility fell at each five-year observation and by at least half a birth per woman over fifteen years (Human Fertility Database, 2026, and UN World Population Prospects, 2024, via Our World in Data). I searched once from 1820 and again from 1950. Both searches yielded dates for both changes in 35 systems. Starting in 1820 put schooling first in 33. Starting in 1950 put schooling first in twelve, fertility first in nineteen and both in the same five-year interval in four.
+
+\major{How expansion spread from one level to the next}
+
+\minor{The order of expansion}
+
+I date the start of sustained growth at the beginning of the first fifteen-year period in which girls’ enrolment rose at every five-year observation and gained at least ten percentage points in total. A first qualifying spell is dateable only when the preceding five-year start could also be evaluated and did not qualify. Of 69 systems with dated starts at all three levels, 67 followed the primary, secondary, tertiary sequence. Including systems with only two relevant dates gives much the same result. Primary preceded secondary in 95 of 97 systems. The Gambia reversed the order and Haiti tied. Secondary preceded tertiary in 75 of 77. El Salvador reversed the order and the Philippines tied. In only 43 of the 69 systems were both successive starts more than fifteen years apart. Many systems began expanding the next level while the previous one was still gaining pupils.
+
+The full search leaves 42 of 111 systems outside the three-stage count. Thirty-six have two dateable starts, five have one and one has none. The rule cannot date a spell already under way at the first usable window. Requiring at least one named source during each of the three original spells leaves 35 systems, all in order. Requiring named sources at all four observations for every spell leaves only one. Starting the search afresh in 1950 gives three dateable spells in eight systems. Only India follows the primary, secondary, tertiary sequence on that calendar. A later search can pick up a renewed rise in primary schooling after secondary expansion has begun. The strong ordering describes first qualifying spells in the full reconstruction.
+
+I first follow girls at both levels so that a broad primary base among boys cannot satisfy the prerequisite for girls’ secondary expansion. The reconstruction also supplies a series for both sexes together, allowing the same matching rule to be tested again. In all 79 systems where female secondary enrolment can be dated crossing 50\%, female primary enrolment had already reached at least 50\% at the preceding observation. Yet in 28, it was still below 90\%. In 34 of 35 comparable tertiary crossings, female secondary enrolment had reached at least 50\%, and in 21 it was still below 90\%. Nearly all the observed female secondary crossings occurred after 1950.
+
+A broad primary base, then, was common before mass secondary enrolment. Could it distinguish the places that crossed next? For 55 of the 79 female secondary crossings, a comparison system that had previously remained below 50\% could be found in the same calendar year, within five points of starting secondary enrolment and of its previous five-year gain, that did not sustain a crossing over the next two observations. The median difference in preceding primary enrolment was zero percentage points. Thirty distinct systems supplied the comparisons, some more than once. At tertiary level, the equivalent 23 comparisons yielded a nine-point median advantage in prior secondary enrolment for the systems that crossed. A large pool of potential entrants may become especially important where an institution admits only students who have already survived several earlier transitions. A comparison system can cross once and fall back at the next observation. Conditioning on the preceding secondary trajectory can also absorb an earlier contribution of primary expansion. The contrast measures the additional information in the size of primary schooling once that trajectory is known.
+
+For the nearest comparison I minimized the sum of squared differences in starting enrolment and in the previous five-year change at the level about to cross. Each difference had to be within five percentage points. I broke exact ties by country code. A comparison could briefly reach 50\% and fall back. The same comparison system could serve more than once.
+
+Girls’ primary enrolment before a secondary crossing exceeded that in the nearest comparison in 27 of 55 systems, fell below it in 26 and tied in two. With a median difference of zero, the countries about to cross had little advantage on this measure. Girls’ primary enrolment had already reached 90\% before 51 of the 79 dateable secondary crossings. That ceiling left limited room for differences between systems. The median advantage was 2.8 points against all eligible comparisons and 5.7 points in the 20 cases with comparators in the same region (Table A2).
+
+Changing the sex series changes which systems can be matched. In the both-sex reconstruction, all 79 dateable secondary crossings followed primary enrolment of at least 50\%. Among the 48 crossings with an eligible comparator, the nearest-comparison median advantage in primary enrolment was 3.8 points, rising to 4.7 against all eligible comparators. For tertiary expansion, all 29 dateable crossings followed secondary enrolment of at least 50\%. Among 22 matches, the corresponding preceding-level medians were 10.5 and 6.6 points. The recurring finding is the presence of a broad preceding level. The exact zero in the female secondary comparison depends on the series and choice of control.
+
+\plate{02-thresholds}{2}{Did the systems that crossed next have higher female enrolment ratios at the preceding level?}{Each circle represents one sustained crossing of 50\% female secondary or tertiary enrolment, compared with contemporaries within five points of its starting level and preceding five-year change. The horizontal axis shows the difference in female primary or secondary enrolment before the crossing. Diamonds are medians. The two rows for each stage use the same cases. The tertiary nearest-comparator difference of +50.3 points compares Poland with Costa Rica at the 1995 anchor.}
+
+Before a tertiary crossing, girls’ secondary enrolment exceeded that of the nearest comparison by a median of 9.0 points, and the average of all eligible comparisons by 10.4 points. Tightening the matching tolerance from five to three points left 17 crossings. The nearest-comparison median stayed at 9.0 points, but the median against all eligible comparisons fell to zero. Table A2 and the accompanying results file give the regional comparisons and the full set of tolerances.
+
+As a check on abrupt changes in the reconstruction, I repeated the worldwide matches after excluding a case or control with a five-year fall of at least 15 points at either level during the four observations used for matching and confirming a crossing. Among the 52 remaining secondary crossings, the median preceding-level difference was 0.0 points for the nearest comparison and 2.9 across all eligible controls. All 23 tertiary crossings retained a comparison, with medians of 9.0 and 10.4. The screen detects sharp declines regardless of whether they reflect an actual contraction or a change in measurement.
+
+\minor{From the last primary grade to lower secondary}
+
+To count pupils reaching the last grade of primary school, I multiplied the reported final-grade intake ratio by the number of children of the official age for that grade. Suppose two systems began with 100 entrants. Three years later one had 110 and the other still had 100. I asked how fast their lower-secondary rolls grew over the next three years. The estimated difference between their later growth factors was 6.3\%, or 3.7\% after accounting for changes in the age populations. If the second system’s secondary roll grew by 5\%, the adjusted estimate implies growth of about 8.9\% in the first (1.05 $\times$ 1.037 $-$ 1). These are national counts. Individual pupils cannot be followed between the two registers.
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table 1.}\enspace\textbf{Differences in later growth factors when earlier growth factors differ by 10\%}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedleft\arraybackslash}p{0.17\linewidth}>{\raggedleft\arraybackslash}p{0.15\linewidth}>{\raggedleft\arraybackslash}p{0.23\linewidth}@{}}\toprule
+\bfseries Earlier $\rightarrow$ later measure & \bfseries Systems / windows & \bfseries Anchor years & \bfseries Later factor difference [95\% interval] \\
+\midrule
+Final primary $\rightarrow$ lower secondary & 159 / 1,767 & 1989–2021 & 6.3\% [5.4, 7.2] \\
+With age adjustment & 159 / 1,767 & 1989–2021 & 3.7\% [2.5, 4.9] \\
+Asia & 41 / 494 & 1989–2021 & 7.1\% [5.5, 8.7] \\
+With age adjustment & 41 / 494 & 1989–2021 & 4.4\% [3.1, 5.6] \\
+Sub-Saharan Africa & 33 / 318 & 1998–2021 & 5.7\% [3.3, 8.2] \\
+With age adjustment & 33 / 318 & 1998–2021 & 5.2\% [2.8, 7.6] \\
+Latin America and the Caribbean & 34 / 379 & 1998–2021 & 4.4\% [1.9, 6.8] \\
+With age adjustment & 34 / 379 & 1998–2021 & 2.4\% [$-$0.1, 4.9] \\
+Upper secondary $\rightarrow$ tertiary & 139 / 1,823 & 1983–2021 & 2.8\% [1.6, 4.1] \\
+Secondary graduates $\rightarrow$ bachelor’s entrants & 43 / 213 & 2016–2021 & 0.6\% [$-$1.2, 2.4] \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont A growth factor is the count at the end divided by the count at the start. The first two rows combine all regions. Each age-adjusted estimate adds population changes at both levels on the same observations as the row above. Windows comprise adjoining three-year periods. Models adjust for prior outcome change, starting levels, system and year effects. Intervals are pointwise and clustered by system. Sources include UNESCO, Eurostat and OECD.
+\end{table}
+
+The 1,767 windows cover 159 systems, with middle dates from 1989 to 2021. Each contributes two to 21 windows, with a median of ten. Weighting each system equally reduces the unadjusted estimate to 5.1\% and the adjusted estimate to 3.0\% (95\% interval 1.4 to 4.5). Inclusion requires intake observations at both ends and the middle, even though the later intake observation lies beyond the date at which a ministry would have made a forecast. The demographic adjustment uses changes in both age populations in both periods and removes part of the variation used to construct intake itself. The estimates thus describe a sequence retrospectively.
+
+For the same 1.10 ratio of earlier intake growth factors, the adjusted difference in later enrolment growth factors is 4.4\% in Asia (95\% interval 3.1 to 5.6), 5.2\% in sub-Saharan Africa (2.8 to 7.6), and 2.4\% in Latin America and the Caribbean ($-$0.1 to 4.9). Frankema (2009) documented slow grade progression alongside a bias toward tertiary spending in Latin America. These regional estimates leave open how much of that history operated through repetition, selection or the distribution of places.
+
+In 772 windows from 97 systems, lower-secondary teacher growth factors differ by 6.2\% before age adjustment and 6.2\% after it (adjusted interval 1.3 to 11.4). Equal system weights give an adjusted staffing estimate of 4.6\% (0.3 to 9.1). Staff expanded alongside enrolment. These estimates do not establish whether the additional teachers kept pace with pupil demand.
+
+In five-year windows starting from 1990 through 2015, I selected the earliest eligible rise or stall in each system starting at 30\% to below 70\% gross secondary enrolment. A rise was a gain of at least ten percentage points and a stall a gain of at most two, including declines. I paired each rising system with the nearest available stalled system within five calendar years and five points of starting enrolment, without reusing a partner. Table A8 names the 17 pairs and their years. Twenty-nine of those 34 systems also contributed to Table 1. After I excluded those 29, the association between earlier primary intake and later secondary enrolment was 6.3\% in the remaining 130 systems. In separate comparisons, a year between windows gave 4.3\%, and disjoint periods gave 8.2\% across 82 systems. These three estimates omit age-population controls and their samples differ. Figure 3a holds both the population adjustment and the sample fixed.
+
+How large is this association if systems are compared at just one initial level of secondary enrolment? On the same 1,767 windows, the age-adjusted estimate falls from 3.71\% to 1.67\% when I hold fixed the roll three years before the anchor and omit its subsequent growth up to the anchor. Holding fixed the roll at the anchor instead gives 3.61\%. The positive sequence survives all three comparisons. The size attributed to earlier intake depends on where the comparison begins (Table A7).
+
+Did a larger number of secondary teachers already in place make it easier to absorb pupils from primary school? In 124 systems I compared the intake association across different starting numbers of lower-secondary teachers per person of official lower-secondary age. For a doubling of that staffing density, the estimated intake elasticity was 0.042 lower. The 95\% interval ran from 0.137 lower to 0.053 higher. The staffing records give little indication that systems with more teachers had a stronger response.
+
+\minor{How far ahead can a ministry plan?}
+
+I next moved the later three-year interval along the calendar, keeping the earlier interval fixed. Figure 3a compares the same 879 windows in 90 systems at each of three timings. For a 10\% larger growth factor in entry to the final primary grade, subsequent lower-secondary growth factors differed by 4.37\% when the intervals shared a year, 2.71\% at distinct endpoints and 1.27\% with a full intervening year. Removing secondary rolls from the model that filled missing primary intake gave 4.32\%, 2.66\% and 1.22\% on exactly the same records. The choice to include rolls in the intake model made little difference.
+
+Requiring a published intake value at every endpoint for all three timings left 540 windows in 72 systems. The corresponding differences were 4.08\%, 1.16\% and 0.06\%. With a full year between periods the 95\% interval was $-$1.65\% to +1.81\%. Both imputation models give the same estimates on these rows because they retain reported values. The wider sample changes which countries and years contribute. By the time the later period begins, some of the children who reached the last primary grade may already be on the secondary roll.
+
+How much would the intake figures have helped a ministry plan ahead? In year $t$ I used the existing lower-secondary roll, its past five-year growth and growth in its official-age population to predict change in the entire roll from $t+1$ to $t+6$. Adding earlier growth in entry to the final primary grade reduced squared error in 39 of 84 held-out systems. Mean squared error rose about 5.5\% from the benchmark of 0.03190. The mean improvement was $-$0.00176, with an interval from $-$0.00682 to +0.00247. Adding secondary roll growth to a forecast of final-grade primary intake improved 38 of 80 systems. These calculations use subsequently revised, reported endpoints. The appendix gives training dates and paired uncertainty.
+
+Consider a pupil entering the last grade of primary school this year. If she goes on to a three-year lower-secondary course next year, she enters the count at the beginning of the five-year forecast. By the end she will usually have left. What the forecast asks, then, is how much the growth of earlier classes tells a ministry about the size of the classes that follow.
+
+\clearpage
+\renewcommand{\plotwidth}{.94\linewidth}
+\plate{03-timing}{3a}{Earlier and later three-year growth, in both directions.}{The earlier period runs from $t-3$ to $t$. The later period starts at $t$, $t+1$ or $t+2$. Points give the difference in later growth factors per 10\% difference in the earlier factor. Both imputation models use 879 identical anchors in 90 systems. Reported intake at every required date is available at 540 anchors in 72 systems. All models include age-population changes over both respective periods and the earlier growth of the outcome. Bars are pointwise, system-clustered 95\% intervals.}
+
+\Needspace{7\baselineskip}
+Would a shorter forecast help a ministry plan for pupils now in their final primary grade? I tested the next year and the next three years (Figure 3b). Adding growth in final-grade primary intake reduced mean squared error for the next year by 10.8\% across 116 systems. The error fell in 66 of them. Over three years the error rose by 1.1\% across 111 systems. Restricting both comparisons to the same 347 country-years in 80 systems gave a 7.7\% reduction for the next year and a 2.7\% increase over three years. Both intervals then included zero after adjustment for the number of comparisons. Using secondary rolls to predict primary intake reduced one-year error by 0.9\% across 112 systems, with an interval spanning zero.
+
+\plate{03b-forecasts}{3b}{Did knowing the other level improve the forecast?}{Each point gives the percentage change in mean squared error when the model adds prior growth at the other level. Shading marks an improvement. Circles use all eligible forecasts. Squares use the same country-years across all four horizons within each direction, 347 in 80 systems at left and 313 in 74 at right. Bars show country-bootstrap intervals with 95\% family coverage across the sixteen comparisons. The original horizon runs from year 1 to year 6.}
+
+\renewcommand{\plotwidth}{\linewidth}
+\FloatBarrier
+\minor{From secondary graduation to university}
+
+The link weakens higher up. Across 139 systems, a 10\% larger upper-secondary growth factor was associated with a 2.8\% larger tertiary enrolment growth factor in the following three years. For the more exact comparison between completing secondary school and entering a bachelor’s programme, the estimate was 0.6\%, with an interval from $-$1.2\% to +2.4\%. Only 43 systems reported comparable flows. Some secondary graduates go to work, enter a vocational programme, delay university, or study abroad. National enrolment totals establish that adjacent sectors grew together more readily than they establish where the graduates went.
+
+Restricting both comparisons to the same reporting systems changes the picture again. Across 40 systems and 193 windows that include actual upper-secondary graduates and new bachelor’s entrants, the three-year estimate was $-$0.41\% for rolls and $-$0.71\% for graduate and entrant counts. Both intervals crossed zero. Admissions records show one place where continuation narrowed. Among applicants in 15 of the 16 OECD systems reporting both outcomes, more people went without an offer than received an offer and did not take it up. Graduates who never applied are outside that comparison.
+
+Provision at the next level could also change what families did at the level below. In rural Mexico, pupils exposed to a large expansion of lower-secondary schools using televised lessons were four percentage points more likely to finish primary school as well as eight points more likely to finish lower secondary (Fabregas and Navarro-Sola, 2025). In small Ugandan cities, the opening of a first college or university was followed by higher secondary completion among local youth (Lallemant and Dillon, 2026). A campus can change local employment as well as access to higher education. Both studies locate young people relative to a newly opened institution. A national teacher count gives the same weight to an appointment in a neighbourhood already served and one that puts a secondary classroom within daily reach for the first time. Across 61 systems, a 10\% larger lower-secondary roll growth factor preceded a 0.40-point difference in primary completion (95\% interval $-$0.80 to +1.61). For secondary teachers the estimate was 0.16 points ($-$1.11 to +1.43) across 20 systems. These comparisons use completion at primary school. The reverse estimates in Figure 3a use entry to its final grade.
+
+\minor{When more pupils leave the enrolment ratio unchanged}
+
+In each of the 17 systems classified as stalled, I checked the reported secondary ratio against pupil counts and the size of the official-age population. All 17 stalled systems passed. On the rising side, the counts for Côte d’Ivoire did not reproduce the published ratio within 0.25 points at both dates. The rising-side headcount comparison therefore uses 16 systems. Twelve of the 17 stalled systems enrolled more pupils despite little or no gain in the ratio. Zimbabwe enrolled about 711,000 secondary pupils in 1995 and 844,000 in 2000. Over the same interval the official secondary-age population rose from about 1.77 million to 2.11 million. Keeping the gross ratio at 40\% involved finding room for roughly 133,000 additional pupils.
+
+Did the systems that expanded already have more teachers or money before their secondary enrolment began to diverge from that of their partners? In six of the seven pairs with comparable teacher counts during the divergence, secondary staffing grew faster on the expanding side. Only three pairs had comparable secondary staffing changes before the divergence, and only three had comparable earlier changes in real public spending on education. Five pairs report primary teacher density at both exact pre-period endpoints. Allowing a missing endpoint to move one year inward, with the same offsets for both partners, gives eight pairs with comparable three- to five-year spans. In all eight, primary teachers per school-age resident had risen faster on the subsequently expanding side. Faster growth of the pool reaching the end of primary appeared in only one of eight earlier comparisons, then in eight of nine during the divergence. These counts refer to partly different sets of pairs. Earlier primary staffing is a lead worth taking seriously. The records cannot establish that a finance ministry appropriated money first, that a school hired next, and that a family subsequently enrolled a child.
+
+In Botswana, all primary completers could move into junior secondary by 1994. Restoring the third junior year in 1996 kept pupils on the rolls for a year longer even if admissions held steady (African Development Bank, 1998). In Namibia’s Oshana region, five schools placed 1,544 of 1,951 grade-eleven applicants. Officials referred 363 to another region and 44 remained on the list. Schools farther south reported vacant places in the same admissions round (The Namibian, undated).
+
+From 2000 to 2019 the population of official upper-secondary age fell in 29 systems, yet upper-secondary rolls rose in 18 of them. A larger roll can mean more pupils came through the door or that the pupils already there stayed longer. To check whether attainment records could distinguish a rise in entry, I applied a rule developed in those 29 systems to 160 other systems. In each, I compared residents aged 20–24 in 2005 with residents of the same age in 2020. Under the usual sequence of qualifications, everyone who finished upper secondary entered it, and everyone who entered had finished lower secondary. The two counts bound how many members of each resident cohort could ever have entered. A yearly register instead counts pupils entering that year. The timing of entry and migration can separate the two measures. Comparing the bounds across cohorts gave 64 rises, 25 falls and 71 inconclusive results. Independent admissions registers covered one predicted rise and eleven predicted falls. The rule agreed in eleven cases. Predicting from the size of the resident cohort alone gave exactly the same eleven agreements and the same miss, Ireland. Every register comparison crossed a change in the international classification. The appendix gives the rule and countries.
+
+\minor{The last five percentage points}
+
+Near universality the arithmetic changes again. I selected the first eligible five-year window beginning at 90\% primary completion or above and the most recent nonoverlapping earlier window beginning at 70\% to below 90\%. In the eight systems with both, the median five-year gain fell from 3.41 to 2.36 percentage points. Expressed as a share of the remaining distance to full completion, the medians were 26\% earlier and 24\% near the threshold. This small sample gives little basis for inferring the marginal cost of reaching an additional child. It shows how a considerable reduction in the proportion still excluded can register as a slowdown. A separate UIS comparison requires all three completion rates in both 2000 and 2020. It also covers 160 systems, of which 129 overlap the resident-cohort admissions sample. In this completion sample, 88 reached 95\% modelled primary completion by 2020, 53 reached it at lower secondary and five at upper secondary. A ministry facing all three populations in the same year was pursuing three quite different tasks.
+
+Figure 4 checks whether this contrast depends on the choice of 95\%. At a 90\% completion threshold in 2020, 99 of the same 160 systems qualified at primary, 72 at lower secondary, and 25 at upper secondary. Raising the threshold by five points cost upper secondary four-fifths of its qualifying systems. The median upper-secondary completion rate nevertheless rose from 38\% to 62\% over these twenty years. Even where 95\% finish, a family may still face a selective academic track at the next level. Lucas (2001) gives a reason to ask who enters those tracks once differences in completion have narrowed.
+
+\plate{04-completion}{4}{How many systems reached each completion threshold?}{Each curve counts the systems at or above the indicated completion rate, using the same 160 systems with observations for all three levels in both 2000 and 2020. The horizontal scale starts at 50\% completion. Systems below 50\% remain in the denominator. The dots mark 95\%. Rates are modelled cohort completion estimates from UNESCO UIS. The curves describe the available systems, with equal weight for each. They do not incorporate survey or model uncertainty.}
+
+\FloatBarrier
+
+\major{What made it worthwhile to stay in school?}
+
+\minor{What families paid for a place}
+
+Did enrolment rise when primary school fees came off? I compared 48 sub-Saharan African economies from 1990 to 2015. Eight had verified dates: Malawi (1994), Ethiopia (1995), Uganda (1997), Lesotho (2000), Tanzania (2001), Kenya (2003), Mozambique (2004) and Ghana (2005). For each reform I compared the change in gross primary enrolment since the year before adoption with the change in other countries observed at both dates. A country with a verified date could serve as a comparison only while it had yet to adopt. Countries without a verified date remained eligible, including Cameroon, Zambia, Rwanda and Burundi, whose dates were unresolved. Mozambique lacked its 2003 baseline, leaving seven contributing reform countries.
+
+The estimated difference was 12.44 percentage points in the reform year and averaged 25.26 points over years one through six. Giving each country equal weight after averaging its available post-reform years gave 25.48. Dropping the four uncertain countries from the comparison pool gave 12.69 and 26.62 points for the reform year and the six-year average. Their inclusion explains little of the rise. The comparison year matters more. On the same reform-country and donor records within each event year, after excluding the four, the six-year difference was 22.89 points against the year immediately before reform, 20.90 against three years before and 16.96 against five years before (Figure 5). Six reform countries contribute to this common comparison.
+
+Five years before abolition the original treated–comparison difference was already 6.39 points above the reference year. Some of the subsequent rise therefore depends on measuring from a relatively low pre-reform year. In the original study both the reform-year and six-year statistics were unusual when reform dates were reassigned within treated countries or when the eight dates were assigned to other countries (10,000 assignments of each kind, adjustment across four tests). That exercise asks how unusual the actual assignment looks. The country bootstrap instead asks how much the estimate varies with the sample of country histories. Its original reform-year interval was $-$2.36 to +27.24 points. The national series records pupils of all ages, including older entrants and repeaters. It cannot tell how much of the rise represents children continuing on time.
+
+\plate{05-fees}{5}{Primary gross enrolment around abolition.}{Left: pointwise intervals use the original estimate $\pm$1.96 country-bootstrap standard errors (500 draws). The open circle marks the reference year. Right: the mean difference over post-reform years 1–6 after excluding four uncertain controls, comparing three baselines on common records within each event year. The 95\% percentile intervals from 2,000 country-history resamples are 11.94 to 38.53, 7.03 to 37.78 and 2.02 to 37.51 points. The archive lists each contributing country, donor and year, and the usable bootstrap draws.}
+
+In Uganda, enrolment rose from 3.07 million in 1996 to 5.81 million in 1998, after the government introduced universal primary education in 1997. Over those two years the school-age population grew by about 8\% and the number of teachers by about 22\%. The national system went from 38 enrolled pupils per teacher to 59.
+
+Stasavage (2005) links the Ugandan decision to a visible electoral promise, giving the state a reason to remove fees before it could know what the larger cohort would earn. Kenya offers a comparison on what happened afterwards. Lucas and Mbiti (2012) used variation in earlier district dropout rates to examine free primary education and found more children finishing primary school alongside entry by private schools. A single change in price could alter the composition of pupils and the mix of providers. The aggregate change in the public pupil–teacher ratio captures only part of that response.
+
+In Bogotá, Angrist et al. (2002) followed low-income applicants to the 1995 secondary-school voucher lottery. In their 1998 survey, 74.4\% of respondents offered a voucher had finished grade eight, compared with 63.2\% of respondents without an offer. I calculate a difference of 11.2 percentage points (95\% interval 5.8 to 16.5) among 585 respondents offered a voucher and 562 without an offer. The difference in current enrolment was 1.9 points ($-$2.4 to 6.1). Respondents offered vouchers also reported about an hour and a half less work per week (592 and 579 respondents, respectively). Renewal depended on satisfactory progress. The investigators attributed much of the grade-eight gain to less repetition.
+
+Who could be reached matters for the interpretation. Assignment was random conditional on locality and telephone access. The investigators attempted 2,249 interviews with the Bogotá 1995 cohort and completed 52.3\%. The lottery makes a causal interpretation credible for applicants with telephone access insofar as follow-up preserved comparability between offer groups. The 11.2-point difference itself describes the respondents. Angrist, Bettinger and Kremer (2006) subsequently matched applicants to national exam records and found higher secondary completion among voucher winners. That follow-up does not depend on answering the earlier telephone survey.
+
+\minor{The qualifications employers asked for}
+
+What happened when the pressure came from employers? In Mexico, export factory openings that created less-skilled jobs increased the number of young people leaving school around grade nine (Atkin, 2016). In Bangladesh, access to garment factories raised enrolment among younger girls. The work rewarded literacy and numeracy. Older girls in the same factory areas became more likely to take paid work outside the home (Heath and Mobarak, 2015). An employer seeking workers can make another year of school more valuable to a twelve-year-old and more costly to a sixteen-year-old. National indicators for industrialization usually assign these two children the same exposure.
+
+Employers also act on the qualifications that schools issue. In a US experiment, employers recruiting for business vacancies responded differently to otherwise comparable fictitious applicants depending on which institution awarded the bachelor’s degree (Deming et al., 2016). That establishes that the issuer of a credential can affect entry to an interview. For the proposed mechanism to drive national expansion, someone must then translate that hiring preference into additional demand or provision. Across the 46 systems with repeated data for upper secondary, the share of surveyed firms citing an inadequately educated workforce gave little indication of whether upper-secondary enrolment would rise over the next five years. The corresponding test for tertiary enrolment covered 40 systems with a similar result. A complaint about the skills of current workers tells us little about which young people a firm would hire, at what wage, or with what qualification.
+
+I also compared consecutive firm-survey waves at most ten years apart in 49 to 97 systems. The two employer measures were the share of firms reporting inadequate education and the share offering training. I compared each with primary completion and with gross enrolment at lower secondary, upper secondary and tertiary level. Each initial measure was tested against subsequent annual change in the other, in both orders on identical waves. All 16 country-clustered intervals included zero before adjustment. The national survey asks different firms in different waves. It gives no date for a change in the minimum qualification for a job.
+
+Do families stop pursuing tertiary education when its relative pay falls? I compared average monthly earnings among employees with advanced and intermediate education, using the same ILOSTAT survey source at both ends of a five-year period. The ratio can fall even when both groups earn more. Across the 32 systems observed after both a falling and a rising pay ratio, tertiary gross enrolment rose in the following five years about equally often: 88.3\% of windows after a fall and 88.4\% after a rise, giving each system equal weight. The earnings of current employees gave little indication of where enrolment would stop growing. Families could still value what pupils learned, the advantage a qualification conferred over other applicants, or the eligibility it preserved (Collins, 1971; Dore, 1976; Marginson, 2016).
+
+The relational floor calls for a more exact comparison. Suppose the number of formal jobs barely changes, but employers begin requiring an upper-secondary diploma for jobs they previously filled without one. Does the next cohort stay in school longer? I selected five-year periods in which formal employment changed by at most 5\% in either direction and held starting occupational weights fixed. Eight systems had both earlier and later three-year schooling changes, with worker windows beginning in 2010–16. In these systems, the rank correlation between rising education among people in the same occupations and subsequent upper-secondary completion growth was $-$0.52 (p = .20). Earlier completion growth against later worker education gave $-$0.21 (p = .62). Incumbents can become better educated as older workers retire even if the hiring rule stays the same. A vacancy notice that changes the minimum for the same job would date the change that matters to a family. The international series records who held the jobs.
+
+\minor{Household spending, hiring and public revenue}
+
+Table 2 compares three distinct samples. The household accounts cover purchases of secondary and tertiary education services in 29 European systems. They exclude foregone earnings and do not identify individual families’ tuition payments. The employer measure is a survey of firms in 46 systems for upper secondary and 40 for tertiary. A ten-point higher share reporting a skills constraint preceded a 0.33-point difference in upper-secondary gross enrolment (95\% interval $-$1.93 to +2.58). The fiscal comparison covers 84 systems. The surveys, accounts and budget records describe different populations and decisions.
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table 2.}\enspace\textbf{Household, employer, and fiscal predictions within systems}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedleft\arraybackslash}p{0.15\linewidth}>{\raggedleft\arraybackslash}p{0.28\linewidth}@{}}\toprule
+\bfseries Earlier change or level & \bfseries Later outcome & \bfseries Systems / windows & \bfseries Estimate [95\% interval] \\
+\midrule
+Households · earnings premium & Secondary spending & 29 / 226 & +1.59 [$-$1.81, +4.99] \\
+Households · earnings premium & Tertiary spending & 29 / 226 & +1.19 [$-$8.63, +11.01] \\
+Employers · workforce constraint & Upper-secondary GER & 46 / 114 & +0.33 [$-$1.93, +2.58] \\
+Employers · workforce constraint & Tertiary GER & 40 / 105 & $-$1.28 [$-$4.20, +1.64] \\
+State · education spending & Tax share of GDP & 84 / 747 & $-$0.01 [$-$0.12, +0.09] \\
+State · education spending & Implied tax per person & 84 / 747 & $-$0.97 [$-$2.60, +0.65] \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont All estimates scale the exposure to 10 units. Households: a 10-log-point widening of the intermediate-to-basic earnings ratio for secondary spending or the advanced-to-intermediate ratio for tertiary spending over five years, outcome in log points of real spending per resident over the next five. Secondary spending covers both secondary stages. Employers: a 10-percentage-point higher share of firms reporting inadequate education, outcome in points of gross enrolment ratio (GER) over five years. The fiscal comparison uses ten log points of real spending growth per resident in the preceding five years. Outcomes over the next ten years are tax/GDP in percentage points and implied tax per person in log points (tax share $\times$ PPP GDP per person). Controls are the initial outcome, its prior five-year change, log income per person, and country and year effects. Intervals are pointwise 95\%, clustered by system.
+\end{table}
+
+Did households spend more on secondary education after better-educated employees gained a pay advantage? In 29 European systems, a ten-log-point widening of the intermediate-to-basic earnings gap preceded 1.59 log points more growth in spending per resident (95\% interval $-$1.81 to +4.99). When I dropped prior spending growth from the model, the estimate on the same 226 windows rose to 3.18 log points (+0.08 to +6.29). Only under the second specification did the interval exclude zero. For tertiary household spending, firm complaints and both fiscal outcomes, the intervals included zero under both specifications (Table A7).
+
+Fertility offers another route by which schooling might affect continuation. I compared women aged 20–24 in 1970 with women of the same age in 1990 across 111 systems. A ten-point larger gain in women’s primary completion accompanied 0.17 fewer births per woman at ages 25–39 (95\% interval 0.10–0.24 fewer). For each maternal cohort I assigned a representative birth at maternal age 27 and measured lower-secondary completion among residents around the time those children would be 18. Conditional on the gain in women’s schooling and the initial conditions, one fewer birth accompanied an 8.8-point larger gain in lower-secondary completion in the younger generation (3.1–14.5). Each observation compares national cohorts. It cannot link a particular mother to her children. The number of school places required could still rise as fertility fell. In 57 of 97 systems with falling fertility, the primary-age population grew.
+
+\major{Did the labour market precede expansion?}
+
+Using the ILOSTAT annual catalogue, I compared an earlier five-year change in schooling with a later five-year change in a labour measure, left a full year between periods, and reversed the order on the same country records. I compared changes within calendar periods and allowed for repeated observations of each country. Of 1,205 tables eligible for retrieval, 907 yielded estimates. The screen included primary, lower-secondary and upper-secondary completion and tertiary gross enrolment. Sex, age and occupational subdivisions often describe overlapping groups of workers.
+
+Among 339,414 comparisons with published endpoints, 66 passed the Holm correction. Forty-four involved age and sex counts from one working-age population series; sixteen involved employment classified by educational mismatch. The other six counted prime-age men in the labour force, women employed in mining and utilities, and four groups with intermediate education: employed men aged 25–34, men of that age outside the formal sector, men working at least 49 hours and female employees in a broad service-industry group. All 66 reproduced when the imputation procedure used exactly the original countries and years. For the 66 selected comparisons I updated their p-values while retaining all other entries in the original 339,414-test Holm correction. Using 20 imputations, 87.1\% of deliberately hidden labour values fell inside nominal 95\% intervals. With that correction, adding eligible years only in the original countries left two. Upper-secondary completion preceded growth in the number of female employees with intermediate education in market services. Lower-secondary completion preceded growth in the number of men aged 25–34 with intermediate education in employment outside the formal sector. Adding newly eligible countries to the original records left none and reduced the median correlation from 0.43 to 0.18. Most added windows required a schooling observation to be filled. The signs stayed positive, but the associations in the more complete histories gave a poor guide to their magnitude in the broader sample.
+
+Agriculture illustrates why the choice of labour measure matters. In the latest comparable five-year interval in each of 130 systems, agriculture’s share of employment fell in 98. In 24 of those 98 the sector employed more people at the end. Across Indonesia from 2019 to 2024, agricultural employment rose from 37.9 million to 40.7 million as its share slipped from 28.7\% to 28.4\%. Neither agricultural headcount nor share showed a consistent temporal association with expansion at any school level after adjustment across the sixteen comparisons. A smaller share of workers on farms can coexist with millions more people earning a living there.
+
+\FloatBarrier
+
+\major{What did expansion buy?}
+
+There is a difference between asking what happened to a child who gained access to school and asking what happened to the economy that paid for the place. At primary level, Indonesia’s large school construction programme offers an instructive comparison. Children young enough to use the new schools in districts that received more of them acquired more schooling and earned higher wages as adults (Duflo, 2001). The result identifies a gain for exposed cohorts and gives some idea of how long a government might have to wait to observe it. It leaves open how much of the wage gain represented additional output, who received the rest, and how much returned to the treasury.
+
+The familiar economic claim about a return to education has several meanings. Psacharopoulos and Patrinos (2018) summarize 1,120 estimates across 139 countries and put the average private return to an additional year at about 9\%. A finance minister considering the next appropriation is asking about a different recipient, denominator, and time horizon. Pritchett (2001) found little cross-country relationship between growth in the educational capital of the workforce and growth in output per worker. Krueger and Lindahl (2001) showed that measurement error in changes in attainment could account for much of the discrepancy with individual earnings studies. Bils and Klenow (2000) identified a further difficulty: expected growth can itself make years spent in school more valuable.
+
+Paldam (2024) poses a question close to the one that motivated this study. Countries that spent or schooled more than their position on the long-run development path would predict showed little consistent subsequent growth advantage over countries on the other side of that path. A counterexample comes from Becker, Hornung, and Woessmann (2011). Across Prussian counties, earlier basic schooling predicted later factory development outside textiles. The national comparison asks whether earlier school expansion preceded faster growth across the whole economy.
+
+The Uganda figures expose another difference among these tests. Going from 38 to 59 pupils per teacher could change what an additional year of attendance bought. Neither that ratio nor the enrolment series tells us whether any pupil learned less. Angrist et al. (2021) document substantial differences between years of schooling and measured learning across countries. Hanushek and Woessmann (2012) find a substantially stronger growth relationship when they use cognitive skills. An expansion that reached children previously excluded could increase the total skills of a cohort even if the average score of enrolled pupils fell. The national estimates follow changes in participation. An estimate of what learning contributed would require a measure of skills across the same cohorts.
+
+\minor{The choice of starting year}
+
+I chose four measures of schooling and four economic outcomes after the exploratory search, without a preregistered selection rule or held-out panel. The sixteen schooling-first comparisons cover each combination of primary, lower-secondary and upper-secondary completion or tertiary enrolment with income, goods-export complexity, the tax share and wage employment. Reversing time order on the same observations gives a second set of sixteen. I examined both directions in the national data, holding constant country and calendar-year effects, starting levels, and prior change in the outcome. For primary schooling the historical record gives remarkably little indication that an increase in enrolment was reliably followed by faster income growth. In 47 systems between 1870 and 1950, the partial correlation of an earlier primary enrolment gain with growth in GDP per person over the next 25 years was 0.01 (95\% interval $-$0.13 to 0.15). Among systems starting below 80\% primary enrolment after 1950, the corresponding correlations were close to zero at both 15 and 25 years. These tests relate changes to subsequent changes.
+
+Two upper-secondary comparisons stand out when each is read on its own. Across 144 systems, a five-year gain in upper-secondary completion preceded faster growth in real GDP per person over the next decade (partial correlation 0.152, pointwise 95\% interval 0.055 to 0.248). In 129 systems, a similar gain preceded greater complexity in goods exports (0.097, interval 0.023 to 0.171). Earlier income and income growth account for some of the latter association. At a 25-year horizon, the historical comparison for tertiary completion among 25–29-year-olds points in the other direction. Earlier income growth preceded higher attainment (0.18, interval 0.03 to 0.33). Earlier attainment gains had a weaker relationship with subsequent income growth (0.02, interval $-$0.05 to 0.10).
+
+Table A3 reports all sixteen schooling-first estimates and their reversals in the model that conditions on both outcome dates. Fourteen pointwise 95\% intervals include zero, as do all sixteen intervals when the economy changes first. I applied Holm’s adjustment to the sixteen schooling-first tests of a zero slope. The adjusted p-values are 0.095 for GDP and 0.403 for export complexity. None of the sixteen meets the 5\% threshold. The Benjamini–Hochberg adjustment gives the same decision (adjusted p-values 0.095 and 0.215, respectively). These adjustments cover the sixteen schooling-first estimates in Table A3. I chose those comparisons after examining the wider panel.
+
+Figure 6 plots two choices of baseline on the same records. Tables A3 and A7 give the full-history model and baseline checks. Consider the same five years in which upper-secondary completion rose. Holding income fixed at the beginning of those years gives a partial correlation of $-$0.002 with income growth over the following decade (95\% interval $-$0.096 to +0.092). Holding it fixed at the end gives +0.157 (+0.059 to +0.255). Holding both the earlier level and the intervening change fixed gives +0.152. Together they also fix income at the later date. All three estimates use the same 1,872 windows in 144 systems. The positive result describes later growth conditional on where a country had arrived by the end of the schooling expansion. A temporary income shock at that date also enters the subsequent income change with the opposite sign. Conditioning on the end-of-period income can change the estimated association through mean reversion or measurement error.
+
+The corresponding export-complexity estimates are +0.050 with the earlier level alone and +0.093 with the anchor level alone. None of the sixteen schooling-first tests survives Holm adjustment within any of the three specifications. Adjusting the main income model for distinct regional shocks in each year gives +0.195 on 1,859 matched windows, against +0.152 with common year effects. Using only the 2000, 2005 and 2010 anchors gives +0.146. Their ten-year outcome periods all touch or contain 2010.
+
+The common ten-year horizon also favours some routes into paid work. Many upper-secondary completers can enter work during the observation window. Some go directly to university. Primary completers who continue through secondary school spend much of the same window studying, while tertiary gross enrolment counts people who may still be years from a qualification. The longer-horizon results above bear on this timing objection. Even at 25 years there is little national association in the primary series, although the countries and historical measures also change. The positive upper-secondary estimates could partly reflect when the outcome was measured.
+
+\plate{06-macro}{6}{Earlier schooling and economic change in both directions, with two choices of outcome baseline.}{Each comparison relates five years of earlier change to ten years of subsequent change. Within each panel the systems and years are identical for both baselines and directions. Bars show pointwise 95\% intervals clustered by system. The points use one baseline date at a time. The adjusted probabilities reported here refer to the separate model that includes both outcome dates (Table A3): upper-secondary completion followed by GDP has Holm p = 0.095 and export complexity has p = 0.403. None of the sixteen schooling-first tests passes 5\% Holm adjustment under any of the three specifications.}
+
+How large an association do the data rule out? I used a reference band of $-$0.10 to +0.10 in partial-correlation units. In the two-date specification, none of the sixteen schooling-first intervals lies wholly inside that band. The upper-secondary income interval does fit inside it when only the earlier income level is held fixed. Even the conclusion that this association is small depends on the comparison date. For primary completion followed by income growth, the estimate is $-$0.015 and its interval extends from $-$0.145 to +0.115. In the other direction, income growth followed by lower-secondary completion gives a much narrower result of +0.01 ($-$0.07 to +0.09). The band is a common yardstick for comparison. Its economic meaning varies with the outcome, and these conditional correlations cannot establish the return to a dollar of schooling.
+
+How often would I have found an association of 0.10 had one been present? I gave one of the sixteen comparisons at a time an association of that size and repeated the tests. After adjustment I recovered it in an average of 11.6\% of the simulations. I also ran the comparison with all sixteen associations set to zero. In 11.1\% of these panels I would have reported at least one finding at the nominal 5\% family threshold. The appendix reports a second run and an alternative way of calculating the probabilities. Both the risk of overlooking a relationship and the risk of reporting a spurious one matter here.
+
+Table A3 places five years of prior change beside ten years of subsequent change. For a separate coverage test I instead compared export complexity from t to t+5 with completion from t+15 to t+20, removing country and period effects. The two coefficients answer different timing questions. Across 132 windows in 24 systems, earlier gains in the complexity of goods exports correlated 0.27 with later gains in upper-secondary completion. Adding 38 windows in the same 24 systems reduced the correlation to 0.20. Adding another 171 windows in 41 more systems reduced it to 0.12. I then hid schooling observations in the 24 systems to mimic the years missing in low-income countries. On the same surviving windows, earlier export complexity correlated 0.18 with later upper-secondary completion when I restored the hidden observations and 0.09 when I estimated those values from the remaining records. Some of the apparent difference across economies can arise from which years enter the comparison.
+
+\minor{Productivity, government spending and tax receipts}
+
+Productivity offers a different test of the economic claim. I compared 1995 with 2005 and 2000 with 2010, giving 267 windows in 134 systems. Within each starting year I placed systems in percentile ranks on adult attainment and output per worker and ranked their ten-year outcomes within the same group. I correlated the ranks after accounting for the year and the outcome’s starting rank. After accounting for the starting rank of the outcome, lower-secondary attainment rank correlated 0.50 with productivity rank ten years later. When I used a country’s productivity rank to predict its lower-secondary attainment rank ten years later, the correlation was 0.05. At upper secondary the correlation was 0.49 for attainment followed by productivity and 0.06 for productivity followed by attainment. I removed each country in turn, reranked the remainder, and tested the difference between directions. The lower- and upper-secondary differences survived Holm adjustment across four measures. The differences for tertiary attainment and mean years of schooling remained uncertain.
+
+
+I examined how much of this difference in predictive accuracy could arise simply because the two rankings change at different rates. I assigned each country two related, enduring characteristics and allowed the measured value of each to fluctuate independently from one date to the next. Neither characteristic could change the other. I set the fluctuations to reproduce the observed persistence of each ranking. For lower-secondary attainment the average simulated difference between the two directions was 0.036, compared with 0.452 in the data. For upper secondary the corresponding differences were 0.030 and 0.433. A common change in the two characteristics over time, such as an improvement in public administration, remains a possible explanation.
+In a separate five-year prediction, adding either lower- or upper-secondary attainment to past productivity and population trends gave no clear improvement in the forecast of growth in output per worker. That comparison covered 169 systems but only two forecast dates. The ten-year growth forecast lacked the required training history. The evidence is stronger for the relative position countries occupied than for a change in their economic trajectories. Adult attainment accumulates slowly, while output per worker can fluctuate from year to year. A stable schooling rank can therefore help predict later productivity even if both reflect a persistent feature of development.
+
+I paired countries with similar starting conditions whose education budgets subsequently diverged. In eleven pairs I compared GDP growth in the country with the larger spending increase against growth in its partner. During the period when their budgets diverged, the country with the larger spending increase was already growing faster by a median of 1.41 percentage points per year. Over the following decade its median advantage was 0.41 points. Excluding pairs with Ukraine, Lebanon or Iran as comparison countries changed that later difference to $-$0.14 points per year (Figure A1 and Table A4).
+
+Bharti et al. (2026) reconstruct public expenditure and productivity across world regions from 1800 to 2025 and estimate sizeable productivity returns to public education, particularly in poorer countries. Their exercise relates investments over much longer periods to productivity. My comparison concerns differences in GDP growth over one decade after two otherwise similar budgets diverged. The disagreement turns partly on how much time a cohort has to work and which features of long-run development can be distinguished from education spending.
+
+The fiscal claim is weaker still. Changes in real public education spending had no stable positive association with the later tax share of GDP over five-, ten-, or fifteen-year horizons. I approximate receipts per resident by multiplying the tax share by PPP GDP per resident. The five-, ten- and fifteen-year regressions initially cover 98, 84 and 67 systems. Holding the 447 anchor observations in 62 systems fixed, ten log points of earlier education spending growth correspond to changes of $-$0.04, $-$0.01 and +0.05 percentage points in tax/GDP. The corresponding changes in implied receipts per resident are $-$0.08, $-$0.47 and +0.56 log points. All six intervals include zero. The change of sign survives holding coverage fixed. A constant tax share in a growing economy can yield more revenue, and many primary pupils will scarcely have entered paid work after ten years. The share is an imperfect measure of the state’s capacity to collect taxes, let alone of an official’s reason to authorize a classroom decades earlier. Nor is there a consistent national sequence from lower-secondary expansion to formal employment or to the registration of new firms. Wage work includes informal jobs. Repeated labour surveys that distinguish formal from informal work cover comparatively few systems.
+
+How much of this is a failure of measurement? Gethin (2025) estimates that education can account for about 45\% of global economic growth and 60\% of pretax income growth among the poorest fifth from 1980 to 2019. He recovers those contributions by combining changes in the distribution of education with a model of how differently educated workers substitute for one another. The comparison of eleven national budget pairs asks whether countries with similar recent histories grew at different rates after their spending diverged. The two quantities can differ even with perfect data. A worldwide increase in productive skills shared by both members of every pair would contribute to Gethin’s total and disappear from the comparison.
+
+\major{What could the comparisons have missed?}
+
+Suppose that an increase of ten percentage points in the secondary gross enrolment ratio contributed to a 5\% higher income per person a decade later in every country. If I grouped countries by region, I should expect to find the relationship in a number of regions. If I put the country names in a hat and drew new groups of the same sizes, why would I expect to find it any less often?
+
+I tried this with the secondary enrolment and income series from the earlier search. I retained the enrolment, income and urbanization figures at the beginning of each period and the gaps in the records. I replaced subsequent income growth with a simulated outcome for which I knew the contribution of secondary enrolment. In each of 10,000 repetitions I compared the same 4,532 observations from 197 systems twice. The second comparison allowed each system to follow its own linear trend (Figure 7). 
+
+\plate{07-recovery}{7}{How often did a national comparison detect an assigned gain in income?}{Each row uses 10,000 paired simulations. Gains refer to the change in real GDP per person over ten years associated with ten additional points of secondary gross enrolment. A detection requires a positive coefficient with a two-sided $p<0.05$. The last row counts either sign when the assigned gain was zero. The delayed case uses enrolment five years earlier to generate growth. The largest Monte Carlo standard error for a plotted proportion is 0.50 percentage points.}
+
+At an assigned gain of 5\%, the first comparison detected the gain 9,999 times. At 2\%, it detected the gain 5,536 times. Allowing each country its own trend reduced the latter figure to 3,926. The largest difference arose when I assigned the gain to enrolment five years earlier than the date used in the regression. Earlier enrolment was missing in 31.3\% of the records. I assigned no contribution from deviations around the country mean in those cases. The result combines a mistake in dating the exposure with incomplete records.
+
+I also repeated the original grouping exercise for this one relationship. With a uniform 10\% gain, the association appeared under both specifications in a weighted average of 94.2\% of the groups formed on substantive grounds and 96.3\% of the groups formed at random. Reassigning the countries preserved the relationship I had given them.
+
+\minor{Could gains in one group offset losses in another?}
+
+Kane (2025, Table 1) asks researchers interpreting a survey experiment to consider whether people responded to the same intervention in opposite ways. The international records pose an additional problem. Two countries can report the same rise in secondary enrolment when one has opened places for new pupils and the other has retained pupils who would otherwise have left. Even the change to which we attribute a response can differ.
+
+I assigned a positive contribution to secondary enrolment in Asia, an equal negative coefficient in Africa and zero elsewhere. I chose these signs to construct a test. In 10,000 simulations the pooled comparison without country trends returned a significant coefficient of either sign eight times. When I allowed the coefficient to vary according to the rule I had used to assign it, I recovered the contrast in all 10,000 repetitions. A researcher working with the historical record has to discover which distinction, if any, mattered.
+
+I therefore divided the actual records by initial schooling, income per person, the share of employment paid in wages or salaries, and the number of lower-secondary teachers per child of the corresponding age. I could estimate both sides of 122 of the 136 comparisons. Seventy pairs of estimates had opposite signs. Sampling variation alone can put two estimates on opposite sides of zero when both are small.
+
+One difference survived adjustment for the 136 comparisons. In periods starting below the sample median income, a rise in tax revenue as a share of GDP preceded larger gains in lower-secondary completion ($r=0.155$, 59 systems). At higher starting incomes it preceded smaller gains ($r=-0.214$, 48 systems). Fifteen systems contributed periods to both groups. The difference survived adjustment ($p=0.008$). The more demanding test of whether both associations were individually distinguishable from zero in opposite directions failed in every comparison after adjustment. The tax comparison runs from prior revenue to subsequent schooling. My proposition about how schools finance their successors also requires evidence in the other direction.
+
+When I restricted the income comparison to systems starting each period below 70\% upper-secondary completion, the association between completion gains and later growth in GDP per person rose from 0.152 to 0.218. The restriction also reduced the sample from 144 systems to 103. The contribution of a ceiling is difficult to separate from the change in membership.
+
+The result for pupils approaching secondary school was more consistent. On both sides of all four divisions, growth in intake to the final primary grade preceded growth in lower-secondary enrolment. The uncertainty concerns how far ahead a ministry can use that information and how much of the increase represents new admissions.
+
+\FloatBarrier
+
+\major{What started expansion, what sustained it, and what followed?}
+
+Early funding is visible in a small, geographically concentrated set of histories. Nine of the ten well-dated cases come from Latin America and the Caribbean. First appropriations in some republics preceded mass participation by several decades. School budgets identify when governments accepted a financial obligation. Families, local providers and employers could have acted before that date, and the surviving accounts rarely date all three decisions.
+
+The first long runs of growth in girls’ enrolment usually followed the primary, secondary, tertiary order in the full historical reconstruction. The same search begun in 1950 often dates a later episode instead. A ministry already serving a large primary cohort faces a more immediate question about who will use the next school. Growth in final-grade primary intake helped most in forecasting next year’s lower-secondary roll. The advantage was less certain among systems with dates for every horizon and disappeared in the longer forecasts. Local openings and the Bogotá lottery give more direct evidence that some families continued when a reachable place became affordable. Across countries, enrolment rose around fee abolition, with a smaller difference when measured from farther back. At the upper transition, direct graduate and bachelor’s-entrant counts showed little association in the smaller sample reporting both.
+
+The three actors leave different kinds of evidence (Table 3). A voucher lottery identifies an offer to a family. A correspondence experiment records whether an employer called back an applicant. An appropriation records a decision to spend. I can estimate a household response with greater confidence because the offer was assigned by lottery. Establishing whether employers or governments mattered more to the expansion of the national system would require evidence that follows those decisions on comparable terms.
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table 3.}\enspace\textbf{What the evidence shows about the three actors}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.385\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}@{}}\toprule
+\bfseries Decision & \bfseries Best direct comparison & \bfseries What remains open \\
+\midrule
+A family pays for another year & Local school openings and the Bogotá voucher offer changed progression. National enrolment rose around fee abolition. & How much of national expansion came from demand for skills, rank or a hiring qualification? \\
+\addlinespace[3pt]
+An employer screens applicants & Holding other application details fixed, the issuer of a degree affected callbacks. & Did employers raise the minimum diploma for the same job, and did the next cohort respond? \\
+\addlinespace[3pt]
+A government funds schools & Ten source-bounded histories date public funding before 20\% primary enrolment. & What prompted the first appropriation, and did tax receipts later finance more places? \\
+\bottomrule\end{tabular*}
+\end{table}
+
+A benefit visible within a country can be difficult to recover by comparing whole economies for two distinct reasons. Consider a parent whose daughter qualifies for a job that previously lay outside her reach. Her family can gain income even if the employer fills the same vacancy for the same wage. Consider instead a daughter who learns to repair equipment that used to stand idle. That gain could raise total output. Whether it appears in output per worker depends in part on where she works, what equipment is available, and what happened to other industries over the same period. The local studies can identify gains for particular pupils. National averages combine both kinds of gain with changes in the rest of the economy.
+
+The fiscal question is concrete enough to expose the difference. Did a government that launched mass schooling collect more real revenue per resident twenty years later than it otherwise would have collected? The common-sample comparison here follows spending changes for five, ten and fifteen years. It includes both the tax share and an approximation to receipts per resident. A spending increase can pay existing teachers more or accommodate population growth. It does not date the start of a campaign. Measuring a state’s ability to assess incomes, register firms and collect liabilities would require further observations.
+
+I had expected to be able to follow the surplus motor back to the school budget. The evidence takes me part of the way. Families responded to the cost and availability of a place. A country’s position in the distribution of secondary attainment also helped predict its later position in output per worker. Neither comparison tells me how much additional revenue a government collected from the people whose education it financed. Even a treasury that collected more could have spent the proceeds on roads, debt service or defence. I cannot establish that a return to one generation financed the next, or exclude that possibility on the strength of the national comparisons.
+
+A natural-language interface reduced the cost of retrieving international series, writing statistical code and repeating a comparison with the dates reversed. It also made it practical to trace 44 apparent labour findings to subdivisions of a single population series. One observation still missing from the international records would bear directly on the relational floor. If a hospital began requiring a diploma for a job it had previously filled without one, the useful evidence would be its hiring rule before and after the change, followed by the school decisions of young people eligible for that job. National counts of educated employees record neither decision.
+
+\FloatBarrier
+
+\major{Data and replication}
+
+The historical denominator is the 111 geographic units in the Lee–Lee reconstruction. Modern samples include territories and vary with the indicator, observation window, and availability of exact endpoints. Some historical comparisons use girls’ enrolment to follow successive stages on a consistent basis. All-sex estimates are identified separately. The UIS completion rate measures the share of young people three to five years older than the intended age for the final grade who have completed that grade. Someone who finished late but by the time of observation counts as a completer. Someone who finishes later still can be absent from the numerator. The estimates can change with survey evidence or official grade definitions. Enrolment includes repeaters and can exceed the official-age population.
+
+I archived the estimates, analysis scripts, figure code, country lists and replication instructions on GitHub. The release index identifies the source files for the figures and tables. It distinguishes calculations made for this paper from numbers reported by the cited studies. For provider files obtained separately, the archive identifies the source and, where recorded, the release or checksum. Overlapping windows, historical estimates, changing coverage and the selection of tests limit what these results establish.
+
+The supplementary archive contains the rules recorded before the diagnostic runs, the country panels used for the simulations, the programs and the results, including comparisons with inadequate coverage. The numerical checks use previously examined historical data. A new random draw in a simulation supplies no new country history.
+
+\href{https://github.com/TreyModels/atlas-worlds/tree/research/massmech-diagnostics-dec29/research/MASSMECH}{\sffamily\bfseries\color{accent}Paper, programs and replication files on GitHub}\par
+{\small\sffamily github.com/TreyModels/atlas-worlds\quad / \quad research/MASSMECH\\Branch\quad research/massmech-diagnostics-dec29\par}
+
+\clearpage
+
+\major{Appendix. Countries, comparisons, and uncertainty}
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A1.}\enspace\textbf{Median adjusted secondary enrolment by region (\%)}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.43\linewidth}>{\raggedleft\arraybackslash}p{0.14\linewidth}>{\raggedleft\arraybackslash}p{0.12\linewidth}>{\raggedleft\arraybackslash}p{0.12\linewidth}>{\raggedleft\arraybackslash}p{0.12\linewidth}@{}}\toprule
+\bfseries Region & \bfseries Systems & \bfseries 1950 & \bfseries 1980 & \bfseries 2010 \\
+\midrule
+Eastern Asia & 5 & 9.0 & 69.0 & 95.6 \\
+South-eastern Asia & 6 & 2.2 & 21.6 & 70.9 \\
+Southern Asia & 6 & 8.6 & 16.6 & 52.4 \\
+Europe & 27 & 15.8 & 70.0 & 96.4 \\
+Latin America and the Caribbean & 25 & 3.5 & 35.4 & 81.2 \\
+Middle East and North Africa & 13 & 2.9 & 40.0 & 76.1 \\
+Sub-Saharan Africa & 24 & 0.6 & 14.3 & 40.0 \\
+Northern America & 2 & 24.8 & 81.6 & 92.4 \\
+Oceania & 3 & 17.3 & 76.0 & 95.0 \\
+All systems & 111 & 4.1 & 39.0 & 82.1 \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont Source: Lee and Lee (2016), regional calculations. Each system has equal weight. The combined median uses the 111 systems. The small Northern American and Oceanian samples are particularly sensitive to which systems are included.
+\end{table}
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A2.}\enspace\textbf{How sensitive is the estimated advantage at the preceding level?}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedleft\arraybackslash}p{0.16\linewidth}>{\raggedleft\arraybackslash}p{0.115\linewidth}>{\raggedleft\arraybackslash}p{0.13\linewidth}>{\raggedleft\arraybackslash}p{0.13\linewidth}@{}}\toprule
+\bfseries Crossing & \bfseries Comparators & \bfseries Tolerance (pp) & \bfseries Cases & \bfseries Nearest & \bfseries All eligible \\
+\midrule
+Secondary & Global & 3 & 37 & +3.8 & +3.9 \\
+Secondary & Global & 5 & 55 & 0.0 & +2.8 \\
+Secondary & Global & 10 & 70 & 0.0 & +4.1 \\
+Secondary & Same region & 3 & 10 & +6.9 & +6.7 \\
+\addlinespace[3pt]
+Secondary & Same region & 5 & 20 & +4.0 & +5.7 \\
+Secondary & Same region & 10 & 42 & +5.6 & +5.6 \\
+Tertiary & Global & 3 & 17 & +9.0 & 0.0 \\
+Tertiary & Global & 5 & 23 & +9.0 & +10.4 \\
+\addlinespace[3pt]
+Tertiary & Global & 10 & 31 & +10.9 & +14.2 \\
+Tertiary & Same region & 3 & 14 & +7.4 & +0.9 \\
+Tertiary & Same region & 5 & 20 & +9.0 & +5.2 \\
+Tertiary & Same region & 10 & 27 & +8.0 & +9.3 \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont Last two columns report the median case-minus-comparison difference in prior female enrolment (percentage points). All eligible averages the controls within each crossing before taking the median across crossings. Both matching variables must meet the stated tolerance.
+\end{table}
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A3.}\enspace\textbf{Partial correlations by temporal order and adjusted schooling-first tests}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedleft\arraybackslash}p{0.14\linewidth}>{\raggedleft\arraybackslash}p{0.196\linewidth}>{\raggedleft\arraybackslash}p{0.196\linewidth}>{\raggedleft\arraybackslash}p{0.085\linewidth}@{}}\toprule
+\bfseries Economic outcome & \bfseries Stage & \bfseries Systems / windows & \bfseries Schooling first & \bfseries Economy first & \bfseries Holm p\textsuperscript{1} \\
+\midrule
+GDP per person & Primary & 148 / 1,924 & $-$0.015\newline [$-$0.145, +0.115] & $-$0.046\newline [$-$0.146, +0.054] & 1.000 \\
+GDP per person & Lower sec. & 144 / 1,872 & +0.079\newline [$-$0.034, +0.192] & +0.010\newline [$-$0.072, +0.092] & 1.000 \\
+GDP per person & Upper sec. & 144 / 1,872 & +0.152\newline [+0.055, +0.248] & +0.081\newline [$-$0.021, +0.184] & 0.095 \\
+GDP per person & Tertiary & 105 / 958 & +0.003\newline [$-$0.126, +0.133] & +0.030\newline [$-$0.171, +0.232] & 1.000 \\
+\addlinespace[3pt]
+Export complexity & Primary & 133 / 1,964 & $-$0.022\newline [$-$0.174, +0.129] & $-$0.052\newline [$-$0.156, +0.052] & 1.000 \\
+Export complexity & Lower sec. & 129 / 1,909 & +0.047\newline [$-$0.064, +0.159] & +0.028\newline [$-$0.126, +0.183] & 1.000 \\
+Export complexity & Upper sec. & 129 / 1,909 & +0.097\newline [+0.023, +0.171] & $-$0.084\newline [$-$0.257, +0.090] & 0.403 \\
+Export complexity & Tertiary & 99 / 1,014 & +0.053\newline [$-$0.056, +0.162] & $-$0.104\newline [$-$0.226, +0.018] & 1.000 \\
+\addlinespace[3pt]
+Tax share & Primary & 97 / 1,112 & $-$0.117\newline [$-$0.297, +0.063] & +0.136\newline [$-$0.003, +0.274] & 1.000 \\
+Tax share & Lower sec. & 95 / 1,099 & +0.062\newline [$-$0.116, +0.239] & +0.089\newline [$-$0.033, +0.211] & 1.000 \\
+Tax share & Upper sec. & 95 / 1,099 & +0.010\newline [$-$0.098, +0.119] & +0.006\newline [$-$0.121, +0.133] & 1.000 \\
+Tax share & Tertiary & 69 / 661 & +0.035\newline [$-$0.116, +0.186] & +0.168\newline [$-$0.030, +0.365] & 1.000 \\
+\addlinespace[3pt]
+Wage employment & Primary & 161 / 2,407 & $-$0.033\newline [$-$0.143, +0.076] & $-$0.027\newline [$-$0.117, +0.063] & 1.000 \\
+Wage employment & Lower sec. & 157 / 2,347 & $-$0.034\newline [$-$0.143, +0.076] & $-$0.022\newline [$-$0.129, +0.085] & 1.000 \\
+Wage employment & Upper sec. & 157 / 2,347 & +0.047\newline [$-$0.103, +0.197] & +0.039\newline [$-$0.070, +0.149] & 1.000 \\
+Wage employment & Tertiary & 115 / 1,145 & 0.000\newline [$-$0.291, +0.291] & +0.074\newline [$-$0.056, +0.205] & 1.000 \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont Estimates and pointwise 95\% intervals use both outcome dates. Figure 6 uses the identical country-years and shows each date separately. Delta-method intervals allow for uncertainty in both residual variances and use system clustering. Models include country and year effects, both starting levels and prior outcome change. Both directions use the same observations in each row. \textsuperscript{1} Holm-adjusted p-value for the zero-slope test across the sixteen schooling-first comparisons. The smallest adjusted p-value is 0.095.
+\end{table}
+
+A government deciding its next budget might reasonably want a more direct comparison. What happened to similar economies when one substantially increased real education spending per resident and another kept spending roughly level or reduced it? I compared increases of at least 25\% over five years with increases of at most 5\%, matching systems in the same year on initial income, initial spending, previous income growth, and lower-secondary enrolment. Subsequent growth played no part in selecting pairs. Eleven pairs met the criteria. In seven, the economy that increased spending faster subsequently grew faster. The median advantage in annual growth of real GDP per person over the next decade was 0.41 percentage points. The individual differences ranged from $-$3.73 to +3.68 points. Tighter comparability requirements left four pairs. Both members of every pair continued financing schools. Their budgets could also respond to economic prospects that a match on past income would miss. Initial income and spending could each differ by a factor of up to 1.5, prior annual income growth by two percentage points and lower-secondary gross enrolment by twelve points. Prior income growth spans years $-$5 to 0. Lower-secondary enrolment is averaged over the initial block. The tighter match allows a factor of 1.3 for income and spending, one point for growth and eight for enrolment. Real spending per resident is averaged over years $-$2 through 0 and +3 through +5 relative to the anchor, with at least two reports per block. The subsequent decade starts after the latter block.
+
+Figure A1 gives the eleven comparisons their country names. Peru subsequently grew more slowly than Armenia. Ireland’s +3.68-point advantage over Sweden covers 2009–2019 and includes the 2015 relocation of multinational balance sheets dominated by intellectual property, which raised measured Irish GDP (Central Statistics Office, 2017). Omitting Ireland leaves a median advantage of +0.40 points across the other ten pairs. Removing each distinct country in turn, on either side and in every year it appeared, left the median total-budget advantage between +0.38 and +0.68 points. Its substantive interpretation changes with the expenditure being measured. The median differences for primary and tertiary budgets were $-$0.63 and $-$0.81 points across twelve pairs each. Only three secondary-budget pairs qualified, all with positive differences (Table A4). These stage comparisons use different countries. They give no basis for choosing which level would have produced the larger return in a given country. During the spending divergence itself, the median income-growth advantage had already reached +1.41 points per year. In the following decade the median was +0.95 across the five 2004 pairs and $-$0.13 across the six 2009 pairs. Rising income could already have helped finance the spending difference.
+
+The result is also sensitive to which histories are removed together. In a retrospective check I excluded all pairs involving Ukraine, Lebanon, or Iran, countries flagged for major disruptions. Four of the eight remaining higher-spending countries grew faster, and the median difference fell from +0.41 to $-$0.14 points per year. This omission holds matches fixed. The dates and intensity of the disruptions differ, so it cannot estimate what any war, crisis, or sanction cost.
+
+\plate{A1-budgets}{A1}{Economic growth after eleven national education budgets diverged.}{The first country’s average real public education spending per resident rose by at least 25\% between years $-$2 to 0 and +3 to +5 relative to the anchor. In the second country it rose by at most 5\% or fell. Each dot is the first country’s annualized real GDP-per-person growth minus the second’s in the following ten years. Lines connect individual observations to zero. The median difference is +0.41 percentage points per year, compared with +1.41 during the spending divergence. The subsequent medians are +0.95 for the five 2004 pairs and $-$0.13 for the six 2009 pairs.}
+
+Only one of the twelve primary pairs and one of the twelve tertiary pairs reproduce the corresponding country pair and year from the total-budget comparison. For primary budgets the median later growth difference was +0.19 points among seven pairs starting in 2004 and $-$0.93 among five starting in 2009. For tertiary budgets it was negative in both groups ($-$1.54 and $-$0.81). Before the spending divergence, median growth differences were mildly positive in both stage samples. A simple story in which the higher-spending countries were already growing more slowly has little support here. These results locate the negative medians in particular samples and periods.
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A4.}\enspace\textbf{Subsequent GDP growth by budget comparison}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedleft\arraybackslash}p{0.11\linewidth}>{\raggedleft\arraybackslash}p{0.14\linewidth}>{\raggedleft\arraybackslash}p{0.14\linewidth}>{\raggedleft\arraybackslash}p{0.22\linewidth}@{}}\toprule
+\bfseries Spending series / match & \bfseries Pairs & \bfseries Positive & \bfseries Median & \bfseries Omit one country \\
+\midrule
+Total · original & 11 & 7 & +0.41 & +0.38 to +0.68 \\
+Total · tighter match & 4 & 3 & +0.62 & — \\
+Primary & 12 & 5 & $-$0.63 & $-$0.78 to $-$0.21 \\
+Secondary & 3 & 3 & +1.41 & +0.95 to +1.42 \\
+Tertiary & 12 & 3 & $-$0.81 & $-$1.18 to $-$0.78 \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont Median growth differences and deletion ranges are in percentage points per year. Each deletion removes every pair containing the omitted country. Partners are held fixed. The tighter total-budget row rematches under tighter baseline criteria. Positive counts refer to pair episodes. The stage-specific samples differ. Joint exclusion of total-budget pairs involving Ukraine, Lebanon, or Iran leaves eight pairs and a median difference of $-$0.14. This post hoc omission holds matches fixed.
+\end{table}
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A5.}\enspace\textbf{Central funding and the sustained crossing of 20\% primary enrolment}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedleft\arraybackslash}p{0.1\linewidth}>{\raggedleft\arraybackslash}p{0.17\linewidth}>{\raggedleft\arraybackslash}p{0.125\linewidth}>{\raggedleft\arraybackslash}p{0.135\linewidth}>{\raggedleft\arraybackslash}p{0.17\linewidth}@{}}\toprule
+\bfseries System & \bfseries First funds & \bfseries Below / at or above & \bfseries Confirmed & \bfseries Sources\textsuperscript{1} & \bfseries Named bounds \\
+\midrule
+Argentina & 1871 & 1880 / 1885 & 1890 & M / M / M & 1880 / 1885 \\
+Bolivia & 1826 & 1905 / 1910 & 1915 & M / M / — & 1905 / 1910 \\
+Chile & 1860 & 1885 / 1890 & 1895 & M / M / M & 1885 / 1890 \\
+Colombia & 1834 & 1895 / 1900 & 1905 & M / — / — & 1895 / 1910 \\
+Costa Rica & 1825 & 1870 / 1875 & 1880 & — / — / — & — / 1895 \\
+Cuba & 1844 & 1880 / 1885 & 1890 & B / — / B & 1880 / 1890 \\
+El Salvador & 1871 & 1880 / 1885 & 1890 & — / K / K & — / 1885 \\
+Finland & 1849 & 1885 / 1890 & 1895 & M / M / M & 1885 / 1890 \\
+Greece & 1885 & 1850 / 1855 & 1860 & — / — / K & — / 1860 \\
+Ireland & 1831 & 1845 / 1850 & 1855 & — / M / M & — / 1850 \\
+Jamaica & 1835 & 1850 / 1855 & 1860 & — / — / — & — / 1870 \\
+Mexico & 1842 & 1860 / 1865 & 1870 & — / — / B & — / 1870 \\
+Paraguay & 1870 & 1900 / 1905 & 1910 & M / M / M & 1900 / 1905 \\
+Peru & 1862 & 1900 / 1905 & 1910 & M / M / M & 1900 / 1905 \\
+Portugal & 1854 & 1860 / 1865 & 1870 & — / — / M & 1850 / 1870 \\
+Trinidad \& Tobago & 1835 & 1870 / 1875 & 1880 & M / M / M & 1870 / 1875 \\
+Uruguay & 1826 & 1870 / 1875 & 1880 & — / M / M & — / 1875 \\
+Venezuela & 1870 & 1920 / 1925 & 1930 & K / M / M & 1920 / 1925 \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont \textsuperscript{1} In order of the last observation below 20\%, the first at or above, and the confirming observation. M = Mitchell (2003), K = Banks and Wilson (2013), B = Benavot and Riddle (1988), — = no named source for that cell. The final column gives the latest named observation in the preceding below-threshold spell and the first of at least two named observations in the subsequent above-threshold spell. This search can extend beyond the confirmation column. Bolivia and Colombia qualify because later named observations also fall in the same above-threshold spell. Policy dates from Paglayan (2021), enrolment and source labels from Lee and Lee (2016).
+\end{table}
+
+\clearpage
+
+\major{Appendix. Data, estimating equations and sensitivity}
+
+\minor{Outcome histories and units of comparison}
+
+Let $t$ be the date separating a preceding interval of $h$ years from a subsequent interval of $H$ years in system $i$. Write $\Delta^-V=V(t)-V(t-h)$ and $\Delta^+V=V(t+H)-V(t)$. In each equation $\alpha_i$ and $\lambda_t$ are system and anchor-year fixed effects. Each eligible system–year window contributes one observation. Table A6 describes the changes entering selected comparisons on their actual estimation samples.
+
+\begin{equation}\Delta^+Y=\alpha_i+\lambda_t+\beta\,\Delta^- X+\gamma\,\Delta^- Y+\delta\,X(t-h)+\theta\,Y(t-h)+b'D+\varepsilon_{it}\end{equation}
+
+For Table 1, h = H = 3 and X and Y are 100 times the natural log of the respective counts. The reported contrast is $100(1.10^{\beta}-1)$, the percentage difference in later growth factors associated with a 10\% larger earlier growth factor. D is empty in the ordinary model. The age-adjusted model includes log changes in the official primary and lower-secondary age populations over each interval. Final-grade entrants are reconstructed from the gross intake ratio times the population of official age for that grade. Regional estimates apply the same equation within region. The staffing interaction adds initial $\log_2$ teachers per resident of lower-secondary age, centered at its sample median, and its product with $\Delta^{-}$X. Both staffing and the population denominator are measured at t$-$3.
+
+\begin{equation}\Delta^+Y=\alpha_i+\lambda_t+\beta Z+\gamma\,\Delta^-Y+\theta\,Y(t)+\kappa\log\mathrm{income}(t)+\varepsilon_{it}\end{equation}
+
+For Table 2, h = 5. Z is either the five-year change in a log earnings ratio, the percentage of firms reporting a workforce constraint at t, or the five-year log change in real education spending per resident. Each reported contrast scales $\beta$ by ten. The following window is five years for households and firms and ten for the fiscal comparison. The fiscal outcome is either percentage points of tax/GDP or 100 times the log change in implied tax per resident. In equation (2) the outcome level is already measured at the anchor. Omitting its prior change leaves that anchor level in place.
+
+\begin{equation}r=\operatorname{corr}\bigl(\operatorname{resid}[\Delta^- X\mid C],\,\operatorname{resid}[\Delta^+Y\mid C]\bigr)\end{equation}
+
+In Table A3, h = 5, H = 10 and C contains the fixed effects, X(t$-$h), Y(t$-$h) and $\Delta^{-}$Y. Each residual is obtained from a separate least-squares regression on C. The reverse comparison exchanges X and Y throughout, including which variable supplies prior growth, on the same system-years. Intervals use country-clustered scores, a finite-sample correction and a t reference with one fewer degree of freedom than systems. For a partial correlation the delta-method interval allows both residual variances to vary. Holm adjustment uses the corresponding clustered zero-slope tests over the sixteen schooling-first comparisons. That family was chosen after exploration of the wider panel. Its adjusted probabilities do not account for the earlier choice of outcomes or comparisons.
+
+When outcome history enters a fixed-effects regression, past outcome changes can be correlated with the transformed error in short panels (Nickell, 1981). The shared endpoint in adjoining changes can also transmit measurement error with opposite signs. The checks in Table A7 remove prior growth while holding rows fixed. In equations (1) and (3), they separately retain the outcome at the early date or the anchor. Conditioning on early level and intervening growth is algebraically equivalent to conditioning on both levels. These changes expose sensitivity to the conditioning decision. None supplies an exogenous change in schooling or a bias-corrected causal estimate.
+
+\minor{Forecasts for entry to the final primary grade and lower-secondary rolls}
+
+In the original comparison at origin $t$ the outcome is log count at $t+6$ minus log count at $t+1$. The three benchmark predictors are the log target count at t, its change since t$-$5 and prior five-year log growth of its official-age population. The fourth predictor in the augmented model is prior five-year log growth in the other stage. I standardized predictors on the training data and fit ridge regression with penalty one and an unpenalized intercept. Five folds assign sorted country codes round-robin. For each test system and origin, I excluded its entire fold from training and kept only training outcomes ending by t. Fitting required at least 30 training systems. Both models used the same reported endpoints. These retrospective releases include revisions made after the forecast dates.
+
+I averaged squared errors within each test system and then gave systems equal weight. A positive difference in loss favours the added predictor. For secondary rolls the benchmark mean squared error was 0.031904 across 368 windows in 84 systems. The mean improvement was $-$0.001756 (simultaneous interval $-$0.006816 to +0.002467). In reverse, the benchmark error was 0.018912 across 344 windows in 80 systems and improvement was $-$0.000085 ($-$0.000549 to +0.000414). Intervals use 10,000 country bootstrap draws, conditional on fitted predictions, with Bonferroni limits across 12 planned comparisons. Ridge uses three or four penalized slopes. The intervals use empirical quantiles and do not assume residual t degrees of freedom.
+
+I added the timing comparison after reviewing the five-year results. For each horizon I trained the two models afresh using all eligible earlier observations. To examine changes in coverage I scored the forecasts again on dates shared by all four horizons within each direction. I resampled systems 50,000 times, retaining each system’s forecasts together. Figure 3b expresses the change as a percentage of benchmark error, so a reduction favours the added predictor. I used Bonferroni limits across the sixteen estimates. For the one-year forecast of secondary enrolment, the interval ran from a 19.1\% to a 1.0\% reduction on all eligible dates. On shared dates it ran from a 25.7\% reduction to a 4.5\% increase. The difference between the one-year and original forecasts on the shared dates was 13.9 percentage points in favour of the one-year forecast. Its interval ran from 2.1 points against to 47.2 points in favour after adjustment for six paired comparisons across horizons. The records track total enrolment. They cannot identify which pupils made the transition.
+
+\minor{Admissions bounds and independent registers}
+
+Let U and L count residents aged 20–24 with at least upper- and lower-secondary completion. With counts in thousands, call a rise if U$_{2020}$ $-$ L$_{2005}$ > 0.5 and a fall if L$_{2020}$ $-$ U$_{2005}$ < $-$0.5. Otherwise either direction is possible. I compared national upper-secondary admissions for matched years fifteen years apart in 1998–2000 and 2013–15. Bulgaria, Cyprus, Czechia, Estonia, Hungary, Latvia, Poland, Romania, Slovakia and Slovenia recorded the predicted declines. Luxembourg recorded the predicted rise. Ireland recorded a rise against a predicted decline. Annual admissions measure flows, while the attainment bounds refer to residents who remained in the country. All twelve register comparisons span the change from ISCED 1997 to ISCED 2011.
+
+\minor{Women’s schooling, subsequent births and the next generation}
+
+Each of 111 systems contributes one difference between the 1970 and 1990 cohorts of women aged 20–24. S is the gain in women’s primary completion in ten-point units, F is the reduction in births per woman at ages 25–39, and C is the gain in lower-secondary completion in the younger generation in percentage points. I estimated F = a(region) + bS + controls and C = a(region) + dF + eS + controls. Both models adjust for initial schooling, fertility and baseline log income. The second adds initial completion in the younger generation. Intervals use HC3 standard errors and residual degrees of freedom. Estimates are b = 0.167 and d = 8.80.
+
+Women’s completed primary or higher attainment comes from Barro and Lee (2013), release 2.2. For the five maternal birth years in each group, I summed UN World Population Prospects 2024 age-specific fertility rates at the ages and dates the women reached, then averaged across birth years. For the younger cohort I assigned a representative maternal age of 27 at birth and used UIS modelled completion at age 18 for lower secondary. It is an estimate for residents of the system. Fertility, school construction and family income could change together without a reduction in family size causing the later gain in completion.
+
+\minor{Missing years and uncertainty}
+
+Figure 3a uses 100 conditional trajectories for missing final-grade intake between observations up to ten years apart. The model uses changes in log gross intake, secondary rolls and the age populations. Observed endpoints stay fixed. I pooled estimates using within-draw, system-clustered variance and between-draw variance. An alternative intake model omits secondary rolls. A separate joint sensitivity draws the school and population series together on log scales, using correlated annual increments, four chains and 25 draws per chain, with a ten-year maximum gap. These retrospective models use observations on both sides of a gap. The rolling forecast uses reported endpoints.
+
+The ILO screen retained 20 completion trajectories and used 20 conditional Gaussian random-walk bridges for internal labour and tertiary gaps of at most five years. The school completion model used bounded gaps between survey observations. The screen compares two five-year changes at distinct endpoints, centres changes by period and pools Fisher-transformed correlations using within- and between-draw variance with country clustering. Of 2,751,974 deliberately hidden reported labour values, 87.1\% fell within nominal 95\% draw intervals. The observed screen contained 339,414 tests and the extended screen 504,572. Holm’s first observed threshold was 0.05/339,414, about 1.47 $\times$ $10^{-7}$. The 66-hit audit fixed the correction when changing coverage. Retaining the same rows reproduced every hit. When the sample changed, country composition, the imputation model and the distribution of predictors could all affect the estimates.
+
+The export-complexity sensitivity used 100 retrospective completion draws conditional on economic outcomes. In 200 repetitions I transferred reporting calendars from low-income systems to the original 24, held those 24 out of parameter fitting, and compared imputed schooling with the deliberately hidden values on identical surviving windows. The mean ECI-first correlation was 0.18 with the hidden values restored and 0.09 with imputation. This exercise measures sensitivity to those calendars in countries whose schooling was observed. It cannot recover the unknown values in countries that never reported them.
+
+For the fee sensitivity, the main comparison requires at least three donors with both observations. The common-baseline check also requires observations at all three pre-reform dates for the treated system and its donors. The same donors contribute to each baseline at a given event year. The six-year statistic weights each event year equally. Country bootstrap draws resample full histories and omit draws missing a required event year. This check uses percentile intervals, whereas the original event plot uses bootstrap standard errors.
+
+\minor{Data sources}
+
+School rolls, staff, official-age populations, gross participation and modelled completion come from the UNESCO Institute for Statistics OPRI (February 2026) and SDG (November 2026) releases. Eurostat and OECD education collections supply the administrative graduate and bachelor’s entrant series. The archive records which source supplies each flow. Completion is measured among people three to five years older than the intended age for the last grade. A gross enrolment ratio counts pupils of all ages relative to a designated age group.
+
+Income in Figure 6 is the natural log of GDP per person in constant 2011 international dollars from the Maddison Project Database 2023, as distributed by Our World in Data (Bolt and van Zanden, 2024). For Table 2 and the matched budgets, World Development Indicators supplies real GDP per person in constant 2021 international dollars and population. The UIS spending series measures real government education expenditure in constant PPP units, converted from millions to units and divided by total population. Implied tax per person multiplies PPP GDP per person by the reported tax share divided by 100.
+
+The Growth Lab’s SITC Economic Complexity Index uses the diversity of a country’s goods exports and the ubiquity of the products it sells. I retain country-years included in the published rankings. Changes are in index units. The national tax share is WDI GC.TAX.TOTL.GD.ZS, tax revenue as a percentage of GDP. Wage employment is WDI SL.EMP.WORK.ZS, the ILO modelled share of employed people in wage and salaried work. Changes in both shares are in percentage points.
+
+World Bank Enterprise Surveys indicator WK10 is the percentage of surveyed firms that identify an inadequately educated workforce as a major constraint. The ILOSTAT series EAR\_EMTA\_SEX\_EDU\_NB\_A reports mean monthly employee earnings by education, both sexes. I calculate earnings ratios within the same survey source. Eurostat household accounts nama\_10\_co3\_p3 give spending on secondary and tertiary education services (CP102 and CP104) in chain-linked 2015 volumes, in millions of national currency units. I convert each to real spending per resident. These accounts cover payments for services and exclude the time a student forgoes at work.
+
+For the productivity comparisons I ranked attainment among adults aged 25–64 and output per worker within each year. Wittgenstein Centre (n.d.) estimates supply the shares with at least lower and upper secondary education. Barro and Lee (2013) supply completed tertiary education and mean years of schooling. I used World Development Indicators GDP per employed person (SL.GDP.PCAP.EM.KD, constant 2021 PPP dollars). The common comparison covers 134 systems and 267 ten-year windows. Each direction conditions on origin date and the starting rank of its own outcome. A high value can reflect persistent differences in national income, capital or industrial structure as well as skills acquired in school.
+
+\minor{Exploratory search ledger}
+
+The two original searches recorded 57,291,101 and 38,420,908 fits, respectively. In the first, 56,077,352 fits came from repeated country groupings. The second compared 50 substantive groupings with 400 random repartitions. The corrected run removed country and period effects jointly on the unbalanced panel and used finite-sample country-clustered inference. Its 38,420,319 completed group fits differ from the original total by 589. The original ledger also counted 544 pooled reference fits. Of the remaining difference, 30 group fits failed the residual-variation check and 15 the rank check. The 627,412 cells below the size threshold were outside the corrected count.
+
+With a separate 5\% Benjamini–Hochberg screen for each model’s 272 directed links, the original retained 35 links with and 35 without country trends. The corrected counts were 22 with and 23 without. Requiring a link to recur in the same group under both models yielded zero under either procedure. The smallest attainable permutation p-value was 1/401, so at least 14 links had to pass together for a rejection. This screen tests whether substantive country groupings outperformed random partitions under its reference distribution. It gives no estimate of the fiscal or income return to a school.
+
+\minor{Checks on detection and uncertainty}
+
+I followed Morris, White and Crowther (2019) in distinguishing the quantity assigned, the procedure used to estimate it and the criterion for recovery. For the November income comparison, I first estimated ten-year log income growth on secondary gross enrolment, initial log income, urbanization, country and decade effects. I kept the fitted contributions other than schooling. I multiplied each country’s residuals by one randomly drawn sign shared by all its dates, and added the assigned contribution of schooling. For a proportional gain $g$ per ten points this contribution was $\log(1+g)(S_{it}-\bar S_i)/10$. The regional exercise reversed the sign of this coefficient in one region. These are conditional outcomes. Simulated income at the end of one window does not replace observed income at the start of another.
+
+I used the same random signs for the two specifications in each repetition. Following Owen (ch. 8, §8.6), I calculated the standard error of a difference from the standard deviation of the paired differences divided by the square root of the number of repetitions. At the 2\% gain the first specification detected the relationship 16.10 percentage points more often (Monte Carlo standard error 0.56 points). The first run used 200 panels. I ran the pooled comparison again with 10,000 independent draws to limit the maximum standard error of a proportion to 0.5 percentage points. Figure 7 uses the second run. The grouping comparison retains the first 200 panels and all 400 random partitions within each. I held the other 271 probabilities fixed. Even the smallest attainable probability for this single link gave an adjusted value of 0.068 in the test requiring both specifications in the same group.
+
+For Table A3 I used 2,000 panels with a common sign per system across the sixteen schooling-first equations. I set each slope in turn to give a target partial correlation of 0.10, scaling the standard deviation of the fitted model’s residuals by $0.10/\sqrt{1-0.10^2}$ and dividing by the residual standard deviation of the predictor after adjustment. With one active association at a time the average detection rate fell from 36.6\% individually to 11.6\% after Holm adjustment. The paired reduction was 25.0 percentage points (Monte Carlo standard error 0.26 points).
+
+When I set every school coefficient to zero, at least one adjusted test rejected zero in 221 of 2,000 panels. In a second run the count was 220. As a further check I used the first run’s distribution of absolute test statistics for each equation to calculate probabilities in the second. The count fell to 88 (4.4\%). Table A3 retains the original country-clustered probabilities. Their accuracy depends on the reference distribution even after adjustment for multiple comparisons. The simulations preserve dependence within countries and omit correlated disturbances across countries. Their precision describes variation across artificial panels conditional on those choices.
+
+For the split comparisons I estimated separate controls and country and year effects on each side. I used starting completion of 70\% (30\% gross enrolment for tertiary) and sample medians for the other divisions. I required 30 systems and 80 windows on each side. The tests cover both directions of the sixteen comparisons and the primary intake comparison, each divided four ways. I paired country contributions to the variance of each difference and applied Holm adjustment across all 136, assigning probability one to unavailable comparisons. For opposing signs I used the largest of the two two-sided probabilities and the probability for the difference, assigning one when signs agreed, before applying the same adjustment.
+
+For the productivity comparison, I drew two correlated standard normal country characteristics and added independent normal disturbances at each date. I chose the weights to approximate the initial rank correlation and each series’ ten-year rank persistence. I retained country membership at each date and repeated the rank calculation 2,000 times for each level and persistence assumption. With distinct persistence, the central 95\% of simulated directional differences ran from $-0.147$ to $0.212$ at lower secondary and $-0.148$ to $0.212$ at upper secondary. These ranges describe the simulation. They exclude common changes in the underlying country characteristics by construction.
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A6.}\enspace\textbf{Descriptive statistics for the observed estimation windows}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.39\linewidth}>{\raggedleft\arraybackslash}p{0.15\linewidth}>{\raggedleft\arraybackslash}p{0.195\linewidth}>{\raggedleft\arraybackslash}p{0.195\linewidth}@{}}\toprule
+\bfseries Model variables (earlier $\rightarrow$ later) & \bfseries Systems / windows & \bfseries Earlier mean (SD) & \bfseries Later mean (SD) \\
+\midrule
+Final primary entrants $\rightarrow$ lower-secondary roll & 159 / 1,767 & 2.68 (12.90) & 3.38 (14.39) \\
+Upper-secondary roll $\rightarrow$ tertiary roll & 139 / 1,823 & 4.48 (17.24) & 10.31 (20.03) \\
+Secondary graduates $\rightarrow$ bachelor’s entrants & 43 / 213 & $-$0.51 (14.32) & 1.76 (12.16) \\
+Pay gap $\rightarrow$ secondary household spending & 29 / 226 & $-$1.50 (6.45) & 4.28 (38.01) \\
+Pay gap $\rightarrow$ tertiary household spending & 29 / 226 & $-$1.80 (6.22) & $-$0.60 (46.80) \\
+Firm complaints $\rightarrow$ upper-secondary GER & 46 / 114 & 23.66 (12.86) & 3.78 (9.61) \\
+Firm complaints $\rightarrow$ tertiary GER & 40 / 105 & 22.60 (12.60) & 4.22 (9.97) \\
+Public spending $\rightarrow$ tax share & 84 / 747 & 16.47 (22.31) & 0.36 (3.30) \\
+Public spending $\rightarrow$ implied tax per resident & 84 / 747 & 16.47 (22.31) & 22.85 (28.68) \\
+Upper-secondary completion $\rightarrow$ GDP & 144 / 1,872 & 3.12 (3.23) & 23.87 (26.24) \\
+Upper-secondary completion $\rightarrow$ complexity & 129 / 1,909 & 3.12 (3.26) & $-$0.01 (0.40) \\
+Upper-secondary completion $\rightarrow$ tax share & 95 / 1,099 & 2.73 (3.25) & 0.38 (3.15) \\
+Upper-secondary completion $\rightarrow$ wage work & 157 / 2,347 & 3.26 (3.27) & 2.09 (3.81) \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont One vote per eligible window. Values are changes except the level of firm complaints (\%). School counts, pay ratios, spending, GDP and implied tax receipts are in log points (100 $\times$ change in log). Completion, GER, tax share and wage employment are in percentage points. Complexity is in index units. The first three rows span three years before and after the anchor. In the actor and macro rows the earlier window is five years. The later window is five years for spending by households and enrolment after firm complaints, ten for the other rows. The replication file gives means, standard deviations and medians for every Table A3 comparison and both directions.
+\end{table}
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A7.}\enspace\textbf{Which earlier outcome measurements enter the model?}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedleft\arraybackslash}p{0.14\linewidth}>{\raggedleft\arraybackslash}p{0.16\linewidth}>{\raggedleft\arraybackslash}p{0.17\linewidth}@{}}\toprule
+\bfseries Comparison & \bfseries Two dates & \bfseries Early level only & \bfseries Anchor level only \\
+\midrule
+Final primary entrants $\rightarrow$ lower-secondary roll & +3.71 & +1.67 & +3.61 \\
+Upper-secondary roll $\rightarrow$ tertiary roll & +2.82 & +2.52 & +3.04 \\
+Secondary graduates $\rightarrow$ bachelor’s entrants & +0.56 & $-$1.55 & +0.51 \\
+Pay gap $\rightarrow$ secondary household spending & +1.59 & — & +3.18 \\
+Pay gap $\rightarrow$ tertiary household spending & +1.19 & — & +1.37 \\
+Firm complaints $\rightarrow$ upper-secondary GER & +0.33 & — & +0.26 \\
+Firm complaints $\rightarrow$ tertiary GER & $-$1.28 & — & $-$1.38 \\
+Public spending $\rightarrow$ tax share & $-$0.01 & — & 0.00 \\
+Public spending $\rightarrow$ implied tax per resident & $-$0.97 & — & $-$0.70 \\
+Upper-secondary completion $\rightarrow$ GDP & +0.152 & $-$0.002 & +0.157 \\
+Upper-secondary completion $\rightarrow$ complexity & +0.097 & +0.050 & +0.093 \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont Each row uses identical systems and windows across specifications. The two-date model conditions on both the early and anchor outcome levels through a level and its intervening change. Alternatives retain one outcome level. Equation (2) already uses the anchor level, so its sensitivity check drops prior growth. School-level estimates are percentage differences in later growth factors for a 10\% larger earlier factor. Actor estimates use the Table 2 units for ten units of exposure. GDP and complexity rows are partial correlations. Intervals and all 32 macro comparisons are in the baseline-sensitivity results linked from the replication index.
+\end{table}
+
+\begin{table}[!htbp]\raggedright
+{\sffamily\bfseries\color{accent}Table A8.}\enspace\textbf{Secondary expansion and stall pairs}\par\smallskip
+\sffamily\fontsize{9.3}{11.1}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.255\linewidth}>{\raggedleft\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedleft\arraybackslash}p{0.15\linewidth}>{\raggedleft\arraybackslash}p{0.115\linewidth}@{}}\toprule
+\bfseries Rise & \bfseries Period & \bfseries Stall & \bfseries Period & \bfseries Prior staff \\
+\midrule
+Oman & 1990–1995 & Zimbabwe & 1995–2000 & Yes \\
+Botswana & 1995–2000 & Namibia & 2000–2005 & Yes \\
+Dominican Republic & 1995–2000 & Bangladesh & 2000–2005 & — \\
+Peru & 1995–2000 & Belize & 1995–2000 & — \\
+Paraguay & 1995–2000 & Nauru & 2000–2005 & — \\
+Bhutan & 2000–2005 & Malawi & 2000–2005 & — \\
+Algeria & 2000–2005 & Panama & 1995–2000 & — \\
+Nicaragua & 2000–2005 & Eritrea & 2005–2010 & Yes \\
+Nepal & 2000–2005 & Ghana & 1995–2000 & Yes \\
+Syria & 2000–2005 & Yemen & 2005–2010 & — \\
+Indonesia & 2005–2010 & Honduras & 2010–2015 & Yes \\
+Lesotho & 2005–2010 & Ethiopia & 2010–2015 & — \\
+Solomon Islands & 2005–2010 & Tanzania & 2010–2015 & — \\
+Laos & 2010–2015 & Burundi & 2015–2020 & Yes \\
+Senegal & 2010–2015 & Liberia & 2015–2020 & Yes \\
+São Tomé and Príncipe & 2010–2015 & Benin & 2015–2020 & Yes \\
+Côte d’Ivoire & 2015–2020 & Nigeria & 2015–2020 & — \\
+\bottomrule\end{tabular*}
+\par\smallskip\normalfont\fontsize{9.1}{11.2}\selectfont Each row compares two five-year periods. The last column marks pairs with comparable earlier primary staffing density with the common-offset rule described in the text. The file of matched pairs gives the source country codes.
+\end{table}
+
+\clearpage
+
+\major{References}\begingroup\raggedright\fontsize{9.7}{12.2}\selectfont\setlength{\parskip}{4.5pt}\urlstyle{same}
+
+\sourceentry{African Development Bank (1998). Botswana: Education V Project. Project Completion Report. ADB/BD/IF/98/82.}
+
+\sourceentry{\href{https://doi.org/10.1093/jeea/jvy022}{Aghion, P., X. Jaravel, T. Persson, and D. Rouzet (2019). Education and military rivalry. Journal of the European Economic Association, 17(2), 376–412.}}
+
+\sourceentry{\href{https://doi.org/10.1257/000282802762024629}{Angrist, J. D., E. Bettinger, E. Bloom, E. King, and M. Kremer (2002). Vouchers for private schooling in Colombia: Evidence from a randomized natural experiment. American Economic Review, 92, 1535–1558.}}
+
+\sourceentry{Angrist, J. D., E. Bettinger, and M. Kremer (2006). Long-term educational consequences of secondary school vouchers: Evidence from administrative records in Colombia. American Economic Review, 96(3), 847–862. https://doi.org/10.1257/aer.96.3.847}
+
+\sourceentry{\href{https://doi.org/10.1038/s41586-021-03323-7}{Angrist, N., S. Djankov, P. K. Goldberg, and H. A. Patrinos (2021). Measuring human capital using global learning data. Nature, 592, 403–408.}}
+
+\sourceentry{\href{https://doi.org/10.1017/S0003055413000257}{Ansell, B., and J. Lindvall (2013). The political origins of primary education systems: Ideology, institutions, and interdenominational conflict in an era of nation-building. American Political Science Review, 107, 505–522.}}
+
+\sourceentry{\href{https://doi.org/10.1257/aer.20120901}{Atkin, D. (2016). Endogenous skill acquisition and export manufacturing in Mexico. American Economic Review, 106, 2046–2085.}}
+
+\sourceentry{Banks, A. S., and K. A. Wilson (2013). Cross-National Time-Series Data Archive. Databanks International.}
+
+\sourceentry{Barro, R. J., and J.-W. Lee (2013). A new data set of educational attainment in the world, 1950–2010. Journal of Development Economics, 104, 184–198. Attainment data, version 2.2.}
+
+\sourceentry{\href{https://doi.org/10.1257/mac.3.3.92}{Becker, S. O., E. Hornung, and L. Woessmann (2011). Education and catch-up in the Industrial Revolution. American Economic Journal: Macroeconomics, 3, 92–126.}}
+
+\sourceentry{\href{https://doi.org/10.2307/2112627}{Benavot, A., and P. Riddle (1988). The expansion of primary education, 1870–1940: Trends and issues. Sociology of Education, 61, 191–210.}}
+
+\sourceentry{Bharti, N., A. Gethin, T. Jenmana, Z. Mo, T. Piketty, and L. Yang (2026). Human capital, unequal opportunities and productivity convergence: A global historical perspective, 1800–2100. Journal of Public Economics, 255, 105578. https://doi.org/10.1016/j.jpubeco.2026.105578}
+
+\sourceentry{\href{https://doi.org/10.1257/aer.90.5.1160}{Bils, M., and P. J. Klenow (2000). Does schooling cause growth? American Economic Review, 90, 1160–1183.}}
+
+\sourceentry{\href{https://doi.org/10.1086/446504}{Boli, J., F. O. Ramirez, and J. W. Meyer (1985). Explaining the origins and expansion of mass education. Comparative Education Review, 29, 145–170.}}
+
+\sourceentry{\href{https://doi.org/10.1111/joes.12618}{Bolt, J., and J. L. van Zanden (2024). Maddison-style estimates of the evolution of the world economy: A new 2023 update. Journal of Economic Surveys. Maddison Project Database 2023.}}
+
+\sourceentry{\href{https://doi.org/10.1257/app.5.3.27}{Burde, D., and L. L. Linden (2013). Bringing education to Afghan girls: A randomized controlled trial of village-based schools. American Economic Journal: Applied Economics, 5, 27–40.}}
+
+\sourceentry{\href{https://www.cso.ie/en/media/csoie/methods/nationalincomeandexpenditureannualresults/NIE_2016_FAQS.pdf}{Central Statistics Office, Ireland (2017). National Income and Expenditure 2016: Frequently Asked Questions.}}
+
+\sourceentry{\href{https://www.routledge.com/Constructing-Education-for-Development-International-Organizations-and/Chabbott/p/book/9780815338291}{Chabbott, C. (2003). Constructing education for development: International organizations and Education for All. RoutledgeFalmer.}}
+
+\sourceentry{\href{https://doi.org/10.1017/S0022050709000400}{Chaudhary, L. (2009). Determinants of primary schooling in British India. Journal of Economic History, 69, 269–302.}}
+
+\sourceentry{\href{https://doi.org/10.1016/j.eeh.2012.02.001}{Chaudhary, L., A. Musacchio, S. Nafziger, and S. Yan (2012). Big BRICs, weak foundations: The beginning of public elementary education in Brazil, Russia, India, and China. Explorations in Economic History, 49, 221–240.}}
+
+\sourceentry{\href{https://doi.org/10.2307/2093761}{Collins, R. (1971). Functional and conflict theories of educational stratification. American Sociological Review, 36, 1002–1019.}}
+
+\sourceentry{\href{https://doi.org/10.1257/aer.20141757}{Deming, D. J., N. Yuchtman, A. Abulafi, C. Goldin, and L. F. Katz (2016). The value of postsecondary credentials in the labor market: An experimental study. American Economic Review, 106, 778–806.}}
+
+\sourceentry{\href{https://wellcomecollection.org/works/gwwsft3d}{Dore, R. (1976). The diploma disease: Education, qualification and development. George Allen \& Unwin.}}
+
+\sourceentry{\href{https://doi.org/10.1257/aer.91.4.795}{Duflo, E. (2001). Schooling and labor market consequences of school construction in Indonesia: Evidence from an unusual policy experiment. American Economic Review, 91, 795–813.}}
+
+\sourceentry{Eurostat (2026a). Household final consumption expenditure by purpose (COICOP 1999), nama\_10\_co3\_p3.}
+
+\sourceentry{Eurostat (2026b). UOE education statistics: New entrants by education level (educ\_uoe\_ent01) and graduates (educ\_uoe\_grad01).}
+
+\sourceentry{Fabregas, R., and L. Navarro-Sola (2025). Scaling education to marginalized populations: Long-run impacts of technology-aided schools. CESifo Working Paper 11779.}
+
+\sourceentry{Frankema, E. H. P. (2009). The expansion of mass education in twentieth century Latin America: A global comparative perspective. Revista de Historia Económica / Journal of Iberian and Latin American Economic History, 27, 359–396.}
+
+\sourceentry{\href{https://doi.org/10.1093/ereh/hes009}{Frankema, E. H. P. (2012). The origins of formal education in sub-Saharan Africa: Was British rule more benign? European Review of Economic History, 16, 335–355.}}
+
+\sourceentry{\href{https://doi.org/10.1111/j.1467-937X.2006.00370.x}{Galor, O., and O. Moav (2006). Das Human-Kapital: A theory of the demise of the class structure. Review of Economic Studies, 73, 85–117.}}
+
+\sourceentry{\href{https://doi.org/10.1111/j.1467-937X.2008.00506.x}{Galor, O., O. Moav, and D. Vollrath (2009). Inequality in landownership, the emergence of human-capital promoting institutions, and the great divergence. Review of Economic Studies, 76, 143–179.}}
+
+\sourceentry{\href{https://doi.org/10.1093/qje/qjaf033}{Gethin, A. (2025). Distributional growth accounting: Education and the reduction of global poverty, 1980–2019. Quarterly Journal of Economics, 140, 2571–2618.}}
+
+\sourceentry{\href{https://lkatz.scholars.harvard.edu/publications/human-capital-and-social-capital-rise-secondary-schooling-america-1910-1940}{Goldin, C., and L. F. Katz (1999). Human capital and social capital: The rise of secondary schooling in America, 1910 to 1940. Journal of Interdisciplinary History, 29, 683–723.}}
+
+\sourceentry{\href{https://doi.org/10.7910/DVN/XTAQMC}{Growth Lab at Harvard University (2019, updated series). Growth Projections and Complexity Rankings. Harvard Dataverse.}}
+
+\sourceentry{\href{https://doi.org/10.1007/s10887-012-9081-x}{Hanushek, E. A., and L. Woessmann (2012). Do better schools lead to more growth? Cognitive skills, economic outcomes, and causation. Journal of Economic Growth, 17, 267–321.}}
+
+\sourceentry{\href{https://www.sciencedirect.com/science/article/pii/S0304387815000085}{Heath, R., and A. M. Mobarak (2015). Manufacturing growth and the lives of Bangladeshi women. Journal of Development Economics, 115, 1–15.}}
+
+\sourceentry{\href{https://ourworldindata.org/grapher/children-born-per-woman}{Human Fertility Database (2026). Fertility rate, births per woman. Period tables, distributed by Our World in Data with United Nations, World Population Prospects 2024.}}
+
+\sourceentry{\href{https://ilostat.ilo.org/data/bulk/}{International Labour Organization (2026). ILOSTAT, mean earnings of employees by sex and education, annual series EAR\_EMTA\_SEX\_EDU\_NB\_A.}}
+
+\sourceentry{\href{https://doi.org/10.1162/qjec.2010.125.2.515}{Jensen, R. (2010). The (perceived) returns to education and the demand for schooling. Quarterly Journal of Economics, 125, 515–548.}}
+
+\sourceentry{\href{https://doi.org/10.1017/XPS.2024.1}{Kane, J. V. (2025). More than meets the ITT: A guide for anticipating and investigating nonsignificant results in survey experiments. Journal of Experimental Political Science.}}
+
+\sourceentry{\href{https://doi.org/10.1257/jel.39.4.1101}{Krueger, A. B., and M. Lindahl (2001). Education for growth: Why and for whom? Journal of Economic Literature, 39, 1101–1136.}}
+
+\sourceentry{\href{https://doi.org/10.1257/pandp.20261031}{Lallemant, T., and B. Dillon (2026). Beyond the campus: Indirect effects of university openings in Uganda. AEA Papers and Proceedings, 116, 201–205.}}
+
+\sourceentry{\href{https://doi.org/10.1016/j.jdeveco.2016.05.006}{Lee, J.-W., and H. Lee (2016). Human capital in the long run. Journal of Development Economics, 122, 147–169.}}
+
+\sourceentry{\href{https://econpapers.repec.org/article/aeaaecrev/v_3a82_3ay_3a1992_3ai_3a4_3ap_3a942-63.htm}{Levine, R., and D. Renelt (1992). A sensitivity analysis of cross-country growth regressions. American Economic Review, 82, 942–963.}}
+
+\sourceentry{\href{https://www.cambridge.org/core/books/abs/growing-public/explaining-the-rise-of-mass-public-schooling/EAD2E77E31B752F4214426F02CB0C156}{Lindert, P. H. (2004). Growing public: Social spending and economic growth since the eighteenth century. Cambridge University Press.}}
+
+\sourceentry{\href{https://doi.org/10.1257/app.4.4.226}{Lucas, A. M., and I. M. Mbiti (2012). Access, sorting, and achievement: The short-run effects of free primary education in Kenya. American Economic Journal: Applied Economics, 4, 226–253.}}
+
+\sourceentry{\href{https://doi.org/10.1086/321300}{Lucas, S. R. (2001). Effectively maintained inequality: Education transitions, track mobility, and social background effects. American Journal of Sociology, 106, 1642–1690.}}
+
+\sourceentry{\href{https://doi.org/10.1007/s10734-010-9384-9}{Marginson, S. (2011). Higher education in East Asia and Singapore: Rise of the Confucian model. Higher Education, 61, 587–611.}}
+
+\sourceentry{\href{https://doi.org/10.1007/s10734-016-0016-x}{Marginson, S. (2016). The worldwide trend to high participation higher education: Dynamics of social stratification in inclusive systems. Higher Education, 72, 413–434.}}
+
+\sourceentry{\href{https://www.sciencedirect.com/science/article/pii/S0305750X17304230}{McArthur, J. W., and K. Rasmussen (2018). Change of pace: Accelerations and advances during the Millennium Development Goal era. World Development, 105, 132–143.}}
+
+\sourceentry{Menefee, T. (undated). Massification and Its Mechanisms: Credential Pipelines, Compression Technology, and the Formal Economy Threshold. Philippines working manuscript, version 7. Atlas of Education, research/MASSMECH/philippines.}
+
+\sourceentry{\href{https://doi.org/10.2307/2112679}{Meyer, J. W., F. O. Ramirez, and Y. N. Soysal (1992). World expansion of mass education, 1870–1980. Sociology of Education, 65, 128–149.}}
+
+\sourceentry{\href{https://www.mext.go.jp/b_menu/hakusho/html/hpae199901/hpae199901_2_028.html}{Ministry of Education, Japan (1999). Japanese government policies in education, science, sports and culture, 1999. Part 2, question 17.}}
+
+\sourceentry{\href{https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317251.htm}{Ministry of Education, Japan (n.d.). The financing of schools under the Education System Order. Japan’s Modern Educational System: A History of the First Hundred Years.}}
+
+\sourceentry{Mitchell, B. R. (2003). International Historical Statistics. Regional volumes for Europe, the Americas, and Africa, Asia and Oceania. Palgrave Macmillan.}
+
+\sourceentry{\href{https://doi.org/10.1002/sim.8086}{Morris, T. P., I. R. White, and M. J. Crowther (2019). Using simulation studies to evaluate statistical methods. Statistics in Medicine, 38, 2074–2102.}}
+
+\sourceentry{\href{https://doi.org/10.2307/1911408}{Nickell, S. (1981). Biases in dynamic models with fixed effects. Econometrica, 49(6), 1417–1426.}}
+
+\sourceentry{\href{https://www.juliusnyerere.org/uploads/education_for_self_reliance_1967.pdf}{Nyerere, J. K. (1967). Education for self-reliance. Government Printer, Dar es Salaam.}}
+
+\sourceentry{\href{https://sdmx.oecd.org/public/rest/dataflow/OECD.EDU.IMEP/DSD_EAG_UOE_NON_FIN_STUD@DF_UOE_NF_RAW_AGE/1.1}{OECD (2026). Education at a Glance, UOE raw data by age (DF\_UOE\_NF\_RAW\_AGE, version 1.1).}}
+
+\sourceentry{\href{https://artowen.su.domains/mc/Ch-var-basic.pdf}{Owen, A. B. Monte Carlo Theory, Methods and Examples. Chapter 8, Variance reduction, §8.6.}}
+
+\sourceentry{\href{https://doi.org/10.1017/S0003055420000647}{Paglayan, A. S. (2021). The non-democratic roots of mass education: Evidence from 200 years. American Political Science Review, 115, 179–198.}}
+
+\sourceentry{\href{https://doi.org/10.1017/S0003055422000247}{Paglayan, A. S. (2022). Education or indoctrination? The violent origins of public school systems in an era of state-building. American Political Science Review, 116, 1242–1257.}}
+
+\sourceentry{\href{https://pup-assets.s3.amazonaws.com/public/onix/images/9780691261270/9780691261263.pdf}{Paglayan, A. S. (2024). Raised to Obey: The Rise and Spread of Mass Education. Princeton University Press.}}
+
+\sourceentry{\href{https://doi.org/10.1146/annurev-polisci-042623-034027}{Paglayan, A. S. (2026). Education as a political institution. Annual Review of Political Science, 29, 525–546.}}
+
+\sourceentry{\href{https://doi.org/10.1016/j.ejpoleco.2023.102362}{Paldam, M. (2024). The transition of education: A cross-country macro analysis. European Journal of Political Economy, 84, 102362.}}
+
+\sourceentry{\href{https://doi.org/10.1093/wber/15.3.367}{Pritchett, L. (2001). Where has all the education gone? World Bank Economic Review, 15, 367–391.}}
+
+\sourceentry{\href{https://doi.org/10.1080/09645292.2018.1484426}{Psacharopoulos, G., and H. A. Patrinos (2018). Returns to investment in education: A decennial review of the global literature. Education Economics, 26, 445–458.}}
+
+\sourceentry{\href{https://doi.org/10.2307/2112784}{Raftery, A. E., and M. Hout (1993). Maximally maintained inequality: Expansion, reform, and opportunity in Irish education, 1921–75. Sociology of Education, 66, 41–62.}}
+
+\sourceentry{\href{https://doi.org/10.2307/2112615}{Ramirez, F. O., and J. Boli (1987). The political construction of mass schooling: European origins and worldwide institutionalization. Sociology of Education, 60, 2–17.}}
+
+\sourceentry{\href{https://webdoc.agsci.colostate.edu/koontz/arec-econ535/papers/Sala-I-Martin\%20\%28AER\%201997\%29.pdf}{Sala-i-Martin, X. (1997). I just ran two million regressions. American Economic Review, 87, 178–183.}}
+
+\sourceentry{\href{https://doi.org/10.1177/000312240507000602}{Schofer, E., and J. W. Meyer (2005). The worldwide expansion of higher education in the twentieth century. American Sociological Review, 70, 898–920.}}
+
+\sourceentry{\href{https://doi.org/10.1038/s41562-020-0912-z}{Simonsohn, U., J. P. Simmons, and L. D. Nelson (2020). Specification curve analysis. Nature Human Behaviour, 4, 1208–1214.}}
+
+\sourceentry{\href{https://doi.org/10.2307/1882010}{Spence, M. (1973). Job market signaling. Quarterly Journal of Economics, 87, 355–374.}}
+
+\sourceentry{\href{https://www.cambridge.org/core/journals/journal-of-modern-african-studies/article/abs/role-of-democracy-in-ugandas-move-to-universal-primary-education/3A154F11430809A8B12631C3FD0FB128}{Stasavage, D. (2005). The role of democracy in Uganda’s move to universal primary education. Journal of Modern African Studies, 43, 53–73.}}
+
+\sourceentry{The Namibian (undated). Hunt for school places continues. https://www.namibian.com.na/hunt-for-school-places-continues/}
+
+\sourceentry{\href{https://eric.ed.gov/?id=ED091983}{Trow, M. (1973). Problems in the transition from elite to mass higher education. Carnegie Commission on Higher Education.}}
+
+\sourceentry{\href{https://databrowser.uis.unesco.org/resources/bulk-data-downloads}{UNESCO Institute for Statistics (2026). UIS bulk education releases, OPRI (February) and SDG (November).}}
+
+\sourceentry{United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects 2024. Fertility by five-year age group.}
+
+\sourceentry{\href{https://guyabel.github.io/wcde/reference/past_epop.html}{Wittgenstein Centre for Demography and Global Human Capital (n.d.). Historical population by age, sex and educational attainment. Source files and releases are identified in the replication archive.}}
+
+\sourceentry{World Bank (2026a). Enterprise Surveys indicator descriptions, WK10: Inadequately educated workforce as a major constraint.}
+
+\sourceentry{World Bank (2026b). World Development Indicators. GDP per capita, PPP (NY.GDP.PCAP.PP.KD), population (SP.POP.TOTL), and education spending as a share of GDP (SE.XPD.TOTL.GD.ZS).}
+
+\sourceentry{World Bank (2026c). World Development Indicators. Tax revenue as a share of GDP (GC.TAX.TOTL.GD.ZS).}
+
+\sourceentry{\href{https://data.worldbank.org/indicator/SL.EMP.WORK.ZS}{World Bank and International Labour Organization (2026). World Development Indicators. Wage and salaried workers as a share of total employment, ILO modelled estimate (SL.EMP.WORK.ZS).}}
+
+\endgroup\end{document}
