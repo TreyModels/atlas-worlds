@@ -1,0 +1,2401 @@
+method,block,target,gain
+Asia,0,A,2.323222645193752
+Asia,0,B_shared_controls,0.6616683866686139
+Asia,0,B,0.6343996206440279
+Asia,0,truth,0.8730957232200794
+Asia,0,A minus B,1.6888230245497242
+Asia,0,A minus B_shared_controls,1.6615542585251382
+Asia,0,B_shared_controls minus B,0.027268766024586083
+Asia,0,A minus truth,1.4501269219736723
+Asia,0,B_shared_controls minus truth,-0.21142733655146573
+Asia,0,B minus truth,-0.2386961025760516
+learned,0,A,3.0246852360027425
+learned,0,B_shared_controls,0.13555711439769266
+learned,0,B,0.12324538896891941
+learned,0,truth,0.5331034178661198
+learned,0,A minus B,2.901439847033823
+learned,0,A minus B_shared_controls,2.88912812160505
+learned,0,B_shared_controls minus B,0.012311725428773158
+learned,0,A minus truth,2.4915818181366225
+learned,0,B_shared_controls minus truth,-0.3975463034684272
+learned,0,B minus truth,-0.40985802889720035
+shrink,0,A,2.7895819739730845
+shrink,0,B_shared_controls,1.1946976014418076
+shrink,0,B,1.2095642675936416
+shrink,0,truth,1.3834064011908305
+shrink,0,A minus B,1.580017706379443
+shrink,0,A minus B_shared_controls,1.5948843725312767
+shrink,0,B_shared_controls minus B,-0.014866666151834053
+shrink,0,A minus truth,1.4061755727822542
+shrink,0,B_shared_controls minus truth,-0.1887087997490229
+shrink,0,B minus truth,-0.17384213359718886
+Asia,1,A,1.4497320446896855
+Asia,1,B_shared_controls,-0.2156870478047672
+Asia,1,B,-0.21553585982222398
+Asia,1,truth,-0.1542079460101302
+Asia,1,A minus B,1.6652679045119096
+Asia,1,A minus B_shared_controls,1.6654190924944527
+Asia,1,B_shared_controls minus B,-0.0001511879825431599
+Asia,1,A minus truth,1.603939990699816
+Asia,1,B_shared_controls minus truth,-0.061479101794636934
+Asia,1,B minus truth,-0.06132791381209379
+learned,1,A,1.2197174492377711
+learned,1,B_shared_controls,-1.3358313522869025
+learned,1,B,-1.14392605676641
+learned,1,truth,-1.2524253859384884
+learned,1,A minus B,2.3636435060041814
+learned,1,A minus B_shared_controls,2.5555488015246737
+learned,1,B_shared_controls minus B,-0.1919052955204926
+learned,1,A minus truth,2.4721428351762595
+learned,1,B_shared_controls minus truth,-0.08340596634841405
+learned,1,B minus truth,0.10849932917207862
+shrink,1,A,2.2580076280604118
+shrink,1,B_shared_controls,0.8243474648969389
+shrink,1,B,0.9703615862219657
+shrink,1,truth,0.870260916919138
+shrink,1,A minus B,1.2876460418384457
+shrink,1,A minus B_shared_controls,1.4336601631634727
+shrink,1,B_shared_controls minus B,-0.1460141213250268
+shrink,1,A minus truth,1.3877467111412731
+shrink,1,B_shared_controls minus truth,-0.045913452022199264
+shrink,1,B minus truth,0.10010066930282756
+Asia,2,A,2.0975363557812945
+Asia,2,B_shared_controls,0.4924983643676193
+Asia,2,B,0.5199354732543312
+Asia,2,truth,0.7017325887757083
+Asia,2,A minus B,1.5776008825269634
+Asia,2,A minus B_shared_controls,1.6050379914136752
+Asia,2,B_shared_controls minus B,-0.027437108886711834
+Asia,2,A minus truth,1.3958037670055863
+Asia,2,B_shared_controls minus truth,-0.20923422440808892
+Asia,2,B minus truth,-0.18179711552137703
+learned,2,A,2.33076519507972
+learned,2,B_shared_controls,-0.5086757220297295
+learned,2,B,-0.4676611801602775
+learned,2,truth,-0.317207012092241
+learned,2,A minus B,2.798426375239997
+learned,2,A minus B_shared_controls,2.8394409171094495
+learned,2,B_shared_controls minus B,-0.041014541869452074
+learned,2,A minus truth,2.6479722071719607
+learned,2,B_shared_controls minus truth,-0.19146870993748855
+learned,2,B minus truth,-0.15045416806803646
+shrink,2,A,2.65757812391755
+shrink,2,B_shared_controls,0.9302217711649374
+shrink,2,B,0.9551029172416794
+shrink,2,truth,1.1197357894957025
+shrink,2,A minus B,1.7024752066758702
+shrink,2,A minus B_shared_controls,1.7273563527526121
+shrink,2,B_shared_controls minus B,-0.024881146076741904
+shrink,2,A minus truth,1.5378423344218473
+shrink,2,B_shared_controls minus truth,-0.18951401833076498
+shrink,2,B minus truth,-0.1646328722540231
+Asia,3,A,2.3820421119183433
+Asia,3,B_shared_controls,0.5922983354444566
+Asia,3,B,1.0244103097340267
+Asia,3,truth,0.8735646518428791
+Asia,3,A minus B,1.3576318021843163
+Asia,3,A minus B_shared_controls,1.7897437764738866
+Asia,3,B_shared_controls minus B,-0.43211197428957004
+Asia,3,A minus truth,1.508477460075464
+Asia,3,B_shared_controls minus truth,-0.2812663163984224
+Asia,3,B minus truth,0.15084565789114765
+learned,3,A,3.230586256796265
+learned,3,B_shared_controls,-0.056688500343192956
+learned,3,B,0.24301253996994382
+learned,3,truth,0.33793804423863105
+learned,3,A minus B,2.9875737168263212
+learned,3,A minus B_shared_controls,3.2872747571394574
+learned,3,B_shared_controls minus B,-0.29970104031313677
+learned,3,A minus truth,2.892648212557634
+learned,3,B_shared_controls minus truth,-0.39462654458182395
+learned,3,B minus truth,-0.09492550426868723
+shrink,3,A,2.9999768960755095
+shrink,3,B_shared_controls,1.2783792637150087
+shrink,3,B,1.4217658045279464
+shrink,3,truth,1.457325679621604
+shrink,3,A minus B,1.5782110915475627
+shrink,3,A minus B_shared_controls,1.7215976323605002
+shrink,3,B_shared_controls minus B,-0.14338654081293764
+shrink,3,A minus truth,1.542651216453905
+shrink,3,B_shared_controls minus truth,-0.17894641590659524
+shrink,3,B minus truth,-0.035559875093657566
+Asia,4,A,1.995510923890069
+Asia,4,B_shared_controls,0.7343852901347773
+Asia,4,B,0.748195673809769
+Asia,4,truth,0.6734879874784387
+Asia,4,A minus B,1.2473152500803
+Asia,4,A minus B_shared_controls,1.2611256337552919
+Asia,4,B_shared_controls minus B,-0.013810383674991577
+Asia,4,A minus truth,1.3220229364116303
+Asia,4,B_shared_controls minus truth,0.06089730265633838
+Asia,4,B minus truth,0.07470768633133004
+learned,4,A,2.0805989419688475
+learned,4,B_shared_controls,-0.6481041417557707
+learned,4,B,-0.8086803719081659
+learned,4,truth,-0.7515731789463209
+learned,4,A minus B,2.889279313877014
+learned,4,A minus B_shared_controls,2.728703083724618
+learned,4,B_shared_controls minus B,0.16057623015239522
+learned,4,A minus truth,2.8321721209151685
+learned,4,B_shared_controls minus truth,0.10346903719055019
+learned,4,B minus truth,-0.05710719296184507
+shrink,4,A,2.434758936639197
+shrink,4,B_shared_controls,0.8686989576649802
+shrink,4,B,0.7979610522795287
+shrink,4,truth,0.7856429623396978
+shrink,4,A minus B,1.636797884359668
+shrink,4,A minus B_shared_controls,1.5660599789742164
+shrink,4,B_shared_controls minus B,0.07073790538545133
+shrink,4,A minus truth,1.6491159742994992
+shrink,4,B_shared_controls minus truth,0.08305599532528254
+shrink,4,B minus truth,0.012318089939831224
+Asia,5,A,2.2300642592274715
+Asia,5,B_shared_controls,0.40339744061552596
+Asia,5,B,0.46770273079523156
+Asia,5,truth,0.5009537160612842
+Asia,5,A minus B,1.76236152843224
+Asia,5,A minus B_shared_controls,1.8266668186119455
+Asia,5,B_shared_controls minus B,-0.0643052901797056
+Asia,5,A minus truth,1.7291105431661873
+Asia,5,B_shared_controls minus truth,-0.09755627544575836
+Asia,5,B minus truth,-0.033250985266052725
+learned,5,A,3.0020198859247125
+learned,5,B_shared_controls,-0.6211938192081304
+learned,5,B,-0.6712141069417886
+learned,5,truth,-0.4258540742003528
+learned,5,A minus B,3.6732339928665017
+learned,5,A minus B_shared_controls,3.623213705132843
+learned,5,B_shared_controls minus B,0.05002028773365799
+learned,5,A minus truth,3.4278739601250656
+learned,5,B_shared_controls minus truth,-0.19533974500777754
+learned,5,B minus truth,-0.24536003274143556
+shrink,5,A,2.853318482120114
+shrink,5,B_shared_controls,0.8545317528997645
+shrink,5,B,0.8074483451297301
+shrink,5,truth,0.9163813424224074
+shrink,5,A minus B,2.0458701369903842
+shrink,5,A minus B_shared_controls,1.9987867292203498
+shrink,5,B_shared_controls minus B,0.04708340777003434
+shrink,5,A minus truth,1.9369371396977066
+shrink,5,B_shared_controls minus truth,-0.06184958952264306
+shrink,5,B minus truth,-0.10893299729267739
+Asia,6,A,2.0320870892007643
+Asia,6,B_shared_controls,0.5481937339384305
+Asia,6,B,0.572463564628389
+Asia,6,truth,0.6023957319980995
+Asia,6,A minus B,1.4596235245723754
+Asia,6,A minus B_shared_controls,1.4838933552623337
+Asia,6,B_shared_controls minus B,-0.02426983068995842
+Asia,6,A minus truth,1.4296913572026646
+Asia,6,B_shared_controls minus truth,-0.05420199805966891
+Asia,6,B minus truth,-0.029932167369710463
+learned,6,A,2.3753838532855456
+learned,6,B_shared_controls,-0.2165993764101537
+learned,6,B,-0.4646241687372452
+learned,6,truth,-0.4284889473329001
+learned,6,A minus B,2.840008022022791
+learned,6,A minus B_shared_controls,2.5919832296956997
+learned,6,B_shared_controls minus B,0.24802479232709143
+learned,6,A minus truth,2.8038728006184455
+learned,6,B_shared_controls minus truth,0.2118895709227462
+learned,6,B minus truth,-0.03613522140434516
+shrink,6,A,2.8205486257523624
+shrink,6,B_shared_controls,1.2602874588050181
+shrink,6,B,1.1624047416765966
+shrink,6,truth,1.2174238440030825
+shrink,6,A minus B,1.658143884075766
+shrink,6,A minus B_shared_controls,1.5602611669473445
+shrink,6,B_shared_controls minus B,0.09788271712842155
+shrink,6,A minus truth,1.6031247817492804
+shrink,6,B_shared_controls minus truth,0.04286361480193583
+shrink,6,B minus truth,-0.05501910232648572
+Asia,7,A,2.047979845281249
+Asia,7,B_shared_controls,0.9599318954510028
+Asia,7,B,1.0555149746066896
+Asia,7,truth,0.9514976570299262
+Asia,7,A minus B,0.9924648706745592
+Asia,7,A minus B_shared_controls,1.0880479498302464
+Asia,7,B_shared_controls minus B,-0.09558307915568705
+Asia,7,A minus truth,1.096482188251323
+Asia,7,B_shared_controls minus truth,0.008434238421076636
+Asia,7,B minus truth,0.10401731757676363
+learned,7,A,2.963453794454188
+learned,7,B_shared_controls,0.49864085069974184
+learned,7,B,0.768546014334279
+learned,7,truth,0.5980253274309676
+learned,7,A minus B,2.1949077801199093
+learned,7,A minus B_shared_controls,2.464812943754447
+learned,7,B_shared_controls minus B,-0.26990516363453715
+learned,7,A minus truth,2.365428467023221
+learned,7,B_shared_controls minus truth,-0.09938447673122586
+learned,7,B minus truth,0.17052068690331126
+shrink,7,A,2.744468532371133
+shrink,7,B_shared_controls,1.4075356125826517
+shrink,7,B,1.5465923286192191
+shrink,7,truth,1.4828476506898252
+shrink,7,A minus B,1.1978762037519137
+shrink,7,A minus B_shared_controls,1.3369329197884814
+shrink,7,B_shared_controls minus B,-0.13905671603656736
+shrink,7,A minus truth,1.2616208816813077
+shrink,7,B_shared_controls minus truth,-0.07531203810717338
+shrink,7,B minus truth,0.06374467792939394
+Asia,8,A,1.2163680328052013
+Asia,8,B_shared_controls,-1.018793619029113
+Asia,8,B,-0.18932752396405583
+Asia,8,truth,-0.5183208427980202
+Asia,8,A minus B,1.4056955567692575
+Asia,8,A minus B_shared_controls,2.2351616518343143
+Asia,8,B_shared_controls minus B,-0.8294660950650573
+Asia,8,A minus truth,1.7346888756032215
+Asia,8,B_shared_controls minus truth,-0.5004727762310929
+Asia,8,B minus truth,0.32899331883396427
+learned,8,A,2.1721178798320437
+learned,8,B_shared_controls,-1.2216480252783746
+learned,8,B,-0.5229065280120162
+learned,8,truth,-1.0815557755885603
+learned,8,A minus B,2.6950244078440595
+learned,8,A minus B_shared_controls,3.3937659051104183
+learned,8,B_shared_controls minus B,-0.6987414972663585
+learned,8,A minus truth,3.253673655420604
+learned,8,B_shared_controls minus truth,-0.14009224968981435
+learned,8,B minus truth,0.5586492475765442
+shrink,8,A,2.8011278921106126
+shrink,8,B_shared_controls,0.8039539006573324
+shrink,8,B,1.1700797016562634
+shrink,8,truth,0.9496315701218263
+shrink,8,A minus B,1.631048190454349
+shrink,8,A minus B_shared_controls,1.99717399145328
+shrink,8,B_shared_controls minus B,-0.3661258009989311
+shrink,8,A minus truth,1.8514963219887859
+shrink,8,B_shared_controls minus truth,-0.14567766946449387
+shrink,8,B minus truth,0.22044813153443713
+Asia,9,A,2.116107063019639
+Asia,9,B_shared_controls,0.9844228531666936
+Asia,9,B,0.9752170698725554
+Asia,9,truth,0.8035592250554202
+Asia,9,A minus B,1.1408899931470833
+Asia,9,A minus B_shared_controls,1.1316842098529452
+Asia,9,B_shared_controls minus B,0.009205783294138301
+Asia,9,A minus truth,1.3125478379642186
+Asia,9,B_shared_controls minus truth,0.18086362811127335
+Asia,9,B minus truth,0.17165784481713517
+learned,9,A,2.352209542987668
+learned,9,B_shared_controls,-0.3150221216980792
+learned,9,B,0.025231627334798633
+learned,9,truth,0.38709402263140336
+learned,9,A minus B,2.3269779156528694
+learned,9,A minus B_shared_controls,2.667231664685747
+learned,9,B_shared_controls minus B,-0.34025374903287803
+learned,9,A minus truth,1.9651155203562645
+learned,9,B_shared_controls minus truth,-0.7021161443294825
+learned,9,B minus truth,-0.3618623952966045
+shrink,9,A,2.818444132614849
+shrink,9,B_shared_controls,1.2306916786052973
+shrink,9,B,1.4159298091236794
+shrink,9,truth,1.6025773460633275
+shrink,9,A minus B,1.4025143234911692
+shrink,9,A minus B_shared_controls,1.5877524540095516
+shrink,9,B_shared_controls minus B,-0.18523813051838214
+shrink,9,A minus truth,1.2158667865515216
+shrink,9,B_shared_controls minus truth,-0.3718856674580302
+shrink,9,B minus truth,-0.186647536939648
+Asia,10,A,1.6730362567965245
+Asia,10,B_shared_controls,0.28400881685355267
+Asia,10,B,0.36952688178322546
+Asia,10,truth,0.15668562999049712
+Asia,10,A minus B,1.3035093750132987
+Asia,10,A minus B_shared_controls,1.3890274399429716
+Asia,10,B_shared_controls minus B,-0.08551806492967284
+Asia,10,A minus truth,1.5163506268060272
+Asia,10,B_shared_controls minus truth,0.12732318686305552
+Asia,10,B minus truth,0.21284125179272828
+learned,10,A,2.4243732132388716
+learned,10,B_shared_controls,-0.7790849707634881
+learned,10,B,-0.6488623853210909
+learned,10,truth,-0.7000233089611453
+learned,10,A minus B,3.0732355985599624
+learned,10,A minus B_shared_controls,3.20345818400236
+learned,10,B_shared_controls minus B,-0.13022258544239718
+learned,10,A minus truth,3.124396522200017
+learned,10,B_shared_controls minus truth,-0.07906166180234309
+learned,10,B minus truth,0.05116092364005405
+shrink,10,A,2.6685830821292584
+shrink,10,B_shared_controls,0.9046635299469269
+shrink,10,B,0.9691061016080511
+shrink,10,truth,0.9385937534584745
+shrink,10,A minus B,1.6994769805212073
+shrink,10,A minus B_shared_controls,1.7639195521823312
+shrink,10,B_shared_controls minus B,-0.06444257166112424
+shrink,10,A minus truth,1.7299893286707837
+shrink,10,B_shared_controls minus truth,-0.03393022351154772
+shrink,10,B minus truth,0.030512348149576426
+Asia,11,A,1.6944920474350256
+Asia,11,B_shared_controls,0.8806844732525909
+Asia,11,B,1.0797109955507465
+Asia,11,truth,0.8342201363615609
+Asia,11,A minus B,0.6147810518842791
+Asia,11,A minus B_shared_controls,0.8138075741824348
+Asia,11,B_shared_controls minus B,-0.19902652229815565
+Asia,11,A minus truth,0.8602719110734647
+Asia,11,B_shared_controls minus truth,0.046464336891030085
+Asia,11,B minus truth,0.24549085918918567
+learned,11,A,1.736949216005058
+learned,11,B_shared_controls,-0.6415832682610974
+learned,11,B,-0.310265271728064
+learned,11,truth,-0.6059334540149912
+learned,11,A minus B,2.047214487733122
+learned,11,A minus B_shared_controls,2.378532484266156
+learned,11,B_shared_controls minus B,-0.33131799653303323
+learned,11,A minus truth,2.3428826700200487
+learned,11,B_shared_controls minus truth,-0.03564981424610602
+learned,11,B minus truth,0.29566818228692715
+shrink,11,A,2.1474761365130117
+shrink,11,B_shared_controls,0.8251551585812977
+shrink,11,B,1.0477801481550246
+shrink,11,truth,0.8391989750602272
+shrink,11,A minus B,1.099695988357987
+shrink,11,A minus B_shared_controls,1.3223209779317138
+shrink,11,B_shared_controls minus B,-0.2226249895737269
+shrink,11,A minus truth,1.3082771614527846
+shrink,11,B_shared_controls minus truth,-0.014043816478929359
+shrink,11,B minus truth,0.20858117309479754
+Asia,12,A,2.030226027687467
+Asia,12,B_shared_controls,0.21647106097302385
+Asia,12,B,0.17378300115004094
+Asia,12,truth,0.46476843852178934
+Asia,12,A minus B,1.856443026537426
+Asia,12,A minus B_shared_controls,1.813754966714443
+Asia,12,B_shared_controls minus B,0.04268805982298287
+Asia,12,A minus truth,1.5654575891656772
+Asia,12,B_shared_controls minus truth,-0.24829737754876552
+Asia,12,B minus truth,-0.29098543737174837
+learned,12,A,2.380657674900724
+learned,12,B_shared_controls,-0.9954436242589962
+learned,12,B,-1.0474096653812048
+learned,12,truth,-0.630630557799113
+learned,12,A minus B,3.4280673402819293
+learned,12,A minus B_shared_controls,3.376101299159721
+learned,12,B_shared_controls minus B,0.05196604112220892
+learned,12,A minus truth,3.011288232699837
+learned,12,B_shared_controls minus truth,-0.3648130664598831
+learned,12,B minus truth,-0.416779107582092
+shrink,12,A,2.972616150733479
+shrink,12,B_shared_controls,1.1013782210773464
+shrink,12,B,1.0798868066069287
+shrink,12,truth,1.2639092542246027
+shrink,12,A minus B,1.8927293441265503
+shrink,12,A minus B_shared_controls,1.8712379296561328
+shrink,12,B_shared_controls minus B,0.02149141447041767
+shrink,12,A minus truth,1.7087068965088765
+shrink,12,B_shared_controls minus truth,-0.1625310331472563
+shrink,12,B minus truth,-0.18402244761767395
+Asia,13,A,2.504709576875728
+Asia,13,B_shared_controls,1.6347227036220213
+Asia,13,B,1.2101458106242369
+Asia,13,truth,0.9335140827227189
+Asia,13,A minus B,1.294563766251491
+Asia,13,A minus B_shared_controls,0.869986873253707
+Asia,13,B_shared_controls minus B,0.4245768929977843
+Asia,13,A minus truth,1.571195494153009
+Asia,13,B_shared_controls minus truth,0.7012086208993022
+Asia,13,B minus truth,0.27663172790151813
+learned,13,A,3.2065985535082917
+learned,13,B_shared_controls,0.5561225721103872
+learned,13,B,0.07906561859066046
+learned,13,truth,0.14359984436225767
+learned,13,A minus B,3.1275329349176317
+learned,13,A minus B_shared_controls,2.650475981397905
+learned,13,B_shared_controls minus B,0.47705695351972666
+learned,13,A minus truth,3.0629987091460347
+learned,13,B_shared_controls minus truth,0.41252272774812965
+learned,13,B minus truth,-0.06453422577159705
+shrink,13,A,3.056817872233579
+shrink,13,B_shared_controls,1.6201955790576281
+shrink,13,B,1.3534919176967783
+shrink,13,truth,1.301751495895612
+shrink,13,A minus B,1.703325954536801
+shrink,13,A minus B_shared_controls,1.4366222931759511
+shrink,13,B_shared_controls minus B,0.2667036613608498
+shrink,13,A minus truth,1.7550663763379675
+shrink,13,B_shared_controls minus truth,0.31844408316201617
+shrink,13,B minus truth,0.05174042180116637
+Asia,14,A,2.0803430197990807
+Asia,14,B_shared_controls,0.7833984947936722
+Asia,14,B,0.28599954505203207
+Asia,14,truth,0.4312287293724851
+Asia,14,A minus B,1.7943434747470486
+Asia,14,A minus B_shared_controls,1.2969445250054081
+Asia,14,B_shared_controls minus B,0.4973989497416403
+Asia,14,A minus truth,1.6491142904265952
+Asia,14,B_shared_controls minus truth,0.3521697654211873
+Asia,14,B minus truth,-0.14522918432045295
+learned,14,A,2.40542785734735
+learned,14,B_shared_controls,0.0626542423414059
+learned,14,B,-0.31101711568326607
+learned,14,truth,-0.1670351555042226
+learned,14,A minus B,2.716444973030616
+learned,14,A minus B_shared_controls,2.3427736150059437
+learned,14,B_shared_controls minus B,0.3736713580246721
+learned,14,A minus truth,2.5724630128515718
+learned,14,B_shared_controls minus truth,0.22968939784562867
+learned,14,B minus truth,-0.14398196017904347
+shrink,14,A,2.6041675631227226
+shrink,14,B_shared_controls,1.0557045724496292
+shrink,14,B,0.8312476203148094
+shrink,14,truth,1.0071196183386266
+shrink,14,A minus B,1.7729199428079132
+shrink,14,A minus B_shared_controls,1.5484629906730933
+shrink,14,B_shared_controls minus B,0.22445695213481995
+shrink,14,A minus truth,1.5970479447840962
+shrink,14,B_shared_controls minus truth,0.04858495411100282
+shrink,14,B minus truth,-0.17587199802381717
+Asia,15,A,1.419186278785315
+Asia,15,B_shared_controls,0.05114423500807166
+Asia,15,B,-0.11489521393676771
+Asia,15,truth,0.004607728948739598
+Asia,15,A minus B,1.5340814927220827
+Asia,15,A minus B_shared_controls,1.3680420437772434
+Asia,15,B_shared_controls minus B,0.16603944894483932
+Asia,15,A minus truth,1.4145785498365753
+Asia,15,B_shared_controls minus truth,0.046536506059332
+Asia,15,B minus truth,-0.11950294288550725
+learned,15,A,1.7828783169647564
+learned,15,B_shared_controls,-0.6790651891300463
+learned,15,B,-0.8141152251096396
+learned,15,truth,-0.834049933563595
+learned,15,A minus B,2.596993542074396
+learned,15,A minus B_shared_controls,2.4619435060948027
+learned,15,B_shared_controls minus B,0.13505003597959314
+learned,15,A minus truth,2.6169282505283515
+learned,15,B_shared_controls minus truth,0.15498474443354873
+learned,15,B minus truth,0.01993470845395565
+shrink,15,A,2.49698296939072
+shrink,15,B_shared_controls,1.0857401849395845
+shrink,15,B,0.9833120221055952
+shrink,15,truth,1.007792874389215
+shrink,15,A minus B,1.5136709472851244
+shrink,15,A minus B_shared_controls,1.4112427844511353
+shrink,15,B_shared_controls minus B,0.10242816283398917
+shrink,15,A minus truth,1.4891900950015047
+shrink,15,B_shared_controls minus truth,0.0779473105503695
+shrink,15,B minus truth,-0.024480852283619653
+Asia,16,A,1.550923754975077
+Asia,16,B_shared_controls,-0.11126793640397892
+Asia,16,B,0.17170204057438304
+Asia,16,truth,0.2593400760738893
+Asia,16,A minus B,1.3792217144006937
+Asia,16,A minus B_shared_controls,1.6621916913790558
+Asia,16,B_shared_controls minus B,-0.28296997697836207
+Asia,16,A minus truth,1.2915836789011879
+Asia,16,B_shared_controls minus truth,-0.37060801247786823
+Asia,16,B minus truth,-0.08763803549950623
+learned,16,A,1.4152247907319506
+learned,16,B_shared_controls,-1.2599043744933263
+learned,16,B,-0.9015268153222409
+learned,16,truth,-0.965789473578598
+learned,16,A minus B,2.3167516060541917
+learned,16,A minus B_shared_controls,2.6751291652252767
+learned,16,B_shared_controls minus B,-0.3583775591710852
+learned,16,A minus truth,2.3810142643105485
+learned,16,B_shared_controls minus truth,-0.2941149009147281
+learned,16,B minus truth,0.06426265825635705
+shrink,16,A,2.3022174067484946
+shrink,16,B_shared_controls,0.7403830568959272
+shrink,16,B,0.9187877366546802
+shrink,16,truth,0.921919146919304
+shrink,16,A minus B,1.3834296700938145
+shrink,16,A minus B_shared_controls,1.5618343498525673
+shrink,16,B_shared_controls minus B,-0.17840467975875296
+shrink,16,A minus truth,1.3802982598291906
+shrink,16,B_shared_controls minus truth,-0.1815360900233768
+shrink,16,B minus truth,-0.003131410264623881
+Asia,17,A,2.5034558681427597
+Asia,17,B_shared_controls,0.8373604545264294
+Asia,17,B,0.952913303931843
+Asia,17,truth,0.9798330706218542
+Asia,17,A minus B,1.550542564210917
+Asia,17,A minus B_shared_controls,1.6660954136163304
+Asia,17,B_shared_controls minus B,-0.11555284940541363
+Asia,17,A minus truth,1.5236227975209058
+Asia,17,B_shared_controls minus truth,-0.14247261609542472
+Asia,17,B minus truth,-0.026919766690011157
+learned,17,A,2.697573390705348
+learned,17,B_shared_controls,0.06688580294673761
+learned,17,B,0.3136038157982061
+learned,17,truth,0.0991106585746173
+learned,17,A minus B,2.3839695749071423
+learned,17,A minus B_shared_controls,2.6306875877586107
+learned,17,B_shared_controls minus B,-0.24671801285146855
+learned,17,A minus truth,2.5984627321307308
+learned,17,B_shared_controls minus truth,-0.03222485562787972
+learned,17,B minus truth,0.21449315722358886
+shrink,17,A,2.88308567628598
+shrink,17,B_shared_controls,1.2811826298674704
+shrink,17,B,1.3484306037186524
+shrink,17,truth,1.3539240163366524
+shrink,17,A minus B,1.5346550725673278
+shrink,17,A minus B_shared_controls,1.6019030464185096
+shrink,17,B_shared_controls minus B,-0.0672479738511819
+shrink,17,A minus truth,1.5291616599493278
+shrink,17,B_shared_controls minus truth,-0.0727413864691818
+shrink,17,B minus truth,-0.005493412617999865
+Asia,18,A,2.0756046728865494
+Asia,18,B_shared_controls,0.6485110608917466
+Asia,18,B,0.664349432838643
+Asia,18,truth,0.7577984648594294
+Asia,18,A minus B,1.4112552400479066
+Asia,18,A minus B_shared_controls,1.4270936119948028
+Asia,18,B_shared_controls minus B,-0.01583837194689633
+Asia,18,A minus truth,1.3178062080271202
+Asia,18,B_shared_controls minus truth,-0.10928740396768297
+Asia,18,B minus truth,-0.09344903202078654
+learned,18,A,2.708756243091598
+learned,18,B_shared_controls,0.35024510224207916
+learned,18,B,0.47293950877831603
+learned,18,truth,0.45723480481860557
+learned,18,A minus B,2.2358167343132824
+learned,18,A minus B_shared_controls,2.3585111408495196
+learned,18,B_shared_controls minus B,-0.12269440653623713
+learned,18,A minus truth,2.2515214382729933
+learned,18,B_shared_controls minus truth,-0.1069897025765265
+learned,18,B minus truth,0.015704703959710683
+shrink,18,A,2.5831772812113742
+shrink,18,B_shared_controls,1.1715819773133844
+shrink,18,B,1.288803647996264
+shrink,18,truth,1.3440909908236425
+shrink,18,A minus B,1.2943736332151101
+shrink,18,A minus B_shared_controls,1.4115953038979896
+shrink,18,B_shared_controls minus B,-0.11722167068287925
+shrink,18,A minus truth,1.2390862903877315
+shrink,18,B_shared_controls minus truth,-0.17250901351025805
+shrink,18,B minus truth,-0.055287342827378835
+Asia,19,A,2.8372860903350494
+Asia,19,B_shared_controls,1.4932072551596538
+Asia,19,B,1.1684298668999262
+Asia,19,truth,1.259439531288112
+Asia,19,A minus B,1.668856223435123
+Asia,19,A minus B_shared_controls,1.3440788351753947
+Asia,19,B_shared_controls minus B,0.3247773882597278
+Asia,19,A minus truth,1.5778465590469373
+Asia,19,B_shared_controls minus truth,0.2337677238715422
+Asia,19,B minus truth,-0.09100966438818553
+learned,19,A,2.791110823475689
+learned,19,B_shared_controls,0.5504255515175328
+learned,19,B,-0.06258096138230351
+learned,19,truth,-0.043522369608526075
+learned,19,A minus B,2.8536917848579924
+learned,19,A minus B_shared_controls,2.2406852719581565
+learned,19,B_shared_controls minus B,0.6130065128998362
+learned,19,A minus truth,2.834633193084215
+learned,19,B_shared_controls minus truth,0.5939479211260589
+learned,19,B minus truth,-0.01905859177377745
+shrink,19,A,2.9189628485335755
+shrink,19,B_shared_controls,1.5679474780231457
+shrink,19,B,1.2233218090972715
+shrink,19,truth,1.2450763605438535
+shrink,19,A minus B,1.6956410394363042
+shrink,19,A minus B_shared_controls,1.35101537051043
+shrink,19,B_shared_controls minus B,0.3446256689258745
+shrink,19,A minus truth,1.6738864879897224
+shrink,19,B_shared_controls minus truth,0.32287111747929237
+shrink,19,B minus truth,-0.021754551446582063
+Asia,20,A,2.020962864731813
+Asia,20,B_shared_controls,0.6215397035645839
+Asia,20,B,0.6822795426844556
+Asia,20,truth,0.44425602313588625
+Asia,20,A minus B,1.3386833220473577
+Asia,20,A minus B_shared_controls,1.3994231611672296
+Asia,20,B_shared_controls minus B,-0.06073983911987186
+Asia,20,A minus truth,1.5767068415959273
+Asia,20,B_shared_controls minus truth,0.17728368042869744
+Asia,20,B minus truth,0.23802351954856932
+learned,20,A,1.936860230187458
+learned,20,B_shared_controls,-0.4802694046675127
+learned,20,B,-0.5414077544468602
+learned,20,truth,-0.7264129767227131
+learned,20,A minus B,2.478267984634318
+learned,20,A minus B_shared_controls,2.417129634854971
+learned,20,B_shared_controls minus B,0.06113834977934752
+learned,20,A minus truth,2.663273206910171
+learned,20,B_shared_controls minus truth,0.2461435720552004
+learned,20,B minus truth,0.1850052222758529
+shrink,20,A,2.5613148527541636
+shrink,20,B_shared_controls,0.9622255390660274
+shrink,20,B,1.0012623949961963
+shrink,20,truth,0.9582113408199647
+shrink,20,A minus B,1.5600524577579675
+shrink,20,A minus B_shared_controls,1.5990893136881363
+shrink,20,B_shared_controls minus B,-0.03903685593016887
+shrink,20,A minus truth,1.6031035119341992
+shrink,20,B_shared_controls minus truth,0.004014198246062664
+shrink,20,B minus truth,0.04305105417623148
+Asia,21,A,2.168348370211016
+Asia,21,B_shared_controls,0.7229787798559514
+Asia,21,B,0.502094824610738
+Asia,21,truth,0.6418513447033015
+Asia,21,A minus B,1.6662535456002783
+Asia,21,A minus B_shared_controls,1.445369590355065
+Asia,21,B_shared_controls minus B,0.22088395524521337
+Asia,21,A minus truth,1.5264970255077148
+Asia,21,B_shared_controls minus truth,0.0811274351526498
+Asia,21,B minus truth,-0.1397565200925636
+learned,21,A,2.557266522187503
+learned,21,B_shared_controls,0.3367207617984417
+learned,21,B,0.12646436972241612
+learned,21,truth,-0.02423201333162855
+learned,21,A minus B,2.4308021524650867
+learned,21,A minus B_shared_controls,2.220545760389061
+learned,21,B_shared_controls minus B,0.21025639207602573
+learned,21,A minus truth,2.581498535519131
+learned,21,B_shared_controls minus truth,0.3609527751300703
+learned,21,B minus truth,0.15069638305404462
+shrink,21,A,2.6795654472594927
+shrink,21,B_shared_controls,1.3429210504864364
+shrink,21,B,1.1847718371050582
+shrink,21,truth,1.162290891746582
+shrink,21,A minus B,1.4947936101544341
+shrink,21,A minus B_shared_controls,1.3366443967730564
+shrink,21,B_shared_controls minus B,0.158149213381378
+shrink,21,A minus truth,1.5172745555129106
+shrink,21,B_shared_controls minus truth,0.1806301587398542
+shrink,21,B minus truth,0.02248094535847622
+Asia,22,A,1.6480559015661311
+Asia,22,B_shared_controls,0.17669351088458995
+Asia,22,B,-0.16934095334702373
+Asia,22,truth,-0.13954279594439403
+Asia,22,A minus B,1.8173968549131545
+Asia,22,A minus B_shared_controls,1.471362390681541
+Asia,22,B_shared_controls minus B,0.3460344642316137
+Asia,22,A minus truth,1.7875986975105247
+Asia,22,B_shared_controls minus truth,0.316236306828984
+Asia,22,B minus truth,-0.02979815740262957
+learned,22,A,1.8757537234027069
+learned,22,B_shared_controls,-0.732189656165901
+learned,22,B,-0.9575219255016996
+learned,22,truth,-0.6460910175524023
+learned,22,A minus B,2.8332756489044058
+learned,22,A minus B_shared_controls,2.6079433795686073
+learned,22,B_shared_controls minus B,0.22533226933579836
+learned,22,A minus truth,2.521844740955109
+learned,22,B_shared_controls minus truth,-0.08609863861349881
+learned,22,B minus truth,-0.3114309079492973
+shrink,22,A,2.5108158711532713
+shrink,22,B_shared_controls,0.9757885107069741
+shrink,22,B,0.8527954973973569
+shrink,22,truth,1.035229654789012
+shrink,22,A minus B,1.658020373755914
+shrink,22,A minus B_shared_controls,1.535027360446297
+shrink,22,B_shared_controls minus B,0.12299301330961736
+shrink,22,A minus truth,1.4755862163642592
+shrink,22,B_shared_controls minus truth,-0.05944114408203774
+shrink,22,B minus truth,-0.18243415739165506
+Asia,23,A,2.242705519460842
+Asia,23,B_shared_controls,-0.13952963454187522
+Asia,23,B,0.35271046984255033
+Asia,23,truth,0.16112750710810142
+Asia,23,A minus B,1.8899950496182916
+Asia,23,A minus B_shared_controls,2.382235154002717
+Asia,23,B_shared_controls minus B,-0.4922401043844258
+Asia,23,A minus truth,2.08157801235274
+Asia,23,B_shared_controls minus truth,-0.30065714164997664
+Asia,23,B minus truth,0.19158296273444894
+learned,23,A,2.5403296145296252
+learned,23,B_shared_controls,-0.8504652347755943
+learned,23,B,-0.8558202206988597
+learned,23,truth,-0.6581386017638949
+learned,23,A minus B,3.3961498352284853
+learned,23,A minus B_shared_controls,3.39079484930522
+learned,23,B_shared_controls minus B,0.005354985923265133
+learned,23,A minus truth,3.1984682162935205
+learned,23,B_shared_controls minus truth,-0.19232663301169942
+learned,23,B minus truth,-0.19768161893496464
+shrink,23,A,3.1644654811253132
+shrink,23,B_shared_controls,1.195246818170699
+shrink,23,B,1.3024713214461536
+shrink,23,truth,1.364750506908326
+shrink,23,A minus B,1.8619941596791598
+shrink,23,A minus B_shared_controls,1.9692186629546142
+shrink,23,B_shared_controls minus B,-0.10722450327545459
+shrink,23,A minus truth,1.7997149742169873
+shrink,23,B_shared_controls minus truth,-0.16950368873762706
+shrink,23,B minus truth,-0.06227918546217246
+Asia,24,A,1.6835915683486027
+Asia,24,B_shared_controls,0.6654058399830238
+Asia,24,B,0.4306137776255014
+Asia,24,truth,0.47843661399814463
+Asia,24,A minus B,1.2529777907231012
+Asia,24,A minus B_shared_controls,1.018185728365579
+Asia,24,B_shared_controls minus B,0.23479206235752234
+Asia,24,A minus truth,1.2051549543504585
+Asia,24,B_shared_controls minus truth,0.18696922598487925
+Asia,24,B minus truth,-0.04782283637264314
+learned,24,A,2.1831919177875565
+learned,24,B_shared_controls,-0.11339285190865092
+learned,24,B,-0.6752526095456308
+learned,24,truth,-0.4927018736138055
+learned,24,A minus B,2.8584445273331878
+learned,24,A minus B_shared_controls,2.296584769696208
+learned,24,B_shared_controls minus B,0.5618597576369798
+learned,24,A minus truth,2.675893791401362
+learned,24,B_shared_controls minus truth,0.3793090217051545
+learned,24,B minus truth,-0.1825507359318251
+shrink,24,A,2.6336981884827964
+shrink,24,B_shared_controls,1.3512640387214185
+shrink,24,B,1.0904135009294291
+shrink,24,truth,1.2159609639290465
+shrink,24,A minus B,1.5432846875533675
+shrink,24,A minus B_shared_controls,1.2824341497613778
+shrink,24,B_shared_controls minus B,0.2608505377919895
+shrink,24,A minus truth,1.4177372245537498
+shrink,24,B_shared_controls minus truth,0.13530307479237205
+shrink,24,B minus truth,-0.12554746299961747
+Asia,25,A,2.1940535115134967
+Asia,25,B_shared_controls,0.8204349511363133
+Asia,25,B,1.003311085072578
+Asia,25,truth,0.5405031474174198
+Asia,25,A minus B,1.1907424264409192
+Asia,25,A minus B_shared_controls,1.3736185603771836
+Asia,25,B_shared_controls minus B,-0.18287613393626465
+Asia,25,A minus truth,1.6535503640960774
+Asia,25,B_shared_controls minus truth,0.27993180371889365
+Asia,25,B minus truth,0.46280793765515826
+learned,25,A,2.413865853941022
+learned,25,B_shared_controls,0.1227021311531023
+learned,25,B,0.4070651079070277
+learned,25,truth,-0.05923763442498054
+learned,25,A minus B,2.0068007460339943
+learned,25,A minus B_shared_controls,2.2911637227879194
+learned,25,B_shared_controls minus B,-0.2843629767539254
+learned,25,A minus truth,2.473103488366003
+learned,25,B_shared_controls minus truth,0.18193976557808275
+learned,25,B minus truth,0.4663027423320083
+shrink,25,A,2.684177157144552
+shrink,25,B_shared_controls,1.3029061924936987
+shrink,25,B,1.4396046503912225
+shrink,25,truth,1.2174152233004165
+shrink,25,A minus B,1.2445725067533295
+shrink,25,A minus B_shared_controls,1.3812709646508534
+shrink,25,B_shared_controls minus B,-0.13669845789752372
+shrink,25,A minus truth,1.4667619338441356
+shrink,25,B_shared_controls minus truth,0.08549096919328224
+shrink,25,B minus truth,0.22218942709080594
+Asia,26,A,1.6891424051197528
+Asia,26,B_shared_controls,0.3871179175819557
+Asia,26,B,0.2329573558964748
+Asia,26,truth,0.0757547225682709
+Asia,26,A minus B,1.456185049223278
+Asia,26,A minus B_shared_controls,1.302024487537797
+Asia,26,B_shared_controls minus B,0.15416056168548092
+Asia,26,A minus truth,1.6133876825514821
+Asia,26,B_shared_controls minus truth,0.31136319501368487
+Asia,26,B minus truth,0.157202633328204
+learned,26,A,1.6797389169593493
+learned,26,B_shared_controls,-1.1410775602847378
+learned,26,B,-1.1918128644393997
+learned,26,truth,-1.1592635382510095
+learned,26,A minus B,2.871551781398749
+learned,26,A minus B_shared_controls,2.8208164772440867
+learned,26,B_shared_controls minus B,0.050735304154662174
+learned,26,A minus truth,2.839002455210359
+learned,26,B_shared_controls minus truth,0.018185977966272047
+learned,26,B minus truth,-0.03254932618839016
+shrink,26,A,2.380716176459982
+shrink,26,B_shared_controls,0.8337811318415291
+shrink,26,B,0.772421815340128
+shrink,26,truth,0.756455048564339
+shrink,26,A minus B,1.6082943611198537
+shrink,26,A minus B_shared_controls,1.5469350446184524
+shrink,26,B_shared_controls minus B,0.06135931650140114
+shrink,26,A minus truth,1.6242611278956425
+shrink,26,B_shared_controls minus truth,0.07732608327719011
+shrink,26,B minus truth,0.01596676677578899
+Asia,27,A,2.701579748956481
+Asia,27,B_shared_controls,0.8434603100383258
+Asia,27,B,0.5358886392419163
+Asia,27,truth,0.8202901662028907
+Asia,27,A minus B,2.165691109714565
+Asia,27,A minus B_shared_controls,1.8581194389181548
+Asia,27,B_shared_controls minus B,0.30757167079640957
+Asia,27,A minus truth,1.8812895827535898
+Asia,27,B_shared_controls minus truth,0.023170143835435083
+Asia,27,B minus truth,-0.28440152696097454
+learned,27,A,3.221872770561017
+learned,27,B_shared_controls,0.09160089329971634
+learned,27,B,-0.5314459408415371
+learned,27,truth,-0.5271174801087096
+learned,27,A minus B,3.753318711402555
+learned,27,A minus B_shared_controls,3.1302718772613014
+learned,27,B_shared_controls minus B,0.6230468341412534
+learned,27,A minus truth,3.7489902506697272
+learned,27,B_shared_controls minus truth,0.6187183734084258
+learned,27,B minus truth,-0.00432846073282748
+shrink,27,A,3.377445269815237
+shrink,27,B_shared_controls,1.4256527889805262
+shrink,27,B,1.116490310085129
+shrink,27,truth,1.1589060766426655
+shrink,27,A minus B,2.260954959730108
+shrink,27,A minus B_shared_controls,1.951792480834711
+shrink,27,B_shared_controls minus B,0.30916247889539755
+shrink,27,A minus truth,2.2185391931725715
+shrink,27,B_shared_controls minus truth,0.2667467123378607
+shrink,27,B minus truth,-0.04241576655753675
+Asia,28,A,2.4371101749357016
+Asia,28,B_shared_controls,0.7438886597594708
+Asia,28,B,0.49693443212546556
+Asia,28,truth,0.6486603010064761
+Asia,28,A minus B,1.9401757428102364
+Asia,28,A minus B_shared_controls,1.6932215151762309
+Asia,28,B_shared_controls minus B,0.24695422763400526
+Asia,28,A minus truth,1.7884498739292258
+Asia,28,B_shared_controls minus truth,0.09522835875299461
+Asia,28,B minus truth,-0.15172586888101053
+learned,28,A,3.310497130383761
+learned,28,B_shared_controls,0.33229549663140606
+learned,28,B,0.22798401104561805
+learned,28,truth,0.1641940824732185
+learned,28,A minus B,3.082513119338143
+learned,28,A minus B_shared_controls,2.9782016337523545
+learned,28,B_shared_controls minus B,0.10431148558578801
+learned,28,A minus truth,3.1463030479105427
+learned,28,B_shared_controls minus truth,0.16810141415818752
+learned,28,B minus truth,0.06378992857239955
+shrink,28,A,3.122337152511807
+shrink,28,B_shared_controls,1.4943965502720766
+shrink,28,B,1.3804345665270543
+shrink,28,truth,1.3563271572812752
+shrink,28,A minus B,1.7419025859847528
+shrink,28,A minus B_shared_controls,1.6279406022397303
+shrink,28,B_shared_controls minus B,0.11396198374502242
+shrink,28,A minus truth,1.7660099952305317
+shrink,28,B_shared_controls minus truth,0.13806939299080148
+shrink,28,B minus truth,0.02410740924577908
+Asia,29,A,2.400628502262583
+Asia,29,B_shared_controls,0.5156132426945184
+Asia,29,B,0.5251649769659194
+Asia,29,truth,0.7498228482356297
+Asia,29,A minus B,1.8754635252966636
+Asia,29,A minus B_shared_controls,1.8850152595680647
+Asia,29,B_shared_controls minus B,-0.009551734271400875
+Asia,29,A minus truth,1.6508056540269533
+Asia,29,B_shared_controls minus truth,-0.2342096055411112
+Asia,29,B minus truth,-0.22465787126971032
+learned,29,A,2.552141230009648
+learned,29,B_shared_controls,-0.5242305545162315
+learned,29,B,-0.8912222978609032
+learned,29,truth,-0.7355547081805156
+learned,29,A minus B,3.4433635278705514
+learned,29,A minus B_shared_controls,3.07637178452588
+learned,29,B_shared_controls minus B,0.36699174334467194
+learned,29,A minus truth,3.2876959381901645
+learned,29,B_shared_controls minus truth,0.2113241536642842
+learned,29,B minus truth,-0.1556675896803878
+shrink,29,A,2.6640103593726367
+shrink,29,B_shared_controls,0.9954876165404769
+shrink,29,B,0.7845839305615502
+shrink,29,truth,0.821535956556549
+shrink,29,A minus B,1.8794264288110865
+shrink,29,A minus B_shared_controls,1.66852274283216
+shrink,29,B_shared_controls minus B,0.21090368597892667
+shrink,29,A minus truth,1.8424744028160875
+shrink,29,B_shared_controls minus truth,0.17395165998392784
+shrink,29,B minus truth,-0.036952025994998805
+Asia,30,A,1.967049329528721
+Asia,30,B_shared_controls,0.7800047071425471
+Asia,30,B,0.770957345194155
+Asia,30,truth,0.8225400006382858
+Asia,30,A minus B,1.1960919843345659
+Asia,30,A minus B_shared_controls,1.1870446223861741
+Asia,30,B_shared_controls minus B,0.009047361948391952
+Asia,30,A minus truth,1.1445093288904353
+Asia,30,B_shared_controls minus truth,-0.042535293495738785
+Asia,30,B minus truth,-0.051582655444130765
+learned,30,A,1.83169568765394
+learned,30,B_shared_controls,-0.707340899087015
+learned,30,B,-0.5947300965202496
+learned,30,truth,-0.3414348289274342
+learned,30,A minus B,2.426425784174189
+learned,30,A minus B_shared_controls,2.539036586740955
+learned,30,B_shared_controls minus B,-0.11261080256676548
+learned,30,A minus truth,2.1731305165813737
+learned,30,B_shared_controls minus truth,-0.36590607015958104
+learned,30,B minus truth,-0.2532952675928155
+shrink,30,A,2.6076152337554688
+shrink,30,B_shared_controls,1.0773451561623906
+shrink,30,B,1.2253017918870055
+shrink,30,truth,1.349757004449362
+shrink,30,A minus B,1.382313441868463
+shrink,30,A minus B_shared_controls,1.5302700775930782
+shrink,30,B_shared_controls minus B,-0.14795663572461507
+shrink,30,A minus truth,1.2578582293061067
+shrink,30,B_shared_controls minus truth,-0.27241184828697146
+shrink,30,B minus truth,-0.12445521256235641
+Asia,31,A,1.9906240738392063
+Asia,31,B_shared_controls,0.2900825609361446
+Asia,31,B,0.41056186081505425
+Asia,31,truth,0.49880181758993886
+Asia,31,A minus B,1.5800622130241517
+Asia,31,A minus B_shared_controls,1.7005415129030617
+Asia,31,B_shared_controls minus B,-0.12047929987890967
+Asia,31,A minus truth,1.4918222562492673
+Asia,31,B_shared_controls minus truth,-0.20871925665379404
+Asia,31,B minus truth,-0.08823995677488444
+learned,31,A,2.331141536266256
+learned,31,B_shared_controls,-0.6317382507245282
+learned,31,B,-0.6133851032877161
+learned,31,truth,-0.48816782793807545
+learned,31,A minus B,2.944526639553972
+learned,31,A minus B_shared_controls,2.962879786990784
+learned,31,B_shared_controls minus B,-0.018353147436811882
+learned,31,A minus truth,2.819309364204331
+learned,31,B_shared_controls minus truth,-0.14357042278645252
+learned,31,B minus truth,-0.12521727534964064
+shrink,31,A,2.5869425342510106
+shrink,31,B_shared_controls,0.9532089605426893
+shrink,31,B,0.9551997065930689
+shrink,31,truth,1.0020736919495172
+shrink,31,A minus B,1.6317428276579422
+shrink,31,A minus B_shared_controls,1.6337335737083214
+shrink,31,B_shared_controls minus B,-0.0019907460503794283
+shrink,31,A minus truth,1.5848688423014934
+shrink,31,B_shared_controls minus truth,-0.048864731406827996
+shrink,31,B minus truth,-0.04687398535644859
+Asia,32,A,1.6498393657392425
+Asia,32,B_shared_controls,0.8845428641803653
+Asia,32,B,0.7653924948092695
+Asia,32,truth,0.6692659165623484
+Asia,32,A minus B,0.8844468709299731
+Asia,32,A minus B_shared_controls,0.7652965015588773
+Asia,32,B_shared_controls minus B,0.1191503693710957
+Asia,32,A minus truth,0.9805734491768943
+Asia,32,B_shared_controls minus truth,0.21527694761801694
+Asia,32,B minus truth,0.09612657824692121
+learned,32,A,2.1373992088058005
+learned,32,B_shared_controls,0.3781879194901159
+learned,32,B,0.09851794541208389
+learned,32,truth,-0.1410920160879804
+learned,32,A minus B,2.038881263393717
+learned,32,A minus B_shared_controls,1.7592112893156848
+learned,32,B_shared_controls minus B,0.27966997407803196
+learned,32,A minus truth,2.2784912248937808
+learned,32,B_shared_controls minus truth,0.5192799355780963
+learned,32,B minus truth,0.23960996150006428
+shrink,32,A,2.2631658056823762
+shrink,32,B_shared_controls,1.2509025591003538
+shrink,32,B,1.0515764152805933
+shrink,32,truth,0.9569812179983622
+shrink,32,A minus B,1.211589390401783
+shrink,32,A minus B_shared_controls,1.0122632465820225
+shrink,32,B_shared_controls minus B,0.19932614381976063
+shrink,32,A minus truth,1.306184587684014
+shrink,32,B_shared_controls minus truth,0.29392134110199153
+shrink,32,B minus truth,0.09459519728223087
+Asia,33,A,1.1202036461192406
+Asia,33,B_shared_controls,0.6885011230086893
+Asia,33,B,0.4356483553285658
+Asia,33,truth,0.2738695039429478
+Asia,33,A minus B,0.6845552907906748
+Asia,33,A minus B_shared_controls,0.4317025231105512
+Asia,33,B_shared_controls minus B,0.2528527676801236
+Asia,33,A minus truth,0.8463341421762929
+Asia,33,B_shared_controls minus truth,0.4146316190657416
+Asia,33,B minus truth,0.161778851385618
+learned,33,A,1.0980099557183152
+learned,33,B_shared_controls,-0.7860153379295683
+learned,33,B,-1.015740245016452
+learned,33,truth,-1.2130744269513911
+learned,33,A minus B,2.1137502007347675
+learned,33,A minus B_shared_controls,1.8840252936478836
+learned,33,B_shared_controls minus B,0.2297249070868838
+learned,33,A minus truth,2.3110843826697063
+learned,33,B_shared_controls minus truth,0.4270590890218227
+learned,33,B minus truth,0.19733418193493904
+shrink,33,A,1.9694677123883588
+shrink,33,B_shared_controls,0.7103214747374281
+shrink,33,B,0.5791685334359324
+shrink,33,truth,0.5506922699357536
+shrink,33,A minus B,1.3902991789524266
+shrink,33,A minus B_shared_controls,1.2591462376509308
+shrink,33,B_shared_controls minus B,0.1311529413014958
+shrink,33,A minus truth,1.4187754424526051
+shrink,33,B_shared_controls minus truth,0.1596292048016746
+shrink,33,B minus truth,0.028476263500178782
+Asia,34,A,2.1065130335520568
+Asia,34,B_shared_controls,1.0035666678503956
+Asia,34,B,0.8417187142121313
+Asia,34,truth,0.9651335992614788
+Asia,34,A minus B,1.2647943193399254
+Asia,34,A minus B_shared_controls,1.1029463657016614
+Asia,34,B_shared_controls minus B,0.16184795363826424
+Asia,34,A minus truth,1.1413794342905776
+Asia,34,B_shared_controls minus truth,0.03843306858891666
+Asia,34,B minus truth,-0.12341488504934761
+learned,34,A,2.793538307136866
+learned,34,B_shared_controls,0.09843486899669288
+learned,34,B,-0.06677584307504475
+learned,34,truth,0.14300175491447484
+learned,34,A minus B,2.8603141502119107
+learned,34,A minus B_shared_controls,2.695103438140173
+learned,34,B_shared_controls minus B,0.16521071207173754
+learned,34,A minus truth,2.650536552222391
+learned,34,B_shared_controls minus truth,-0.044566885917781976
+learned,34,B minus truth,-0.20977759798951962
+shrink,34,A,2.6196001811549237
+shrink,34,B_shared_controls,1.173546246212179
+shrink,34,B,1.0768965518629483
+shrink,34,truth,1.158230413279889
+shrink,34,A minus B,1.5427036292919754
+shrink,34,A minus B_shared_controls,1.4460539349427446
+shrink,34,B_shared_controls minus B,0.0966496943492307
+shrink,34,A minus truth,1.4613697678750346
+shrink,34,B_shared_controls minus truth,0.015315832932289823
+shrink,34,B minus truth,-0.08133386141694086
+Asia,35,A,2.9507413205885094
+Asia,35,B_shared_controls,1.1152074509164676
+Asia,35,B,1.3058258859330074
+Asia,35,truth,1.326056481609124
+Asia,35,A minus B,1.644915434655502
+Asia,35,A minus B_shared_controls,1.8355338696720422
+Asia,35,B_shared_controls minus B,-0.19061843501654002
+Asia,35,A minus truth,1.6246848389793855
+Asia,35,B_shared_controls minus truth,-0.21084903069265662
+Asia,35,B minus truth,-0.020230595676116566
+learned,35,A,3.861329519295955
+learned,35,B_shared_controls,0.5075582789261865
+learned,35,B,0.9831680244989983
+learned,35,truth,1.1959513867305585
+learned,35,A minus B,2.8781614947969567
+learned,35,A minus B_shared_controls,3.353771240369768
+learned,35,B_shared_controls minus B,-0.47560974557281166
+learned,35,A minus truth,2.665378132565397
+learned,35,B_shared_controls minus truth,-0.6883931078043718
+learned,35,B minus truth,-0.21278336223156014
+shrink,35,A,3.3352055361503963
+shrink,35,B_shared_controls,1.5625721097918222
+shrink,35,B,1.7072308512379613
+shrink,35,truth,1.786457952001192
+shrink,35,A minus B,1.6279746849124348
+shrink,35,A minus B_shared_controls,1.7726334263585741
+shrink,35,B_shared_controls minus B,-0.14465874144613955
+shrink,35,A minus truth,1.5487475841492047
+shrink,35,B_shared_controls minus truth,-0.22388584220936983
+shrink,35,B minus truth,-0.0792271007632303
+Asia,36,A,2.3353395882062524
+Asia,36,B_shared_controls,-0.07759456687868428
+Asia,36,B,0.13556848663491422
+Asia,36,truth,0.655071115093086
+Asia,36,A minus B,2.199771101571338
+Asia,36,A minus B_shared_controls,2.412934155084937
+Asia,36,B_shared_controls minus B,-0.21316305351359852
+Asia,36,A minus truth,1.6802684731131665
+Asia,36,B_shared_controls minus truth,-0.7326656819717703
+Asia,36,B minus truth,-0.5195026284581719
+learned,36,A,2.8757380805840387
+learned,36,B_shared_controls,-0.24792137039043372
+learned,36,B,-0.31476615089663584
+learned,36,truth,0.22961941204814898
+learned,36,A minus B,3.1905042314806744
+learned,36,A minus B_shared_controls,3.123659450974472
+learned,36,B_shared_controls minus B,0.0668447805062022
+learned,36,A minus truth,2.646118668535889
+learned,36,B_shared_controls minus truth,-0.47754078243858267
+learned,36,B minus truth,-0.5443855629447849
+shrink,36,A,2.9004894713821794
+shrink,36,B_shared_controls,0.9791412641355797
+shrink,36,B,1.0490814821024328
+shrink,36,truth,1.4167832124636874
+shrink,36,A minus B,1.8514079892797466
+shrink,36,A minus B_shared_controls,1.9213482072465995
+shrink,36,B_shared_controls minus B,-0.06994021796685312
+shrink,36,A minus truth,1.4837062589184917
+shrink,36,B_shared_controls minus truth,-0.4376419483281079
+shrink,36,B minus truth,-0.36770173036125475
+Asia,37,A,1.726052018645887
+Asia,37,B_shared_controls,1.1657592062688809
+Asia,37,B,1.1943036289293665
+Asia,37,truth,0.9574697848754363
+Asia,37,A minus B,0.5317483897165212
+Asia,37,A minus B_shared_controls,0.5602928123770067
+Asia,37,B_shared_controls minus B,-0.028544422660485496
+Asia,37,A minus truth,0.768582233770451
+Asia,37,B_shared_controls minus truth,0.20828942139344442
+Asia,37,B minus truth,0.23683384405393001
+learned,37,A,2.256235732242452
+learned,37,B_shared_controls,0.36911995006502407
+learned,37,B,0.33705108272526707
+learned,37,truth,0.177440612521677
+learned,37,A minus B,1.9191846495171854
+learned,37,A minus B_shared_controls,1.8871157821774283
+learned,37,B_shared_controls minus B,0.03206886733975698
+learned,37,A minus truth,2.0787951197207755
+learned,37,B_shared_controls minus truth,0.191679337543347
+learned,37,B minus truth,0.15961047020358995
+shrink,37,A,2.222685142091667
+shrink,37,B_shared_controls,1.1340510094545821
+shrink,37,B,1.0710358574993217
+shrink,37,truth,1.0054245314730077
+shrink,37,A minus B,1.1516492845923463
+shrink,37,A minus B_shared_controls,1.0886341326370856
+shrink,37,B_shared_controls minus B,0.06301515195526061
+shrink,37,A minus truth,1.2172606106186603
+shrink,37,B_shared_controls minus truth,0.12862647798157475
+shrink,37,B minus truth,0.06561132602631413
+Asia,38,A,1.6705471174530309
+Asia,38,B_shared_controls,0.5468980314051582
+Asia,38,B,0.40953725740340574
+Asia,38,truth,0.3188835933910332
+Asia,38,A minus B,1.2610098600496247
+Asia,38,A minus B_shared_controls,1.1236490860478725
+Asia,38,B_shared_controls minus B,0.13736077400175248
+Asia,38,A minus truth,1.3516635240619976
+Asia,38,B_shared_controls minus truth,0.228014438014125
+Asia,38,B minus truth,0.09065366401237245
+learned,38,A,1.9219765188323232
+learned,38,B_shared_controls,-0.773009386441535
+learned,38,B,-0.6131117206845013
+learned,38,truth,-0.8556729999809118
+learned,38,A minus B,2.5350882395168246
+learned,38,A minus B_shared_controls,2.6949859052738585
+learned,38,B_shared_controls minus B,-0.1598976657570339
+learned,38,A minus truth,2.7776495188132353
+learned,38,B_shared_controls minus truth,0.08266361353937686
+learned,38,B minus truth,0.2425612792964106
+shrink,38,A,2.3615755762573736
+shrink,38,B_shared_controls,0.8274661664931992
+shrink,38,B,0.9853057281405216
+shrink,38,truth,0.8470856665113724
+shrink,38,A minus B,1.376269848116852
+shrink,38,A minus B_shared_controls,1.5341094097641743
+shrink,38,B_shared_controls minus B,-0.15783956164732257
+shrink,38,A minus truth,1.5144899097460012
+shrink,38,B_shared_controls minus truth,-0.01961950001817334
+shrink,38,B minus truth,0.13822006162914927
+Asia,39,A,1.973361965346197
+Asia,39,B_shared_controls,0.7417996757624347
+Asia,39,B,0.7873641532209585
+Asia,39,truth,0.6921588742295068
+Asia,39,A minus B,1.1859978121252384
+Asia,39,A minus B_shared_controls,1.2315622895837623
+Asia,39,B_shared_controls minus B,-0.04556447745852397
+Asia,39,A minus truth,1.2812030911166903
+Asia,39,B_shared_controls minus truth,0.049640801532927825
+Asia,39,B minus truth,0.09520527899145179
+learned,39,A,2.4383047553476933
+learned,39,B_shared_controls,0.009553577120063892
+learned,39,B,0.052264147790777454
+learned,39,truth,-0.04087874435616592
+learned,39,A minus B,2.3860406075569154
+learned,39,A minus B_shared_controls,2.4287511782276288
+learned,39,B_shared_controls minus B,-0.04271057067071368
+learned,39,A minus truth,2.479183499703859
+learned,39,B_shared_controls minus truth,0.05043232147622977
+learned,39,B minus truth,0.09314289214694335
+shrink,39,A,2.6144574823547853
+shrink,39,B_shared_controls,1.1852717577760017
+shrink,39,B,1.2271605434173773
+shrink,39,truth,1.212865576249269
+shrink,39,A minus B,1.387296938937408
+shrink,39,A minus B_shared_controls,1.4291857245787833
+shrink,39,B_shared_controls minus B,-0.041888785641375416
+shrink,39,A minus truth,1.401591906105516
+shrink,39,B_shared_controls minus truth,-0.027593818473267143
+shrink,39,B minus truth,0.014294967168108257
+Asia,40,A,2.353828712738363
+Asia,40,B_shared_controls,0.7986818811885078
+Asia,40,B,0.3532056504053865
+Asia,40,truth,0.7684686189120739
+Asia,40,A minus B,2.000623062332976
+Asia,40,A minus B_shared_controls,1.5551468315498551
+Asia,40,B_shared_controls minus B,0.4454762307831212
+Asia,40,A minus truth,1.5853600938262886
+Asia,40,B_shared_controls minus truth,0.03021326227643389
+Asia,40,B minus truth,-0.4152629685066872
+learned,40,A,2.7987370444562623
+learned,40,B_shared_controls,-0.38584256203929784
+learned,40,B,-0.8980885811069642
+learned,40,truth,0.04470210920757504
+learned,40,A minus B,3.696825625563227
+learned,40,A minus B_shared_controls,3.1845796064955603
+learned,40,B_shared_controls minus B,0.5122460190676664
+learned,40,A minus truth,2.7540349352486873
+learned,40,B_shared_controls minus truth,-0.4305446712468729
+learned,40,B minus truth,-0.9427906903145392
+shrink,40,A,3.107795759561033
+shrink,40,B_shared_controls,1.2712242136098098
+shrink,40,B,0.9642042230453358
+shrink,40,truth,1.4263039587731714
+shrink,40,A minus B,2.1435915365156974
+shrink,40,A minus B_shared_controls,1.8365715459512235
+shrink,40,B_shared_controls minus B,0.30701999056447393
+shrink,40,A minus truth,1.6814918007878619
+shrink,40,B_shared_controls minus truth,-0.15507974516336168
+shrink,40,B minus truth,-0.4620997357278356
+Asia,41,A,2.6441165966316076
+Asia,41,B_shared_controls,1.1242282407483353
+Asia,41,B,1.2129947737076974
+Asia,41,truth,1.071352901913956
+Asia,41,A minus B,1.4311218229239102
+Asia,41,A minus B_shared_controls,1.519888355883272
+Asia,41,B_shared_controls minus B,-0.08876653295936206
+Asia,41,A minus truth,1.5727636947176515
+Asia,41,B_shared_controls minus truth,0.05287533883437926
+Asia,41,B minus truth,0.14164187179374121
+learned,41,A,3.099817369428511
+learned,41,B_shared_controls,0.9275349610503063
+learned,41,B,0.4604077282810305
+learned,41,truth,0.38253286519630575
+learned,41,A minus B,2.63940964114748
+learned,41,A minus B_shared_controls,2.172282408378204
+learned,41,B_shared_controls minus B,0.4671272327692759
+learned,41,A minus truth,2.717284504232205
+learned,41,B_shared_controls minus truth,0.5450020958540007
+learned,41,B minus truth,0.0778748630847246
+shrink,41,A,2.983421251231099
+shrink,41,B_shared_controls,1.733297224323256
+shrink,41,B,1.351585586187322
+shrink,41,truth,1.3382745311863653
+shrink,41,A minus B,1.6318356650437769
+shrink,41,A minus B_shared_controls,1.250124026907843
+shrink,41,B_shared_controls minus B,0.381711638135934
+shrink,41,A minus truth,1.6451467200447336
+shrink,41,B_shared_controls minus truth,0.39502269313689076
+shrink,41,B minus truth,0.013311055000956763
+Asia,42,A,1.6773137074567148
+Asia,42,B_shared_controls,0.5209990920459825
+Asia,42,B,0.6751908176263124
+Asia,42,truth,0.3304491533376849
+Asia,42,A minus B,1.0021228898304024
+Asia,42,A minus B_shared_controls,1.1563146154107324
+Asia,42,B_shared_controls minus B,-0.15419172558032992
+Asia,42,A minus truth,1.3468645541190298
+Asia,42,B_shared_controls minus truth,0.19054993870829767
+Asia,42,B minus truth,0.3447416642886275
+learned,42,A,1.275322185832366
+learned,42,B_shared_controls,-0.9174568899162905
+learned,42,B,-0.8400894850194648
+learned,42,truth,-1.2686497823148035
+learned,42,A minus B,2.115411670851831
+learned,42,A minus B_shared_controls,2.1927790757486565
+learned,42,B_shared_controls minus B,-0.07736740489682564
+learned,42,A minus truth,2.5439719681471695
+learned,42,B_shared_controls minus truth,0.35119289239851315
+learned,42,B minus truth,0.4285602972953388
+shrink,42,A,2.1291888716428033
+shrink,42,B_shared_controls,0.7461812066554131
+shrink,42,B,0.8600284789886082
+shrink,42,truth,0.6678805229871971
+shrink,42,A minus B,1.2691603926541952
+shrink,42,A minus B_shared_controls,1.3830076649873904
+shrink,42,B_shared_controls minus B,-0.11384727233319522
+shrink,42,A minus truth,1.461308348655606
+shrink,42,B_shared_controls minus truth,0.07830068366821584
+shrink,42,B minus truth,0.19214795600141105
+Asia,43,A,2.346266653833772
+Asia,43,B_shared_controls,0.16815312217973316
+Asia,43,B,0.15559756578904768
+Asia,43,truth,0.6818595748463235
+Asia,43,A minus B,2.1906690880447246
+Asia,43,A minus B_shared_controls,2.1781135316540388
+Asia,43,B_shared_controls minus B,0.012555556390685518
+Asia,43,A minus truth,1.6644070789874488
+Asia,43,B_shared_controls minus truth,-0.5137064526665904
+Asia,43,B minus truth,-0.5262620090572758
+learned,43,A,2.5999900224992256
+learned,43,B_shared_controls,-1.4561817468391287
+learned,43,B,-1.2546536210517103
+learned,43,truth,-0.5130391530340622
+learned,43,A minus B,3.854643643550936
+learned,43,A minus B_shared_controls,4.056171769338355
+learned,43,B_shared_controls minus B,-0.20152812578741824
+learned,43,A minus truth,3.1130291755332884
+learned,43,B_shared_controls minus truth,-0.9431425938050665
+learned,43,B minus truth,-0.7416144680176482
+shrink,43,A,2.714400772946351
+shrink,43,B_shared_controls,0.46684021827845607
+shrink,43,B,0.5478140014277483
+shrink,43,truth,0.9328089637108371
+shrink,43,A minus B,2.166586771518603
+shrink,43,A minus B_shared_controls,2.247560554667895
+shrink,43,B_shared_controls minus B,-0.08097378314929239
+shrink,43,A minus truth,1.7815918092355139
+shrink,43,B_shared_controls minus truth,-0.46596874543238115
+shrink,43,B minus truth,-0.38499496228308866
+Asia,44,A,2.144186286143844
+Asia,44,B_shared_controls,1.0178790916732299
+Asia,44,B,0.7605996551594633
+Asia,44,truth,0.7733703874136892
+Asia,44,A minus B,1.3835866309843805
+Asia,44,A minus B_shared_controls,1.126307194470614
+Asia,44,B_shared_controls minus B,0.25727943651376667
+Asia,44,A minus truth,1.3708158987301542
+Asia,44,B_shared_controls minus truth,0.24450870425954055
+Asia,44,B minus truth,-0.012770732254226118
+learned,44,A,2.735719438778325
+learned,44,B_shared_controls,0.20417048116927383
+learned,44,B,0.2110968328518573
+learned,44,truth,0.09903978980523494
+learned,44,A minus B,2.524622605926467
+learned,44,A minus B_shared_controls,2.5315489576090506
+learned,44,B_shared_controls minus B,-0.006926351682583338
+learned,44,A minus truth,2.63667964897309
+learned,44,B_shared_controls minus truth,0.10513069136403902
+learned,44,B minus truth,0.11205704304662248
+shrink,44,A,2.866297205624865
+shrink,44,B_shared_controls,1.4620726764598868
+shrink,44,B,1.4220764668281676
+shrink,44,truth,1.3549186063845255
+shrink,44,A minus B,1.4442207387966974
+shrink,44,A minus B_shared_controls,1.4042245291649784
+shrink,44,B_shared_controls minus B,0.039996209631719244
+shrink,44,A minus truth,1.5113785992403395
+shrink,44,B_shared_controls minus truth,0.1071540700753614
+shrink,44,B minus truth,0.06715786044364216
+Asia,45,A,1.6994884586781382
+Asia,45,B_shared_controls,0.9223305261269202
+Asia,45,B,0.8722440930404777
+Asia,45,truth,0.6102757201405131
+Asia,45,A minus B,0.8272443656376605
+Asia,45,A minus B_shared_controls,0.7771579325512181
+Asia,45,B_shared_controls minus B,0.050086433086442506
+Asia,45,A minus truth,1.089212738537625
+Asia,45,B_shared_controls minus truth,0.31205480598640706
+Asia,45,B minus truth,0.26196837289996455
+learned,45,A,1.519948798625875
+learned,45,B_shared_controls,-0.41838925485070094
+learned,45,B,-0.4645113949703053
+learned,45,truth,-0.8486351245592985
+learned,45,A minus B,1.9844601935961803
+learned,45,A minus B_shared_controls,1.9383380534765757
+learned,45,B_shared_controls minus B,0.046122140119604416
+learned,45,A minus truth,2.3685839231851733
+learned,45,B_shared_controls minus truth,0.43024586970859763
+learned,45,B minus truth,0.3841237295889932
+shrink,45,A,2.189860758322744
+shrink,45,B_shared_controls,1.0313980856973286
+shrink,45,B,1.0341595199346016
+shrink,45,truth,0.8162450451842779
+shrink,45,A minus B,1.1557012383881424
+shrink,45,A minus B_shared_controls,1.1584626726254155
+shrink,45,B_shared_controls minus B,-0.002761434237273178
+shrink,45,A minus truth,1.373615713138466
+shrink,45,B_shared_controls minus truth,0.21515304051305048
+shrink,45,B minus truth,0.21791447475032377
+Asia,46,A,1.9655244169526058
+Asia,46,B_shared_controls,-0.6632624331769841
+Asia,46,B,0.0031172163243485896
+Asia,46,truth,0.08537156131082273
+Asia,46,A minus B,1.9624072006282571
+Asia,46,A minus B_shared_controls,2.6287868501295897
+Asia,46,B_shared_controls minus B,-0.6663796495013327
+Asia,46,A minus truth,1.880152855641783
+Asia,46,B_shared_controls minus truth,-0.7486339944878069
+Asia,46,B minus truth,-0.08225434498647426
+learned,46,A,2.2354960829558363
+learned,46,B_shared_controls,-1.1004045008005097
+learned,46,B,-0.4530853863569134
+learned,46,truth,-0.657829804590549
+learned,46,A minus B,2.6885814693127497
+learned,46,A minus B_shared_controls,3.3359005837563456
+learned,46,B_shared_controls minus B,-0.6473191144435959
+learned,46,A minus truth,2.893325887546385
+learned,46,B_shared_controls minus truth,-0.4425746962099606
+learned,46,B minus truth,0.20474441823363548
+shrink,46,A,2.774054957888311
+shrink,46,B_shared_controls,0.88069042581681
+shrink,46,B,1.2538696787269026
+shrink,46,truth,1.1450591595773718
+shrink,46,A minus B,1.5201852791614083
+shrink,46,A minus B_shared_controls,1.893364532071501
+shrink,46,B_shared_controls minus B,-0.3731792529100924
+shrink,46,A minus truth,1.628995798310939
+shrink,46,B_shared_controls minus truth,-0.26436873376056175
+shrink,46,B minus truth,0.10881051914953065
+Asia,47,A,2.2721871538010205
+Asia,47,B_shared_controls,0.33518905739761545
+Asia,47,B,0.2518587195223838
+Asia,47,truth,0.3993669301073619
+Asia,47,A minus B,2.0203284342786363
+Asia,47,A minus B_shared_controls,1.9369980964034053
+Asia,47,B_shared_controls minus B,0.08333033787523167
+Asia,47,A minus truth,1.8728202236936586
+Asia,47,B_shared_controls minus truth,-0.0641778727097464
+Asia,47,B minus truth,-0.14750821058497812
+learned,47,A,2.0384950377604745
+learned,47,B_shared_controls,-0.8229157857659009
+learned,47,B,-0.8971443518293479
+learned,47,truth,-0.6485567098135914
+learned,47,A minus B,2.935639389589822
+learned,47,A minus B_shared_controls,2.861410823526375
+learned,47,B_shared_controls minus B,0.07422856606344709
+learned,47,A minus truth,2.687051747574065
+learned,47,B_shared_controls minus truth,-0.17435907595230943
+learned,47,B minus truth,-0.2485876420157565
+shrink,47,A,2.5570279002722436
+shrink,47,B_shared_controls,0.8629155924762972
+shrink,47,B,0.8597157225854398
+shrink,47,truth,1.0281498172847718
+shrink,47,A minus B,1.6973121776868039
+shrink,47,A minus B_shared_controls,1.6941123077959463
+shrink,47,B_shared_controls minus B,0.0031998698908573607
+shrink,47,A minus truth,1.5288780829874717
+shrink,47,B_shared_controls minus truth,-0.1652342248084748
+shrink,47,B minus truth,-0.16843409469933215
+Asia,48,A,2.258515615223868
+Asia,48,B_shared_controls,0.8828335950045841
+Asia,48,B,0.8846188428295045
+Asia,48,truth,0.9325646641169356
+Asia,48,A minus B,1.3738967723943634
+Asia,48,A minus B_shared_controls,1.3756820202192837
+Asia,48,B_shared_controls minus B,-0.0017852478249203755
+Asia,48,A minus truth,1.325950951106932
+Asia,48,B_shared_controls minus truth,-0.04973106911235155
+Asia,48,B minus truth,-0.04794582128743127
+learned,48,A,2.5698927563047405
+learned,48,B_shared_controls,0.42594918040064456
+learned,48,B,0.23130969558344
+learned,48,truth,0.3524997701593769
+learned,48,A minus B,2.3385830607213003
+learned,48,A minus B_shared_controls,2.143943575904096
+learned,48,B_shared_controls minus B,0.19463948481720428
+learned,48,A minus truth,2.2173929861453634
+learned,48,B_shared_controls minus truth,0.07344941024126751
+learned,48,B minus truth,-0.12119007457593677
+shrink,48,A,2.7226277674530337
+shrink,48,B_shared_controls,1.4669230801709066
+shrink,48,B,1.374945017521762
+shrink,48,truth,1.4117592475993548
+shrink,48,A minus B,1.347682749931272
+shrink,48,A minus B_shared_controls,1.255704687282127
+shrink,48,B_shared_controls minus B,0.09197806264914488
+shrink,48,A minus truth,1.3108685198536791
+shrink,48,B_shared_controls minus truth,0.055163832571551975
+shrink,48,B minus truth,-0.036814230077592866
+Asia,49,A,2.4101340776261915
+Asia,49,B_shared_controls,0.983691580210229
+Asia,49,B,0.7873638184005423
+Asia,49,truth,0.4620247985083946
+Asia,49,A minus B,1.6227702592256488
+Asia,49,A minus B_shared_controls,1.4264424974159624
+Asia,49,B_shared_controls minus B,0.19632776180968653
+Asia,49,A minus truth,1.948109279117797
+Asia,49,B_shared_controls minus truth,0.5216667817018342
+Asia,49,B minus truth,0.32533901989214775
+learned,49,A,2.7675716696877606
+learned,49,B_shared_controls,0.12550165371638028
+learned,49,B,0.14432455736254193
+learned,49,truth,-0.2047891639162957
+learned,49,A minus B,2.6232471123252186
+learned,49,A minus B_shared_controls,2.64207001597138
+learned,49,B_shared_controls minus B,-0.018822903646161522
+learned,49,A minus truth,2.9723608336040566
+learned,49,B_shared_controls minus truth,0.3302908176326762
+learned,49,B minus truth,0.34911372127883755
+shrink,49,A,3.039286418087918
+shrink,49,B_shared_controls,1.3882704214624708
+shrink,49,B,1.4268624546074415
+shrink,49,truth,1.2540536955005734
+shrink,49,A minus B,1.6124239634804767
+shrink,49,A minus B_shared_controls,1.6510159966254474
+shrink,49,B_shared_controls minus B,-0.038592033144970714
+shrink,49,A minus truth,1.7852327225873448
+shrink,49,B_shared_controls minus truth,0.13421672596189752
+shrink,49,B minus truth,0.17280875910686821
+Asia,50,A,1.5970381697329226
+Asia,50,B_shared_controls,0.21776428050449545
+Asia,50,B,0.19970505059958196
+Asia,50,truth,0.25270278226368814
+Asia,50,A minus B,1.397333119133341
+Asia,50,A minus B_shared_controls,1.3792738892284273
+Asia,50,B_shared_controls minus B,0.018059229904913564
+Asia,50,A minus truth,1.3443353874692343
+Asia,50,B_shared_controls minus truth,-0.034938501759192706
+Asia,50,B minus truth,-0.0529977316641062
+learned,50,A,1.3355878561995969
+learned,50,B_shared_controls,-1.2002863136183874
+learned,50,B,-1.137531506059769
+learned,50,truth,-1.2370825532526306
+learned,50,A minus B,2.4731193622593657
+learned,50,A minus B_shared_controls,2.5358741698179847
+learned,50,B_shared_controls minus B,-0.06275480755861856
+learned,50,A minus truth,2.5726704094522272
+learned,50,B_shared_controls minus truth,0.03679623963424321
+learned,50,B minus truth,0.09955104719286177
+shrink,50,A,2.05647519284965
+shrink,50,B_shared_controls,0.6191350225683083
+shrink,50,B,0.6725157903011241
+shrink,50,truth,0.6147289057828234
+shrink,50,A minus B,1.3839594025485258
+shrink,50,A minus B_shared_controls,1.4373401702813413
+shrink,50,B_shared_controls minus B,-0.05338076773281567
+shrink,50,A minus truth,1.441746287066826
+shrink,50,B_shared_controls minus truth,0.004406116785484862
+shrink,50,B minus truth,0.05778688451830051
+Asia,51,A,2.272624621083066
+Asia,51,B_shared_controls,0.6206236757294528
+Asia,51,B,0.19922464241743745
+Asia,51,truth,0.14555482373417433
+Asia,51,A minus B,2.0733999786656283
+Asia,51,A minus B_shared_controls,1.6520009453536126
+Asia,51,B_shared_controls minus B,0.42139903331201545
+Asia,51,A minus truth,2.1270697973488915
+Asia,51,B_shared_controls minus truth,0.4750688519952785
+Asia,51,B minus truth,0.053669818683263086
+learned,51,A,2.458592134336883
+learned,51,B_shared_controls,-0.05603686023334356
+learned,51,B,-0.3798370589887756
+learned,51,truth,-0.39530450509140497
+learned,51,A minus B,2.8384291933256582
+learned,51,A minus B_shared_controls,2.5146289945702267
+learned,51,B_shared_controls minus B,0.32380019875543203
+learned,51,A minus truth,2.853896639428288
+learned,51,B_shared_controls minus truth,0.33926764485806143
+learned,51,B minus truth,0.015467446102629368
+shrink,51,A,2.9318773661005917
+shrink,51,B_shared_controls,1.4722984806215156
+shrink,51,B,1.3134311355183395
+shrink,51,truth,1.2931803639199984
+shrink,51,A minus B,1.6184462305822522
+shrink,51,A minus B_shared_controls,1.4595788854790763
+shrink,51,B_shared_controls minus B,0.1588673451031761
+shrink,51,A minus truth,1.638697002180593
+shrink,51,B_shared_controls minus truth,0.1791181167015169
+shrink,51,B minus truth,0.02025077159834078
+Asia,52,A,2.170080015278197
+Asia,52,B_shared_controls,0.1039601659987925
+Asia,52,B,-0.06830844712442183
+Asia,52,truth,0.2380735695213283
+Asia,52,A minus B,2.238388462402619
+Asia,52,A minus B_shared_controls,2.0661198492794046
+Asia,52,B_shared_controls minus B,0.17226861312321434
+Asia,52,A minus truth,1.9320064457568686
+Asia,52,B_shared_controls minus truth,-0.13411340352253565
+Asia,52,B minus truth,-0.30638201664575015
+learned,52,A,2.013592709191876
+learned,52,B_shared_controls,-0.9389011362960701
+learned,52,B,-1.0424017244942885
+learned,52,truth,-0.9966901098387336
+learned,52,A minus B,3.0559944336861644
+learned,52,A minus B_shared_controls,2.952493845487947
+learned,52,B_shared_controls minus B,0.10350058819821806
+learned,52,A minus truth,3.01028281903061
+learned,52,B_shared_controls minus truth,0.05778897354266328
+learned,52,B minus truth,-0.045711614655554685
+shrink,52,A,2.4749182820329754
+shrink,52,B_shared_controls,0.6985845610957192
+shrink,52,B,0.6136336509603131
+shrink,52,truth,0.7447245254510463
+shrink,52,A minus B,1.8612846310726618
+shrink,52,A minus B_shared_controls,1.7763337209372556
+shrink,52,B_shared_controls minus B,0.0849509101354061
+shrink,52,A minus truth,1.7301937565819288
+shrink,52,B_shared_controls minus truth,-0.04613996435532698
+shrink,52,B minus truth,-0.1310908744907331
+Asia,53,A,2.6132385054839413
+Asia,53,B_shared_controls,0.7966095792966963
+Asia,53,B,1.0529438367808461
+Asia,53,truth,1.2557485001243804
+Asia,53,A minus B,1.5602946687030959
+Asia,53,A minus B_shared_controls,1.8166289261872453
+Asia,53,B_shared_controls minus B,-0.25633425748414956
+Asia,53,A minus truth,1.3574900053595613
+Asia,53,B_shared_controls minus truth,-0.45913892082768404
+Asia,53,B minus truth,-0.20280466334353434
+learned,53,A,2.854998056003508
+learned,53,B_shared_controls,0.6736346264375678
+learned,53,B,0.47301156829626373
+learned,53,truth,0.4157235058951853
+learned,53,A minus B,2.3819864877072447
+learned,53,A minus B_shared_controls,2.1813634295659403
+learned,53,B_shared_controls minus B,0.20062305814130435
+learned,53,A minus truth,2.4392745501083226
+learned,53,B_shared_controls minus truth,0.25791112054238263
+learned,53,B minus truth,0.057288062401078386
+shrink,53,A,2.8231048625858848
+shrink,53,B_shared_controls,1.4765854857912872
+shrink,53,B,1.3608570553217099
+shrink,53,truth,1.3826100779918173
+shrink,53,A minus B,1.4622478072641747
+shrink,53,A minus B_shared_controls,1.3465193767945975
+shrink,53,B_shared_controls minus B,0.11572843046957725
+shrink,53,A minus truth,1.4404947845940674
+shrink,53,B_shared_controls minus truth,0.0939754077994697
+shrink,53,B minus truth,-0.021753022670107557
+Asia,54,A,1.9900498960422943
+Asia,54,B_shared_controls,0.6637337739495152
+Asia,54,B,0.7118410883879285
+Asia,54,truth,0.5551641226337074
+Asia,54,A minus B,1.278208807654366
+Asia,54,A minus B_shared_controls,1.3263161220927793
+Asia,54,B_shared_controls minus B,-0.048107314438413463
+Asia,54,A minus truth,1.4348857734085867
+Asia,54,B_shared_controls minus truth,0.10856965131580758
+Asia,54,B minus truth,0.15667696575422108
+learned,54,A,2.523777344870434
+learned,54,B_shared_controls,0.22528080845712775
+learned,54,B,-0.218705453948671
+learned,54,truth,-0.2209060413724104
+learned,54,A minus B,2.742482798819105
+learned,54,A minus B_shared_controls,2.298496536413306
+learned,54,B_shared_controls minus B,0.44398626240579875
+learned,54,A minus truth,2.744683386242844
+learned,54,B_shared_controls minus truth,0.4461868498295382
+learned,54,B minus truth,0.0022005874237394493
+shrink,54,A,2.812777183442215
+shrink,54,B_shared_controls,1.460883670546136
+shrink,54,B,1.2464087243665987
+shrink,54,truth,1.163152361945616
+shrink,54,A minus B,1.5663684590756166
+shrink,54,A minus B_shared_controls,1.351893512896079
+shrink,54,B_shared_controls minus B,0.21447494617953747
+shrink,54,A minus truth,1.649624821496599
+shrink,54,B_shared_controls minus truth,0.29773130860052005
+shrink,54,B minus truth,0.08325636242098247
+Asia,55,A,2.063186880449047
+Asia,55,B_shared_controls,0.2973072609421252
+Asia,55,B,0.34003000904246705
+Asia,55,truth,0.622886599964262
+Asia,55,A minus B,1.72315687140658
+Asia,55,A minus B_shared_controls,1.765879619506922
+Asia,55,B_shared_controls minus B,-0.042722748100341844
+Asia,55,A minus truth,1.440300280484785
+Asia,55,B_shared_controls minus truth,-0.32557933902213676
+Asia,55,B minus truth,-0.282856590921795
+learned,55,A,2.7407205200427596
+learned,55,B_shared_controls,-0.047626937232838194
+learned,55,B,-0.18274480226263648
+learned,55,truth,0.031553140415370697
+learned,55,A minus B,2.9234653223053964
+learned,55,A minus B_shared_controls,2.788347457275598
+learned,55,B_shared_controls minus B,0.13511786502979828
+learned,55,A minus truth,2.709167379627389
+learned,55,B_shared_controls minus truth,-0.07918007764820893
+learned,55,B minus truth,-0.21429794267800717
+shrink,55,A,2.800200652783313
+shrink,55,B_shared_controls,1.151982334830781
+shrink,55,B,1.1338818728334163
+shrink,55,truth,1.2845034394247645
+shrink,55,A minus B,1.6663187799498964
+shrink,55,A minus B_shared_controls,1.6482183179525318
+shrink,55,B_shared_controls minus B,0.018100461997364616
+shrink,55,A minus truth,1.5156972133585482
+shrink,55,B_shared_controls minus truth,-0.13252110459398372
+shrink,55,B minus truth,-0.15062156659134832
+Asia,56,A,2.306160969139613
+Asia,56,B_shared_controls,1.143890784431367
+Asia,56,B,1.1910356915499707
+Asia,56,truth,0.7241989532093985
+Asia,56,A minus B,1.1151252775896432
+Asia,56,A minus B_shared_controls,1.1622701847082462
+Asia,56,B_shared_controls minus B,-0.04714490711860318
+Asia,56,A minus truth,1.5819620159302152
+Asia,56,B_shared_controls minus truth,0.41969183122196885
+Asia,56,B minus truth,0.4668367383405721
+learned,56,A,2.8752162337722984
+learned,56,B_shared_controls,0.5104764134122075
+learned,56,B,0.5774445022441378
+learned,56,truth,0.19863185502187625
+learned,56,A minus B,2.2977717315281603
+learned,56,A minus B_shared_controls,2.3647398203600907
+learned,56,B_shared_controls minus B,-0.06696808883193041
+learned,56,A minus truth,2.6765843787504218
+learned,56,B_shared_controls minus truth,0.3118445583903312
+learned,56,B minus truth,0.3788126472222617
+shrink,56,A,2.803726916248656
+shrink,56,B_shared_controls,1.4493291891438418
+shrink,56,B,1.4935916356071508
+shrink,56,truth,1.2924790325921363
+shrink,56,A minus B,1.3101352806415054
+shrink,56,A minus B_shared_controls,1.3543977271048142
+shrink,56,B_shared_controls minus B,-0.04426244646330889
+shrink,56,A minus truth,1.5112478836565202
+shrink,56,B_shared_controls minus truth,0.1568501565517057
+shrink,56,B minus truth,0.20111260301501463
+Asia,57,A,1.8987234588918713
+Asia,57,B_shared_controls,0.9050047380403962
+Asia,57,B,0.8833983723399454
+Asia,57,truth,0.5512615451832958
+Asia,57,A minus B,1.0153250865519259
+Asia,57,A minus B_shared_controls,0.9937187208514751
+Asia,57,B_shared_controls minus B,0.021606365700450773
+Asia,57,A minus truth,1.3474619137085753
+Asia,57,B_shared_controls minus truth,0.3537431928571005
+Asia,57,B minus truth,0.3321368271566497
+learned,57,A,2.3013170184099474
+learned,57,B_shared_controls,-0.21855499852747323
+learned,57,B,-0.022365464067270958
+learned,57,truth,-0.17919774013933593
+learned,57,A minus B,2.323682482477218
+learned,57,A minus B_shared_controls,2.5198720169374202
+learned,57,B_shared_controls minus B,-0.19618953446020224
+learned,57,A minus truth,2.4805147585492833
+learned,57,B_shared_controls minus truth,-0.03935725838813738
+learned,57,B minus truth,0.15683227607206493
+shrink,57,A,2.5290396832354225
+shrink,57,B_shared_controls,1.163886408184702
+shrink,57,B,1.2705688774192265
+shrink,57,truth,1.1281757888764963
+shrink,57,A minus B,1.2584708058161957
+shrink,57,A minus B_shared_controls,1.3651532750507198
+shrink,57,B_shared_controls minus B,-0.10668246923452447
+shrink,57,A minus truth,1.400863894358926
+shrink,57,B_shared_controls minus truth,0.03571061930820582
+shrink,57,B minus truth,0.14239308854273033
+Asia,58,A,2.3272731878907646
+Asia,58,B_shared_controls,1.3068724853048015
+Asia,58,B,1.41098456137193
+Asia,58,truth,1.3890048144043692
+Asia,58,A minus B,0.9162886265188349
+Asia,58,A minus B_shared_controls,1.020400702585963
+Asia,58,B_shared_controls minus B,-0.10411207606712809
+Asia,58,A minus truth,0.9382683734863957
+Asia,58,B_shared_controls minus truth,-0.0821323290995673
+Asia,58,B minus truth,0.021979746967560786
+learned,58,A,2.6449144131743934
+learned,58,B_shared_controls,0.07713505465964843
+learned,58,B,0.3294341106019119
+learned,58,truth,0.49782620492043994
+learned,58,A minus B,2.3154803025724813
+learned,58,A minus B_shared_controls,2.5677793585147453
+learned,58,B_shared_controls minus B,-0.2522990559422635
+learned,58,A minus truth,2.1470882082539537
+learned,58,B_shared_controls minus truth,-0.42069115026079157
+learned,58,B minus truth,-0.168392094318528
+shrink,58,A,2.9682583594222596
+shrink,58,B_shared_controls,1.4511256537736068
+shrink,58,B,1.5974177126521358
+shrink,58,truth,1.6298110736205522
+shrink,58,A minus B,1.3708406467701237
+shrink,58,A minus B_shared_controls,1.517132705648653
+shrink,58,B_shared_controls minus B,-0.14629205887852925
+shrink,58,A minus truth,1.3384472858017078
+shrink,58,B_shared_controls minus truth,-0.1786854198469453
+shrink,58,B minus truth,-0.03239336096841615
+Asia,59,A,2.1143673303354005
+Asia,59,B_shared_controls,0.4196305635768379
+Asia,59,B,0.799859384839175
+Asia,59,truth,0.42469506973969406
+Asia,59,A minus B,1.3145079454962252
+Asia,59,A minus B_shared_controls,1.6947367667585622
+Asia,59,B_shared_controls minus B,-0.38022882126233687
+Asia,59,A minus truth,1.6896722605957062
+Asia,59,B_shared_controls minus truth,-0.005064506162855934
+Asia,59,B minus truth,0.37516431509948095
+learned,59,A,2.777848740862889
+learned,59,B_shared_controls,0.1707336287055095
+learned,59,B,0.4618266182864794
+learned,59,truth,0.08165243251297656
+learned,59,A minus B,2.3160221225764097
+learned,59,A minus B_shared_controls,2.6071151121573792
+learned,59,B_shared_controls minus B,-0.29109298958096996
+learned,59,A minus truth,2.6961963083499123
+learned,59,B_shared_controls minus truth,0.08908119619253294
+learned,59,B minus truth,0.38017418577350287
+shrink,59,A,2.877926703598304
+shrink,59,B_shared_controls,1.351167099064307
+shrink,59,B,1.5102665052539477
+shrink,59,truth,1.31189966618405
+shrink,59,A minus B,1.3676601983443561
+shrink,59,A minus B_shared_controls,1.5267596045339968
+shrink,59,B_shared_controls minus B,-0.15909940618964066
+shrink,59,A minus truth,1.5660270374142538
+shrink,59,B_shared_controls minus truth,0.03926743288025682
+shrink,59,B minus truth,0.19836683906989738
+Asia,60,A,2.282903693040891
+Asia,60,B_shared_controls,0.06646945398820706
+Asia,60,B,-0.30795656931527593
+Asia,60,truth,0.27880505217086154
+Asia,60,A minus B,2.590860262356167
+Asia,60,A minus B_shared_controls,2.2164342390526843
+Asia,60,B_shared_controls minus B,0.37442602330348324
+Asia,60,A minus truth,2.00409864087003
+Asia,60,B_shared_controls minus truth,-0.21233559818265454
+Asia,60,B minus truth,-0.5867616214861376
+learned,60,A,2.7899492750963506
+learned,60,B_shared_controls,-0.5844845857159637
+learned,60,B,-0.8313652875733677
+learned,60,truth,-0.30926758052873754
+learned,60,A minus B,3.6213145626697183
+learned,60,A minus B_shared_controls,3.3744338608123146
+learned,60,B_shared_controls minus B,0.24688070185740385
+learned,60,A minus truth,3.0992168556250883
+learned,60,B_shared_controls minus truth,-0.2752170051872262
+learned,60,B minus truth,-0.5220977070446303
+shrink,60,A,3.036436084552148
+shrink,60,B_shared_controls,1.2248310280033639
+shrink,60,B,1.0992280075051877
+shrink,60,truth,1.3433362382815888
+shrink,60,A minus B,1.9372080770469606
+shrink,60,A minus B_shared_controls,1.8116050565487845
+shrink,60,B_shared_controls minus B,0.12560302049817612
+shrink,60,A minus truth,1.6930998462705593
+shrink,60,B_shared_controls minus truth,-0.1185052102782251
+shrink,60,B minus truth,-0.24410823077640126
+Asia,61,A,2.4398035249682595
+Asia,61,B_shared_controls,0.9552125655283397
+Asia,61,B,0.914414333319425
+Asia,61,truth,1.056537996540034
+Asia,61,A minus B,1.5253891916488342
+Asia,61,A minus B_shared_controls,1.4845909594399198
+Asia,61,B_shared_controls minus B,0.0407982322089146
+Asia,61,A minus truth,1.383265528428225
+Asia,61,B_shared_controls minus truth,-0.1013254310116944
+Asia,61,B minus truth,-0.14212366322060893
+learned,61,A,3.300775222401593
+learned,61,B_shared_controls,0.480355017020397
+learned,61,B,0.2981533143410917
+learned,61,truth,0.19802988260966214
+learned,61,A minus B,3.0026219080605014
+learned,61,A minus B_shared_controls,2.820420205381196
+learned,61,B_shared_controls minus B,0.1822017026793053
+learned,61,A minus truth,3.1027453397919307
+learned,61,B_shared_controls minus truth,0.2823251344107349
+learned,61,B minus truth,0.10012343173142967
+shrink,61,A,3.0577699961342524
+shrink,61,B_shared_controls,1.54132004211954
+shrink,61,B,1.3417834682389664
+shrink,61,truth,1.351899530828307
+shrink,61,A minus B,1.7159865278952857
+shrink,61,A minus B_shared_controls,1.5164499540147123
+shrink,61,B_shared_controls minus B,0.1995365738805736
+shrink,61,A minus truth,1.7058704653059453
+shrink,61,B_shared_controls minus truth,0.18942051129123302
+shrink,61,B minus truth,-0.010116062589340601
+Asia,62,A,2.2118473247267953
+Asia,62,B_shared_controls,1.042355853891758
+Asia,62,B,0.8085260503566831
+Asia,62,truth,0.950369911155375
+Asia,62,A minus B,1.4033212743701122
+Asia,62,A minus B_shared_controls,1.169491470835037
+Asia,62,B_shared_controls minus B,0.2338298035350751
+Asia,62,A minus truth,1.2614774135714206
+Asia,62,B_shared_controls minus truth,0.09198594273638344
+Asia,62,B minus truth,-0.1418438607986918
+learned,62,A,3.088416993163468
+learned,62,B_shared_controls,0.014625990458365252
+learned,62,B,-0.3244766466113008
+learned,62,truth,-0.06137784826431757
+learned,62,A minus B,3.412893639774769
+learned,62,A minus B_shared_controls,3.073791002705103
+learned,62,B_shared_controls minus B,0.33910263706966626
+learned,62,A minus truth,3.149794841427785
+learned,62,B_shared_controls minus truth,0.07600383872268285
+learned,62,B minus truth,-0.26309879834698335
+shrink,62,A,2.7374186490945314
+shrink,62,B_shared_controls,1.088071145424764
+shrink,62,B,0.8996135205032908
+shrink,62,truth,0.9977019592327765
+shrink,62,A minus B,1.8378051285912402
+shrink,62,A minus B_shared_controls,1.649347503669767
+shrink,62,B_shared_controls minus B,0.18845762492147305
+shrink,62,A minus truth,1.7397166898617542
+shrink,62,B_shared_controls minus truth,0.09036918619198735
+shrink,62,B minus truth,-0.09808843872948572
+Asia,63,A,2.5074860922194833
+Asia,63,B_shared_controls,0.4469829722824016
+Asia,63,B,0.7565643560380577
+Asia,63,truth,0.9865315563624404
+Asia,63,A minus B,1.7509217361814255
+Asia,63,A minus B_shared_controls,2.0605031199370814
+Asia,63,B_shared_controls minus B,-0.3095813837556561
+Asia,63,A minus truth,1.520954535857043
+Asia,63,B_shared_controls minus truth,-0.5395485840800387
+Asia,63,B minus truth,-0.22996720032438264
+learned,63,A,3.5369263648881333
+learned,63,B_shared_controls,-0.3398151125264043
+learned,63,B,-0.024800210541474996
+learned,63,truth,0.362312642196709
+learned,63,A minus B,3.561726575429608
+learned,63,A minus B_shared_controls,3.8767414774145377
+learned,63,B_shared_controls minus B,-0.3150149019849294
+learned,63,A minus truth,3.174613722691424
+learned,63,B_shared_controls minus truth,-0.7021277547231134
+learned,63,B minus truth,-0.3871128527381841
+shrink,63,A,3.108525003782957
+shrink,63,B_shared_controls,1.0758935987855376
+shrink,63,B,1.2864756985663197
+shrink,63,truth,1.458849783285609
+shrink,63,A minus B,1.822049305216637
+shrink,63,A minus B_shared_controls,2.0326314049974195
+shrink,63,B_shared_controls minus B,-0.21058209978078213
+shrink,63,A minus truth,1.649675220497348
+shrink,63,B_shared_controls minus truth,-0.3829561845000715
+shrink,63,B minus truth,-0.17237408471928933
+Asia,64,A,1.881092347372677
+Asia,64,B_shared_controls,0.3989253157007307
+Asia,64,B,0.2903963352829382
+Asia,64,truth,0.23032337531662495
+Asia,64,A minus B,1.5906960120897389
+Asia,64,A minus B_shared_controls,1.4821670316719464
+Asia,64,B_shared_controls minus B,0.10852898041779255
+Asia,64,A minus truth,1.6507689720560523
+Asia,64,B_shared_controls minus truth,0.16860194038410584
+Asia,64,B minus truth,0.06007295996631325
+learned,64,A,2.4548431892432827
+learned,64,B_shared_controls,-0.00908885665873882
+learned,64,B,-0.5527733624080365
+learned,64,truth,-0.7618559314627739
+learned,64,A minus B,3.0076165516513194
+learned,64,A minus B_shared_controls,2.4639320459020215
+learned,64,B_shared_controls minus B,0.5436845057492978
+learned,64,A minus truth,3.2166991207060565
+learned,64,B_shared_controls minus truth,0.752767074804035
+learned,64,B minus truth,0.2090825690547373
+shrink,64,A,2.5651969835243036
+shrink,64,B_shared_controls,1.1079377586231844
+shrink,64,B,0.8483693994314623
+shrink,64,truth,0.7388820859832597
+shrink,64,A minus B,1.7168275840928413
+shrink,64,A minus B_shared_controls,1.4572592249011194
+shrink,64,B_shared_controls minus B,0.25956835919172194
+shrink,64,A minus truth,1.8263148975410441
+shrink,64,B_shared_controls minus truth,0.3690556726399247
+shrink,64,B minus truth,0.10948731344820276
+Asia,65,A,1.8319076582159102
+Asia,65,B_shared_controls,0.9623062433889782
+Asia,65,B,0.9292515760546654
+Asia,65,truth,0.8134258917905861
+Asia,65,A minus B,0.9026560821612448
+Asia,65,A minus B_shared_controls,0.869601414826932
+Asia,65,B_shared_controls minus B,0.03305466733431285
+Asia,65,A minus truth,1.0184817664253238
+Asia,65,B_shared_controls minus truth,0.14888035159839216
+Asia,65,B minus truth,0.11582568426407927
+learned,65,A,2.644492147206987
+learned,65,B_shared_controls,0.5545055687618159
+learned,65,B,0.5069114866825364
+learned,65,truth,0.29303402209438834
+learned,65,A minus B,2.13758066052445
+learned,65,A minus B_shared_controls,2.0899865784451714
+learned,65,B_shared_controls minus B,0.04759408207927945
+learned,65,A minus truth,2.351458125112598
+learned,65,B_shared_controls minus truth,0.26147154666742756
+learned,65,B minus truth,0.21387746458814808
+shrink,65,A,2.5172122129952914
+shrink,65,B_shared_controls,1.2721696209095734
+shrink,65,B,1.1983453113405194
+shrink,65,truth,1.03406459099588
+shrink,65,A minus B,1.3188669016547716
+shrink,65,A minus B_shared_controls,1.2450425920857178
+shrink,65,B_shared_controls minus B,0.0738243095690538
+shrink,65,A minus truth,1.483147621999411
+shrink,65,B_shared_controls minus truth,0.23810502991369328
+shrink,65,B minus truth,0.1642807203446395
+Asia,66,A,1.7651354704796716
+Asia,66,B_shared_controls,0.9098792779084981
+Asia,66,B,0.788553934084959
+Asia,66,truth,0.5519347128063741
+Asia,66,A minus B,0.9765815363947125
+Asia,66,A minus B_shared_controls,0.8552561925711732
+Asia,66,B_shared_controls minus B,0.12132534382353903
+Asia,66,A minus truth,1.2132007576732973
+Asia,66,B_shared_controls minus truth,0.35794456510212397
+Asia,66,B minus truth,0.23661922127858492
+learned,66,A,2.168119196493202
+learned,66,B_shared_controls,0.074536658276905
+learned,66,B,0.151594901268902
+learned,66,truth,-0.12742885595705003
+learned,66,A minus B,2.0165242952243
+learned,66,A minus B_shared_controls,2.093582538216297
+learned,66,B_shared_controls minus B,-0.07705824299199707
+learned,66,A minus truth,2.295548052450252
+learned,66,B_shared_controls minus truth,0.20196551423395498
+learned,66,B minus truth,0.27902375722595213
+shrink,66,A,2.463136864859778
+shrink,66,B_shared_controls,1.2003003343536334
+shrink,66,B,1.2635822317699794
+shrink,66,truth,1.1203703623192123
+shrink,66,A minus B,1.1995546330897982
+shrink,66,A minus B_shared_controls,1.2628365305061442
+shrink,66,B_shared_controls minus B,-0.0632818974163459
+shrink,66,A minus truth,1.3427665025405657
+shrink,66,B_shared_controls minus truth,0.07992997203442127
+shrink,66,B minus truth,0.14321186945076717
+Asia,67,A,2.447414125878621
+Asia,67,B_shared_controls,0.8794848237222117
+Asia,67,B,1.312635511667508
+Asia,67,truth,0.9777199086591709
+Asia,67,A minus B,1.1347786142111136
+Asia,67,A minus B_shared_controls,1.5679293021564096
+Asia,67,B_shared_controls minus B,-0.4331506879452961
+Asia,67,A minus truth,1.4696942172194505
+Asia,67,B_shared_controls minus truth,-0.09823508493695914
+Asia,67,B minus truth,0.334915603008337
+learned,67,A,2.9084793698184073
+learned,67,B_shared_controls,0.49481385268513195
+learned,67,B,0.7786235059956687
+learned,67,truth,0.6714714307220381
+learned,67,A minus B,2.1298558638227383
+learned,67,A minus B_shared_controls,2.413665517133275
+learned,67,B_shared_controls minus B,-0.28380965331053687
+learned,67,A minus truth,2.2370079390963684
+learned,67,B_shared_controls minus truth,-0.17665757803690627
+learned,67,B minus truth,0.10715207527363056
+shrink,67,A,3.0280413432141478
+shrink,67,B_shared_controls,1.6615526840420918
+shrink,67,B,1.8353094369842293
+shrink,67,truth,1.678490734409722
+shrink,67,A minus B,1.1927319062299186
+shrink,67,A minus B_shared_controls,1.3664886591720558
+shrink,67,B_shared_controls minus B,-0.17375675294213727
+shrink,67,A minus truth,1.349550608804426
+shrink,67,B_shared_controls minus truth,-0.016938050367629805
+shrink,67,B minus truth,0.15681870257450736
+Asia,68,A,2.6720819087193437
+Asia,68,B_shared_controls,1.1590581758342728
+Asia,68,B,1.1692268347858645
+Asia,68,truth,1.1397340209123856
+Asia,68,A minus B,1.502855073933479
+Asia,68,A minus B_shared_controls,1.513023732885071
+Asia,68,B_shared_controls minus B,-0.010168658951591816
+Asia,68,A minus truth,1.5323478878069576
+Asia,68,B_shared_controls minus truth,0.019324154921886987
+Asia,68,B minus truth,0.02949281387347881
+learned,68,A,4.199331792736954
+learned,68,B_shared_controls,1.3348632859023482
+learned,68,B,1.0040983025041155
+learned,68,truth,0.8689249121378365
+learned,68,A minus B,3.1952334902328383
+learned,68,A minus B_shared_controls,2.8644685068346054
+learned,68,B_shared_controls minus B,0.3307649833982333
+learned,68,A minus truth,3.330406880599117
+learned,68,B_shared_controls minus truth,0.4659383737645121
+learned,68,B minus truth,0.1351733903662788
+shrink,68,A,3.3021288712294274
+shrink,68,B_shared_controls,1.8121461330684272
+shrink,68,B,1.6455777589311888
+shrink,68,truth,1.5632424467681338
+shrink,68,A minus B,1.6565511122982384
+shrink,68,A minus B_shared_controls,1.4899827381610002
+shrink,68,B_shared_controls minus B,0.1665683741372382
+shrink,68,A minus truth,1.7388864244612936
+shrink,68,B_shared_controls minus truth,0.2489036863002935
+shrink,68,B minus truth,0.08233531216305531
+Asia,69,A,1.7172632617284325
+Asia,69,B_shared_controls,0.7423152366659731
+Asia,69,B,0.5786403738390182
+Asia,69,truth,0.09638926233825579
+Asia,69,A minus B,1.1386228878894147
+Asia,69,A minus B_shared_controls,0.9749480250624599
+Asia,69,B_shared_controls minus B,0.16367486282695484
+Asia,69,A minus truth,1.620873999390177
+Asia,69,B_shared_controls minus truth,0.645925974327717
+Asia,69,B minus truth,0.4822511115007624
+learned,69,A,1.9838212408915357
+learned,69,B_shared_controls,-0.3592917278483411
+learned,69,B,-0.6618745886126955
+learned,69,truth,-1.01035993599162
+learned,69,A minus B,2.645695829504231
+learned,69,A minus B_shared_controls,2.3431129687398764
+learned,69,B_shared_controls minus B,0.3025828607643546
+learned,69,A minus truth,2.9941811768831554
+learned,69,B_shared_controls minus truth,0.6510682081432789
+learned,69,B minus truth,0.3484853473789245
+shrink,69,A,2.599119016917029
+shrink,69,B_shared_controls,1.2052210664183742
+shrink,69,B,1.073808935450525
+shrink,69,truth,0.8806110726011676
+shrink,69,A minus B,1.525310081466504
+shrink,69,A minus B_shared_controls,1.3938979504986546
+shrink,69,B_shared_controls minus B,0.13141213096784934
+shrink,69,A minus truth,1.7185079443158613
+shrink,69,B_shared_controls minus truth,0.3246099938172066
+shrink,69,B minus truth,0.19319786284935725
+Asia,70,A,2.0196288984582926
+Asia,70,B_shared_controls,1.1327975946336992
+Asia,70,B,0.7591808053003302
+Asia,70,truth,0.6279797167734259
+Asia,70,A minus B,1.2604480931579622
+Asia,70,A minus B_shared_controls,0.8868313038245929
+Asia,70,B_shared_controls minus B,0.3736167893333693
+Asia,70,A minus truth,1.3916491816848662
+Asia,70,B_shared_controls minus truth,0.5048178778602732
+Asia,70,B minus truth,0.13120108852690401
+learned,70,A,2.7447119031505784
+learned,70,B_shared_controls,0.276629868713635
+learned,70,B,-0.14228311289620707
+learned,70,truth,0.1501213715782262
+learned,70,A minus B,2.886995016046785
+learned,70,A minus B_shared_controls,2.468082034436943
+learned,70,B_shared_controls minus B,0.4189129816098421
+learned,70,A minus truth,2.594590531572352
+learned,70,B_shared_controls minus truth,0.12650849713540885
+learned,70,B minus truth,-0.2924044844744333
+shrink,70,A,2.695910586533293
+shrink,70,B_shared_controls,1.2364255170422394
+shrink,70,B,1.0793445117278573
+shrink,70,truth,1.197949958009195
+shrink,70,A minus B,1.616566074805436
+shrink,70,A minus B_shared_controls,1.4594850694910537
+shrink,70,B_shared_controls minus B,0.15708100531438235
+shrink,70,A minus truth,1.4979606285240985
+shrink,70,B_shared_controls minus truth,0.03847555903304475
+shrink,70,B minus truth,-0.11860544628133754
+Asia,71,A,1.6580513587035288
+Asia,71,B_shared_controls,0.6439365733158575
+Asia,71,B,0.6559457590900977
+Asia,71,truth,0.38080654016476434
+Asia,71,A minus B,1.0021055996134314
+Asia,71,A minus B_shared_controls,1.0141147853876715
+Asia,71,B_shared_controls minus B,-0.012009185774240056
+Asia,71,A minus truth,1.2772448185387648
+Asia,71,B_shared_controls minus truth,0.2631300331510932
+Asia,71,B minus truth,0.27513921892533316
+learned,71,A,1.5554127521683925
+learned,71,B_shared_controls,-0.9091199615291035
+learned,71,B,-0.7000114939255477
+learned,71,truth,-1.0153710858376253
+learned,71,A minus B,2.2554242460939404
+learned,71,A minus B_shared_controls,2.4645327136974955
+learned,71,B_shared_controls minus B,-0.20910846760355578
+learned,71,A minus truth,2.570783838006018
+learned,71,B_shared_controls minus truth,0.10625112430852195
+learned,71,B minus truth,0.3153595919120777
+shrink,71,A,2.3904198917625865
+shrink,71,B_shared_controls,1.0343904759153022
+shrink,71,B,1.1145994208768788
+shrink,71,truth,0.9263878780926319
+shrink,71,A minus B,1.2758204708857075
+shrink,71,A minus B_shared_controls,1.356029415847284
+shrink,71,B_shared_controls minus B,-0.08020894496157675
+shrink,71,A minus truth,1.4640320136699545
+shrink,71,B_shared_controls minus truth,0.10800259782267023
+shrink,71,B minus truth,0.18821154278424695
+Asia,72,A,2.2308293160597854
+Asia,72,B_shared_controls,1.1024787085451917
+Asia,72,B,1.1187793923705278
+Asia,72,truth,0.8422061609387824
+Asia,72,A minus B,1.1120499236892571
+Asia,72,A minus B_shared_controls,1.1283506075145935
+Asia,72,B_shared_controls minus B,-0.016300683825336008
+Asia,72,A minus truth,1.3886231551210027
+Asia,72,B_shared_controls minus truth,0.26027254760640933
+Asia,72,B minus truth,0.27657323143174545
+learned,72,A,2.691492728752206
+learned,72,B_shared_controls,0.6111302307496524
+learned,72,B,0.3608768616542712
+learned,72,truth,0.07143203412050328
+learned,72,A minus B,2.330615867097934
+learned,72,A minus B_shared_controls,2.080362498002553
+learned,72,B_shared_controls minus B,0.2502533690953812
+learned,72,A minus truth,2.620060694631702
+learned,72,B_shared_controls minus truth,0.5396981966291492
+learned,72,B minus truth,0.289444827533768
+shrink,72,A,2.8231818662377806
+shrink,72,B_shared_controls,1.5792663267073137
+shrink,72,B,1.4030121805799256
+shrink,72,truth,1.2562582624201408
+shrink,72,A minus B,1.4201696856578547
+shrink,72,A minus B_shared_controls,1.2439155395304669
+shrink,72,B_shared_controls minus B,0.17625414612738796
+shrink,72,A minus truth,1.5669236038176397
+shrink,72,B_shared_controls minus truth,0.32300806428717294
+shrink,72,B minus truth,0.14675391815978506
+Asia,73,A,2.1795044288074124
+Asia,73,B_shared_controls,1.197518352783026
+Asia,73,B,1.0499411339159526
+Asia,73,truth,0.7417755329750471
+Asia,73,A minus B,1.12956329489146
+Asia,73,A minus B_shared_controls,0.9819860760243868
+Asia,73,B_shared_controls minus B,0.14757721886707312
+Asia,73,A minus truth,1.4377288958323653
+Asia,73,B_shared_controls minus truth,0.4557428198079786
+Asia,73,B minus truth,0.3081656009409054
+learned,73,A,2.5343475564803195
+learned,73,B_shared_controls,0.07311719078507545
+learned,73,B,-0.07577532458183117
+learned,73,truth,-0.29245639579506
+learned,73,A minus B,2.6101228810621495
+learned,73,A minus B_shared_controls,2.4612303656952434
+learned,73,B_shared_controls minus B,0.14889251536690656
+learned,73,A minus truth,2.826803952275379
+learned,73,B_shared_controls minus truth,0.3655735865801354
+learned,73,B minus truth,0.2166810712132289
+shrink,73,A,2.7205255114327684
+shrink,73,B_shared_controls,1.339700402645465
+shrink,73,B,1.2110693032917048
+shrink,73,truth,1.0823000890115808
+shrink,73,A minus B,1.5094562081410632
+shrink,73,A minus B_shared_controls,1.380825108787303
+shrink,73,B_shared_controls minus B,0.12863109935376046
+shrink,73,A minus truth,1.638225422421187
+shrink,73,B_shared_controls minus truth,0.2574003136338845
+shrink,73,B minus truth,0.12876921428012403
+Asia,74,A,2.767880151944081
+Asia,74,B_shared_controls,0.3059155223394088
+Asia,74,B,0.16533651912599523
+Asia,74,truth,0.2961756551018947
+Asia,74,A minus B,2.602543632818086
+Asia,74,A minus B_shared_controls,2.4619646296046724
+Asia,74,B_shared_controls minus B,0.1405790032134136
+Asia,74,A minus truth,2.4717044968421864
+Asia,74,B_shared_controls minus truth,0.009739867237514147
+Asia,74,B minus truth,-0.1308391359758994
+learned,74,A,3.2046400696862345
+learned,74,B_shared_controls,-0.07489131177445182
+learned,74,B,-0.4101806942757212
+learned,74,truth,-0.23355579559762304
+learned,74,A minus B,3.6148207639619554
+learned,74,A minus B_shared_controls,3.279531381460686
+learned,74,B_shared_controls minus B,0.3352893825012695
+learned,74,A minus truth,3.438195865283857
+learned,74,B_shared_controls minus truth,0.1586644838231715
+learned,74,B minus truth,-0.1766248986780983
+shrink,74,A,3.2965293606604247
+shrink,74,B_shared_controls,1.44282630470681
+shrink,74,B,1.3578165978211914
+shrink,74,truth,1.4262446175325145
+shrink,74,A minus B,1.938712762839233
+shrink,74,A minus B_shared_controls,1.8537030559536147
+shrink,74,B_shared_controls minus B,0.08500970688561829
+shrink,74,A minus truth,1.8702847431279106
+shrink,74,B_shared_controls minus truth,0.016581687174295725
+shrink,74,B minus truth,-0.06842801971132247
+Asia,75,A,2.561582830689229
+Asia,75,B_shared_controls,0.5910110019229561
+Asia,75,B,0.7856354744348495
+Asia,75,truth,0.37398982622160415
+Asia,75,A minus B,1.7759473562543795
+Asia,75,A minus B_shared_controls,1.9705718287662728
+Asia,75,B_shared_controls minus B,-0.19462447251189335
+Asia,75,A minus truth,2.187593004467625
+Asia,75,B_shared_controls minus truth,0.2170211757013521
+Asia,75,B minus truth,0.4116456482132454
+learned,75,A,2.892658607134407
+learned,75,B_shared_controls,-0.1462258173260196
+learned,75,B,-0.25557089247070847
+learned,75,truth,-0.4638412747928056
+learned,75,A minus B,3.1482294996051157
+learned,75,A minus B_shared_controls,3.038884424460427
+learned,75,B_shared_controls minus B,0.10934507514468882
+learned,75,A minus truth,3.3564998819272125
+learned,75,B_shared_controls minus truth,0.317615457466786
+learned,75,B minus truth,0.20827038232209713
+shrink,75,A,3.212669683117517
+shrink,75,B_shared_controls,1.6116690499056008
+shrink,75,B,1.5443398947975133
+shrink,75,truth,1.3076873435319307
+shrink,75,A minus B,1.6683297883200037
+shrink,75,A minus B_shared_controls,1.6010006332119164
+shrink,75,B_shared_controls minus B,0.0673291551080874
+shrink,75,A minus truth,1.9049823395855865
+shrink,75,B_shared_controls minus truth,0.30398170637367045
+shrink,75,B minus truth,0.236652551265583
+Asia,76,A,2.043166811898568
+Asia,76,B_shared_controls,0.607108783788546
+Asia,76,B,0.37088730747790605
+Asia,76,truth,0.6181051927416642
+Asia,76,A minus B,1.6722795044206618
+Asia,76,A minus B_shared_controls,1.436058028110022
+Asia,76,B_shared_controls minus B,0.23622147631064003
+Asia,76,A minus truth,1.4250616191569039
+Asia,76,B_shared_controls minus truth,-0.010996408953118191
+Asia,76,B minus truth,-0.24721788526375818
+learned,76,A,2.600138598190985
+learned,76,B_shared_controls,-0.47680256635990076
+learned,76,B,-0.8658214935573231
+learned,76,truth,-0.6823377607275514
+learned,76,A minus B,3.465960091748308
+learned,76,A minus B_shared_controls,3.0769411645508864
+learned,76,B_shared_controls minus B,0.3890189271974222
+learned,76,A minus truth,3.282476358918536
+learned,76,B_shared_controls minus truth,0.20553519436765055
+learned,76,B minus truth,-0.18348373282977168
+shrink,76,A,2.7750405365013533
+shrink,76,B_shared_controls,0.8728511128956854
+shrink,76,B,0.66846570771293
+shrink,76,truth,0.8645147936988554
+shrink,76,A minus B,2.1065748287884234
+shrink,76,A minus B_shared_controls,1.9021894236056678
+shrink,76,B_shared_controls minus B,0.2043854051827554
+shrink,76,A minus truth,1.910525742802498
+shrink,76,B_shared_controls minus truth,0.008336319196829962
+shrink,76,B minus truth,-0.19604908598592544
+Asia,77,A,2.5368314516592645
+Asia,77,B_shared_controls,0.7540918587359652
+Asia,77,B,0.6624291293686375
+Asia,77,truth,0.9042678058007643
+Asia,77,A minus B,1.8744023222906276
+Asia,77,A minus B_shared_controls,1.7827395929233003
+Asia,77,B_shared_controls minus B,0.09166272936732768
+Asia,77,A minus truth,1.632563645858501
+Asia,77,B_shared_controls minus truth,-0.15017594706479895
+Asia,77,B minus truth,-0.24183867643212664
+learned,77,A,3.3406335695064913
+learned,77,B_shared_controls,0.0049048566361606025
+learned,77,B,-0.10937281216132924
+learned,77,truth,0.27094277800833366
+learned,77,A minus B,3.450006381667821
+learned,77,A minus B_shared_controls,3.3357287128703312
+learned,77,B_shared_controls minus B,0.11427766879748988
+learned,77,A minus truth,3.0696907914981577
+learned,77,B_shared_controls minus truth,-0.266037921372173
+learned,77,B minus truth,-0.3803155901696628
+shrink,77,A,3.088469624020265
+shrink,77,B_shared_controls,1.2856027034415543
+shrink,77,B,1.211344998161412
+shrink,77,truth,1.3727992787554057
+shrink,77,A minus B,1.8771246258588534
+shrink,77,A minus B_shared_controls,1.802866920578711
+shrink,77,B_shared_controls minus B,0.07425770528014246
+shrink,77,A minus truth,1.7156703452648592
+shrink,77,B_shared_controls minus truth,-0.08719657531385162
+shrink,77,B minus truth,-0.1614542805939941
+Asia,78,A,2.452180365097453
+Asia,78,B_shared_controls,0.8064769829933164
+Asia,78,B,0.7361502278281693
+Asia,78,truth,0.8155946432219912
+Asia,78,A minus B,1.7160301372692834
+Asia,78,A minus B_shared_controls,1.6457033821041365
+Asia,78,B_shared_controls minus B,0.07032675516514712
+Asia,78,A minus truth,1.6365857218754614
+Asia,78,B_shared_controls minus truth,-0.009117660228674922
+Asia,78,B minus truth,-0.07944441539382206
+learned,78,A,3.031689081888302
+learned,78,B_shared_controls,0.5906227879171981
+learned,78,B,0.2812076200351401
+learned,78,truth,0.5416411513500669
+learned,78,A minus B,2.7504814618531617
+learned,78,A minus B_shared_controls,2.4410662939711045
+learned,78,B_shared_controls minus B,0.309415167882058
+learned,78,A minus truth,2.4900479305382355
+learned,78,B_shared_controls minus truth,0.04898163656713115
+learned,78,B minus truth,-0.2604335313149268
+shrink,78,A,2.8422266353149355
+shrink,78,B_shared_controls,1.5205165499941087
+shrink,78,B,1.338101377481284
+shrink,78,truth,1.44921594291818
+shrink,78,A minus B,1.504125257833651
+shrink,78,A minus B_shared_controls,1.3217100853208268
+shrink,78,B_shared_controls minus B,0.18241517251282435
+shrink,78,A minus truth,1.3930106923967556
+shrink,78,B_shared_controls minus truth,0.07130060707592865
+shrink,78,B minus truth,-0.11111456543689564
+Asia,79,A,1.8899188650289869
+Asia,79,B_shared_controls,0.5895799708519734
+Asia,79,B,0.6421114539722264
+Asia,79,truth,0.7189561273885543
+Asia,79,A minus B,1.2478074110567605
+Asia,79,A minus B_shared_controls,1.3003388941770135
+Asia,79,B_shared_controls minus B,-0.05253148312025302
+Asia,79,A minus truth,1.1709627376404328
+Asia,79,B_shared_controls minus truth,-0.12937615653658088
+Asia,79,B minus truth,-0.07684467341632777
+learned,79,A,2.4695052185302635
+learned,79,B_shared_controls,-0.634720985632307
+learned,79,B,-0.4850947082920678
+learned,79,truth,-0.156431072265161
+learned,79,A minus B,2.9545999268223313
+learned,79,A minus B_shared_controls,3.10422620416257
+learned,79,B_shared_controls minus B,-0.1496262773402392
+learned,79,A minus truth,2.6259362907954245
+learned,79,B_shared_controls minus truth,-0.47828991336714605
+learned,79,B minus truth,-0.32866363602690674
+shrink,79,A,2.650221665641052
+shrink,79,B_shared_controls,0.9922172084886834
+shrink,79,B,1.0659531854461388
+shrink,79,truth,1.2054822612967424
+shrink,79,A minus B,1.5842684801949136
+shrink,79,A minus B_shared_controls,1.658004457152369
+shrink,79,B_shared_controls minus B,-0.07373597695745544
+shrink,79,A minus truth,1.44473940434431
+shrink,79,B_shared_controls minus truth,-0.2132650528080587
+shrink,79,B minus truth,-0.13952907585060334

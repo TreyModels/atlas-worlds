@@ -1,0 +1,91 @@
+iso,country,primary,lower,secondary,higher,base100,joint,overlap,timing
+AFG,Afghanistan,2,2,2,2,2,2,False,False
+ALB,Albania,0,0,0,0,0,0,True,False
+AZE,Azerbaijan,1,1,1,1,1,1,False,False
+BDI,Burundi,0,0,0,0,0,0,False,False
+BEN,Benin,2,2,2,1,2,2,False,False
+BFA,Burkina Faso,0,0,0,0,0,0,True,False
+BGD,Bangladesh,1,1,1,1,1,1,True,False
+BIH,Bosnia/Herzeg.,0,0,0,0,0,0,False,False
+BLR,Belarus,2,2,1,2,1,2,False,False
+BLZ,Belize,2,2,2,1,2,2,False,False
+BOL,Bolivia,0,0,0,0,0,0,True,False
+BRB,Barbados,1,1,1,1,1,1,False,False
+BTN,Bhutan,1,1,1,0,1,1,False,False
+CAF,C. A. R.,2,2,2,2,2,2,False,False
+CIV,CÃ´te d'Ivoire,1,1,1,0,1,1,True,False
+CMR,Cameroon,1,1,1,1,1,1,True,False
+COD,D. R. Congo,2,2,2,2,2,2,True,False
+COG,Congo,0,0,0,0,0,0,False,False
+COM,Comoros,1,1,1,1,1,1,False,False
+CRI,Costa Rica,2,2,2,2,2,2,False,False
+CUB,Cuba,1,1,1,1,1,1,False,False
+DOM,Dominican Rep.,2,2,2,2,2,2,True,False
+DZA,Algeria,1,1,1,1,1,1,False,False
+FJI,Fiji,1,1,1,1,1,1,False,False
+GEO,Georgia,1,1,1,0,1,1,False,False
+GHA,Ghana,1,1,1,1,1,1,True,False
+GIN,Guinea,0,0,0,0,0,0,False,False
+GMB,Gambia,0,0,0,0,0,0,False,False
+GNB,Guinea-Bissau,2,2,2,2,2,2,False,False
+GNQ,Equat. Guinea,0,0,0,0,0,0,False,False
+GUY,Guyana,2,2,2,2,2,2,False,False
+HND,Honduras,1,1,1,1,1,1,False,False
+IRQ,Iraq,0,0,0,1,0,0,False,False
+JAM,Jamaica,2,2,2,2,2,2,False,False
+KAZ,Kazakhstan,2,2,2,2,2,2,False,False
+KEN,Kenya,0,0,0,0,0,0,True,False
+KGZ,Kyrgyzstan,3,3,3,2,3,3,False,True
+KIR,Kiribati,1,1,1,1,1,1,False,False
+LAO,Lao PDR,0,0,0,0,0,0,False,False
+LCA,Saint Lucia,0,0,0,0,0,0,False,False
+LSO,Lesotho,0,0,0,0,0,0,True,False
+MDA,Rep. Moldova,1,1,1,1,1,1,False,False
+MDG,Madagascar,0,0,0,0,0,0,True,False
+MEX,Mexico,0,0,0,0,0,0,False,False
+MKD,North Macedonia,1,1,1,1,1,1,False,False
+MLI,Mali,2,2,2,0,2,2,True,False
+MMR,Myanmar,0,0,0,0,0,0,False,False
+MNE,Montenegro,2,2,2,2,2,2,False,False
+MNG,Mongolia,2,2,2,2,2,2,False,False
+MOZ,Mozambique,0,0,0,0,0,0,True,False
+MRT,Mauritania,1,1,1,1,1,1,False,False
+MWI,Malawi,2,2,2,2,2,2,True,False
+NER,Niger,0,0,0,0,0,0,True,False
+NGA,Nigeria,1,1,1,1,1,1,True,False
+NPL,Nepal,4,4,4,4,4,4,True,True
+NRU,Nauru,1,1,1,0,0,1,False,False
+PHL,Philippines,0,0,0,0,0,0,False,False
+PRY,Paraguay,0,0,0,0,0,0,False,False
+PSE,Palestine,3,3,3,3,3,3,False,True
+RWA,Rwanda,0,0,0,0,0,0,True,False
+SDN,Sudan,2,2,2,2,2,2,False,False
+SEN,Senegal,0,0,0,0,0,0,True,False
+SLE,Sierra Leone,1,1,1,1,1,1,True,False
+SOM,Somalia,1,1,1,0,1,1,False,False
+SRB,Serbia,2,2,2,2,2,2,False,False
+SSD,South Sudan,1,1,1,1,1,1,False,False
+STP,S. Tome/Principe,2,2,2,2,2,2,False,False
+SUR,Suriname,1,1,1,1,1,1,False,False
+SWZ,Eswatini,3,3,3,3,3,3,False,True
+SYR,Syrian A. R.,0,0,0,0,0,0,False,False
+TCA,Turks/Caicos Is,0,0,0,0,0,0,False,False
+TCD,Chad,2,2,2,2,2,2,False,False
+TGO,Togo,1,1,1,1,1,1,False,False
+THA,Thailand,2,2,2,2,2,2,False,False
+TJK,Tajikistan,0,0,0,0,0,0,True,False
+TKM,Turkmenistan,2,2,2,2,2,2,False,False
+TON,Tonga,1,1,1,0,1,1,False,False
+TTO,Trinidad/Tobago,2,2,2,1,2,2,False,False
+TUN,Tunisia,3,3,3,3,3,3,False,True
+TUV,Tuvalu,1,1,1,1,1,1,False,False
+UKR,Ukraine,0,0,0,0,0,0,False,False
+URY,Uruguay,1,1,1,1,1,1,False,False
+UZB,Uzbekistan,1,1,1,1,1,1,False,False
+VEN,"Venezuela, B. R.",0,0,0,0,0,0,False,False
+VNM,Viet Nam,2,2,2,2,2,2,False,False
+VUT,Vanuatu,1,1,1,1,1,1,False,False
+WSM,Samoa,1,1,1,1,1,1,False,False
+YEM,Yemen,1,1,1,1,1,1,False,False
+ZMB,Zambia,0,0,0,0,0,0,True,False
+ZWE,Zimbabwe,2,2,2,1,2,2,True,False

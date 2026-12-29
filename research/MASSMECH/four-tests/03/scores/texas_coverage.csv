@@ -1,0 +1,16 @@
+code,year,cutoff,in_time,target_later,paired,delayed
+Texas,2010,2011-08-31,False,True,False,False
+Texas,2011,2012-08-31,False,True,False,False
+Texas,2012,2013-08-31,False,True,False,False
+Texas,2013,2014-08-31,False,True,False,False
+Texas,2014,2015-08-31,False,True,False,False
+Texas,2015,2016-08-31,False,True,False,False
+Texas,2016,2017-08-31,True,True,True,True
+Texas,2017,2018-08-31,True,True,True,True
+Texas,2018,2019-08-31,True,True,True,True
+Texas,2019,2020-08-31,True,True,True,True
+Texas,2020,2021-08-31,True,True,True,True
+Texas,2021,2022-08-31,True,True,True,True
+Texas,2022,2023-08-31,False,True,False,False
+Texas,2023,2024-08-31,True,True,True,True
+Texas,2024,2025-08-31,False,False,False,False

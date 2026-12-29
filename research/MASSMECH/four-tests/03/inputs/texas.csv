@@ -1,0 +1,16 @@
+year,month,g6,g7,g8,g9,pdf_page,source,sha256
+2010,October 2011,361662,357344,354244,390665,16,https://tea.texas.gov/data-reports/school-performance/accountability-research/enrollment-2010-11.pdf,7a65400f3660efdcc28026681a78b73886779f668879532e8eee2c360b4d3943
+2011,December 2012,372802,366104,360198,393553,16,https://tea.texas.gov/data-reports/school-performance/accountability-research/enroll-2011-12.pdf,83325bc79878f614c9ffdc2800b3cc20a4b7ebe461b011572461bfa4e0887cad
+2012,March 2014,380154,377188,366786,402426,16,https://tea.texas.gov/data-reports/school-performance/accountability-research/enroll-2012-13.pdf,be84dfaaa62814c8ee71bbcdba74d07a62881d405b3e526d51197f984093a4fa
+2013,November 2014,376578,385483,379708,408202,16,https://tea.texas.gov/data-reports/school-performance/accountability-research/enroll-2013-14.pdf,9fbb32e2a1af53788bbafb82660090ca49c7786828da66fe09a52c27a5a5ba07
+2014,April 2016,383669,383004,388371,419942,16,https://tea.texas.gov/sites/default/files/enroll_2014-15.pdf,b92ffe9065824e819198e2bf08d4796c23dcb3841d74c9802dab8f83c726144a
+2015,December 2016,390522,389519,386562,428704,16,https://tea.texas.gov/sites/default/files/enroll_2015-16.pdf,51f02275bcefba4f1ea3effeb09954eb61ece7a221bec4e07fef685887106646
+2016,June 2017,398155,396117,392366,431745,16,https://tea.texas.gov/data-reports/school-performance/accountability-research/enroll-2016-17.pdf,13187e863fd6c4eeb608069a74e104dcd6de41779f0fbe827cb05da3b37f44a4
+2017,August 2018,402596,402472,398598,432951,16,https://tea.texas.gov/sites/default/files/enroll_2017-18.pdf,9f207fa16c30dd5da7d522c5d9d2d96e25f441061f2976f86ba1ee6da7be70a6
+2018,July 2019,417719,406834,405048,436686,16,https://tea.texas.gov/sites/default/files/enroll_2018-19.pdf,3707d99233987d5458b89507bb0a78656b87f92266529dd861e8c2ab59a78d31
+2019,August 2020,422740,423545,411272,449122,16,https://tea.texas.gov/sites/default/files/enroll_2019-20.pdf,983f144de5b3c7bab8efcd97cae47e2a16218530f897964701b8d6751e50dcf9
+2020,June 2021,414357,421347,422505,436523,16,https://tea.texas.gov/sites/default/files/enroll-2020-21.pdf,85bc459faae8ccd078de4fee5a2b9c5f4c5527e93377cb67202337b4ad47ce42
+2021,June 2022,400447,418788,424544,475746,16,https://tea.texas.gov/sites/default/files/enroll-2021-22.pdf,466e25c752612f2f718480c8ffae2f1fe1534917f4fe4f7daec66ef690603698
+2022,September 2023,399557,409566,425758,478101,16,https://tea.texas.gov/reports-and-data/school-performance/accountability-research/enroll-2022-23.pdf,fa3408f2c76bd022d5e85654aaea224ea7d939d252a90439653057668e427374
+2023,August 2024,400511,405298,414195,472783,16,https://tea.texas.gov/reports-and-data/school-performance/accountability-research/enroll-2023-24.pdf,f3dff8ef8cb04769346fb3ad0bb0bfa4537383eb55111abc52882511de3e62fe
+2024,October 2025,404988,407512,410871,460045,16,https://tea.texas.gov/reports-and-data/school-performance/accountability-research/enroll-2024-25.pdf,de2648747218f42122f8cb1fe473a4ff859722e3356de673563ef09042f5242a

@@ -1,0 +1,7 @@
+group,jobs,firms,ads,generic,mentions,jobs_mention,firms_mention,minima,jobs_min,senior,junior
+always,26,17,139,139,0,0,0,0,0,0,0
+initial,40,24,223,186,0,0,0,0,0,0,0
+other_matches,259,103,1545,133,22,5,4,1,1,15,1
+other_titles_same_firms,721,24,2230,599,19,9,4,6,5,16,0
+later,7212,816,17495,2326,311,142,63,74,51,266,12
+baseline,2099,444,3398,381,0,0,0,0,0,0,0

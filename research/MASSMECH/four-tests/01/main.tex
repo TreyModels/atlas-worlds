@@ -1,0 +1,232 @@
+\input{series.tex}
+\begin{document}
+\paper{01}{The Arithmetic of Educational Inequality}{When does a wider schooling gap mean poorer households are catching up?}
+
+\minor{Abstract}
+In nineteen of 32 countries with measurable odds ratios at two dates in the Demographic and Health Surveys, the percentage-point difference in upper-secondary completion between richer and poorer households widened as the richer group's odds advantage fell. All nineteen began with fewer than five percent of the poorer group completing upper secondary. I fixed this division before repeating the comparison in the Multiple Indicator Cluster Surveys. Seven of eleven systems below five percent showed both changes, as did one of seventeen starting higher. A common annual increase in the log odds of completion anticipated the direction of twenty of 29 changes in the point gap. Its mean absolute error of 10.33 points was smaller than the error from extending the historical trend. The improvement over leaving the gap unchanged was uncertain. The comparison retains suspect zeros for Nepal in the second survey programme. In thirty systems with primary and lower-secondary rates for the same ages (15--24), changes in progression among primary completers accounted for 3.22 of the 5.21 points by which the average lower-secondary gap narrowed.
+
+\major{The difference in Nepal}
+In Nepal in 2006 about two of every hundred 20--29-year-olds in poorer households had finished upper secondary school. Twenty of every hundred in richer households had. Sixteen years later fifteen of every hundred in the poorer group had finished. In the meantime the richer group had gone from twenty to fifty-four. By this account the difference between them had more than doubled.
+
+Suppose instead I had asked how much better the odds of finishing school were in a richer household. In 2006 there were about two people who had finished for every 98 who had not in the poorer group, and twenty for every eighty in the richer group. Dividing the latter odds by the former, using the original percentages, gives a little over twelve. By 2022 the advantage had fallen to about six. One could make a fairly convincing case for either a doubling of educational inequality in Nepal or a halving of it with the same four numbers.
+
+How often would the choice of measure make this much difference to our account of educational expansion? I compared completion in richer and poorer households in 33 countries with comparable surveys at three levels. Of the 32 in which I could calculate both measures at upper secondary, nineteen had a widening percentage-point gap and a falling odds ratio. In all nineteen fewer than five in a hundred in the poorer group had finished at the outset. Would I have found the same concentration among countries starting near zero had I begun with a different set of surveys? And how close could I come to the size of the change in the gap if all I knew about a country were the two initial rates and the number of years between surveys?
+
+\major{Who went further in school?}
+
+Mare (1981) followed changes across cohorts in the relationship between social origins and progression through school. Bernardi, Hertel and Yastrebov (2018) compared college attainment in the United States by parental college education, using both absolute differences and odds ratios. What interested me in the Nepalese case was where in the course of educational expansion the choice between these measures would most often change the direction of the comparison.
+
+Filmer and Pritchett (1999) used the assets recorded in the Demographic and Health Surveys (DHS) to compare the schooling of children in richer and poorer households in 35 countries. Their comparison raises a difficulty for anyone wanting to explain a change in the distribution of schooling. If few children in poorer households finish primary school, most of the difference between the two groups in who finishes secondary school may already be accounted for by who got through primary. When primary schooling becomes universal, virtually the entire difference at secondary will have arisen among primary completers. A comparison of all young adults will capture both changes.
+
+The order in which these differences disappear matters to the argument Raftery and Hout (1993) developed in their study of Ireland. If families better placed to take advantage of new secondary places do so first, further expansion may do relatively little for pupils from less advantaged families until most of the former group have places. Lucas (2001) draws attention to another choice open to a family once going to secondary school becomes commonplace. Which secondary programme can a child get into? Two children can finish the same number of years of schooling and leave with quite different opportunities to continue.
+
+Bar Haim and Shavit (2013) found that the relationship between expansion and inequality varied by level and birth cohort in 24 European countries. Buis (2017) gives a reason for following several levels together. A difference in the chances of continuing matters for final attainment partly because of the number of pupils who get far enough to make that choice. I return to this distinction by comparing the progress of young people who had already completed primary school.
+
+Even if families had no information about where anyone else's children went to school, there would be limits on how many more children in each group could finish. In Nepal in 2006, 82\% of the richer group aged 15--24 had already completed primary school. At most the group could add eighteen percentage points. At upper secondary the corresponding room for expansion among 20--29-year-olds was nearly eighty points. Before using the changing gap to infer anything about competition between families, I wanted to know how well I could reproduce its direction with the starting rates and a single rule for both groups.
+
+\major{Three comparisons on the same survey dates}
+
+I used the April 2026 edition of UNESCO's World Inequality Database on Education (WIDE). In each DHS survey I averaged the published rates in the two poorest household asset quintiles, then did the same with the two richest. Each quintile has the same weight in its pair. A quintile with relatively few people in their twenties thus counts as much as one with many. The comparison describes a standardized distribution across quintiles. Reconstructing the two groups' actual combined rates would require the population weights for the people of the relevant ages.
+
+Of the 69 countries with DHS wealth estimates in the inventory, I set aside the Philippines, which had suggested the comparison. I required a reported denominator of at least fifty in each of the four quintiles at each level and two dates meeting this condition across all three levels. The first and last qualifying surveys in the 33 countries left were five to twenty years apart. I measured primary completion at ages 15--24, upper-secondary completion at 20--29 and completion of at least two years of higher education at 25--29. Someone in the last group could still be studying for a first degree.
+
+Each date gives a cross section. A young adult's schooling may already have affected the earnings and assets of the household in which the survey found her. Her household may also have changed since she finished school. Attributing the difference between two surveys to the decisions of parents in a particular income bracket would require knowing considerably more about both households than these data tell us.
+
+Let $r$ and $p$ be proportions completing a level in richer and poorer households. I calculated the gap $G$ and the odds ratio $R$ at each date as
+\[
+G=100(r-p), \qquad R=\frac{r/(1-r)}{p/(1-p)}.
+\]
+If a rate was zero or one I retained the observation for the point gap and left the odds comparison out. This removed Niger at upper secondary and ten countries at the higher level. Table 1 gives the number of countries in which the richer group's advantage fell on each measure. For the typical change I took the median of $\log R_1-\log R_0$ across countries and exponentiated it.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& Narrower gap & Lower $R$ & Wider gap & Typical $R_1/R_0$\\
+& (all) & (finite) & and lower $R$ & (95\% range)\\
+\midrule
+Primary&23/33&15/33&3/33&1.02 (0.83--1.12)\\
+Upper secondary&6/33&24/32&19/32&0.65 (0.59--0.87)\\
+Higher, two years&2/33&16/23&14/23&0.58 (0.34--0.95)\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 1. Changes in the richer group's advantage.} The middle two columns require finite odds ratios at both dates. The last column gives the central 95\% of 20,000 resamples of countries, retaining the three levels together. The ranges describe sensitivity to which countries enter the comparison. They omit sampling error within surveys.
+\end{table}
+
+All six countries with a narrowing upper-secondary gap were among the 23 with a narrowing primary gap. Both countries with a narrowing gap in higher education were among those six. Reading down the first column one might conclude that poorer households had largely caught up at primary and were beginning to do so at secondary. Reading down the second, one would find the weakest evidence of relative gains at primary. In eleven of the 23 countries with narrower primary gaps the richer group's odds advantage actually rose.
+
+I compared the signs of the changes in log odds ratios with an even split using two-sided exact sign tests and adjusted the three probabilities by Holm's method. They were .728 at primary, .021 at upper secondary and .186 at the higher level. These calculations assume independent country signs and condition on being able to calculate both odds ratios. Among all 33 countries the number of declines at the higher level could be anywhere from sixteen to 26 if I treat the ten missing comparisons as unknown. At upper secondary, treating the one omitted comparison the same way gives a range of 24 to 25 declines.
+
+\plate{\includegraphics[width=\plotwidth]{figures/odds.pdf}}{1}{Which countries resembled Nepal?}{Each mark represents one country with finite upper-secondary odds ratios in both WIDE surveys, ages 20--29. Below the horizontal line the richer group's odds advantage fell. To the right of zero its point advantage grew. The vertical scale is logarithmic. The survey aggregates do not supply design-based intervals for individual marks.}
+
+\major{What changed near zero?}
+
+Figure 1 separates countries by the poorer group's starting rate. Of twelve with a positive rate below 1\%, ten resembled Nepal. Nine of eleven starting between 1\% and 5\% did too. Of the remaining nine, four had wider point gaps and in all four the richer group's odds advantage increased. In Jordan, for instance, the poorer group's upper-secondary completion moved from 37.83\% in 2007 to 37.63\% in 2023. The richer group's went from 70.18\% to 82.28\%. Its odds advantage roughly doubled.
+
+The choice of five percent deserves some care. I had specified one and five percent as checks on the sensitivity of the comparison to very low initial rates after seeing the earlier point gaps. There is no reason in these data to suppose that families change their behaviour as the fifth child in a hundred finishes school. Indeed, in this sample the next poorer-group rate after 4.71\% is 9.48\%. We have little basis for placing a threshold anywhere in between.
+
+Much of what happened in Nepal can be understood by writing the odds ratio as the product of two rate ratios, $(r/p)$ and $(1-p)/(1-r)$. The first tells us how much more commonly the richer group finished, the second how much more commonly the poorer group failed to finish. Between the surveys the first fell from about ten to 3.5, while the second rose from 1.23 to 1.83. A falling odds ratio can therefore conceal a growing relative disadvantage in the risk of leaving without the qualification. At the 2022 rate for the richer group, another 38 in every hundred in the poorer group would have had to finish for the two groups to draw level.
+
+\major{How much can expansion alone reproduce?}
+
+I first gave both groups the same change in log odds, choosing the change that reproduced their observed final average. To include zeros in this calculation I transformed each initial proportion $q$ to $.001+.998q$ before taking log odds, then undid both transformations and bounded the result between zero and one. This small adjustment applies only to the expansion model. Before clipping, the shift leaves the odds ratio on the adjusted scale unchanged by construction. It can tell us how the point gap would change at a given average. It cannot explain a fall in the odds ratio.
+
+For a common shift $s$ in ordinary log odds, the derivative of the difference between the shifted rates is
+\[
+\frac{d(r-p)}{ds}=r(1-r)-p(1-p)=(r-p)(1-r-p).
+\]
+With $r>p$, an increase in $s$ widens the difference so long as the average is below a half. Above a half it narrows it. The logistic curve is symmetric on either side of its midpoint, so even for a change crossing the midpoint we can compare the two averages' distances from a half. In the actual data this simple comparison gave the same direction as the fitted model in all 99 cases.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Information supplied&Primary&Upper secondary&Higher&Total\\
+\midrule
+Most common direction elsewhere&23&27&31&81\\
+Fixed annual gain in log odds&27&28&31&86\\
+Observed final average&30&30&31&91\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 2. Correct directions of change in the point gap.} Each level contributes 33 observations. The first rule uses the other 32 countries at the same level. The second adds 0.05 to both groups' adjusted log odds per year. The third fits a separate common shift to each country and level.
+\end{table}
+
+In Nepal the final average implied an increase of 29.52 points in the upper-secondary gap. The actual increase was 20.16 points. Getting the direction right left a discrepancy of more than nine points. At a given average a smaller gap necessarily means a lower richer rate and a higher poorer rate than predicted. The discrepancy and the reduction in the odds advantage thus give us much the same information about the way the two groups shared the gain.
+
+Table 2 shows how much it helped to know the final average. Without it a fixed annual increase got 86 directions right. In ten cases that rule succeeded where the most common direction elsewhere failed, and in five the reverse happened. Resampling 33 countries with all three scores together 20,000 times, I obtained a central 95\% range from $-2.0$ to $+12.1$ percentage points for the difference in accuracy of $+5.1$ points. This additional check holds both sets of predictions fixed. I knew the distribution of outcomes when comparing rules. Even the apparent advantage of the fixed rule came almost entirely from primary education.
+
+\FloatBarrier
+\major{Would the same comparison have worked elsewhere?}
+
+The Demographic and Health Surveys supplied both the example and the choice of where to divide the countries. I used a second survey programme, UNICEF's Multiple Indicator Cluster Surveys (MICS), to find out how much of the comparison I could repeat. Both sets of estimates come from the April 2026 release of WIDE. I had already used WIDE in related work. On 29 December I fixed the rule, the two starting groups, the exclusions and the criteria for comparing predictions before scoring the MICS estimates. This gave me a check on how well the comparison travelled between survey programmes. The dates were selected retrospectively. A DHS comparison ending in 2022, for instance, could enter the estimate of a trend applied to a MICS interval ending in 2014.
+
+Of 90 systems in the MICS wealth file, 29 supplied two usable upper-secondary surveys, 32 supplied one and 29 supplied none under the exclusions, including the Philippines. I retained the same four quintiles and minimum bases, this time choosing the earliest and latest qualifying dates separately for each level. At upper secondary these dates were three to fifteen years apart. Twenty-three of the 29 systems were outside the original 33. I never used one survey programme for the beginning of an interval and another for the end.
+
+\minor{A second Nepal comparison}
+
+For the 2025 MICS in Nepal, WIDE records an upper-secondary completion rate of zero in each of the four quintiles. The smallest of the four reported bases is 1,332. The same four quintiles have lower-secondary rates of zero and primary rates ranging from 0.57\% to 3.13\%. Taken at face value, the upper-secondary entries would give us a reduction of 25.31 points in the gap in Nepal, the entire difference between the two groups in 2010.
+
+UNICEF Nepal's account of the 2024--25 survey gives upper-secondary completion figures of 5.3\% for the poorest quintile and 49.9\% for the richest. WIDE distinguishes a measure taken three to five years past the usual graduation age from the rate among 20--29-year-olds used here. I could neither verify the four zeros for the latter group nor substitute the figures for the former. I kept the zeros in the point comparison as specified, omitted Nepal from the comparison requiring finite odds and examined the effect of dropping each system in turn. I would attach no educational interpretation to the apparent disappearance of the Nepalese gap in this series.
+
+After seeing these entries I checked all the stage comparisons for groups whose rates changed by at least forty points and for surveys in which all four rates were zero. The poorer group's upper-secondary figure rose by 57.40 points in Guyana, 52.38 in Eswatini and 48.02 in Viet Nam. Eight of the 25 higher education comparisons had changes of at least forty points in one or both groups. In Afghanistan the poorer group's figure rose from 8.88\% to 87.57\%. The check cannot tell us which differences arose in the surveys or in their subsequent classification. I report the scores for higher education with considerable reservations.
+
+\minor{Where did the two measures disagree?}
+
+In both programmes the poorer group was much more likely to gain on one measure and lose ground on the other where few had finished at the outset (Table 3). Among the seven MICS systems starting below 5\% outside the original DHS comparison, five had a widening gap and a falling odds ratio. Of the sixteen starting higher, one did. In Turkmenistan the poorer group's completion rose from 6.89\% in 2019 to 15.41\% in 2024, the richer group's from 30.23\% to 40.73\%. The difference grew by about two points while the odds ratio fell by more than a third. Had I begun with these surveys, I would have had at least one reason to doubt the significance of five percent.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Programme & Poorer start & Finite & Wider gap & Lower $R$ & Both\\
+\midrule
+DHS & Below 5\% & 23 & 22 & 20 & 19\\
+    & At least 5\% & 9 & 4 & 4 & 0\\
+\addlinespace
+MICS & Below 5\% & 11 & 8 & 8 & 7\\
+     & At least 5\% & 17 & 2 & 12 & 1\\
+\addlinespace
+MICS outside DHS 33 & Below 5\% & 7 & 5 & 6 & 5\\
+     & At least 5\% & 16 & 2 & 11 & 1\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 3. Upper-secondary completion at ages 20--29.} All counts require rates strictly between zero and one for both groups at both dates. The last two rows repeat part of the MICS comparison. The column headed Both counts systems with a wider percentage-point gap and a lower rich-to-poor odds ratio.
+\end{table}
+
+In all nineteen DHS and eight MICS cases with a wider gap and lower odds ratio, the richer group's relative frequency of completing school fell and the poorer group's relative frequency of failing to complete rose. In each case completion in the richer group also rose. Writing the relative frequency of failure as $1+(r-p)/(1-r)$ makes it apparent why it had to increase. The numerator of the fraction grew as the denominator shrank. Since the two relative frequencies multiply to give the odds ratio, the decline in the first had to more than offset the increase in the second.
+
+A comparison of the two groups' positions on a standard normal distribution, $\Phi^{-1}(r)-\Phi^{-1}(p)$, narrowed in eleven of the nineteen and seven of the eight. Even two ways of allowing for the bounds on a completion rate give us rather different answers for the DHS countries.
+
+The smallest base at either end of any of the 29 MICS comparisons was 150. Raising the required minimum to a hundred thus left every estimate unchanged. Using the richest and poorest quintiles alone gave five cases of the two changes together among 27 with finite odds, four of ten below 5\% and one of seventeen above it. Restricting the comparison to the extremes changes both the households being compared and the number of estimates close to zero.
+
+\major{How far out was the prediction?}
+
+A rule could anticipate every widening gap in a set of countries and be wrong about the number of additional young people in a hundred separating the two groups in every one of them. I scored the absolute difference between predicted and observed change in the gap, giving each system the same weight. The first alternative kept the initial gap unchanged. The second took the median annual change in points in the DHS countries at the same level, omitting the country's own code wherever it occurred. I multiplied that rate by the length of the MICS interval and limited the resulting signed gap to the range from $-100$ to $100$. For lower secondary there was no corresponding DHS series in the original three-level comparison.
+
+\plate{\includegraphics[width=\plotwidth]{figures/transfer.pdf}}{2}{The size of the change in all 29 MICS systems.}{Start gives the poorer group's initial upper-secondary completion rate at ages 20--29. The circles give the change in the richer group's percentage-point lead, the diamonds the prediction from a common annual increase of 0.05 in adjusted log odds. The line between them measures the error. Bold figures identify a widening gap with a falling odds ratio. An asterisk identifies a system also in the DHS comparison. Nepal's reported final zeros preclude an odds ratio.}
+
+In Afghanistan, for instance, the rule anticipated an increase of 7.33 points between 2011 and 2022. The increase was 21.48 (Figure 2). With the actual final average supplied, the implied increase was 22.07 points. In Tunisia the fixed rule gave a widening of 1.55 points from 2012 to 2023. With the final average supplied it still gave a widening of 1.65 points. The gap actually narrowed by 18.93 points. Knowing how much completion changed in the two groups taken together would have cleared up most of the error in Afghanistan and done virtually nothing for the estimate in Tunisia.
+
+The fixed increase got twenty of the 29 directions right. It came closer to the actual change than an unchanged gap in nineteen systems and closer than the DHS trend in 21. The average absolute errors were 10.33, 11.12 and 13.60 points respectively (Table 4). The fixed rule on average put the richer group's lead 6.01 points too high. Where fewer than five percent of the poorer group had completed upper secondary it put the lead 1.62 points too low. Elsewhere it put it 10.67 points too high.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+MICS comparison & Systems & Fixed & Unchanged & DHS trend & Correct\\
+\midrule
+Upper secondary & 29 & 10.33 & 11.12 & 13.60 & 20\\
+\quad Below 5\% & 11 & 7.71 & 9.62 & 7.65 & 8\\
+\quad At least 5\% & 18 & 11.93 & 12.04 & 17.24 & 12\\
+\quad Outside DHS 33 & 23 & 9.31 & 10.16 & 13.11 & 16\\
+\quad Richest and poorest only & 29 & 14.23 & 14.54 & 17.34 & 18\\
+\addlinespace
+Primary & 30 & 5.73 & 7.59 & 7.36 & 21\\
+Lower secondary & 30 & 7.87 & 9.59 & --- & 24\\
+Higher, two years & 25 & 13.99 & 11.80 & 14.93 & 6\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 4. Mean absolute error in predicting changes in the gap, in percentage points.} Correct gives the number of directions the fixed rule anticipated. The indented rows repeat the upper-secondary comparison with the indicated restrictions or change in groups. Each stage uses its own qualifying surveys.
+\end{table}
+
+I had required at least ten systems and an advantage over both alternatives at upper secondary. I drew 20,000 samples of 29 systems with replacement, keeping the three errors together for each system. For each difference in mean absolute error I took the central 97.5\% of these estimates and required the upper end of each interval to fall below zero. The difference from the DHS trend was $-3.27$ points ($-5.24$ to $-1.49$). Against an unchanged gap it was $-0.79$ ($-2.45$ to $+1.01$). The comparison failed the second requirement. The intervals describe sensitivity to resampling the MICS systems as independent units, conditional on the DHS estimates.
+
+Deleting one system at a time after the planned comparison gave differences from an unchanged gap ranging from $-1.15$ to $-0.50$ points and from the DHS trend ranging from $-3.52$ to $-2.78$. Omitting Nepal gave the largest advantage over an unchanged gap. Deleting a single system cannot reproduce the variation in the composition of the sample that resampling all 29 allows.
+
+For the separate calculation using the final average, twenty of the 29 recorded changes were smaller than the implied change, with a median difference across all systems of $-1.59$ points. The mean absolute difference was 4.39. At a fixed average, a gap 1.59 points smaller puts the poorer group about 0.80 points above its implied rate and the richer group as far below. Even with the average supplied there were differences of more than ten points in the gap. The explanation of how the gains came to be divided would have to account for these differences too.
+
+\minor{How much could the estimates near zero move?}
+
+In three DHS countries the initial poorer rate was between 0.045\% and 0.055\%. An unusually low first estimate can put a country in the lowest group and make subsequent relative progress appear large. Neither country resampling nor the exclusion of zeros deals with this selection. The published rates and bases do not supply the survey weights, sampling clusters, strata or joint uncertainty in the wealth rankings.
+
+For the MICS comparison I varied each of the eight quintile estimates per system independently, holding the dates and systems fixed. For a published proportion $q$ and effective base $m$, I drew the rate from a beta distribution with parameters $mq+1/2$ and $m(1-q)+1/2$. I repeated the exercise 5,000 times each with the reported base, half of it and a quarter of it, recomputing the starting groups at each draw. These illustrative draws allow a small positive rate even where WIDE reports zero. They cannot repair a misclassified record.
+
+The median numbers of reversals were eight, eight and seven, with central 95\% ranges of six to nine, six to nine and five to nine. At a quarter of the reported base the corresponding range for the difference in absolute error from persistence was $-1.20$ to $+0.18$ points. These ranges concern variation in the rates under the assumptions just given. They supply neither survey design intervals nor a test of how many reversals would have arisen if every country's odds ratio had stayed constant.
+
+\major{Where did the gap narrow?}
+
+One can go somewhat further with primary and lower secondary schooling. Both rates refer to 15--24-year-olds. In thirty MICS systems both surveys had matching bases within each of the four quintiles and lower-secondary completion nowhere exceeded primary completion. Let $P$ and $L$ be the primary and lower-secondary proportions in one group and let $C=L/P$ for $P>0$. With bars denoting the average of the two dates,
+\[
+  L_1-L_0=(P_1-P_0)\bar C + (C_1-C_0)\bar P.
+\]
+The first term gives the contribution of a change in the proportion completing primary school. The second gives the contribution of a change in the proportion of primary completers who finished lower secondary. Averaging the two dates divides the product of the two changes equally between them.
+
+The poorer group's lower-secondary rate increased by an average of 10.03 points, of which 3.03 came from the first term and 7.00 from the second. For the richer group the corresponding increase was 4.82 points (1.04 and 3.78). Of the 5.21 points by which the gap narrowed, 1.99 thus came from primary completion and 3.22 from progression among those completing primary. Dropping each system in turn put the first contribution between 1.47 and 2.35 points and the second between 2.56 and 3.68. Without Nepal they came to 1.47 and 2.77 points.
+
+In the Democratic Republic of the Congo the poorer group gained 7.02 points on the richer group through the change in primary completion. It lost 8.00 points through the change in progression. A difference of less than a point in the two groups' gains at lower secondary would have told us very little about either change. The young people entering the second calculation had themselves changed as primary schooling expanded. We cannot say how the same primary completers would have fared under different arrangements for secondary schooling. And we cannot do this division for the 20--29-year-olds in Figure 2 using the primary rates for 15--24-year-olds.
+
+\FloatBarrier
+\major{Did richer families subsequently pull ahead?}
+
+The division of the gains leaves the order of events open. In an exploratory comparison of 23 DHS countries I could distinguish two intervals using the first survey, the one nearest the midpoint and the last. In the first interval I counted as catch-up only the poorer group's own increase in primary completion, limited to the amount by which it closed an existing gap. If richer households lost ground and poorer households stood still, catch-up was zero. In the next interval I asked how many more primary completers in richer households had finished lower secondary school. Both measures refer to ages 15--24. Dividing the lower-secondary rate by the primary rate is possible here because the two measures cover the same ages, have matching denominators within quintiles and refer to successive levels.
+
+In sixteen countries the poorer group caught up to some extent. The richer group's subsequent rate of lower-secondary completion among primary completers rose in fourteen. It also rose in six of the seven countries without earlier catch-up. How much of that subsequent growth could one have anticipated from the progress of richer households elsewhere?
+
+For each country I used the other 22 to estimate annual change in adjusted log odds as a linear function of the group's primary completion and the existing gap in conditional lower-secondary completion at the middle survey. I applied that change over the actual interval to the group's middle-survey rate. Where poorer households had gained ground at primary, the richer group's subsequent completion rate exceeded the estimate in seven of sixteen countries. Where poorer households had made no such gain, it exceeded the estimate in three of seven. In Nepal the richer group reached 91.73\% against an estimate of 90.46\%. The poorer group exceeded its own estimate by 1.21 points, almost exactly the richer group's margin of 1.27 points.
+
+\plate{\includegraphics[width=\plotwidth]{figures/timing.pdf}}{3}{Later progress among primary completers.}{Each panel shows the same 23 countries. Excess is the observed change in conditional lower-secondary completion at ages 15--24 less the change estimated using the other countries, per decade. Lines give equal-country least squares fits. The country deletion intervals in the text account for refitting the comparisons.}
+
+For each additional ten percentage points of earlier catch-up per decade, the richer group's later progress relative to its estimate changed by $-0.30$ points per decade (Figure 3). Deleting each country in turn and refitting the entire comparison gave an approximate 95\% jackknife interval from $-5.47$ to $+4.87$. The poorer group's slope was $-0.48$ and the difference between the slopes was $+0.18$ ($-3.37$ to $+3.73$). Reversing the intervals produced a richer-group slope of $-2.87$. Neither ordering supplies much evidence of unusually rapid progress by the richer group following gains below. The forward interval still admits an acceleration large enough to matter.
+
+The middle survey ends one interval and begins the other. A mistake in that survey can therefore enter both sides of the comparison. I had required ten systems with at least three qualifying MICS dates to repeat the timing regression. Only Kyrgyzstan, Nepal, Palestine, Eswatini and Tunisia qualified, and the accompanying tables give the dates and rates for these five. Neither the number of observations nor the Nepalese return would justify much confidence in a second estimate.
+
+\major{What would count as catching up?}
+
+In the Nepalese DHS the difference in the number of young people out of a hundred who had finished upper secondary grew from eighteen to 38. At the same time it went from being ten times as common for somebody in a richer household to finish to three and a half times as common. In all eight MICS comparisons with a wider point gap and a smaller odds advantage, the relative risk of leaving without the qualification had increased for the poorer group. A report on the relative frequency of success could easily omit what had happened to the relative frequency of failure.
+
+Lucas's question about the kind of secondary education obtained would still arise if the two groups finished at the same rate. To pursue it one would need to identify the primary completers in each group before the secondary places were allocated, establish which programmes qualified them to enter university and follow their applications and admissions. An increase in the proportion of poorer children finishing secondary school could quite easily coincide with a decline in their share of the places in those programmes. Neither the point gap nor the odds ratio for finishing school would tell us whether it had.
+
+\FloatBarrier
+\major{References and data}
+\sourceentry{Bar Haim, E. and Y. Shavit (2013). \href{https://doi.org/10.1016/j.rssm.2012.10.001}{Expansion and inequality of educational opportunity: A comparative study}. \emph{Research in Social Stratification and Mobility} 31, 22--31.}
+\sourceentry{Bernardi, F., F. R. Hertel and G. Yastrebov (2018). \href{https://doi.org/10.1016/j.rssm.2018.09.003}{A U-turn in inequality in college attainment by parental education in the US?} \emph{Research in Social Stratification and Mobility} 58, 33--43.}
+\sourceentry{Buis, M. L. (2017). \href{https://doi.org/10.1177/0049124115591014}{Not all transitions are equal: The relationship between effects on passing steps in a sequential process and effects on the final outcome}. \emph{Sociological Methods \& Research} 46, 649--680.}
+\sourceentry{Filmer, D. and L. Pritchett (1999). \href{https://doi.org/10.1111/j.1728-4457.1999.00085.x}{The effect of household wealth on educational attainment: Evidence from 35 countries}. \emph{Population and Development Review} 25, 85--120.}
+\sourceentry{Lucas, S. R. (2001). \href{https://doi.org/10.1086/321300}{Effectively maintained inequality: Education transitions, track mobility, and social background effects}. \emph{American Journal of Sociology} 106, 1642--1690.}
+\sourceentry{Mare, R. D. (1981). \href{https://eric.ed.gov/?id=EJ241644}{Change and stability in educational stratification}. \emph{American Sociological Review} 46, 72--87.}
+\sourceentry{Raftery, A. E. and M. Hout (1993). \href{https://eric.ed.gov/?id=EJ473710}{Maximally maintained inequality: Expansion, reform, and opportunity in Irish education, 1921--75}. \emph{Sociology of Education} 66, 41--62.}
+\sourceentry{UNESCO (2026). \href{https://www.datocms-assets.com/41369/1779962350-wide_2026_apr_v2.csv}{World Inequality Database on Education, April release}. DHS and MICS wealth estimates. See also the \href{https://www.education-inequalities.org/indicators/comp_upsec_v2/nepal}{two upper-secondary age definitions for Nepal}.}
+\sourceentry{UNICEF Nepal. \href{https://www.unicef.org/nepal/media/32156/file/Education\%20Situation\%20Brief_UNICEF\%20Nepal.pdf.pdf}{Education situation brief, Nepal}. MICS 2024--25.}
+\sourceentry{Menefee, T. (2026). \href{https://github.com/TreyModels/atlas-worlds/tree/7c92d0a0216df06b1f2afafe6dcbd512f8dc682e/research/MASSMECH}{Massification and Its Mechanisms}. Country comparisons of completion, saturation, relative advantage and positional competition.}
+\sourceentry{Menefee, T. (2026). \href{https://github.com/TreyModels/atlas-worlds/tree/research/massmech-four-tests-dec29/research/MASSMECH/four-tests/01}{The arithmetic of educational inequality}. Supplementary analysis plan, aggregate data, scripts, exclusions and country results.}
+\end{document}

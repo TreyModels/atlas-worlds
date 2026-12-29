@@ -1,0 +1,39 @@
+{
+  "01": {
+    "upper_secondary_mae": {
+      "fixed": 10.329895408661738,
+      "persist": 11.117586206896553,
+      "drift": 13.603053160918623
+    },
+    "countries": 29,
+    "reversals": 8,
+    "finite": 28,
+    "progression_30": {
+      "primary": -1.9877805939683266,
+      "conditional": -3.220886072699467,
+      "total": -5.208666666666668
+    }
+  },
+  "03": {
+    "systems": 110,
+    "forecast_dates": 855,
+    "squared_log_percent_change": -12.9581364525981,
+    "mean_absolute_pupil_error_change": 2403.5004746302
+  },
+  "06": {
+    "loss_detection_pp": 7.834999999999999,
+    "MCSE": 0.34433526126712427,
+    "frozen_rule_same_history": 2.505323945474931,
+    "independent_history": -0.24674826593082785,
+    "truth": -0.2324967284237666
+  },
+  "08": {
+    "recurring_jobs": 40,
+    "post_ads": 223,
+    "masked_agreement": 32,
+    "masked_count": 36,
+    "public_positions": 9,
+    "college_to_grade12": 6,
+    "same_office": 2
+  }
+}

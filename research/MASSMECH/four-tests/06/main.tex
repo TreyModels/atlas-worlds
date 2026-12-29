@@ -1,0 +1,171 @@
+\input{series.tex}
+\begin{document}
+\paper{06}{Which Countries Belong Together?}{Learning to group countries after a search of 95 million regressions}
+
+\minor{Abstract}
+How much would it help an investigator to know which countries shared the same relationship between secondary schooling and economic growth? I assigned a 2\% gain in ten-year income per resident for each additional ten points of gross enrolment in Asia and a 1.96\% loss elsewhere. With regional and worldwide disturbances, an investigator supplied with the geographical division passed a prediction test in 40.06\% of 20,000 simulated panels. An investigator who had to choose among 15 divisions passed in 32.22\%. Both estimated the coefficients in 97 systems and predicted them in 99 others. In a further experiment I confined the negative assignment to Africa. On average the grouping improved predictions of the estimated coefficients in the other countries while increasing the error in predicting the coefficients I had assigned them. When I gave the same countries a second, independently drawn economic history, the apparent advantage of this grouping disappeared.
+
+\major{What could one country learn from another?}
+A ministry considering an expansion of secondary schooling might ask how much additional income countries which had already done so had gained. An investigator who could explain why some countries gained more than others might be of considerable assistance. Even in the absence of an explanation, the investigator might be able to identify a group of countries whose experience had some bearing on what the ministry could expect in its own country. How would the investigator establish that the right countries had been chosen?
+
+Pritchett (2001) examined why increases in the education of the labour force had produced so little of the growth in output per worker that might have been expected from estimates of the individual returns to education. Krueger and Lindahl (2001) found that measurement error in changes in educational attainment could account for much of the difficulty in recovering a relationship at the national level. These arguments have different implications for the use of a longer series. Better measurement of successive generations' schooling might resolve some of the difficulties with measuring change. The additional observations could still leave an investigator with quite different returns to the same amount of schooling in different countries.
+
+In her study of education and growth in the OECD countries, Simões (2011) allowed the short-run responses to differ across countries while estimating a common long-run relationship. My interest here is in what an investigator would have to know to allow for the differences among countries. Suppose, for instance, that the experience of other Asian countries would provide a better guide to what a ministry in Asia could expect than would the experience of all the countries for which figures were available. How much of an advantage would be lost if the investigator first had to discover this?
+
+The question arose in the course of examining two searches which between them produced 95,712,009 regression fits. I had seen the results of both searches when I chose secondary schooling and growth for this study. Since I had no way of knowing the contribution of schooling to growth in any of the countries, I substituted contributions of my own. I could then compare the predictions both with what another investigator would estimate in the remaining countries and with what I had assigned them.
+
+\major{The countries left out of the study}
+The national panel supplied 4,532 observations for 197 systems. Each observation paired gross secondary enrolment at the beginning of a ten-year period with the change in the natural logarithm of real GDP per resident over the period. The gross ratio expresses the enrolment of pupils of whatever age as a percentage of the population of official secondary school age. It could increase appreciably while many of the additional pupils had still to enter the labour force. The starting dates ran from 1970 through 2014, with gaps which I left where they were.
+
+I first estimated growth on enrolment, initial log income and the initial urban share, allowing each country and each starting decade its own intercept. After subtracting country means, I retained the fitted contribution $m_{it}$ of the variables other than schooling and the residual $e_{it}$. One system with a single observation supplied no change in enrolment, leaving 4,531 observations for 196 systems. I expressed gross enrolment less its country mean in units of ten percentage points, $u_{it}$. The simulated change in log income was
+\[
+ y_{it}=m_{it}+\theta_i u_{it}+\varepsilon_{it}.
+\]
+At $\theta_i=\log(1.02)$, a ten-point difference in enrolment multiplies the assigned ratio of final to initial income by 1.02. Its negative divides the ratio by 1.02, a reduction of 1.96\%. I kept starting incomes fixed even where the end of one period coincided with the beginning of another. The exercise concerns a set of ten-year comparisons. It supplies no continuous history of national income.
+
+In one set of simulations I multiplied each country's entire residual history by an independent standard normal draw $z_i$. In a second I allowed countries in the same region to experience some of the same disturbances and all countries to experience others. Two comparisons beginning in 1990 and 1991, for instance, cover nine of the same years. I drew an independent standard normal innovation for each year worldwide and another for each year in each of the five regions. Let $F_t$ and $R_{g(i)t}$ denote the sums of the corresponding ten innovations divided by $\sqrt{10}$, and $s_i$ the root mean square of the country's historical residuals. Before subtracting country means the second disturbance was
+\[
+ \varepsilon_{it}=\sqrt{0.5}\,z_i e_{it}+0.5s_i F_t+0.5s_i R_{g(i)t}.
+\]
+This assigns half the variance on average within a country to its own history and a quarter to each shared component before centring. I chose these proportions to examine the consequences of sharing disturbances. I have no estimate of the actual proportions. The change also alters the pattern of variation within each country.
+
+I drew half the countries in each region, rounding down, for a total of 97. I used only their simulated outcomes to estimate the coefficients of initial income, urbanisation and decade, allowing each of the 97 countries a separate enrolment coefficient. I then subtracted the estimated contribution of the controls in both samples. For each country the slope $b_i$ is the sum of products of $u_{it}$ and this adjusted outcome divided by $w_i=\sum_t u_{it}^2$. I used $w_i$ to weight the country slopes throughout. Countries in which enrolment changed very little consequently had very little say in the comparison.
+
+\minor{How the investigator chose the countries}
+One investigator divided the 97 systems into Asia and the remainder, estimated the two means and used the corresponding mean to predict the slope of each of the other 99 systems. I gave a second investigator the same five regions, Africa, the Americas, Asia, Europe and Oceania. This investigator tried all 15 ways of dividing the regions into two nonempty sets and retained the division which minimised the weighted sum of squared deviations from the two means among the 97 countries. The investigator had to keep both the division and the estimates in predicting the other 99 slopes.
+
+Athey and Imbens (2016) examine the difficulty of evaluating predictions of causal effects which the investigator cannot observe for an individual. Here I use the same countries to choose the division and to estimate the two means, reserving the other countries for evaluation. Their simulated outcomes enter neither decision. Their historical records had already contributed to the fit from which I constructed each experiment. Further, a regional disturbance could affect both samples even if the two investigators never exchanged a figure.
+
+I used the weighted mean $a$ of the 97 slopes as the prediction available to an investigator who made no division. If $p_i$ is the prediction from a grouping, its gain in accuracy in the evaluation sample $H$ is
+\[
+ G(b)=\frac{\sum_{i\in H}w_i\{(b_i-a)^2-(b_i-p_i)^2\}}{\sum_{i\in H} w_i}.
+\]
+A positive value means that grouping improved the prediction. I made a second calculation, $G(\theta)$, substituting the assigned slopes for the estimated ones while keeping the predictions and the weights exactly as they were.
+
+Two other investigators used different ways of grouping the countries. One retained all five regions and moved each regional estimate halfway towards the overall training mean. I fixed the extent of this partial pooling in advance. The other divided the countries according to whether gross secondary enrolment at the first available date was below 50\%. There were 102 such systems. The first dates differ among countries, and the dividing line illustrates what prior knowledge about schooling might buy if it were relevant.
+
+I also calculated the absolute difference between the Asian and African mean slopes in the 99 systems and the variance of the 99 slopes about their own mean. These two tests require no prediction of an individual country's experience. A large variance could be of considerable interest to an investigator who suspected differences among countries but had no idea how to group them.
+
+\minor{What would count as evidence of a difference?}
+For each division into 97 and 99 systems, I made 1,999 independent simulations with all slopes set to zero under each disturbance model. I repeated the entire estimation and selection procedure each time. For each of the four prediction gains $G(b)$, the absolute difference and the variance, I took the 1,900th value in ascending order as the cutoff. A further draw from the same continuous distribution has 100 chances in 2,000 of exceeding this value. These are separate 5\% tests. I had the considerable advantage of knowing how the disturbances were generated.
+
+I repeated this procedure with 80 independently drawn divisions, each with its own calibration and 250 fresh evaluation draws. Within a division the methods and assignments shared the same disturbances. The Monte Carlo standard error of a mean or paired difference is the standard deviation of the 80 corresponding block averages divided by $\sqrt{80}$ (Morris, White and Crowther, 2019). This includes variation in the countries selected and the calibration, conditional on the national panel. All 80 blocks completed. After examining the earlier results and before drawing the new simulations I specified the cost of learning the Asian division at 2\% with shared disturbances as the principal comparison. The remaining comparisons describe how the procedures behaved under other conditions.
+
+\major{The cost of learning the division}
+I assigned $+\log(1.02)$ to the 47 Asian systems and its negative to the other 149. With shared disturbances the investigator supplied with this division exceeded the cutoff in 8,011 of the 20,000 repetitions. The investigator who had to find the division exceeded it in 6,444 (Figure 1). The difference of 7.84 percentage points had a Monte Carlo standard error of 0.34 points. Across the 80 blocks the tenth and ninetieth percentiles of the difference were 3.6 and 12.4 points.
+
+\plate{\includegraphics[width=\plotwidth]{figures/detection.pdf}}{1}{How much did knowing which countries belonged together help?}{Ten points of enrolment multiply the income ratio by 1.02 in Asia and divide it by 1.02 elsewhere. The first four rows compare predictions for 99 systems with the mean for 97 others. The last two test for differences among the 99. Each marker represents 20,000 simulations with a separate nominal 5\% cutoff (dotted line). Bars extend 1.96 Monte Carlo standard errors on either side of the mean over 80 blocks.}
+
+The investigator recovered the exact division in 42.32\% of repetitions (standard error 0.70 points) and improved predictions of the estimated slopes in 76.78\%. The two requirements differed considerably in difficulty. Placing one additional region with Asia could still improve considerably on assigning every country the same slope. Estimating a separate mean for each region and moving it halfway towards the overall mean improved predictions in 89.61\% of repetitions and exceeded its own cutoff in 36.63\%.
+
+With independent country disturbances, the supplied and learned divisions passed in 61.12\% and 49.97\% of repetitions, a paired difference of 11.16 points (standard error 0.39). Increasing the assignment from 2\% to 5\% with shared disturbances reduced the cost of learning the division to 2.09 points (standard error 0.13). At 10\% both passed in all 20,000 repetitions. The investigator still chose a different division in about one repetition in 400.
+
+\major{What was being predicted?}
+I next gave the negative assignment only to the 52 African systems. The 97 systems in the Americas, Europe and Oceania received zero. An investigator making two groups now had three different slopes to account for. At the 2\% assignment with shared disturbances the investigator who learnt the division improved predictions of the estimated slopes in 72.61\% of repetitions. On average the investigator would have come closer to the slopes I had assigned by giving all 99 countries the same estimate.
+
+\plate{\includegraphics[width=\plotwidth]{figures/accuracy.pdf}}{2}{How well did the grouping predict what I assigned?}{The investigator chose two groups from five regions in 97 systems and predicted slopes in 99 others. Both panels compare mean squared errors with the same overall training mean. Positive values favour grouping. Circles use the estimates for the 99 countries and squares the assigned values. Assignments have a magnitude of 2\% except in the zero row. $^{1}$The other three regions receive zero. Bars show $\pm1.96$ Monte Carlo standard errors over 80 blocks of 250 repetitions.}
+
+I expressed slopes in log points by multiplying by 100 before squaring the errors. Grouping reduced mean squared error against the estimated slopes by 2.57 squared log points (standard error 0.07) and increased it against the assigned slopes by 0.24 (0.07). The paired difference was 2.81 (0.04). With independent country disturbances the corresponding gains were both positive, 0.66 and 0.54 (Figure 2).
+
+The two calculations differ by a quantity which can be written exactly. Let $\delta_i=b_i-\theta_i$ denote the error in the estimated slope of a country left out of the study. Then
+\[
+ G(b)-G(\theta)=2\frac{\sum_{i\in H} w_i(p_i-a)\delta_i}{\sum_{i\in H} w_i}.
+\]
+If an unusually favourable decade leads the investigator to raise the prediction for a group of countries, that same decade can raise the estimated slopes of other countries in the group. The investigator gets credit for predicting that part of their estimation error. Using the same estimates of the controls in both samples also connects their errors, even in the absence of shared disturbances.
+
+The order of the two geographical predictions actually reversed in this example. Against the estimates, choosing the division did 0.44 squared log points better than separating Asia from the rest (standard error 0.04). Against the assignments it did 0.84 worse (0.04). Retaining all five regional means and shrinking them towards the overall mean yielded a gain of 1.18 against the assignments (0.03). An investigator who expects several distinct relationships has some reason to hesitate before deciding that the countries must fall into two groups.
+
+\minor{A distinction made on educational grounds}
+When I assigned the positive coefficient to systems starting below 50\% enrolment and the negative coefficient to the rest, the investigator using this distinction exceeded the cutoff in 65.00\% of the 2\% cases with shared disturbances (Table 1). The investigator looking for a geographical division did so in 6.14\%. The first investigator had been given the very distinction I had used to assign the coefficients. The result supplies no evidence of a historical change in the contribution of schooling at 50\% enrolment.
+
+\begin{table}[!htbp]\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Assignment & Asia & Learned & Shrunk & Initial & Contrast & Variance\\
+\midrule
+Zero & 4.67 & 4.99 & 4.94 & 4.98 & 5.01 & 4.88\\
+Asia and remainder & 40.06 & 32.22 & 36.63 & 5.27 & 30.43 & 7.55\\
+Asia and Africa & 24.49 & 24.38 & 27.93 & 6.37 & 30.43 & 6.76\\
+Initial enrolment & 4.66 & 6.14 & 6.10 & 65.00 & 5.52 & 6.06\\
+Random signs & 5.47 & 5.69 & 5.65 & 6.01 & 6.41 & 7.26\\
+Random signs, 10\% & 15.32 & 14.44 & 18.66 & 18.95 & 30.93 & 99.75\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 1.} Percentage exceeding each test's own cutoff in 20,000 simulations with shared disturbances. The magnitude is 2\% unless indicated. Columns follow Figure 1. A uniform gain leaves every statistic unchanged from the zero row. The accompanying results give Monte Carlo standard errors and the full set of magnitudes for each procedure.
+\end{table}
+
+I also drew a fresh sign independently for each country in each repetition. At 10\% the variance test passed in 99.75\% of repetitions. Even the Asian and African contrast passed in 30.93\%. The regions differed by chance in the number and weight of countries receiving each sign. The geographical prediction learnt from the 97 countries increased mean squared error against the assigned values by 9.81 squared log points.
+
+A further difficulty concerns the investigator's knowledge of the disturbances. With no assigned contribution and shared disturbances the learned division passed its calibrated test in 998 of 20,000 repetitions. Applying the cutoffs calculated for independent country disturbances to the same 20,000 cases produced 4,700 rejections (23.50\%, standard error 0.42 points). Even with separate countries for evaluation, the investigator would have had to account for the extent to which their economic histories overlapped.
+
+\major{A second economic history}
+Suppose two countries sell much of their output to the same trading partner. An increase in that partner's demand might help an investigator who knows what happened in one country predict the other's income. A ministry considering how many additional children to send to school would have a rather different use for the estimate. How well would it serve the ministry if the trading partner stopped buying?
+
+Rabinowicz and Rosset (2022) examine when correlations between the observations used to make a prediction and those used to evaluate it affect the estimate of prediction error. After seeing the reversal in Figure 2, I specified a further comparison and drew 20,000 new pairs of economic histories. In both histories the Asian systems received the positive assignment, the African systems its negative and the others zero. The enrolment figures, controls, dates and division into 97 and 99 systems stayed the same within each pair. I drew all three kinds of disturbance independently for the second history.
+
+I used the first history to choose the groups and make the predictions. Then I scored those same predictions twice for the same 99 systems. In the second history I also re-estimated the contributions of income, urbanisation and decade using the 97 systems' new observations. The regional grouping which an investigator had to discover went from improving on a single mean to doing slightly worse (Table 2). The other two ways of using geography retained part of their advantage.
+
+\begin{table}[!htbp]\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Prediction rule & First history & Second history & Assigned slopes\\
+\midrule
+Asia and the rest & $+2.10$ & $+0.63$ & $+0.61$\\
+Two groups chosen from the data & $+2.51$ & $-0.25$ & $-0.23$\\
+Five regions, partly pooled & $+2.73$ & $+1.15$ & $+1.16$\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 2. What did the investigator predict?} Reduction in mean squared error in squared log points compared with using one mean from the first history. Positive entries favour the regional rule. The first two columns score against estimated slopes. The third scores against the coefficients used to generate both histories. Monte Carlo standard errors range from 0.03 to 0.07.
+\end{table}
+The learned division lost 2.75 squared log points of its apparent advantage (paired Monte Carlo standard error 0.05). Reusing the first history's estimates of the controls in the second left a loss of 2.69 (0.05). With independent disturbances and a separate fit of the controls, the estimation error in the second history has mean zero conditional on the predictions from the first. This accounts for the agreement between the last two columns. A researcher with actual national statistics cannot draw another economic history. Even a later decade can include several of the same years if the growth periods overlap.
+
+\major{What happened in the original searches?}
+Sala-i-Martin (1997) asked what could be learnt from the distribution of estimates obtained by including different sets of variables in growth regressions. The two international searches which prompted this paper went a considerable way towards exhausting a different set of alternatives. In the first, the investigators repeatedly reassigned countries to groups and estimated regressions within the groups. This produced 57,291,101 fits. The second compared groupings defined by such characteristics as geographical region and initial income with groupings obtained by randomly redistributing the countries. This produced another 38,420,908 fits.
+
+There were 17 indicators in the second search. Taking each in turn as a predictor of subsequent change in each of the other 16 gave 272 directed comparisons. The 50 ways of grouping the countries and 400 random rearrangements of the groups account for much of the difference between 272 comparisons and 38 million regressions. A subsequent correction to the estimation procedure produced 38,420,319 completed fits in 39,047,776 possible positions. The corrections and exclusions belong to a reanalysis of the second set of records. The subtitle refers to the two original counts.
+
+Simonsohn, Simmons and Nelson (2020) require a justification for the specifications entering a comparison and a procedure for drawing inferences from them jointly. Of some relevance here, repartitioning countries can change the population to which the estimate applies. A regression of changes in income on prior schooling among countries in sub-Saharan Africa could yield quite a different answer from a regression of the same variables among the same number of countries drawn at random from five continents. Even if both were estimated without error, their difference would still require an explanation.
+
+In the earlier pooled experiment I assigned the Asian and African coefficients at 10\%, with zero elsewhere. I multiplied each country's historical residuals by a random sign and re-estimated the country and decade regression on all 197 systems. It rejected a zero slope eight times in 10,000 repetitions, compared with 10,000 significant positive estimates for a uniform 10\% gain. The nominal two-sided 5\% country-clustered test rejected 567 times under zero. These are the original, uncalibrated frequencies.
+
+If $v$ is the residual from regressing $u$ on the controls, the slope of the systematic component of growth in the pooled regression is
+\[
+ \theta_{\rm pooled}=\sum_i \theta_i\frac{\sum_t v_{it}u_{it}}{\sum_{j,t}v_{jt}u_{jt}}.
+\]
+Asia received 31.60\% of this weight and Africa 25.34\%. Their difference multiplied by $\log(1.10)$ implied a gain of just 0.598\%. Even an investigator who recovered the pooled coefficient exactly would have learnt very little about the experience of either region.
+
+In the original grouping comparison a group counted towards the score if its estimate was statistically distinguishable from zero in the pooled direction. The most restrictive version required this to happen in the same group with and without trends. Scores were averaged within families of groupings and then across families. In a separate 200-repetition experiment with the uniform 10\% assignment the mean score for the named groupings was 94.2\%. For their random rearrangements it was 96.3\%. Redistributing countries among groups left intact the relationship they all shared.
+
+For the corrected search I reconstructed the Benjamini and Hochberg (1995) calculation for the 272 comparisons requiring success in the same group under both specifications. If $k$ of $B$ rearrangements score at least as well as the named groups, the probability used in the search is $(k+1)/(B+1)$ (Phipson and Smyth, 2010). With $B=400$, nine comparisons reached the minimum of $1/401$. The first rank at which the critical value $0.05j/272$ could reach that minimum was 14. At rank one the calculation would require at least 5,439 rearrangements even with no exceedances.
+
+None of the 272 comparisons passed. Had the schooling and growth comparison attained the minimum while the other 271 remained as they were, its adjusted probability would still have been 0.06783. In fact 39 rearrangements equalled or exceeded its score. Its probability was $40/401$ and the adjusted figure was 0.631. More rearrangements could improve precision considerably without doing much for the prospects of this particular comparison.
+
+I calculated exact binomial limits for each of the 272 conditional exceedance probabilities, allowing a total error probability of 0.05 across the comparisons by dividing it equally among the 544 tails. I repeated the adjustment using all the lower limits, and again using all the upper limits. Lowering any probability can only enlarge or leave unchanged the set selected. The lower limits yielded 20 selections and the upper limits none. At the simultaneous 95\% level, anywhere from zero to 20 comparisons could therefore pass if the exact rearrangement probabilities were available. Even at all the lower limits the adjusted figure for schooling and growth was 0.321.
+
+These bounds assume independent draws of the rearrangements. They allow the tests within each draw to depend on one another. They concern the numerical precision of the screen conditional on the records and the grouping procedure. Establishing a false discovery rate would also require a defensible exchangeability assumption for the countries and appropriate dependence conditions for the tests. I did not repeat the full search with additional rearrangements.
+
+\major{An application to school finance}
+A separate examination of the historical records illustrates how readily opposite estimates arise. Of 136 planned comparisons across starting conditions, 122 had adequate observations on both sides and 70 produced coefficients of opposite signs. Only one difference survived the adjustment of Holm (1979) across the 136 comparisons ($p=0.0082$ after adjustment). Rising tax receipts as a proportion of GDP preceded greater gains in lower-secondary completion at lower initial incomes and smaller gains at higher initial incomes. Fifteen systems contributed observations to both income groups. None of the comparisons met the more demanding adjusted criterion requiring evidence of both individual associations in opposite directions as well as a difference between them.
+
+The lower-income observations began with an average completion rate of 61.3\%, compared with 93.5\% at higher incomes. Requiring a counterpart in the same year within five points of the starting completion rate reduced the number of lower-income observations from 534 to 267. The partial correlation between the rise in the tax share and subsequent change in completion fell from 0.155 to 0.068. The higher-income group retained all 536 observations and its correlation of $-0.214$. Even among the more comparable observations the choice of the fiscal measure mattered. Substituting the change in the logarithm of implied tax receipts per resident for the change in the tax share gave a lower-income correlation of 0.208.
+
+A ministry could know the national income per resident and the proportion of it collected in taxes when deciding on an expansion of schooling. It could hardly know which income comparison would survive a search of the subsequent completion figures. The tax example suggests a distinction to investigate in other cohorts. If those cohorts experienced the same changes in commodity prices or the same financial crisis, even an accurate prediction of their completion figures would leave open how much the additional revenue had contributed to their schooling.
+
+\FloatBarrier
+\major{References and research records}
+\sourceentry{Athey, S., and G. Imbens (2016). \href{https://doi.org/10.1073/pnas.1510489113}{Recursive partitioning for heterogeneous causal effects}. \textit{Proceedings of the National Academy of Sciences}, 113, 7353--7360.}
+\sourceentry{Benjamini, Y., and Y. Hochberg (1995). \href{https://doi.org/10.1111/j.2517-6161.1995.tb02031.x}{Controlling the false discovery rate. A practical and powerful approach to multiple testing}. \textit{Journal of the Royal Statistical Society B}, 57, 289--300.}
+\sourceentry{Holm, S. (1979). \href{https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf}{A simple sequentially rejective multiple test procedure}. \textit{Scandinavian Journal of Statistics}, 6, 65--70.}
+\sourceentry{Krueger, A. B., and M. Lindahl (2001). \href{https://doi.org/10.1257/jel.39.4.1101}{Education for growth. Why and for whom?} \textit{Journal of Economic Literature}, 39, 1101--1136.}
+\sourceentry{Morris, T. P., I. R. White and M. J. Crowther (2019). \href{https://doi.org/10.1002/sim.8086}{Using simulation studies to evaluate statistical methods}. \textit{Statistics in Medicine}, 38, 2074--2102.}
+\sourceentry{Phipson, B., and G. K. Smyth (2010). \href{https://doi.org/10.2202/1544-6115.1585}{Permutation P-values should never be zero. Calculating exact P-values when permutations are randomly drawn}. \textit{Statistical Applications in Genetics and Molecular Biology}, 9, article 39.}
+\sourceentry{Pritchett, L. (2001). \href{https://doi.org/10.1093/wber/15.3.367}{Where has all the education gone?} \textit{World Bank Economic Review}, 15, 367--391.}
+\sourceentry{Rabinowicz, A., and S. Rosset (2022). \href{https://doi.org/10.1080/01621459.2020.1801451}{Cross-validation for correlated data}. \textit{Journal of the American Statistical Association}, 117, 718--731.}
+\sourceentry{Sala-i-Martin, X. X. (1997). \href{https://www.nber.org/papers/w6252}{I just ran four million regressions}. NBER Working Paper 6252.}
+\sourceentry{Simões, M. C. N. (2011). \href{https://doi.org/10.2298/PAN1104454S}{Education composition and growth. A pooled mean group analysis of OECD countries}. \textit{Panoeconomicus}, 58, 455--471.}
+\sourceentry{Simonsohn, U., J. P. Simmons and L. D. Nelson (2020). \href{https://doi.org/10.1038/s41562-020-0912-z}{Specification curve analysis}. \textit{Nature Human Behaviour}, 4, 1208--1214.}
+\sourceentry{Atlas Worlds (2026). November \href{https://github.com/TreyModels/atlas-worlds/tree/9363079cb4d89b073de708ee520ef3b1c3affb22/research/records/2026-11-23-corr-battery}{regression battery} and \href{https://github.com/TreyModels/atlas-worlds/tree/1152cec669e9de6db03d2b326fc95e8e2fda05de/research/records/2026-11-23-grouping-multiverse-400}{grouping comparisons}. The accompanying package includes the national panel, simulation code and aggregate results of the December checks.}
+\sourceentry{\href{https://github.com/TreyModels/atlas-worlds/tree/research/massmech-four-tests-dec29/research/MASSMECH/four-tests/06}{GitHub archive for this paper.} Analysis plan, aggregate inputs, scripts and results.}
+\end{document}

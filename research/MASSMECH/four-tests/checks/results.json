@@ -1,0 +1,235 @@
+{
+  "01": {
+    "protocol": "62c3bb0488a7f707907c77f53fa95413c447385959db68a22c2f63963f37e35c",
+    "tables": [
+      [
+        "results/coverage.csv",
+        "identical"
+      ],
+      [
+        "results/dhs_upper.csv",
+        "identical"
+      ],
+      [
+        "results/distribution.csv",
+        "identical"
+      ],
+      [
+        "results/influence.csv",
+        "identical"
+      ],
+      [
+        "results/joint_waves.csv",
+        "identical"
+      ],
+      [
+        "results/paired.csv",
+        "identical"
+      ],
+      [
+        "results/predictions.csv",
+        "identical"
+      ],
+      [
+        "results/progression.csv",
+        "identical"
+      ],
+      [
+        "results/scores.csv",
+        "identical"
+      ],
+      [
+        "results/sensitivity.csv",
+        "identical"
+      ],
+      [
+        "results/sensitivity_by_country.csv",
+        "identical"
+      ],
+      [
+        "results/source_screen.csv",
+        "identical"
+      ],
+      [
+        "results/timing_cases.csv",
+        "identical"
+      ],
+      [
+        "results/waves.csv",
+        "identical"
+      ]
+    ],
+    "figures": [
+      "odds.pdf",
+      "timing.pdf",
+      "transfer.pdf"
+    ],
+    "pdf_sha256": "ad118e2537a3c2a034d38a78f6940c5efbac5cb8ae974f3b2c07860efc8c3213"
+  },
+  "03": {
+    "protocol": "f1ad438387288c7e9d2d75055557d7a56f671a5332b38b825eb3b53137f53fac",
+    "tables": [
+      [
+        "demography.csv",
+        "identical"
+      ],
+      [
+        "estimates.csv",
+        "identical"
+      ],
+      [
+        "matched-1.csv",
+        "identical"
+      ],
+      [
+        "matched-2.csv",
+        "identical"
+      ],
+      [
+        "matched-5.csv",
+        "identical"
+      ],
+      [
+        "scores/calendar.csv",
+        "identical"
+      ],
+      [
+        "scores/canada.csv",
+        "identical"
+      ],
+      [
+        "scores/canada_boundary.csv",
+        "identical"
+      ],
+      [
+        "scores/canada_boundary_delay.csv",
+        "identical"
+      ],
+      [
+        "scores/canada_coverage.csv",
+        "identical"
+      ],
+      [
+        "scores/canada_delay.csv",
+        "identical"
+      ],
+      [
+        "scores/coverage.csv",
+        "identical"
+      ],
+      [
+        "scores/fallback.csv",
+        "identical"
+      ],
+      [
+        "scores/features.csv",
+        "identical"
+      ],
+      [
+        "scores/losses.csv",
+        "identical"
+      ],
+      [
+        "scores/national.csv",
+        "identical"
+      ],
+      [
+        "scores/national_delay.csv",
+        "identical"
+      ],
+      [
+        "scores/omissions.csv",
+        "identical"
+      ],
+      [
+        "scores/paired.csv",
+        "identical"
+      ],
+      [
+        "scores/systems.csv",
+        "identical"
+      ],
+      [
+        "scores/texas.csv",
+        "identical"
+      ],
+      [
+        "scores/texas_coverage.csv",
+        "identical"
+      ],
+      [
+        "scores/texas_delay.csv",
+        "identical"
+      ]
+    ],
+    "figures": [
+      "horizons.pdf",
+      "national.pdf",
+      "pupils.pdf",
+      "texas.pdf"
+    ],
+    "pdf_sha256": "dde2e205eab7d94181d35985b676fe7d4bae9815d971a5ec301dbe464c6c9142"
+  },
+  "06": {
+    "protocol": "fcf012bcfbdb1bdfeac57b2e0924ca26bccd0333ef24de9fc3632a8adf4ff83f",
+    "tables": [
+      [
+        "audit_bounds.csv",
+        "identical"
+      ],
+      [
+        "audit_resolution.csv",
+        "identical"
+      ],
+      [
+        "new_blocks.csv",
+        "identical"
+      ],
+      [
+        "new_results.csv",
+        "identical"
+      ],
+      [
+        "new_splits.csv",
+        "identical"
+      ],
+      [
+        "performance.csv",
+        "identical"
+      ],
+      [
+        "replication.csv",
+        "identical"
+      ],
+      [
+        "split.csv",
+        "identical"
+      ],
+      [
+        "validation.csv",
+        "identical"
+      ],
+      [
+        "validation_blocks.csv",
+        "identical"
+      ]
+    ],
+    "figures": [
+      "accuracy.pdf",
+      "detection.pdf",
+      "signs.pdf",
+      "targets.pdf"
+    ],
+    "pdf_sha256": "19d441894514ecbde6fa6f2b8249b721eca2bf951a4b6da16aa6ebe1cc2f5080"
+  },
+  "08": {
+    "protocol": "8c9e3afa976f146d658012535afc6df15d6f05cf15e7073ededc23147227d663",
+    "tables": [],
+    "figures": [
+      "match.pdf",
+      "routes.pdf",
+      "trend.pdf"
+    ],
+    "pdf_sha256": "98f166039fab1823a8b2f5043c52e97a17908b3c96aeedef86425ce2ba3c9d99"
+  }
+}
