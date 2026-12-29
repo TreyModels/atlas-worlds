@@ -1,0 +1,12 @@
+key,estimate,se
+diploma_summer,.484,.009
+diploma_year1,.420,.009
+diploma_year2,.415,.009
+diploma_year3,.412,.009
+college_year1,0.086,0.010
+college_year2,0.005,0.010
+college_ever,0.042,0.012
+college_credits,0.332,0.677
+college_degree,-0.002,0.004
+ged,-0.062,0.005
+earnings_pooled,25.8,203.5
