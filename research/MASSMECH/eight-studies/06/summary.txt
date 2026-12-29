@@ -1,0 +1,98 @@
+scenario   model     k     n    pct     lo      hi
+    zero    base   567 10000   5.67  5.225   6.141
+    zero   trend   619 10000   6.19  5.726   6.680
+    2pct    base  5536 10000  55.36 54.379  56.338
+    2pct   trend  3926 10000  39.26 38.301  40.225
+    5pct    base  9999 10000  99.99 99.944 100.000
+    5pct   trend  9941 10000  99.41 99.240  99.551
+   10pct    base 10000 10000 100.00 99.963 100.000
+   10pct   trend 10000 10000 100.00 99.963 100.000
+ delayed    base  9436 10000  94.36 93.890  94.804
+ delayed   trend  1680 10000  16.80 16.072  17.547
+ delayed matched 10000 10000 100.00 99.963 100.000
+regional    base     8 10000   0.08  0.035   0.158
+regional   trend   123 10000   1.23  1.023   1.466
+regional matched 10000 10000 100.00 99.963 100.000
+  income    base  1583 10000  15.83 15.120  16.560
+  income   trend    73 10000   0.73  0.573   0.917
+  income matched 10000 10000 100.00 99.963 100.000
+trends False G 197 n 4532 exact pooled % [ 0.       2.       5.      10.       3.48105  0.59804 -2.74962]
+regional weights region
+Africa      0.253433
+Americas    0.284558
+Asia        0.315993
+Europe      0.064113
+Oceania     0.081903
+dtype: float64
+income + weight 0.3537341128981503
+lag missing 1419
+trends True G 191 n 4520 exact pooled % [ 0.       2.       5.      10.       1.4227  -0.85809 -0.94483]
+region
+Africa    False    26
+          True     26
+Americas  False    21
+          True     20
+Asia      False    24
+          True     23
+Europe    False    21
+          True     21
+Oceania   False     7
+          True      7
+dtype: int64
+nonzero systems 196 training 97 evaluation 99
+critical values [0.03041693 0.00856592 0.00014451]
+method         contrast  prediction  variance
+shape    dose
+random   0         4.90        5.30      5.16
+         1         5.46        6.20      5.54
+         2         7.30        9.44      7.10
+         5        21.60       11.18     28.16
+         10       63.48       11.34    100.00
+regional 0         4.90        5.30      5.16
+         1        24.20       17.20      5.40
+         2        72.80       47.32      6.28
+         5       100.00       95.24     17.04
+         10      100.00      100.00     96.14
+uniform  0         4.90        5.30      5.16
+         1         4.90        5.30      5.16
+         2         4.90        5.30      5.16
+         5         4.90        5.30      5.16
+         10        4.90        5.30      5.16
+       shape  dose      mean
+2    uniform     0 -0.000140
+5    uniform     1 -0.000140
+8    uniform     2 -0.000140
+11   uniform     5 -0.000140
+14   uniform    10 -0.000140
+17  regional     0 -0.000140
+20  regional     1 -0.000074
+23  regional     2  0.000110
+26  regional     5  0.001200
+29  regional    10  0.004757
+32    random     0 -0.000140
+35    random     1 -0.000158
+38    random     2 -0.000202
+41    random     5 -0.000446
+44    random    10 -0.000843
+Fresh sign allocation, 10% [0.406  1.     0.1682] -0.000972836065455651
+10% fixed random Asia less Africa log slope -0.03593492106874085
+Minimum adjusted p 0.06783042394014963
+Grouping summary          model scenario        metric      mean      mcse  draws
+59  same_group    10pct    real_share  0.942265  0.002546    200
+66  same_group    10pct  random_share  0.962870  0.001421    200
+73  same_group    10pct       nominal  0.020000  0.009924    200
+80  same_group    10pct            BH  0.000000  0.000000    200
+splits 136 122 70 0
+             series moderator  holm_diff    low_r    high_r
+85  tax_CR.MOD.2_es    income   0.008175  0.15477 -0.214062
+four-way cases coverage
+annual    120
+sparse    120
+Name: cases, dtype: int64 coverage
+annual    43
+sparse    43
+Name: cases, dtype: int64
+common sample base [('zero', 568), ('2pct', 5514), ('5pct', 9999), ('10pct', 10000), ('delayed', 9452), ('regional', 8), ('income', 1537)]
+common base less trend, paired interval [0.14772965 0.16987035]
+common base less trend, paired interval [0.76902472 0.78537528]
+corrected BH counts {0: 23, 1: 22} 0

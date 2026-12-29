@@ -1,0 +1,11 @@
+source,printed_page,measure,number
+outputs,42,children_reached,2400008
+outputs,42,certificates_issued,1459008
+outputs,42,certificates_delivered,1266977
+indicators,36,target_recipients,600000
+indicators,36,recipients,1266977
+indicators,36,recipients_under5,276881
+narrative,54,database_records,2477473
+narrative,54,certificates_issued_narrative,1266956
+narrative,54,under5_narrative,266061
+narrative,54,over5_narrative,1000895

@@ -1,0 +1,78 @@
+{
+  "children_reached": {
+    "printed_page": 42.0,
+    "number": 2400008.0
+  },
+  "certificates_issued": {
+    "printed_page": 42.0,
+    "number": 1459008.0
+  },
+  "certificates_delivered": {
+    "printed_page": 42.0,
+    "number": 1266977.0
+  },
+  "target_recipients": {
+    "printed_page": 36.0,
+    "number": 600000.0
+  },
+  "recipients": {
+    "printed_page": 36.0,
+    "number": 1266977.0
+  },
+  "recipients_under5": {
+    "printed_page": 36.0,
+    "number": 276881.0
+  },
+  "database_records": {
+    "printed_page": 54.0,
+    "number": 2477473.0
+  },
+  "certificates_issued_narrative": {
+    "printed_page": 54.0,
+    "number": 1266956.0
+  },
+  "under5_narrative": {
+    "printed_page": 54.0,
+    "number": 266061.0
+  },
+  "over5_narrative": {
+    "printed_page": 54.0,
+    "number": 1000895.0
+  },
+  "delivery": {
+    "gap": 192031.0,
+    "delivered_pct": 86.83824900206167,
+    "share_indicator": 21.853672166108776,
+    "share_narrative": 21.000018943041432
+  },
+  "pri": {
+    "n": 17.0,
+    "mean": 2.6410894117647,
+    "lo": -0.977792634287034,
+    "hi": 6.25997145781644,
+    "p": 0.141383042574373,
+    "mean_reach_gap": 15.0645311468434,
+    "mean_school_gap": 0.730414705882354,
+    "holm": 1.0
+  },
+  "sec": {
+    "n": 17.0,
+    "mean": -1.22519352941176,
+    "lo": -6.01572734104665,
+    "hi": 3.56534028222312,
+    "p": 0.595171087772382,
+    "mean_reach_gap": 15.0645311468434,
+    "mean_school_gap": -0.719356470588236,
+    "holm": 1.0
+  },
+  "ter": {
+    "n": 17.0,
+    "mean": 1.46279411764706,
+    "lo": -2.95664815187378,
+    "hi": 5.8822363871679,
+    "p": 0.492966670399967,
+    "mean_reach_gap": 15.0645311468434,
+    "mean_school_gap": -0.0585294117647059,
+    "holm": 1.0
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "01/inputs/bootstrap.csv": [
+    "research/MASSMECH/dhs-advantage/bootstrap.csv",
+    "d19f504911c134b9c11396891efb7e47556879aa167a5d872330836d5fb2246c"
+  ],
+  "01/inputs/cases.csv": [
+    "research/MASSMECH/dhs-positional-competition/cases.csv",
+    "21b1b089a9e8c6be9349187b292ac6f32c259dd9d9177f553b333e6defd4280c"
+  ],
+  "01/inputs/changes.csv": [
+    "research/MASSMECH/dhs-advantage/changes.csv",
+    "d5035ea647e3f08047e83dda29fefdfae0e5335c51f96308d02874973db33785"
+  ],
+  "01/inputs/predictions.csv": [
+    "research/MASSMECH/dhs-saturation/predictions.csv",
+    "a0fd9522fb60db712271b1217cda48b1f2e33b8cf3e876da3c93eb72daff995f"
+  ],
+  "01/inputs/sensitivity.csv": [
+    "research/MASSMECH/dhs-positional-competition/sensitivity.csv",
+    "1a5a6a6dff0bbc7c429769a96d00a493771aadc7249004f2cefd4f954c8d40cd"
+  ],
+  "01/inputs/summary.csv": [
+    "research/MASSMECH/dhs-advantage/summary.csv",
+    "24fe128b6df88b679593afe371e5cdb531cfd00b9aa5158fb380523bcc4183b4"
+  ],
+  "01/inputs/timing.csv": [
+    "research/MASSMECH/dhs-positional-competition/summary.csv",
+    "ff69dad9b513238c4b0a202f45d76a6ad4db0bf2770696b8b44016c5d5e92e20"
+  ],
+  "02/balanced_accounts.csv": [
+    "research/MASSMECH/spending-offsets/balanced_accounts.csv",
+    "761eebe212bec4ebe17a6742b3ca8eb89f0b28283735374e712d95038d4a7382"
+  ],
+  "02/linked_cases.csv": [
+    "research/MASSMECH/spending-offsets/linked_cases.csv",
+    "587c9c437065865603e93377e4a25f98f8c5280df5c581620f478ba54959e05f"
+  ],
+  "02/oecd_panel.csv": [
+    "research/MASSMECH/spending-offsets/accounts/oecd_panel.csv",
+    "3fa85d8078c692a703dad9a678ccb6b2201727fd8b901a89b948a6de519192cf"
+  ],
+  "02/oecd_quality_broad.csv": [
+    "research/MASSMECH/spending-offsets/accounts/national_quality_broad.csv",
+    "6df6294496f2a4d9e3e1e0b77ce221c87fc53314e4cb6388e6b27fe76071712a"
+  ],
+  "02/uis_panel.csv": [
+    "research/MASSMECH/spending-offsets/accounts/uis_panel.csv",
+    "a2ef9d49ed9ff225b2906335e8f822d0cb8ad224c92fbde41ef457cc7a814a28"
+  ],
+  "03/inputs/scores.csv": [
+    "research/MASSMECH/latex/timing/scores.csv",
+    "9f59a227d6c22a883b40a6bf740d5fa7fe0e50c8aa3ee0d7bcdc718093ca96eb"
+  ],
+  "03/inputs/source.csv.gz": [
+    "research/MASSMECH/surplus-motor/inputs/research/overnight-research-2026-12-23/mass-schooling-figures/direction-111/source.csv.gz",
+    "bc915083409ef34f95cb8e835617bfd985b4b4082523f76094316ddf24be1774"
+  ],
+  "05/annual.csv.gz": [
+    "research/MASSMECH/surplus-motor/fiscal/annual.csv.gz",
+    "7d2f8abca0cca962cb52d999cf40136e2d3a49c2a4f22556096837309ecb13b2"
+  ],
+  "05/confusions.csv": [
+    "research/MASSMECH/recovery-four/confusions.csv",
+    "6afdabc3955adb2c8f39b39acb6fe8e61665969c94a3db53ece85ce760e4cbf2"
+  ],
+  "05/fiscal.csv": [
+    "research/MASSMECH/surplus-motor/fiscal/results.csv",
+    "5b8c7bb1f33ffad4c86bca4fe346f441ee305c2cd75e5b690b83d314a7544911"
+  ],
+  "05/splits.csv": [
+    "research/MASSMECH/diagnostics-dec29/splits.csv",
+    "9e8ddfd15259eef549234242b2d35e3a3859b8eee7f0c2b6ef767555a513ecfc"
+  ],
+  "05/windows.csv.gz": [
+    "research/MASSMECH/diagnostics-dec29/windows.csv.gz",
+    "5f938400abc4c84bd1774f79de04467a01745165d615443fe2e4794358f66f49"
+  ],
+  "06/data/archive.csv": [
+    "research/MASSMECH/injection-dec29/archive.csv",
+    "e493b955c55e4e5f49c0d3071e24ef8ba88329bfc86dae1ebe0acf2acc89313f"
+  ],
+  "06/data/confusions.csv": [
+    "research/MASSMECH/recovery-four/confusions.csv",
+    "6afdabc3955adb2c8f39b39acb6fe8e61665969c94a3db53ece85ce760e4cbf2"
+  ],
+  "06/data/grouping.csv": [
+    "research/MASSMECH/injection-dec29/grouping.csv",
+    "ccf3e94917cd424ddcc4fe3123fe6eacb9f7b9d0d3e7a9cb98e64197d29adb9f"
+  ],
+  "06/data/paired.csv": [
+    "research/MASSMECH/surplus-motor/checks/paired.csv",
+    "851f89e1f4040913aec431b3c3ce430f1e7450959a64fd5860ad0d0641df59a2"
+  ],
+  "06/data/panel.csv": [
+    "research/MASSMECH/injection-dec29/panel.csv",
+    "ef019a6c47b3110c0c71d42a02eef4f7d9a187d87a5747e30d3c513ccad91b74"
+  ],
+  "06/data/splits.csv": [
+    "research/MASSMECH/diagnostics-dec29/splits.csv",
+    "9e8ddfd15259eef549234242b2d35e3a3859b8eee7f0c2b6ef767555a513ecfc"
+  ],
+  "07/historical_reach_pairs.csv": [
+    "research/overnight-research-2026-12-23/mass-schooling-figures/state-coherence/historical_reach_pairs.csv",
+    "69f86211fc67f907677b3d85b5622f909e1409549f049b21658ecffbf82ac704"
+  ],
+  "07/historical_reach_summary.csv": [
+    "research/overnight-research-2026-12-23/mass-schooling-figures/state-coherence/historical_reach_summary.csv",
+    "2d6f8dd71ecd0d5d063388a7f56c7760d7dee46544ba0868985a606f456d4534"
+  ],
+  "08/inputs/annual_main.csv": [
+    "research/MASSMECH/subic-occupations/annual_main.csv",
+    "7cd9721749d89d3e1b6d6d7cab818b41422a76f4a1cfb01ee513dea3551bc9c8"
+  ],
+  "08/inputs/comparisons.csv": [
+    "research/MASSMECH/subic-occupations/comparisons.csv",
+    "bd2145c9c33c8582d9f29a920a00c2beeba121e6e3170c743e67856c81f798ba"
+  ],
+  "08/inputs/composition.csv": [
+    "research/MASSMECH/philippines-jobs/composition.csv",
+    "322a88e19f3fe2cab4b3a281a4574d009bb76f9fb53fe364eb860b41f02e1849"
+  ],
+  "08/inputs/floors_main.csv": [
+    "research/MASSMECH/subic-occupations/floors_main.csv",
+    "19e9be989d13da7eb6bb9cf7f1edb52459a1d292fc5f1353c52e0fb8243c8d53"
+  ],
+  "08/inputs/ilo_comparisons.csv": [
+    "research/MASSMECH/philippines-jobs/ilo_comparisons.csv",
+    "9690360a05c1146770a984034e758d2f36e843c33273e3b443ed4df65bfe935a"
+  ],
+  "08/inputs/paired_changes.csv": [
+    "research/MASSMECH/subic-occupations/paired_changes.csv",
+    "5e98b9c497543bf78f920b5b08e23f49600d1d7048d2f7f56fc82c0ac37eaba2"
+  ],
+  "checks/matched.csv": [
+    "research/MASSMECH/subic-occupations/matched.csv",
+    "26fc98cbe0a5dab773d28b5910467c2a2d173f45b6d8489a80a04ae6b360baf5"
+  ],
+  "checks/origin-losses.csv": [
+    "research/MASSMECH/latex/timing/origin-losses.csv",
+    "f982adaf8300f9624db9e184ea889221e929ade308f3bb10396ec7846c91d651"
+  ],
+  "checks/paired-check.npz": [
+    "research/MASSMECH/surplus-motor/checks/paired-check.npz",
+    "a222d8141164f97f7eaf082468566c69bff22178bcc597530786c4377cec767f"
+  ]
+}

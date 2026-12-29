@@ -1,0 +1,73 @@
+{
+  "higher": {
+    "total": 33.0,
+    "finite": 23.0,
+    "narrow": 2.0,
+    "declines": 16.0,
+    "mixed": 14.0,
+    "median": 0.5828056615653001,
+    "lo": 0.336820824296,
+    "hi": 0.95242757604,
+    "draws": 20000.0
+  },
+  "primary": {
+    "total": 33.0,
+    "finite": 33.0,
+    "narrow": 23.0,
+    "declines": 15.0,
+    "mixed": 3.0,
+    "median": 1.0163328554110214,
+    "lo": 0.82885333403,
+    "hi": 1.11641271185,
+    "draws": 20000.0
+  },
+  "secondary": {
+    "total": 33.0,
+    "finite": 32.0,
+    "narrow": 6.0,
+    "declines": 24.0,
+    "mixed": 19.0,
+    "median": 0.6452592259997774,
+    "lo": 0.586708375309,
+    "hi": 0.874747211181,
+    "draws": 20000.0
+  },
+  "majority": {
+    "higher": 31.0,
+    "primary": 23.0,
+    "secondary": 27.0,
+    "hits": 81.0,
+    "cases": 99.0
+  },
+  "fixed": {
+    "higher": 31.0,
+    "primary": 27.0,
+    "secondary": 28.0,
+    "hits": 86.0,
+    "cases": 99.0
+  },
+  "logit": {
+    "higher": 31.0,
+    "primary": 30.0,
+    "secondary": 30.0,
+    "hits": 91.0,
+    "cases": 99.0
+  },
+  "timing": {
+    "n": 23.0,
+    "positive": 16.0,
+    "min_x": 0.0,
+    "max_x": 2.434,
+    "beta": 0.179223142382,
+    "se": 1.71141433782,
+    "lo": -3.37003296084,
+    "hi": 3.72847924561,
+    "p": 0.917545115018,
+    "adequate": 1.0,
+    "jack_min": -0.604312863411,
+    "jack_max": 1.14751137782,
+    "positive_above": 8.0,
+    "other_above": 6.0,
+    "holm": 1.0
+  }
+}

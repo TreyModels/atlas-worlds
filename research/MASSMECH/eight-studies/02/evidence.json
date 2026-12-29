@@ -1,0 +1,101 @@
+{
+  "primary": {
+    "countries": 8.0,
+    "intervals": 73.0,
+    "cuts": 15.0,
+    "increases": 9.0,
+    "full": 1.0,
+    "net": 3.0,
+    "nocut": 58.0,
+    "othernet": 57.0,
+    "mean": 12.5,
+    "lo": 0.0,
+    "hi": 14.285714285714286
+  },
+  "secondary": {
+    "countries": 12.0,
+    "intervals": 73.0,
+    "cuts": 30.0,
+    "increases": 15.0,
+    "full": 1.0,
+    "net": 5.0,
+    "nocut": 43.0,
+    "othernet": 43.0,
+    "mean": 4.166666666666666,
+    "lo": 0.0,
+    "hi": 4.545454545454546
+  },
+  "tertiary": {
+    "countries": 10.0,
+    "intervals": 73.0,
+    "cuts": 30.0,
+    "increases": 19.0,
+    "full": 9.0,
+    "net": 15.0,
+    "nocut": 43.0,
+    "othernet": 40.0,
+    "mean": 24.0,
+    "lo": 15.555555555555555,
+    "hi": 26.666666666666668
+  },
+  "primary_5%": {
+    "countries": 7.0,
+    "cuts": 10.0,
+    "rise": 5.0,
+    "full": 1.0,
+    "totals": 1.0,
+    "mean": 14.285714285714286,
+    "lo": 0.0,
+    "hi": 16.666666666666668
+  },
+  "primary_disjoint": {
+    "countries": 8.0,
+    "cuts": 8.0,
+    "rise": 6.0,
+    "full": 1.0,
+    "totals": 2.0,
+    "mean": 12.5,
+    "lo": 0.0,
+    "hi": 14.285714285714286
+  },
+  "secondary_5%": {
+    "countries": 6.0,
+    "cuts": 12.0,
+    "rise": 5.0,
+    "full": 0.0,
+    "totals": 0.0,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "secondary_disjoint": {
+    "countries": 12.0,
+    "cuts": 15.0,
+    "rise": 7.0,
+    "full": 0.0,
+    "totals": 3.0,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "tertiary_5%": {
+    "countries": 8.0,
+    "cuts": 17.0,
+    "rise": 8.0,
+    "full": 2.0,
+    "totals": 5.0,
+    "mean": 12.5,
+    "lo": 0.0,
+    "hi": 14.285714285714286
+  },
+  "tertiary_disjoint": {
+    "countries": 10.0,
+    "cuts": 14.0,
+    "rise": 9.0,
+    "full": 5.0,
+    "totals": 6.0,
+    "mean": 25.0,
+    "lo": 16.666666666666668,
+    "hi": 27.77777777777778
+  }
+}

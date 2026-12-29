@@ -1,0 +1,66 @@
+{
+  "national": {
+    "start": 2000.0,
+    "end": 2019.0,
+    "n": 97.0,
+    "more": 57.0,
+    "less": 40.0,
+    "smaller_share": 47.0
+  },
+  "births": {
+    "pairs": 34.0,
+    "increase": 22.558,
+    "decrease": -12.608,
+    "difference": -35.166,
+    "low": -46.964,
+    "high": -23.284
+  },
+  "growth": {
+    "pairs": 34.0,
+    "increase": 36.252,
+    "decrease": -14.572,
+    "difference": -50.824,
+    "low": -60.928,
+    "high": -41.52
+  },
+  "share": {
+    "pairs": 34.0,
+    "increase": -10.611,
+    "decrease": -27.661,
+    "difference": -17.05,
+    "low": -21.549,
+    "high": -12.469
+  },
+  "enrolled": {
+    "pairs": 34.0,
+    "increase": 54.378,
+    "decrease": -16.508,
+    "difference": -70.887,
+    "low": -94.402,
+    "high": -50.592
+  },
+  "staff": {
+    "pairs": 20.0,
+    "increase": 91.964,
+    "decrease": 26.263,
+    "difference": -65.701,
+    "low": -108.346,
+    "high": -28.497
+  },
+  "density": {
+    "pairs": 20.0,
+    "increase": 34.934,
+    "decrease": 48.512,
+    "difference": 13.578,
+    "low": -7.553,
+    "high": 33.09
+  },
+  "finish": {
+    "pairs": 22.0,
+    "increase": 14.395,
+    "decrease": 13.48,
+    "difference": -0.916,
+    "low": -7.816,
+    "high": 5.852
+  }
+}

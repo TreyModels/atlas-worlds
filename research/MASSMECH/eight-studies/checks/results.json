@@ -1,0 +1,188 @@
+{
+  "01 finite, falling odds ratio, falling while gap widened, starting below 5 among the latter": [
+    32,
+    24,
+    19,
+    19
+  ],
+  "01 correct classifications for fixed, majority and calibrated midpoint rules": [
+    86,
+    81,
+    91
+  ],
+  "01 conditional comparison n and richer minus poorer slope": [
+    23.0,
+    0.17922314239011466
+  ],
+  "02 levels per country and interval": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "02 primary cuts, household increases, full offsets, all-source increases": [
+    15,
+    9,
+    1,
+    3
+  ],
+  "02 secondary cuts, household increases, full offsets, all-source increases": [
+    30,
+    15,
+    1,
+    5
+  ],
+  "02 tertiary cuts, household increases, full offsets, all-source increases": [
+    30,
+    19,
+    9,
+    15
+  ],
+  "03 forward 0_to_1 systems, origins, wins, percent change in MSE": [
+    116.0,
+    917.0,
+    66.0,
+    -10.817366624146164
+  ],
+  "03 forward 1_to_6 systems, origins, wins, percent change in MSE": [
+    84.0,
+    368.0,
+    39.0,
+    5.5049242441780555
+  ],
+  "03 reverse 1_to_6 systems, origins, wins, percent change in MSE": [
+    80.0,
+    344.0,
+    38.0,
+    0.44776620756363794
+  ],
+  "04 falling fertility, growing primary-age population, shrinking share among growing": [
+    97,
+    57,
+    47
+  ],
+  "05 systems in either bracket, both, difference and Holm p": [
+    92.0,
+    15.0,
+    -0.3688324578610507,
+    0.008174532621456353
+  ],
+  "05 differences passing Holm": 1,
+  "06 simulated null, 10 percent gain, opposing regions, repetitions": [
+    567,
+    10000,
+    8,
+    10000
+  ],
+  "08 job matches, firms, higher, lower, same, average pre and post shares": [
+    299.0,
+    109.0,
+    42.0,
+    45.0,
+    212.0,
+    0.3135610735785953,
+    0.31093601337792637
+  ],
+  "08 matched jobs with a generic high school floor, employers, retained in some or all later ads": [
+    40,
+    24,
+    35,
+    26
+  ],
+  "03 1 year count, matched histories, origins, MSE percent change": [
+    85.0,
+    435.0,
+    -16.109140951466372
+  ],
+  "03 2 year count, matched histories, origins, MSE percent change": [
+    85.0,
+    435.0,
+    -15.269791042557411
+  ],
+  "03 5 year count, matched histories, origins, MSE percent change": [
+    85.0,
+    435.0,
+    -10.714724652103214
+  ],
+  "04 pairs with teacher counts and percent increases, more and fewer children": [
+    20.0,
+    91.96401042248037,
+    26.26313882767142
+  ],
+  "06 regional assignment at two percent, simulated detections per 5000 trials for specified contrast, learned groups and variance": [
+    3640,
+    2366,
+    314
+  ],
+  "07 ICR page 42 issued less delivered": 192031,
+  "08 vacancy totals": 32559
+}
