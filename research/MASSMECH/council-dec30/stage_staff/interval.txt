@@ -1,0 +1,3 @@
+NumPy 1.24.3
+Main difference and 95% system percentile limits: -0.3851851852 -0.7612500000 0.0064814815
+Range omitting one system: -0.4533333333 -0.3390476190

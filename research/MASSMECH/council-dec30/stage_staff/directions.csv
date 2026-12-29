@@ -1,0 +1,91 @@
+code,region,t,source,age_flag,pupil_lower_change,pupil_upper_change,pupil_sign,age_lower_change,age_upper_change,age_sign,prior_lower_change,prior_upper_change,prior_sign,prior_match,concurrent_lower_change,concurrent_upper_change,concurrent_sign,concurrent_match,later_lower_change,later_upper_change,later_sign,later_match
+ALB,ECS,2015,UN-DESA WPP 2024,unflagged,-26227,-19980,1,-18693,-16806,-1,-411,427,1,1,409,270,1,1,-202,-345,-1,-1
+ALB,ECS,2016,UN-DESA WPP 2024,unflagged,-24509,-13734,1,-18330,-19820,-1,-321,198,1,1,-206,61,1,1,102,-475,-1,-1
+ALB,ECS,2017,UN-DESA WPP 2024,unflagged,-20555,-17581,-1,-22685,-12138,1,279,332,1,-1,-421,-210,1,-1,68,-277,-1,1
+AUT,ECS,2010,"Eurostat, Population and Demography Database",NAT_EST,-24134,-13073.39167,1,-20386,-23056,-1,-564,3218,1,1,-1194,-346,1,1,2241.18359375,-1131.261718750,-1,-1
+AUT,ECS,2011,"Eurostat, Population and Demography Database",NAT_EST,-18375.16667,-7759.41667,1,-11971,-25520,-1,46,2820,1,1,-602.83203125,-1587.517578125,-1,-1,2332.83593750,-223.718750000,-1,-1
+AUT,ECS,2012,"Eurostat, Population and Demography Database",NAT_EST,-9173.16666,-9665.60632,1,-3122,-24565,-1,534,1364,1,1,401.35156250,-2665.005859375,-1,-1,1132.38281250,-48.923828125,-1,-1
+AUT,ECS,2017,"Eurostat, Population and Demography Database",NAT_EST,1360.16667,4359.21151,1,-554,-2934,-1,1932.62890625,-2008.068359375,-1,-1,-177.0625000,428.328125000,1,1,1412.23437500,648.896484375,-1,-1
+BGR,ECS,2007,"Eurostat, Population and Demography Database",NAT_EST,-51002,-50361,1,-31347,-83697,-1,-2087,1035,1,1,-5151,-5628,1,1,-622,-2711,-1,-1
+BHS,LCN,2011,UN-DESA WPP 2024,unflagged,-285,-1007,-1,-1312,-1058,1,-7,56,1,-1,-171,-269,-1,1,138,-169,-1,1
+BIH,ECS,2018,UN-DESA WPP 2024,unflagged,-3197,-13744,-1,-10414,-9478,1,-468,-385,1,-1,529,144,-1,1,-460,-21,1,-1
+BLZ,LCN,2016,UN-DESA WPP 2024,unflagged,-4,-401,-1,-334,20,1,149,31,-1,1,205,10,-1,1,-74,-56,-1,1
+BLZ,LCN,2017,UN-DESA WPP 2024,unflagged,-260,268,1,-487,-269,-1,76,38,1,1,39,9,-1,-1,-120,-69,-1,-1
+BRA,LCN,2015,National population estimates provided in UIS DEM optional module,NAT_EST,-474443,-163433,1,-751495,-684888,-1,8117,12026,1,1,208095.75,215463.15625,1,1,79437,49049,-1,-1
+CHL,LCN,2010,National population estimates provided in UIS DEM optional module,NAT_EST,-303,53453,1,-28050,-65028,-1,1249,24,-1,-1,2468,2921,-1,-1,967.259765625,4253.15234375,1,1
+CHL,LCN,2011,National population estimates provided in UIS DEM optional module,NAT_EST,11285,52054,1,-24653,-63168,-1,-1114,2578,1,1,2919.376953125,3754.26953125,-1,-1,875.375000000,4085.5781250,1,1
+CHL,LCN,2012,National population estimates provided in UIS DEM optional module,NAT_EST,9552,93217,1,-24976,-57451,-1,-276,3066,1,1,2734.630859375,4780.1796875,-1,-1,1606.925781250,4580.6562500,1,1
+CHL,LCN,2015,National population estimates provided in UIS DEM optional module,NAT_EST,-12813,-11365,1,-9680,-38006,-1,2919.376953125,3754.26953125,-1,-1,875.375000000,4085.5781250,1,1,2342.523437500,2803.2109375,-1,-1
+CHL,LCN,2016,National population estimates provided in UIS DEM optional module,NAT_EST,-3921,10991,1,9339,-33050,-1,2734.630859375,4780.1796875,-1,-1,1606.925781250,4580.6562500,1,1,2136.236328125,5318.55078125,1,1
+CHN,EAS,2011,UN-DESA WPP 2024,unflagged,-7925927,-834751,1,-1696668,-4850832,-1,21079,174814,1,1,-90144,-129913,-1,-1,53188,72384,1,1
+CHN,EAS,2012,UN-DESA WPP 2024,unflagged,-6369272,-2507740,1,-795586,-4438424,-1,27905,59439,1,1,-101580,-214836,-1,-1,169310,86003,-1,-1
+CHN,EAS,2015,UN-DESA WPP 2024,unflagged,191125,-1996463,-1,-811334,-783471,1,-90144,-129913,-1,1,53188,72384,1,-1,303329,281520,1,-1
+CPV,SSF,2014,UN-DESA WPP 2024,unflagged,-2069,-1285,1,-1841,-3958,-1,40,62,1,1,-40,-75,-1,-1,94,74,1,1
+CRI,LCN,2015,National population estimates provided in UIS DEM optional module,NAT_EST,1995,14421,1,-7840,-11471,-1,1446,2493,1,1,2624,2741,1,1,-1314.76171875,525.3017578125,1,1
+CRI,LCN,2017,National population estimates provided in UIS DEM optional module,NAT_EST,2527,35288,1,2873,-6744,-1,1330,3007,1,1,1171,3326,1,1,58.904296875,-1267.714843750,-1,-1
+CUB,LCN,2018,UN-DESA WPP 2024,unflagged,-51574,-24579,1,-25596,-46270,-1,-6176,-1231,1,1,935,2887,1,1,-6563,-8190,-1,-1
+CYP,ECS,2010,"Eurostat, Population and Demography Database",NAT_EST,-2339,-530,1,-3248,-4322,-1,343,307,-1,-1,-136,-22,1,1,70,541,1,1
+CYP,ECS,2011,"Eurostat, Population and Demography Database",NAT_EST,-2067,-2193,1,-3002,-4822,-1,207,244,1,1,-169,-265,-1,-1,516,780,1,1
+DEU,ECS,2009,"Eurostat, Population and Demography Database",NAT_EST,-248061,-99911,1,-109661,-304429,-1,-9769,11403,1,1,-8693,4038,1,1,11313.71875,-2924.406250,-1,-1
+DEU,ECS,2011,"Eurostat, Population and Demography Database",NAT_EST,-181392.13443,-145805.80633,-1,-176975,1544,1,718,85,-1,1,7197,-1702.234375,-1,1,1655.71875,-957.859375,-1,1
+DEU,ECS,2014,"Eurostat, Population and Demography Database",NAT_EST,-82993.00791,-89366.47870,-1,-88931,70702,1,-9250.59375,-4026.234375,1,-1,-931.0625,-2112.781250,-1,1,9622.25,3146.84375,-1,1
+DEU,ECS,2015,"Eurostat, Population and Demography Database",NAT_EST,-18464.87482,-145687.00176,-1,-52492,-16760,1,7197,-1702.234375,-1,1,1655.71875,-957.859375,-1,1,-176557.53125,113227.640625,1,-1
+ECU,LCN,2013,National population estimates provided in UIS DEM optional module,NAT_EST,-42615,89551,1,8050,6646,-1,5353,1069,-1,-1,-490.828125,6582.01953125,1,1,-1500.48046875,982.40234375,1,1
+ECU,LCN,2014,National population estimates provided in UIS DEM optional module,NAT_EST,-96778,57966,1,11162,5567,-1,150,-1306,-1,-1,-209.0312500,8999.74218750,1,1,-2209.58984375,85.19140625,1,1
+ECU,LCN,2015,National population estimates provided in UIS DEM optional module,NAT_EST,-63342,22637,1,14603,8218,-1,-1258.4296875,-610.18359375,1,1,-864.11328125,6142.65625,1,1,-1937.26171875,504.18359375,1,1
+ECU,LCN,2018,National population estimates provided in UIS DEM optional module,NAT_EST,-10090,-2973,1,15196,7183,-1,-209.0312500,8999.74218750,1,1,-2209.58984375,85.19140625,1,1,3122.51562500,-70.45312500,-1,-1
+FIN,ECS,2004,"Eurostat, Population and Demography Database",NAT_EST,4000,2641,-1,3321,8904,1,1249,1530,1,-1,-62,2279,1,-1,1375,127,-1,1
+FIN,ECS,2005,"Eurostat, Population and Demography Database",NAT_EST,1333,-696,-1,1285,10117,1,2500,1528,-1,1,-1821,2830,1,-1,879,645,-1,1
+FIN,ECS,2011,"Eurostat, Population and Demography Database",NAT_EST,-8287,122340,1,-10185,-12656,-1,-602,-492,1,1,-341,-2067,-1,-1,988,-3902,-1,-1
+FIN,ECS,2012,"Eurostat, Population and Demography Database",NAT_EST,-3658,128220,1,-4759,-15012,-1,1375,127,-1,-1,-1320,-918,1,1,1312,-2220,-1,-1
+FIN,ECS,2013,"Eurostat, Population and Demography Database",NAT_EST,-4144,2939,1,-3471,-13929,-1,879,645,-1,-1,-389,-1421,-1,-1,1790,130,-1,-1
+FIN,ECS,2014,"Eurostat, Population and Demography Database",NAT_EST,-1149,7660,1,-1173,-9221,-1,93,-591,-1,-1,-107,-1960,-1,-1,2091,-105,-1,-1
+GEO,ECS,2018,"Eurostat, Population and Demography Database",NAT_EST,-9085,10884,1,12572,-953,-1,-1015,-1792,-1,-1,-426,-2660,-1,-1,1703,1941,1,1
+GTM,LCN,2005,National population estimates provided in UIS DEM optional module,NAT_EST,106131,42169,-1,49637,68336,1,3443,1928,-1,1,4704,1890,-1,1,11080,10866,1,-1
+GTM,LCN,2014,National population estimates provided in UIS DEM optional module,NAT_EST,37491,17212,-1,-37177,58626,1,8078,8624,1,-1,11811,12230,1,-1,-3461,315,1,-1
+HUN,ECS,2010,"Eurostat, Population and Demography Database",NAT_EST,-28221,14132,1,-23720,-32610,-1,-6945,-875,1,1,-792,-2963,-1,-1,1551,-840,-1,-1
+HUN,ECS,2011,"Eurostat, Population and Demography Database",NAT_EST,-14269,-10533,1,-6508,-40674,-1,-6436,-139,1,1,-2617,-6712,-1,-1,-747,-3031,-1,-1
+IDN,EAS,2014,UN-DESA WPP 2024,unflagged,802594,972491,1,-70730,-159079,-1,-43894,-144797,-1,-1,22412,104316,1,1,-218809,-99503,1,1
+KOR,EAS,2004,National population estimates provided in UIS DEM optional module,NAT_EST,130141,95748,-1,102900,142029,1,6740,11096,1,-1,5585,3484,-1,1,4732,15272,1,-1
+KOR,EAS,2015,National population estimates provided in UIS DEM optional module,NAT_EST,-252124,-250663,1,-237592,-293810,-1,2923,-2219,-1,-1,-3160,-2268,1,1,3119,-3028,-1,-1
+LTU,ECS,2015,"Eurostat, Population and Demography Database",NAT_EST,-18330,-11919,-1,-20253,-7847,1,-1223,-2419,-1,1,-2633,-872,1,-1,-1227,-962,-1,1
+LVA,ECS,2015,"Eurostat, Population and Demography Database",NAT_EST,1170,-1605,-1,1067,1608,1,-162,-1418,-1,1,-204,-471,-1,1,418,-779,-1,1
+LVA,ECS,2016,"Eurostat, Population and Demography Database",NAT_EST,881,194,-1,1903,2689,1,-13,-1124,-1,1,-483,-450,-1,1,381,-755,-1,1
+MAC,EAS,2005,National population estimates provided in UIS DEM optional module,NAT_EST,-4417,-851,1,-2023,-2593,-1,130,250,1,1,26,74,1,1,-44,230,1,1
+MAC,EAS,2006,National population estimates provided in UIS DEM optional module,NAT_EST,-4280,-2785,1,-2493,-3364,-1,96,228,1,1,77,63,-1,-1,-34,266,1,1
+MAC,EAS,2013,National population estimates provided in UIS DEM optional module,NAT_EST,-3252,-1924,1,-2300,-3200,-1,-44,230,1,1,40,69,1,1,154,-143,-1,-1
+MAC,EAS,2014,National population estimates provided in UIS DEM optional module,NAT_EST,-2539,-2042,1,-900,-2400,-1,-34,266,1,1,-36,120,1,1,114,-73,-1,-1
+MEX,LCN,2005,National population estimates provided in UIS DEM optional module,NAT_EST,597533,282118,-1,64257,128749,1,4522,20767,1,-1,26213,15854,-1,1,21358,12378,-1,1
+MEX,LCN,2011,National population estimates provided in UIS DEM optional module,NAT_EST,662090,494808,1,-14788,-26674,-1,21886,9446,-1,-1,20615,115670,1,1,1937,18260,1,1
+MEX,LCN,2012,National population estimates provided in UIS DEM optional module,NAT_EST,854384,479576,1,2481,-45226,-1,20878,13187,-1,-1,-2452,131950,1,1,-2493,-3108,-1,-1
+MEX,LCN,2015,National population estimates provided in UIS DEM optional module,NAT_EST,-140247,827676,1,24127,-2731,-1,20615,115670,1,1,1937,18260,1,1,277,-5937,-1,-1
+MKD,ECS,2010,"Eurostat, Population and Demography Database",NAT_EST,-14038,-5905,1,-8269,-11055,-1,704,679,1,1,951,490,-1,-1,485,89,-1,-1
+MLT,MEA,2016,"Eurostat, Population and Demography Database",NAT_EST,257.5,1694.32,1,-29,-694,-1,88.3310546875,-40.671875,-1,-1,97.359985351563,282.145996093750,1,1,171.163574218750,-47.033447265625,-1,-1
+NER,SSF,2014,UN-DESA WPP 2024,unflagged,233830,37677,-1,226785,149535,1,3196,3265,1,-1,3150,2797,1,-1,-1904,656,1,-1
+NZL,EAS,2008,National population estimates provided in UIS DEM optional module,NAT_EST,-4724,-1477,1,-1310,-4680,-1,477,-2656,-1,-1,-373,250,1,1,-1436.533203125,-4270.0869140625,-1,-1
+NZL,EAS,2011,National population estimates provided in UIS DEM optional module,NAT_EST,-5420,-11324.96686,-1,-4460,-1920,1,-476,-211,1,-1,-1480,-4784,-1,1,862.7021484375,170.0683593750,-1,1
+NZL,EAS,2012,National population estimates provided in UIS DEM optional module,NAT_EST,-3811,-10291.64857,-1,-5390,350,1,-373,250,1,-1,-1436.533203125,-4270.0869140625,-1,1,1482.1884765625,-0.3447265625,-1,1
+NZL,EAS,2016,National population estimates provided in UIS DEM optional module,NAT_EST,19802,28264.32034,1,18040,-1380,-1,-1436.533203125,-4270.0869140625,-1,-1,1482.1884765625,-0.3447265625,-1,-1,1341.929687500,1327.216796875,1,1
+POL,ECS,2009,"Eurostat, Population and Demography Database",NAT_EST,-169775,-177337,1,-165772,-206433,-1,-13134,-3487,1,1,20650,3862,-1,-1,-5198,-18399,-1,-1
+POL,ECS,2010,"Eurostat, Population and Demography Database",NAT_EST,-143445,79543,1,-148967,-195914,-1,-15427,3072,1,1,19085,-1079,-1,-1,-3244,-11353,-1,-1
+POL,ECS,2011,"Eurostat, Population and Demography Database",NAT_EST,-121684,36692,1,-123528,-185517,-1,-15189,1132,1,1,-8037,-18743,-1,-1,-40667,-4402,1,1
+POL,ECS,2012,"Eurostat, Population and Demography Database",NAT_EST,-103481,40805,1,-102700,-164592,-1,18202,8383,-1,-1,-7621,-20379,-1,-1,-5986,-3610,1,1
+PRT,ECS,2004,"Eurostat, Population and Demography Database",NAT_EST,25584,-10459,-1,-7396,-7137,1,2608,-175,-1,1,13781,-6674,-1,1,-1900,3051,1,-1
+PRT,ECS,2007,"Eurostat, Population and Demography Database",NAT_EST,-7495,47845,1,-7221,-7596,-1,6173,252,-1,-1,-2452,7576,1,1,-7469,-11293,-1,-1
+PRT,ECS,2008,"Eurostat, Population and Demography Database",NAT_EST,-8218,42321,1,289,-14327,-1,13781,-6674,-1,-1,-1900,3051,1,1,-2504,-8979,-1,-1
+QAT,MEA,2009,UN-DESA WPP 2024,unflagged,4434,5823,1,5348,4072,-1,598,1406,1,1,902,74,-1,-1,708,706,1,1
+QAT,MEA,2017,UN-DESA WPP 2024,unflagged,8032,11463,1,7355,5738,-1,708,706,1,1,-55,810,1,1,1147,906,-1,-1
+ROU,ECS,2005,"Eurostat, Population and Demography Database",NAT_EST,-103543,-51952,1,-256246,-275782,-1,-9320,-4204,1,1,-8647,-923,1,1,-9523,-6332,1,1
+ROU,ECS,2006,"Eurostat, Population and Demography Database",NAT_EST,-72548,-78638,1,-255844,-292831,-1,-12873,-1823,1,1,-4177,-2372,1,1,-9945,-5828,1,1
+ROU,ECS,2009,"Eurostat, Population and Demography Database",NAT_EST,-75366,-72157,1,-9266,-32302,-1,-8647,-923,1,1,-9523,-6332,1,1,-3776,-1445,1,1
+ROU,ECS,2012,"Eurostat, Population and Demography Database",NAT_EST,-28151,-123196,-1,-34910,-13061,1,-6977,-7834,-1,1,-1922,-3280,-1,1,-1954,-408,1,-1
+ROU,ECS,2013,"Eurostat, Population and Demography Database",NAT_EST,-44520,-109247,-1,-37426,152,1,-9523,-6332,1,-1,-3776,-1445,1,-1,-357,-709,-1,1
+ROU,ECS,2014,"Eurostat, Population and Demography Database",NAT_EST,-38934,-67887,-1,-18576,-2039,1,-9945,-5828,1,-1,-5482,-1313,1,-1,1307,-277,-1,1
+ROU,ECS,2015,"Eurostat, Population and Demography Database",NAT_EST,-55063,-49949,1,-2952,-23871,-1,-3259,-2740,-1,-1,-4798,-752,1,1,3657,-1233,-1,-1
+ROU,ECS,2016,"Eurostat, Population and Demography Database",NAT_EST,-50672,-22091,1,6764,-44119,-1,-1922,-3280,-1,-1,-1954,-408,1,1,2869,-774,-1,-1
+ROU,ECS,2017,"Eurostat, Population and Demography Database",NAT_EST,-48652,-16172,1,9649,-45961,-1,-3776,-1445,1,1,-357,-709,-1,-1,2354,8,-1,-1
+SAU,MEA,2017,UN-DESA WPP 2024,unflagged,22438,31257,1,84997,24477,-1,-29135,11451,1,1,-11714,-13998,-1,-1,-388,2137,1,1
+SVK,ECS,2008,"Eurostat, Population and Demography Database",NAT_EST,-36270,-24912,1,-31174,-34837,-1,-3201,-829,1,1,-573,-978,-1,-1,-736,-3487,-1,-1
+SWE,ECS,2010,"Eurostat, Population and Demography Database",NAT_EST,-15671,123069,1,-36007,-47226,-1,-2700,1802,1,1,-5777,-1340,1,1,3458,1129,-1,-1
+SWE,ECS,2011,"Eurostat, Population and Demography Database",NAT_EST,10012,117714,1,-12456,-53361,-1,-4061,350,1,1,-3895,-4085,1,1,6346,2287,-1,-1
+SWE,ECS,2012,"Eurostat, Population and Demography Database",NAT_EST,31340,136990,1,4250,-45604,-1,-5433,-53,1,1,-2085,-3302,-1,-1,6076,2570,-1,-1

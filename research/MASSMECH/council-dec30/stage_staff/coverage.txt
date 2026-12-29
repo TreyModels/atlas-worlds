@@ -1,0 +1,18 @@
+Rule, histories, systems
+frame 3255 217
+complete 299 49
+unflagged 62 15
+opposite 90 36
+Counter({'staff': 2845, 'complete': 299, 'structure_999975': 35, 'source_20164': 33, 'structure_999976': 18, 'ages': 13, 'pupils': 7, 'structure_999978': 3, 'source_20064': 2})
+Counter({'same': 209, 'opposite': 90})
+region EAS complete (46, 5) opposite (14, 5)
+region ECS complete (172, 26) opposite (48, 17)
+region LCN complete (64, 12) opposite (22, 9)
+region MEA complete (15, 4) opposite (4, 3)
+region SSF complete (2, 2) opposite (2, 2)
+source Eurostat, Population and Demography Database complete (161, 24) opposite (45, 16)
+source National population estimates provided in UIS DEM optional module complete (76, 10) opposite (28, 9)
+source UN-DESA WPP 2024 complete (62, 15) opposite (17, 11)
+pupil_sign -1 complete (127, 40) opposite (24, 16)
+pupil_sign 1 complete (172, 42) opposite (66, 30)
+Pass True
