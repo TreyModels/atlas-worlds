@@ -1,0 +1,6 @@
+model,patterns,multiplier,train,same_draw,centroid_hits,centroid_pass
+development,95,1.5768202225,1,0,87,False
+human,95,1.5768202225,1256,0,89,False
+competition,95,1.5768202225,792,0,89,False
+diffusion,95,1.5768202225,1686,0,90,False
+motor,95,1.5768202225,50,0,81,False

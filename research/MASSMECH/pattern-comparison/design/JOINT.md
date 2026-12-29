@@ -1,0 +1,7 @@
+# Supplemental test fixed after the first simulation and before historical scoring
+
+The strict rule recognised only 17 of 500 strong, noisy histories generated with the surplus motor. Each model had to match many overlapping means. How much of this failure came from requiring a match on every mean?
+
+Keep the first analysis. In a separate experiment draw 20,000 pairs of disturbances from the same development systems, residuals and reporting masks as in recovery. Divide each absolute disturbance by its original tolerance. For each pair keep the largest ratio over all patterns in both samples. Use its empirical 95th percentile as a common multiplier. Check it on 20,000 new pairs with known predictions. This exercise calibrates the ability of the rule to retain a known signal under the assumed noise. It supplies no confidence level for model choice. Seeds 362921 and 362922.
+
+Repeat all four recovery conditions on 500 fresh histories per model (seed 362923). Report unique selection of each model, failure of all five and overlap of two or more. Apply the original centroid rule with the enlarged limits. Also check whether any one strength draw fits both halves. Retain the old 70% and 10% requirements for discrimination. Apply the same multiplier to the historical comparison as a sensitivity check. Its reporting pattern differs. No decision in the original protocol changes. All reported histories are conditional simulations.

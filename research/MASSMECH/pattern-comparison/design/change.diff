@@ -1,0 +1,25 @@
+--- design/original/compare.py.txt	2026-12-29 22:27:55
++++ compare.py	2026-12-29 22:27:55
+@@ -186,18 +186,20 @@
+     patterns=readiness[readiness.used].reset_index(drop=True)
+     summaries=[]; details=[]; parameters=[]; designs=[]
+     test=a[~a.dev].copy()
++    design_matrix=test[K].to_numpy().copy()
++    test=test.rename(columns={j:'input_'+j for j in K})
+     for name,t in THETA.items():
+         for floor in THRESHOLDS:
+             row,ok,carry,val=evaluate(m,v,name,floor);summaries.append(row)
+             if floor==.25:
+-                test[name]=test.base+test.sigma*(test[K].to_numpy()@val)
++                test[name]=test.base+test.sigma*(design_matrix@val)
+                 tab=patterns.copy()
+                 tab['model']=name
+                 for l,d in [('train',m),('test',v)]:
+                     tab[l+'_actual']=d['raw'];tab[l+'_predicted']=d['base']+d['scale']*(d['x']@val)
+                     tab[l+'_tolerance']=d['scale']*limit(d,floor)
+                     tab[l+'_hit']=abs(tab[l+'_actual']-tab[l+'_predicted'])<=tab[l+'_tolerance']
+-                    tab[l+'_standard_error_units']=d['x']@val-d['y']
++                    tab[l+'_residual_sd_units']=d['x']@val-d['y']
+                 details.append(tab)
+                 table=pd.DataFrame(t,columns=K)
+                 table['model']=name;table['draw']=np.arange(len(table))

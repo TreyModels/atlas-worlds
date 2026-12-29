@@ -1,0 +1,8 @@
+model,mae,systems,rows,wins_over_base
+development,7.6290350094,27,36,0
+human,8.7835323226,27,36,10
+competition,8.7937550026,27,36,10
+diffusion,8.3955801962,27,36,9
+motor,10.016192256,27,36,6
+zero,8.4743491608,27,36,13
+trend,16.599460551,27,36,4
