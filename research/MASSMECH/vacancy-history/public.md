@@ -1,0 +1,22 @@
+# Which applicants could apply to the same government post?
+
+The Philippine Professional Regulation Commission advertised two positions in July 2015 and again in October 2026. The agency, position number, full title and salary grade agree in each pair. I checked the requirements on the vacancy forms themselves. These are examples from one agency. They cannot establish how common a change was across the country.
+
+| Position and item number | [24 July 2015](https://www.prc.gov.ph/article/prc-announcement-vacant-positions-july-24-2015/2561) | [28 October 2026](https://prc.gov.ph/sites/default/files/CENTRAL%20OFFICE%20%28October%2028%2C%202026%29.pdf) | What changed |
+|---|---|---|---|
+| Administrative Aide IV (Mechanic I), PRC-DOLEB-ADA4-43-2008 | High school or a relevant vocational or trade course. Administrative Division. Salary grade 4. | Old high school, Grade 10 under K–12, or a relevant vocational or trade course. General Services Division. Salary grade 4. ₱17,506 a month. PDF p. 3, row 14. | A young person who completed Grade 10 still met the schooling requirement. Both notices also required mechanic eligibility. The office and eligibility circular changed. |
+| Administrative Aide IV (Clerk II), PRC-DOLEB-ADA4-58-2008 | Two years in college. Rating Division. Salary grade 4. | Grade 12 or two years in college under the earlier rule. Rating Division. Salary grade 4. ₱17,506 a month. PDF p. 6, row 29. | A senior high graduate could now apply without college. A Grade 10 diploma alone had never qualified an applicant in these two notices. Both listed first-level eligibility. |
+
+All four notices specified no required training or experience. The mechanic could qualify through a trade course at either date. The clerk previously needed college. Neither comparison shows an employer moving from ten to twelve required school years.
+
+The 2015 notices give a pay grade only. The [national salary schedule, p. 5](https://www.dbm.gov.ph/wp-content/uploads/EO/EO-No-76.pdf#page=5) sets grade 4, step 1 at ₱11,181 a month before [the 2016 revision](https://www.dbm.gov.ph/wp-content/uploads/Issuances/2016/National%20Budget%20Circular/NBC_562%20s%202016.pdf#page=8). The two 2026 amounts match [grade 4, step 1 in the revised schedule, p. 8](https://www.dbm.gov.ph/wp-content/uploads/Issuances/2026/National-Budget-Circular/NATIONAL-BUDGET-CIRCULAR-NO.-601_NEW.pdf#page=8). The benchmark rose 56.6% in nominal pesos. Neither position moved up the pay scale relative to the other. The advertisements reveal neither the pay of actual hires nor the effect of the school reform on wages.
+
+Two false matches show why the full title matters. Item PRC-DOLEB-ADAS2-46-2008 changed from public relations assistant to plumber foreman (October, row 15). PRC-DOLEB-ADA6-33-2008 changed from electrician II to clerk III ([3 March 2026, p. 3, row 8](https://www.prc.gov.ph/sites/default/files/Central%20%28March%203%2C%202026%29.pdf#page=3)). Counting this second case as an electrician job that now required Grade 12 would manufacture the result under investigation.
+
+## How many positions still allowed a Grade 10 route?
+
+The October form lists 31 positions. Fourteen mention Grade 10 or Grade 12. Three accept Grade 10 for the schooling requirement (rows 13–15). Eight give candidates a choice between Grade 12 in the technical and vocational track and Grade 10 with a relevant vocational certificate, TESDA NC II (rows 2, 10, 18, 22–25 and 30). Three list Grade 12 for the new curriculum, with an older college route and no Grade 10 option (rows 26, 27 and 29). The remaining 17 list higher qualifications. Additional eligibility, experience and training rules still apply.
+
+A search for “Grade 12” would flag eleven positions. In eight of those positions, a Grade 10 graduate with the required certificate could still apply. Counting those words alone would overstate the number of jobs closed to these applicants. This is a snapshot of the vacancies on one form. Only the matched positions above bear on a change over time.
+
+Run `python3 prc_replay.py` with PyMuPDF installed to retrieve three public notices and verify the comparisons. The program checks all 44 items in the selected July notice against 12 in March and 31 in October. The salary benchmark comes from the linked official schedules. The three notices were chosen after searching archive listings, so the counts cannot estimate a national share. No missing qualification, wage or match is imputed.
