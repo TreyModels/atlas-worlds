@@ -1,0 +1,12 @@
+{
+  "python": "3.10.2",
+  "numpy": "1.24.3",
+  "pandas": "2.3.3",
+  "seed": 20261229,
+  "systems": 187,
+  "train": 1176,
+  "test": 3136,
+  "failed": 0,
+  "excluded": 0,
+  "max_affine_feature_error": 4.399258735077183e-15
+}

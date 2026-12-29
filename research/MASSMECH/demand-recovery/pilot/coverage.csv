@@ -1,0 +1,7 @@
+stage,period,possible,E,P,G,W_endpoints,W_switch_source,W_change_notes,W,all_five
+primary,initial,2431,1823,1324,741,208,5,2,201,83
+primary,later,2431,1868,1533,851,471,23,4,444,225
+secondary,initial,2431,1468,950,726,367,5,3,359,185
+secondary,later,2431,1596,1330,849,785,24,4,757,418
+tertiary,initial,2431,1252,659,800,366,5,3,358,139
+tertiary,later,2431,1514,1200,887,783,24,4,755,379

@@ -1,0 +1,7 @@
+stage,period,total,complete,systems_with_complete,systems_with_pay,systems_with_public_spend
+primary,initial,2431,83,22,35,119
+primary,later,2431,225,44,66,129
+secondary,initial,2431,185,39,60,118
+secondary,later,2431,418,58,87,132
+tertiary,initial,2431,139,31,60,122
+tertiary,later,2431,379,56,87,129
