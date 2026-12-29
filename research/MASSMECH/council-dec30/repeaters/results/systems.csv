@@ -1,0 +1,718 @@
+code,region,direction,category,periods,events,percent
+ABW,Latin America & Caribbean,increase,opposite or zero,4,0,0.0
+AFG,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,1,0,0.0
+AGO,Sub-Saharan Africa,increase,opposite or zero,1,0,0.0
+AND,Europe & Central Asia,increase,opposite or zero,11,6,54.54545454545455
+ARE,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,2,1,50.0
+ARG,Latin America & Caribbean,increase,opposite or zero,9,6,66.66666666666667
+ARM,Europe & Central Asia,increase,opposite or zero,10,4,40.0
+ATG,Latin America & Caribbean,increase,opposite or zero,2,2,100.0
+AZE,Europe & Central Asia,increase,opposite or zero,10,8,80.0
+BDI,Sub-Saharan Africa,increase,opposite or zero,16,4,25.0
+BEN,Sub-Saharan Africa,increase,opposite or zero,8,5,62.5
+BFA,Sub-Saharan Africa,increase,opposite or zero,13,4,30.76923076923077
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,7,7,100.0
+BIH,Europe & Central Asia,increase,opposite or zero,1,0,0.0
+BLR,Europe & Central Asia,increase,opposite or zero,10,4,40.0
+BLZ,Latin America & Caribbean,increase,opposite or zero,6,5,83.33333333333333
+BOL,Latin America & Caribbean,increase,opposite or zero,6,2,33.333333333333336
+BRN,East Asia & Pacific,increase,opposite or zero,1,1,100.0
+BTN,South Asia,increase,opposite or zero,7,5,71.42857142857143
+BWA,Sub-Saharan Africa,increase,opposite or zero,1,1,100.0
+CAF,Sub-Saharan Africa,increase,opposite or zero,4,1,25.0
+CHN,East Asia & Pacific,increase,opposite or zero,6,6,100.0
+CMR,Sub-Saharan Africa,increase,opposite or zero,12,6,50.0
+COD,Sub-Saharan Africa,increase,opposite or zero,5,2,40.0
+COG,Sub-Saharan Africa,increase,opposite or zero,6,3,50.0
+COM,Sub-Saharan Africa,increase,opposite or zero,4,3,75.0
+CUB,Latin America & Caribbean,increase,opposite or zero,5,4,80.0
+CYM,Latin America & Caribbean,increase,opposite or zero,3,3,100.0
+DOM,Latin America & Caribbean,increase,opposite or zero,4,4,100.0
+DZA,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,13,9,69.23076923076923
+EGY,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,8,5,62.5
+ERI,Sub-Saharan Africa,increase,opposite or zero,3,2,66.66666666666667
+ETH,Sub-Saharan Africa,increase,opposite or zero,8,4,50.0
+FJI,East Asia & Pacific,increase,opposite or zero,4,2,50.0
+GEO,Europe & Central Asia,increase,opposite or zero,10,5,50.0
+GHA,Sub-Saharan Africa,increase,opposite or zero,9,7,77.77777777777777
+GIB,Europe & Central Asia,increase,opposite or zero,3,3,100.0
+GIN,Sub-Saharan Africa,increase,opposite or zero,11,6,54.54545454545455
+GMB,Sub-Saharan Africa,increase,opposite or zero,16,8,50.0
+GNQ,Sub-Saharan Africa,increase,opposite or zero,3,2,66.66666666666667
+GTM,Latin America & Caribbean,increase,opposite or zero,12,6,50.0
+HKG,East Asia & Pacific,increase,opposite or zero,7,5,71.42857142857143
+HND,Latin America & Caribbean,increase,opposite or zero,3,3,100.0
+IDN,East Asia & Pacific,increase,opposite or zero,7,5,71.42857142857143
+IND,South Asia,increase,opposite or zero,1,0,0.0
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,6,1,16.666666666666668
+ISL,Europe & Central Asia,increase,opposite or zero,9,9,100.0
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,11,4,36.36363636363637
+KAZ,Europe & Central Asia,increase,opposite or zero,12,9,75.0
+KGZ,Europe & Central Asia,increase,opposite or zero,13,11,84.61538461538461
+KHM,East Asia & Pacific,increase,opposite or zero,7,4,57.142857142857146
+KNA,Latin America & Caribbean,increase,opposite or zero,2,2,100.0
+KWT,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,2,2,100.0
+LAO,East Asia & Pacific,increase,opposite or zero,6,5,83.33333333333333
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,11,7,63.63636363636363
+LBR,Sub-Saharan Africa,increase,opposite or zero,3,1,33.333333333333336
+LCA,Latin America & Caribbean,increase,opposite or zero,3,1,33.333333333333336
+LIE,Europe & Central Asia,increase,opposite or zero,3,2,66.66666666666667
+LKA,South Asia,increase,opposite or zero,7,3,42.857142857142854
+LSO,Sub-Saharan Africa,increase,opposite or zero,1,1,100.0
+MAC,East Asia & Pacific,increase,opposite or zero,10,9,90.0
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,15,8,53.333333333333336
+MDA,Europe & Central Asia,increase,opposite or zero,2,2,100.0
+MDG,Sub-Saharan Africa,increase,opposite or zero,17,3,17.647058823529413
+MDV,South Asia,increase,opposite or zero,5,5,100.0
+MKD,Europe & Central Asia,increase,opposite or zero,3,3,100.0
+MLI,Sub-Saharan Africa,increase,opposite or zero,11,2,18.181818181818183
+MMR,East Asia & Pacific,increase,opposite or zero,4,3,75.0
+MNE,Europe & Central Asia,increase,opposite or zero,4,2,50.0
+MNG,East Asia & Pacific,increase,opposite or zero,10,4,40.0
+MOZ,Sub-Saharan Africa,increase,opposite or zero,16,9,56.25
+MRT,Sub-Saharan Africa,increase,opposite or zero,9,5,55.55555555555556
+MUS,Sub-Saharan Africa,increase,opposite or zero,1,1,100.0
+MWI,Sub-Saharan Africa,increase,opposite or zero,10,1,10.0
+NAM,Sub-Saharan Africa,increase,opposite or zero,16,8,50.0
+NER,Sub-Saharan Africa,increase,opposite or zero,15,5,33.333333333333336
+NIC,Latin America & Caribbean,increase,opposite or zero,1,0,0.0
+NPL,South Asia,increase,opposite or zero,6,4,66.66666666666667
+NRU,East Asia & Pacific,increase,opposite or zero,4,3,75.0
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,7,4,57.142857142857146
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,12,5,41.666666666666664
+PAN,Latin America & Caribbean,increase,opposite or zero,7,5,71.42857142857143
+PER,Latin America & Caribbean,increase,opposite or zero,5,5,100.0
+PHL,East Asia & Pacific,increase,opposite or zero,6,2,33.333333333333336
+PRY,Latin America & Caribbean,increase,opposite or zero,1,1,100.0
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,15,11,73.33333333333333
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,12,6,50.0
+RUS,Europe & Central Asia,increase,opposite or zero,8,4,50.0
+RWA,Sub-Saharan Africa,increase,opposite or zero,11,5,45.45454545454545
+SAU,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,8,5,62.5
+SDN,Sub-Saharan Africa,increase,opposite or zero,6,4,66.66666666666667
+SEN,Sub-Saharan Africa,increase,opposite or zero,10,6,60.0
+SGP,East Asia & Pacific,increase,opposite or zero,3,2,66.66666666666667
+SLB,East Asia & Pacific,increase,opposite or zero,6,2,33.333333333333336
+SLE,Sub-Saharan Africa,increase,opposite or zero,9,4,44.44444444444444
+SLV,Latin America & Caribbean,increase,opposite or zero,2,1,50.0
+SMR,Europe & Central Asia,increase,opposite or zero,1,1,100.0
+SRB,Europe & Central Asia,increase,opposite or zero,2,2,100.0
+STP,Sub-Saharan Africa,increase,opposite or zero,6,3,50.0
+SUR,Latin America & Caribbean,increase,opposite or zero,6,1,16.666666666666668
+SWZ,Sub-Saharan Africa,increase,opposite or zero,9,3,33.333333333333336
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,7,2,28.571428571428573
+TCA,Latin America & Caribbean,increase,opposite or zero,2,2,100.0
+TCD,Sub-Saharan Africa,increase,opposite or zero,9,2,22.22222222222222
+TGO,Sub-Saharan Africa,increase,opposite or zero,20,12,60.0
+TJK,Europe & Central Asia,increase,opposite or zero,4,2,50.0
+TKM,Europe & Central Asia,increase,opposite or zero,2,0,0.0
+TLS,East Asia & Pacific,increase,opposite or zero,7,4,57.142857142857146
+TTO,Latin America & Caribbean,increase,opposite or zero,1,0,0.0
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,4,1,25.0
+TUR,Europe & Central Asia,increase,opposite or zero,6,3,50.0
+TUV,East Asia & Pacific,increase,opposite or zero,3,1,33.333333333333336
+TZA,Sub-Saharan Africa,increase,opposite or zero,12,6,50.0
+UGA,Sub-Saharan Africa,increase,opposite or zero,6,5,83.33333333333333
+UKR,Europe & Central Asia,increase,opposite or zero,7,6,85.71428571428571
+URY,Latin America & Caribbean,increase,opposite or zero,1,1,100.0
+UZB,Europe & Central Asia,increase,opposite or zero,9,8,88.88888888888889
+VCT,Latin America & Caribbean,increase,opposite or zero,2,2,100.0
+VEN,Latin America & Caribbean,increase,opposite or zero,7,6,85.71428571428571
+VGB,Latin America & Caribbean,increase,opposite or zero,9,5,55.55555555555556
+VNM,East Asia & Pacific,increase,opposite or zero,9,6,66.66666666666667
+VUT,East Asia & Pacific,increase,opposite or zero,3,1,33.333333333333336
+WSM,East Asia & Pacific,increase,opposite or zero,12,7,58.333333333333336
+YEM,"Middle East, North Africa, Afghanistan & Pakistan",increase,opposite or zero,3,1,33.333333333333336
+ZAF,Sub-Saharan Africa,increase,opposite or zero,3,3,100.0
+ZMB,Sub-Saharan Africa,increase,opposite or zero,8,4,50.0
+ZWE,Sub-Saharan Africa,increase,opposite or zero,8,6,75.0
+ABW,Latin America & Caribbean,increase,partial,4,4,100.0
+AFG,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,1,1,100.0
+AGO,Sub-Saharan Africa,increase,partial,1,1,100.0
+AND,Europe & Central Asia,increase,partial,11,5,45.45454545454545
+ARE,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,2,1,50.0
+ARG,Latin America & Caribbean,increase,partial,9,1,11.11111111111111
+ARM,Europe & Central Asia,increase,partial,10,6,60.0
+ATG,Latin America & Caribbean,increase,partial,2,0,0.0
+AZE,Europe & Central Asia,increase,partial,10,2,20.0
+BDI,Sub-Saharan Africa,increase,partial,16,11,68.75
+BEN,Sub-Saharan Africa,increase,partial,8,3,37.5
+BFA,Sub-Saharan Africa,increase,partial,13,9,69.23076923076923
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,7,0,0.0
+BIH,Europe & Central Asia,increase,partial,1,1,100.0
+BLR,Europe & Central Asia,increase,partial,10,6,60.0
+BLZ,Latin America & Caribbean,increase,partial,6,1,16.666666666666668
+BOL,Latin America & Caribbean,increase,partial,6,3,50.0
+BRN,East Asia & Pacific,increase,partial,1,0,0.0
+BTN,South Asia,increase,partial,7,2,28.571428571428573
+BWA,Sub-Saharan Africa,increase,partial,1,0,0.0
+CAF,Sub-Saharan Africa,increase,partial,4,3,75.0
+CHN,East Asia & Pacific,increase,partial,6,0,0.0
+CMR,Sub-Saharan Africa,increase,partial,12,6,50.0
+COD,Sub-Saharan Africa,increase,partial,5,3,60.0
+COG,Sub-Saharan Africa,increase,partial,6,3,50.0
+COM,Sub-Saharan Africa,increase,partial,4,1,25.0
+CUB,Latin America & Caribbean,increase,partial,5,1,20.0
+CYM,Latin America & Caribbean,increase,partial,3,0,0.0
+DOM,Latin America & Caribbean,increase,partial,4,0,0.0
+DZA,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,13,4,30.76923076923077
+EGY,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,8,3,37.5
+ERI,Sub-Saharan Africa,increase,partial,3,1,33.333333333333336
+ETH,Sub-Saharan Africa,increase,partial,8,3,37.5
+FJI,East Asia & Pacific,increase,partial,4,2,50.0
+GEO,Europe & Central Asia,increase,partial,10,5,50.0
+GHA,Sub-Saharan Africa,increase,partial,9,2,22.22222222222222
+GIB,Europe & Central Asia,increase,partial,3,0,0.0
+GIN,Sub-Saharan Africa,increase,partial,11,5,45.45454545454545
+GMB,Sub-Saharan Africa,increase,partial,16,8,50.0
+GNQ,Sub-Saharan Africa,increase,partial,3,1,33.333333333333336
+GTM,Latin America & Caribbean,increase,partial,12,4,33.333333333333336
+HKG,East Asia & Pacific,increase,partial,7,2,28.571428571428573
+HND,Latin America & Caribbean,increase,partial,3,0,0.0
+IDN,East Asia & Pacific,increase,partial,7,2,28.571428571428573
+IND,South Asia,increase,partial,1,1,100.0
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,6,5,83.33333333333333
+ISL,Europe & Central Asia,increase,partial,9,0,0.0
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,11,6,54.54545454545455
+KAZ,Europe & Central Asia,increase,partial,12,3,25.0
+KGZ,Europe & Central Asia,increase,partial,13,2,15.384615384615385
+KHM,East Asia & Pacific,increase,partial,7,2,28.571428571428573
+KNA,Latin America & Caribbean,increase,partial,2,0,0.0
+KWT,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,2,0,0.0
+LAO,East Asia & Pacific,increase,partial,6,1,16.666666666666668
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,11,3,27.272727272727273
+LBR,Sub-Saharan Africa,increase,partial,3,2,66.66666666666667
+LCA,Latin America & Caribbean,increase,partial,3,2,66.66666666666667
+LIE,Europe & Central Asia,increase,partial,3,1,33.333333333333336
+LKA,South Asia,increase,partial,7,4,57.142857142857146
+LSO,Sub-Saharan Africa,increase,partial,1,0,0.0
+MAC,East Asia & Pacific,increase,partial,10,1,10.0
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,15,5,33.333333333333336
+MDA,Europe & Central Asia,increase,partial,2,0,0.0
+MDG,Sub-Saharan Africa,increase,partial,17,13,76.47058823529412
+MDV,South Asia,increase,partial,5,0,0.0
+MKD,Europe & Central Asia,increase,partial,3,0,0.0
+MLI,Sub-Saharan Africa,increase,partial,11,7,63.63636363636363
+MMR,East Asia & Pacific,increase,partial,4,1,25.0
+MNE,Europe & Central Asia,increase,partial,4,1,25.0
+MNG,East Asia & Pacific,increase,partial,10,6,60.0
+MOZ,Sub-Saharan Africa,increase,partial,16,7,43.75
+MRT,Sub-Saharan Africa,increase,partial,9,4,44.44444444444444
+MUS,Sub-Saharan Africa,increase,partial,1,0,0.0
+MWI,Sub-Saharan Africa,increase,partial,10,7,70.0
+NAM,Sub-Saharan Africa,increase,partial,16,6,37.5
+NER,Sub-Saharan Africa,increase,partial,15,10,66.66666666666667
+NIC,Latin America & Caribbean,increase,partial,1,1,100.0
+NPL,South Asia,increase,partial,6,2,33.333333333333336
+NRU,East Asia & Pacific,increase,partial,4,1,25.0
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,7,3,42.857142857142854
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,12,6,50.0
+PAN,Latin America & Caribbean,increase,partial,7,2,28.571428571428573
+PER,Latin America & Caribbean,increase,partial,5,0,0.0
+PHL,East Asia & Pacific,increase,partial,6,3,50.0
+PRY,Latin America & Caribbean,increase,partial,1,0,0.0
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,15,4,26.666666666666668
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,12,6,50.0
+RUS,Europe & Central Asia,increase,partial,8,4,50.0
+RWA,Sub-Saharan Africa,increase,partial,11,3,27.272727272727273
+SAU,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,8,3,37.5
+SDN,Sub-Saharan Africa,increase,partial,6,2,33.333333333333336
+SEN,Sub-Saharan Africa,increase,partial,10,4,40.0
+SGP,East Asia & Pacific,increase,partial,3,1,33.333333333333336
+SLB,East Asia & Pacific,increase,partial,6,4,66.66666666666667
+SLE,Sub-Saharan Africa,increase,partial,9,5,55.55555555555556
+SLV,Latin America & Caribbean,increase,partial,2,1,50.0
+SMR,Europe & Central Asia,increase,partial,1,0,0.0
+SRB,Europe & Central Asia,increase,partial,2,0,0.0
+STP,Sub-Saharan Africa,increase,partial,6,3,50.0
+SUR,Latin America & Caribbean,increase,partial,6,5,83.33333333333333
+SWZ,Sub-Saharan Africa,increase,partial,9,6,66.66666666666667
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,7,5,71.42857142857143
+TCA,Latin America & Caribbean,increase,partial,2,0,0.0
+TCD,Sub-Saharan Africa,increase,partial,9,7,77.77777777777777
+TGO,Sub-Saharan Africa,increase,partial,20,8,40.0
+TJK,Europe & Central Asia,increase,partial,4,2,50.0
+TKM,Europe & Central Asia,increase,partial,2,2,100.0
+TLS,East Asia & Pacific,increase,partial,7,3,42.857142857142854
+TTO,Latin America & Caribbean,increase,partial,1,0,0.0
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,4,3,75.0
+TUR,Europe & Central Asia,increase,partial,6,3,50.0
+TUV,East Asia & Pacific,increase,partial,3,2,66.66666666666667
+TZA,Sub-Saharan Africa,increase,partial,12,5,41.666666666666664
+UGA,Sub-Saharan Africa,increase,partial,6,1,16.666666666666668
+UKR,Europe & Central Asia,increase,partial,7,1,14.285714285714286
+URY,Latin America & Caribbean,increase,partial,1,0,0.0
+UZB,Europe & Central Asia,increase,partial,9,1,11.11111111111111
+VCT,Latin America & Caribbean,increase,partial,2,0,0.0
+VEN,Latin America & Caribbean,increase,partial,7,1,14.285714285714286
+VGB,Latin America & Caribbean,increase,partial,9,4,44.44444444444444
+VNM,East Asia & Pacific,increase,partial,9,3,33.333333333333336
+VUT,East Asia & Pacific,increase,partial,3,2,66.66666666666667
+WSM,East Asia & Pacific,increase,partial,12,5,41.666666666666664
+YEM,"Middle East, North Africa, Afghanistan & Pakistan",increase,partial,3,2,66.66666666666667
+ZAF,Sub-Saharan Africa,increase,partial,3,0,0.0
+ZMB,Sub-Saharan Africa,increase,partial,8,4,50.0
+ZWE,Sub-Saharan Africa,increase,partial,8,2,25.0
+ABW,Latin America & Caribbean,increase,full or more,4,0,0.0
+AFG,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,1,0,0.0
+AGO,Sub-Saharan Africa,increase,full or more,1,0,0.0
+AND,Europe & Central Asia,increase,full or more,11,0,0.0
+ARE,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,2,0,0.0
+ARG,Latin America & Caribbean,increase,full or more,9,2,22.22222222222222
+ARM,Europe & Central Asia,increase,full or more,10,0,0.0
+ATG,Latin America & Caribbean,increase,full or more,2,0,0.0
+AZE,Europe & Central Asia,increase,full or more,10,0,0.0
+BDI,Sub-Saharan Africa,increase,full or more,16,1,6.25
+BEN,Sub-Saharan Africa,increase,full or more,8,0,0.0
+BFA,Sub-Saharan Africa,increase,full or more,13,0,0.0
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,7,0,0.0
+BIH,Europe & Central Asia,increase,full or more,1,0,0.0
+BLR,Europe & Central Asia,increase,full or more,10,0,0.0
+BLZ,Latin America & Caribbean,increase,full or more,6,0,0.0
+BOL,Latin America & Caribbean,increase,full or more,6,1,16.666666666666668
+BRN,East Asia & Pacific,increase,full or more,1,0,0.0
+BTN,South Asia,increase,full or more,7,0,0.0
+BWA,Sub-Saharan Africa,increase,full or more,1,0,0.0
+CAF,Sub-Saharan Africa,increase,full or more,4,0,0.0
+CHN,East Asia & Pacific,increase,full or more,6,0,0.0
+CMR,Sub-Saharan Africa,increase,full or more,12,0,0.0
+COD,Sub-Saharan Africa,increase,full or more,5,0,0.0
+COG,Sub-Saharan Africa,increase,full or more,6,0,0.0
+COM,Sub-Saharan Africa,increase,full or more,4,0,0.0
+CUB,Latin America & Caribbean,increase,full or more,5,0,0.0
+CYM,Latin America & Caribbean,increase,full or more,3,0,0.0
+DOM,Latin America & Caribbean,increase,full or more,4,0,0.0
+DZA,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,13,0,0.0
+EGY,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,8,0,0.0
+ERI,Sub-Saharan Africa,increase,full or more,3,0,0.0
+ETH,Sub-Saharan Africa,increase,full or more,8,1,12.5
+FJI,East Asia & Pacific,increase,full or more,4,0,0.0
+GEO,Europe & Central Asia,increase,full or more,10,0,0.0
+GHA,Sub-Saharan Africa,increase,full or more,9,0,0.0
+GIB,Europe & Central Asia,increase,full or more,3,0,0.0
+GIN,Sub-Saharan Africa,increase,full or more,11,0,0.0
+GMB,Sub-Saharan Africa,increase,full or more,16,0,0.0
+GNQ,Sub-Saharan Africa,increase,full or more,3,0,0.0
+GTM,Latin America & Caribbean,increase,full or more,12,2,16.666666666666668
+HKG,East Asia & Pacific,increase,full or more,7,0,0.0
+HND,Latin America & Caribbean,increase,full or more,3,0,0.0
+IDN,East Asia & Pacific,increase,full or more,7,0,0.0
+IND,South Asia,increase,full or more,1,0,0.0
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,6,0,0.0
+ISL,Europe & Central Asia,increase,full or more,9,0,0.0
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,11,1,9.090909090909092
+KAZ,Europe & Central Asia,increase,full or more,12,0,0.0
+KGZ,Europe & Central Asia,increase,full or more,13,0,0.0
+KHM,East Asia & Pacific,increase,full or more,7,1,14.285714285714286
+KNA,Latin America & Caribbean,increase,full or more,2,0,0.0
+KWT,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,2,0,0.0
+LAO,East Asia & Pacific,increase,full or more,6,0,0.0
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,11,1,9.090909090909092
+LBR,Sub-Saharan Africa,increase,full or more,3,0,0.0
+LCA,Latin America & Caribbean,increase,full or more,3,0,0.0
+LIE,Europe & Central Asia,increase,full or more,3,0,0.0
+LKA,South Asia,increase,full or more,7,0,0.0
+LSO,Sub-Saharan Africa,increase,full or more,1,0,0.0
+MAC,East Asia & Pacific,increase,full or more,10,0,0.0
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,15,2,13.333333333333334
+MDA,Europe & Central Asia,increase,full or more,2,0,0.0
+MDG,Sub-Saharan Africa,increase,full or more,17,1,5.882352941176471
+MDV,South Asia,increase,full or more,5,0,0.0
+MKD,Europe & Central Asia,increase,full or more,3,0,0.0
+MLI,Sub-Saharan Africa,increase,full or more,11,2,18.181818181818183
+MMR,East Asia & Pacific,increase,full or more,4,0,0.0
+MNE,Europe & Central Asia,increase,full or more,4,1,25.0
+MNG,East Asia & Pacific,increase,full or more,10,0,0.0
+MOZ,Sub-Saharan Africa,increase,full or more,16,0,0.0
+MRT,Sub-Saharan Africa,increase,full or more,9,0,0.0
+MUS,Sub-Saharan Africa,increase,full or more,1,0,0.0
+MWI,Sub-Saharan Africa,increase,full or more,10,2,20.0
+NAM,Sub-Saharan Africa,increase,full or more,16,2,12.5
+NER,Sub-Saharan Africa,increase,full or more,15,0,0.0
+NIC,Latin America & Caribbean,increase,full or more,1,0,0.0
+NPL,South Asia,increase,full or more,6,0,0.0
+NRU,East Asia & Pacific,increase,full or more,4,0,0.0
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,7,0,0.0
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,12,1,8.333333333333334
+PAN,Latin America & Caribbean,increase,full or more,7,0,0.0
+PER,Latin America & Caribbean,increase,full or more,5,0,0.0
+PHL,East Asia & Pacific,increase,full or more,6,1,16.666666666666668
+PRY,Latin America & Caribbean,increase,full or more,1,0,0.0
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,15,0,0.0
+QAT,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,12,0,0.0
+RUS,Europe & Central Asia,increase,full or more,8,0,0.0
+RWA,Sub-Saharan Africa,increase,full or more,11,3,27.272727272727273
+SAU,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,8,0,0.0
+SDN,Sub-Saharan Africa,increase,full or more,6,0,0.0
+SEN,Sub-Saharan Africa,increase,full or more,10,0,0.0
+SGP,East Asia & Pacific,increase,full or more,3,0,0.0
+SLB,East Asia & Pacific,increase,full or more,6,0,0.0
+SLE,Sub-Saharan Africa,increase,full or more,9,0,0.0
+SLV,Latin America & Caribbean,increase,full or more,2,0,0.0
+SMR,Europe & Central Asia,increase,full or more,1,0,0.0
+SRB,Europe & Central Asia,increase,full or more,2,0,0.0
+STP,Sub-Saharan Africa,increase,full or more,6,0,0.0
+SUR,Latin America & Caribbean,increase,full or more,6,0,0.0
+SWZ,Sub-Saharan Africa,increase,full or more,9,0,0.0
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,7,0,0.0
+TCA,Latin America & Caribbean,increase,full or more,2,0,0.0
+TCD,Sub-Saharan Africa,increase,full or more,9,0,0.0
+TGO,Sub-Saharan Africa,increase,full or more,20,0,0.0
+TJK,Europe & Central Asia,increase,full or more,4,0,0.0
+TKM,Europe & Central Asia,increase,full or more,2,0,0.0
+TLS,East Asia & Pacific,increase,full or more,7,0,0.0
+TTO,Latin America & Caribbean,increase,full or more,1,1,100.0
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,4,0,0.0
+TUR,Europe & Central Asia,increase,full or more,6,0,0.0
+TUV,East Asia & Pacific,increase,full or more,3,0,0.0
+TZA,Sub-Saharan Africa,increase,full or more,12,1,8.333333333333334
+UGA,Sub-Saharan Africa,increase,full or more,6,0,0.0
+UKR,Europe & Central Asia,increase,full or more,7,0,0.0
+URY,Latin America & Caribbean,increase,full or more,1,0,0.0
+UZB,Europe & Central Asia,increase,full or more,9,0,0.0
+VCT,Latin America & Caribbean,increase,full or more,2,0,0.0
+VEN,Latin America & Caribbean,increase,full or more,7,0,0.0
+VGB,Latin America & Caribbean,increase,full or more,9,0,0.0
+VNM,East Asia & Pacific,increase,full or more,9,0,0.0
+VUT,East Asia & Pacific,increase,full or more,3,0,0.0
+WSM,East Asia & Pacific,increase,full or more,12,0,0.0
+YEM,"Middle East, North Africa, Afghanistan & Pakistan",increase,full or more,3,0,0.0
+ZAF,Sub-Saharan Africa,increase,full or more,3,0,0.0
+ZMB,Sub-Saharan Africa,increase,full or more,8,0,0.0
+ZWE,Sub-Saharan Africa,increase,full or more,8,0,0.0
+ABW,Latin America & Caribbean,decrease,opposite or zero,5,0,0.0
+ALB,Europe & Central Asia,decrease,opposite or zero,14,3,21.428571428571427
+AND,Europe & Central Asia,decrease,opposite or zero,8,1,12.5
+ARG,Latin America & Caribbean,decrease,opposite or zero,10,2,20.0
+ARM,Europe & Central Asia,decrease,opposite or zero,6,4,66.66666666666667
+ATG,Latin America & Caribbean,decrease,opposite or zero,6,1,16.666666666666668
+AZE,Europe & Central Asia,decrease,opposite or zero,10,3,30.0
+BEN,Sub-Saharan Africa,decrease,opposite or zero,2,2,100.0
+BFA,Sub-Saharan Africa,decrease,opposite or zero,3,0,0.0
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,1,0,0.0
+BHS,Latin America & Caribbean,decrease,opposite or zero,7,5,71.42857142857143
+BIH,Europe & Central Asia,decrease,opposite or zero,10,6,60.0
+BLR,Europe & Central Asia,decrease,opposite or zero,10,2,20.0
+BLZ,Latin America & Caribbean,decrease,opposite or zero,12,3,25.0
+BOL,Latin America & Caribbean,decrease,opposite or zero,4,0,0.0
+BRB,Latin America & Caribbean,decrease,opposite or zero,2,2,100.0
+BRN,East Asia & Pacific,decrease,opposite or zero,14,5,35.714285714285715
+BTN,South Asia,decrease,opposite or zero,5,1,20.0
+BWA,Sub-Saharan Africa,decrease,opposite or zero,3,2,66.66666666666667
+CHN,East Asia & Pacific,decrease,opposite or zero,7,1,14.285714285714286
+CMR,Sub-Saharan Africa,decrease,opposite or zero,2,1,50.0
+COM,Sub-Saharan Africa,decrease,opposite or zero,1,0,0.0
+CPV,Sub-Saharan Africa,decrease,opposite or zero,18,2,11.11111111111111
+CUB,Latin America & Caribbean,decrease,opposite or zero,15,7,46.666666666666664
+CYM,Latin America & Caribbean,decrease,opposite or zero,1,1,100.0
+DMA,Latin America & Caribbean,decrease,opposite or zero,20,5,25.0
+DOM,Latin America & Caribbean,decrease,opposite or zero,13,7,53.84615384615385
+DZA,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,4,0,0.0
+ERI,Sub-Saharan Africa,decrease,opposite or zero,6,1,16.666666666666668
+ETH,Sub-Saharan Africa,decrease,opposite or zero,1,1,100.0
+FJI,East Asia & Pacific,decrease,opposite or zero,4,0,0.0
+FSM,East Asia & Pacific,decrease,opposite or zero,6,2,33.333333333333336
+GEO,Europe & Central Asia,decrease,opposite or zero,6,3,50.0
+GIB,Europe & Central Asia,decrease,opposite or zero,2,2,100.0
+GRD,Latin America & Caribbean,decrease,opposite or zero,6,2,33.333333333333336
+GTM,Latin America & Caribbean,decrease,opposite or zero,7,1,14.285714285714286
+GUY,Latin America & Caribbean,decrease,opposite or zero,2,0,0.0
+HKG,East Asia & Pacific,decrease,opposite or zero,11,2,18.181818181818183
+HND,Latin America & Caribbean,decrease,opposite or zero,13,6,46.15384615384615
+IDN,East Asia & Pacific,decrease,opposite or zero,11,1,9.090909090909092
+IND,South Asia,decrease,opposite or zero,5,1,20.0
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,7,0,0.0
+ISL,Europe & Central Asia,decrease,opposite or zero,10,10,100.0
+JAM,Latin America & Caribbean,decrease,opposite or zero,13,3,23.076923076923077
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,3,0,0.0
+KAZ,Europe & Central Asia,decrease,opposite or zero,5,0,0.0
+KGZ,Europe & Central Asia,decrease,opposite or zero,7,1,14.285714285714286
+KHM,East Asia & Pacific,decrease,opposite or zero,13,4,30.76923076923077
+KIR,East Asia & Pacific,decrease,opposite or zero,2,1,50.0
+KNA,Latin America & Caribbean,decrease,opposite or zero,12,5,41.666666666666664
+LAO,East Asia & Pacific,decrease,opposite or zero,14,0,0.0
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,4,1,25.0
+LBR,Sub-Saharan Africa,decrease,opposite or zero,1,1,100.0
+LCA,Latin America & Caribbean,decrease,opposite or zero,17,5,29.41176470588235
+LIE,Europe & Central Asia,decrease,opposite or zero,11,8,72.72727272727273
+LKA,South Asia,decrease,opposite or zero,7,4,57.142857142857146
+LSO,Sub-Saharan Africa,decrease,opposite or zero,12,3,25.0
+MAC,East Asia & Pacific,decrease,opposite or zero,10,0,0.0
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,5,1,20.0
+MDA,Europe & Central Asia,decrease,opposite or zero,1,1,100.0
+MDG,Sub-Saharan Africa,decrease,opposite or zero,3,1,33.333333333333336
+MDV,South Asia,decrease,opposite or zero,6,0,0.0
+MHL,East Asia & Pacific,decrease,opposite or zero,3,1,33.333333333333336
+MKD,Europe & Central Asia,decrease,opposite or zero,9,5,55.55555555555556
+MNE,Europe & Central Asia,decrease,opposite or zero,3,2,66.66666666666667
+MNG,East Asia & Pacific,decrease,opposite or zero,4,0,0.0
+MUS,Sub-Saharan Africa,decrease,opposite or zero,17,0,0.0
+NIC,Latin America & Caribbean,decrease,opposite or zero,1,0,0.0
+NPL,South Asia,decrease,opposite or zero,7,1,14.285714285714286
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,1,0,0.0
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,3,0,0.0
+PAN,Latin America & Caribbean,decrease,opposite or zero,7,3,42.857142857142854
+PER,Latin America & Caribbean,decrease,opposite or zero,9,0,0.0
+PHL,East Asia & Pacific,decrease,opposite or zero,5,3,60.0
+PRI,Latin America & Caribbean,decrease,opposite or zero,1,0,0.0
+PRY,Latin America & Caribbean,decrease,opposite or zero,8,1,12.5
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,2,1,50.0
+RUS,Europe & Central Asia,decrease,opposite or zero,1,0,0.0
+RWA,Sub-Saharan Africa,decrease,opposite or zero,1,0,0.0
+SAU,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,2,0,0.0
+SGP,East Asia & Pacific,decrease,opposite or zero,2,2,100.0
+SLB,East Asia & Pacific,decrease,opposite or zero,3,0,0.0
+SLV,Latin America & Caribbean,decrease,opposite or zero,15,5,33.333333333333336
+SMR,Europe & Central Asia,decrease,opposite or zero,4,4,100.0
+SRB,Europe & Central Asia,decrease,opposite or zero,11,4,36.36363636363637
+STP,Sub-Saharan Africa,decrease,opposite or zero,1,0,0.0
+SUR,Latin America & Caribbean,decrease,opposite or zero,8,0,0.0
+SWZ,Sub-Saharan Africa,decrease,opposite or zero,5,1,20.0
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,3,1,33.333333333333336
+TCA,Latin America & Caribbean,decrease,opposite or zero,2,0,0.0
+TCD,Sub-Saharan Africa,decrease,opposite or zero,2,0,0.0
+THA,East Asia & Pacific,decrease,opposite or zero,7,1,14.285714285714286
+TJK,Europe & Central Asia,decrease,opposite or zero,7,2,28.571428571428573
+TLS,East Asia & Pacific,decrease,opposite or zero,6,0,0.0
+TON,East Asia & Pacific,decrease,opposite or zero,2,0,0.0
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,opposite or zero,6,1,16.666666666666668
+TUR,Europe & Central Asia,decrease,opposite or zero,8,5,62.5
+TUV,East Asia & Pacific,decrease,opposite or zero,3,3,100.0
+TZA,Sub-Saharan Africa,decrease,opposite or zero,3,3,100.0
+UGA,Sub-Saharan Africa,decrease,opposite or zero,1,0,0.0
+UKR,Europe & Central Asia,decrease,opposite or zero,11,4,36.36363636363637
+URY,Latin America & Caribbean,decrease,opposite or zero,14,1,7.142857142857143
+USA,North America,decrease,opposite or zero,3,0,0.0
+UZB,Europe & Central Asia,decrease,opposite or zero,8,1,12.5
+VCT,Latin America & Caribbean,decrease,opposite or zero,12,4,33.333333333333336
+VEN,Latin America & Caribbean,decrease,opposite or zero,6,0,0.0
+VGB,Latin America & Caribbean,decrease,opposite or zero,5,2,40.0
+VNM,East Asia & Pacific,decrease,opposite or zero,1,0,0.0
+VUT,East Asia & Pacific,decrease,opposite or zero,3,2,66.66666666666667
+WSM,East Asia & Pacific,decrease,opposite or zero,4,0,0.0
+ZAF,Sub-Saharan Africa,decrease,opposite or zero,2,0,0.0
+ZWE,Sub-Saharan Africa,decrease,opposite or zero,2,0,0.0
+ABW,Latin America & Caribbean,decrease,partial,5,5,100.0
+ALB,Europe & Central Asia,decrease,partial,14,11,78.57142857142857
+AND,Europe & Central Asia,decrease,partial,8,7,87.5
+ARG,Latin America & Caribbean,decrease,partial,10,4,40.0
+ARM,Europe & Central Asia,decrease,partial,6,2,33.333333333333336
+ATG,Latin America & Caribbean,decrease,partial,6,5,83.33333333333333
+AZE,Europe & Central Asia,decrease,partial,10,7,70.0
+BEN,Sub-Saharan Africa,decrease,partial,2,0,0.0
+BFA,Sub-Saharan Africa,decrease,partial,3,3,100.0
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,1,0,0.0
+BHS,Latin America & Caribbean,decrease,partial,7,2,28.571428571428573
+BIH,Europe & Central Asia,decrease,partial,10,4,40.0
+BLR,Europe & Central Asia,decrease,partial,10,8,80.0
+BLZ,Latin America & Caribbean,decrease,partial,12,7,58.333333333333336
+BOL,Latin America & Caribbean,decrease,partial,4,2,50.0
+BRB,Latin America & Caribbean,decrease,partial,2,0,0.0
+BRN,East Asia & Pacific,decrease,partial,14,9,64.28571428571429
+BTN,South Asia,decrease,partial,5,4,80.0
+BWA,Sub-Saharan Africa,decrease,partial,3,1,33.333333333333336
+CHN,East Asia & Pacific,decrease,partial,7,6,85.71428571428571
+CMR,Sub-Saharan Africa,decrease,partial,2,1,50.0
+COM,Sub-Saharan Africa,decrease,partial,1,1,100.0
+CPV,Sub-Saharan Africa,decrease,partial,18,13,72.22222222222223
+CUB,Latin America & Caribbean,decrease,partial,15,8,53.333333333333336
+CYM,Latin America & Caribbean,decrease,partial,1,0,0.0
+DMA,Latin America & Caribbean,decrease,partial,20,14,70.0
+DOM,Latin America & Caribbean,decrease,partial,13,4,30.76923076923077
+DZA,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,4,4,100.0
+ERI,Sub-Saharan Africa,decrease,partial,6,4,66.66666666666667
+ETH,Sub-Saharan Africa,decrease,partial,1,0,0.0
+FJI,East Asia & Pacific,decrease,partial,4,4,100.0
+FSM,East Asia & Pacific,decrease,partial,6,4,66.66666666666667
+GEO,Europe & Central Asia,decrease,partial,6,3,50.0
+GIB,Europe & Central Asia,decrease,partial,2,0,0.0
+GRD,Latin America & Caribbean,decrease,partial,6,4,66.66666666666667
+GTM,Latin America & Caribbean,decrease,partial,7,6,85.71428571428571
+GUY,Latin America & Caribbean,decrease,partial,2,2,100.0
+HKG,East Asia & Pacific,decrease,partial,11,9,81.81818181818181
+HND,Latin America & Caribbean,decrease,partial,13,3,23.076923076923077
+IDN,East Asia & Pacific,decrease,partial,11,7,63.63636363636363
+IND,South Asia,decrease,partial,5,4,80.0
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,7,7,100.0
+ISL,Europe & Central Asia,decrease,partial,10,0,0.0
+JAM,Latin America & Caribbean,decrease,partial,13,10,76.92307692307692
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,3,3,100.0
+KAZ,Europe & Central Asia,decrease,partial,5,5,100.0
+KGZ,Europe & Central Asia,decrease,partial,7,6,85.71428571428571
+KHM,East Asia & Pacific,decrease,partial,13,9,69.23076923076923
+KIR,East Asia & Pacific,decrease,partial,2,1,50.0
+KNA,Latin America & Caribbean,decrease,partial,12,7,58.333333333333336
+LAO,East Asia & Pacific,decrease,partial,14,9,64.28571428571429
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,4,3,75.0
+LBR,Sub-Saharan Africa,decrease,partial,1,0,0.0
+LCA,Latin America & Caribbean,decrease,partial,17,12,70.58823529411765
+LIE,Europe & Central Asia,decrease,partial,11,1,9.090909090909092
+LKA,South Asia,decrease,partial,7,3,42.857142857142854
+LSO,Sub-Saharan Africa,decrease,partial,12,6,50.0
+MAC,East Asia & Pacific,decrease,partial,10,10,100.0
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,5,4,80.0
+MDA,Europe & Central Asia,decrease,partial,1,0,0.0
+MDG,Sub-Saharan Africa,decrease,partial,3,1,33.333333333333336
+MDV,South Asia,decrease,partial,6,6,100.0
+MHL,East Asia & Pacific,decrease,partial,3,2,66.66666666666667
+MKD,Europe & Central Asia,decrease,partial,9,4,44.44444444444444
+MNE,Europe & Central Asia,decrease,partial,3,1,33.333333333333336
+MNG,East Asia & Pacific,decrease,partial,4,4,100.0
+MUS,Sub-Saharan Africa,decrease,partial,17,17,100.0
+NIC,Latin America & Caribbean,decrease,partial,1,1,100.0
+NPL,South Asia,decrease,partial,7,6,85.71428571428571
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,1,1,100.0
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,3,3,100.0
+PAN,Latin America & Caribbean,decrease,partial,7,2,28.571428571428573
+PER,Latin America & Caribbean,decrease,partial,9,9,100.0
+PHL,East Asia & Pacific,decrease,partial,5,2,40.0
+PRI,Latin America & Caribbean,decrease,partial,1,1,100.0
+PRY,Latin America & Caribbean,decrease,partial,8,6,75.0
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,2,1,50.0
+RUS,Europe & Central Asia,decrease,partial,1,1,100.0
+RWA,Sub-Saharan Africa,decrease,partial,1,0,0.0
+SAU,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,2,2,100.0
+SGP,East Asia & Pacific,decrease,partial,2,0,0.0
+SLB,East Asia & Pacific,decrease,partial,3,1,33.333333333333336
+SLV,Latin America & Caribbean,decrease,partial,15,10,66.66666666666667
+SMR,Europe & Central Asia,decrease,partial,4,0,0.0
+SRB,Europe & Central Asia,decrease,partial,11,7,63.63636363636363
+STP,Sub-Saharan Africa,decrease,partial,1,1,100.0
+SUR,Latin America & Caribbean,decrease,partial,8,8,100.0
+SWZ,Sub-Saharan Africa,decrease,partial,5,1,20.0
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,3,2,66.66666666666667
+TCA,Latin America & Caribbean,decrease,partial,2,1,50.0
+TCD,Sub-Saharan Africa,decrease,partial,2,1,50.0
+THA,East Asia & Pacific,decrease,partial,7,6,85.71428571428571
+TJK,Europe & Central Asia,decrease,partial,7,5,71.42857142857143
+TLS,East Asia & Pacific,decrease,partial,6,5,83.33333333333333
+TON,East Asia & Pacific,decrease,partial,2,2,100.0
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,partial,6,5,83.33333333333333
+TUR,Europe & Central Asia,decrease,partial,8,3,37.5
+TUV,East Asia & Pacific,decrease,partial,3,0,0.0
+TZA,Sub-Saharan Africa,decrease,partial,3,0,0.0
+UGA,Sub-Saharan Africa,decrease,partial,1,0,0.0
+UKR,Europe & Central Asia,decrease,partial,11,7,63.63636363636363
+URY,Latin America & Caribbean,decrease,partial,14,11,78.57142857142857
+USA,North America,decrease,partial,3,3,100.0
+UZB,Europe & Central Asia,decrease,partial,8,7,87.5
+VCT,Latin America & Caribbean,decrease,partial,12,7,58.333333333333336
+VEN,Latin America & Caribbean,decrease,partial,6,5,83.33333333333333
+VGB,Latin America & Caribbean,decrease,partial,5,3,60.0
+VNM,East Asia & Pacific,decrease,partial,1,1,100.0
+VUT,East Asia & Pacific,decrease,partial,3,0,0.0
+WSM,East Asia & Pacific,decrease,partial,4,4,100.0
+ZAF,Sub-Saharan Africa,decrease,partial,2,1,50.0
+ZWE,Sub-Saharan Africa,decrease,partial,2,0,0.0
+ABW,Latin America & Caribbean,decrease,full or more,5,0,0.0
+ALB,Europe & Central Asia,decrease,full or more,14,0,0.0
+AND,Europe & Central Asia,decrease,full or more,8,0,0.0
+ARG,Latin America & Caribbean,decrease,full or more,10,4,40.0
+ARM,Europe & Central Asia,decrease,full or more,6,0,0.0
+ATG,Latin America & Caribbean,decrease,full or more,6,0,0.0
+AZE,Europe & Central Asia,decrease,full or more,10,0,0.0
+BEN,Sub-Saharan Africa,decrease,full or more,2,0,0.0
+BFA,Sub-Saharan Africa,decrease,full or more,3,0,0.0
+BHR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,1,1,100.0
+BHS,Latin America & Caribbean,decrease,full or more,7,0,0.0
+BIH,Europe & Central Asia,decrease,full or more,10,0,0.0
+BLR,Europe & Central Asia,decrease,full or more,10,0,0.0
+BLZ,Latin America & Caribbean,decrease,full or more,12,2,16.666666666666668
+BOL,Latin America & Caribbean,decrease,full or more,4,2,50.0
+BRB,Latin America & Caribbean,decrease,full or more,2,0,0.0
+BRN,East Asia & Pacific,decrease,full or more,14,0,0.0
+BTN,South Asia,decrease,full or more,5,0,0.0
+BWA,Sub-Saharan Africa,decrease,full or more,3,0,0.0
+CHN,East Asia & Pacific,decrease,full or more,7,0,0.0
+CMR,Sub-Saharan Africa,decrease,full or more,2,0,0.0
+COM,Sub-Saharan Africa,decrease,full or more,1,0,0.0
+CPV,Sub-Saharan Africa,decrease,full or more,18,3,16.666666666666668
+CUB,Latin America & Caribbean,decrease,full or more,15,0,0.0
+CYM,Latin America & Caribbean,decrease,full or more,1,0,0.0
+DMA,Latin America & Caribbean,decrease,full or more,20,1,5.0
+DOM,Latin America & Caribbean,decrease,full or more,13,2,15.384615384615385
+DZA,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,4,0,0.0
+ERI,Sub-Saharan Africa,decrease,full or more,6,1,16.666666666666668
+ETH,Sub-Saharan Africa,decrease,full or more,1,0,0.0
+FJI,East Asia & Pacific,decrease,full or more,4,0,0.0
+FSM,East Asia & Pacific,decrease,full or more,6,0,0.0
+GEO,Europe & Central Asia,decrease,full or more,6,0,0.0
+GIB,Europe & Central Asia,decrease,full or more,2,0,0.0
+GRD,Latin America & Caribbean,decrease,full or more,6,0,0.0
+GTM,Latin America & Caribbean,decrease,full or more,7,0,0.0
+GUY,Latin America & Caribbean,decrease,full or more,2,0,0.0
+HKG,East Asia & Pacific,decrease,full or more,11,0,0.0
+HND,Latin America & Caribbean,decrease,full or more,13,4,30.76923076923077
+IDN,East Asia & Pacific,decrease,full or more,11,3,27.272727272727273
+IND,South Asia,decrease,full or more,5,0,0.0
+IRN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,7,0,0.0
+ISL,Europe & Central Asia,decrease,full or more,10,0,0.0
+JAM,Latin America & Caribbean,decrease,full or more,13,0,0.0
+JOR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,3,0,0.0
+KAZ,Europe & Central Asia,decrease,full or more,5,0,0.0
+KGZ,Europe & Central Asia,decrease,full or more,7,0,0.0
+KHM,East Asia & Pacific,decrease,full or more,13,0,0.0
+KIR,East Asia & Pacific,decrease,full or more,2,0,0.0
+KNA,Latin America & Caribbean,decrease,full or more,12,0,0.0
+LAO,East Asia & Pacific,decrease,full or more,14,5,35.714285714285715
+LBN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,4,0,0.0
+LBR,Sub-Saharan Africa,decrease,full or more,1,0,0.0
+LCA,Latin America & Caribbean,decrease,full or more,17,0,0.0
+LIE,Europe & Central Asia,decrease,full or more,11,2,18.181818181818183
+LKA,South Asia,decrease,full or more,7,0,0.0
+LSO,Sub-Saharan Africa,decrease,full or more,12,3,25.0
+MAC,East Asia & Pacific,decrease,full or more,10,0,0.0
+MAR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,5,0,0.0
+MDA,Europe & Central Asia,decrease,full or more,1,0,0.0
+MDG,Sub-Saharan Africa,decrease,full or more,3,1,33.333333333333336
+MDV,South Asia,decrease,full or more,6,0,0.0
+MHL,East Asia & Pacific,decrease,full or more,3,0,0.0
+MKD,Europe & Central Asia,decrease,full or more,9,0,0.0
+MNE,Europe & Central Asia,decrease,full or more,3,0,0.0
+MNG,East Asia & Pacific,decrease,full or more,4,0,0.0
+MUS,Sub-Saharan Africa,decrease,full or more,17,0,0.0
+NIC,Latin America & Caribbean,decrease,full or more,1,0,0.0
+NPL,South Asia,decrease,full or more,7,0,0.0
+OMN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,1,0,0.0
+PAK,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,3,0,0.0
+PAN,Latin America & Caribbean,decrease,full or more,7,2,28.571428571428573
+PER,Latin America & Caribbean,decrease,full or more,9,0,0.0
+PHL,East Asia & Pacific,decrease,full or more,5,0,0.0
+PRI,Latin America & Caribbean,decrease,full or more,1,0,0.0
+PRY,Latin America & Caribbean,decrease,full or more,8,1,12.5
+PSE,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,2,0,0.0
+RUS,Europe & Central Asia,decrease,full or more,1,0,0.0
+RWA,Sub-Saharan Africa,decrease,full or more,1,1,100.0
+SAU,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,2,0,0.0
+SGP,East Asia & Pacific,decrease,full or more,2,0,0.0
+SLB,East Asia & Pacific,decrease,full or more,3,2,66.66666666666667
+SLV,Latin America & Caribbean,decrease,full or more,15,0,0.0
+SMR,Europe & Central Asia,decrease,full or more,4,0,0.0
+SRB,Europe & Central Asia,decrease,full or more,11,0,0.0
+STP,Sub-Saharan Africa,decrease,full or more,1,0,0.0
+SUR,Latin America & Caribbean,decrease,full or more,8,0,0.0
+SWZ,Sub-Saharan Africa,decrease,full or more,5,3,60.0
+SYR,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,3,0,0.0
+TCA,Latin America & Caribbean,decrease,full or more,2,1,50.0
+TCD,Sub-Saharan Africa,decrease,full or more,2,1,50.0
+THA,East Asia & Pacific,decrease,full or more,7,0,0.0
+TJK,Europe & Central Asia,decrease,full or more,7,0,0.0
+TLS,East Asia & Pacific,decrease,full or more,6,1,16.666666666666668
+TON,East Asia & Pacific,decrease,full or more,2,0,0.0
+TUN,"Middle East, North Africa, Afghanistan & Pakistan",decrease,full or more,6,0,0.0
+TUR,Europe & Central Asia,decrease,full or more,8,0,0.0
+TUV,East Asia & Pacific,decrease,full or more,3,0,0.0
+TZA,Sub-Saharan Africa,decrease,full or more,3,0,0.0
+UGA,Sub-Saharan Africa,decrease,full or more,1,1,100.0
+UKR,Europe & Central Asia,decrease,full or more,11,0,0.0
+URY,Latin America & Caribbean,decrease,full or more,14,2,14.285714285714286
+USA,North America,decrease,full or more,3,0,0.0
+UZB,Europe & Central Asia,decrease,full or more,8,0,0.0
+VCT,Latin America & Caribbean,decrease,full or more,12,1,8.333333333333334
+VEN,Latin America & Caribbean,decrease,full or more,6,1,16.666666666666668
+VGB,Latin America & Caribbean,decrease,full or more,5,0,0.0
+VNM,East Asia & Pacific,decrease,full or more,1,0,0.0
+VUT,East Asia & Pacific,decrease,full or more,3,1,33.333333333333336
+WSM,East Asia & Pacific,decrease,full or more,4,0,0.0
+ZAF,Sub-Saharan Africa,decrease,full or more,2,1,50.0
+ZWE,Sub-Saharan Africa,decrease,full or more,2,2,100.0

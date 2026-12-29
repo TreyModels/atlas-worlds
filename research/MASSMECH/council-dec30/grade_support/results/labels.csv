@@ -1,0 +1,26 @@
+indicator,title
+20062,"Enrolment in primary education, both sexes (number)"
+20064,"Enrolment in lower secondary education, both sexes (number)"
+21500,"Repeaters in Grade 1 of primary education, both sexes (number)"
+21502,"Repeaters in Grade 2 of primary education, both sexes (number)"
+21504,"Repeaters in Grade 3 of primary education, both sexes (number)"
+21506,"Repeaters in Grade 4 of primary education, both sexes (number)"
+21508,"Repeaters in Grade 5 of primary education, both sexes (number)"
+21510,"Repeaters in Grade 6 of primary education, both sexes (number)"
+21512,"Repeaters in Grade 7 of primary education, both sexes (number)"
+21514,"Repeaters in grade unknown of primary education, both sexes (number)"
+21516,"Repeaters in primary education, all grades, both sexes (number)"
+299905,Official entrance age to primary education (years)
+299932,Theoretical duration of primary education (years)
+41933,"Repeaters in Grade 1 of lower secondary general education, both sexes (number)"
+41934,"Repeaters in Grade 2 of lower secondary general education, both sexes (number)"
+41935,"Repeaters in Grade 3 of lower secondary general education, both sexes (number)"
+41936,"Repeaters in Grade 4 of lower secondary general education, both sexes (number)"
+41937,"Repeaters in Grade 5 of lower secondary general education, both sexes (number)"
+41938,"Repeaters in Grade 6 of lower secondary general education, both sexes (number)"
+41939,"Repeaters in grade unknown of lower secondary general education, both sexes (number)"
+41940,"Repeaters in lower secondary general education, all grades, both sexes (number)"
+999975,Official entrance age to lower secondary education (years)
+999976,Theoretical duration of lower secondary education (years)
+GTVP.2.GPV,"Share of all students in lower secondary education enrolled in general programmes, both sexes (%)"
+GTVP.2.V,"Share of all students in lower secondary education enrolled in vocational programmes, both sexes (%)"
