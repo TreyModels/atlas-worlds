@@ -1,0 +1,12 @@
+DE no alternative national places, seekers 69405 31152 national V-A 38253
+DE no alternative assigned V,A; residuals 69402 30198 3 954 N,R 30198 27885
+uncertain state signs []
+uncertain positive pair []
+DE all searching national places, seekers 69405 70386 national V-A -981
+DE all searching assigned V,A; residuals 69402 69108 3 1278 N,R 69108 50754
+uncertain state signs ['Brandenburg']
+uncertain positive pair []
+AT available national places, seekers 9349 9751 national V-A -402
+AT available assigned V,A; residuals 9349 9751 0 0 N,R 9349 6055
+uncertain state signs []
+uncertain positive pair []

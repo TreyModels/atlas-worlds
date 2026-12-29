@@ -1,0 +1,16 @@
+Sample 69 of 81
+Interval multipliers {'raw': 0, 'pointwise': 1.9599639845400536, 'simultaneous': 3.6079365221954225}
+all 69
+raw ['down', 'up', 'tie'] [[20, 18, 0], [20, 11, 0], [0, 0, 0]]
+pointwise ['down', 'up', 'uncertain'] [[2, 2, 5], [7, 2, 3], [5, 2, 41]]
+down up Türkiye | North Macedonia
+up down Poland | Brunei Darussalam | Cyprus | Montenegro | Qatar | Singapore
+up up Iceland
+simultaneous ['down', 'up', 'uncertain'] [[0, 2, 2], [6, 1, 2], [2, 0, 54]]
+no_star_or_Ukraine 59
+raw ['down', 'up', 'tie'] [[20, 11, 0], [19, 9, 0], [0, 0, 0]]
+pointwise ['down', 'up', 'uncertain'] [[2, 2, 5], [7, 1, 3], [4, 1, 34]]
+down up Türkiye | North Macedonia
+up down Poland | Brunei Darussalam | Cyprus | Montenegro | Qatar | Singapore
+up up Iceland
+simultaneous ['down', 'up', 'uncertain'] [[0, 2, 2], [6, 1, 1], [2, 0, 45]]

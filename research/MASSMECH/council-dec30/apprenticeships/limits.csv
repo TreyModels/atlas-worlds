@@ -1,0 +1,4 @@
+sample,national_openings,national_seekers,national_diff,national_diff_min,national_diff_max,assigned_openings,assigned_seekers,assigned_diff,opening_residual,seeker_residual,states,both,more_places,more_seekers,ties,N,R,lost,share_R_over_N,openings_after_N,seekers_after_N,openings_after_R,seekers_after_R
+DE no alternative,69405,31152,38253,38249,38257,69402,30198,39204,3,954,16,16,14,2,0,30198,27885,2313,0.923405524,39204,0,41517,2313
+DE all searching,69405,70386,-981,-985,-977,69402,69108,294,3,1278,16,16,6,10,0,69108,50754,18354,0.734415697,294,0,18648,18354
+AT available,9349,9751,-402,-402,-402,9349,9751,-402,0,0,9,9,6,3,0,9349,6055,3294,0.647662852,0,402,3294,3696

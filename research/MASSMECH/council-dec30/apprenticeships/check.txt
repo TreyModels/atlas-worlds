@@ -1,0 +1,136 @@
+Source SHA-256 verified eb098252de1271c07e7ae03d28dd648ea5a60c3f99b036e7c39b92c092dd1e05
+Source SHA-256 verified e4e0cb65667ed4ba13c24c346464697fc4a9d8133717e6ad20b1787bf541417c
+
+BIBB Table 71, 30 September 2024. D offer, G vacancies, I extended demand,
+J contracts, K unsuccessful, L alternative, M unplaced without alternative.
+Row | Land | D G I J K L M | D-J-G I-J-K K-L-M
+8 | Baden-Württemberg | 82512 12549 76203 69963 6237 4749 1491 | 0 3 -3
+9 | Bayern | 102720 17124 91494 85596 5898 4419 1482 | 0 0 -3
+10 | Berlin | 15741 1146 18936 14595 4341 888 3453 | 0 0 0
+11 | Brandenburg | 13227 2184 13227 11040 2187 810 1374 | 3 0 3
+12 | Bremen | 5877 357 6390 5517 873 510 363 | 3 0 0
+13 | Hamburg | 13137 1239 13734 11898 1836 813 1023 | 0 0 0
+14 | Hessen | 39123 4371 40536 34752 5784 3366 2415 | 0 0 3
+15 | Mecklenburg-Vorpommern | 9507 1188 9459 8316 1140 663 477 | 3 3 0
+16 | Niedersachsen | 54783 4590 58875 50196 8679 5301 3378 | -3 0 0
+17 | Nordrhein-Westfalen | 119220 12393 127260 106827 20433 10773 9660 | 0 0 0
+18 | Rheinland-Pfalz | 26313 3351 26511 22965 3549 2085 1464 | -3 -3 0
+19 | Saarland | 6591 672 6687 5919 768 672 99 | 0 0 -3
+20 | Sachsen | 22590 2250 22797 20340 2457 1488 969 | 0 0 0
+21 | Sachsen-Anhalt | 11784 1290 11454 10497 957 549 408 | -3 0 0
+22 | Schleswig-Holstein | 21057 3261 20922 17799 3126 1395 1731 | -3 -3 0
+23 | Thüringen | 11928 1437 11334 10491 843 432 411 | 0 0 0
+26 | nicht zuzuordnen | 6 6 1275 None 1275 324 951 | unknown unknown 0
+27 | insgesamt | 556116 69405 557097 486711 70386 39234 31152 | 0 0 0
+Column | national | assigned | national-assigned | unassigned | residual less unassigned
+D 556116 556110 6 6 0
+G 69405 69402 3 6 -3
+I 557097 555819 1278 1275 3
+J 486711 486711 0 None unknown
+K 70386 69108 1278 1275 3
+L 39234 38913 321 324 -3
+M 31152 30198 954 951 3
+None denotes the printed dot at J26. No contract flow enters pairing.
+
+G minus M national including unassigned 38253 assigned only 39204
+
+Germany G against M
+State | vacancies | seekers | both positive | larger side | within-state pairs | V-A
+Baden-Württemberg | 12549 1491 True V 1491 11058
+Bayern | 17124 1482 True V 1482 15642
+Berlin | 1146 3453 True A 1146 -2307
+Brandenburg | 2184 1374 True V 1374 810
+Bremen | 357 363 True A 357 -6
+Hamburg | 1239 1023 True V 1023 216
+Hessen | 4371 2415 True V 2415 1956
+Mecklenburg-Vorpommern | 1188 477 True V 477 711
+Niedersachsen | 4590 3378 True V 3378 1212
+Nordrhein-Westfalen | 12393 9660 True V 9660 2733
+Rheinland-Pfalz | 3351 1464 True V 1464 1887
+Saarland | 672 99 True V 99 573
+Sachsen | 2250 969 True V 969 1281
+Sachsen-Anhalt | 1290 408 True V 408 882
+Schleswig-Holstein | 3261 1731 True V 1731 1530
+Thüringen | 1437 411 True V 411 1026
+both 16 Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen
+V 14 Baden-Württemberg, Bayern, Brandenburg, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen
+A 2 Berlin, Bremen
+tie 0 -
+Assigned V A 69402 30198
+N R N-R R/N 30198 27885 2313 0.923405524
+Remaining V A if unrestricted 39204 0
+Remaining V A within states (total surpluses, total deficits) 41517 2313
+Fragile sign or joint presence at +/-2 (name, V-A limits, possible classifications) []
+Range both 16 16
+Range V 14 14
+Range A 2 2
+Range tie 0 0
+Conservative N 30166 30230 R 27853 27917 N-R 2305 2321
+Conservative R/N 27853/30230 27917/30166 approximately 0.921369500 0.925445866
+
+G minus K national including unassigned -981 assigned only 294
+The larger side changes when records without a named state enter the total.
+
+Germany G against K
+State | vacancies | seekers | both positive | larger side | within-state pairs | V-A
+Baden-Württemberg | 12549 6237 True V 6237 6312
+Bayern | 17124 5898 True V 5898 11226
+Berlin | 1146 4341 True A 1146 -3195
+Brandenburg | 2184 2187 True A 2184 -3
+Bremen | 357 873 True A 357 -516
+Hamburg | 1239 1836 True A 1239 -597
+Hessen | 4371 5784 True A 4371 -1413
+Mecklenburg-Vorpommern | 1188 1140 True V 1140 48
+Niedersachsen | 4590 8679 True A 4590 -4089
+Nordrhein-Westfalen | 12393 20433 True A 12393 -8040
+Rheinland-Pfalz | 3351 3549 True A 3351 -198
+Saarland | 672 768 True A 672 -96
+Sachsen | 2250 2457 True A 2250 -207
+Sachsen-Anhalt | 1290 957 True V 957 333
+Schleswig-Holstein | 3261 3126 True V 3126 135
+Thüringen | 1437 843 True V 843 594
+both 16 Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen
+V 6 Baden-Württemberg, Bayern, Mecklenburg-Vorpommern, Sachsen-Anhalt, Schleswig-Holstein, Thüringen
+A 10 Berlin, Brandenburg, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen
+tie 0 -
+Assigned V A 69402 69108
+N R N-R R/N 69108 50754 18354 0.734415697
+Remaining V A if unrestricted 294 0
+Remaining V A within states (total surpluses, total deficits) 18648 18354
+Fragile sign or joint presence at +/-2 (name, V-A limits, possible classifications) [('Brandenburg', -7, 1, ['A', 'V', 'tie'])]
+Range both 16 16
+Range V 6 7
+Range A 9 10
+Range tie 0 1
+Conservative N 69076 69140 R 50722 50786 N-R 18315 18394
+Conservative R/N 25361/34570 25393/34538 approximately 0.733612959 0.735219179
+
+AMS September 2024, Table 1 Lehrstellensuchende ohne Einstellzusage
+National, assigned, national-assigned 9751 9751 0
+
+AMS September 2024, Table 2 offene Lehrstellen
+National, assigned, national-assigned 9349 9349 0
+
+Austria, table 2 against table 1
+State | vacancies | seekers | both positive | larger side | within-state pairs | V-A
+Burgenland | 125 164 True A 125 -39
+Kärnten | 821 497 True V 497 324
+Niederösterreich | 1253 1349 True A 1253 -96
+Oberösterreich | 1947 917 True V 917 1030
+Salzburg | 983 424 True V 424 559
+Steiermark | 1349 1095 True V 1095 254
+Tirol | 1645 538 True V 538 1107
+Vorarlberg | 386 366 True V 366 20
+Wien | 840 4401 True A 840 -3561
+both 9 Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg, Wien
+V 6 Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg
+A 3 Burgenland, Niederösterreich, Wien
+tie 0 -
+Assigned V A 9349 9751
+N R N-R R/N 9349 6055 3294 0.647662852
+Remaining V A if unrestricted 0 402
+Remaining V A within states (total surpluses, total deficits) 3294 3696
+
+These assigned-state ceilings assume immediate pairing and interchangeable positions.
+Actual feasible counts could be zero. Registration alone identifies neither funding nor motivation.
+The German perturbation does not cover estimation error. State labels do not measure commuting.

@@ -1,0 +1,42 @@
+sample,area,openings,seekers,both,places_less_seekers,possible,excess_openings,excess_seekers,sign_robust,coexist_robust
+DE no alternative,Baden-Württemberg,12549,1491,1,11058,1491,11058,0,1,1
+DE no alternative,Bayern,17124,1482,1,15642,1482,15642,0,1,1
+DE no alternative,Berlin,1146,3453,1,-2307,1146,0,2307,1,1
+DE no alternative,Brandenburg,2184,1374,1,810,1374,810,0,1,1
+DE no alternative,Bremen,357,363,1,-6,357,0,6,1,1
+DE no alternative,Hamburg,1239,1023,1,216,1023,216,0,1,1
+DE no alternative,Hessen,4371,2415,1,1956,2415,1956,0,1,1
+DE no alternative,Mecklenburg-Vorpommern,1188,477,1,711,477,711,0,1,1
+DE no alternative,Niedersachsen,4590,3378,1,1212,3378,1212,0,1,1
+DE no alternative,Nordrhein-Westfalen,12393,9660,1,2733,9660,2733,0,1,1
+DE no alternative,Rheinland-Pfalz,3351,1464,1,1887,1464,1887,0,1,1
+DE no alternative,Saarland,672,99,1,573,99,573,0,1,1
+DE no alternative,Sachsen,2250,969,1,1281,969,1281,0,1,1
+DE no alternative,Sachsen-Anhalt,1290,408,1,882,408,882,0,1,1
+DE no alternative,Schleswig-Holstein,3261,1731,1,1530,1731,1530,0,1,1
+DE no alternative,Thüringen,1437,411,1,1026,411,1026,0,1,1
+DE all searching,Baden-Württemberg,12549,6237,1,6312,6237,6312,0,1,1
+DE all searching,Bayern,17124,5898,1,11226,5898,11226,0,1,1
+DE all searching,Berlin,1146,4341,1,-3195,1146,0,3195,1,1
+DE all searching,Brandenburg,2184,2187,1,-3,2184,0,3,0,1
+DE all searching,Bremen,357,873,1,-516,357,0,516,1,1
+DE all searching,Hamburg,1239,1836,1,-597,1239,0,597,1,1
+DE all searching,Hessen,4371,5784,1,-1413,4371,0,1413,1,1
+DE all searching,Mecklenburg-Vorpommern,1188,1140,1,48,1140,48,0,1,1
+DE all searching,Niedersachsen,4590,8679,1,-4089,4590,0,4089,1,1
+DE all searching,Nordrhein-Westfalen,12393,20433,1,-8040,12393,0,8040,1,1
+DE all searching,Rheinland-Pfalz,3351,3549,1,-198,3351,0,198,1,1
+DE all searching,Saarland,672,768,1,-96,672,0,96,1,1
+DE all searching,Sachsen,2250,2457,1,-207,2250,0,207,1,1
+DE all searching,Sachsen-Anhalt,1290,957,1,333,957,333,0,1,1
+DE all searching,Schleswig-Holstein,3261,3126,1,135,3126,135,0,1,1
+DE all searching,Thüringen,1437,843,1,594,843,594,0,1,1
+AT available,Burgenland,125,164,1,-39,125,0,39,1,1
+AT available,Kärnten,821,497,1,324,497,324,0,1,1
+AT available,Niederösterreich,1253,1349,1,-96,1253,0,96,1,1
+AT available,Oberösterreich,1947,917,1,1030,917,1030,0,1,1
+AT available,Salzburg,983,424,1,559,424,559,0,1,1
+AT available,Steiermark,1349,1095,1,254,1095,254,0,1,1
+AT available,Tirol,1645,538,1,1107,538,1107,0,1,1
+AT available,Vorarlberg,386,366,1,20,366,20,0,1,1
+AT available,Wien,840,4401,1,-3561,840,0,3561,1,1

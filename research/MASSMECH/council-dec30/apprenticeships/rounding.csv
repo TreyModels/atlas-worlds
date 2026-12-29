@@ -1,0 +1,4 @@
+sample,margin,N_low,N_high,R_low,R_high,lost_low,lost_high,share_low,share_high,assigned_diff_low,assigned_diff_high
+DE no alternative,2,30166,30230,27853,27917,2249,2377,0.9213695,0.925445866,39140,39268
+DE all searching,2,69076,69140,50722,50786,18290,18418,0.733612959,0.735219179,230,358
+AT available,0,9349,9349,6055,6055,3294,3294,0.647662852,0.647662852,-402,-402

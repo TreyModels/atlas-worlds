@@ -1,0 +1,55 @@
+sample,rule,academic,residence,count,names
+all,raw,down,down,20,Chile | Estonia | Finland | France | Korea | Portugal | Sweden | Baku (Azerbaijan) | Bulgaria | Georgia | Indonesia | Jordan | Kazakhstan | Malta | Morocco | Philippines | Thailand | United Arab Emirates | Uruguay | Viet Nam
+all,raw,down,up,18,Australia* | Canada* | Colombia | Czech Republic | Ireland* | Italy | Netherlands* | New Zealand* | Slovak Republic | Türkiye | United Kingdom* | United States* | Albania | Argentina | North Macedonia | Peru | Romania | Chinese Taipei
+all,raw,down,tie,0,
+all,raw,up,down,20,Austria | Belgium | Denmark* | Greece | Israel | Mexico | Poland | Slovenia | Spain | Switzerland | Brazil | Brunei Darussalam | Cyprus | Dominican Republic | Moldova | Montenegro | Qatar | Saudi Arabia | Serbia | Singapore
+all,raw,up,up,11,Costa Rica | Germany | Hungary | Iceland | Latvia* | Lithuania | Norway | Croatia | Kosovo | Malaysia | Panama*
+all,raw,up,tie,0,
+all,raw,tie,down,0,
+all,raw,tie,up,0,
+all,raw,tie,tie,0,
+all,pointwise,down,down,2,Chile | Baku (Azerbaijan)
+all,pointwise,down,up,2,Türkiye | North Macedonia
+all,pointwise,down,uncertain,5,Portugal | Slovak Republic | Malta | Peru | Viet Nam
+all,pointwise,up,down,7,Poland | Slovenia | Brunei Darussalam | Cyprus | Montenegro | Qatar | Singapore
+all,pointwise,up,up,2,Iceland | Latvia*
+all,pointwise,up,uncertain,3,Germany | Dominican Republic | Saudi Arabia
+all,pointwise,uncertain,down,5,Denmark* | France | Greece | Spain | Brazil
+all,pointwise,uncertain,up,2,Norway | Panama*
+all,pointwise,uncertain,uncertain,41,Australia* | Austria | Belgium | Canada* | Colombia | Costa Rica | Czech Republic | Estonia | Finland | Hungary | Ireland* | Israel | Italy | Korea | Lithuania | Mexico | Netherlands* | New Zealand* | Sweden | Switzerland | United Kingdom* | United States* | Albania | Argentina | Bulgaria | Croatia | Georgia | Indonesia | Jordan | Kazakhstan | Kosovo | Malaysia | Moldova | Morocco | Philippines | Romania | Serbia | Chinese Taipei | Thailand | United Arab Emirates | Uruguay
+all,simultaneous,down,down,0,
+all,simultaneous,down,up,2,Türkiye | North Macedonia
+all,simultaneous,down,uncertain,2,Baku (Azerbaijan) | Malta
+all,simultaneous,up,down,6,Poland | Brunei Darussalam | Cyprus | Montenegro | Qatar | Singapore
+all,simultaneous,up,up,1,Iceland
+all,simultaneous,up,uncertain,2,Latvia* | Slovenia
+all,simultaneous,uncertain,down,2,France | Spain
+all,simultaneous,uncertain,up,0,
+all,simultaneous,uncertain,uncertain,54,Australia* | Austria | Belgium | Canada* | Chile | Colombia | Costa Rica | Czech Republic | Denmark* | Estonia | Finland | Germany | Greece | Hungary | Ireland* | Israel | Italy | Korea | Lithuania | Mexico | Netherlands* | New Zealand* | Norway | Portugal | Slovak Republic | Sweden | Switzerland | United Kingdom* | United States* | Albania | Argentina | Brazil | Bulgaria | Croatia | Dominican Republic | Georgia | Indonesia | Jordan | Kazakhstan | Kosovo | Malaysia | Moldova | Morocco | Panama* | Peru | Philippines | Romania | Saudi Arabia | Serbia | Chinese Taipei | Thailand | United Arab Emirates | Uruguay | Viet Nam
+no_star_or_Ukraine,raw,down,down,20,Chile | Estonia | Finland | France | Korea | Portugal | Sweden | Baku (Azerbaijan) | Bulgaria | Georgia | Indonesia | Jordan | Kazakhstan | Malta | Morocco | Philippines | Thailand | United Arab Emirates | Uruguay | Viet Nam
+no_star_or_Ukraine,raw,down,up,11,Colombia | Czech Republic | Italy | Slovak Republic | Türkiye | Albania | Argentina | North Macedonia | Peru | Romania | Chinese Taipei
+no_star_or_Ukraine,raw,down,tie,0,
+no_star_or_Ukraine,raw,up,down,19,Austria | Belgium | Greece | Israel | Mexico | Poland | Slovenia | Spain | Switzerland | Brazil | Brunei Darussalam | Cyprus | Dominican Republic | Moldova | Montenegro | Qatar | Saudi Arabia | Serbia | Singapore
+no_star_or_Ukraine,raw,up,up,9,Costa Rica | Germany | Hungary | Iceland | Lithuania | Norway | Croatia | Kosovo | Malaysia
+no_star_or_Ukraine,raw,up,tie,0,
+no_star_or_Ukraine,raw,tie,down,0,
+no_star_or_Ukraine,raw,tie,up,0,
+no_star_or_Ukraine,raw,tie,tie,0,
+no_star_or_Ukraine,pointwise,down,down,2,Chile | Baku (Azerbaijan)
+no_star_or_Ukraine,pointwise,down,up,2,Türkiye | North Macedonia
+no_star_or_Ukraine,pointwise,down,uncertain,5,Portugal | Slovak Republic | Malta | Peru | Viet Nam
+no_star_or_Ukraine,pointwise,up,down,7,Poland | Slovenia | Brunei Darussalam | Cyprus | Montenegro | Qatar | Singapore
+no_star_or_Ukraine,pointwise,up,up,1,Iceland
+no_star_or_Ukraine,pointwise,up,uncertain,3,Germany | Dominican Republic | Saudi Arabia
+no_star_or_Ukraine,pointwise,uncertain,down,4,France | Greece | Spain | Brazil
+no_star_or_Ukraine,pointwise,uncertain,up,1,Norway
+no_star_or_Ukraine,pointwise,uncertain,uncertain,34,Austria | Belgium | Colombia | Costa Rica | Czech Republic | Estonia | Finland | Hungary | Israel | Italy | Korea | Lithuania | Mexico | Sweden | Switzerland | Albania | Argentina | Bulgaria | Croatia | Georgia | Indonesia | Jordan | Kazakhstan | Kosovo | Malaysia | Moldova | Morocco | Philippines | Romania | Serbia | Chinese Taipei | Thailand | United Arab Emirates | Uruguay
+no_star_or_Ukraine,simultaneous,down,down,0,
+no_star_or_Ukraine,simultaneous,down,up,2,Türkiye | North Macedonia
+no_star_or_Ukraine,simultaneous,down,uncertain,2,Baku (Azerbaijan) | Malta
+no_star_or_Ukraine,simultaneous,up,down,6,Poland | Brunei Darussalam | Cyprus | Montenegro | Qatar | Singapore
+no_star_or_Ukraine,simultaneous,up,up,1,Iceland
+no_star_or_Ukraine,simultaneous,up,uncertain,1,Slovenia
+no_star_or_Ukraine,simultaneous,uncertain,down,2,France | Spain
+no_star_or_Ukraine,simultaneous,uncertain,up,0,
+no_star_or_Ukraine,simultaneous,uncertain,uncertain,45,Austria | Belgium | Chile | Colombia | Costa Rica | Czech Republic | Estonia | Finland | Germany | Greece | Hungary | Israel | Italy | Korea | Lithuania | Mexico | Norway | Portugal | Slovak Republic | Sweden | Switzerland | Albania | Argentina | Brazil | Bulgaria | Croatia | Dominican Republic | Georgia | Indonesia | Jordan | Kazakhstan | Kosovo | Malaysia | Moldova | Morocco | Peru | Philippines | Romania | Saudi Arabia | Serbia | Chinese Taipei | Thailand | United Arab Emirates | Uruguay | Viet Nam
