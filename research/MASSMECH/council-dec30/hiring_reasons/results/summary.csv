@@ -1,0 +1,7 @@
+sample,omission_pct,systems,both_forced,adequate_only_forced,recruit_only_forced,neither_forced,exclusive_possible
+main,0,26,18,25,1,8,8
+main,10,26,16,18,1,6,10
+main,30,26,9,7,0,0,17
+include_break,0,27,19,26,1,8,8
+include_break,10,27,17,19,1,6,10
+include_break,30,27,9,7,0,0,18

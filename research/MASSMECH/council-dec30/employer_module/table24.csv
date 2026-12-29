@@ -1,0 +1,3 @@
+model,outcome,predictor,ols,p_printed,p_bound,r_squared,observations,source
+1,any_gap,training_offered,0.124,0.000,<0.001,0.045,31372,https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/understanding-skill-gaps-in-firms_c8331908/b388d1da-en.pdf#page=43
+2,pronounced_gap,training_offered,-0.0657,0.000,<0.001,0.028,14398,https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/understanding-skill-gaps-in-firms_c8331908/b388d1da-en.pdf#page=43

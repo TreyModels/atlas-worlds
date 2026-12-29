@@ -1,0 +1,32 @@
+code,system,adequate,flag_a,recruit,flag_b,eligibility
+BE,Belgium,63.7,,13.5,,unflagged
+BG,Bulgaria,78.9,,77.7,,unflagged
+CZ,Czechia,53.3,,4.3,,unflagged
+DK,Denmark,70.4,,58.7,,unflagged
+DE,Germany,84.2,,33.7,,unflagged
+EE,Estonia,52.5,,25.3,,unflagged
+IE,Ireland,81.3,,61.5,u,flagged
+EL,Greece,74.8,,64.3,,unflagged
+ES,Spain,79.4,,45.0,,unflagged
+FR,France,70.7,u,,u,missing
+HR,Croatia,77.9,,29.7,,unflagged
+IT,Italy,55.3,,12.9,,unflagged
+CY,Cyprus,85.0,,78.5,,unflagged
+LV,Latvia,87.9,,69.5,,unflagged
+LT,Lithuania,90.9,,83.2,,unflagged
+LU,Luxembourg,27.1,,56.0,,unflagged
+HU,Hungary,89.9,,57.8,,unflagged
+MT,Malta,84.7,,66.8,,unflagged
+NL,Netherlands,57.9,,31.5,,unflagged
+AT,Austria,82.8,,37.7,,unflagged
+PL,Poland,75.5,,65.3,,unflagged
+PT,Portugal,82.3,,64.3,,unflagged
+RO,Romania,84.7,,76.9,,unflagged
+SI,Slovenia,89.8,,56.0,,unflagged
+SK,Slovakia,79.1,,36.0,,unflagged
+FI,Finland,40.4,u,56.5,u,flagged
+SE,Sweden,84.6,b,52.8,b,break
+NO,Norway,88.1,,21.6,,unflagged
+UK,United Kingdom,,,,,missing
+MK,North Macedonia,34.5,,28.3,,unflagged
+RS,Serbia,62.2,,34.3,,unflagged
