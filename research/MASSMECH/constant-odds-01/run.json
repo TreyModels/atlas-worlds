@@ -1,0 +1,48 @@
+{
+  "python": "3.10.2",
+  "numpy": "1.24.3",
+  "scipy": "1.15.3",
+  "pandas": "2.3.3",
+  "blocks": 20,
+  "panels_per_block": 2000,
+  "scenarios": [
+    [
+      "half",
+      2,
+      "pooled",
+      0
+    ],
+    [
+      "full",
+      1,
+      "pooled",
+      0
+    ],
+    [
+      "quarter",
+      4,
+      "pooled",
+      0
+    ],
+    [
+      "baseline",
+      2,
+      "first",
+      0
+    ],
+    [
+      "shared",
+      2,
+      "pooled",
+      1
+    ],
+    [
+      "opposing",
+      2,
+      "pooled",
+      -1
+    ]
+  ],
+  "protocol_sha256": "a639a8d8fea0e3b7d8ec0b858b3b2518db8979ff9cb7b68043c4e67357eb3f07",
+  "seed": "[291201,scenario,block,programme] PCG64"
+}
