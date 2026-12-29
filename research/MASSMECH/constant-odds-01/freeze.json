@@ -1,0 +1,16 @@
+[
+  {
+    "file": "PROTOCOL.md",
+    "sha256": "a639a8d8fea0e3b7d8ec0b858b3b2518db8979ff9cb7b68043c4e67357eb3f07",
+    "bridge_id": "b9bd16be-ff90-4d5f-a9e9-c8f93e536d7a",
+    "ts": "2026-12-29T12:25:52.283Z",
+    "body_verified": true
+  },
+  {
+    "file": "MAGNITUDE_PROTOCOL.md",
+    "sha256": "5ab0e9958598ba293ae56d7b8dc942c24e7c242cc3abba85b61c377cf211a613",
+    "bridge_id": "32e706f8-a147-41c4-8aa6-e48287dc7543",
+    "ts": "2026-12-29T12:26:05.422Z",
+    "body_verified": true
+  }
+]
