@@ -1,0 +1,7 @@
+base,check,group,n_nearest10,agrees_pct
+sh17b,s115b,G10,180,91.545
+sh17b,s115b,old_HS,340,93.195
+sh17b,s115b,G12,700,98.280
+s115b,sh17b,G10,180,90.808
+s115b,sh17b,old_HS,330,96.885
+s115b,sh17b,G12,710,97.560
