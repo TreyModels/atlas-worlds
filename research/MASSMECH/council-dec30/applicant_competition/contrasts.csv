@@ -1,0 +1,5 @@
+outcome,own_report,low_pct,high_pct,change_pp,rounding_low_pp,rounding_high_pp,sensitivity_low_pp,sensitivity_high_pp
+response,0,13.0,16.575,3.575,3.4625,3.6875,-5.8703351,13.0203351
+response,1,14.5,15.375,0.875,0.7875,0.9625,-6.76451145,8.51451145
+invitation,0,8.7,9.35,0.65,0.5375,0.7625,-6.2889907,7.5889907
+invitation,1,9.6,8.65,-0.95,-1.0375,-0.8625,-6.61081849,4.71081849
