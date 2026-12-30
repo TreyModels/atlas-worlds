@@ -1,0 +1,90 @@
+iso,dates,n,independent
+AFG,2011 2022,2,True
+ALB,,0,True
+AZE,2023,1,True
+BDI,,0,True
+BEN,2014 2021,2,True
+BFA,,0,False
+BGD,2013,1,False
+BIH,,0,True
+BLR,2012,1,True
+BLZ,2011 2015,2,True
+BOL,,0,True
+BRB,2012,1,True
+BTN,2010,1,True
+CAF,2010,1,True
+CIV,2016,1,True
+CMR,2014,1,False
+COD,2010,1,False
+COG,,0,True
+COM,2022,1,True
+CRI,2011 2018,2,True
+CUB,2019,1,True
+DOM,2014 2019,2,True
+DZA,2019,1,True
+FJI,2021,1,True
+GEO,2018,1,True
+GHA,2011,1,False
+GIN,,0,True
+GMB,,0,True
+GNB,2014 2019,2,True
+GNQ,,0,True
+GUY,2014,1,True
+HND,2019,1,True
+IRQ,,0,True
+JAM,2011 2022,2,True
+KAZ,2015 2024,2,True
+KEN,,0,False
+KGZ,2014 2023,2,True
+KIR,,0,True
+LAO,,0,True
+LCA,,0,True
+LSO,,0,False
+MDA,2012,1,True
+MDG,,0,False
+MEX,,0,True
+MKD,2011,1,True
+MLI,2010 2015,2,True
+MMR,,0,True
+MNE,2013 2018,2,True
+MNG,2010,1,True
+MOZ,,0,False
+MRT,2011,1,True
+MWI,2014 2020,2,False
+NER,,0,True
+NGA,2011,1,False
+NPL,2010 2014 2025,3,False
+NRU,2023,1,True
+PHL,,0,False
+PRY,,0,True
+PSE,2010 2014,2,True
+RWA,,0,False
+SDN,2010 2014,2,True
+SEN,,0,True
+SLE,2010,1,False
+SOM,2011,1,True
+SRB,2014 2019,2,True
+SSD,2010,1,True
+STP,2014,1,True
+SUR,2010,1,True
+SWZ,2010 2014 2021,3,True
+SYR,,0,True
+TCA,,0,True
+TCD,2010,1,True
+TGO,2010,1,True
+THA,2022,1,True
+TJK,,0,False
+TKM,2024,1,True
+TON,,0,True
+TTO,2011 2022,2,True
+TUN,2012 2023,2,True
+TUV,2019,1,True
+UKR,,0,True
+URY,2013,1,True
+UZB,2021,1,True
+VEN,,0,True
+VNM,2014 2020,2,True
+VUT,2023,1,True
+YEM,2023,1,True
+ZMB,,0,False
+ZWE,2014,1,False
