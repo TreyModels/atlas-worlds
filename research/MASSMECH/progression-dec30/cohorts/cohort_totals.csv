@@ -1,0 +1,9 @@
+country,variant,observed,expected,difference,share_pct
+Indonesia,annual_grade_counts,387275,266436,120839,68.8
+Indonesia,retrospective_2013_grade_count,387275,501340,-114065,129.5
+Indonesia,published_new_entrants,387275,499072,-111797,128.9
+Indonesia,annual_first_year_new_entrants,387275,304642,82633,78.7
+Nepal,reconstructed_2016,109758,50894,58864,46.4
+Nepal,rounding_low,109758,51160,58598,46.6
+Nepal,rounding_high,109758,50629,59129,46.1
+Türkiye,annual_grade_counts,221943,-92132,314075,-41.5
