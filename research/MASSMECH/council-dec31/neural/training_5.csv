@@ -1,0 +1,8 @@
+split,fold,epochs,rows,features,countries,validation
+country,0,27,2838,1242,129,43
+country,1,23,2860,1246,130,43
+country,2,24,2860,1244,130,43
+country,3,15,2860,1232,130,43
+country,4,18,2838,1236,129,44
+time,0,20,2422,1126,173,43
+final,0,44,3806,1248,173,43

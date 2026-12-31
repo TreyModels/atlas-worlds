@@ -147,3 +147,6 @@ High skilled work by age,expands through,employment and job composition,council-
 Tertiary enrolment growth,coincides with lower relative,labour force participation at ages 20 to 24,council-dec31/youth-entry/exposure.csv
 Age gap in unemployment,is sensitive to source of,upper secondary completion,council-dec31/youth-entry/validation.csv
 Chinese short cycle graduates,face fewer eligible openings per graduate,central government competition,council-dec31/youth-entry/china.csv
+MASSMECH country histories,predict,primary and upper secondary pupil counts,council-dec31/neural/transfer.csv
+MASSMECH country histories,predict,wage employment share,council-dec31/neural/transfer.csv
+Tertiary expansion at ages 25 to 29,leaves direction unidentified for,high skilled work after intermediate education,council-dec31/youth-access/windows.csv
