@@ -58,3 +58,5 @@ The [plan](PLAN.md) defines the scope. The geographic tests split whole countrie
 ## Reconstructing earlier years
 
 The [backward tests](BACKCAST.md) cover three, five, ten and twenty years. The most consistent improvement was for the share of employment in agriculture.
+
+The [council review](COUNCIL.md) compares the predictions after a pause, audits the available training histories and proposes the next model.

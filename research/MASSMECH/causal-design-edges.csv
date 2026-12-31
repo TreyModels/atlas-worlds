@@ -151,3 +151,5 @@ MASSMECH country histories,predict,primary and upper secondary pupil counts,coun
 MASSMECH country histories,predict,wage employment share,council-dec31/neural/transfer.csv
 Tertiary expansion at ages 25 to 29,leaves direction unidentified for,high skilled work after intermediate education,council-dec31/youth-access/windows.csv
 Later national histories,predict earlier,agricultural employment share,council-dec31/neural/BACKCAST.md
+Upper secondary pupil growth after a pause,is better predicted by,previous three year growth than the compact network,council-dec31/neural/council_errors.csv
+Earlier enrolment histories,extend training data for,primary and tertiary forecasts,council-dec31/neural/COUNCIL.md
