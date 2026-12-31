@@ -1,0 +1,95 @@
+INDICATOR_ID,COUNTRY_ID,YEAR,TYPE,METADATA
+20070,AZE,2017,Source:Data sources,"Source: UIS Dynamic Template (mined data) based on Education, Science and Culture in Azerbaijan (https://www.stat.gov.az/menu/6/statistical_yearbooks/?lang=en)"
+SAP.3,AZE,2017,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,AZE,2017,Source:Data sources,Country's submission to UIS SFE
+20070,AZE,2018,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,AZE,2018,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,AZE,2018,Source:Data sources,Country's submission to UIS SFE
+20070,AZE,2019,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,AZE,2019,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,AZE,2019,Source:Data sources,Country's submission to UIS SFE
+20070,AZE,2020,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,AZE,2020,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,AZE,2020,Source:Data sources,Country's submission to UIS SFE
+20070,BFA,2016,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,BFA,2016,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,BFA,2016,Source:Data sources,Country's submission to UIS SFE
+20070,BFA,2017,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,BFA,2017,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,BFA,2017,Source:Data sources,Country's submission to UIS SFE
+20070,BFA,2018,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,BFA,2018,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,BFA,2018,Source:Data sources,Country's submission to UIS SFE
+20070,BFA,2019,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,BFA,2019,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,BFA,2019,Source:Data sources,Country's submission to UIS SFE
+20070,GHA,2006,Data Status:Data reporting,NA
+20070,GHA,2006,Source:Data sources,Country's submission to UIS SFE Questionnaire A
+SAP.3,GHA,2006,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,GHA,2006,Source:Data sources,Country's submission to UIS SFE
+20070,GHA,2007,Data Status:Data reporting,NA
+20070,GHA,2007,Source:Data sources,Country's submission to UIS SFE Questionnaire A
+SAP.3,GHA,2007,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,GHA,2007,Source:Data sources,Country's submission to UIS SFE
+20070,GHA,2008,Data Status:Data reporting,NA
+20070,GHA,2008,Source:Data sources,Country's submission to UIS SFE Questionnaire A
+SAP.3,GHA,2008,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,GHA,2008,Source:Data sources,Country's submission to UIS SFE
+20070,GHA,2009,Data Status:Data reporting,NA
+20070,GHA,2009,Source:Data sources,Country's submission to UIS SFE Questionnaire A
+SAP.3,GHA,2009,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,GHA,2009,Source:Data sources,Country's submission to UIS SFE
+20070,IRL,2015,Data Status:Data reporting,NA
+20070,IRL,2015,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2015,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2015,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2016,Data Status:Data reporting,NA
+20070,IRL,2016,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2016,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2016,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2017,Data Status:Data reporting,NA
+20070,IRL,2017,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2017,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2017,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2018,Data Status:Data reporting,NA
+20070,IRL,2018,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2018,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2018,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,MLT,2008,Data Status:Data reporting,NA
+20070,MLT,2008,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,MLT,2008,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,MLT,2008,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,MLT,2009,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,MLT,2009,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,MLT,2010,Data Status:Data reporting,NA
+20070,MLT,2010,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,MLT,2010,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,MLT,2010,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,MLT,2011,Data Status:Data reporting,NA
+20070,MLT,2011,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,MLT,2011,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,MLT,2011,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,MOZ,2012,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,MOZ,2012,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,MOZ,2012,Source:Data sources,Country's submission to UIS SFE
+20070,MOZ,2013,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,MOZ,2013,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,MOZ,2013,Source:Data sources,Country's submission to UIS SFE
+20070,MOZ,2014,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,MOZ,2014,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,MOZ,2014,Source:Data sources,Country's submission to UIS SFE
+20070,MOZ,2015,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey
+SAP.3,MOZ,2015,Data Status:Data reporting,POPULATION DATA: UN-DESA World Population Prospects 2024
+SAP.3,MOZ,2015,Source:Data sources,Country's submission to UIS SFE
+20070,UZB,2016,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+SAP.3,UZB,2016,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2016,Source:Data sources,Country's submission to UIS SFE
+20070,UZB,2017,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+SAP.3,UZB,2017,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2017,Source:Data sources,Country's submission to UIS SFE
+20070,UZB,2018,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+SAP.3,UZB,2018,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2018,Source:Data sources,Country's submission to UIS SFE
+20070,UZB,2019,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+SAP.3,UZB,2019,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2019,Source:Data sources,Country's submission to UIS SFE

@@ -1,0 +1,181 @@
+sample,model,x,y,n,windows
+pause,main,C,post_roll,46,93
+pause,main,C,post_age,46,93
+pause,main,C,post_excess,46,93
+pause,main,C,future,46,93
+pause,main,C,grew,46,93
+pause,calendar,C,post_roll,46,93
+pause,calendar,C,post_age,46,93
+pause,calendar,C,post_excess,46,93
+pause,calendar,C,future,46,93
+pause,calendar,C,grew,46,93
+pause,within,C,post_roll,46,93
+pause,within,C,post_age,46,93
+pause,within,C,post_excess,46,93
+pause,within,C,future,46,93
+pause,within,C,grew,46,93
+pause,pool,pool,post_roll,46,93
+pause,resident,C,post_roll,46,93
+pause,alternate,C,post_roll,46,93
+pause,lower age,lower_pool,post_roll,46,93
+pause,lower age separate,C,post_roll,46,93
+pause,one year gap,Cgap,post_roll,46,93
+pause,pool,pool,post_excess,46,93
+pause,resident,C,post_excess,46,93
+pause,alternate,C,post_excess,46,93
+pause,lower age,lower_pool,post_excess,46,93
+pause,lower age separate,C,post_excess,46,93
+pause,one year gap,Cgap,post_excess,46,93
+pause,pool,pool,future,46,93
+pause,resident,C,future,46,93
+pause,alternate,C,future,46,93
+pause,lower age,lower_pool,future,46,93
+pause,lower age separate,C,future,46,93
+pause,one year gap,Cgap,future,46,93
+pause,pool,pool,grew,46,93
+pause,resident,C,grew,46,93
+pause,alternate,C,grew,46,93
+pause,lower age,lower_pool,grew,46,93
+pause,lower age separate,C,grew,46,93
+pause,one year gap,Cgap,grew,46,93
+pause,age component,Lage,post_roll,46,93
+pause,reported dates,lower_pool,post_roll,22,40
+pause,age component,Lage,post_age,46,93
+pause,reported dates,lower_pool,post_age,22,40
+pause,lower age,lower_pool,post_age,46,93
+pause,age component,Lage,post_excess,46,93
+pause,reported dates,lower_pool,post_excess,22,40
+pause,age component,Lage,future,46,93
+pause,reported dates,lower_pool,future,22,40
+pause,reverse,change,Cpost,46,93
+pause,reverse prior,before,Cpost,46,93
+pause,placebo,C,before,32,54
+pause,verified,C,post_roll,21,46
+pause,verified,C,future,21,46
+pause,verified,C,post_excess,21,46
+pause,clean,C,post_roll,26,54
+pause,clean,C,future,26,54
+pause,clean,C,post_excess,26,54
+pause,first,C,post_roll,46,46
+pause,first,C,future,46,46
+pause,first,C,post_excess,46,46
+continued,main,C,post_roll,49,185
+continued,main,C,post_age,49,185
+continued,main,C,post_excess,49,185
+continued,main,C,future,49,185
+continued,main,C,grew,49,185
+continued,calendar,C,post_roll,49,185
+continued,calendar,C,post_age,49,185
+continued,calendar,C,post_excess,49,185
+continued,calendar,C,future,49,185
+continued,calendar,C,grew,49,185
+continued,within,C,post_roll,49,185
+continued,within,C,post_age,49,185
+continued,within,C,post_excess,49,185
+continued,within,C,future,49,185
+continued,within,C,grew,49,185
+continued,pool,pool,post_roll,49,185
+continued,resident,C,post_roll,49,185
+continued,alternate,C,post_roll,49,185
+continued,lower age,lower_pool,post_roll,49,185
+continued,lower age separate,C,post_roll,49,185
+continued,one year gap,Cgap,post_roll,49,185
+continued,pool,pool,post_excess,49,185
+continued,resident,C,post_excess,49,185
+continued,alternate,C,post_excess,49,185
+continued,lower age,lower_pool,post_excess,49,185
+continued,lower age separate,C,post_excess,49,185
+continued,one year gap,Cgap,post_excess,49,185
+continued,pool,pool,future,49,185
+continued,resident,C,future,49,185
+continued,alternate,C,future,49,185
+continued,lower age,lower_pool,future,49,185
+continued,lower age separate,C,future,49,185
+continued,one year gap,Cgap,future,49,185
+continued,pool,pool,grew,49,185
+continued,resident,C,grew,49,185
+continued,alternate,C,grew,49,185
+continued,lower age,lower_pool,grew,49,185
+continued,lower age separate,C,grew,49,185
+continued,one year gap,Cgap,grew,49,185
+continued,age component,Lage,post_roll,49,185
+continued,reported dates,lower_pool,post_roll,20,69
+continued,age component,Lage,post_age,49,185
+continued,reported dates,lower_pool,post_age,20,69
+continued,lower age,lower_pool,post_age,49,185
+continued,age component,Lage,post_excess,49,185
+continued,reported dates,lower_pool,post_excess,20,69
+continued,age component,Lage,future,49,185
+continued,reported dates,lower_pool,future,20,69
+continued,reverse,change,Cpost,49,185
+continued,reverse prior,before,Cpost,49,185
+continued,placebo,C,before,36,105
+continued,verified,C,post_roll,19,71
+continued,verified,C,future,19,71
+continued,verified,C,post_excess,19,71
+continued,clean,C,post_roll,27,110
+continued,clean,C,future,27,110
+continued,clean,C,post_excess,27,110
+continued,first,C,post_roll,49,49
+continued,first,C,future,49,49
+continued,first,C,post_excess,49,49
+all,main,C,post_roll,58,278
+all,main,C,post_age,58,278
+all,main,C,post_excess,58,278
+all,main,C,future,58,278
+all,main,C,grew,58,278
+all,calendar,C,post_roll,58,278
+all,calendar,C,post_age,58,278
+all,calendar,C,post_excess,58,278
+all,calendar,C,future,58,278
+all,calendar,C,grew,58,278
+all,within,C,post_roll,58,278
+all,within,C,post_age,58,278
+all,within,C,post_excess,58,278
+all,within,C,future,58,278
+all,within,C,grew,58,278
+all,pool,pool,post_roll,58,278
+all,resident,C,post_roll,58,278
+all,alternate,C,post_roll,58,278
+all,lower age,lower_pool,post_roll,58,278
+all,lower age separate,C,post_roll,58,278
+all,one year gap,Cgap,post_roll,58,278
+all,pool,pool,post_excess,58,278
+all,resident,C,post_excess,58,278
+all,alternate,C,post_excess,58,278
+all,lower age,lower_pool,post_excess,58,278
+all,lower age separate,C,post_excess,58,278
+all,one year gap,Cgap,post_excess,58,278
+all,pool,pool,future,58,278
+all,resident,C,future,58,278
+all,alternate,C,future,58,278
+all,lower age,lower_pool,future,58,278
+all,lower age separate,C,future,58,278
+all,one year gap,Cgap,future,58,278
+all,pool,pool,grew,58,278
+all,resident,C,grew,58,278
+all,alternate,C,grew,58,278
+all,lower age,lower_pool,grew,58,278
+all,lower age separate,C,grew,58,278
+all,one year gap,Cgap,grew,58,278
+all,age component,Lage,post_roll,58,278
+all,reported dates,lower_pool,post_roll,29,109
+all,age component,Lage,post_age,58,278
+all,reported dates,lower_pool,post_age,29,109
+all,lower age,lower_pool,post_age,58,278
+all,age component,Lage,post_excess,58,278
+all,reported dates,lower_pool,post_excess,29,109
+all,age component,Lage,future,58,278
+all,reported dates,lower_pool,future,29,109
+all,reverse,change,Cpost,58,278
+all,reverse prior,before,Cpost,58,278
+all,placebo,C,before,45,159
+all,verified,C,post_roll,23,117
+all,verified,C,future,23,117
+all,verified,C,post_excess,23,117
+all,clean,C,post_roll,32,164
+all,clean,C,future,32,164
+all,clean,C,post_excess,32,164
+all,first,C,post_roll,58,95
+all,first,C,future,58,95
+all,first,C,post_excess,58,95

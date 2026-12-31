@@ -1,0 +1,5 @@
+rule,ads,below_ads,below_apps,below_calls,meets_apps,meets_calls,unknown_apps,below_called_ads,lower,upper,both_ads,both_called,below_only,meets_only,neither
+all,137,25,42,1,476,27,2,1,0.0010121996993223456,0.20351691392241397,23,1,0,2,20
+colp,57,18,33,1,187,10,2,1,0.0014055561673740594,0.2729435996732089,17,1,0,1,15
+somcol,68,7,9,0,243,17,0,0,0.0,0.40961639722504867,6,0,0,1,5
+hsg,12,0,0,0,46,0,0,0,,,0,0,0,0,0

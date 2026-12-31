@@ -1,0 +1,5 @@
+# Reporting sensitivity
+
+A comparison of extreme first differences flagged FSM before the fiscal event. The primary roll was 14,173 in 2016 against 37 reported teachers, then 13,854 against 642 in 2017. The implied change is hard to reconcile with an unchanged reporting scope. Retain the full sample. As a separate sensitivity, exclude windows containing fewer than 3 or more than 100 pupils per teacher in any of the five years, at all levels, and reapply the annual overlap condition. These are rough checks for suspect observations, not assertions that all other observations are correct. Recompute the Holm corrections including this sensitivity.
+
+Report raw counts of periods in which teacher stock rose, and in which the stock was higher both during and after the year of a fall or stable receipts. Also report growth in the year preceding and subsequent to the focal year separately. Conditional on a prior rise, count the number in which the stock kept rising in both remaining years. These raw counts are for description only.

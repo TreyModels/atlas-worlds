@@ -1,0 +1,80 @@
+INDICATOR_ID,COUNTRY_ID,YEAR,TYPE,METADATA
+20064,IRL,2015,Data Status:Data reporting,NA
+20064,IRL,2015,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20064,IRL,2016,Data Status:Data reporting,NA
+20064,IRL,2016,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20064,IRL,2017,Data Status:Data reporting,NA
+20064,IRL,2017,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20064,IRL,2018,Data Status:Data reporting,NA
+20064,IRL,2018,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20064,IRL,2019,Data Status:Data reporting,NA
+20064,IRL,2019,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20064,IRL,2020,Data Status:Data reporting,NA
+20064,IRL,2020,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20064,UZB,2015,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20064,UZB,2016,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20064,UZB,2017,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20064,UZB,2018,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20064,UZB,2019,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20064,UZB,2020,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20070,IRL,2015,Data Status:Data reporting,NA
+20070,IRL,2015,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2016,Data Status:Data reporting,NA
+20070,IRL,2016,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2017,Data Status:Data reporting,NA
+20070,IRL,2017,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2018,Data Status:Data reporting,NA
+20070,IRL,2018,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2019,Data Status:Data reporting,NA
+20070,IRL,2019,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,IRL,2020,Data Status:Data reporting,NA
+20070,IRL,2020,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+20070,UZB,2015,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20070,UZB,2016,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20070,UZB,2017,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20070,UZB,2018,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20070,UZB,2019,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+20070,UZB,2020,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+NERT.3.CP,IRL,2015,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+NERT.3.CP,IRL,2015,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+NERT.3.CP,IRL,2016,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+NERT.3.CP,IRL,2016,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+NERT.3.CP,IRL,2017,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+NERT.3.CP,IRL,2017,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+NERT.3.CP,IRL,2018,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+NERT.3.CP,IRL,2018,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+NERT.3.CP,IRL,2019,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+NERT.3.CP,IRL,2019,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+NERT.3.CP,IRL,2020,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+NERT.3.CP,IRL,2020,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+NERT.3.CP,UZB,2015,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+NERT.3.CP,UZB,2016,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+NERT.3.CP,UZB,2017,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+NERT.3.CP,UZB,2018,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+NERT.3.CP,UZB,2019,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+NERT.3.CP,UZB,2019,Source:Data sources,Country's submission to UIS SFE Questionnaires A and C
+NERT.3.CP,UZB,2020,Source:Data sources,Source: UIS Dynamic template based on UIS Education Survey (https://siat.stat.uz/)
+SAP.3,IRL,2015,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2015,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2016,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2016,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2017,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2017,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2018,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2018,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2019,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2019,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,IRL,2020,Data Status:Data reporting,"POPULATION DATA: Eurostat, Population and Demography Database"
+SAP.3,IRL,2020,Source:Data sources,Country's submission to UNESCO OECD Eurostat (UOE) joint data collection
+SAP.3,UZB,2015,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2015,Source:Data sources,Country's submission to UIS SFE
+SAP.3,UZB,2016,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2016,Source:Data sources,Country's submission to UIS SFE
+SAP.3,UZB,2017,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2017,Source:Data sources,Country's submission to UIS SFE
+SAP.3,UZB,2018,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2018,Source:Data sources,Country's submission to UIS SFE
+SAP.3,UZB,2019,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2019,Source:Data sources,Country's submission to UIS SFE
+SAP.3,UZB,2020,Data Status:Data reporting,POPULATION DATA: National population estimates provided in UIS DEM optional module
+SAP.3,UZB,2020,Source:Data sources,Country's submission to UIS SFE

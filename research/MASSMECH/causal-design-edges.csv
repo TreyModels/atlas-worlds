@@ -87,3 +87,10 @@ Subic vacancies,matched employer and title,experience and college requirements,c
 Brazil second secondary schools,compared in state and year,first-year and later grades,council-dec31/brazil/README.md
 Brazil second secondary schools,associated with,reported rooms and staff,council-dec31/brazil-capacity/README.md
 Brazil second secondary schools,geographic sensitivity,nearby enrolment,council-dec31/spillovers/README.md
+upper-secondary pauses,cohort and completion forecasts,upper-secondary enrolment,council-dec31/feeders/README.md
+upper-secondary pauses,coverage and influence checks,age population and enrolment,council-dec31/coverage/README.md
+official school structure,distinguishes transfers from exit age changes,secondary school enrolment,council-dec31/boundaries/README.md
+upper-secondary pauses,compared on common dates,participation anywhere,council-dec31/age-attendance/README.md
+participation anywhere,release and survey checks,upper-secondary age population,council-dec31/age-review/README.md
+national tax receipts,compared with payroll and staff changes,education spending and teacher stocks,council-dec31/finance/README.md
+advertised degree minimum,compared with callbacks,Boston and Chicago applications,council-dec31/gate/README.md

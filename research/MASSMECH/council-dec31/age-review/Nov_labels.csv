@@ -1,0 +1,17 @@
+INDICATOR_ID,INDICATOR_LABEL_EN
+20070,"Enrolment in upper secondary education, both sexes (number)"
+299905,Official entrance age to primary education (years)
+999975,Official entrance age to lower secondary education (years)
+999976,Theoretical duration of lower secondary education (years)
+999977,Official entrance age to upper secondary education (years)
+999978,Theoretical duration of upper secondary education (years)
+GER.3,"Gross enrolment ratio, upper secondary, both sexes (%)"
+NERT.1.CP,"Total net enrolment rate, primary, both sexes (%)"
+NERT.2.CP,"Total net enrolment rate, lower secondary, both sexes (%)"
+NERT.3.CP,"Total net enrolment rate, upper secondary, both sexes (%)"
+OFST.1.CP,"Out-of-school children of primary school age, both sexes (number)"
+OFST.2.CP,"Out-of-school adolescents of lower secondary school age, both sexes (number)"
+OFST.3.CP,"Out-of-school youth of upper secondary school age, both sexes (number)"
+SAP.1,"School age population, primary education, both sexes (number)"
+SAP.2,"School age population, lower secondary education, both sexes (number)"
+SAP.3,"School age population, upper secondary education, both sexes (number)"

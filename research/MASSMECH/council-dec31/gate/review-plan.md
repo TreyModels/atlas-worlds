@@ -1,0 +1,5 @@
+# Review of the main contrast
+
+A single Boston manager vacancy supplies a 100-point gap to the occupation-adjusted comparison. Independently check the ad-level collapse in SQLite, document the full city/role distribution, and recompute the role-adjusted contrast after limiting both groups to cells with at least five and ten control ads. Show the effect of removing each supported cell in turn. These are exploratory support diagnostics. The amount of leverage identifies why city and occupation adjustment can change a comparison. Preserve the original unadjusted and full-sample checks.
+
+Separately inspect the one below-minimum callback for an explicit four-year requirement and its same-ad peer group. Publish only aggregate information. Check whether both résumé quality groups were represented and whether the ad also called a degree holder. The data record callbacks and broad schooling categories, not full employer rationales or proof of degrees. Count how many ads had no possible comparison even after restricting the sample to actual applicants reporting some education.

@@ -1,0 +1,72 @@
+year
+2009    24
+2010    31
+2011    35
+2012    37
+2013    39
+2014    37
+2015    42
+2016    41
+2017    47
+2018    45
+2019    41
+2020    39
+2021    37
+2022    29
+dtype: int64
+code                     524
+year                     524
+b_total_expend           524
+b_educ                   524
+b_wages_educ             500
+b_basic_wages_educ       372
+b_capex_educ             487
+b_wages_prim_educ        308
+b_wages_sec_educ         290
+b_wages_prim_sec_educ    352
+b_wages_tert_educ        328
+b_prim_educ              331
+b_sec_educ               322
+b_health                 524
+b_wages_health           488
+b_capex_health           490
+deflator_wdi             524
+gdp_current_lcu_wdi      524
+gdp_constant_lcu_wdi     524
+b_subnat_spend_educ      215
+gdp_pc                   510
+population               510
+tax_share                388
+primary_teachers         374
+lower_teachers           243
+upper_teachers           238
+primary_pupils           389
+lower_pupils             355
+upper_pupils             320
+primary_age              510
+lower_age                510
+upper_age                510
+50
+b_wages_educ positive 500 zero 0 systems 50
+b_basic_wages_educ positive 370 zero 2 systems 35
+b_capex_educ positive 476 zero 11 systems 49
+b_wages_prim_educ positive 307 zero 1 systems 35
+b_wages_sec_educ positive 284 zero 6 systems 33
+b_wages_health positive 488 zero 0 systems 49
+valid nested wages 491 health wages 488
+year availability       b_wages_educ  b_wages_health  tax_share
+year
+2009            23              23         14
+2010            30              30         18
+2011            34              33         24
+2012            36              35         27
+2013            37              36         30
+2014            35              34         29
+2015            40              39         33
+2016            39              38         31
+2017            45              44         38
+2018            43              42         35
+2019            39              38         32
+2020            37              36         32
+2021            35              34         26
+2022            27              26         19

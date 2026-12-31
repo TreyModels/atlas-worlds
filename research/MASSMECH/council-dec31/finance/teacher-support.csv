@@ -1,0 +1,25 @@
+"sample","windows","countries","fall","controls","fall_systems","control_systems"
+"primary baseline",223,70,124,99,60,46
+"primary adjusted",223,70,124,99,60,46
+"primary stable",219,69,120,99,59,46
+"primary before2020",174,64,87,87,49,43
+"primary total",181,66,102,79,53,44
+"primary prior_direction",149,58,91,58,49,31
+"primary reporting",221,68,122,99,58,46
+"primary within",159,36,82,77,36,36
+"lower baseline",75,36,43,32,27,20
+"lower adjusted",75,36,43,32,27,20
+"lower stable",74,35,42,32,26,20
+"lower before2020",46,26,20,26,15,17
+"lower total",62,32,39,23,25,16
+"lower prior_direction",34,25,16,18,16,14
+"lower reporting",75,36,43,32,27,20
+"lower within",28,10,14,14,10,9
+"upper baseline",72,32,37,35,22,21
+"upper adjusted",72,32,37,35,22,21
+"upper stable",68,30,34,34,20,21
+"upper before2020",50,25,20,30,13,19
+"upper total",58,28,35,23,22,14
+"upper prior_direction",28,21,18,10,14,8
+"upper reporting",71,32,36,35,22,21
+"upper within",27,11,15,12,10,8

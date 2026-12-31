@@ -21,3 +21,15 @@ In Brazil the addition of a second public secondary school coincided with a larg
 The [compulsory schooling comparison](policy/README.md) distinguishes which stage an extension actually reached. The [vacancy study](institutions/README.md) tests whether employers added an experience requirement when they relaxed a college requirement.
 
 Start with the study notes for data sources, dates, definitions and replication. The Brazil scripts use a local copy of the authors' archive. The geographic check additionally requires a public table of locations. No underlying municipal records are included.
+
+## What counts as expansion?
+
+In the [full sample of upper-secondary pauses](coverage/README.md), pupil numbers grew by 5.89 log points across 98 systems. The [change in the size of the next generation](feeders/README.md) helps predict future enrolment. Changes in lower-secondary completion added little. The [grade boundary check](boundaries/README.md) distinguishes a reassignment of pupils from an additional year. None of the 197 upper-secondary pauses was followed by a change in the boundary.
+
+In the [common sample of 58 systems](age-attendance/README.md), the gross ratio rose by 4.19 points. The proportion of young people of upper-secondary age enrolled **anywhere** rose 1.71 points. Removing six unusually large changes reduced the difference between these gains from 2.48 to 0.63. A [second release and survey comparison](age-review/README.md) confirms the administrative result. The survey evidence has little coverage where participation was low.
+
+## Which constraints held?
+
+In [education accounts and teacher stocks](finance/README.md), hiring often continued through a tax decline. Total government spending per resident also grew on average. The national measures cannot establish which schools hired or whether the education payroll was protected.
+
+The [correspondence experiment](gate/README.md) gives one documented case where an employer called an applicant whose résumé indicated less schooling than the advertised minimum. The original experiment randomized names. Educational backgrounds were part of the résumé profiles. Only 18 of the 57 ads with a four-year requirement received any applications indicating less schooling.
