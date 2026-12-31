@@ -1,0 +1,7 @@
+spec,comparison,n_rounded,psus,diff_pp,low,high
+demographic_and_province,junior_secondary_minus_primary_or_less,5540,174,13.77,8.86,18.68
+demographic_and_province,upper_secondary_minus_junior_secondary,5540,174,19.16,14.11,24.21
+demographic_and_province,tertiary_minus_upper_secondary,5540,174,12.54,8.16,16.93
+plus_two_digit_occupation,junior_secondary_minus_primary_or_less,5540,174,12.43,7.81,17.05
+plus_two_digit_occupation,upper_secondary_minus_junior_secondary,5540,174,16.73,11.68,21.79
+plus_two_digit_occupation,tertiary_minus_upper_secondary,5540,174,11.45,7.20,15.69

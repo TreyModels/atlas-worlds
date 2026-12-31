@@ -1,0 +1,11 @@
+year,junior_graduates,ordinary_entrants,vocational_bulletin,technical_entrants,technical_scope,moe_source,technical_source
+2015,1417.59,796.61,601.25,121.43,included,https://www.moe.gov.cn/srcsite/A03/s180/moe_633/201607/t20160706_270976.html,MoE
+2016,1423.87,802.92,593.34,127.20,included,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/201707/t20170710_309042.html,MoE
+2017,1397.47,800.05,582.43,130.91,included,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/201807/t20180719_343508.html,MoE
+2018,1367.77,792.71,557.05,128.55,included,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/201907/t20190724_392041.html,MoE
+2019,1454.09,839.49,600.37,142.95,included,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202005/t20200520_456751.html,MoE
+2020,1535.29,876.44,644.66,160.05,included,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202108/t20210827_555004.html,MoE 2021 same-scope bridge
+2021,1587.15,904.95,488.99,167.2,excluded,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202209/t20220914_660850.html,https://www.gov.cn/xinwen/2022-06/07/5694419/files/92476f85ea1748f3816775658bbd554f.pdf#page=8
+2022,1623.92,947.54,484.78,166.0,excluded,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202307/t20230705_1067278.html,https://www.mohrss.gov.cn/SYrlzyhshbzb/zwgk/szrs/tjgb/202306/W020230620362129217161.pdf#page=8
+2023,1623.58,967.80,454.04,162.5,excluded,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202410/t20241024_1159002.html,https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/ghtj/tj/ndtj/202406/W020240617617024381518.pdf#page=8
+2024,1698.24,1036.20,418.33,157.2,excluded,https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202506/t20250611_1193760.html,https://www.mohrss.gov.cn/SYrlzyhshbzb/zwgk/szrs/tjgb/202506/W020250616518526345602.pdf

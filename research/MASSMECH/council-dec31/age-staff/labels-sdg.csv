@@ -1,0 +1,10 @@
+INDICATOR_ID,INDICATOR_LABEL_EN
+PTRHC.1,"Pupil-teacher ratio, headcount, primary education"
+PTRHC.2,"Pupil-teacher ratio, headcount, lower secondary education"
+PTRHC.3,"Pupil-teacher ratio, headcount, upper secondary education"
+QUTPIS6.1,"Percentage of teachers in primary education with at least the minimum academic qualification required (ISCED level 6), both sexes (%)"
+QUTPIS6.2,"Percentage of teachers in lower secondary education with at least the minimum academic qualification required (ISCED level 6), both sexes (%)"
+QUTPIS6.3,"Percentage of teachers in upper secondary education with at least the minimum academic qualification required (ISCED level 6), both sexes (%)"
+TRTP.1,"Percentage of teachers in primary education with national minimum required professional qualification, both sexes (%)"
+TRTP.2,"Percentage of teachers in lower secondary education with national minimum required professional qualification, both sexes (%)"
+TRTP.3,"Percentage of teachers in upper secondary education with national minimum required professional qualification, both sexes (%)"

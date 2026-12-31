@@ -1,0 +1,10 @@
+sector,direction,cells,openings0,openings1,same_major,same_major_no_punctuation,same_experience,same_project,same_politics,same_note,same_degree,same_openings
+all,higher,10,10,13,0,0,7,8,9,2,2,7
+all,lower,3,7,5,0,0,3,3,2,0,2,1
+all,ba_up,8,8,10,0,0,6,6,8,1,0,6
+tax,higher,8,8,10,0,0,6,6,8,1,0,6
+tax,lower,0,0,0,0,0,0,0,0,0,0,0
+tax,ba_up,8,8,10,0,0,6,6,8,1,0,6
+other,higher,2,2,3,0,0,1,2,1,1,2,1
+other,lower,3,7,5,0,0,3,3,2,0,2,1
+other,ba_up,0,0,0,0,0,0,0,0,0,0,0

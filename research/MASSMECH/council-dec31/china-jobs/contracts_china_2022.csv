@@ -1,0 +1,9 @@
+residence,education,n_rounded,signed_contract_pct
+rural,primary_or_less,550,31.23
+rural,junior_secondary,760,43.76
+rural,upper_secondary,260,69.66
+rural,tertiary,400,85.48
+urban,primary_or_less,390,37.49
+urban,junior_secondary,920,53.61
+urban,upper_secondary,650,72.22
+urban,tertiary,1620,84.34

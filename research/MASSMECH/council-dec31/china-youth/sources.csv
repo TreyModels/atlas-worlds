@@ -1,0 +1,12 @@
+interval,coverage,source,description
+2018-01 through 2022-03,16-24,https://www.gotohui.com/gongzi/show-281501,NBS monthly series archived by 聚汇数据
+2018-01 through 2022-03,25-59,https://www.gotohui.com/gongzi/show-281502,NBS monthly series archived by 聚汇数据
+2022-04 through 2023-06,16-24 and 25-59,https://www.stats.gov.cn/,See nbs.csv for direct NBS releases by month
+2023-07 through 2023-11,age groups,https://www.stats.gov.cn/sj/sjjd/202308/t20230815_1942020.html,Publication suspended
+2023-12 onwards,age groups,https://www.stats.gov.cn/sj/zxfb/202401/t20240117_1946641.html,Students excluded from age-specific labor-force rates
+2023-12 onwards,definition,https://www.stats.gov.cn/hd/lyzx/zxgk/202406/t20240619_1955075.html,Overall urban series still counts students meeting labor-force definitions
+2023-12,all revised groups,https://www.stats.gov.cn/sj/zxfb/202401/t20240117_1946624.html,NBS official release
+2024-01 through 2024-12,all revised groups,https://pdf.dfcfw.com/pdf/H3_AP202503261647793566_1.pdf#page=20,iResearch report p. 20 reproduces NBS rates
+2024-03 through 2026-09,all revised groups,https://dashboard.laodongqushi.com/datasets/unemployment/youth_unemployment_monthly/,China Labor Data dashboard transcription from NBS or reporting
+2026-10,all revised groups,https://www.cls.cn/detail/2537681,NBS figures in contemporaneous reporting
+2026-11,all revised groups,https://www.cls.cn/detail/2565103,NBS figures in contemporaneous reporting
