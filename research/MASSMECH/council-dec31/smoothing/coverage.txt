@@ -1,0 +1,17 @@
+Total annual records and systems 1664 153
+valid 2 all, tax, budget, both, tax+stable, tax+growth, general+tax: 856 111 168 29 16 54 32
+both systems 22 budget only with missing tax 60
+strict overlap both 15
+both countries {'AGO': 3, 'TTO': 2, 'BWA': 2, 'COD': 2, 'ECU': 2, 'ETH': 2, 'MLI': 1, 'TLS': 1, 'SWZ': 1, 'SLB': 1, 'PNG': 1, 'MOZ': 1, 'MNG': 1, 'AFG': 1, 'LSO': 1, 'LAO': 1, 'JOR': 1, 'FJI': 1, 'CMR': 1, 'BFA': 1, 'AZE': 1, 'KIR': 1}
+unmatched tax declines 0
+valid 3 all, tax, budget, both, tax+stable, tax+growth, general+tax: 750 102 148 28 14 49 29
+valid 4 all, tax, budget, both, tax+stable, tax+growth, general+tax: 648 97 134 26 13 47 29
+valid 5 all, tax, budget, both, tax+stable, tax+growth, general+tax: 553 87 115 23 11 42 25
+valid_e 2 all, tax, budget, both, tax+stable, tax+growth, general+tax: 876 113 170 29 16 56 32
+both systems 22 budget only with missing tax 61
+strict overlap both 15
+both countries {'AGO': 3, 'TTO': 2, 'BWA': 2, 'COD': 2, 'ECU': 2, 'ETH': 2, 'MLI': 1, 'TLS': 1, 'SWZ': 1, 'SLB': 1, 'PNG': 1, 'MOZ': 1, 'MNG': 1, 'AFG': 1, 'LSO': 1, 'LAO': 1, 'JOR': 1, 'FJI': 1, 'CMR': 1, 'BFA': 1, 'AZE': 1, 'KIR': 1}
+unmatched tax declines 0
+valid_e 3 all, tax, budget, both, tax+stable, tax+growth, general+tax: 768 104 150 28 14 51 29
+valid_e 4 all, tax, budget, both, tax+stable, tax+growth, general+tax: 664 99 136 26 13 49 29
+valid_e 5 all, tax, budget, both, tax+stable, tax+growth, general+tax: 568 89 117 23 11 44 25

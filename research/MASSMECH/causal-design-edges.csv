@@ -94,3 +94,9 @@ upper-secondary pauses,compared on common dates,participation anywhere,council-d
 participation anywhere,release and survey checks,upper-secondary age population,council-dec31/age-review/README.md
 national tax receipts,compared with payroll and staff changes,education spending and teacher stocks,council-dec31/finance/README.md
 advertised degree minimum,compared with callbacks,Boston and Chicago applications,council-dec31/gate/README.md
+upper-secondary pauses,calibrated simulation of annual changes,continued growth in enrolment,council-dec31/rebound/README.md
+gross enrolment ratio,independent selection in two releases,upper-secondary pauses,council-dec31/vintages/README.md
+participation anywhere,matched starting conditions,expected participation gains,council-dec31/age-benchmark/README.md
+upper-secondary pauses,conditional forecasts of both rates,roll growth and age-specific participation,council-dec31/joint/README.md
+public spending reductions,relative protection of,education payroll,council-dec31/smoothing/README.md
+education payroll,compared on common dates,teacher stocks and health payroll,council-dec31/payroll-paths/README.md

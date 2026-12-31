@@ -1,0 +1,19 @@
+primary baseline (219, 42, 35, 26, 30, 20) prior (193, 41, 28, 22, 27, 18) five (140, 30, 18, 16, 18, 13)
+primary_grade1_loss (96, 25, 13, 10, 13, 9)
+lower_general_grade1_loss (112, 23, 15, 11, 15, 9)
+primary_survey (54, 13, 8, 7, 9, 6)
+secondary baseline (87, 17, 12, 10, 13, 9) prior (78, 17, 11, 10, 10, 7) five (57, 12, 6, 6, 6, 5)
+both baseline (78, 21, 11, 9, 14, 10) prior (70, 21, 10, 9, 11, 8) five (49, 13, 4, 4, 7, 6)
+lower baseline (97, 21, 14, 10, 16, 11) prior (88, 21, 13, 10, 13, 9) five (64, 15, 8, 7, 8, 6)
+upper baseline (101, 19, 17, 13, 13, 9) prior (90, 19, 14, 11, 10, 7) five (66, 13, 9, 7, 6, 5)
+all baseline (165, 41, 26, 20, 30, 23) prior (145, 40, 24, 19, 24, 19) five (101, 28, 11, 11, 17, 14)
+b_capex_educ (826, 98, 161, 78, 147, 68)
+b_capex_health (829, 99, 160, 78, 146, 69)
+b_goods_services_educ (843, 97, 166, 78, 149, 68)
+b_goods_services_health (853, 99, 167, 79, 150, 69)
+years 1 capex eligible 813 98 cuts 155
+all valid 856
+years 2 capex eligible 705 95 cuts 137
+all valid 750
+years 3 capex eligible 605 88 cuts 108
+all valid 553

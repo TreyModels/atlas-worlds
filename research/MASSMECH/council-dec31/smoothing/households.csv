@@ -1,0 +1,16 @@
+stage,group,intervals,systems,government_up,government_cut,systems_cut,household_up,household_up_cut,replacement,total_up
+primary,fall,9,6,7,2,2,2,0,0,5
+primary,growth,89,21,68,21,11,63,13,2,47
+primary,mild,6,6,5,1,1,2,0,0,4
+primary,missing,1,1,1,0,0,0,0,0,0
+primary,stable,12,8,10,2,1,8,1,0,8
+secondary,fall,9,6,4,5,4,4,2,0,4
+secondary,growth,89,21,60,29,12,61,17,3,49
+secondary,mild,6,6,4,2,2,2,1,0,4
+secondary,missing,1,1,1,0,0,1,0,0,0
+secondary,stable,12,8,7,5,4,4,0,0,8
+tertiary,fall,9,6,7,2,2,5,1,1,6
+tertiary,growth,89,21,54,35,14,46,18,6,57
+tertiary,mild,6,6,4,2,2,3,2,1,5
+tertiary,missing,1,1,1,0,0,0,0,0,0
+tertiary,stable,12,8,5,7,4,10,7,1,8
