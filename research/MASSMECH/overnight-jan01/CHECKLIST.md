@@ -24,6 +24,7 @@ The school-age calendar has complete years for alignment, with gaps left empty w
 
 - [x] Share interim findings with Atlas Bridge and update the research graph.
 - [x] Match the 39,235 archived economic comparisons and 19,769 matched comparisons exactly, including all supporting tables.
+- [x] Recheck upper-secondary completion and youth unemployment, including the DHS and MICS comparison, repeated labour surveys, occupational bounds and the all-age estimates. [Cohorts](youth-cohorts.csv) · [Job access](youth-employment.csv)
 - [x] Verify all 264 adjusted comparisons of administrative employment before school expansion. [First expansions](administrative-takeoff.csv)
 - [x] Verify the 56-country regressions, including the original group boundaries and the nine main five-year coefficients in R. [Predictions](divergence-prediction.csv) · [Comparisons](divergence-comparisons.csv)
 - [x] Reconcile both economic matrices for the revised release, including the earlier intervals and correction families.

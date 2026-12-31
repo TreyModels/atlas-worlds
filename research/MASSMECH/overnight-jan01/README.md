@@ -101,6 +101,14 @@ The November calculation on the original dates had one comparison with no detect
 
 Under the longer November records, 68 eligible periods in 25 systems showed rising modelled upper-secondary completion despite weak income and employment. The survey count is still 32 of 34. The direct pupil count increased in 11 of the 15 periods with data. [Economy by release](economy-releases.csv) · [November screen](november-economy-screen.csv) · [November crosscheck](november-crosscheck.csv)
 
+## Youth unemployment and completion
+
+The longer school calendars added 45 survey pairs. For a five-point increase in youth unemployment during the relevant school years, reported upper-secondary completion rose by 1.49 points (0.87 to 2.11) in 1,072 pairs from 124 countries. The original estimate was 1.47 in 1,027 pairs. The updated Holm probability for this comparison was .000021. The modelled unemployment rate covers the whole labour market for ages 15–24. With country effects, the estimate was 1.24 points (0.45 to 2.03). Using modelled completion with country effects gave 0.24 (−0.01 to 0.49).
+
+On the 528 pairs with a common direct labour survey source across the exposure years, the estimate was 0.41 (−0.91 to 1.73). Removing the 54 pairs with completion changes outside ±10 points gave 0.61 (0.23 to 1.00) in the main sample. The separate DHS and MICS comparison retained 66 pairs from 39 countries and an estimate of 1.03 (−2.91 to 4.97). The direct survey and sensitivity intervals use the original individual tests. [Cohort estimates](youth-cohorts.csv) · [Sensitivity](youth-influence.csv) · [Direct surveys](youth-surveys.csv)
+
+The occupational bounds still cover 1,534 observations and 2,024 intervals. Adding earlier years to the all-age comparisons left the five-year estimate for upper-secondary workers at +1.58 points (−0.88 to 4.03) per ten points of tertiary enrolment growth. The age-specific comparisons use the original survey margins. [High-skilled employment](youth-employment.csv)
+
 ## Administrative jobs before upper-secondary expansion
 
 Administrative employment rose in the preceding five years in 28 of 31 low- and middle-income countries in February and 24 of 27 in November. The corresponding figures for growth faster than total employment were 21 and 18. The adjusted differences against other countries starting at similar school levels were +5.54 log points (−2.00 to +13.07) and +6.59 (−2.80 to +15.98). I reproduced all 264 adjusted comparisons across the original and two extended samples. None passed Holm correction.
