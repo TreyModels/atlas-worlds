@@ -1,0 +1,17 @@
+scope,measure,countries,windows,positive_median,all_positive,median,share
+all,gap,168,1990,168,166,8.4835,0.99675926
+all,gap25,168,1990,165,150,5.151,0.97170592
+at_least_5,gap,104,1851,104,102,8.6585,0.99476496
+at_least_5,gap25,104,1851,103,90,5.572,0.97592879
+completion_below_25,gap,51,149,51,51,5.275,1
+completion_below_25,gap25,51,149,49,44,2.963,0.93431373
+tertiary_below_10,gap,33,83,33,33,6.371,1
+tertiary_below_10,gap25,33,83,32,29,3.375,0.95833333
+wage_below_25,gap,30,67,30,30,4.82525,1
+wage_below_25,gap25,30,67,28,25,1.96225,0.90833333
+low_both,gap,27,59,27,27,6.371,1
+low_both,gap25,27,59,26,24,1.849,0.9537037
+low_both_wage,gap,13,27,13,13,3.844,1
+low_both_wage,gap25,13,27,13,11,1.3255,0.94230769
+low_income,gap,19,44,19,19,4.607,1
+low_income,gap25,19,44,18,16,1.4275,0.90789474

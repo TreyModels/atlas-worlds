@@ -138,3 +138,7 @@ Adult employment declines,coincide with,less employment among youth outside scho
 School expansion,persists under both signs of,adult employment change during growth,council-dec31/youth-triad/persistence.csv
 Initial schooling levels,interact weakly after labour structure adjustment with,youth unemployment response to adult employment,council-dec31/youth-triad/levels.csv
 China youth unemployment 2019 to 2023,rose most among,76 growing economies with complete data,council-dec31/youth-triad/china_peers.csv
+Youth unemployment gap,predates widespread schooling in,observed low completion countries,council-dec31/youth-graduates/baseline.csv
+Growth in first degree graduation,shows no consistent positive association with,youth unemployment in growing economies,council-dec31/youth-graduates/wider.csv
+China graduate waiting share,rose alongside,graduating cohort size,council-dec31/youth-graduates/waiting.csv
+Wage employment share,can rise while declining per adult,employment opportunities,council-dec31/youth-graduates/peers.csv
