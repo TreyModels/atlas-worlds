@@ -72,3 +72,4 @@ verified entering birth cohorts,predict primary rolls before and after entry,pri
 upper-secondary pauses,compare earlier during and later changes,pupils and teachers,did-fifteen/results.csv
 birth counts,six-year lag and full cohort forecasts,primary enrolment,births-roll/README.md
 upper secondary pause,first and repeated windows with overlap weights,later pupil growth,pause-overlap/README.md
+last primary class,out-of-country forecasts with zero to two years of delay,lower-secondary enrolment,pipeline-timing/README.md
