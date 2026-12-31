@@ -60,3 +60,7 @@ The [plan](PLAN.md) defines the scope. The geographic tests split whole countrie
 The [backward tests](BACKCAST.md) cover three, five, ten and twenty years. The most consistent improvement was for the share of employment in agriculture.
 
 The [council review](COUNCIL.md) compares the predictions after a pause, audits the available training histories and proposes the next model.
+
+## Historical extension and budget correction
+
+The [longer national histories](../long-history/README.md) include observations before 1998 and new fits using them. The original builder overwrote its expenditure denominator before calculating budget shares. None of the affected columns reached the original 30-observation input threshold or the 40-change outcome threshold. The original network and its backward models excluded these columns. The historical extension uses the corrected shares.

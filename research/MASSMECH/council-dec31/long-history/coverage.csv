@@ -1,0 +1,764 @@
+series,source,first,last,n,countries
+hist_maddison_gdp_pc,gdp-per-capita-maddison-project-database-2026-12-23.csv,1,2022,20593,163
+hist_life_expectancy,life-expectancy-2026-12-23.csv,1543,2023,17773,214
+hist_fertility,children-born-per-woman-2026-12-23.csv,1891,2023,16038,214
+hist_schooling_years,owid-mean-years-2026-12-23.csv,1870,2020,3418,143
+hist_mys__sex_male,average-years-of-schooling-males-vs-females-2026-12-24.csv,1990,2025,6404,191
+hist_mys__sex_female,average-years-of-schooling-males-vs-females-2026-12-24.csv,1990,2025,6404,191
+health_dtp,dtp.csv,1980,2025,8202,192
+health_measles,measles.csv,1980,2025,8079,192
+health_sanitation,sanitation.csv,2000,2024,3544,145
+health_stunting,stunting.csv,1983,2024,1118,162
+health_water,water.csv,2000,2024,3696,150
+state_v2stfisccap_osp,V-Dem historical state series,1789,2025,24622,174
+state_v2strenadm_osp,V-Dem historical state series,1789,2025,24473,174
+state_v2stcritrecadm_osp,V-Dem historical state series,1789,2025,24375,174
+state_v2clrspct_osp,V-Dem historical state series,1789,2025,25506,174
+state_v3ststatag,V-Dem historical state series,1789,2015,12905,63
+state_v3stcensus,V-Dem historical state series,1789,2015,13076,65
+state_v3ststybpub,V-Dem historical state series,1789,2015,12368,65
+state_v2x_pubcorr,V-Dem historical state series,1789,2025,25303,174
+state_v2cltrnslw_osp,V-Dem historical state series,1789,2025,25385,174
+lee_enrolment_pri,Lee-Lee historical reconstruction,1820,2010,4212,108
+lee_enrolment_sec,Lee-Lee historical reconstruction,1820,2010,4212,108
+lee_enrolment_ter,Lee-Lee historical reconstruction,1820,2010,4212,108
+lee_named_pri,Lee-Lee historical reconstruction,1820,2010,4212,108
+lee_named_sec,Lee-Lee historical reconstruction,1820,2010,4212,108
+lee_named_ter,Lee-Lee historical reconstruction,1820,2010,4212,108
+cohort_Births,births.csv,1975,2019,4950,110
+modern_urban,Original MASSMECH national panel,1998,2024,5832,216
+modern_wage_emp,Original MASSMECH national panel,1998,2024,5013,186
+modern_electricity,Original MASSMECH national panel,1998,2024,5661,215
+modern_dpt,Original MASSMECH national panel,1998,2024,5156,192
+modern_duration,Original MASSMECH national panel,1998,2024,4702,185
+modern_fertility,Original MASSMECH national panel,1998,2024,5832,216
+modern_gdp_pc,Original MASSMECH national panel,1998,2024,5188,194
+modern_population,Original MASSMECH national panel,1998,2024,5508,204
+modern_farm,Original MASSMECH national panel,1998,2024,2256,173
+modern_admin,Original MASSMECH national panel,1998,2024,1358,156
+modern_tax_share,Original MASSMECH national panel,1998,2024,3163,154
+modern_adult_lower,Original MASSMECH national panel,2000,2020,908,192
+modern_adult_upper,Original MASSMECH national panel,2000,2020,908,192
+modern_adult_tertiary,Original MASSMECH national panel,2000,2010,423,141
+modern_productivity,Original MASSMECH national panel,1998,2024,4719,176
+modern_household_gdp,Original MASSMECH national panel,1998,2024,1218,145
+modern_consumption_pc,Original MASSMECH national panel,1998,2024,4188,179
+modern_lower_pupils,Original MASSMECH national panel,1998,2024,3154,201
+modern_lower_age,Original MASSMECH national panel,1998,2024,5293,207
+modern_lower_gross,Original MASSMECH national panel,1998,2024,2941,158
+modern_lower_teachers,Original MASSMECH national panel,1998,2024,2287,174
+modern_lower_teachers_per_child,Original MASSMECH national panel,1998,2024,2162,173
+modern_lower_pupils_per_teacher,Original MASSMECH national panel,1998,2024,1541,161
+modern_lower_private,Original MASSMECH national panel,1998,2024,3127,195
+modern_lower_completion,Original MASSMECH national panel,1998,2024,4293,159
+modern_lower_survey,Original MASSMECH national panel,1998,2024,1717,170
+modern_primary_pupils,Original MASSMECH national panel,1998,2024,3524,204
+modern_primary_age,Original MASSMECH national panel,1998,2024,5347,208
+modern_primary_gross,Original MASSMECH national panel,1998,2024,3303,161
+modern_primary_teachers,Original MASSMECH national panel,1998,2024,3696,201
+modern_primary_teachers_per_child,Original MASSMECH national panel,1998,2024,3519,199
+modern_primary_pupils_per_teacher,Original MASSMECH national panel,1998,2024,2853,194
+modern_primary_private,Original MASSMECH national panel,1998,2024,3462,196
+modern_primary_completion,Original MASSMECH national panel,1998,2024,4401,163
+modern_primary_survey,Original MASSMECH national panel,1998,2024,1517,171
+modern_primary_budget,Original MASSMECH national panel,1998,2024,1912,167
+modern_primary_budget_pc,Original MASSMECH national panel,1998,2024,1912,167
+modern_primary_premium,Original MASSMECH national panel,1998,2024,800,109
+modern_tertiary_pupils,Original MASSMECH national panel,1998,2024,2495,191
+modern_tertiary_age,Original MASSMECH national panel,1998,2024,5337,208
+modern_tertiary_gross,Original MASSMECH national panel,1998,2024,2348,153
+modern_tertiary_teachers,Original MASSMECH national panel,1998,2024,2507,185
+modern_tertiary_teachers_per_child,Original MASSMECH national panel,1998,2024,2399,182
+modern_tertiary_pupils_per_teacher,Original MASSMECH national panel,1998,2024,1768,171
+modern_tertiary_private,Original MASSMECH national panel,1998,2024,2239,167
+modern_tertiary_budget,Original MASSMECH national panel,1998,2024,2076,173
+modern_tertiary_budget_pc,Original MASSMECH national panel,1998,2024,2076,173
+modern_tertiary_premium,Original MASSMECH national panel,1998,2024,1276,132
+modern_upper_pupils,Original MASSMECH national panel,1998,2024,2832,201
+modern_upper_age,Original MASSMECH national panel,1998,2024,5292,207
+modern_upper_gross,Original MASSMECH national panel,1998,2024,2625,158
+modern_upper_teachers,Original MASSMECH national panel,1998,2024,2172,177
+modern_upper_teachers_per_child,Original MASSMECH national panel,1998,2024,2047,176
+modern_upper_pupils_per_teacher,Original MASSMECH national panel,1998,2024,1410,164
+modern_upper_private,Original MASSMECH national panel,1998,2024,2851,192
+modern_upper_completion,Original MASSMECH national panel,1998,2024,4293,159
+modern_upper_survey,Original MASSMECH national panel,1998,2024,1809,178
+modern_secondary_budget,Original MASSMECH national panel,1998,2024,1924,167
+modern_secondary_budget_pc,Original MASSMECH national panel,1998,2024,1924,167
+modern_secondary_premium,Original MASSMECH national panel,1998,2024,1280,134
+modern_upper_entry_pool,Original MASSMECH national panel,1998,2024,4113,158
+modern_tertiary_entry_pool,Original MASSMECH national panel,1998,2024,4140,159
+modern_foreign_share,Original MASSMECH national panel,2009,2022,512,51
+modern_education_share,Original MASSMECH national panel,2009,2022,512,51
+modern_public_budget,Original MASSMECH national panel,2009,2022,512,51
+modern_domestic_budget,Original MASSMECH national panel,2009,2022,510,50
+modern_foreign_real,Original MASSMECH national panel,2009,2022,436,48
+modern_aid,Original MASSMECH national panel,2010,2024,2068,144
+modern_aid_net,Original MASSMECH national panel,2010,2024,1966,142
+modern_primary_repeat,Original MASSMECH national panel,1998,2024,3593,192
+modern_primary_repeater_count,Original MASSMECH national panel,1998,2024,3391,185
+modern_primary_nonrepeat,Original MASSMECH national panel,1998,2024,3593,192
+modern_primary_non_survival,Original MASSMECH national panel,1998,2023,2442,184
+modern_primary_grade1_loss,Original MASSMECH national panel,1998,2023,1663,160
+modern_primary_grade1_repeat,Original MASSMECH national panel,1998,2024,3078,190
+modern_primary_grade1_size,Original MASSMECH national panel,1998,2024,2559,174
+modern_lower_general_grade1_loss,Original MASSMECH national panel,1998,2023,1748,163
+modern_lower_general_grade1_repeat,Original MASSMECH national panel,1998,2024,2879,187
+modern_lower_general_grade1_size,Original MASSMECH national panel,1998,2024,2543,179
+modern_lower_qualified,Original MASSMECH national panel,2000,2022,443,75
+modern_primary_qualified,Original MASSMECH national panel,2000,2022,997,126
+modern_upper_qualified,Original MASSMECH national panel,2000,2022,390,69
+modern_primary_paid,Original MASSMECH national panel,2000,2024,406,85
+modern_primary_employment,Original MASSMECH national panel,2000,2024,449,90
+modern_primary_expected_pay,Original MASSMECH national panel,2004,2024,260,65
+modern_primary_adult_share,Original MASSMECH national panel,2000,2024,403,82
+modern_primary_prime_self_other,Original MASSMECH national panel,2000,2024,356,76
+modern_primary_real_pay,Original MASSMECH national panel,2004,2024,260,65
+modern_primary_hourly,Original MASSMECH national panel,2004,2024,231,54
+modern_primary_prime_paid,Original MASSMECH national panel,2000,2024,356,76
+modern_primary_prime_emp,Original MASSMECH national panel,2000,2024,401,82
+modern_primary_prime_informal,Original MASSMECH national panel,2003,2024,265,57
+modern_primary_skilled,Original MASSMECH national panel,2000,2024,275,66
+modern_primary_low_skill,Original MASSMECH national panel,2000,2024,352,75
+modern_primary_prime_skilled_lo,Original MASSMECH national panel,2000,2024,271,65
+modern_primary_prime_skilled_hi,Original MASSMECH national panel,2000,2024,271,65
+modern_lower_paid,Original MASSMECH national panel,2000,2024,407,85
+modern_lower_employment,Original MASSMECH national panel,2000,2024,440,89
+modern_lower_expected_pay,Original MASSMECH national panel,2004,2024,257,63
+modern_lower_adult_share,Original MASSMECH national panel,2000,2024,392,80
+modern_lower_prime_self_other,Original MASSMECH national panel,2000,2024,353,78
+modern_lower_real_pay,Original MASSMECH national panel,2004,2024,257,63
+modern_lower_hourly,Original MASSMECH national panel,2004,2024,228,52
+modern_lower_prime_paid,Original MASSMECH national panel,2000,2024,353,78
+modern_lower_prime_emp,Original MASSMECH national panel,2000,2024,386,83
+modern_lower_prime_informal,Original MASSMECH national panel,2003,2024,238,55
+modern_lower_skilled,Original MASSMECH national panel,2000,2024,300,71
+modern_lower_low_skill,Original MASSMECH national panel,2000,2024,333,73
+modern_lower_prime_skilled_lo,Original MASSMECH national panel,2000,2024,291,68
+modern_lower_prime_skilled_hi,Original MASSMECH national panel,2000,2024,291,68
+modern_upper_paid,Original MASSMECH national panel,2000,2024,421,85
+modern_upper_employment,Original MASSMECH national panel,2000,2024,447,90
+modern_upper_expected_pay,Original MASSMECH national panel,2004,2024,268,63
+modern_upper_adult_share,Original MASSMECH national panel,2000,2024,392,80
+modern_upper_prime_self_other,Original MASSMECH national panel,2000,2024,373,78
+modern_upper_real_pay,Original MASSMECH national panel,2004,2024,268,63
+modern_upper_hourly,Original MASSMECH national panel,2004,2024,239,53
+modern_upper_prime_paid,Original MASSMECH national panel,2000,2024,373,78
+modern_upper_prime_emp,Original MASSMECH national panel,2000,2024,405,84
+modern_upper_prime_informal,Original MASSMECH national panel,2003,2024,263,56
+modern_upper_skilled,Original MASSMECH national panel,2000,2024,348,73
+modern_upper_low_skill,Original MASSMECH national panel,2000,2024,328,67
+modern_upper_prime_skilled_lo,Original MASSMECH national panel,2000,2024,336,70
+modern_upper_prime_skilled_hi,Original MASSMECH national panel,2000,2024,336,70
+modern_manufacturing_jobs,Original MASSMECH national panel,1998,2024,3133,161
+modern_public_admin_jobs,Original MASSMECH national panel,1998,2024,3974,165
+modern_education_jobs,Original MASSMECH national panel,1998,2024,4124,178
+modern_farm_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_industry_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_nonfarm_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_service_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_employees,Original MASSMECH national panel,1998,2024,3239,163
+modern_self_employed,Original MASSMECH national panel,1998,2024,3895,178
+modern_employers,Original MASSMECH national panel,1998,2024,3799,178
+modern_own_account,Original MASSMECH national panel,1998,2024,3804,178
+modern_family_workers,Original MASSMECH national panel,1998,2024,3369,165
+modern_low_skill_jobs,Original MASSMECH national panel,1998,2024,3607,177
+modern_middle_skill_jobs,Original MASSMECH national panel,1998,2024,3590,177
+modern_high_skill_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_youth_employment_rate,Original MASSMECH national panel,1998,2024,4828,180
+modern_employment_rate,Original MASSMECH national panel,1998,2024,4828,180
+modern_adult_employment_rate,Original MASSMECH national panel,1998,2024,4828,180
+modern_youth_unemployment,Original MASSMECH national panel,1998,2024,2299,146
+modern_unemployment,Original MASSMECH national panel,1998,2024,1998,132
+modern_youth_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_adult_jobs,Original MASSMECH national panel,1998,2024,4828,180
+modern_farm_jobs_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_nonfarm_jobs_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_industry_jobs_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_service_jobs_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_manufacturing_jobs_share,Original MASSMECH national panel,1998,2024,3133,161
+modern_public_admin_jobs_share,Original MASSMECH national panel,1998,2024,3974,165
+modern_education_jobs_share,Original MASSMECH national panel,1998,2024,4124,178
+modern_employees_share,Original MASSMECH national panel,1998,2024,3239,163
+modern_self_employed_share,Original MASSMECH national panel,1998,2024,3895,178
+modern_employers_share,Original MASSMECH national panel,1998,2024,3799,178
+modern_own_account_share,Original MASSMECH national panel,1998,2024,3804,178
+modern_family_workers_share,Original MASSMECH national panel,1998,2024,3369,165
+modern_high_skill_jobs_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_low_skill_jobs_share,Original MASSMECH national panel,1998,2024,3607,177
+modern_middle_skill_jobs_share,Original MASSMECH national panel,1998,2024,3590,177
+modern_youth_jobs_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_adult_jobs_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_jobs_per_resident,Original MASSMECH national panel,1998,2024,4747,177
+modern_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_farm_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_nonfarm_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_industry_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_service_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_manufacturing_jobs_log,Original MASSMECH national panel,1998,2024,3133,161
+modern_public_admin_jobs_log,Original MASSMECH national panel,1998,2024,3971,165
+modern_education_jobs_log,Original MASSMECH national panel,1998,2024,4124,178
+modern_employees_log,Original MASSMECH national panel,1998,2024,3239,163
+modern_self_employed_log,Original MASSMECH national panel,1998,2024,3895,178
+modern_employers_log,Original MASSMECH national panel,1998,2024,3799,178
+modern_own_account_log,Original MASSMECH national panel,1998,2024,3804,178
+modern_family_workers_log,Original MASSMECH national panel,1998,2024,3369,165
+modern_high_skill_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_low_skill_jobs_log,Original MASSMECH national panel,1998,2024,3607,177
+modern_middle_skill_jobs_log,Original MASSMECH national panel,1998,2024,3590,177
+modern_youth_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_adult_jobs_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_jobs_thousands,Original MASSMECH national panel,1998,2024,4828,180
+modern_employees_thousands,Original MASSMECH national panel,1998,2024,3239,163
+modern_farm_thousands,Original MASSMECH national panel,1998,2024,4828,180
+modern_nonfarm_thousands,Original MASSMECH national panel,1998,2024,4828,180
+modern_net_jobs_per_1000,Original MASSMECH national panel,1998,2024,4747,177
+modern_wage_jobs_per_1000,Original MASSMECH national panel,1998,2024,3166,160
+modern_farm_jobs_per_1000,Original MASSMECH national panel,1998,2024,4747,177
+modern_nonfarm_jobs_per_1000,Original MASSMECH national panel,1998,2024,4747,177
+modern_urban_population_log,Original MASSMECH national panel,1998,2024,4747,177
+modern_rural_population_log,Original MASSMECH national panel,1998,2024,4635,175
+modern_total_gdp_log,Original MASSMECH national panel,1998,2024,4632,173
+modern_urban_jobs_proxy,Original MASSMECH national panel,1998,2024,4747,177
+modern_nonfarm_per_resident,Original MASSMECH national panel,1998,2024,4747,177
+modern_employee_per_resident,Original MASSMECH national panel,1998,2024,3166,160
+modern_working_age_log,Original MASSMECH national panel,1998,2024,4828,180
+modern_nonfarm_per_working_age,Original MASSMECH national panel,1998,2024,4828,180
+modern_wage_per_working_age,Original MASSMECH national panel,1998,2024,3239,163
+modern_farm_per_working_age,Original MASSMECH national panel,1998,2024,4828,180
+modern_labour_productivity_log,Original MASSMECH national panel,1998,2024,4632,173
+modern_gdp_pc_per_worker_gap,Original MASSMECH national panel,1998,2024,4632,173
+modern_production_tax_pc_log,Original MASSMECH national panel,1998,2024,3010,143
+modern_jobs_per_1000_working_age,Original MASSMECH national panel,1998,2024,4828,180
+modern_wage_jobs_per_1000_working_age,Original MASSMECH national panel,1998,2024,3239,163
+modern_farm_jobs_per_1000_working_age,Original MASSMECH national panel,1998,2024,4828,180
+modern_nonfarm_jobs_per_1000_working_age,Original MASSMECH national panel,1998,2024,4828,180
+modern_labour_force_rate,Original MASSMECH national panel,1998,2024,1998,132
+modern_log_urban_share,Original MASSMECH national panel,1998,2024,5832,216
+modern_wage_jobs_est_log,Original MASSMECH national panel,1998,2024,4827,180
+modern_wage_jobs_est_per_1000,Original MASSMECH national panel,1998,2024,4746,177
+modern_wage_jobs_est_per_working_age,Original MASSMECH national panel,1998,2024,4827,180
+modern_nonfarm_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_primary_age_share,Original MASSMECH national panel,1998,2024,5250,203
+modern_log_farm_share,Original MASSMECH national panel,1998,2024,4828,180
+modern_y_youth_u,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_all_u,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_youth_lfp,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_youth_emp,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_neet,Original MASSMECH national panel,1998,2023,2072,170
+modern_y_women_u,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_men_u,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_youth,Original MASSMECH national panel,1998,2023,4742,183
+modern_y_adult_count,Original MASSMECH national panel,1998,2023,4742,183
+modern_y_adult_u,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_youth_excess,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_youth_unemp_pop,Original MASSMECH national panel,1998,2023,4520,174
+modern_y_upper_net,Original MASSMECH national panel,1998,2023,1080,131
+modern_y_lower_net,Original MASSMECH national panel,1998,2023,1151,131
+modern_y_primary_net,Original MASSMECH national panel,1998,2023,1546,145
+modern_survey_u_15_19,Original MASSMECH national panel,1998,2024,2301,173
+modern_survey_u_20_24,Original MASSMECH national panel,1998,2024,2335,176
+modern_survey_u_25_29,Original MASSMECH national panel,1998,2024,2321,176
+modern_survey_u_adult,Original MASSMECH national panel,1998,2024,2432,176
+modern_survey_emp_15_19,Original MASSMECH national panel,1998,2024,2311,177
+modern_survey_emp_20_24,Original MASSMECH national panel,1998,2024,2310,177
+modern_survey_emp_25_29,Original MASSMECH national panel,1998,2024,2311,177
+modern_survey_lf_20_24,Original MASSMECH national panel,1998,2024,2415,178
+modern_survey_lf_25_29,Original MASSMECH national panel,1998,2024,2417,178
+modern_observed_observed_jobs_log,Original MASSMECH national panel,1998,2024,2738,191
+modern_observed_observed_employees_log,Original MASSMECH national panel,1998,2024,2519,182
+modern_observed_observed_employees_share,Original MASSMECH national panel,1998,2024,2446,181
+modern_observed_observed_farm_share,Original MASSMECH national panel,1998,2024,2401,180
+modern_observed_formal_share,Original MASSMECH national panel,2000,2024,646,97
+modern_observed_informal_rate,Original MASSMECH national panel,2000,2024,646,97
+modern_observed_real_monthly_pay,Original MASSMECH national panel,1998,2024,748,96
+modern_observed_real_hourly_pay,Original MASSMECH national panel,1998,2024,619,81
+modern_public_clerical,Original MASSMECH national panel,1998,2024,3560,177
+modern_public_clerical_share,Original MASSMECH national panel,1998,2024,3560,177
+modern_public_admin_rate,Original MASSMECH national panel,1998,2024,3974,165
+modern_public_clerical_rate,Original MASSMECH national panel,1998,2024,3560,177
+modern_first_degree_rate,Original MASSMECH national panel,1998,2024,1783,165
+modern_lag0_births,Original MASSMECH national panel,1998,2019,2420,110
+modern_lag6_births,Original MASSMECH national panel,1998,2024,2970,110
+modern_lag12_births,Original MASSMECH national panel,1998,2024,2970,110
+modern_lag18_births,Original MASSMECH national panel,1998,2024,2970,110
+modern_lower_birth_jan,Original MASSMECH national panel,2006,2016,301,41
+modern_primary_birth_jan,Original MASSMECH national panel,2006,2016,437,50
+modern_upper_birth_jan,Original MASSMECH national panel,2006,2016,207,34
+modern_lower_staff_qualified_count,Original MASSMECH national panel,1998,2024,1082,133
+modern_lower_staff_professional,Original MASSMECH national panel,1998,2024,1082,133
+modern_lower_staff_academic,Original MASSMECH national panel,2008,2024,347,77
+modern_lower_staff_private_count,Original MASSMECH national panel,1998,2024,3264,197
+modern_lower_staff_public_count,Original MASSMECH national panel,1998,2024,3489,202
+modern_lower_staff_entry,Original MASSMECH national panel,1998,2024,5541,208
+modern_lower_staff_duration,Original MASSMECH national panel,1998,2024,5541,208
+modern_primary_staff_qualified_count,Original MASSMECH national panel,1998,2024,2050,158
+modern_primary_staff_professional,Original MASSMECH national panel,1998,2024,2055,158
+modern_primary_staff_academic,Original MASSMECH national panel,2008,2024,525,113
+modern_primary_staff_private_count,Original MASSMECH national panel,1998,2024,3619,198
+modern_primary_staff_public_count,Original MASSMECH national panel,1998,2024,3836,203
+modern_primary_staff_entry,Original MASSMECH national panel,1998,2024,5602,209
+modern_primary_staff_duration,Original MASSMECH national panel,1998,2024,5602,209
+modern_upper_staff_qualified_count,Original MASSMECH national panel,1998,2024,997,130
+modern_upper_staff_professional,Original MASSMECH national panel,1998,2024,999,131
+modern_upper_staff_academic,Original MASSMECH national panel,2008,2024,357,80
+modern_upper_staff_private_count,Original MASSMECH national panel,1998,2024,3035,194
+modern_upper_staff_public_count,Original MASSMECH national panel,1998,2024,3224,199
+modern_upper_staff_entry,Original MASSMECH national panel,1998,2024,5541,208
+modern_upper_staff_duration,Original MASSMECH national panel,1998,2024,5541,208
+modern_jobs_skill_ADV,Original MASSMECH national panel,1998,2024,1825,158
+modern_jobs_skill_INT,Original MASSMECH national panel,1998,2024,1830,157
+modern_jobs_skill_TOTAL,Original MASSMECH national panel,1998,2024,1846,159
+modern_jobs_graduate_share,Original MASSMECH national panel,1998,2024,1831,158
+modern_jobs_intermediate_share,Original MASSMECH national panel,1998,2024,1836,159
+modern_age_high_20,Original MASSMECH national panel,1998,2024,1925,163
+modern_age_high_25,Original MASSMECH national panel,1998,2024,1943,167
+modern_age20_grad,Original MASSMECH national panel,1998,2024,1920,166
+modern_age20_intermediate,Original MASSMECH national panel,1998,2024,1957,169
+modern_age25_grad,Original MASSMECH national panel,1998,2024,1944,168
+modern_age25_intermediate,Original MASSMECH national panel,1998,2024,1957,169
+modern_age_20_advanced_ey,Original MASSMECH national panel,2000,2024,1817,160
+modern_age_20_advanced_py,Original MASSMECH national panel,2000,2024,1837,164
+modern_age_20_advanced_uy,Original MASSMECH national panel,2000,2024,1432,137
+modern_age_20_intermediate_ey,Original MASSMECH national panel,2000,2024,1879,166
+modern_age_20_intermediate_py,Original MASSMECH national panel,2000,2024,1882,168
+modern_age_20_intermediate_uy,Original MASSMECH national panel,2000,2024,1785,156
+modern_age_25_advanced_ey,Original MASSMECH national panel,2000,2024,1879,168
+modern_age_25_advanced_py,Original MASSMECH national panel,2000,2024,1881,168
+modern_age_25_advanced_uy,Original MASSMECH national panel,2000,2024,1587,141
+modern_age_25_intermediate_ey,Original MASSMECH national panel,2000,2024,1887,169
+modern_age_25_intermediate_py,Original MASSMECH national panel,2000,2024,1890,169
+modern_age_25_intermediate_uy,Original MASSMECH national panel,2000,2024,1724,157
+modern_study20_student_share,Original MASSMECH national panel,1998,2024,977,107
+modern_study20_u_NO,Original MASSMECH national panel,1998,2024,977,107
+modern_study20_u_YES,Original MASSMECH national panel,1998,2024,977,107
+modern_study20_employed_NO,Original MASSMECH national panel,1998,2024,977,107
+modern_study20_employed_YES,Original MASSMECH national panel,1998,2024,977,107
+modern_study25_student_share,Original MASSMECH national panel,1998,2024,755,88
+modern_study25_u_NO,Original MASSMECH national panel,1998,2024,755,88
+modern_study25_u_YES,Original MASSMECH national panel,1998,2024,755,88
+modern_study25_employed_NO,Original MASSMECH national panel,1998,2024,755,88
+modern_study25_employed_YES,Original MASSMECH national panel,1998,2024,755,88
+finance_b_educ,"Finance annual accounts, percent of total expenditures",2009,2022,524,52
+finance_b_wages_educ,"Finance annual accounts, percent of total expenditures",2009,2022,500,50
+finance_b_basic_wages_educ,"Finance annual accounts, percent of total expenditures",2009,2022,372,36
+finance_b_capex_educ,"Finance annual accounts, percent of total expenditures",2009,2022,487,49
+finance_b_wages_prim_educ,"Finance annual accounts, percent of total expenditures",2009,2022,308,35
+finance_b_wages_sec_educ,"Finance annual accounts, percent of total expenditures",2009,2022,290,33
+finance_b_wages_prim_sec_educ,"Finance annual accounts, percent of total expenditures",2009,2022,352,37
+finance_b_wages_tert_educ,"Finance annual accounts, percent of total expenditures",2009,2022,328,35
+finance_b_prim_educ,"Finance annual accounts, percent of total expenditures",2009,2022,331,38
+finance_b_sec_educ,"Finance annual accounts, percent of total expenditures",2009,2022,322,37
+finance_b_health,"Finance annual accounts, percent of total expenditures",2009,2022,524,52
+finance_b_wages_health,"Finance annual accounts, percent of total expenditures",2009,2022,488,49
+finance_b_capex_health,"Finance annual accounts, percent of total expenditures",2009,2022,490,49
+finance_b_subnat_spend_educ,"Finance annual accounts, percent of total expenditures",2009,2022,215,22
+completion_modelled_lower,MASSMECH completion.csv,1981,2025,7195,163
+completion_modelled_primary,MASSMECH completion.csv,1981,2025,7345,164
+completion_modelled_upper,MASSMECH completion.csv,1981,2025,7195,163
+completion_reported_lower,MASSMECH completion.csv,1990,2026,1769,171
+completion_reported_primary,MASSMECH completion.csv,1990,2026,1573,172
+completion_reported_upper,MASSMECH completion.csv,1990,2026,1882,179
+wdi_EG.ELC.ACCS.ZS,World Bank WDI 2026-12-18,1990,2024,6712,215
+wdi_EG.ELC.ACCS.RU.ZS,World Bank WDI 2026-12-18,1990,2024,6328,213
+wdi_EG.ELC.ACCS.UR.ZS,World Bank WDI 2026-12-18,1990,2024,6662,213
+wdi_SE.PRM.TENR,World Bank WDI 2026-12-18,1970,2019,4212,196
+wdi_SE.SEC.UNER.LO.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2793,192
+wdi_SE.SEC.UNER.LO.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2781,192
+wdi_SP.POP.DPND,World Bank WDI 2026-12-18,1960,2025,14226,216
+wdi_SP.POP.DPND.YG,World Bank WDI 2026-12-18,1960,2025,14226,216
+wdi_NV.AGR.TOTL.ZS,World Bank WDI 2026-12-18,1960,2025,9088,205
+wdi_NV.AGR.EMPL.KD,World Bank WDI 2026-12-18,1991,2025,5635,178
+wdi_SP.DYN.CBRT.IN,World Bank WDI 2026-12-18,1960,2024,14010,216
+wdi_SL.TLF.0714.FE.ZS,World Bank WDI 2026-12-18,1994,2016,281,100
+wdi_SL.TLF.0714.MA.ZS,World Bank WDI 2026-12-18,1994,2016,281,100
+wdi_SL.TLF.0714.SW.FE.ZS,World Bank WDI 2026-12-18,1994,2016,182,101
+wdi_SL.TLF.0714.SW.MA.ZS,World Bank WDI 2026-12-18,1994,2016,182,101
+wdi_SL.TLF.0714.WK.FE.ZS,World Bank WDI 2026-12-18,1994,2016,182,101
+wdi_SL.TLF.0714.WK.MA.ZS,World Bank WDI 2026-12-18,1994,2016,182,101
+wdi_SE.PRM.UNER.ZS,World Bank WDI 2026-12-18,1970,2025,5115,204
+wdi_SE.PRM.UNER.FE.ZS,World Bank WDI 2026-12-18,1970,2025,3993,202
+wdi_SE.PRM.UNER.MA.ZS,World Bank WDI 2026-12-18,1970,2025,3991,202
+wdi_GC.XPN.COMP.ZS,World Bank WDI 2026-12-18,1972,2024,4248,156
+wdi_SH.XPD.CHEX.GD.ZS,World Bank WDI 2026-12-18,2000,2024,4538,192
+wdi_SE.TER.CUAT.BA.FE.ZS,World Bank WDI 2026-12-18,1970,2025,1477,191
+wdi_SE.TER.CUAT.BA.MA.ZS,World Bank WDI 2026-12-18,1970,2025,1469,192
+wdi_SE.SEC.CUAT.LO.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2134,204
+wdi_SE.SEC.CUAT.LO.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2163,205
+wdi_SE.SEC.CUAT.PO.FE.ZS,World Bank WDI 2026-12-18,1970,2025,1429,176
+wdi_SE.SEC.CUAT.PO.MA.ZS,World Bank WDI 2026-12-18,1970,2025,1800,201
+wdi_SE.PRM.CUAT.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2164,200
+wdi_SE.PRM.CUAT.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2172,201
+wdi_SE.TER.CUAT.ST.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2192,186
+wdi_SE.TER.CUAT.ST.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2233,191
+wdi_SE.SEC.CUAT.UP.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2209,200
+wdi_SE.SEC.CUAT.UP.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2199,201
+wdi_SE.TER.CUAT.MS.FE.ZS,World Bank WDI 2026-12-18,1990,2025,1186,173
+wdi_SE.TER.CUAT.MS.MA.ZS,World Bank WDI 2026-12-18,1990,2025,1183,173
+wdi_SE.TER.CUAT.DO.FE.ZS,World Bank WDI 2026-12-18,2000,2025,976,155
+wdi_SE.TER.CUAT.DO.MA.ZS,World Bank WDI 2026-12-18,2000,2025,985,156
+wdi_SL.EMP.MPYR.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.MPYR.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.AGR.EMPL.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.AGR.EMPL.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.AGR.EMPL.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.IND.EMPL.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.IND.EMPL.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.IND.EMPL.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.SRV.EMPL.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.SRV.EMPL.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.SRV.EMPL.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.TOTL.SP.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.TOTL.SP.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.TOTL.SP.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.1524.SP.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.1524.SP.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.1524.SP.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SE.XPD.PRIM.ZS,World Bank WDI 2026-12-18,1970,2019,2871,185
+wdi_SE.XPD.SECO.ZS,World Bank WDI 2026-12-18,1970,2019,2869,186
+wdi_SE.XPD.TERT.ZS,World Bank WDI 2026-12-18,1970,2019,3264,193
+wdi_GC.XPN.TOTL.GD.ZS,World Bank WDI 2026-12-18,1972,2024,4400,160
+wdi_SL.EMP.SMGT.FE.ZS,World Bank WDI 2026-12-18,2000,2025,1789,153
+wdi_SP.DYN.TFRT.IN,World Bank WDI 2026-12-18,1960,2024,14008,216
+wdi_NY.GDP.MKTP.KD,World Bank WDI 2026-12-18,1960,2025,11478,212
+wdi_NY.GDP.MKTP.KD.ZG,World Bank WDI 2026-12-18,1961,2025,11355,213
+wdi_NY.GDP.PCAP.KD,World Bank WDI 2026-12-18,1960,2025,11478,212
+wdi_NY.GDP.PCAP.KD.ZG,World Bank WDI 2026-12-18,1961,2025,11355,213
+wdi_NY.GDP.PCAP.PP.KD,World Bank WDI 2026-12-18,1990,2025,6950,198
+wdi_SL.GDP.PCAP.EM.KD,World Bank WDI 2026-12-18,1991,2025,6086,176
+wdi_NE.CON.GOVT.ZS,World Bank WDI 2026-12-18,1960,2025,8676,187
+wdi_NY.GNP.PCAP.KD,World Bank WDI 2026-12-18,1960,2025,5950,202
+wdi_SE.XPD.TOTL.GD.ZS,World Bank WDI 2026-12-18,1970,2025,5236,201
+wdi_SE.XPD.TOTL.GB.ZS,World Bank WDI 2026-12-18,1980,2025,4612,199
+wdi_SE.XPD.PRIM.PC.ZS,World Bank WDI 2026-12-18,1995,2018,1595,171
+wdi_SE.XPD.SECO.PC.ZS,World Bank WDI 2026-12-18,1995,2018,1435,166
+wdi_SE.XPD.TERT.PC.ZS,World Bank WDI 2026-12-18,1970,2018,1450,167
+wdi_NE.GDI.TOTL.ZS,World Bank WDI 2026-12-18,1960,2025,8671,186
+wdi_SE.PRM.GINT.FE.ZS,World Bank WDI 2026-12-18,1970,2019,4586,194
+wdi_SE.PRM.GINT.MA.ZS,World Bank WDI 2026-12-18,1970,2019,4586,194
+wdi_SH.IMM.IDPT,World Bank WDI 2026-12-18,1980,2024,8009,192
+wdi_SH.IMM.MEAS,World Bank WDI 2026-12-18,1980,2024,7886,192
+wdi_IT.NET.USER.ZS,World Bank WDI 2026-12-18,1990,2025,6220,212
+wdi_NV.IND.TOTL.ZS,World Bank WDI 2026-12-18,1960,2025,9058,207
+wdi_NV.IND.EMPL.KD,World Bank WDI 2026-12-18,1991,2025,5613,179
+wdi_FP.CPI.TOTL.ZG,World Bank WDI 2026-12-18,1960,2025,9084,192
+wdi_NY.GDP.DEFL.KD.ZG,World Bank WDI 2026-12-18,1961,2025,11282,212
+wdi_SL.TLF.ACTI.1524.FE.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.ACTI.1524.MA.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.ACTI.1524.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.CACT.FE.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.ACTI.FE.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.CACT.MA.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.ACTI.MA.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.CACT.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.ADVN.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2410,182
+wdi_SL.TLF.ADVN.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2412,182
+wdi_SL.TLF.BASC.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2430,181
+wdi_SL.TLF.BASC.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2426,181
+wdi_SL.TLF.INTM.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2424,182
+wdi_SL.TLF.INTM.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2423,182
+wdi_SL.TLF.TOTL.FE.ZS,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SL.TLF.TOTL.IN,World Bank WDI 2026-12-18,1990,2025,6682,186
+wdi_SP.DYN.LE00.IN,World Bank WDI 2026-12-18,1960,2024,14006,216
+wdi_SE.ADT.LITR.ZS,World Bank WDI 2026-12-18,1970,2025,1162,173
+wdi_SE.ADT.1524.LT.ZS,World Bank WDI 2026-12-18,1970,2025,1321,174
+wdi_SE.SEC.CMPT.LO.FE.ZS,World Bank WDI 2026-12-18,1970,2025,4256,197
+wdi_SE.SEC.CMPT.LO.MA.ZS,World Bank WDI 2026-12-18,1970,2025,4254,197
+wdi_SE.SEC.CMPT.LO.ZS,World Bank WDI 2026-12-18,1970,2025,4709,199
+wdi_NV.IND.MANF.ZS,World Bank WDI 2026-12-18,1960,2025,8205,203
+wdi_IT.CEL.SETS.P2,World Bank WDI 2026-12-18,1960,2025,10700,213
+wdi_SP.DYN.IMRT.IN,World Bank WDI 2026-12-18,1960,2024,11765,195
+wdi_SE.PRM.NINT.FE.ZS,World Bank WDI 2026-12-18,1998,2019,1391,167
+wdi_SE.PRM.NINT.MA.ZS,World Bank WDI 2026-12-18,1998,2019,1391,167
+wdi_DT.ODA.ODAT.GN.ZS,World Bank WDI 2026-12-18,1960,2023,7821,162
+wdi_DT.ODA.ALLD.CD,World Bank WDI 2026-12-18,1960,2023,9054,180
+wdi_IC.BUS.NDNS.ZS,World Bank WDI 2026-12-18,2006,2024,2911,183
+wdi_SE.PRM.OENR.FE.ZS,World Bank WDI 2026-12-18,1970,2019,4273,202
+wdi_SE.PRM.OENR.MA.ZS,World Bank WDI 2026-12-18,1970,2019,4274,202
+wdi_SL.TLF.PART.FE.ZS,World Bank WDI 2026-12-18,1976,2025,2417,165
+wdi_SL.TLF.PART.MA.ZS,World Bank WDI 2026-12-18,1976,2025,2417,165
+wdi_SH.H2O.BASW.ZS,World Bank WDI 2026-12-18,2000,2024,5189,213
+wdi_SH.STA.BASS.ZS,World Bank WDI 2026-12-18,2000,2024,5141,213
+wdi_SE.PRM.PRS5.FE.ZS,World Bank WDI 2026-12-18,1970,2025,3207,177
+wdi_SE.PRM.PRS5.MA.ZS,World Bank WDI 2026-12-18,1970,2025,3206,177
+wdi_SE.PRM.PRSL.FE.ZS,World Bank WDI 2026-12-18,1970,2025,3551,192
+wdi_SE.PRM.PRSL.MA.ZS,World Bank WDI 2026-12-18,1970,2025,3550,192
+wdi_SP.POP.0014.TO.ZS,World Bank WDI 2026-12-18,1960,2025,14256,216
+wdi_SP.POP.1564.TO.ZS,World Bank WDI 2026-12-18,1960,2025,14256,216
+wdi_SP.POP.65UP.TO.ZS,World Bank WDI 2026-12-18,1960,2025,14256,216
+wdi_EN.POP.DNST,World Bank WDI 2026-12-18,1961,2024,12470,215
+wdi_SP.POP.GROW,World Bank WDI 2026-12-18,1961,2025,14008,216
+wdi_SP.POP.TOTL,World Bank WDI 2026-12-18,1960,2025,14226,216
+wdi_SI.POV.NAHC,World Bank WDI 2026-12-18,1985,2025,1185,161
+wdi_SH.STA.STNT.ZS,World Bank WDI 2026-12-18,1983,2024,1118,162
+wdi_SE.PRM.CMPT.FE.ZS,World Bank WDI 2026-12-18,1970,2025,5134,199
+wdi_SE.PRM.CMPT.MA.ZS,World Bank WDI 2026-12-18,1970,2025,5134,199
+wdi_SE.PRM.CMPT.ZS,World Bank WDI 2026-12-18,1970,2025,5614,201
+wdi_SE.PRM.ENRL,World Bank WDI 2026-12-18,1970,2025,9063,210
+wdi_SE.PRM.ENRL.FE.ZS,World Bank WDI 2026-12-18,1970,2019,7205,209
+wdi_SE.PRM.TCHR.FE.ZS,World Bank WDI 2026-12-18,1970,2025,6296,206
+wdi_SE.SEC.PROG.ZS,World Bank WDI 2026-12-18,1970,2018,3368,190
+wdi_SE.SEC.PROG.FE.ZS,World Bank WDI 2026-12-18,1970,2018,2867,188
+wdi_SE.SEC.PROG.MA.ZS,World Bank WDI 2026-12-18,1970,2018,2867,188
+wdi_SE.PRM.ENRL.TC.ZS,World Bank WDI 2026-12-18,1970,2025,7220,207
+wdi_SE.SEC.ENRL.TC.ZS,World Bank WDI 2026-12-18,1970,2019,4341,203
+wdi_SE.PRM.REPT.FE.ZS,World Bank WDI 2026-12-18,1970,2019,4402,199
+wdi_SE.PRM.REPT.MA.ZS,World Bank WDI 2026-12-18,1970,2019,4402,199
+wdi_SE.PRM.REPT.ZS,World Bank WDI 2026-12-18,1970,2019,4937,200
+wdi_GC.REV.XGRT.GD.ZS,World Bank WDI 2026-12-18,1972,2025,4650,161
+wdi_SP.RUR.TOTL.ZS,World Bank WDI 2026-12-18,1960,2025,14256,216
+wdi_SE.PRM.ENRR,World Bank WDI 2026-12-18,1970,2025,8420,208
+wdi_SE.PRM.NENR,World Bank WDI 2026-12-18,1970,2019,4333,196
+wdi_SE.PRM.PRIV.ZS,World Bank WDI 2026-12-18,1970,2025,6215,206
+wdi_SE.SEC.ENRR,World Bank WDI 2026-12-18,1970,2025,7061,206
+wdi_SE.SEC.NENR,World Bank WDI 2026-12-18,1970,2019,2769,187
+wdi_SE.SEC.PRIV.ZS,World Bank WDI 2026-12-18,1998,2025,3113,196
+wdi_SE.TER.ENRR,World Bank WDI 2026-12-18,1970,2025,6222,203
+wdi_SE.SEC.ENRL.GC.FE.ZS,World Bank WDI 2026-12-18,1970,2019,6783,209
+wdi_SE.SEC.ENRL,World Bank WDI 2026-12-18,1970,2025,7700,210
+wdi_SE.SEC.ENRL.FE.ZS,World Bank WDI 2026-12-18,1970,2019,5898,208
+wdi_SE.SEC.TCHR.FE.ZS,World Bank WDI 2026-12-18,1970,2025,4746,206
+wdi_SE.SEC.ENRL.VO.FE.ZS,World Bank WDI 2026-12-18,1970,2019,5277,204
+wdi_SL.EMP.SELF.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.SELF.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.SELF.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_NV.SRV.TOTL.ZS,World Bank WDI 2026-12-18,1960,2025,8618,204
+wdi_NV.SRV.EMPL.KD,World Bank WDI 2026-12-18,1991,2025,5536,179
+wdi_SL.UEM.NEET.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2523,181
+wdi_SL.UEM.NEET.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2524,181
+wdi_SL.UEM.NEET.ZS,World Bank WDI 2026-12-18,1970,2025,2540,182
+wdi_GC.TAX.TOTL.GD.ZS,World Bank WDI 2026-12-18,1972,2025,4675,160
+wdi_SE.TER.TCHR.FE.ZS,World Bank WDI 2026-12-18,1970,2025,3609,199
+wdi_NE.TRD.GNFS.ZS,World Bank WDI 2026-12-18,1960,2025,8974,193
+wdi_SL.UEM.ADVN.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2346,186
+wdi_SL.UEM.ADVN.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2353,182
+wdi_SL.UEM.BASC.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2432,185
+wdi_SL.UEM.BASC.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2435,185
+wdi_SL.UEM.INTM.FE.ZS,World Bank WDI 2026-12-18,1970,2025,2406,186
+wdi_SL.UEM.INTM.MA.ZS,World Bank WDI 2026-12-18,1970,2025,2414,186
+wdi_SL.UEM.TOTL.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.UEM.TOTL.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.UEM.TOTL.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.UEM.1524.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.UEM.1524.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.UEM.1524.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SP.URB.TOTL.IN.ZS,World Bank WDI 2026-12-18,1960,2025,14256,216
+wdi_SL.EMP.VULN.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.VULN.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.VULN.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.WORK.FE.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.WORK.MA.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.EMP.WORK.ZS,World Bank WDI 2026-12-18,1991,2025,6496,186
+wdi_SL.AGR.0714.FE.ZS,World Bank WDI 2026-12-18,1998,2016,150,65
+wdi_SL.AGR.0714.MA.ZS,World Bank WDI 2026-12-18,1998,2016,150,65
+wdi_SL.SRV.0714.FE.ZS,World Bank WDI 2026-12-18,1998,2016,150,65
+wdi_SL.SRV.0714.MA.ZS,World Bank WDI 2026-12-18,1998,2016,150,65
+wdi_SI.POV.GINI,World Bank WDI 2026-12-18,1968,2025,2372,170
+wdi_NE.CON.PRVT.PC.KD,World Bank WDI 2026-12-18,1960,2025,7182,179
+wdi_SI.POV.DDAY,World Bank WDI 2026-12-18,1968,2025,2372,170
+wdi_SE.SEC.TCAQ.LO.FE.ZS,World Bank WDI 2026-12-18,1998,2025,1070,128
+wdi_SE.SEC.TCAQ.LO.MA.ZS,World Bank WDI 2026-12-18,1998,2025,1069,127
+wdi_SE.PRM.TCAQ.FE.ZS,World Bank WDI 2026-12-18,1998,2025,1955,151
+wdi_SE.PRM.TCAQ.MA.ZS,World Bank WDI 2026-12-18,1998,2025,1953,151
+wdi_SE.SEC.TCAQ.FE.ZS,World Bank WDI 2026-12-18,1998,2025,1319,143
+wdi_SE.SEC.TCAQ.MA.ZS,World Bank WDI 2026-12-18,1998,2025,1319,143
+wdi_SE.SEC.TCAQ.UP.FE.ZS,World Bank WDI 2026-12-18,1998,2025,982,127
+wdi_SE.SEC.TCAQ.UP.MA.ZS,World Bank WDI 2026-12-18,1998,2025,982,127
+uis_20062,"UIS OPRI November 2026, blank qualifiers",1970,2026,9000,210
+uis_20064,"UIS OPRI November 2026, blank qualifiers",1980,2026,4592,204
+uis_20070,"UIS OPRI November 2026, blank qualifiers",1980,2026,4232,204
+uis_20162,"UIS OPRI November 2026, blank qualifiers",1970,2026,7068,205
+uis_20164,"UIS OPRI November 2026, blank qualifiers",1970,2026,2571,182
+uis_20170,"UIS OPRI November 2026, blank qualifiers",1981,2026,2477,183
+uis_25003,"UIS OPRI November 2026, blank qualifiers",1970,2026,4776,206
+uis_25053,"UIS OPRI November 2026, blank qualifiers",1970,2026,7006,208
+uis_GER.1,"UIS OPRI November 2026, blank qualifiers",1970,2026,6882,192
+uis_GER.1.F,"UIS OPRI November 2026, blank qualifiers",1970,2026,6407,191
+uis_GER.1.M,"UIS OPRI November 2026, blank qualifiers",1970,2026,6404,191
+uis_GER.2,"UIS OPRI November 2026, blank qualifiers",1981,2026,2902,185
+uis_GER.2.F,"UIS OPRI November 2026, blank qualifiers",1985,2026,2828,185
+uis_GER.2.M,"UIS OPRI November 2026, blank qualifiers",1985,2026,2820,185
+uis_GER.2T3,"UIS OPRI November 2026, blank qualifiers",1970,2026,5490,191
+uis_GER.2T3.F,"UIS OPRI November 2026, blank qualifiers",1970,2026,4827,190
+uis_GER.2T3.M,"UIS OPRI November 2026, blank qualifiers",1970,2026,4818,190
+uis_GER.3,"UIS OPRI November 2026, blank qualifiers",1981,2026,2603,185
+uis_GER.3.F,"UIS OPRI November 2026, blank qualifiers",1986,2026,2493,183
+uis_GER.3.M,"UIS OPRI November 2026, blank qualifiers",1986,2026,2483,183
+uis_NERT.1.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,3527,185
+uis_NERT.1.F.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,2751,180
+uis_NERT.1.M.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,2750,180
+uis_NERT.2.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,2006,172
+uis_NERT.2.F.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1653,161
+uis_NERT.2.M.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1639,161
+uis_NERT.3.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1739,168
+uis_NERT.3.F.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1613,162
+uis_NERT.3.M.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1610,162
+uis_OFST.1.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,3441,184
+uis_OFST.1.F.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,2760,179
+uis_OFST.1.M.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,2754,179
+uis_OFST.2.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1988,170
+uis_OFST.2.F.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1647,160
+uis_OFST.2.M.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1633,160
+uis_OFST.2T3.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1689,165
+uis_OFST.2T3.F.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1549,159
+uis_OFST.2T3.M.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1544,159
+uis_OFST.3.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1746,167
+uis_OFST.3.F.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1627,161
+uis_OFST.3.M.CP,"UIS OPRI November 2026, blank qualifiers",1970,2026,1623,161
+uis_SAP.1,"UIS OPRI November 2026, blank qualifiers",1970,2026,9104,192
+uis_SAP.2,"UIS OPRI November 2026, blank qualifiers",1970,2026,8983,191
+uis_SAP.3,"UIS OPRI November 2026, blank qualifiers",1970,2026,8982,191
+uis_SAP.5T8,"UIS OPRI November 2026, blank qualifiers",1970,2026,9056,192
+school_primary_pupils,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,6813,190
+school_primary_age,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,9104,192
+school_primary_gross,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,6813,190
+school_primary_teachers,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,7068,205
+school_primary_pupils_per_teacher,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,5193,184
+school_primary_net,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,3527,185
+school_primary_netF,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,2751,180
+school_primary_netM,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,2750,180
+school_lower_pupils,UIS OPRI calculated from unflagged rolls and age denominators,1981,2026,2851,181
+school_lower_age,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,8983,191
+school_lower_gross,UIS OPRI calculated from unflagged rolls and age denominators,1981,2026,2851,181
+school_lower_teachers,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,2571,182
+school_lower_pupils_per_teacher,UIS OPRI calculated from unflagged rolls and age denominators,1981,2026,1398,148
+school_lower_net,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,2006,172
+school_lower_netF,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,1653,161
+school_lower_netM,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,1639,161
+school_upper_pupils,UIS OPRI calculated from unflagged rolls and age denominators,1981,2026,2542,181
+school_upper_age,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,8982,191
+school_upper_gross,UIS OPRI calculated from unflagged rolls and age denominators,1981,2026,2542,181
+school_upper_teachers,UIS OPRI calculated from unflagged rolls and age denominators,1981,2026,2477,183
+school_upper_pupils_per_teacher,UIS OPRI calculated from unflagged rolls and age denominators,1981,2026,1233,149
+school_upper_net,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,1739,168
+school_upper_netF,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,1613,162
+school_upper_netM,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,1610,162
+school_tertiary_pupils,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,4797,182
+school_tertiary_age,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,9056,192
+school_tertiary_gross,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,5118,187
+school_tertiary_teachers,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,4452,202
+school_tertiary_pupils_per_teacher,UIS OPRI calculated from unflagged rolls and age denominators,1970,2026,3012,176
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_AGGREGATE_Y15-24_,ILOSTAT national series with unique sources,1990,2024,3555,163
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_AGGREGATE_Y25-54_,ILOSTAT national series with unique sources,1990,2024,3548,162
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_AGGREGATE_Y55-64_,ILOSTAT national series with unique sources,1990,2024,3533,160
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_AGGREGATE_YGE15_,ILOSTAT national series with unique sources,1990,2024,3453,162
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_AGGREGATE_YGE65_,ILOSTAT national series with unique sources,1990,2024,3591,160
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_YTHADULT_Y15-24_,ILOSTAT national series with unique sources,1990,2024,6268,180
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_YTHADULT_Y15-64_,ILOSTAT national series with unique sources,1990,2024,6268,180
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_YTHADULT_YGE15_,ILOSTAT national series with unique sources,1990,2024,6268,180
+ilo_EAP_2WAP_SEX_AGE_RT_model_AGE_YTHADULT_YGE25_,ILOSTAT national series with unique sources,1990,2024,6268,180
+ilo_EAP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_ADV_,ILOSTAT national series with unique sources,1990,2024,2083,169
+ilo_EAP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_BAS_,ILOSTAT national series with unique sources,1990,2024,2101,170
+ilo_EAP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_INT_,ILOSTAT national series with unique sources,1990,2024,2091,170
+ilo_EAP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_LTB_,ILOSTAT national series with unique sources,1990,2024,1451,161
+ilo_EAP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,2101,170
+ilo_EAP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_X_,ILOSTAT national series with unique sources,1990,2024,1058,140
+ilo_EAR_EHRA_SEX_EDU_NB_survey_EDU_AGGREGATE_ADV_,ILOSTAT national series with unique sources,1991,2024,716,91
+ilo_EAR_EHRA_SEX_EDU_NB_survey_EDU_AGGREGATE_BAS_,ILOSTAT national series with unique sources,1991,2024,718,91
+ilo_EAR_EHRA_SEX_EDU_NB_survey_EDU_AGGREGATE_INT_,ILOSTAT national series with unique sources,1991,2024,709,90
+ilo_EAR_EHRA_SEX_EDU_NB_survey_EDU_AGGREGATE_LTB_,ILOSTAT national series with unique sources,1991,2024,660,83
+ilo_EAR_EHRA_SEX_EDU_NB_survey_EDU_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1991,2024,718,91
+ilo_EAR_EHRA_SEX_EDU_NB_survey_EDU_AGGREGATE_X_,ILOSTAT national series with unique sources,1991,2024,333,56
+ilo_EAR_EMTA_SEX_EDU_NB_survey_EDU_AGGREGATE_ADV_,ILOSTAT national series with unique sources,1990,2024,1419,133
+ilo_EAR_EMTA_SEX_EDU_NB_survey_EDU_AGGREGATE_BAS_,ILOSTAT national series with unique sources,1990,2024,1423,135
+ilo_EAR_EMTA_SEX_EDU_NB_survey_EDU_AGGREGATE_INT_,ILOSTAT national series with unique sources,1990,2024,1414,134
+ilo_EAR_EMTA_SEX_EDU_NB_survey_EDU_AGGREGATE_LTB_,ILOSTAT national series with unique sources,1990,2024,928,109
+ilo_EAR_EMTA_SEX_EDU_NB_survey_EDU_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,1423,135
+ilo_EAR_EMTA_SEX_EDU_NB_survey_EDU_AGGREGATE_X_,ILOSTAT national series with unique sources,1990,2024,615,90
+ilo_EIP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_ADV_,ILOSTAT national series with unique sources,1990,2024,2076,169
+ilo_EIP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_BAS_,ILOSTAT national series with unique sources,1990,2024,2099,170
+ilo_EIP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_INT_,ILOSTAT national series with unique sources,1990,2024,2084,170
+ilo_EIP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_LTB_,ILOSTAT national series with unique sources,1990,2024,1622,162
+ilo_EIP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,2100,170
+ilo_EIP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_X_,ILOSTAT national series with unique sources,1990,2024,1405,149
+ilo_EIP_NEET_SEX_EDU_RT_survey_EDU_AGGREGATE_ADV_,ILOSTAT national series with unique sources,1990,2024,1597,154
+ilo_EIP_NEET_SEX_EDU_RT_survey_EDU_AGGREGATE_BAS_,ILOSTAT national series with unique sources,1990,2024,1947,164
+ilo_EIP_NEET_SEX_EDU_RT_survey_EDU_AGGREGATE_INT_,ILOSTAT national series with unique sources,1990,2024,1910,162
+ilo_EIP_NEET_SEX_EDU_RT_survey_EDU_AGGREGATE_LTB_,ILOSTAT national series with unique sources,1990,2024,1299,144
+ilo_EIP_NEET_SEX_EDU_RT_survey_EDU_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,1958,165
+ilo_EIP_NEET_SEX_EDU_RT_survey_EDU_AGGREGATE_X_,ILOSTAT national series with unique sources,1991,2024,571,112
+ilo_EMP_2EMP_SEX_AGE_NB_model_AGE_YTHADULT_Y15-24_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_AGE_NB_model_AGE_YTHADULT_YGE15_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_AGE_NB_model_AGE_YTHADULT_YGE25_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_AGGREGATE_AGR_,ILOSTAT national series with unique sources,1991,2024,4262,172
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_AGGREGATE_CON_,ILOSTAT national series with unique sources,1991,2024,4255,176
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_AGGREGATE_MAN_,ILOSTAT national series with unique sources,1991,2024,4257,176
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_AGGREGATE_MEL_,ILOSTAT national series with unique sources,1991,2024,4468,177
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_AGGREGATE_MKT_,ILOSTAT national series with unique sources,1991,2024,4284,177
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_AGGREGATE_PUB_,ILOSTAT national series with unique sources,1991,2024,4282,177
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_ISIC4_O_,ILOSTAT national series with unique sources,1991,2024,5168,178
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_ISIC4_P_,ILOSTAT national series with unique sources,1991,2024,5376,180
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_SECTOR_AGR_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_SECTOR_IND_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_SECTOR_NAG_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_SECTOR_SER_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_ECO_NB_model_ECO_SECTOR_TOTAL_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_OCU_NB_model_OCU_SKILL_L1_,ILOSTAT national series with unique sources,1991,2024,4830,179
+ilo_EMP_2EMP_SEX_OCU_NB_model_OCU_SKILL_L2_,ILOSTAT national series with unique sources,1991,2024,4806,179
+ilo_EMP_2EMP_SEX_OCU_NB_model_OCU_SKILL_L34_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_OCU_NB_model_OCU_SKILL_TOTAL_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2EMP_SEX_STE_NB_model_STE_AGGREGATE_EES_,ILOSTAT national series with unique sources,1991,2024,4348,170
+ilo_EMP_2EMP_SEX_STE_NB_model_STE_AGGREGATE_SLF_,ILOSTAT national series with unique sources,1991,2024,5101,179
+ilo_EMP_2EMP_SEX_STE_NB_model_STE_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2WAP_SEX_AGE_RT_model_AGE_YTHADULT_Y15-24_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2WAP_SEX_AGE_RT_model_AGE_YTHADULT_YGE15_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_2WAP_SEX_AGE_RT_model_AGE_YTHADULT_YGE25_,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_EMP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_ADV_,ILOSTAT national series with unique sources,1990,2024,2083,169
+ilo_EMP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_BAS_,ILOSTAT national series with unique sources,1990,2024,2101,170
+ilo_EMP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_INT_,ILOSTAT national series with unique sources,1990,2024,2090,170
+ilo_EMP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_LTB_,ILOSTAT national series with unique sources,1990,2024,1437,160
+ilo_EMP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,2101,170
+ilo_EMP_DWAP_SEX_EDU_RT_survey_EDU_AGGREGATE_X_,ILOSTAT national series with unique sources,1990,2024,1048,140
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_AGGREGATE_Y15-24_,ILOSTAT national series with unique sources,1990,2024,2890,199
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_AGGREGATE_Y25-54_,ILOSTAT national series with unique sources,1990,2024,2842,197
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_AGGREGATE_Y55-64_,ILOSTAT national series with unique sources,1990,2024,2837,198
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_AGGREGATE_YGE15_,ILOSTAT national series with unique sources,1990,2024,2874,198
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_AGGREGATE_YGE65_,ILOSTAT national series with unique sources,1990,2024,2800,198
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_YTHADULT_Y15-24_,ILOSTAT national series with unique sources,1990,2024,2974,199
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_YTHADULT_Y15-64_,ILOSTAT national series with unique sources,1990,2024,2820,197
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_YTHADULT_YGE15_,ILOSTAT national series with unique sources,1990,2024,3645,203
+ilo_EMP_TEMP_SEX_AGE_NB_survey_AGE_YTHADULT_YGE25_,ILOSTAT national series with unique sources,1990,2024,2975,199
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_AGR_,ILOSTAT national series with unique sources,1990,2024,3075,196
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_CON_,ILOSTAT national series with unique sources,1990,2024,3042,195
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_MAN_,ILOSTAT national series with unique sources,1990,2024,3112,194
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_MEL_,ILOSTAT national series with unique sources,1990,2024,2902,191
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_MKT_,ILOSTAT national series with unique sources,1990,2024,3039,195
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_PUB_,ILOSTAT national series with unique sources,1990,2024,2888,192
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,3158,196
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_AGGREGATE_X_,ILOSTAT national series with unique sources,1990,2024,1496,175
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_ISIC4_O_,ILOSTAT national series with unique sources,1991,2024,1475,171
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_ISIC4_P_,ILOSTAT national series with unique sources,1991,2024,1470,171
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_SECTOR_AGR_,ILOSTAT national series with unique sources,1990,2024,2853,193
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_SECTOR_IND_,ILOSTAT national series with unique sources,1990,2024,2794,191
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_SECTOR_NAG_,ILOSTAT national series with unique sources,1990,2024,2891,193
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_SECTOR_SER_,ILOSTAT national series with unique sources,1990,2024,2655,189
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_SECTOR_TOTAL_,ILOSTAT national series with unique sources,1990,2024,3503,202
+ilo_EMP_TEMP_SEX_ECO_NB_survey_ECO_SECTOR_X_,ILOSTAT national series with unique sources,1990,2024,1307,165
+ilo_EMP_TEMP_SEX_STE_NB_survey_STE_AGGREGATE_EES_,ILOSTAT national series with unique sources,1990,2024,3045,193
+ilo_EMP_TEMP_SEX_STE_NB_survey_STE_AGGREGATE_SLF_,ILOSTAT national series with unique sources,1990,2024,3046,193
+ilo_EMP_TEMP_SEX_STE_NB_survey_STE_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,3045,193
+ilo_EMP_TEMP_SEX_STE_NB_survey_STE_AGGREGATE_X_,ILOSTAT national series with unique sources,1990,2024,1037,161
+ilo_GDP_205U_NOC_NB_model__,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_GDP_211P_NOC_NB_model__,ILOSTAT national series with unique sources,1991,2024,6088,180
+ilo_GDP_2HRW_NOC_NB_model__,ILOSTAT national series with unique sources,2005,2024,3691,185
+ilo_GDP_2TOT_NOC_NB_model__,ILOSTAT national series with unique sources,1991,2024,6217,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_AGGREGATE_Y15-24_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_AGGREGATE_Y25-54_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_AGGREGATE_Y55-64_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_AGGREGATE_YGE15_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_AGGREGATE_YGE65_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_YTHADULT_Y15-24_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_YTHADULT_Y15-64_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_YTHADULT_YGE15_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_POP_2WAP_SEX_AGE_NB_model_AGE_YTHADULT_YGE25_,ILOSTAT national series with unique sources,1990,2024,6475,185
+ilo_UNE_2EAP_SEX_AGE_RT_model_AGE_YTHADULT_Y15-24_,ILOSTAT national series with unique sources,1991,2024,3231,156
+ilo_UNE_2EAP_SEX_AGE_RT_model_AGE_YTHADULT_YGE15_,ILOSTAT national series with unique sources,1991,2024,2747,143
+ilo_UNE_2EAP_SEX_AGE_RT_model_AGE_YTHADULT_YGE25_,ILOSTAT national series with unique sources,1991,2024,3241,156
+ilo_UNE_DEAP_SEX_EDU_RT_survey_EDU_AGGREGATE_ADV_,ILOSTAT national series with unique sources,1990,2024,2005,162
+ilo_UNE_DEAP_SEX_EDU_RT_survey_EDU_AGGREGATE_BAS_,ILOSTAT national series with unique sources,1990,2024,2080,168
+ilo_UNE_DEAP_SEX_EDU_RT_survey_EDU_AGGREGATE_INT_,ILOSTAT national series with unique sources,1990,2024,2037,167
+ilo_UNE_DEAP_SEX_EDU_RT_survey_EDU_AGGREGATE_LTB_,ILOSTAT national series with unique sources,1990,2024,1176,137
+ilo_UNE_DEAP_SEX_EDU_RT_survey_EDU_AGGREGATE_TOTAL_,ILOSTAT national series with unique sources,1990,2024,2094,170
+ilo_UNE_DEAP_SEX_EDU_RT_survey_EDU_AGGREGATE_X_,ILOSTAT national series with unique sources,1991,2024,531,92

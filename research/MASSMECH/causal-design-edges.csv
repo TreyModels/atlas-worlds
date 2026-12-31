@@ -153,3 +153,6 @@ Tertiary expansion at ages 25 to 29,leaves direction unidentified for,high skill
 Later national histories,predict earlier,agricultural employment share,council-dec31/neural/BACKCAST.md
 Upper secondary pupil growth after a pause,is better predicted by,previous three year growth than the compact network,council-dec31/neural/council_errors.csv
 Earlier enrolment histories,extend training data for,primary and tertiary forecasts,council-dec31/neural/COUNCIL.md
+Earlier economic and school histories,improve forecasts of,lower secondary teacher numbers,council-dec31/long-history/annual_scores.csv
+Historical enrolment reconstruction,improves five year forecasts of,secondary enrolment,council-dec31/long-history/historical_scores.csv
+Education expenditure shares,use original denominator from,public expenditure accounts,council-dec31/long-history/audit.py

@@ -93,3 +93,7 @@ The [shared network](neural/README.md) predicts 61 changes from national histori
 The [backward tests](neural/BACKCAST.md) reconstruct earlier national statistics. The network improved on all three benchmarks for the share of employment in agriculture at every distance from three to twenty years.
 
 The [neural network council](neural/COUNCIL.md) compared the forecasts after a pause and audited the additional enrolment histories available for training.
+
+## Longer national histories
+
+The [historical extension](long-history/README.md) compares annual models starting in 1960 and 1998 and five-year models starting in 1820 and 1950. The data inventory includes the original national series, all 1,205 local annual ILO files and the additional WDI and UIS archives.
