@@ -21,8 +21,8 @@ def regression(x,controls,mode):
         idx=keys[0]
         dof=len(x)-len(np.unique(idx))-len(np.unique(keys[1]))+1-np.linalg.matrix_rank(X)
     if dof<=0:return None
-    X*=np.sqrt(w[:,None])
-    y*=np.sqrt(w)
+    X=X*np.sqrt(w[:,None])
+    y=y*np.sqrt(w)
     inv=np.linalg.pinv(X)
     if not np.isclose((inv@X)[0,0],1):return None
     coef=inv@y

@@ -15,7 +15,7 @@ For the school roll, higher youth unemployment did not reliably predict growth o
 
 The world totals use the [World Bank distribution of ILO estimates](https://data.worldbank.org/indicator/SL.UEM.1524.ZS) and [UNESCO enrolment ratios](https://data.worldbank.org/indicator/SE.TER.ENRR). Country comparisons exclude the United States. Among 104 national systems with both measures in 2019 and 2024, 40 recorded increases in both. China’s youth rate rose 4.36 points and its tertiary ratio rose 20.27 points. No other system had increases at least that large in both. Only 45 systems have both measures through 2025. The [country comparison](joint_ranks.csv) therefore uses 2024 for the broader check.
 
-The labour-force share of China's youth fell 1.74 points from 2019 to 2025. The share employed fell 4.07 points and the share unemployed rose 2.34. The employment decline therefore reflects both unemployment and a lower proportion in the labour force. In 2019–23 the direct ILO distribution and the World Bank distribution agree on the broad direction. They differ on whether participation rose or fell from 2021 to 2023. The [China graduate comparison](../china-tertiary/README.md) reports both. The [Chinese urban rate](../china-youth/README.md) refers to ages 16–24, excludes students under the new definition and should be read separately.
+The labour-force share of China's youth fell 1.74 points from 2019 to 2025. The share employed fell 4.07 points and the share unemployed rose 2.34. The employment decline therefore reflects both unemployment and a lower proportion in the labour force. In 2019–23 the direct ILO distribution and the World Bank distribution agree on the broad direction. They differ on whether participation rose or fell from 2021 to 2023. The [China graduate comparison](../china-tertiary/README.md) reports both. The [Chinese examination comparison](../china-choices/README.md) distinguishes admissions from registrations. The [Chinese urban rate](../china-youth/README.md) refers to ages 16–24, excludes students under the new definition and should be read separately.
 
 ## Does unemployment predict later expansion?
 
@@ -26,9 +26,30 @@ Each row compares two consecutive three-year changes. The first column gives the
 | Upper secondary | 147 | +0.45 [−0.25, +1.14] | +0.25 [+0.11, +0.39] |
 | Tertiary | 139 | −0.42 [−1.14, +0.30] | +0.14 [−0.19, +0.47] |
 
-The upper-secondary reverse estimate survives Holm adjustment across these four comparisons. The [independent audit](../youth-audit/README.md) shows why the average is misleading. When the gross ratio and pupil count both rose, the estimate was −0.04 [−0.30, +0.22] across 138 countries. The positive slope was concentrated in contractions. It was weaker when the unemployment interval started a year later. There is little basis here for attributing an increase in youth unemployment to massification.
+The upper-secondary reverse estimate survives Holm adjustment across these four comparisons. The [net participation comparison](../youth-net/README.md) gives the corresponding result for attendance at any level among children of upper-secondary age. The [independent audit](../youth-audit/README.md) shows why the average is misleading. When the gross ratio and pupil count both rose, the estimate was −0.04 [−0.30, +0.22] across 138 countries. The positive slope was concentrated in contractions. It was weaker when the unemployment interval started a year later. There is little basis here for attributing an increase in youth unemployment to massification.
 
 The [country holdouts](forecast.csv) show almost no forecast gain from either signal. Adding the change in youth unemployment to past schooling reduced upper-secondary prediction error from 9.448 to 9.446 points. With a year between the intervals it slightly increased the error. Other measures, including underemployment, wider labour underutilization and informal work, also failed to give a reliable forward signal after adjustment. The [additional results](slack_results.csv) keep unemployment and the alternative measures on matched dates.
+
+### Did the same countries continue expanding when unemployment rose and fell?
+
+I kept countries with at least one rise and one fall in youth unemployment. For each direction I calculated the share of the following three-year periods in which the student count rose, then gave each country equal weight. The [paired comparison](continuation.csv) uses the same dates for student counts and gross ratios.
+
+| Level and sample | Countries | After a rise | After a fall | Difference in points, 95% interval |
+|---|---:|---:|---:|---:|
+| Upper secondary, all | 132 | 67.7% | 64.6% | +3.1 [−2.1, +8.3] |
+| Upper secondary, low and middle income | 80 | 73.2% | 74.3% | −1.0 [−7.7, +5.6] |
+| Tertiary, all | 121 | 71.4% | 78.3% | −6.9 [−12.6, −1.3] |
+| Tertiary, low and middle income | 72 | 78.9% | 83.3% | −4.4 [−11.4, +2.6] |
+
+The apparent tertiary difference falls to −1.7 [−7.5, +4.0] after adjustment for starting levels, income, population change, country and year. Neither the count nor ratio difference clears the four-test correction. The [country histories](continuation_histories.csv.gz) include overlapping windows. Requiring nonoverlapping windows reduces the samples to 70 and 73 countries respectively.
+
+The countries that started with relatively few pupils finishing secondary school were the most likely to keep expanding. Among the 57 countries in the lower half of initial upper-secondary completion, the upper-secondary roll grew in 79.9% of periods after a rise and 77.4% after a fall. In 41 of the 57, growth was more common than contraction in both sets of periods. The starting median was 37.58%. The tertiary comparison has a different median and a different set of countries. In its lower half, 45 of 55 countries expanded more often than they contracted under both conditions.
+
+### What sustained the larger school rolls?
+
+Using the [fixed progression calculation](intake.csv), I held the ratio of students to the official-age population times preceding-level completion fixed. In 70 low- and middle-income countries, upper-secondary enrolment grew at 3.26 annual log points after unemployment rose and 3.68 after it fell. The lower-secondary completion component contributed 1.97 and 2.02 points respectively. Population contributed another 0.58 and 0.41. Together these account arithmetically for 78% and 66% of growth. The residual was 0.71 and 1.25, with a difference of −0.54 [−1.58, +0.51].
+
+These are retrospective estimates from modelled completion, aligned four years earlier to approximate the end of school. The [windows](intake_windows.csv.gz) also contain the unshifted estimates and the much smaller samples with directly reported completion. The latter cover only 25 low- and middle-income countries in the aligned comparison. The residual includes changes in progression, time enrolled and measurement. This exercise cannot identify the choices of individual students. The [continuation plan](continuation_plan.md) and [intake plan](intake_plan.md) describe the tests.
 
 ### Continued growth after a pause
 
@@ -70,6 +91,8 @@ To replicate the core comparisons from the supplied files, use Python 3.10 or la
 
     python3 timing.py
     python3 persistence.py
+    python3 continuation.py
+    python3 intake.py
     python3 pause.py
     python3 forecast.py
     python3 ages.py
@@ -89,3 +112,5 @@ To replicate the core comparisons from the supplied files, use Python 3.10 or la
 The simulation seed is 62302. In phase.csv the rows marked refit update the starting unemployment control in each draw. The plain rows hold it fixed. Both use the observed changes in income, age, initial completion and survey spacing. The common rotation has 29 alternative dates. Nominal intervals in exploratory tables do not adjust for the number of possible specifications. The [timing plan](PLAN.md), [pause plan](pause_plan.md), [cohort plan](cohort_plan.md), [simulation plan](phase_plan.md) and [recession plan](recessions_plan.md) describe the successive comparisons and when they were proposed.
 
 For source reconstruction, `fetch.py` reads the WDI distribution, `prepare.py` reads the archived age, school and ILO inputs, `direct.py` and `slack.py` use the local ILOSTAT archive, and `gender_data.py` and `gender.py` use the UIS and ILO archives. The full national and aggregate releases are available through the URLs in the ledgers. These public sources change over time, so the frozen tables are necessary for exact replication.
+
+The [research brief](brief.pdf) brings the country comparisons and the China results together. Build it with `python3 brief.py` using ReportLab and pypdf after generating the figures here and in [china-choices](../china-choices/README.md).
