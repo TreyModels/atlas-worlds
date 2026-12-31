@@ -1,0 +1,155 @@
+study,area,new_result,interpretation
+MASSMECH,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/competition-dec30,wealth and survey comparisons,survey_did.csv (new WIDE extraction),"Check programme consistency, age range, initial gaps and exposure dates. Repeated surveys do not follow the same children."
+MASSMECH/constant-odds-01,wealth and survey comparisons,,"Check programme consistency, age range, initial gaps and exposure dates. Repeated surveys do not follow the same children."
+MASSMECH/council-dec30,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/council-dec30/admissions,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/applicant_competition,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/applicants,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/apprenticeships,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/birth_clock,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+MASSMECH/council-dec30/budget_share,funding or consumption,,Compare recorded changes by level or year. A cut or payment change may respond to previous expansion.
+MASSMECH/council-dec30/conditions,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/consumption,funding or consumption,cross.csv,Compare recorded changes by level or year. A cut or payment change may respond to previous expansion.
+MASSMECH/council-dec30/degree_signals,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/different_cuts,funding or consumption,funding_reversals.csv,A change in the household growth gap can accompany a reversal without covering the public cut.
+MASSMECH/council-dec30/dual_training,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/earnings_information,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/electricity,structural trends,extensions.csv (population access only),National electricity access is a different measure from school connections. The earlier school data lack regular pre-periods.
+MASSMECH/council-dec30/employer_module,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/external_spending,funding or consumption,,Compare recorded changes by level or year. A cut or payment change may respond to previous expansion.
+MASSMECH/council-dec30/first-round,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/grade_support,exposure and school operations,,Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/council-dec30/graduates,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+MASSMECH/council-dec30/growth,funding or consumption,,Compare recorded changes by level or year. A cut or payment change may respond to previous expansion.
+MASSMECH/council-dec30/guarantees,policy reports,estimates.csv; focused.csv; cross.csv; survey_did.csv,"Use only agreeing UIS releases, persistent changes and stable comparators. The report year may differ from implementation."
+MASSMECH/council-dec30/hiring_reasons,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/households,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/implementation,policy reports,,Check effective dates and affected grades against local law. Reported duration alone provides a comparison date.
+MASSMECH/council-dec30/job_reports,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/joint_counts,exposure and school operations,pauses.csv,Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/council-dec30/law,policy reports,,Tuvalu illustrates why a report change can be a coding change rather than a new law.
+MASSMECH/council-dec30/legibility,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/mobility_support,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+MASSMECH/council-dec30/objectives,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/offers_trials,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/paid_lessons,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/paid_time,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/policy_rank,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/primary_aid,funding or consumption,extensions.csv,Check staffing growth before payment changes and after them. Aid increases and declines are not randomized.
+MASSMECH/council-dec30/qualified_support,exposure and school operations,extensions.csv (teacher density only),Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/council-dec30/registration_costs,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/repeaters,exposure and school operations,primary.csv,Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/council-dec30/return_paths,exposure and school operations,,"The peak versus trough comparison needs two complete, distinct histories. The pause comparison has a different estimand."
+MASSMECH/council-dec30/review,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/council-dec30/school_choice,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/sector_dates,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+MASSMECH/council-dec30/stage_aid,funding or consumption,,Four-stage staffing coverage is sparse. Use the audited primary payments instead.
+MASSMECH/council-dec30/stage_staff,exposure and school operations,,Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/council-dec30/teacher_authority,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/council-dec30/thresholds,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+MASSMECH/council-dec30/tracks,exposure and school operations,,Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/demand-recovery,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/demand-recovery/audit,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/demand-recovery/feasibility,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/demand-recovery/pilot,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/dhs-advantage,wealth and survey comparisons,,"Check programme consistency, age range, initial gaps and exposure dates. Repeated surveys do not follow the same children."
+MASSMECH/dhs-positional-competition,wealth and survey comparisons,,"Check programme consistency, age range, initial gaps and exposure dates. Repeated surveys do not follow the same children."
+MASSMECH/dhs-saturation,wealth and survey comparisons,,"Check programme consistency, age range, initial gaps and exposure dates. Repeated surveys do not follow the same children."
+MASSMECH/dhs-wealth-transitions,wealth and survey comparisons,,"Check programme consistency, age range, initial gaps and exposure dates. Repeated surveys do not follow the same children."
+MASSMECH/diagnostics-dec29,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/eight-studies,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/01,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/02,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/03,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/04,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/05,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/06,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/07,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/08,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/eight-studies/checks,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/empirical-tests,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+MASSMECH/entrant-coverage,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+MASSMECH/four-tests,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/four-tests/01,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/four-tests/03,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/four-tests/06,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/four-tests/08,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/four-tests/checks,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/global-drafts,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/ilo-matrix,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/injection-dec29,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/latex,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/motor-test,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/pattern-comparison,exposure and school operations,,Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/persistence-hysteresis,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/philippines,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/philippines-jobs,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/progression-dec30,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/progression-dec30/cohorts,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+MASSMECH/progression-dec30/feedback,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+MASSMECH/progression-dec30/labour,labour and hiring,cross.csv,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/progression-dec30/timing,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/reader-revision,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/recovery-four,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/regional-alternatives,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/review-revision,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/spending-offsets,funding or consumption,funding_gaps.csv,Compare recorded changes by level or year. A cut or payment change may respond to previous expansion.
+MASSMECH/stage-mechanisms,policy reports,estimates.csv; cross.csv,Check effective dates and affected grades against local law. Reported duration alone provides a comparison date.
+MASSMECH/subic-occupations,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+MASSMECH/surplus-motor,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+MASSMECH/sustained-expansion,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/sustained-expansion/countries,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/sustained-expansion/history,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/sustained-expansion/simulation,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+MASSMECH/trajectories,exposure and school operations,estimates.csv; extensions.csv; pauses.csv,Use changes as descriptive comparisons. A pause or staffing change is an outcome of the system.
+MASSMECH/vacancy-history,labour and hiring,,"Check actual application or hiring records, qualifications and dates. Vacancies and aggregated employment do not identify the same individuals."
+overnight-research-2026-12-23,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+overnight-research-2026-12-23/astra-review,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/backcast-followup,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/comparative-transitions-dec26,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/cross-level-dec26,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/development-bundle,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/development-stress,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/district-cohorts-dec26,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/dyads-triads,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/education-onset,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/education-sequence,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/global-goals-dec26,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/global-history-dec26,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/health-chain,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/historical,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/household,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/independent-anchors,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/infrastructure-trajectories,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/mass-schooling-figures,paper or index,,Trace to source study and avoid counting manuscript versions as replications.
+overnight-research-2026-12-23/mass-schooling-figures/direction-111,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/mass-schooling-figures/entrant-forecast,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/mass-schooling-figures/entry-duration,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/mass-schooling-figures/entry-validation,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/mass-schooling-figures/frozen-canada,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/mass-schooling-figures/nine-systems,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/mass-schooling-figures/observed-audit,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/mass-schooling-figures/oecd-admissions,published studies and institutions,,"Preserve the original assignment and comparison. Do not recast trial, cutoff or single-year records as panel interventions."
+overnight-research-2026-12-23/mass-schooling-figures/outcome-matrix,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/mass-schooling-figures/overnight-matrices,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/mass-schooling-figures/rural-reach,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/mass-schooling-figures/shrinking-cohorts,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/mass-schooling-figures/state-coherence,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/mass-schooling-figures/state-coherence-three,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/mass-schooling-figures/upper-tertiary-direction,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/masseng-standup,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/modernization-pilot,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/modernization-simulation,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/mortality-rivals,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/pair-origins-dec26,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/public-health-simulation,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/road-coverage,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/secondary-followup-dec26,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/sequence-robustness,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/seven-systems-dec26,"forecast, simulation or verification",,"Use as a benchmark, diagnostic or simulation, not an independent observed policy change."
+overnight-research-2026-12-23/spending-growth-dec26,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/surplus-actors-dec26,structural trends,,Check coverage and trends before interpreting a dated change. Many exposures are outcomes or share common drivers.
+overnight-research-2026-12-23/survey-attendance,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/upper-secondary-mechanisms-dec26,"cohorts, entry and attainment",,"Check cohort timing, grade definitions and repeaters. Dated counts alone provide no untreated group."
+overnight-research-2026-12-23/wealth-definition-audit-dec26,wealth and survey comparisons,,"Check programme consistency, age range, initial gaps and exposure dates. Repeated surveys do not follow the same children."

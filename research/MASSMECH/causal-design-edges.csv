@@ -1,0 +1,19 @@
+source,relation,target,evidence
+causalml-16,requires,parallel trends and overlap,https://causalml-book.org/chapters/CausalML_chap_16.pdf
+causalml-17,requires,assignment threshold and continuity,https://causalml-book.org/chapters/CausalML_chap_17.pdf
+Philippines private vacancies,document,credential differences by curriculum,philippines-jobs/README.md
+Philippines public vacancies,document,Rating Division Grade 12 eligibility,four-tests/08/main.tex
+Rating Division Grade 12 eligibility,requires applicant histories to test,screening and interview access,four-tests/08/main.tex
+credential differences by curriculum,motivate,randomized eligibility information before schooling choice,philippines-jobs/README.md
+England exam threshold,documents,subsequent study near cutoff,council-dec30/thresholds/README.md
+subsequent study near cutoff,motivates,compare progression by prior course requirements,council-dec30/thresholds/README.md
+Ghana scholarship offer,identifies bundled intervention,fees plus late admission,council-dec30/offers_trials/README.md
+Nepal Grade 11 growth,motivates,track Grade 10 completers into Grade 11,progression-dec30/cohorts/cohort_grades.csv
+UIS duration reports,support reported-event comparisons,Compulsory and tuition-free extensions,did-dec31/estimates.csv
+Compulsory and tuition-free extensions,compare shifts between stages,Secondary relative to primary,did-dec31/cross.csv
+Secondary relative to primary,check role of repetition,Primary non-repeaters,did-dec31/primary.csv
+Joint enrolment and teacher counts,motivate follow-up after a pause,Upper secondary persistence,did-dec31/pauses.csv
+Primary aid payments,compare growth before and after,Staffing per child,did-dec31/extensions.csv
+OECD public cuts,compare reversals by stage,Household expenditure growth,did-dec31/funding_reversals.csv
+DHS and MICS,check coverage around reported changes,Wealth gaps,did-dec31/survey_did.csv
+MASSMECH inventory,indexes,Research designs,did-dec31/design_audit.csv
