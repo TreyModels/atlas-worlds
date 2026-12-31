@@ -142,3 +142,8 @@ Youth unemployment gap,predates widespread schooling in,observed low completion 
 Growth in first degree graduation,shows no consistent positive association with,youth unemployment in growing economies,council-dec31/youth-graduates/wider.csv
 China graduate waiting share,rose alongside,graduating cohort size,council-dec31/youth-graduates/waiting.csv
 Wage employment share,can rise while declining per adult,employment opportunities,council-dec31/youth-graduates/peers.csv
+Ageing from 20 to 24 into 25 to 29,coincides with declining,cohort unemployment,council-dec31/youth-entry/cohort.csv
+High skilled work by age,expands through,employment and job composition,council-dec31/youth-entry/accounting.csv
+Tertiary enrolment growth,coincides with lower relative,labour force participation at ages 20 to 24,council-dec31/youth-entry/exposure.csv
+Age gap in unemployment,is sensitive to source of,upper secondary completion,council-dec31/youth-entry/validation.csv
+Chinese short cycle graduates,face fewer eligible openings per graduate,central government competition,council-dec31/youth-entry/china.csv
