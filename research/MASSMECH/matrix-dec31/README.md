@@ -1,5 +1,7 @@
 # What keeps school systems growing?
 
+> **Grade 1 correction.** Use the [revised results](../council-dec31/alignment/README.md) for Grade 1 size and loss and the associated multiple-testing adjustments. The archived tables below describe the original run.
+
 The clearest finding is that the stream of pupils arriving at upper secondary can keep growing while the share enrolled stalls. Where the school-age population shrank, the number of pupils still rose in 41 of 104 pauses. In the 28 of those 41 histories with comparable completion estimates, more young people finishing lower secondary could have offset the demographic loss in half. At unchanged transition rates and time in school, that would have covered the entire increase in just one.
 
 [Explore the comparisons](matrix.html) · [Full results](matrix.csv.gz) · [Same histories before, during and after](checks.csv) · [Population and completion](decomposition.csv) · [Country periods](histories.csv)

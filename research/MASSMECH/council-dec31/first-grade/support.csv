@@ -1,0 +1,129 @@
+spec,outcome,kind,treated,controls,events,comparisons
+original,total,later,22,58,22,246
+original,total,prior,22,58,22,246
+original,total,change in growth,22,58,22,246
+sustained original dates,base,earlier,10,31,10,93
+sustained original dates,base,prior,10,31,10,93
+sustained original dates,base,later,10,31,10,93
+sustained original dates,base,earlier difference,10,31,10,93
+sustained original dates,base,change in growth,10,31,10,93
+sustained original dates,other,earlier,10,31,10,93
+sustained original dates,other,prior,10,31,10,93
+sustained original dates,other,later,10,31,10,93
+sustained original dates,other,earlier difference,10,31,10,93
+sustained original dates,other,change in growth,10,31,10,93
+sustained original dates,nonrepeaters_g1,earlier,10,31,10,93
+sustained original dates,nonrepeaters_g1,prior,10,31,10,93
+sustained original dates,nonrepeaters_g1,later,10,31,10,93
+sustained original dates,nonrepeaters_g1,earlier difference,10,31,10,93
+sustained original dates,nonrepeaters_g1,change in growth,10,31,10,93
+sustained original dates,primary_age,earlier,10,31,10,93
+sustained original dates,primary_age,prior,10,31,10,93
+sustained original dates,primary_age,later,10,31,10,93
+sustained original dates,primary_age,earlier difference,10,31,10,93
+sustained original dates,primary_age,change in growth,10,31,10,93
+sustained original dates,entrants,earlier,2,9,2,12
+sustained original dates,entrants,prior,2,9,2,12
+sustained original dates,entrants,later,2,9,2,12
+sustained original dates,entrants,earlier difference,2,9,2,12
+sustained original dates,entrants,change in growth,2,9,2,12
+sustained disjoint,base,earlier,8,23,8,67
+sustained disjoint,base,prior,8,23,8,67
+sustained disjoint,base,later,8,23,8,67
+sustained disjoint,base,earlier difference,8,23,8,67
+sustained disjoint,base,change in growth,8,23,8,67
+sustained disjoint,other,earlier,8,23,8,67
+sustained disjoint,other,prior,8,23,8,67
+sustained disjoint,other,later,8,23,8,67
+sustained disjoint,other,earlier difference,8,23,8,67
+sustained disjoint,other,change in growth,8,23,8,67
+sustained disjoint,nonrepeaters_g1,earlier,8,23,8,67
+sustained disjoint,nonrepeaters_g1,prior,8,23,8,67
+sustained disjoint,nonrepeaters_g1,later,8,23,8,67
+sustained disjoint,nonrepeaters_g1,earlier difference,8,23,8,67
+sustained disjoint,nonrepeaters_g1,change in growth,8,23,8,67
+sustained disjoint,primary_age,earlier,8,23,8,67
+sustained disjoint,primary_age,prior,8,23,8,67
+sustained disjoint,primary_age,later,8,23,8,67
+sustained disjoint,primary_age,earlier difference,8,23,8,67
+sustained disjoint,primary_age,change in growth,8,23,8,67
+sustained disjoint,entrants,earlier,1,6,1,6
+sustained disjoint,entrants,prior,1,6,1,6
+sustained disjoint,entrants,later,1,6,1,6
+sustained disjoint,entrants,earlier difference,1,6,1,6
+sustained disjoint,entrants,change in growth,1,6,1,6
+sustained after detection,base,earlier,7,15,7,40
+sustained after detection,base,prior,7,15,7,40
+sustained after detection,base,later,7,15,7,40
+sustained after detection,base,earlier difference,7,15,7,40
+sustained after detection,base,change in growth,7,15,7,40
+sustained after detection,other,earlier,7,15,7,40
+sustained after detection,other,prior,7,15,7,40
+sustained after detection,other,later,7,15,7,40
+sustained after detection,other,earlier difference,7,15,7,40
+sustained after detection,other,change in growth,7,15,7,40
+sustained after detection,nonrepeaters_g1,earlier,7,15,7,40
+sustained after detection,nonrepeaters_g1,prior,7,15,7,40
+sustained after detection,nonrepeaters_g1,later,7,15,7,40
+sustained after detection,nonrepeaters_g1,earlier difference,7,15,7,40
+sustained after detection,nonrepeaters_g1,change in growth,7,15,7,40
+sustained after detection,primary_age,earlier,7,15,7,40
+sustained after detection,primary_age,prior,7,15,7,40
+sustained after detection,primary_age,later,7,15,7,40
+sustained after detection,primary_age,earlier difference,7,15,7,40
+sustained after detection,primary_age,change in growth,7,15,7,40
+sustained after detection,entrants,earlier,1,6,1,6
+sustained after detection,entrants,prior,1,6,1,6
+sustained after detection,entrants,later,1,6,1,6
+sustained after detection,entrants,earlier difference,1,6,1,6
+sustained after detection,entrants,change in growth,1,6,1,6
+first original dates,base,earlier,9,18,9,45
+first original dates,base,prior,9,18,9,45
+first original dates,base,later,9,18,9,45
+first original dates,base,earlier difference,9,18,9,45
+first original dates,base,change in growth,9,18,9,45
+first original dates,other,earlier,9,18,9,45
+first original dates,other,prior,9,18,9,45
+first original dates,other,later,9,18,9,45
+first original dates,other,earlier difference,9,18,9,45
+first original dates,other,change in growth,9,18,9,45
+first original dates,nonrepeaters_g1,earlier,9,18,9,45
+first original dates,nonrepeaters_g1,prior,9,18,9,45
+first original dates,nonrepeaters_g1,later,9,18,9,45
+first original dates,nonrepeaters_g1,earlier difference,9,18,9,45
+first original dates,nonrepeaters_g1,change in growth,9,18,9,45
+first original dates,primary_age,earlier,9,18,9,45
+first original dates,primary_age,prior,9,18,9,45
+first original dates,primary_age,later,9,18,9,45
+first original dates,primary_age,earlier difference,9,18,9,45
+first original dates,primary_age,change in growth,9,18,9,45
+first original dates,entrants,earlier,2,6,2,8
+first original dates,entrants,prior,2,6,2,8
+first original dates,entrants,later,2,6,2,8
+first original dates,entrants,earlier difference,2,6,2,8
+first original dates,entrants,change in growth,2,6,2,8
+first disjoint,base,earlier,9,11,9,29
+first disjoint,base,prior,9,11,9,29
+first disjoint,base,later,9,11,9,29
+first disjoint,base,earlier difference,9,11,9,29
+first disjoint,base,change in growth,9,11,9,29
+first disjoint,other,earlier,9,11,9,29
+first disjoint,other,prior,9,11,9,29
+first disjoint,other,later,9,11,9,29
+first disjoint,other,earlier difference,9,11,9,29
+first disjoint,other,change in growth,9,11,9,29
+first disjoint,nonrepeaters_g1,earlier,9,11,9,29
+first disjoint,nonrepeaters_g1,prior,9,11,9,29
+first disjoint,nonrepeaters_g1,later,9,11,9,29
+first disjoint,nonrepeaters_g1,earlier difference,9,11,9,29
+first disjoint,nonrepeaters_g1,change in growth,9,11,9,29
+first disjoint,primary_age,earlier,9,11,9,29
+first disjoint,primary_age,prior,9,11,9,29
+first disjoint,primary_age,later,9,11,9,29
+first disjoint,primary_age,earlier difference,9,11,9,29
+first disjoint,primary_age,change in growth,9,11,9,29
+first disjoint,entrants,earlier,1,3,1,3
+first disjoint,entrants,prior,1,3,1,3
+first disjoint,entrants,later,1,3,1,3
+first disjoint,entrants,earlier difference,1,3,1,3
+first disjoint,entrants,change in growth,1,3,1,3

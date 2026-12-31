@@ -1,0 +1,11 @@
+# When schools added teachers during a pause
+
+Did a school system that added teachers while enrolment as a proportion of the school-age population was nearly stationary go on to enrol more children? I used a three-year interval during which the ratio changed by at most three points. I compared systems where the number of teachers grew at least 2% with systems where it grew less or fell.
+
+At primary level, systems that added teachers were 20 points more likely to add pupils over the following three years in the calendar comparison. Their school-age population grew 3.59 log points more. The earlier difference was 4.17. When I allowed for the number of pupils, age-group growth and staffing at the outset and over the preceding periods, the difference in the frequency of adding pupils was −1.04 points (−10.79 to +8.71).
+
+The difference in pupil growth relative to growth of the age group was −0.51 log points (−1.83 to +0.82) at primary, −0.66 (−2.73 to +1.40) at lower secondary and −1.06 (−7.56 to +5.44) at upper secondary. The comparisons used 122, 79 and 61 systems respectively. The upper-secondary controls had already been growing more slowly in enrolment relative to the age group before the pause. The same-year difference in tertiary growth frequency of 32 points fell to 12.7 (−2.97 to +28.39) in the adjusted comparison.
+
+The two calendar comparisons which passed Holm across 82 tests were growth of the primary-age population and growth in the tertiary roll. The accompanying audit checks their earlier differences on the same histories. Neither subsequent change relative to prior growth survived. These comparisons leave open the possibility that ministries were anticipating the number of children they would have to accommodate.
+
+Run capacity.py from the MASSMECH directory. Run test.R in this directory with clubSandwich. The primary measure is the difference between log growth in pupil and age counts, multiplied by 100. The more restrictive tests require stable official school structures and compare unchanged calendar windows. The exposure is based on the reported teacher count. It can include replacement, changing coverage and reassignment. The count does not measure vacancies or spare places.

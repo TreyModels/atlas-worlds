@@ -1,0 +1,9 @@
+# Independent check of earlier differences
+
+I reproduced the two signals in lead/results.csv on the original risk sets. Each country receives one unit of weight across its eligible windows, including countries with both kinds of observation. The alternative weighting gives one unit per country and exposure group. The audit table labels the original scheme country_weight and the alternative calendar. The original result used year effects in both. The audit includes 28 additional comparisons with a separate Holm adjustment. Its purpose is to examine whether the groups had already diverged.
+
+In primary schooling the subsequent difference of 3.59 log points concerns the increase in the number of children of school age. The earlier differences were 3.40 and 4.17 log points. The change from the immediately preceding difference was −0.59 (−2.56 to 1.38). In tertiary education the subsequent difference in the chance of enrolment growth was 32.00 percentage points. It had already been 14.32 points two intervals earlier and 24.16 points in the interval preceding the pause. The difference in changes was 7.84 (−11.67 to 27.35), compared with an earlier difference in changes of 9.85 (−2.46 to 22.15). Neither supports a new divergence following the pause.
+
+The original earlier comparisons include the initial ratio and teacher density at the end of the preceding interval, and changes in pupil and age counts during the pause. They therefore address a different question from the unconditioned earlier gaps. The annual series also allow one country to contribute several overlapping histories. The later comparison with a one-year gap uses a different endpoint than the main model. For that sensitivity, check whether stable school structure and unflagged observations extend to t+4 when applicable.
+
+Run `Rscript audit-lead.R ../lead` from this folder, with clubSandwich. Inputs are the previously generated capacity.csv. No new data are required.

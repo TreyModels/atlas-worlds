@@ -1,5 +1,7 @@
 # Why does schooling keep expanding?
 
+> **Grade 1 correction.** Use the [revised results](../council-dec31/alignment/README.md) for Grade 1 size and loss and the associated multiple-testing adjustments. The archived tables below describe the original run.
+
 [Checklist and estimates](MASSMECH-review.xlsx) · [All 268 decisions](review.csv) · [Full estimates](estimates.csv) · [Insufficient support](small_groups.csv)
 
 I went through each item in the checklist. There are 121 with an exploratory comparison, including 117 of the 119 marked for a first pass through the panels. The other two had too few suitable comparisons. For 11 items there is related evidence from a national accounting exercise, an experiment or a specific institution. A further 114 require records that are absent from the relevant project tables. The remaining 20 concern the design itself. The assessment column identifies where a comparison uses a proxy and where the question still needs different evidence.

@@ -1,0 +1,25 @@
+ID,contrast,unit,sample,kind,method,did_old,holm_all_old,did_new,holm_all_new,old_reject,new_reject,sign_change,difference
+M001,primary first grade size first sustained rise → primary_completion,pp,LMIC,growth,year,0.123159427,1.0,1.0993773967236027,1.0,False,False,False,0.9762179697236026
+M001,primary first grade size first sustained rise → primary_completion,pp,all,during,year,1.42009287,0.42465349044,0.037582816012402986,1.0,False,False,False,-1.382510053987597
+M001,primary first grade size first sustained rise → primary_completion,pp,all,growth,year,-0.0404498382,1.0,0.5311458352290446,1.0,False,False,True,0.5715956734290446
+M001,primary first grade size first sustained rise → primary_completion,pp,all,later,year,1.17993543,1.0,0.17212193003175003,1.0,False,False,False,-1.00781349996825
+M001,primary first grade size first sustained rise → primary_gross,pp,LMIC,growth,year,1.70667062,1.0,2.7392341913894613,1.0,False,False,False,1.0325635713894614
+M001,primary first grade size first sustained rise → primary_gross,pp,all,during,year,1.14299564,1.0,4.989294018490185,1.0,False,False,False,3.8462983784901845
+M001,primary first grade size first sustained rise → primary_gross,pp,all,growth,year,1.11782151,1.0,1.5073597016834972,1.0,False,False,False,0.38953819168349724
+M001,primary first grade size first sustained rise → primary_gross,pp,all,later,year,1.29185811,1.0,2.726109153738733,1.0,False,False,False,1.434251043738733
+M001,primary first grade size first sustained rise → primary_nonrepeat,log,LMIC,growth,year,-2.35719119,1.0,4.72576223580651,1.0,False,False,True,7.08295342580651
+M001,primary first grade size first sustained rise → primary_nonrepeat,log,all,during,year,5.23682144,1.0,8.36540430155992,0.555081585759779,False,False,False,3.12858286155992
+M001,primary first grade size first sustained rise → primary_nonrepeat,log,all,growth,year,-0.210423858,1.0,7.525928054569452,1.0,False,False,True,7.736351912569452
+M001,primary first grade size first sustained rise → primary_nonrepeat,log,all,later,year,6.04233503,0.4800276936179999,10.49886783472084,7.678900712441424e-05,False,True,False,4.45653280472084
+M022,primary birth cohort → log_grade1,log,all,growth,year,-5.34346705,1.0,-3.1732483469628434,1.0,False,False,False,2.1702187030371567
+M023,lower birth cohort → log_grade1,log,all,growth,year,0.540438523,1.0,-5.4454989798672155,1.0,False,False,True,-5.985937502867215
+M026,lower birth cohort → log_grade1,log,all,growth,year,0.540438523,1.0,-5.4454989798672155,1.0,False,False,True,-5.985937502867215
+M026,primary birth cohort → log_grade1,log,all,growth,year,-5.34346705,1.0,-3.1732483469628434,1.0,False,False,False,2.1702187030371567
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,LMIC,growth,year,5.55872269,1.0,0.34745338303782103,1.0,False,False,False,-5.211269306962179
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,Lower middle income countries,growth,year,,,-1.1477544622683598,1.0,False,False,False,
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,Upper middle income countries,growth,year,,,-1.1700316781924445,1.0,False,False,False,
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,all,during,year,1.0772655,1.0,-0.025112541123351484,1.0,False,False,True,-1.1023780411233515
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,all,growth,matched,17.9625856,1.0,0.2724583967830425,1.0,False,False,False,-17.690127203216957
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,all,growth,region,,,0.022210194786924403,1.0,False,False,False,
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,all,growth,year,7.31974361,1.0,0.08343561516664766,1.0,False,False,False,-7.236307994833352
+M051,primary_teachers_per_child rise → primary_grade1_loss,pp,all,later,year,3.53939074,1.0,0.3582662872480964,1.0,False,False,False,-3.1811244527519036

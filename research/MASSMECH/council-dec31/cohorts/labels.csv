@@ -1,0 +1,12 @@
+indicator,label
+20062,"Enrolment in primary education, both sexes (number)"
+21500,"Repeaters in Grade 1 of primary education, both sexes (number)"
+21502,"Repeaters in Grade 2 of primary education, both sexes (number)"
+21516,"Repeaters in primary education, all grades, both sexes (number)"
+41933,"Repeaters in Grade 1 of lower secondary general education, both sexes (number)"
+41934,"Repeaters in Grade 2 of lower secondary general education, both sexes (number)"
+REPR.1.CP,"Repetition rate in primary education (all grades), both sexes (%)"
+REPR.1.G1.CP,"Repetition rate in Grade 1 of primary education, both sexes (%)"
+REPR.1.G2.CP,"Repetition rate in Grade 2 of primary education, both sexes (%)"
+REPR.2.G1.CP,"Repetition rate in Grade 1 of lower secondary general education, both sexes (%)"
+REPR.2.G2.CP,"Repetition rate in Grade 2 of lower secondary general education, both sexes (%)"

@@ -1,5 +1,7 @@
 # Which comparisons survived the search?
 
+> **Grade 1 correction.** Use the [revised results](../council-dec31/alignment/README.md) for Grade 1 size and loss and the associated multiple-testing adjustments. The archived tables below describe the original run.
+
 The [original 4,380 comparisons](global.csv) produced 129 Holm rejections at 5%. I corrected a join in the household spending analysis and retained the original family size. The [corrected screen](corrected.csv) has 127 Holm rejections. Among these, 82 showed a detectable earlier difference on the common histories, 44 had no detectable earlier difference and retained a pointwise interval excluding zero on the common histories, and one lacked adequate earlier support. Only seven of the 44 concern a subsequent schooling outcome without defining it directly from the exposure or from a constructed entry pool. They describe three patterns.
 
 [All 127 earlier-trend checks](screened.csv) · [All specifications including follow-ups](all_tests.csv) · [Additional tests](new_tests.csv) · [Timing and population checks](focus.csv)

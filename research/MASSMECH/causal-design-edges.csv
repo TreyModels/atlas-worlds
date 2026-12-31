@@ -73,3 +73,17 @@ upper-secondary pauses,compare earlier during and later changes,pupils and teach
 birth counts,six-year lag and full cohort forecasts,primary enrolment,births-roll/README.md
 upper secondary pause,first and repeated windows with overlap weights,later pupil growth,pause-overlap/README.md
 last primary class,out-of-country forecasts with zero to two years of delay,lower-secondary enrolment,pipeline-timing/README.md
+UIS grade repetition rate,requires following year repeaters,Grade 1 size and loss,council-dec31/alignment/README.md
+Grade 1 size and loss,supersede earlier tests,corrected matrix and screens,council-dec31/alignment/matrix.csv.gz
+growth in first grade,compared with subsequent change,second-grade nonrepeaters,council-dec31/cohorts/README.md
+sustained first-grade expansion,adjusted for grade overlap and timing,primary nonrepeaters,council-dec31/first-grade/README.md
+first-grade growth,forecast validation,primary nonrepeaters,council-dec31/grade-replication/README.md
+hiring during a pause,compared with age group growth,subsequent enrolment,council-dec31/lead/README.md
+hiring during a pause,independent review,earlier growth,council-dec31/review/README.md
+teacher growth,paired changes,qualified teacher share,council-dec31/qualifications/README.md
+birth counts,calendar forecast,upper secondary expansion after a pause,council-dec31/birth-flows/README.md
+compulsory schooling,distinguishes stage reached,upper secondary enrolment,council-dec31/policy/README.md
+Subic vacancies,matched employer and title,experience and college requirements,council-dec31/institutions/README.md
+Brazil second secondary schools,compared in state and year,first-year and later grades,council-dec31/brazil/README.md
+Brazil second secondary schools,associated with,reported rooms and staff,council-dec31/brazil-capacity/README.md
+Brazil second secondary schools,geographic sensitivity,nearby enrolment,council-dec31/spillovers/README.md

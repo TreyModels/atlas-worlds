@@ -1,0 +1,49 @@
+series,stage,sample,kind,windows,systems,up,pct,equal_country_pct
+main,primary,eligible,both,159,66,145,91.19496855345912,90.31385281385282
+main,primary,eligible,no rise,388,86,87,22.422680412371136,27.372347324917705
+main,primary,eligible,nonrepeaters only,173,71,154,89.01734104046243,88.33333333333334
+main,primary,eligible,repeaters only,18,16,12,66.66666666666666,65.625
+main,primary,scored,both,121,54,109,90.08264462809917,89.75308641975309
+main,primary,scored,no rise,312,79,72,23.076923076923077,28.336694950618995
+main,primary,scored,nonrepeaters only,149,63,131,87.91946308724832,86.22826908541195
+main,primary,scored,repeaters only,13,11,10,76.92307692307693,77.27272727272727
+main,lower_general,eligible,both,159,61,142,89.30817610062893,90.75136612021858
+main,lower_general,eligible,no rise,260,67,40,15.384615384615385,18.42682193428462
+main,lower_general,eligible,nonrepeaters only,164,69,140,85.36585365853658,83.59903381642512
+main,lower_general,eligible,repeaters only,26,23,14,53.84615384615385,52.17391304347826
+main,lower_general,scored,both,106,49,96,90.56603773584906,92.6530612244898
+main,lower_general,scored,no rise,190,52,28,14.736842105263156,16.44142716258101
+main,lower_general,scored,nonrepeaters only,132,61,112,84.84848484848484,83.4153005464481
+main,lower_general,scored,repeaters only,21,19,10,47.61904761904761,47.368421052631575
+integer,primary,eligible,both,48,20,42,87.5,85.35714285714285
+integer,primary,eligible,no rise,102,34,32,31.372549019607842,33.28947368421053
+integer,primary,eligible,nonrepeaters only,29,18,27,93.10344827586206,91.66666666666666
+integer,primary,eligible,repeaters only,5,4,4,80.0,75.0
+integer,primary,scored,both,36,15,32,88.88888888888889,89.77777777777777
+integer,primary,scored,no rise,89,31,27,30.337078651685395,30.510752688172037
+integer,primary,scored,nonrepeaters only,24,14,22,91.66666666666666,89.28571428571429
+integer,primary,scored,repeaters only,4,3,3,75.0,66.66666666666666
+integer,lower_general,eligible,both,74,32,67,90.54054054054053,95.0
+integer,lower_general,eligible,no rise,90,32,17,18.88888888888889,22.328869047619047
+integer,lower_general,eligible,nonrepeaters only,72,41,61,84.72222222222221,85.16260162601625
+integer,lower_general,eligible,repeaters only,13,11,7,53.84615384615385,50.0
+integer,lower_general,scored,both,56,27,49,87.5,92.8395061728395
+integer,lower_general,scored,no rise,76,23,14,18.421052631578945,24.026915113871635
+integer,lower_general,scored,nonrepeaters only,59,35,48,81.35593220338984,81.66666666666667
+integer,lower_general,scored,repeaters only,10,9,5,50.0,50.0
+rounded,primary,eligible,both,159,65,143,89.937106918239,88.62637362637363
+rounded,primary,eligible,no rise,392,88,89,22.70408163265306,28.635087168280947
+rounded,primary,eligible,nonrepeaters only,170,71,151,88.8235294117647,88.5177733065057
+rounded,primary,eligible,repeaters only,17,15,12,70.58823529411765,70.0
+rounded,primary,scored,both,120,53,106,88.33333333333333,87.67295597484276
+rounded,primary,scored,no rise,315,80,75,23.809523809523807,29.74984737484737
+rounded,primary,scored,nonrepeaters only,147,64,129,87.75510204081633,86.66666666666666
+rounded,primary,scored,repeaters only,13,11,10,76.92307692307693,77.27272727272727
+rounded,lower_general,eligible,both,159,60,140,88.0503144654088,89.6626984126984
+rounded,lower_general,eligible,no rise,260,67,43,16.538461538461537,19.95204215353469
+rounded,lower_general,eligible,nonrepeaters only,164,70,140,85.36585365853658,82.88095238095238
+rounded,lower_general,eligible,repeaters only,26,24,15,57.692307692307686,56.25
+rounded,lower_general,scored,both,106,48,93,87.73584905660378,89.30555555555556
+rounded,lower_general,scored,no rise,192,52,30,15.625,17.808948530102377
+rounded,lower_general,scored,nonrepeaters only,130,61,111,85.38461538461539,83.96174863387978
+rounded,lower_general,scored,repeaters only,21,20,11,52.38095238095239,52.5

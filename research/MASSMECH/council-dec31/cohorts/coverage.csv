@@ -1,0 +1,13 @@
+series,stage,sample,n,systems,start,end
+main,primary,eligible,738,104,2000,2022
+main,primary,scored,595,92,2005,2022
+main,lower_general,eligible,609,89,2000,2022
+main,lower_general,scored,449,75,2007,2022
+integer,primary,eligible,184,43,2000,2022
+integer,primary,scored,153,37,2005,2022
+integer,lower_general,eligible,249,55,2000,2022
+integer,lower_general,scored,201,44,2009,2022
+rounded,primary,eligible,738,104,2000,2022
+rounded,primary,scored,595,92,2005,2022
+rounded,lower_general,eligible,609,89,2000,2022
+rounded,lower_general,scored,449,75,2007,2022

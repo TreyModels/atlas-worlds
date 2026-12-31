@@ -1,0 +1,85 @@
+"stage","kind","y","n","n1","n0","windows"
+"lower","calendar","later_excess",79,53,51,301
+"lower","adjusted","later_excess",79,53,51,301
+"lower","calendar","later_ger",79,53,51,301
+"lower","adjusted","later_ger",79,53,51,301
+"lower","calendar","later_roll",79,53,51,301
+"lower","adjusted","later_roll",79,53,51,301
+"lower","calendar","later_age",79,53,51,301
+"lower","adjusted","later_age",79,53,51,301
+"lower","calendar","later_up",79,53,51,301
+"lower","adjusted","later_up",79,53,51,301
+"lower","earlier","early_excess",79,53,51,301
+"lower","earlier","prior_excess",79,53,51,301
+"lower","earlier","early_up",79,53,51,301
+"lower","earlier","prior_up",79,53,51,301
+"lower","within","later_excess",25,25,25,172
+"lower","pupils growing","later_excess",40,28,20,97
+"lower","unflagged","later_excess",28,17,17,84
+"lower","staff threshold 0","later_excess",79,60,47,301
+"lower","staff threshold 5","later_excess",79,46,63,309
+"lower","same dates","later_excess",74,51,44,258
+"lower","disjoint","lead_excess",74,51,44,258
+"primary","calendar","later_excess",122,105,89,650
+"primary","adjusted","later_excess",122,105,89,650
+"primary","calendar","later_ger",122,105,89,650
+"primary","adjusted","later_ger",122,105,89,650
+"primary","calendar","later_roll",122,105,89,650
+"primary","adjusted","later_roll",122,105,89,650
+"primary","calendar","later_age",122,105,89,650
+"primary","adjusted","later_age",122,105,89,650
+"primary","calendar","later_up",122,105,89,650
+"primary","adjusted","later_up",122,105,89,650
+"primary","earlier","early_excess",122,105,89,650
+"primary","earlier","prior_excess",122,105,89,650
+"primary","earlier","early_up",122,105,89,650
+"primary","earlier","prior_up",122,105,89,650
+"primary","within","later_excess",72,72,72,521
+"primary","pupils growing","later_excess",79,70,36,273
+"primary","unflagged","later_excess",68,59,44,311
+"primary","staff threshold 0","later_excess",122,109,77,650
+"primary","staff threshold 5","later_excess",122,90,98,650
+"primary","same dates","later_excess",115,100,83,574
+"primary","disjoint","lead_excess",115,100,83,574
+"tertiary","calendar","later_excess",79,60,48,272
+"tertiary","adjusted","later_excess",79,60,48,272
+"tertiary","calendar","later_ger",79,60,48,272
+"tertiary","adjusted","later_ger",79,60,48,272
+"tertiary","calendar","later_roll",79,60,48,272
+"tertiary","adjusted","later_roll",79,60,48,272
+"tertiary","calendar","later_age",79,60,48,272
+"tertiary","adjusted","later_age",79,60,48,272
+"tertiary","calendar","later_up",79,60,48,272
+"tertiary","adjusted","later_up",79,60,48,272
+"tertiary","earlier","early_excess",79,60,48,272
+"tertiary","earlier","prior_excess",79,60,48,272
+"tertiary","earlier","early_up",79,60,48,272
+"tertiary","earlier","prior_up",79,60,48,272
+"tertiary","within","later_excess",29,29,29,166
+"tertiary","pupils growing","later_excess",50,42,19,129
+"tertiary","unflagged","later_excess",40,35,22,140
+"tertiary","staff threshold 0","later_excess",79,65,43,272
+"tertiary","staff threshold 5","later_excess",79,56,55,272
+"tertiary","same dates","later_excess",67,51,39,233
+"tertiary","disjoint","lead_excess",67,51,39,233
+"upper","calendar","later_excess",61,36,36,154
+"upper","adjusted","later_excess",61,36,36,154
+"upper","calendar","later_ger",61,36,36,154
+"upper","adjusted","later_ger",61,36,36,154
+"upper","calendar","later_roll",61,36,36,154
+"upper","adjusted","later_roll",61,36,36,154
+"upper","calendar","later_age",61,36,36,154
+"upper","adjusted","later_age",61,36,36,154
+"upper","calendar","later_up",61,36,36,154
+"upper","adjusted","later_up",61,36,36,154
+"upper","earlier","early_excess",61,36,36,154
+"upper","earlier","prior_excess",61,36,36,154
+"upper","earlier","early_up",61,36,36,154
+"upper","earlier","prior_up",61,36,36,154
+"upper","within","later_excess",11,11,11,57
+"upper","pupils growing","later_excess",11,7,5,13
+"upper","unflagged","later_excess",13,10,5,26
+"upper","staff threshold 0","later_excess",61,42,32,154
+"upper","staff threshold 5","later_excess",61,30,43,154
+"upper","same dates","later_excess",53,30,30,131
+"upper","disjoint","lead_excess",53,30,30,131
