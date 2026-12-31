@@ -109,6 +109,7 @@ table([['','Youth unemployment','','Tertiary enrolment',''],['','2019','2025','2
        ['World','15.25%','13.41%','38.71%','43.82%'],['China','10.68%','15.80%','56.61%','75.81%']],
       [84,108,109,109,108])
 paragraph('Youth unemployment is measured among labour force participants aged 15-24. The enrolment measure is the gross ratio, which includes students of all ages. Of the 104 countries with both measures in 2019 and 2024, 40 saw both rise. China alone recorded increases of at least 4.36 points in unemployment and 20.27 points in enrolment. Only 45 countries had both measures through 2025.')
+paragraph('China had 3.5 million more unemployed young people in 2023 than in 2019. At the 2019 labour-force size, the unemployment rate would still have risen 4.2 points out of the observed 4.9.')
 section('How often did the number of students grow?')
 table([['Level','Countries','After a rise','After a fall','Difference (95% interval)'],
        ['Upper secondary','132','67.7%','64.6%','+3.1 (-2.1 to +8.3)'],
@@ -116,10 +117,10 @@ table([['Level','Countries','After a rise','After a fall','Difference (95% inter
        ['Tertiary','121','71.4%','78.3%','-6.9 (-12.6 to -1.3)'],
        ['Low and middle income','72','78.9%','83.3%','-4.4 (-11.4 to +2.6)']],
       [143,60,70,68,177])
-paragraph('I compared changes in youth unemployment over three years with changes in enrolment over the next three. I calculated the proportion of periods with growth for each country and gave each country equal weight. The differences are in percentage points. The tertiary difference shrinks to -1.7 points after accounting for starting levels, population and income changes, country and year. None of the four pooled comparisons of counts and ratios survived correction for multiple tests.')
+paragraph('I compared three-year changes in youth unemployment with enrolment over the next three years. Each country receives equal weight. The differences are in percentage points. The tertiary difference shrinks to -1.7 points after accounting for starting levels, population and income changes, country and year. None of the four pooled comparisons of counts and ratios survived correction for multiple tests.')
 section('Where schooling started low')
 paragraph('Among the 57 countries in the lower half of initial upper-secondary completion, enrolment grew in 80% of periods after unemployment rose and 77% after it fell. In 41 of these countries, growth was more common than contraction in both sets of periods. The median starting rate was 37.6%.')
-end([('World Bank and ILO','https://data.worldbank.org/indicator/SL.UEM.1524.ZS'),('UNESCO enrolment','https://data.worldbank.org/indicator/SE.TER.ENRR'),('Country histories',repo+'youth-global/continuation.csv'),('Methods and data',repo+'youth-global')])
+end([('World Bank and ILO','https://data.worldbank.org/indicator/SL.UEM.1524.ZS'),('UNESCO enrolment','https://data.worldbank.org/indicator/SE.TER.ENRR'),('China labour force',repo+'china-tertiary/population.csv'),('Country histories',repo+'youth-global/continuation.csv'),('Methods and data',repo+'youth-global')])
 
 start(2,'When did unemployment matter?')
 paragraph('A survey of secondary completion usually observes young people three to five years past the official age for finishing school. I matched the unemployment measure to the years when these cohorts would have been in school. In 122 countries, a five-point increase in youth unemployment over those years went with 1.47 percentage points more upper-secondary completion.')

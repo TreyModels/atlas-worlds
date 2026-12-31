@@ -45,3 +45,22 @@ The [Peking University graduate survey](../youth-studies/README.md) provides a s
 The [regional tables](tertiary.csv) include source URLs for all 14 originals. The 2015–20 tables list ordinary bachelor and short-cycle courses together. From 2021 vocational bachelor programmes appear separately. A blank vocational bachelor intake in the 2023 provincial table is zero where total intake equals short-cycle intake and the vocational bachelor roll is zero. Every provincial sum reproduces the published national total for graduates, entrants and enrolment. These series exclude transfers into bachelor courses reported separately by the ministry.
 
 Run `python3 flows.py` and `python3 labour.py` with pandas, NumPy and SciPy. The [lag comparisons](lag_checks.csv) and [forecast](forecast.csv) report the changes and province estimates. The [direct ILO estimates](ilo_vintage.csv) use the six public files identified by the indicator codes in labour.py. The [World Bank-based comparison](labour_change.csv) reads the frozen [global panel](../youth-global/panel.csv.gz). The [scenarios](scenario_checks.csv) report the sensitivity to labour-force entry and unemployment assumptions. For the year 2025, the [ministry bulletin](https://hudong.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202607/t20260706_1442870.html) reports 5.73 million short-cycle graduates. The regional data stop in 2024. The [national check](national_check.csv) uses the transfer-adjusted figure for 2021.
+
+## How much of the rise was a change in the denominator?
+
+Between 2019 and 2023, the two distributions agree on the size of the increase in unemployment. They differ somewhat on the loss of employment. The [count comparison](population.csv) uses the common years in the estimates for ages 15–24. The population for the direct ILO distribution is the labour force divided by the participation rate, which is rounded. The World Bank comparison uses UN age counts.
+
+| Change, 2019–23 | China, World Bank | China, ILOSTAT | World, ILOSTAT |
+|---|---:|---:|---:|
+| People aged 15–24 | −3.61m | −3.61m | +31.73m |
+| Employed | −7.24m | −6.72m | +15.38m |
+| Unemployed | +3.53m | +3.50m | −6.12m |
+| Outside the labour force | +0.10m | −0.39m | +22.47m |
+| Unemployment rate | +4.88 pp | +4.97 pp | −1.40 pp |
+| Unemployment change at initial labour-force size | +4.20 pp | +4.34 pp | −1.18 pp |
+
+China had around **3.5 million more unemployed young people**. Holding the 2019 labour force fixed leaves 4.2 to 4.3 points of the increase. The smaller denominator adds about two thirds of a point. At the average employment rate for the two years, the shrinking youth population accounts for about 1.5 to 1.6 million of the decline in employment. The fall in the share working accounts for the remaining 5.2 to 5.7 million. The two distributions disagree on the labour-force change in 2021–23 but both put the number unemployed substantially higher.
+
+Meanwhile China’s [tertiary roll](school_population.csv) rose by 12.42 million, from 47.00 million to 59.42 million. The gross ratio rose from 56.61% to 74.59%. Keeping the official-age population fixed at its 2019 size gives a 2023 ratio of 71.57%. The count increase thus accounts for about 15 of the 18 points in the gross ratio when calculated first. Tertiary students can be older than 24 or employed. A change in the number enrolled cannot be subtracted from the change in the number working.
+
+Run `python3 population.py` with pandas to reproduce the [comparison](population_plan.md). The count decomposition uses the average of the two endpoint rates for the population term and the average of the two endpoint populations for the rate term. The unemployment comparison instead holds the initial labour force constant and attributes the rest to the denominator. These are accounting identities.
