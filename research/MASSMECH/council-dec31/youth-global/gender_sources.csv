@@ -1,0 +1,4 @@
+url,sha256
+https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR.FE?downloadformat=csv,0a71d20549b974e421bae023e20437f2657ec015f024d13d8eeb95af6feae143
+https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR.MA?downloadformat=csv,705f148646708182f7925917fc0a05d4b32eb66e41a8e98e5ab17e0dcac211a0
+UIS OPRI November 2026,eac7b6f4ae6544974337d65e444330508b44ce94885b74364e59787be659bdac

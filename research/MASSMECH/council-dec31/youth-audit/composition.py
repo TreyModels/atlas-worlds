@@ -1,0 +1,38 @@
+from models import *
+fit('main',x)
+fit('growing',x[x.growing.eq(1)])
+fit('shrinking',x[x.growing.eq(0)])
+fit('nonshrinking_cohort',x[x.cohort_growth.eq(1)])
+fit('shrinking_cohort',x[x.cohort_growth.eq(0)])
+fit('ratio_rises',x[x.rise.eq(1)])
+fit('ratio_falls_or_flat',x[x.rise.eq(0)])
+fit('ratio_and_roll_rise',x[x.rise.eq(1)&x.growing.eq(1)])
+fit('ratio_rise_roll_flat_or_shrinks',x[x.rise.eq(1)&x.growing.eq(0)])
+fit('ratio_and_roll_rise_nonshrinking_cohort',x[x.rise.eq(1)&x.growing.eq(1)&x.cohort_growth.eq(1)])
+for name,indicator in [('roll','growing'),('cohort','cohort_growth'),('ratio','rise'),('income','high'),('over','above100')]:
+    key='rise_'+name if name!='ratio' else 'rise_component'
+    if name in ['income','over']:
+        key='rise_high' if name=='income' else 'rise_over'
+    fit('interaction_'+name,x,['growth',key],[*std,indicator] if name!='income' else std)
+fit('piecewise_age',x,controls=[*std[:-1],'age_up','age_down'])
+fit('piecewise_ratio',x,['growth','growth_lower'])
+fit('extra_youth_age_control',x,controls=[*std,'youth_delta'])
+fit('future_population',x,controls=[*std,'future_age','next_youth_delta'])
+fit('prior_unemployment_change',x,controls=[*std,'previous_ue'])
+
+fit('gross_ratio_identity',x,['roll_effect','cohort_effect'],std[:-1])
+fit('gross_ratio_identity_and_population',x,['roll_effect','cohort_effect'],std)
+fit('gross_ratio_identity_only_pupil',x,['roll_effect'],std)
+fit('no_ratio_identity_fail',x[x.residual.abs()<=.01])
+fit('no_large_roll_changes',x[x.roll_delta.abs()<=20])
+fit('prior_upper_cohort_sample',x[x.growing.eq(1)],['roll_effect'],std)
+fit('low_and_middle',x[x.income.eq(1)])
+fit('high',x[x.high.eq(1)])
+fit('low_and_middle_growing',x[x.income.eq(1)&x.growing.eq(1)])
+fit('high_growing',x[x.high.eq(1)&x.growing.eq(1)])
+fit('low_and_middle_shrinking',x[x.income.eq(1)&x.growing.eq(0)])
+fit('high_shrinking',x[x.high.eq(1)&x.growing.eq(0)])
+fit('non_pandemic_ratio_growth',x[x.year.le(2016)&x.rise.eq(1)])
+fit('later_growth_growing',x[x.growing.eq(1)],outcome='youth_delta_disjoint')
+fit('later_growth_shrinking',x[x.growing.eq(0)],outcome='youth_delta_disjoint')
+pd.DataFrame(out).to_csv(here/'composition.csv',index=False,float_format='%.8g')

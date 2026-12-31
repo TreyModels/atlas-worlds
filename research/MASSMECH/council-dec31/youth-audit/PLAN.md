@@ -1,0 +1,9 @@
+# Independent upper-secondary timing audit
+
+Use the frozen youth-global panel and observed monthly-independent annual survey sources. Recompute the primary three-year schooling change and ensuing three-year unemployment change by calendar-year lookup. Use explicit country and anchor year dummies, weighted least squares with each economy's weights summing to one, and clustered residual scores with the finite-sample correction for all fitted parameters. Compare to the published primary coefficient and uncertainty.
+
+For timing, keep the same episodes with full schooling and labor data through t+4 and compare changes t to t+3, t+1 to t+4, the first year alone and the fourth year alone. Check whether the first year, a boundary observation, or deterioration in subsequent years accounts for the difference. Examine more distant one-year and three-year intervals only on common support. Include prior and concurrent changes on the same risk set using a frozen earlier labor-market level. Report these as temporal diagnostics.
+
+Test observed youth rates from the same data source on each date and compare against modelled outcomes for exactly the same cells, first using the same controls, then using observed baseline unemployment. Evaluate whether the primary result is concentrated where source observations are absent. Test with reported WDI national estimates and compare the youth versus adult age gap and the youth population shares unemployed, employed or out of the labor force.
+
+Check sensitivity to the required future schooling data, early and late enrollment reporting, pandemic windows, very large enrollments or changes, and whether elevated gross ratios reflect larger student counts or shrinking eligible populations. Use fixed support where possible. Do not interpret as causal or as an individual school-to-work transition.

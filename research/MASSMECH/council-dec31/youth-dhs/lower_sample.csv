@@ -1,0 +1,70 @@
+code,program,year,year1,duration,income,gain,delta,Total0,Total1,youth_u0,youth_u1,agree,shared
+BEN,DHS,2001,2006,4,Lower middle income countries,10.19,-0.43258333,11.1,21.29,1.4108333,0.97825,True,True
+BGD,DHS,2000,2004,3,Lower middle income countries,0.92,2.1863333,38.46,39.38,6.5901111,8.7764444,False,False
+BGD,DHS,2004,2007,3,Lower middle income countries,2.38,-0.80955555,39.38,41.76,8.7764444,7.9668889,True,True
+BGD,DHS,2007,2011,3,Lower middle income countries,8.87,0.026666667,41.76,50.63,7.9668889,7.9935556,True,True
+BGD,DHS,2011,2014,3,Lower middle income countries,4.3,0.26088889,50.63,54.93,7.9935556,8.2544444,True,True
+BLZ,MICS,2011,2015,4,Upper middle income countries,-4.7,-3.0325833,42.05,37.35,19.8775,16.844917,False,True
+BOL,DHS,2003,2008,2,Lower middle income countries,6.45,1.1633333,77.48,83.93,3.8426667,5.006,True,True
+COD,DHS,2007,2013,2,Low income countries,17.75,1.5831667,35.71,53.46,5.1378333,6.721,True,True
+COL,DHS,2000,2005,4,Upper middle income countries,4.94,14.2365,57.46,62.4,17.532917,31.769417,False,False
+COL,DHS,2005,2010,4,Upper middle income countries,10.21,-7.5351667,62.4,72.61,31.769417,24.23425,True,True
+COL,DHS,2010,2015,4,Upper middle income countries,3.49,-1.8535,72.61,76.1,24.23425,22.38075,False,True
+CUB,MICS,2010,2014,3,Upper middle income countries,-0.33,0.37677778,97.83,97.5,4.1752222,4.552,True,True
+CUB,MICS,2014,2019,3,Upper middle income countries,-2.46,2.2557778,97.5,95.04,4.552,6.8077778,False,True
+DOM,DHS,2007,2013,2,Upper middle income countries,8.99,-1.5753333,73.3,82.29,13.107,11.531667,True,True
+GNB,MICS,2014,2019,3,Low income countries,13.75,0.062555555,17.08,30.83,3.8407778,3.9033333,False,False
+GUY,MICS,2014,2020,3,High income countries,12.3,2.0276667,84.05,96.35,22.130778,24.158444,False,False
+JOR,DHS,2002,2007,4,Lower middle income countries,2.64,1.7678333,86.33,88.97,31.8415,33.609333,True,True
+JOR,DHS,2007,2012,4,Lower middle income countries,-0.16,-1.0091667,88.97,88.81,33.609333,32.600167,True,True
+JOR,DHS,2012,2017,4,Lower middle income countries,-1.84,-2.8426667,88.81,86.97,32.600167,29.7575,True,True
+JOR,DHS,2017,2023,4,Lower middle income countries,1.25,7.0874167,86.97,88.22,29.7575,36.844917,True,True
+KGZ,MICS,2014,2018,5,Lower middle income countries,3.06,1.2616,95.86,98.92,6.173,7.4346,False,False
+KGZ,MICS,2018,2023,5,Lower middle income countries,0.16,2.2988,98.92,99.08,7.4346,9.7334,False,False
+KHM,DHS,2000,2005,3,Lower middle income countries,9.37,-0.14577778,17.39,26.76,1.3654444,1.2196667,False,False
+KHM,DHS,2005,2010,3,Lower middle income countries,9.92,0.52766667,26.76,36.68,1.2196667,1.7473333,True,True
+KHM,DHS,2010,2014,3,Lower middle income countries,3.84,-0.68333333,36.68,40.52,1.7473333,1.064,True,True
+LBR,DHS,2007,2013,3,Low income countries,12.75,0.016555555,12.79,25.54,3.1085556,3.1251111,True,True
+LBR,DHS,2013,2019,3,Low income countries,1.81,-1.2265556,25.54,27.35,3.1251111,1.8985556,True,True
+LSO,DHS,2009,2014,3,Lower middle income countries,-3.81,0.34177777,30.37,26.56,22.478556,22.820333,True,True
+MDG,DHS,2004,2009,4,Low income countries,-0.86,-3.0140833,14.07,13.21,8.4161667,5.4020833,True,True
+MLI,DHS,2001,2006,3,Low income countries,6.12,-0.083444445,8.62,14.74,2.1867778,2.1033333,True,True
+MLI,MICS,2010,2015,3,Low income countries,9.11,0.036555556,19.36,28.47,2.1331111,2.1696667,False,True
+MNE,MICS,2013,2018,4,Upper middle income countries,-4.28,1.5410833,98.95,94.67,38.301583,39.842667,True,True
+MWI,DHS,2000,2004,4,Low income countries,6.5,-0.12466667,15.95,22.45,6.80675,6.6820833,False,False
+MWI,DHS,2004,2010,4,Low income countries,3.3,0.008166667,22.45,25.75,6.6820833,6.69025,True,True
+MWI,MICS,2014,2020,4,Low income countries,1.3,0.24441667,21.77,23.07,6.52425,6.7686667,True,True
+NAM,DHS,2007,2013,3,Lower middle income countries,12.54,2.2792222,43.9,56.44,41.611222,43.890444,True,True
+NER,DHS,2006,2012,4,Low income countries,0.24,1.1045833,5.59,5.83,3.30875,4.4133333,True,True
+NGA,DHS,2003,2008,3,Lower middle income countries,10.1,-0.18677778,39.98,50.08,7.4834444,7.2966667,True,True
+NGA,DHS,2008,2013,3,Lower middle income countries,1.57,0.559,50.08,51.65,7.2966667,7.8556667,True,True
+NPL,DHS,2006,2011,3,Lower middle income countries,17.26,0.23555555,42.32,59.58,18.900556,19.136111,False,False
+NPL,DHS,2011,2016,3,Lower middle income countries,10.1,0.14144445,59.58,69.68,19.136111,19.277556,False,True
+NPL,DHS,2016,2022,3,Lower middle income countries,7.78,0.289,69.68,77.46,19.277556,19.566556,False,False
+NPL,MICS,2010,2014,3,Lower middle income countries,16.12,0.12111111,49.45,65.57,19.097889,19.219,False,False
+NPL,MICS,2014,2019,3,Lower middle income countries,6.3,0.16522222,65.57,71.87,19.219,19.384222,False,True
+PHL,DHS,2008,2013,3,Lower middle income countries,3.31,0.57488889,67.96,71.27,9.0993333,9.6742222,True,True
+PHL,DHS,2017,2022,4,Lower middle income countries,6,-1.8751667,78.32,84.32,9.4941667,7.619,False,True
+PSE,MICS,2010,2014,6,Lower middle income countries,-0.28,0.29077778,86.22,85.94,33.012278,33.303056,True,True
+RWA,DHS,2000,2005,3,Low income countries,-1.57,-0.06755555,7.48,5.91,15.390222,15.322667,False,False
+RWA,DHS,2005,2010,3,Low income countries,9.53,0.522,5.91,15.44,15.322667,15.844667,False,False
+RWA,DHS,2010,2015,3,Low income countries,12.49,0.26411111,15.44,27.93,15.844667,16.108778,True,True
+RWA,DHS,2015,2020,3,Low income countries,2.12,0.47422222,27.93,30.05,16.108778,16.583,True,True
+SDN,MICS,2010,2014,2,Low income countries,-5.5,1.1758333,56.68,51.18,24.121333,25.297167,False,False
+SLE,DHS,2008,2013,3,Low income countries,19.96,0.35133333,20.42,40.38,6.6327778,6.9841111,True,True
+SLE,DHS,2013,2019,3,Low income countries,6.57,1.5954444,40.38,46.95,6.9841111,8.5795556,True,True
+SRB,MICS,2014,2019,4,Upper middle income countries,-0.04,4.80825,98.3,98.26,42.390083,47.198333,True,True
+STP,MICS,2014,2019,3,Lower middle income countries,34.2,-6.5177778,33.84,68.04,21.447222,14.929444,False,True
+SWZ,MICS,2010,2014,3,Lower middle income countries,3.17,0.68022222,47.36,50.53,54.684778,55.365,True,True
+THA,MICS,2019,2022,3,Upper middle income countries,0.74,1.2657778,89.08,89.82,2.7178889,3.9836667,False,True
+TJK,DHS,2012,2017,5,Lower middle income countries,5.79,6.089,89.57,95.36,6.8762667,12.965267,False,True
+TJK,DHS,2017,2023,5,Lower middle income countries,1.66,1.0744,95.36,97.02,12.965267,14.039667,False,True
+TKM,MICS,2019,2024,6,Upper middle income countries,4.93,0.12427778,94.78,99.71,8.7808889,8.9051667,False,False
+TUN,MICS,2012,2018,3,Lower middle income countries,5.04,8.4412222,69.2,74.24,28.536778,36.978,True,True
+TUN,MICS,2018,2023,3,Lower middle income countries,19.55,-0.60511111,74.24,93.79,36.978,36.372889,False,True
+TUR,DHS,2004,2008,3,Upper middle income countries,18.59,5.0885556,67.97,86.56,14.361,19.449556,True,True
+UGA,DHS,2001,2006,4,Low income countries,1.31,0.2295,13.74,15.05,4.9431667,5.1726667,True,True
+UGA,DHS,2006,2011,4,Low income countries,8.09,-1.4321667,15.05,23.14,5.1726667,3.7405,True,True
+VNM,MICS,2014,2020,4,Lower middle income countries,11.38,0.84041667,83.43,94.81,4.676,5.5164167,False,False
+ZMB,DHS,2007,2013,2,Lower middle income countries,13.12,-5.1198333,38.33,51.45,26.851667,21.731833,True,True
+ZWE,DHS,2005,2010,2,Lower middle income countries,9.75,-3.222,61.91,71.66,11.395667,8.1736667,True,True

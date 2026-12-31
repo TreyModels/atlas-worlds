@@ -116,3 +116,14 @@ China contract status,differs by,schooling among paid workers at fixed residence
 China parental schooling goals,proposed test,education saving and later school track,council-dec31/china-parent/README.md
 China youth unemployment,has distinct definitions,old and revised urban estimates,council-dec31/china-youth/README.md
 Participation and staffing,distinguish,level rolls from age counts,council-dec31/age-staff/README.md
+Youth unemployment during school years,associated with,upper secondary completion,council-dec31/youth-global/README.md
+Upper secondary completion,replicated with,annual survey dates and same programme,council-dec31/youth-cohort-audit/README.md
+DHS and MICS,limit inference about,completion under high youth unemployment,council-dec31/youth-dhs/README.md
+Youth unemployment,weakly forecasts,subsequent gross enrolment growth,council-dec31/youth-global/README.md
+Upper secondary contractions,account for,positive gross ratio association with later unemployment,council-dec31/youth-audit/README.md
+Net participation at secondary ages,precedes,changes in youth unemployment,council-dec31/youth-net/README.md
+Student status,changes interpretation of,youth unemployment,council-dec31/youth-students/README.md
+Youth unemployment by attainment,tests,disadvantage at secondary schooling,council-dec31/youth-level/README.md
+Basic versus tertiary unemployment,tests,completion after labour demand shifts,council-dec31/youth-floor/README.md
+China 2019 vocational expansion,preceded,2022 short cycle graduation increase,council-dec31/china-tertiary/README.md
+Local employment opportunities,condition,school continuation in China and Turkey,council-dec31/youth-studies/README.md

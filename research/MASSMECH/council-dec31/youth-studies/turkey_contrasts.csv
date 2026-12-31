@@ -1,0 +1,6 @@
+column,lower_school_pp,higher_school_pp,gap_pp,max_se,lower_normal,lower_normal_with_rounding
+8.4 IV,0.3,-1.8,2.1,0.5,1.12,0.824
+8.5 IV,0.3,-1.4,1.7,0.7,0.328,0.032
+8.6 IV,0.3,-1.3,1.6,0.6,0.424,0.128
+8.7 occupation IV,0.5,-1.7,2.2,0.6,1.024,0.728
+fn 40 alternate cutoff,0.4,-1.5,1.9,0.7,0.528,0.232

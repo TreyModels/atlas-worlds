@@ -1,0 +1,916 @@
+code,youth_u,youth_emp,youth_lfp,tertiary_gross,all_u,gdp,income_group,region,start,end,relative_u,unemployment_per_population,gdp_pct,matched
+ABW,,,,,,4271.1456,High income countries,Latin America & Caribbean,2010,2019,,,15.526046,False
+AFG,5.479,-1.187,1.083,,3.378,14.990503,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,2.101,2.27,2.7239004,False
+AGO,-6.873,1.992,-2.849,,-0.098,-435.19188,Lower middle income countries,Sub-Saharan Africa,2010,2019,-6.775,-4.841,-13.114348,False
+ALB,-3.925,3.505,2.992,18.080578,-2.62,1465.3856,Upper middle income countries,Europe & Central Asia,2010,2019,-1.305,-0.513,34.146553,True
+ARE,0.134,-2.679,-2.818,,-0.467,1139.6068,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,0.601,-0.139,2.6566659,False
+ARG,6.461,-4.169,-2.044,21.389145,2.129,-680.75756,Upper middle income countries,Latin America & Caribbean,2010,2019,4.332,2.125,-5.2190062,True
+ARM,-4.904,-2.871,-7.626,3.0104332,-1.219,1547.377,Upper middle income countries,Europe & Central Asia,2010,2019,-3.685,-4.755,44.045195,True
+ATG,,,,,,2389.8615,High income countries,Latin America & Caribbean,2010,2019,,,13.811969,False
+AUS,-0.096,-0.589,-0.739,,-0.071,5381.693,High income countries,East Asia & Pacific,2010,2019,-0.025,-0.15,9.5120285,False
+AUT,-0.906,-1.048,-1.716,11.28318,-0.323,3515.1549,High income countries,Europe & Central Asia,2010,2019,-0.583,-0.668,7.8515878,True
+AZE,-3.165,9.686,9.742,13.66214,-0.63,46.842699,Upper middle income countries,Europe & Central Asia,2010,2019,-2.535,0.056,0.87992337,True
+BDI,-0.546,-4.826,-5.238,1.0174533,-0.572,17.102428,Low income countries,Sub-Saharan Africa,2010,2019,0.026,-0.412,6.5334625,True
+BEL,-8.155,1.344,-1.525,12.446594,-2.929,3014.8396,High income countries,Europe & Central Asia,2010,2019,-5.226,-2.869,7.2680493,True
+BEN,0.164,3.341,3.494,-2.2175093,0.174,228.64478,Lower middle income countries,Sub-Saharan Africa,2010,2019,-0.01,0.153,18.828995,True
+BFA,1.511,-5.838,-5.171,3.5558801,0.768,155.17437,Low income countries,Sub-Saharan Africa,2010,2019,0.743,0.667,24.387599,True
+BGD,5.453,-4.197,-1.884,,1.125,620.5438,Lower middle income countries,South Asia,2010,2019,4.328,2.313,50.536451,False
+BGR,-13.173,-2.452,-7.188,26.395462,-6.131,2175.2154,High income countries,Europe & Central Asia,2010,2019,-7.042,-4.736,29.143146,True
+BHR,0.704,1.022,1.391,,0.087,2649.5904,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,0.617,0.369,11.263347,False
+BHS,-7.317,4.717,0.517,,-5.099,811.74344,High income countries,Latin America & Caribbean,2010,2019,-2.218,-4.2,2.6288341,False
+BIH,-24.402,6.436,-1.458,8.1343307,-11.62,1602.0874,Upper middle income countries,Europe & Central Asia,2010,2019,-12.782,-7.894,33.819374,True
+BLR,-0.683,-1.421,-1.938,,-1.887,651.64097,Upper middle income countries,Europe & Central Asia,2010,2019,1.204,-0.517,10.977863,False
+BLZ,3.014,4.931,7.896,3.5730114,0.641,-93.260447,Upper middle income countries,Latin America & Caribbean,2010,2019,2.373,2.965,-1.583098,True
+BOL,1.644,5.999,7.266,,1.073,725.97994,Lower middle income countries,Latin America & Caribbean,2010,2019,0.571,1.267,25.663083,False
+BRA,8.859,-7.015,-2.399,,3.516,-21.193848,Upper middle income countries,Latin America & Caribbean,2010,2019,5.343,4.616,-0.24133191,False
+BRB,0.416,-7.047,-9.196,-19.450462,-2.28,-597.3572,High income countries,Latin America & Caribbean,2010,2019,2.696,-2.149,-2.8466038,True
+BRN,-1.533,-3.191,-4.837,12.438346,0.113,-3125.0771,High income countries,East Asia & Pacific,2010,2019,-1.646,-1.646,-9.9105054,True
+BTN,2.776,-13.266,-13.732,9.3648478,-0.6,1088.6579,Lower middle income countries,South Asia,2010,2019,3.376,-0.466,37.683506,True
+BWA,-0.505,-1.684,-2.871,1.9566577,2.234,1367.2285,Upper middle income countries,Sub-Saharan Africa,2010,2019,-2.739,-1.187,21.89953,True
+CAF,-0.701,4.675,4.741,,0.258,-172.19608,Low income countries,Sub-Saharan Africa,2010,2019,-0.959,0.066,-25.712373,False
+CAN,-3.831,2.68,0.188,11.228287,-2.488,3935.9556,High income countries,North America,2010,2019,-1.343,-2.492,9.1316365,True
+CHE,-0.223,-1.35,-1.632,13.50528,-0.414,5862.9843,High income countries,Europe & Central Asia,2010,2019,0.191,-0.282,6.8199929,True
+CHL,-0.105,-4.018,-5.006,26.406372,-1.054,1982.6388,High income countries,Latin America & Caribbean,2010,2019,0.949,-0.988,15.716952,True
+CHN,0.858,-6.176,-6.364,31.316782,0.03,4591.6424,Upper middle income countries,East Asia & Pacific,2010,2019,0.828,-0.188,58.584984,True
+CIV,-5.024,-4.52,-7.382,2.1832504,-4.206,552.57067,Lower middle income countries,Sub-Saharan Africa,2010,2019,-0.818,-2.862,30.652015,True
+CMR,0.263,-17.2,-18.252,3.5085201,-0.478,179.41648,Lower middle income countries,Sub-Saharan Africa,2010,2019,0.741,-1.052,13.013789,True
+COD,0.712,3.899,4.546,,0.507,78.801921,Low income countries,Sub-Saharan Africa,2010,2019,0.205,0.647,17.830382,False
+COG,2.154,0.466,2.344,,1.194,-446.77427,Lower middle income countries,Sub-Saharan Africa,2010,2019,0.96,1.878,-21.264974,False
+COL,-1.914,-2.911,-4.915,15.136631,-0.873,1225.7181,Upper middle income countries,Latin America & Caribbean,2010,2019,-1.041,-2.004,21.112849,True
+COM,-0.383,4.959,5.392,,-0.264,116.75765,Lower middle income countries,Sub-Saharan Africa,2010,2019,-0.119,0.433,8.7778987,False
+CPV,6.787,-7.751,-7.112,,1.453,921.28616,Upper middle income countries,Sub-Saharan Africa,2010,2019,5.334,0.639,25.339111,False
+CRI,13.816,-5.713,0.663,,3.636,2658.9278,High income countries,Latin America & Caribbean,2010,2019,10.18,6.376,22.993855,False
+CUB,-1.777,-0.488,-1.283,-48.76556,-0.795,1408.2623,Upper middle income countries,Latin America & Caribbean,2010,2019,-0.982,-0.795,19.034954,True
+CYP,1.004,-1.911,-1.808,45.614491,0.796,2077.1152,High income countries,Europe & Central Asia,2010,2019,0.208,0.103,7.6602967,True
+CZE,-12.741,2.854,-1.143,1.9474487,-5.266,3694.1281,High income countries,Europe & Central Asia,2010,2019,-7.475,-3.997,20.020851,True
+DEU,-4.557,2.227,-0.128,,-3.88,5997.0852,High income countries,Europe & Central Asia,2010,2019,-0.677,-2.355,14.474925,False
+DJI,5.885,-2.048,-4.118,,-0.111,,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,5.996,-2.07,,False
+DMA,,,,,,50.243873,Upper middle income countries,Latin America & Caribbean,2010,2019,,,0.58427385,False
+DNK,-5.513,0.968,-2.846,9.19944,-2.728,5905.1735,High income countries,Europe & Central Asia,2010,2019,-2.785,-3.814,10.91361,True
+DOM,5.025,3.88,6.913,15.787252,1.144,2450.5901,Upper middle income countries,Latin America & Caribbean,2010,2019,3.881,3.033,35.940241,True
+DZA,9.041,-5.049,-3.61,23.130058,2.342,216.05381,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,6.699,1.439,4.7340928,True
+ECU,-0.553,-0.439,-0.752,,-0.276,949.18564,Upper middle income countries,Latin America & Caribbean,2010,2019,-0.277,-0.313,17.31108,False
+EGY,-3.952,-8.121,-11.964,,-0.906,467.39942,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,-3.046,-3.843,13.499725,False
+ESP,-8.898,-2.768,-9.744,15.155861,-5.756,2535.1878,High income countries,Europe & Central Asia,2010,2019,-3.142,-6.976,9.3847108,True
+EST,-21.315,13.045,5.641,3.9958725,-12.193,5921.9359,High income countries,Europe & Central Asia,2010,2019,-9.122,-7.404,33.933153,True
+FIN,-4.16,5.474,4.135,1.402359,-1.699,2342.0323,High income countries,Europe & Central Asia,2010,2019,-2.461,-1.339,5.2374149,True
+FJI,2.219,-0.896,-0.05,,0.316,1428.7429,Upper middle income countries,East Asia & Pacific,2010,2019,1.903,0.846,28.849333,False
+FRA,-3.663,1.181,-0.129,12.85141,-0.864,3127.0105,High income countries,Europe & Central Asia,2010,2019,-2.799,-1.31,8.4241146,True
+GAB,0.776,-0.512,-0.583,,-0.019,336.07267,Upper middle income countries,Sub-Saharan Africa,2010,2019,0.795,-0.071,5.055156,False
+GBR,-9.64,3.15,-2.676,5.6652641,-4.316,5106.5864,High income countries,Europe & Central Asia,2010,2019,-5.324,-5.826,11.275782,True
+GEO,-9.852,-3.541,-12.137,40.843534,-8.638,1823.5939,Upper middle income countries,Europe & Central Asia,2010,2019,-1.214,-8.596,46.382671,True
+GHA,-5.184,-8.693,-11.874,,-2.317,618.32577,Lower middle income countries,Sub-Saharan Africa,2010,2019,-2.867,-3.181,36.995109,False
+GIN,1.025,-10.006,-10.353,-3.7641398,0,429.94218,Lower middle income countries,Sub-Saharan Africa,2010,2019,1.025,-0.347,34.968368,True
+GMB,-6.299,1.4,-0.675,,-5.192,-18.216882,Low income countries,Sub-Saharan Africa,2010,2019,-1.107,-2.075,-2.6330068,False
+GNB,-1.769,3.843,2.945,,-0.708,67.563142,Low income countries,Sub-Saharan Africa,2010,2019,-1.061,-0.898,10.250685,False
+GNQ,-0.385,-0.316,-0.513,,0.07,-4966.2037,Upper middle income countries,Sub-Saharan Africa,2010,2019,-0.455,-0.197,-60.169417,False
+GRC,1.749,-5.564,-7.722,49.029854,4.326,-2154.3631,High income countries,Europe & Central Asia,2010,2019,-2.577,-2.158,-10.533941,True
+GTM,-0.835,0.802,0.393,7.538311,-1.304,592.49455,Upper middle income countries,Latin America & Caribbean,2010,2019,0.469,-0.409,15.448655,True
+GUY,3.768,-5.164,-4.49,,1.54,1418.5394,High income countries,Latin America & Caribbean,2010,2019,2.228,0.674,25.609471,False
+HKG,-3.57,4.722,3.755,24.821659,-1.412,6105.2684,High income countries,East Asia & Pacific,2010,2019,-2.158,-0.967,14.86659,True
+HND,3.268,0.409,2.342,6.4519901,1.579,339.14335,Lower middle income countries,Latin America & Caribbean,2010,2019,1.689,1.933,14.915063,True
+HRV,-15.645,3.662,-2.337,16.981518,-5.069,2742.8201,High income countries,Europe & Central Asia,2010,2019,-10.576,-5.999,20.638472,True
+HTI,-1.671,0.393,-0.321,,-1.149,76.837247,Lower middle income countries,Latin America & Caribbean,2010,2019,-0.522,-0.714,5.6679701,False
+HUN,-14.92,9.966,6.993,-6.5364685,-7.761,4003.4399,High income countries,Europe & Central Asia,2010,2019,-7.159,-2.973,30.356762,True
+IDN,-4.114,2.772,0.964,,-2.024,1180.0903,Upper middle income countries,East Asia & Pacific,2010,2019,-2.09,-1.808,36.592484,False
+IND,-0.352,-5.41,-7.188,10.257928,-1.121,700.87129,Lower middle income countries,South Asia,2010,2019,0.769,-1.778,44.943981,True
+IRL,-15.7,2.507,-6.795,11.318142,-9.584,29489.796,High income countries,Europe & Central Asia,2010,2019,-6.116,-9.302,48.742265,True
+IRN,-2.752,-1.394,-2.959,15.568729,-2.939,-291.67097,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,0.187,-1.565,-5.7225154,True
+IRQ,13.171,-7.018,-4.265,,5.829,1230.2151,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,7.342,2.753,31.826883,False
+ISL,-7.408,9.958,4.916,-7.8937378,-4.057,7590.3588,High income countries,Europe & Central Asia,2010,2019,-3.351,-5.042,14.258611,True
+ISR,-7.695,0.322,-3.992,-5.908493,-4.749,6014.9336,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,-2.946,-4.314,16.601441,True
+ITA,1.192,-1.835,-2.117,0.31046295,1.521,604.25753,High income countries,Europe & Central Asia,2010,2019,-0.329,-0.282,1.8866581,True
+JAM,-4.491,5.287,4.63,,-2.643,543.22004,Upper middle income countries,Latin America & Caribbean,2010,2019,-1.848,-0.657,9.8076408,False
+JOR,7.146,-4.424,-3.701,-7.6472893,4.301,-752.68929,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,2.845,0.723,-16.082867,True
+JPN,-5.522,8.194,6.056,,-2.751,3525.9711,High income countries,East Asia & Pacific,2010,2019,-2.771,-2.138,10.061349,False
+KAZ,-1.449,-1.271,-2.018,10.619179,-0.97,2284.9775,Upper middle income countries,Europe & Central Asia,2010,2019,-0.479,-0.747,23.309316,True
+KEN,5.498,-10.229,-8.778,,2.221,305.54494,Lower middle income countries,Sub-Saharan Africa,2010,2019,3.277,1.451,20.537917,False
+KGZ,6.087,-11.533,-10.028,-1.3925042,1.947,239.11222,Lower middle income countries,Europe & Central Asia,2010,2019,4.14,1.505,22.183066,True
+KHM,-0.586,-7.195,-7.687,0.7411249,-0.652,852.46857,Lower middle income countries,East Asia & Pacific,2010,2019,0.066,-0.492,55.246097,True
+KIR,,,,,,506.43204,Lower middle income countries,East Asia & Pacific,2010,2019,,,32.289719,False
+KOR,1.287,3.887,4.634,-7.6743698,0.422,6873.2627,High income countries,East Asia & Pacific,2010,2019,0.865,0.747,22.965799,True
+KWT,6.639,-3.754,-2.212,,0.393,-5988.2717,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,6.246,1.542,-20.317793,False
+LAO,2.894,-4.28,-2.845,-2.9234298,1.823,990.0457,Lower middle income countries,East Asia & Pacific,2010,2019,1.071,1.435,49.02064,True
+LBN,7.201,2.542,6.393,7.9706917,4.533,-854.85844,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,2.668,3.851,-10.058122,True
+LBR,-0.849,-1.59,-2.134,,0.805,14.91609,Low income countries,Sub-Saharan Africa,2010,2019,-1.654,-0.544,2.3705989,False
+LCA,0.563,-3.507,-4.934,3.4783096,-1.505,886.53272,Upper middle income countries,Latin America & Caribbean,2010,2019,2.068,-1.427,8.3411529,True
+LIE,,,,5.1475296,,,High income countries,Europe & Central Asia,2010,2019,,,,False
+LKA,1.741,-4.026,-4.298,3.6122599,-0.114,1462.7678,Lower middle income countries,South Asia,2010,2019,1.855,-0.272,39.792161,True
+LSO,2.326,-11.606,-14.003,,0.808,45.760078,Lower middle income countries,Sub-Saharan Africa,2010,2019,1.518,-2.397,4.4953519,False
+LTU,-23.894,14.634,8.894,-11.47834,-11.559,6572.7298,High income countries,Europe & Central Asia,2010,2019,-12.335,-5.74,47.24274,True
+LUX,3.058,5.884,8.066,1.1948204,1.169,1046.0446,High income countries,Europe & Central Asia,2010,2019,1.889,2.182,0.97699064,True
+LVA,-23.825,6.446,-3.454,25.813492,-13.17,4823.5337,High income countries,Europe & Central Asia,2010,2019,-10.655,-9.9,37.798855,True
+MAC,-0.48,-2.378,-2.737,16.686867,-1.11,1529.6124,High income countries,East Asia & Pacific,2010,2019,0.63,-0.359,2.0406518,True
+MAR,4.854,-7.978,-8.021,23.731559,0.101,597.69727,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,4.753,-0.043,19.557158,True
+MDA,-2.43,-1.019,-2.079,,-1.47,1169.1662,Upper middle income countries,Europe & Central Asia,2010,2019,-0.96,-1.06,41.552244,False
+MDG,-0.295,-0.977,-1.252,1.675534,-1.801,19.86027,Low income countries,Sub-Saharan Africa,2010,2019,1.506,-0.275,4.3431749,True
+MDV,-9.848,12.972,10.142,,-6.313,2625.4004,Upper middle income countries,South Asia,2010,2019,-3.535,-2.83,26.724829,False
+MEX,-2.544,-0.854,-2.212,15.877119,-1.826,770.37762,Upper middle income countries,Latin America & Caribbean,2010,2019,-0.718,-1.358,7.8857848,True
+MHL,,,,,,1721.4961,Upper middle income countries,East Asia & Pacific,2010,2019,,,40.562718,False
+MKD,-19.845,6.305,-0.151,5.0515099,-15.721,1408.6656,Upper middle income countries,Europe & Central Asia,2010,2019,-4.124,-6.456,26.804837,True
+MLI,2.522,-6.1,-4.855,-0.91421699,1.915,88.569783,Low income countries,Sub-Saharan Africa,2010,2019,0.607,1.245,10.242712,True
+MLT,-3.175,4.696,3.424,23.025669,-2.781,8772.0098,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,-0.394,-1.272,35.258069,True
+MMR,-0.191,-16.735,-17.081,,-0.318,586.0574,Lower middle income countries,East Asia & Pacific,2010,2019,0.127,-0.346,52.206308,False
+MNE,-11.402,13.949,15.481,0.96697235,-4.521,1552.3773,Upper middle income countries,Europe & Central Asia,2010,2019,-6.881,1.532,23.294993,True
+MNG,6.569,3.411,6.975,9.1660438,2.475,1726.1434,Upper middle income countries,East Asia & Pacific,2010,2019,4.094,3.564,50.738005,True
+MOZ,1.64,-2.156,-1.191,2.7161953,1.203,122.97646,Low income countries,Sub-Saharan Africa,2010,2019,0.437,0.965,22.222966,True
+MRT,8.02,-5.013,-3.99,1.22054,0.323,145.30296,Lower middle income countries,Sub-Saharan Africa,2010,2019,7.697,1.023,9.4640217,True
+MUS,-1.441,1.32,0.972,11.828461,-1.323,3069.7184,Upper middle income countries,Sub-Saharan Africa,2010,2019,-0.118,-0.348,30.965668,True
+MWI,0.295,-12.876,-13.624,,0.184,61.777599,Low income countries,Sub-Saharan Africa,2010,2019,0.111,-0.748,11.474574,False
+MYS,0.34,3.324,3.904,4.1308661,0.01,2784.0608,Upper middle income countries,East Asia & Pacific,2010,2019,0.33,0.58,29.483899,True
+NAM,-6.372,1.071,-1.45,,-2.191,77.962843,Lower middle income countries,Sub-Saharan Africa,2010,2019,-4.181,-2.521,1.854496,False
+NER,-0.46,-9.889,-10.292,3.1318702,-0.187,85.524451,Low income countries,Sub-Saharan Africa,2010,2019,-0.273,-0.403,17.722374,True
+NGA,2.557,-6.854,-5.671,,1.462,116.06852,Lower middle income countries,Sub-Saharan Africa,2010,2019,1.095,1.183,4.8911569,False
+NIC,-2.027,1.476,0.489,2.5533913,-2.373,315.54137,Lower middle income countries,Latin America & Caribbean,2010,2019,0.346,-0.987,16.985729,True
+NLD,-4.159,4.423,1.247,20.984657,-1.612,4594.7454,High income countries,Europe & Central Asia,2010,2019,-2.547,-3.176,9.7928975,True
+NOR,0.585,-1.134,-0.867,13.646301,0.157,5432.0784,High income countries,Europe & Central Asia,2010,2019,0.428,0.267,7.0373175,True
+NPL,0.472,-3.038,-3.593,0.48363338,-0.086,355.85274,Lower middle income countries,South Asia,2010,2019,0.558,-0.555,40.103728,True
+NRU,,,,,,2938.431,High income countries,East Asia & Pacific,2010,2019,,,48.167148,False
+NZL,-6.127,6.919,3.665,,-2.448,5139.3553,High income countries,East Asia & Pacific,2010,2019,-3.679,-3.254,13.528847,False
+OMN,-4.858,3.123,1.431,17.319632,-1.866,-4676.4637,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,-2.992,-1.692,-22.993396,True
+PAK,8.312,-4.91,-1.607,4.0706001,4.177,317.13826,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,4.135,3.303,22.502898,True
+PAN,3.698,-2.629,-1.058,,0.411,4904.4703,High income countries,Latin America & Caribbean,2010,2019,3.287,1.571,37.737034,False
+PER,0.562,-6.777,-6.899,,-0.221,1458.8682,Upper middle income countries,Latin America & Caribbean,2010,2019,0.783,-0.122,24.867244,False
+PHL,-3.04,-4.972,-6.679,2.2999445,-1.368,1202.7387,Lower middle income countries,East Asia & Pacific,2010,2019,-1.672,-1.707,40.999651,True
+PNG,0.545,-6.739,-6.817,,0.649,432.0517,Lower middle income countries,East Asia & Pacific,2010,2019,-0.104,-0.078,18.385837,False
+POL,-13.741,5.215,0.486,-5.6506195,-6.311,4412.9115,High income countries,Europe & Central Asia,2010,2019,-7.43,-4.729,34.237297,True
+PRT,-4.427,0.091,-1.846,,-4.349,1728.4727,High income countries,Europe & Central Asia,2010,2019,-0.078,-1.937,8.4107293,False
+PRY,4.686,-0.739,2.281,,2.026,1052.4839,Upper middle income countries,Latin America & Caribbean,2010,2019,2.66,3.02,18.461071,False
+PSE,3.973,2.236,5.388,0.53867722,3.924,451.3536,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,0.049,3.152,14.340678,True
+QAT,-1.001,-0.671,-1.372,11.45041,-0.35,-9389.5061,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,-0.651,-0.701,-14.586061,True
+ROU,-5.037,0.704,-0.773,-22.785057,-3.047,3575.3453,High income countries,Europe & Central Asia,2010,2019,-1.99,-1.477,38.30233,True
+RUS,-1.968,-6.071,-8.121,,-2.894,1126.9043,High income countries,Europe & Central Asia,2010,2019,0.926,-2.05,12.107871,False
+RWA,-0.044,-3.716,-4.45,0.67802,-0.401,284.45291,Low income countries,Sub-Saharan Africa,2010,2019,0.357,-0.734,39.939854,True
+SAU,0.739,0.84,1.315,50.288588,0.086,3075.5273,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,0.653,0.475,13.180378,True
+SDN,-7.03,-1.785,-4.955,,-3.471,-184.67017,Low income countries,Sub-Saharan Africa,2010,2019,-3.559,-3.17,-15.179789,False
+SEN,1.1,-3.482,-3.243,4.9784498,0.068,239.9707,Lower middle income countries,Sub-Saharan Africa,2010,2019,1.032,0.239,15.854074,True
+SGP,-1.784,-0.192,-0.965,,-1.02,12354.26,High income countries,East Asia & Pacific,2010,2019,-0.764,-0.773,22.586789,False
+SLB,-1.633,1.228,0.068,,-0.871,-15.865519,Lower middle income countries,East Asia & Pacific,2010,2019,-0.762,-1.16,-0.77354515,False
+SLE,-4.219,-0.838,-2.353,,-1.136,144.19789,Low income countries,Sub-Saharan Africa,2010,2019,-3.083,-1.515,14.818574,False
+SLV,-0.556,0.56,0.352,2.0892696,-0.723,744.62091,Upper middle income countries,Latin America & Caribbean,2010,2019,0.167,-0.208,19.811553,True
+SOM,0.2,-0.964,-1.406,,0.087,157.38146,Low income countries,Sub-Saharan Africa,2010,2019,0.113,-0.442,40.415316,False
+SRB,-18.944,6.372,1.487,18.707329,-8.809,1180.0548,Upper middle income countries,Europe & Central Asia,2010,2019,-10.135,-4.885,18.844061,True
+SSD,-0.138,1.009,1.141,,0.183,,Low income countries,Sub-Saharan Africa,2010,2019,-0.321,0.132,,False
+STP,-12.438,1.343,-1.762,5.9294579,-5.793,204.30983,Lower middle income countries,Sub-Saharan Africa,2010,2019,-6.645,-3.105,15.526683,True
+SUR,11.209,-0.505,4.25,,0.605,73.397353,Upper middle income countries,Latin America & Caribbean,2010,2019,10.604,4.755,0.84945187,False
+SVK,-17.629,4.392,-1.271,-9.8540001,-8.626,3654.8325,High income countries,Europe & Central Asia,2010,2019,-9.003,-5.663,22.346115,True
+SVN,-6.564,-0.686,-3.589,-13.77948,-2.79,3499.06,High income countries,Europe & Central Asia,2010,2019,-3.774,-2.903,15.798821,True
+SWE,-4.668,5.114,3.383,2.03302,-1.777,4818.8607,High income countries,Europe & Central Asia,2010,2019,-2.891,-1.731,9.5278228,True
+SWZ,-3.334,-0.034,-1.975,,1.366,690.13896,Lower middle income countries,Sub-Saharan Africa,2010,2019,-4.7,-1.941,20.280695,False
+SYR,11.563,-5.404,-3.074,,4.759,-746.80058,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,6.804,2.33,-68.228583,False
+TCA,,,,11.428528,,23308.013,High income countries,Latin America & Caribbean,2010,2019,,,58.813993,False
+TCD,0.195,-5.825,-5.827,,0.166,-39.749309,Low income countries,Sub-Saharan Africa,2010,2019,0.029,-0.002,-4.2424702,False
+TGO,-0.882,-0.539,-0.789,4.2483702,-0.343,214.15242,Low income countries,Sub-Saharan Africa,2010,2019,-0.539,-0.25,27.168155,True
+THA,1.592,-6.66,-6.176,-5.7986692,0.094,1375.1802,Upper middle income countries,East Asia & Pacific,2010,2019,1.498,0.484,24.04405,True
+TJK,1.086,-5.843,-6.483,,-0.011,377.74266,Lower middle income countries,Europe & Central Asia,2010,2019,1.097,-0.64,39.890383,False
+TKM,0.049,-5.293,-5.766,,0.035,2816.7812,Upper middle income countries,Europe & Central Asia,2010,2019,0.014,-0.473,54.33593,False
+TLS,-1.38,-1.717,-2.479,,-0.153,311.89325,Lower middle income countries,East Asia & Pacific,2010,2019,-1.227,-0.762,23.183798,False
+TON,2.288,-4.756,-4.3,,0.664,912.09706,Upper middle income countries,East Asia & Pacific,2010,2019,1.624,0.456,22.283754,False
+TTO,-0.68,-6.835,-7.872,,-0.51,-708.74299,High income countries,Latin America & Caribbean,2010,2019,-0.17,-1.037,-4.0261135,False
+TUN,8.294,0.832,5.489,-4.6014404,4.104,246.37353,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,4.19,4.657,6.1152509,True
+TUR,3.461,3.243,6.096,60.254848,1.851,3765.7169,Upper middle income countries,Europe & Central Asia,2010,2019,1.61,2.853,36.773513,True
+TUV,,,,,,1703.8021,Upper middle income countries,East Asia & Pacific,2010,2019,,,46.920367,False
+TZA,-3.195,-2.534,-5.104,0.71675277,-1.295,250.46729,Lower middle income countries,Sub-Saharan Africa,2010,2019,-1.9,-2.57,27.199195,True
+UGA,-0.666,0.964,0.596,,-0.566,152.31501,Low income countries,Sub-Saharan Africa,2010,2019,-0.1,-0.368,18.079189,False
+UKR,-2.225,1.36,0.673,3.1390152,0.094,112.14453,Upper middle income countries,Europe & Central Asia,2010,2019,-2.319,-0.687,4.7893114,True
+URY,7.767,-8.701,-6.344,10.076,1.678,3036.0604,High income countries,Latin America & Caribbean,2010,2019,6.089,2.357,18.749216,True
+UZB,-0.316,-1.418,-1.735,3.5904123,-0.424,2047.6612,Lower middle income countries,Europe & Central Asia,2010,2019,0.108,-0.317,62.475273,True
+VNM,2.192,-2.062,-0.837,6.2990216,0.567,1213.4946,Lower middle income countries,East Asia & Pacific,2010,2019,1.625,1.225,46.906165,True
+VUT,2.937,-7.688,-7.28,,0.763,135.18672,Lower middle income countries,East Asia & Pacific,2010,2019,2.174,0.408,4.11966,False
+WSM,2.867,-7.091,-7.052,,2.237,384.9254,Upper middle income countries,East Asia & Pacific,2010,2019,0.63,0.039,9.0131111,False
+YEM,10.311,-8.205,-7.56,,4.436,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2010,2019,5.875,0.645,,False
+ZAF,6.866,-1.997,-0.471,5.1166252,3.785,66.933141,Upper middle income countries,Sub-Saharan Africa,2010,2019,3.081,1.526,1.1179094,True
+ZMB,-18.816,5.357,-2.175,,-7.652,117.76421,Lower middle income countries,Sub-Saharan Africa,2010,2019,-11.164,-7.532,9.4866446,False
+ZWE,2.625,-2.006,-0.761,6.0090516,1.904,301.32203,Lower middle income countries,Sub-Saharan Africa,2010,2019,0.721,1.245,25.098158,True
+ABW,,,,,,2242.1438,High income countries,Latin America & Caribbean,2015,2019,,,7.8493716,False
+AFG,2.986,-0.873,0.349,,2.155,-7.7081972,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,0.831,1.222,-1.3722812,False
+AGO,-3.29,0.732,-1.63,2.4426225,0.025,-536.12923,Lower middle income countries,Sub-Saharan Africa,2015,2019,-3.315,-2.362,-15.925171,True
+ALB,-12.686,7.86,5.33,-0.55210114,-5.727,853.11008,Upper middle income countries,Europe & Central Asia,2015,2019,-6.959,-2.53,18.44119,True
+ARE,1.881,-2.848,-2.06,,0.538,-1441.8924,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,1.343,0.788,-3.2632721,False
+ARG,5.575,-1.939,0.296,11.437126,2.266,-973.22869,Upper middle income countries,Latin America & Caribbean,2015,2019,3.309,2.235,-7.3801978,True
+ARM,0.759,-2.985,-3.948,4.8630524,0.043,831.06489,Upper middle income countries,Europe & Central Asia,2015,2019,0.716,-0.963,21.237318,True
+ATG,,,,,,2447.6248,High income countries,Latin America & Caribbean,2015,2019,,,14.170603,False
+AUS,-1.658,1.493,0.426,-9.9198303,-0.912,2119.1386,High income countries,East Asia & Pacific,2015,2019,-0.746,-1.067,3.6383018,True
+AUT,-2.143,0.298,-1,4.0671234,-1.242,2635.3342,High income countries,Europe & Central Asia,2015,2019,-0.901,-1.298,5.8277942,True
+AZE,-1.888,5.861,5.821,7.4389801,0.04,-153.55046,Upper middle income countries,Europe & Central Asia,2015,2019,-1.928,-0.04,-2.8312759,True
+BDI,-0.927,0.827,0.34,-1.1858269,-0.406,16.00842,Low income countries,Sub-Saharan Africa,2015,2019,-0.521,-0.487,6.1025051,True
+BEL,-7.889,3.206,0.977,2.8805389,-3.118,2112.5997,High income countries,Europe & Central Asia,2015,2019,-4.771,-2.229,5.0370467,True
+BEN,-1.116,3.039,2.588,-2.0944996,-0.672,138.07209,Lower middle income countries,Sub-Saharan Africa,2015,2019,-0.444,-0.451,10.941291,True
+BFA,0.27,-2.354,-2.348,2.00176,0.021,86.896844,Low income countries,Sub-Saharan Africa,2015,2019,0.249,0.006,12.918814,True
+BGD,1.181,3.158,4.12,7.1354716,0.107,339.82155,Lower middle income countries,South Asia,2015,2019,1.074,0.962,24.493976,True
+BGR,-12.876,1.524,-1.995,6.4503555,-4.995,1335.2349,High income countries,Europe & Central Asia,2015,2019,-7.881,-3.519,16.863523,True
+BHR,0.23,-0.553,-0.482,7.2605896,0.053,1139.6089,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,0.177,0.071,4.6898632,True
+BHS,-5.546,3.459,0.228,,-2.664,491.44509,High income countries,Latin America & Caribbean,2015,2019,-2.882,-3.231,1.5832773,False
+BIH,-29.976,8.287,-0.983,-8.8658714,-12.003,921.03852,Upper middle income countries,Europe & Central Asia,2015,2019,-17.973,-9.27,18.027947,True
+BLR,-0.567,-2.286,-2.847,-12.496246,-1.716,300.67914,Upper middle income countries,Europe & Central Asia,2015,2019,1.149,-0.561,4.9161394,True
+BLZ,3.454,3.873,6.872,1.70368,1.475,-308.83348,Upper middle income countries,Latin America & Caribbean,2015,2019,1.979,2.999,-5.1492901,True
+BOL,0.075,8.977,9.681,,0.571,211.37405,Lower middle income countries,Latin America & Caribbean,2015,2019,-0.496,0.704,6.8174201,False
+BRA,7.605,-2.663,2.081,4.5410385,3.398,-164.7561,Upper middle income countries,Latin America & Caribbean,2015,2019,4.207,4.744,-1.8609017,True
+BRB,-3.071,3.024,2.333,,-1.393,258.17203,High income countries,Latin America & Caribbean,2015,2019,-1.678,-0.691,1.255805,False
+BRN,-5.745,0.969,-1.717,-6.6275695,-1.103,-628.88805,High income countries,East Asia & Pacific,2015,2019,-4.642,-2.686,-2.0748809,True
+BTN,1.445,-3.01,-2.92,,0.27,513.34517,Lower middle income countries,South Asia,2015,2019,1.175,0.09,16.022699,False
+BWA,-0.155,-0.779,-1.278,-5.3727445,1.179,810.52794,Upper middle income countries,Sub-Saharan Africa,2015,2019,-1.334,-0.499,12.397002,True
+CAF,-0.172,0.133,0.032,,0.141,51.369049,Low income countries,Sub-Saharan Africa,2015,2019,-0.313,-0.101,9.1532268,False
+CAN,-2.015,1.575,0.287,5.8437805,-1.255,1506.0989,High income countries,North America,2015,2019,-0.76,-1.288,3.3964731,True
+CHE,-0.822,-0.399,-1.037,5.4907799,-0.407,3667.3499,High income countries,Europe & Central Asia,2015,2019,-0.415,-0.638,4.2111883,True
+CHL,3.14,-4.02,-3.553,6.2254028,0.888,198.00819,High income countries,Latin America & Caribbean,2015,2019,2.252,0.467,1.463185,True
+CHN,0.001,-2.31,-2.586,9.4858322,-0.09,2180.9596,Upper middle income countries,East Asia & Pacific,2015,2019,0.091,-0.276,23.647287,True
+CIV,0.667,-5.205,-5.085,1.1113005,-0.172,278.38139,Lower middle income countries,Sub-Saharan Africa,2015,2019,0.839,0.12,14.271581,True
+CMR,0.352,-7.403,-7.75,-2.2139893,0.114,55.317756,Lower middle income countries,Sub-Saharan Africa,2015,2019,0.238,-0.347,3.8349004,True
+COD,-0.012,3.718,4.046,,0.164,-13.302338,Low income countries,Sub-Saharan Africa,2015,2019,-0.176,0.328,-2.7195063,False
+COG,0.831,-0.328,0.06,,0.474,-553.84109,Lower middle income countries,Sub-Saharan Africa,2015,2019,0.357,0.388,-25.753362,False
+COL,3.342,-5.412,-4.656,1.8701706,1.708,191.44869,Upper middle income countries,Latin America & Caribbean,2015,2019,1.634,0.756,3.0179067,True
+COM,-0.302,4.094,4.451,,-0.105,59.994398,Lower middle income countries,Sub-Saharan Africa,2015,2019,-0.197,0.357,4.4141213,False
+CPV,-0.46,-3.347,-4.89,,0.2,700.84017,Upper middle income countries,Sub-Saharan Africa,2015,2019,-0.66,-1.543,18.666237,False
+CRI,8.831,-4.325,-0.418,3.7357101,2.392,1229.3028,High income countries,Latin America & Caribbean,2015,2019,6.439,3.907,9.978803,True
+CUB,-1.717,0.355,-0.36,8.0281487,-0.695,396.83285,Upper middle income countries,Latin America & Caribbean,2015,2019,-1.022,-0.715,5.0075564,True
+CYP,-15.683,6.759,0.986,34.062012,-7.871,5078.7227,High income countries,Europe & Central Asia,2015,2019,-7.812,-5.773,19.882488,True
+CZE,-6.967,-0.361,-2.782,-0.35014343,-3.033,2428.4612,High income countries,Europe & Central Asia,2015,2019,-3.934,-2.421,12.701068,True
+DEU,-1.469,3.01,2.433,4.472168,-1.449,2474.7067,High income countries,Europe & Central Asia,2015,2019,-0.02,-0.577,5.7215265,True
+DJI,3.414,-1.023,-2.006,,0.194,405.21921,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,3.22,-0.983,15.767978,False
+DMA,,,,,,341.91821,Upper middle income countries,Latin America & Caribbean,2015,2019,,,4.0452179,False
+DNK,-2.111,3.641,2.675,-1.6058197,-1.26,4020.6094,High income countries,Europe & Central Asia,2015,2019,-0.851,-0.966,7.2995995,True
+DOM,-0.591,1.469,1.437,12.637022,-1.249,1316.0933,Upper middle income countries,Latin America & Caribbean,2015,2019,0.658,-0.032,17.690358,True
+DZA,0.825,-0.67,-0.67,15.620029,1.096,-12.394941,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-0.271,0,-0.26491375,True
+ECU,-0.091,1.106,1.17,4.1299706,0.196,-4.7702967,Upper middle income countries,Latin America & Caribbean,2015,2019,-0.287,0.064,-0.079853984,True
+EGY,-13.529,-3.077,-9.36,,-5.201,394.26304,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-8.328,-6.283,11.263328,False
+ESP,-15.798,4.331,-1.712,3.0082397,-7.953,2318.9978,High income countries,Europe & Central Asia,2015,2019,-7.845,-6.043,8.5491678,True
+EST,-2.719,3.352,2.533,-3.5732574,-1.898,2846.9486,High income countries,Europe & Central Asia,2015,2019,-0.821,-0.819,14.889049,True
+FIN,-5.176,3.61,1.092,4.9317398,-2.681,3338.2252,High income countries,Europe & Central Asia,2015,2019,-2.495,-2.518,7.5511013,True
+FJI,0.649,-0.491,-0.283,9.1394053,0.373,603.57102,Upper middle income countries,East Asia & Pacific,2015,2019,0.276,0.208,11.190319,True
+FRA,-5.333,1.86,-0.003,4.9472008,-1.939,2002.7749,High income countries,Europe & Central Asia,2015,2019,-3.394,-1.863,5.3131116,True
+GAB,0.854,-0.041,0.174,,0.428,-229.55775,Upper middle income countries,Sub-Saharan Africa,2015,2019,0.426,0.215,-3.3117025,False
+GBR,-4.489,-0.119,-3.04,9.0658646,-1.895,2612.098,High income countries,Europe & Central Asia,2015,2019,-2.594,-2.921,5.6088389,True
+GEO,-5.791,-2.655,-7.576,20.625404,-4.941,830.4904,Upper middle income countries,Europe & Central Asia,2015,2019,-0.85,-4.921,18.514557,True
+GHA,-8.363,-3.321,-7.387,1.7988378,-3.739,276.78089,Lower middle income countries,Sub-Saharan Africa,2015,2019,-4.624,-4.066,14.898891,True
+GIN,0.722,-4.28,-4.362,-1.8856879,-0.132,319.37712,Lower middle income countries,Sub-Saharan Africa,2015,2019,0.854,-0.082,24.744023,True
+GMB,-3.21,0.699,-0.349,,-2.745,63.261279,Low income countries,Sub-Saharan Africa,2015,2019,-0.465,-1.048,9.722714,False
+GNB,-1.821,5.188,4.316,,-0.755,48.400332,Low income countries,Sub-Saharan Africa,2015,2019,-1.066,-0.872,7.2349963,False
+GNQ,-0.183,-0.348,-0.477,,0.139,-3050.7894,Upper middle income countries,Sub-Saharan Africa,2015,2019,-0.322,-0.129,-41.007706,False
+GRC,-14.977,1.568,-3.525,,-7.936,1338.9596,High income countries,Europe & Central Asia,2015,2019,-7.041,-5.093,7.154129,False
+GTM,-1.12,-0.197,-0.819,0.81361008,-0.313,245.61673,Upper middle income countries,Latin America & Caribbean,2015,2019,-0.807,-0.622,6.1173838,True
+GUY,2.094,-4.501,-4.702,,0.163,638.21494,High income countries,Latin America & Caribbean,2015,2019,1.931,-0.201,10.719414,False
+HKG,-1.897,0.354,-0.448,15.153343,-0.397,1763.1199,High income countries,East Asia & Pacific,2015,2019,-1.5,-0.802,4.0711426,True
+HND,-0.268,-0.553,-0.785,5.4124908,-0.449,176.41383,Lower middle income countries,Latin America & Caribbean,2015,2019,0.181,-0.232,7.4805194,True
+HRV,-25.6,8.894,0.546,5.6087189,-9.599,2453.76,High income countries,Europe & Central Asia,2015,2019,-16.001,-8.348,18.251425,True
+HTI,1.068,-0.359,0.034,,0.31,-16.705707,Lower middle income countries,Latin America & Caribbean,2015,2019,0.758,0.393,-1.1909192,False
+HUN,-5.8,2.544,0.81,3.2325516,-3.402,2507.8673,High income countries,Europe & Central Asia,2015,2019,-2.398,-1.734,17.914033,True
+IDN,-3.647,3.235,1.789,,-0.924,562.68052,Upper middle income countries,East Asia & Pacific,2015,2019,-2.723,-1.446,15.796052,False
+IND,-2.012,-1.621,-2.946,1.7350538,-1.119,352.03252,Lower middle income countries,South Asia,2015,2019,-0.893,-1.325,20.06877,True
+IRL,-7.778,3.372,-0.361,-2.7875671,-4.958,12226.531,High income countries,Europe & Central Asia,2015,2019,-2.82,-3.733,17.429438,True
+IRN,-0.014,0.718,0.965,-12.568901,-0.426,-0.27686451,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,0.412,0.247,-0.0055902916,True
+IRQ,8.363,-5.178,-3.792,,3.231,333.00564,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,5.132,1.386,7.6651973,False
+ISL,-0.129,-1.355,-1.593,-5.0326462,-0.472,3613.1489,High income countries,Europe & Central Asia,2015,2019,0.343,-0.238,6.5345979,True
+ISR,-2.677,-1.484,-3.07,-4.8782501,-1.445,3183.9024,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-1.232,-1.586,8.443643,True
+ITA,-11.214,2.776,-0.228,4.7482147,-2.012,1742.0638,High income countries,Europe & Central Asia,2015,2019,-9.202,-3.004,5.5388126,True
+JAM,-9.817,4.779,1.716,,-3.838,475.48507,Upper middle income countries,Latin America & Caribbean,2015,2019,-5.979,-3.063,8.5309155,False
+JOR,6.291,-4.145,-3.66,-6.5175896,3.726,-127.81105,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,2.565,0.485,-2.919792,True
+JPN,-1.533,6.579,6.164,-0.35416031,-1.034,1172.6138,High income countries,East Asia & Pacific,2015,2019,-0.499,-0.415,3.2349938,True
+KAZ,0.005,-0.574,-0.594,8.9956549,-0.13,793.56145,Upper middle income countries,Europe & Central Asia,2015,2019,0.135,-0.02,7.4949508,True
+KEN,5.248,-9.075,-7.658,1.2443646,2.252,156.59002,Lower middle income countries,Sub-Saharan Africa,2015,2019,2.996,1.417,9.9986598,True
+KGZ,4.313,-4.897,-3.664,-5.723889,1.312,96.225076,Lower middle income countries,Europe & Central Asia,2015,2019,3.001,1.233,8.3449363,True
+KHM,-0.366,-0.283,-0.547,-0.67450037,-0.274,461.00084,Lower middle income countries,East Asia & Pacific,2015,2019,-0.092,-0.264,26.077455,True
+KIR,,,,,,195.36705,Lower middle income countries,East Asia & Pacific,2015,2019,,,11.255781,False
+KOR,-0.072,-0.458,-0.531,0.031265259,0.2,3324.5207,High income countries,East Asia & Pacific,2015,2019,-0.272,-0.073,10.452792,True
+KWT,-0.957,0.483,0.279,-8.5033989,0.013,-3301.9862,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-0.97,-0.204,-11.709583,True
+LAO,0.573,0.214,0.528,-4.41708,0.525,433.94299,Lower middle income countries,East Asia & Pacific,2015,2019,0.048,0.314,18.614116,True
+LBN,2.689,1.225,2.87,10.857872,1.989,370.46273,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,0.7,1.645,4.6940128,True
+LBR,0.379,-1.256,-1.064,,0.514,-55.890698,Low income countries,Sub-Saharan Africa,2015,2019,-0.135,0.192,-8.4140692,False
+LCA,-11.108,3.639,-4.866,-1.0833998,-5.227,742.86132,Upper middle income countries,Latin America & Caribbean,2015,2019,-5.881,-8.505,6.9412539,True
+LIE,,,,7.6237984,,,High income countries,Europe & Central Asia,2015,2019,,,,False
+LKA,1.194,-2.707,-2.902,1.28367,0.151,398.06606,Lower middle income countries,South Asia,2015,2019,1.043,-0.195,9.3582342,True
+LSO,1.321,-5.323,-6.389,1.306164,0.653,-80.205003,Lower middle income countries,Sub-Saharan Africa,2015,2019,0.668,-1.066,-7.4222659,True
+LTU,-4.452,4.586,3.493,2.9778976,-2.865,3187.0419,High income countries,Europe & Central Asia,2015,2019,-1.587,-1.093,20.158619,True
+LUX,-0.525,-0.54,-0.875,-0.89376068,-1.204,2129.8869,High income countries,Europe & Central Asia,2015,2019,0.679,-0.335,1.9994544,True
+LVA,-3.901,-2.76,-4.99,20.564651,-3.561,2002.4251,High income countries,Europe & Central Asia,2015,2019,-0.34,-2.23,14.003141,True
+MAC,0.598,0.362,0.654,3.9252777,-0.08,5821.4964,High income countries,East Asia & Pacific,2015,2019,0.678,0.292,7.9993182,True
+MAR,1.649,-2.138,-2.112,9.1692886,-0.269,218.4917,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,1.918,0.026,6.7139977,True
+MDA,-0.085,-8.098,-8.412,2.6811485,-0.279,689.12596,Upper middle income countries,Europe & Central Asia,2015,2019,0.194,-0.314,22.364914,True
+MDG,1.18,-2.711,-1.915,0.62681604,0.694,21.957344,Low income countries,Sub-Saharan Africa,2015,2019,0.486,0.796,4.8129834,True
+MDV,-3.337,6.615,5.836,,-2.049,1550.0188,Upper middle income countries,South Asia,2015,2019,-1.288,-0.779,14.903063,False
+MEX,-1.356,0.751,0.155,11.072279,-0.834,138.20623,Upper middle income countries,Latin America & Caribbean,2015,2019,-0.522,-0.596,1.3697097,True
+MHL,,,,3.0416497,,1398.4707,Upper middle income countries,East Asia & Pacific,2015,2019,,,31.59083,False
+MKD,-12.125,3.357,-1.021,1.1179199,-8.981,728.34456,Upper middle income countries,Europe & Central Asia,2015,2019,-3.144,-4.378,12.962197,True
+MLI,2.498,-7.641,-6.444,-0.53583717,1.886,71.6312,Low income countries,Sub-Saharan Africa,2015,2019,0.612,1.197,8.200988,True
+MLT,-1.583,3.266,2.724,11.821117,-1.309,3992.9787,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-0.274,-0.542,14.531642,True
+MMR,-0.275,-12.974,-13.313,,-0.359,274.25683,Lower middle income countries,East Asia & Pacific,2015,2019,0.084,-0.339,21.112271,False
+MNE,-12.417,8.445,6.301,-7.6739502,-2.427,1049.2923,Upper middle income countries,Europe & Central Asia,2015,2019,-9.99,-2.144,15.136026,True
+MNG,8.39,5.059,9.529,-3.4718158,4.163,498.89544,Upper middle income countries,East Asia & Pacific,2015,2019,4.227,4.47,12.217975,True
+MOZ,1.414,0.315,1.31,0.58730522,1.036,6.5755453,Low income countries,Sub-Saharan Africa,2015,2019,0.378,0.995,1.071205,True
+MRT,4.868,-2.429,-1.762,0.0039896965,0.312,50.310742,Lower middle income countries,Sub-Saharan Africa,2015,2019,4.556,0.667,3.1765278,True
+MUS,-3.481,-0.004,-1.878,6.1895103,-1.079,1513.4122,Upper middle income countries,Sub-Saharan Africa,2015,2019,-2.402,-1.874,14.074598,True
+MWI,0.062,-4.619,-4.922,,0.011,30.260886,Low income countries,Sub-Saharan Africa,2015,2019,0.051,-0.303,5.4563619,False
+MYS,0.232,2.655,3.101,-3.4816126,0.23,1254.3037,Upper middle income countries,East Asia & Pacific,2015,2019,0.002,0.446,12.221537,True
+NAM,-3.067,-2.138,-5.174,6.2415004,-0.862,-531.01376,Lower middle income countries,Sub-Saharan Africa,2015,2019,-2.205,-3.036,-11.791441,True
+NER,0.046,-1.262,-1.242,1.00336,-0.025,40.941043,Low income countries,Sub-Saharan Africa,2015,2019,0.071,0.02,8.0934026,True
+NGA,1.961,-4.909,-3.998,,1.072,-154.19832,Lower middle income countries,Sub-Saharan Africa,2015,2019,0.889,0.911,-6.1486399,False
+NIC,1.263,-0.536,0.126,0.26289658,0.757,-54.536088,Lower middle income countries,Latin America & Caribbean,2015,2019,0.506,0.662,-2.6641085,True
+NLD,-4.498,4.704,1.263,2.9970551,-3.493,3460.2112,High income countries,Europe & Central Asia,2015,2019,-1.005,-3.441,7.2842079,True
+NOR,0.009,-0.265,-0.288,6.5569534,-0.612,2735.7068,High income countries,Europe & Central Asia,2015,2019,0.621,-0.023,3.482239,True
+NPL,0.276,-1.547,-1.822,1.5243954,-0.166,201.57433,Lower middle income countries,South Asia,2015,2019,0.442,-0.275,20.719921,True
+NRU,,,,,,-60.059417,High income countries,East Asia & Pacific,2015,2019,,,-0.77825528,False
+NZL,-2.578,3.47,2.128,-4.5974731,-1.306,1966.9964,High income countries,East Asia & Pacific,2015,2019,-1.272,-1.342,4.9641426,True
+OMN,-6.137,2.163,-0.267,-0.017570496,-1.358,-718.72112,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-4.779,-2.43,-3.8962226,True
+PAK,2.917,-1.469,-0.324,2.6680721,1.264,193.36287,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,1.653,1.145,13.108993,True
+PAN,5.453,0.173,3.055,,1.921,1519.8872,High income countries,Latin America & Caribbean,2015,2019,3.532,2.882,10.248997,False
+PER,0.528,1.121,1.557,,0.107,394.54933,Upper middle income countries,Latin America & Caribbean,2015,2019,0.421,0.436,6.1389654,False
+PHL,-1.813,-4.592,-5.708,-5.8197208,-0.831,666.02369,Lower middle income countries,East Asia & Pacific,2015,2019,-0.982,-1.116,20.610748,True
+PNG,-0.147,-2.365,-2.517,,0.144,87.973393,Lower middle income countries,East Asia & Pacific,2015,2019,-0.291,-0.152,3.4795253,False
+POL,-10.851,5.691,2.353,1.5333023,-4.208,2583.787,High income countries,Europe & Central Asia,2015,2019,-6.643,-3.338,18.602603,True
+PRT,-13.46,5.046,0.634,4.2960358,-5.983,2255.3564,High income countries,Europe & Central Asia,2015,2019,-7.477,-4.412,11.121866,True
+PRY,4.378,2.055,5.22,,2.039,364.19753,Upper middle income countries,Latin America & Caribbean,2015,2019,2.339,3.165,6.0102565,False
+PSE,2.936,-1.275,-0.616,-0.45413208,2.335,106.2803,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,0.601,0.659,3.196389,True
+QAT,-0.274,-2.512,-2.715,5.1591501,-0.07,-6554.4801,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-0.204,-0.203,-10.401804,True
+ROU,-4.886,0.579,-0.881,3.0829811,-2.9,2259.0345,High income countries,Europe & Central Asia,2015,2019,-1.986,-1.46,22.445983,True
+RUS,-1.18,-3.645,-4.829,-3.2835007,-1.102,604.31055,High income countries,Europe & Central Asia,2015,2019,-0.078,-1.184,6.3102225,True
+RWA,-0.547,-1.819,-2.455,-1.1857996,-0.595,138.18066,Low income countries,Sub-Saharan Africa,2015,2019,0.048,-0.636,17.429982,True
+SAU,-2.679,1.735,1.659,23.062496,0.036,1649.5148,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-2.715,-0.076,6.8525652,True
+SDN,-5.859,-0.189,-2.327,,-2.693,-165.82666,Low income countries,Sub-Saharan Africa,2015,2019,-3.166,-2.138,-13.732269,False
+SEN,-4.008,3.379,2.349,1.7673092,-3.894,176.51319,Lower middle income countries,Sub-Saharan Africa,2015,2019,-0.114,-1.03,11.411202,True
+SGP,-1.265,-1.671,-2.365,,-0.69,5460.7051,High income countries,East Asia & Pacific,2015,2019,-0.575,-0.694,9.3612034,False
+SLB,0.002,0.016,0.018,,0.01,-2.3858175,Lower middle income countries,East Asia & Pacific,2015,2019,-0.008,0.002,-0.11670675,False
+SLE,-4.552,3.237,1.96,,-1.279,82.3918,Low income countries,Sub-Saharan Africa,2015,2019,-3.273,-1.277,8.1964831,False
+SLV,0.939,1.384,1.967,1.8975906,0.172,352.77348,Upper middle income countries,Latin America & Caribbean,2015,2019,0.767,0.583,8.8991808,True
+SOM,0.492,-0.361,-0.425,,0.333,47.080676,Low income countries,Sub-Saharan Africa,2015,2019,0.159,-0.064,10.4755,False
+SRB,-15.735,4.856,0.397,9.5021515,-7.265,1050.4366,Upper middle income countries,Europe & Central Asia,2015,2019,-8.47,-4.459,16.591894,True
+SSD,-0.156,0.654,0.687,,0.192,,Low income countries,Sub-Saharan Africa,2015,2019,-0.348,0.033,,False
+STP,-4.395,-0.438,-1.611,-2.6626122,-1.756,122.55062,Lower middle income countries,Sub-Saharan Africa,2015,2019,-2.639,-1.173,9.0212662,True
+SUR,11.634,-3.901,0.506,,0.535,-136.31178,Upper middle income countries,Latin America & Caribbean,2015,2019,11.099,4.407,-1.558689,False
+SVK,-10.451,1.564,-2.097,-4.5304298,-5.731,1808.9042,High income countries,Europe & Central Asia,2015,2019,-4.72,-3.661,10.437513,True
+SVN,-8.163,3.61,0.784,-5.7277756,-4.516,3245.9052,High income countries,Europe & Central Asia,2015,2019,-3.647,-2.826,14.568149,True
+SWE,-0.271,0.054,-0.12,8.6865311,-0.599,1836.2447,High income countries,Europe & Central Asia,2015,2019,0.328,-0.174,3.5244015,True
+SWZ,2.848,-0.466,0.527,,4.791,339.83795,Lower middle income countries,Sub-Saharan Africa,2015,2019,-1.943,0.993,9.4739991,False
+SYR,-2.751,0.189,-0.791,,-0.875,-75.401219,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,-1.876,-0.98,-9.4204376,False
+TCA,,,,-0.64263462,,22962.872,High income countries,Latin America & Caribbean,2015,2019,,,57.635398,False
+TCD,0.068,-2.252,-2.258,,0.045,-76.787021,Low income countries,Sub-Saharan Africa,2015,2019,0.023,-0.006,-8.0398285,False
+TGO,-1.239,-0.299,-0.634,2.3405008,-0.168,86.271925,Low income countries,Sub-Saharan Africa,2015,2019,-1.071,-0.335,10.074889,True
+THA,1.096,-2.036,-1.643,-0.29614117,0.119,745.68435,Upper middle income countries,East Asia & Pacific,2015,2019,0.977,0.393,12.317129,True
+TJK,0.437,-2.687,-3.018,,-0.007,191.43046,Lower middle income countries,Europe & Central Asia,2015,2019,0.444,-0.331,18.236265,False
+TKM,-0.433,-1.267,-1.522,,0.019,959.8253,Upper middle income countries,Europe & Central Asia,2015,2019,-0.452,-0.255,15.413713,False
+TLS,-0.6,-1.054,-1.404,,-0.53,187.68095,Lower middle income countries,East Asia & Pacific,2015,2019,-0.07,-0.35,13.297934,False
+TON,0.641,-2.046,-1.983,,0.143,442.17176,Upper middle income countries,East Asia & Pacific,2015,2019,0.498,0.063,10.185387,False
+TTO,3.301,-6.028,-5.053,,1.095,-2635.5752,High income countries,Latin America & Caribbean,2015,2019,2.206,0.975,-14.216972,False
+TUN,2.9,3.892,7.617,-1.9327621,1.994,138.33205,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,0.906,3.725,3.3874002,True
+TUR,6.74,-1.025,2.41,21.440964,3.426,1173.6456,Upper middle income countries,Europe & Central Asia,2015,2019,3.314,3.435,10.081468,True
+TUV,,,,,,1191.7061,Upper middle income countries,East Asia & Pacific,2015,2019,,,30.373001,False
+TZA,-0.786,-0.423,-1.017,-1.1277218,-0.274,112.63928,Lower middle income countries,Sub-Saharan Africa,2015,2019,-0.512,-0.594,11.327545,True
+UGA,0.82,-0.929,-0.455,,0.376,58.004491,Low income countries,Sub-Saharan Africa,2015,2019,0.444,0.474,6.5054994,False
+UKR,-7.127,2.822,0.307,8.4419937,-0.946,303.60449,Upper middle income countries,Europe & Central Asia,2015,2019,-6.181,-2.515,13.536535,True
+URY,5.599,-5.223,-3.341,4.1747131,1.348,632.53675,High income countries,Latin America & Caribbean,2015,2019,4.251,1.882,3.6268772,True
+UZB,-0.185,-1.18,-1.41,4.3937366,-0.214,1234.4054,Lower middle income countries,Europe & Central Asia,2015,2019,0.029,-0.23,32.861754,True
+VNM,-0.643,-1.134,-1.603,0.49903945,-0.167,663.50764,Lower middle income countries,East Asia & Pacific,2015,2019,-0.476,-0.469,22.905887,True
+VUT,1.269,-3.309,-3.19,,0.276,135.13986,Lower middle income countries,East Asia & Pacific,2015,2019,0.993,0.119,4.118202,False
+WSM,-0.572,-5.491,-6.961,,-1.043,381.71992,Upper middle income countries,East Asia & Pacific,2015,2019,0.471,-1.47,8.9345985,False
+YEM,-0.353,0.461,0.567,,-0.687,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2015,2019,0.334,0.106,,False
+ZAF,7.202,-2.326,-0.955,3.2109585,3.319,-91.395618,Upper middle income countries,Sub-Saharan Africa,2015,2019,3.883,1.371,-1.5065722,True
+ZMB,-2.016,0.22,-0.591,,-0.413,5.303443,Lower middle income countries,Sub-Saharan Africa,2015,2019,-1.603,-0.811,0.40841967,False
+ZWE,3.702,-3.722,-2.031,1.9059215,1.974,-29.595448,Lower middle income countries,Sub-Saharan Africa,2015,2019,1.728,1.691,-2.1566697,True
+ABW,,,,,,2262.7016,High income countries,Latin America & Caribbean,2019,2023,,,7.3421736,False
+AFG,1.974,-1.961,-1.433,,2.821,-179.79523,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.847,0.528,-38.90412,False
+AGO,-4.998,2.596,-0.167,-1.176472,-2.446,-356.64774,Lower middle income countries,Sub-Saharan Africa,2019,2023,-2.552,-2.763,-12.19871,True
+ALB,-1.532,2.417,2.488,3.3208389,-0.797,1149.7384,Upper middle income countries,Europe & Central Asia,2019,2023,-0.735,0.071,20.454138,True
+ARE,-0.974,-0.387,-0.911,7.4641418,-0.18,-1541.8761,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.794,-0.524,-3.6115537,True
+ARG,-7.896,3.179,0.12,12.629753,-3.704,287.35113,Upper middle income countries,Latin America & Caribbean,2019,2023,-4.192,-3.059,2.236276,True
+ARM,-5.877,1.972,-0.409,2.6825905,-5.899,853.77669,Upper middle income countries,Europe & Central Asia,2019,2023,0.022,-2.381,17.945587,True
+ATG,,,,,,-586.94021,High income countries,Latin America & Caribbean,2019,2023,,,-3.2196013,False
+AUS,-3.064,4.937,3.125,-5.1112061,-1.475,2608.0384,High income countries,East Asia & Pacific,2019,2023,-1.589,-1.812,4.3032726,True
+AUT,2.213,1.127,2.645,5.3583908,0.704,51.150417,High income countries,Europe & Central Asia,2019,2023,1.509,1.518,0.10982109,True
+AZE,2.106,-1,-0.102,8.4685783,0.64,321.65703,Upper middle income countries,Europe & Central Asia,2019,2023,1.466,0.898,5.8417075,True
+BDI,-0.054,-0.385,-0.421,1.9527165,-0.132,-5.5676978,Low income countries,Sub-Saharan Africa,2019,2023,0.078,-0.036,-2.0804685,True
+BEL,1.883,-0.09,0.589,2.8430786,0.183,1821.8232,High income countries,Europe & Central Asia,2019,2023,1.7,0.679,4.1488978,True
+BEN,0.788,3.778,4.291,,0.427,179.72959,Lower middle income countries,Sub-Saharan Africa,2019,2023,0.361,0.513,12.655226,False
+BFA,-0.863,-7.905,-9.056,3.2025495,-0.892,28.38374,Low income countries,Sub-Saharan Africa,2019,2023,0.029,-1.151,3.8822185,True
+BGD,-3.837,8.098,6.936,1.49088,-1.152,321.16931,Lower middle income countries,South Asia,2019,2023,-2.685,-1.162,18.674834,True
+BGR,3.272,-3.086,-2.617,-4.8970795,0.171,1020.844,High income countries,Europe & Central Asia,2019,2023,3.101,0.469,11.211725,True
+BHR,-0.276,0.011,-0.112,4.1516418,-0.168,468.95866,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.108,-0.123,1.8678095,True
+BHS,-1.539,0.694,-0.266,,-0.691,2551.1397,High income countries,Latin America & Caribbean,2019,2023,-0.848,-0.96,7.8388034,False
+BIH,-7.993,0.313,-2.733,-1.1650276,-5.024,910.02682,Upper middle income countries,Europe & Central Asia,2019,2023,-2.969,-3.046,15.099508,True
+BLR,0.389,-5.305,-5.739,,-0.704,230.04942,Upper middle income countries,Europe & Central Asia,2019,2023,1.093,-0.434,3.6046214,False
+BLZ,-2.101,0.467,-0.813,-2.7653313,-0.775,285.87515,Upper middle income countries,Latin America & Caribbean,2019,2023,-1.326,-1.28,4.7754886,True
+BOL,-1.959,7.758,7.056,,-0.658,-84.616458,Lower middle income countries,Latin America & Caribbean,2019,2023,-1.301,-0.702,-2.6735985,False
+BRA,-9.16,3.092,-2.601,,-3.989,516.5865,Upper middle income countries,Latin America & Caribbean,2019,2023,-5.171,-5.693,5.7225105,False
+BRB,-7.521,6.121,3.404,5.3245392,-1.87,1013.6193,High income countries,Latin America & Caribbean,2019,2023,-5.651,-2.717,4.7833855,True
+BRN,-2.186,-1.996,-3.471,8.6467706,-1.304,-1350.2762,High income countries,East Asia & Pacific,2019,2023,-0.882,-1.475,-4.6059485,True
+BTN,3.379,2.895,4.461,-3.4240863,0.406,13.127895,Lower middle income countries,South Asia,2019,2023,2.973,1.566,0.3778958,True
+BWA,9.773,0.112,6.46,-0.93072477,3.287,317.31982,Upper middle income countries,Sub-Saharan Africa,2019,2023,6.486,6.348,4.4635022,True
+CAF,0.224,-0.085,0.055,,0.265,22.55839,Low income countries,Sub-Saharan Africa,2019,2023,-0.041,0.14,3.7691728,False
+CAN,0.062,-0.754,-0.8,3.1538162,-0.275,395.17328,High income countries,North America,2019,2023,0.337,-0.046,0.87239273,True
+CHE,-0.128,0.358,0.296,7.6967468,-0.351,4015.5305,High income countries,Europe & Central Asia,2019,2023,0.223,-0.062,4.4162913,True
+CHL,3.02,-2.986,-2.56,10.53978,1.52,662.78218,High income countries,Latin America & Caribbean,2019,2023,1.5,0.426,4.7474861,True
+CHN,4.881,-3.468,-1.158,17.988209,0.11,2127.6866,Upper middle income countries,East Asia & Pacific,2019,2023,4.771,2.31,18.685185,True
+CIV,0.2,-6.395,-6.587,1.6525593,-0.138,222.2644,Lower middle income countries,Sub-Saharan Africa,2019,2023,0.338,-0.192,10.092087,True
+CMR,0.036,-3.562,-3.801,0.95734978,-0.025,-1.4998723,Lower middle income countries,Sub-Saharan Africa,2019,2023,0.061,-0.239,-0.10206213,True
+COD,-0.197,0.139,0.058,,-0.136,56.934831,Low income countries,Sub-Saharan Africa,2019,2023,-0.061,-0.081,11.153575,False
+COG,-1.328,0.378,-0.343,,-0.575,-208.42532,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.753,-0.721,-11.714131,False
+COL,-1.293,-1.03,-2.027,,-0.689,397.41032,Upper middle income countries,Latin America & Caribbean,2019,2023,-0.604,-0.997,5.9880841,False
+COM,-0.264,2.305,2.468,,-0.093,-6.8842692,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.171,0.163,-0.49672923,False
+CPV,-0.062,-0.424,-0.617,,-0.241,52.774649,Upper middle income countries,Sub-Saharan Africa,2019,2023,0.179,-0.193,1.2740624,False
+CRI,-6.886,-2.472,-7.388,-23.54854,-2.482,1587.4871,High income countries,Latin America & Caribbean,2019,2023,-4.404,-4.916,11.568534,True
+CUB,-0.002,-1.296,-1.354,4.9493904,0.025,-691.32397,Upper middle income countries,Latin America & Caribbean,2019,2023,-0.027,-0.058,-8.8928066,True
+CYP,-0.636,2.999,3.285,13.336052,-1.32,4636.0742,High income countries,Europe & Central Asia,2019,2023,0.684,0.286,15.237039,True
+CZE,2.892,-2.458,-1.748,-0.15193176,0.564,-87.47252,High income countries,Europe & Central Asia,2019,2023,2.328,0.71,-0.43055356,True
+DEU,0.161,2.508,2.757,5.8896713,-0.092,164.60907,High income countries,Europe & Central Asia,2019,2023,0.253,0.249,0.36921136,True
+DJI,0.487,-0.139,-0.303,,-0.183,335.38057,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,0.67,-0.164,11.398491,False
+DMA,,,,,,322.47127,Upper middle income countries,Latin America & Caribbean,2019,2023,,,3.6708008,False
+DNK,1.458,2.061,3.337,-0.46376801,0.076,2218.7758,High income countries,Europe & Central Asia,2019,2023,1.382,1.276,3.8112186,True
+DOM,-4.276,3.833,2.134,-6.1413288,-0.801,692.91696,Upper middle income countries,Latin America & Caribbean,2019,2023,-3.475,-1.699,8.1916937,True
+DZA,-1.207,0.246,-0.076,1.6675224,-0.657,-12.25863,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.55,-0.322,-0.2626925,True
+ECU,-0.951,-0.119,-0.583,23.040257,-0.302,194.02039,Upper middle income countries,Latin America & Caribbean,2019,2023,-0.649,-0.464,3.1974975,True
+EGY,-3.478,1.38,0.707,,-1.098,410.06721,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-2.38,-0.673,10.507301,False
+ESP,-3.808,1.313,0.079,2.1915741,-1.925,229.06805,High income countries,Europe & Central Asia,2019,2023,-1.883,-1.234,0.8061286,True
+EST,5.584,-2.351,0.092,-5.0881042,1.864,-100.30516,High income countries,Europe & Central Asia,2019,2023,3.72,2.443,-0.48858602,True
+FIN,-1.022,1.666,1.335,13.54129,0.454,-753.5522,High income countries,Europe & Central Asia,2019,2023,-1.476,-0.331,-1.6554035,True
+FJI,0.016,0.555,0.663,-16.588294,0.655,78.952626,Upper middle income countries,East Asia & Pacific,2019,2023,-0.639,0.108,1.3753644,True
+FRA,-2.51,5.643,5.773,2.7205124,-1.08,585.66746,High income countries,Europe & Central Asia,2019,2023,-1.43,0.13,1.5018151,True
+GAB,-0.304,0.073,0.03,,-0.21,-276.31511,Upper middle income countries,Sub-Saharan Africa,2019,2023,-0.094,-0.043,-4.1374084,False
+GBR,1.256,-1.615,-1.052,14.902657,0.368,44.260711,High income countries,Europe & Central Asia,2019,2023,0.888,0.563,0.09238017,True
+GEO,-0.128,0.726,0.967,9.5056,-0.016,1022.0615,Upper middle income countries,Europe & Central Asia,2019,2023,-0.112,0.241,18.896953,True
+GHA,-0.523,-4.085,-4.514,4.7351001,-0.238,92.259634,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.285,-0.429,4.5107308,True
+GIN,0.083,-0.238,-0.232,,0.123,211.11399,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.04,0.006,13.531483,False
+GMB,3.002,-1.418,-0.532,,1.998,52.814741,Low income countries,Sub-Saharan Africa,2019,2023,1.004,0.886,7.4504789,False
+GNB,0.754,-12.325,-12.239,,0.219,77.756983,Low income countries,Sub-Saharan Africa,2019,2023,0.535,0.086,10.627516,False
+GNQ,0.236,0.229,0.356,,0.301,-1025.8599,Upper middle income countries,Sub-Saharan Africa,2019,2023,-0.065,0.127,-18.688616,False
+GRC,-8.211,3.798,2.677,14.759186,-6.022,1695.0613,High income countries,Europe & Central Asia,2019,2023,-2.189,-1.121,8.3793391,True
+GTM,-0.135,0.191,0.128,5.4235897,0.151,329.93308,Upper middle income countries,Latin America & Caribbean,2019,2023,-0.286,-0.063,7.6693306,True
+GUY,-1.599,3.756,4.038,,-1.255,16822.723,High income countries,Latin America & Caribbean,2019,2023,-0.344,0.282,130.27393,False
+HKG,0.446,-8.55,-9.198,21.607529,0.032,-676.37622,High income countries,East Asia & Pacific,2019,2023,0.414,-0.648,-1.5422582,True
+HND,-0.296,-3.057,-3.592,-3.2347412,0.372,79.657171,Lower middle income countries,Latin America & Caribbean,2019,2023,-0.668,-0.535,3.2026427,True
+HRV,2.2,-2.546,-2.23,7.1274033,-0.43,2668.7111,High income countries,Europe & Central Asia,2019,2023,2.63,0.316,16.673523,True
+HTI,1.079,-1.207,-1.292,,0.364,-175.30242,Lower middle income countries,Latin America & Caribbean,2019,2023,0.715,-0.085,-13.435114,False
+HUN,1.307,-1.011,-0.675,2.9599991,0.685,1084.2377,High income countries,Europe & Central Asia,2019,2023,0.622,0.336,6.8506708,True
+IDN,-0.562,-1.368,-1.884,,-0.282,341.74079,Upper middle income countries,East Asia & Pacific,2019,2023,-0.28,-0.516,8.5023841,False
+IND,-7.352,3.128,1.155,5.2094752,-2.338,301.13698,Lower middle income countries,South Asia,2019,2023,-5.014,-1.973,14.457079,True
+IRL,-2.296,10.104,10.044,,-0.707,16956.861,High income countries,Europe & Central Asia,2019,2023,-1.589,-0.06,20.03528,False
+IRN,-4.683,-1.25,-3.136,,-2.611,735.38727,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-2.072,-1.886,13.84475,False
+IRQ,1.764,0.288,1.097,,1.143,-624.28776,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,0.621,0.809,-14.888355,False
+ISL,0.039,0.053,0.091,5.9107208,0.011,2932.6247,High income countries,Europe & Central Asia,2019,2023,0.028,0.038,5.0067925,True
+ISR,-0.652,0.046,-0.289,-0.10937881,-0.36,2809.7035,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.292,-0.335,6.9016287,True
+ITA,-6.375,1.984,0.426,10.260147,-2.257,2250.574,High income countries,Europe & Central Asia,2019,2023,-4.118,-1.558,6.729446,True
+JAM,-5.968,3.836,1.894,,-1.965,313.11526,Upper middle income countries,Latin America & Caribbean,2019,2023,-4.003,-1.942,5.2448281,False
+JOR,1.632,-0.461,-0.07,2.9458618,-0.181,59.572971,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,1.813,0.391,1.3715347,True
+JPN,0.178,0.689,0.81,2.7727203,0.249,1065.2909,High income countries,East Asia & Pacific,2019,2023,-0.071,0.121,2.8508583,True
+KAZ,0.048,0.329,0.363,-2.6857142,0.035,463.7112,Upper middle income countries,Europe & Central Asia,2019,2023,0.013,0.034,4.1329195,True
+KEN,2.617,-2.081,-1.291,-1.8207922,0.395,165.5069,Lower middle income countries,Sub-Saharan Africa,2019,2023,2.222,0.79,9.5827059,True
+KGZ,-4.37,-2.768,-4.734,12.763122,-1.952,96.380231,Lower middle income countries,Europe & Central Asia,2019,2023,-2.418,-1.966,7.7138271,True
+KHM,0.325,-0.718,-0.49,4.4952516,0.137,76.736545,Lower middle income countries,East Asia & Pacific,2019,2023,0.188,0.228,3.7497406,True
+KIR,,,,,,133.3823,Lower middle income countries,East Asia & Pacific,2019,2023,,,7.015944,False
+KOR,-4.422,0.874,-0.353,12.710251,-1.071,2908.4845,High income countries,East Asia & Pacific,2019,2023,-3.351,-1.227,8.3265197,True
+KWT,-0.132,-0.469,-0.593,,-0.133,-1857.4121,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,0.001,-0.124,-7.2441098,False
+LAO,-2.296,4.279,3.174,1.1437696,-1.345,93.930886,Lower middle income countries,East Asia & Pacific,2019,2023,-0.951,-1.105,3.6104501,True
+LBN,-0.536,-3.551,-4.868,4.2528687,-0.316,-2147.332,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.22,-1.317,-30.896624,True
+LBR,-0.087,-0.49,-0.551,,-0.166,16.629804,Low income countries,Sub-Saharan Africa,2019,2023,0.079,-0.061,2.5783498,False
+LCA,-5.622,5.74,3.717,-0.90706921,-3.519,587.895,Upper middle income countries,Latin America & Caribbean,2019,2023,-2.103,-2.023,5.1709162,True
+LIE,,,,,,,High income countries,Europe & Central Asia,2019,2023,,,,False
+LKA,-0.083,-4.258,-5.376,6.9556779,-0.142,-478.64624,Lower middle income countries,South Asia,2019,2023,0.059,-1.118,-11.364068,True
+LSO,-0.58,-0.022,-0.302,,-0.528,-67.876948,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.052,-0.28,-6.7426963,False
+LTU,1.862,-2.038,-1.557,1.9121857,0.586,1404.3616,High income countries,Europe & Central Asia,2019,2023,1.276,0.481,7.7375413,True
+LUX,1.873,0.222,1.073,2.1402206,-0.408,-2169.1348,High income countries,Europe & Central Asia,2019,2023,2.281,0.851,-2.0366765,True
+LVA,-0.092,-1.161,-1.363,-9.3745117,0.153,837.01692,High income countries,Europe & Central Asia,2019,2023,-0.245,-0.202,5.3180399,True
+MAC,1.621,-0.843,-0.14,49.059929,0.476,-16250.282,High income countries,East Asia & Pacific,2019,2023,1.145,0.703,-24.1559,True
+MAR,-0.501,-0.174,-0.404,9.7475014,-0.295,60.905273,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.206,-0.23,1.7939163,True
+MDA,0.775,-2.852,-2.658,16.386702,0.068,363.67614,Upper middle income countries,Europe & Central Asia,2019,2023,0.707,0.194,10.053331,True
+MDG,0.945,-0.916,-0.242,0.86080129,0.565,-21.403311,Low income countries,Sub-Saharan Africa,2019,2023,0.38,0.674,-4.6886485,True
+MDV,0.628,-0.976,-0.752,38.379305,-0.543,284.87212,Upper middle income countries,South Asia,2019,2023,1.171,0.224,2.5128167,True
+MEX,-1.316,0.509,-0.089,4.430542,-0.712,76.80239,Upper middle income countries,Latin America & Caribbean,2019,2023,-0.604,-0.598,0.75312721,True
+MHL,,,,,,319.81564,Upper middle income countries,East Asia & Pacific,2019,2023,,,6.0103056,False
+MKD,-5.668,-1.976,-5.399,11.809101,-4.24,563.4521,Upper middle income countries,Europe & Central Asia,2019,2023,-1.428,-3.423,8.9885788,True
+MLI,-0.808,-0.018,-0.469,,-0.343,-17.06185,Low income countries,Sub-Saharan Africa,2019,2023,-0.465,-0.451,-1.893251,False
+MLT,-0.747,1.427,1.125,20.664921,-0.601,3304.4028,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.146,-0.302,10.60952,True
+MMR,8.756,-4.253,-0.197,,2.57,-263.22339,Lower middle income countries,East Asia & Pacific,2019,2023,6.186,4.056,-20.171045,False
+MNE,-1.97,6.444,7.469,-1.0890198,-1.982,807.73223,Upper middle income countries,Europe & Central Asia,2019,2023,0.012,1.025,10.267023,True
+MNG,-9.523,-5.109,-9.961,4.2017013,-3.846,106.31838,Upper middle income countries,East Asia & Pacific,2019,2023,-5.677,-4.852,2.421411,True
+MOZ,2.96,-0.814,1.216,,2.199,-6.7060612,Low income countries,Sub-Saharan Africa,2019,2023,0.761,2.03,-1.0925835,False
+MRT,-0.131,-0.128,-0.201,,-0.046,29.837563,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.085,-0.073,1.8372999,False
+MUS,-5.635,0.802,-1.74,1.9039879,-0.76,209.64477,Upper middle income countries,Sub-Saharan Africa,2019,2023,-4.875,-2.542,1.8023493,True
+MWI,0.03,-0.698,-0.733,,0.045,-12.83101,Low income countries,Sub-Saharan Africa,2019,2023,-0.015,-0.035,-2.2773178,False
+MYS,0.935,-0.577,-0.167,-3.5337154,0.528,547.01417,Upper middle income countries,East Asia & Pacific,2019,2023,0.407,0.41,4.8953059,True
+NAM,-1.028,0.348,0.074,4.8816102,-0.775,-269.60264,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.253,-0.274,-6.5647596,True
+NER,-0.352,10.952,10.781,,-0.124,35.357077,Low income countries,Sub-Saharan Africa,2019,2023,-0.228,-0.171,6.4983793,False
+NGA,-5.287,4.467,1.158,,-2.132,-150.85751,Lower middle income countries,Sub-Saharan Africa,2019,2023,-3.155,-3.309,-6.4050195,False
+NIC,-0.853,1.124,0.754,11.865175,-0.759,221.19808,Lower middle income countries,Latin America & Caribbean,2019,2023,-0.094,-0.37,10.391697,True
+NLD,1.666,2.104,3.739,1.9041901,0.156,1706.7562,High income countries,Europe & Central Asia,2019,2023,1.51,1.635,3.4065252,True
+NOR,1.162,5.173,6.583,9.2939987,-0.11,3163.3901,High income countries,Europe & Central Asia,2019,2023,1.272,1.41,3.8810329,True
+NPL,0.751,-0.961,-0.937,5.228479,-0.04,59.309728,Lower middle income countries,South Asia,2019,2023,0.791,0.024,5.3600817,True
+NRU,,,,,,463.23753,High income countries,East Asia & Pacific,2019,2023,,,5.8515029,False
+NZL,-0.58,4.898,5.073,-1.2032318,-0.375,1885.7665,High income countries,East Asia & Pacific,2019,2023,-0.205,0.175,4.5383861,True
+OMN,4.579,-0.733,1.215,,1.131,-235.62218,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,3.448,1.948,-1.3110867,False
+PAK,-0.176,3.198,3.454,-0.62660793,0.407,36.601002,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-0.583,0.256,2.2989663,True
+PAN,-0.363,-2.854,-3.632,,0.288,1275.5259,High income countries,Latin America & Caribbean,2019,2023,-0.651,-0.778,7.8581171,False
+PER,1.441,-6.383,-6.019,,1.52,-51.07788,Upper middle income countries,Latin America & Caribbean,2019,2023,-0.079,0.364,-0.77382649,False
+PHL,0.216,-2.395,-2.492,14.184552,-0.037,168.81593,Lower middle income countries,East Asia & Pacific,2019,2023,0.253,-0.097,4.6129099,True
+PNG,-0.327,-1.732,-1.904,,-0.002,-57.270985,Lower middle income countries,East Asia & Pacific,2019,2023,-0.325,-0.172,-2.2513819,False
+POL,1.341,-3.168,-3.034,5.972908,-0.524,2189.074,High income countries,Europe & Central Asia,2019,2023,1.865,0.134,13.43704,True
+PRT,2.137,0.161,1.123,11.585762,0.076,-0.20434268,High income countries,Europe & Central Asia,2019,2023,2.061,0.962,-0.00095366667,True
+PRY,-2.115,-0.611,-2.148,,-0.801,208.74903,Upper middle income countries,Latin America & Caribbean,2019,2023,-1.314,-1.537,3.2887713,False
+PSE,,,,-1.1425896,,-381.20768,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,,,-11.972496,False
+QAT,0.279,-8.781,-8.64,17.112751,0.03,-2637.4368,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,0.249,0.141,-4.511227,True
+ROU,4.558,-2.781,-2.044,2.9938087,1.677,1324.6917,High income countries,Europe & Central Asia,2019,2023,2.881,0.737,11.144884,True
+RUS,-4.062,-2.291,-4.099,12.775696,-1.437,678.44141,High income countries,Europe & Central Asia,2019,2023,-2.625,-1.808,6.6399998,True
+RWA,2.12,1.948,3.464,2.8170295,1.116,130.03893,Low income countries,Sub-Saharan Africa,2019,2023,1.004,1.516,14.022297,True
+SAU,-12.003,11.254,10.195,,-1.628,729.15401,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,-10.375,-1.059,2.8856252,False
+SDN,,,,,,-448.82977,Low income countries,Sub-Saharan Africa,2019,2023,,,-50.817883,False
+SEN,-0.178,1.291,1.287,3.4627609,-0.079,114.57672,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.099,-0.004,6.7660017,True
+SGP,0.886,-1.943,-1.754,6.1996613,0.344,4870.3948,High income countries,East Asia & Pacific,2019,2023,0.542,0.189,7.6686586,True
+SLB,1.628,-1.396,-0.245,,0.697,-247.20341,Lower middle income countries,East Asia & Pacific,2019,2023,0.931,1.151,-12.896445,False
+SLE,-0.099,-0.4,-0.447,,-0.112,66.900594,Low income countries,Sub-Saharan Africa,2019,2023,0.013,-0.047,6.1940821,False
+SLV,-2.569,-0.08,-1.301,4.9209194,-1.178,338.08228,Upper middle income countries,Latin America & Caribbean,2019,2023,-1.391,-1.221,7.8442351,True
+SOM,0.247,-0.104,-0.097,,0.132,-27.438918,Low income countries,Sub-Saharan Africa,2019,2023,0.115,0.007,-5.9710657,False
+SRB,-3.366,2.481,1.964,5.4161606,-2.127,1337.3054,Upper middle income countries,Europe & Central Asia,2019,2023,-1.239,-0.517,17.784258,True
+SSD,-0.739,-0.735,-1.484,,-0.282,,Low income countries,Sub-Saharan Africa,2019,2023,-0.457,-0.749,,False
+STP,0.137,-0.563,-0.582,,0.197,-40.058389,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.06,-0.019,-2.8602196,False
+SUR,0.321,-1.91,-2.386,-0.32650043,-0.056,-1490.8321,Upper middle income countries,Latin America & Caribbean,2019,2023,0.377,-0.476,-18.85105,True
+SVK,3.747,-3.343,-2.783,5.2273712,0.082,1132.393,High income countries,Europe & Central Asia,2019,2023,3.665,0.56,6.0196856,True
+SVN,1.812,-0.789,-0.148,3.6086807,-0.794,1883.9128,High income countries,Europe & Central Asia,2019,2023,2.606,0.641,7.5740526,True
+SWE,1.849,0.899,2.456,6.2849655,0.778,913.38676,High income countries,Europe & Central Asia,2019,2023,1.071,1.557,1.7079097,True
+SWZ,3.038,-0.022,1.674,,6.388,29.805555,Lower middle income countries,Sub-Saharan Africa,2019,2023,-3.35,1.696,0.78964653,False
+SYR,0.204,-1.002,-1.402,,-0.099,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,0.303,-0.4,,False
+TCA,,,,13.51539,,2103.1469,High income countries,Latin America & Caribbean,2019,2023,,,3.9337211,False
+TCD,-0.042,-0.375,-0.397,,-0.018,-60.218203,Low income countries,Sub-Saharan Africa,2019,2023,-0.024,-0.022,-6.7908588,False
+TGO,0.319,-0.278,-0.206,,-0.094,111.06429,Low income countries,Sub-Saharan Africa,2019,2023,0.413,0.072,11.634371,False
+THA,0.301,-0.014,0.113,0.73446466,0.017,-10.546694,Upper middle income countries,East Asia & Pacific,2019,2023,0.284,0.127,-0.16404203,True
+TJK,0.352,0.186,0.296,,0.011,258.76078,Lower middle income countries,Europe & Central Asia,2019,2023,0.341,0.11,20.32129,False
+TKM,0.715,-0.913,-0.788,7.7576504,-0.028,1160.6424,Upper middle income countries,Europe & Central Asia,2019,2023,0.743,0.125,15.93361,True
+TLS,-4.77,1.622,-0.22,,-1.623,-220.1777,Lower middle income countries,East Asia & Pacific,2019,2023,-3.147,-1.842,-15.791398,False
+TON,-1.841,-1.454,-2.062,,-0.513,140.60388,Upper middle income countries,East Asia & Pacific,2019,2023,-1.328,-0.608,3.0328563,False
+TTO,-1.129,-0.316,-0.817,,-0.162,-1297.5543,High income countries,Latin America & Caribbean,2019,2023,-0.967,-0.501,-7.8192172,False
+TUN,0.617,-8.378,-13.253,6.6808586,-2.047,-185.94591,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,2.664,-4.875,-4.5804031,True
+TUR,-7.733,4.343,1.097,-7.4921494,-4.342,2694.5901,Upper middle income countries,Europe & Central Asia,2019,2023,-3.391,-3.246,19.899587,True
+TUV,,,,,,-318.54852,Upper middle income countries,East Asia & Pacific,2019,2023,,,-7.2589766,False
+TZA,-0.318,0.003,-0.229,2.3129889,-0.17,41.097534,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.148,-0.232,3.8330669,True
+UGA,-0.483,9.979,10.116,,-0.303,34.806696,Low income countries,Sub-Saharan Africa,2019,2023,-0.18,0.137,3.7098063,False
+UKR,,,,1.280098,,-233.81714,Upper middle income countries,Europe & Central Asia,2019,2023,,,-10.258867,False
+URY,-2.253,0.635,-0.582,17.989258,-0.481,645.23689,High income countries,Latin America & Caribbean,2019,2023,-1.772,-1.217,3.5689583,True
+UZB,-0.508,0.821,0.712,33.395917,-0.502,682.2732,Lower middle income countries,Europe & Central Asia,2019,2023,-0.006,-0.109,14.393157,True
+VNM,0.817,-15.437,-15.999,2.6173936,-0.036,531.2838,Lower middle income countries,East Asia & Pacific,2019,2023,0.853,-0.562,15.179535,True
+VUT,-0.847,0.389,0.083,,-0.433,-171.25623,Lower middle income countries,East Asia & Pacific,2019,2023,-0.414,-0.306,-5.2481356,False
+WSM,-4.586,-5.564,-8.353,1.0314517,-2.938,222.3823,Upper middle income countries,East Asia & Pacific,2019,2023,-1.648,-2.789,4.8593586,True
+YEM,-0.243,0.489,0.641,,-0.269,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2023,0.026,0.152,,False
+ZAF,2.942,-0.239,1.303,1.2495213,3.63,-334.85042,Upper middle income countries,Sub-Saharan Africa,2019,2023,-0.688,1.542,-5.7221231,True
+ZMB,-0.31,0.483,0.41,4.54141,0.323,29.678652,Lower middle income countries,Sub-Saharan Africa,2019,2023,-0.633,-0.073,2.2552769,True
+ZWE,3.614,-3.245,-1.695,-2.7648306,1.975,60.940968,Lower middle income countries,Sub-Saharan Africa,2019,2023,1.639,1.55,4.3912609,True
+ABW,,,,,,4307.0868,High income countries,Latin America & Caribbean,2019,2024,,,13.542034,False
+AFG,1.715,-1.923,-1.506,,2.5,-183.48484,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.785,0.417,-39.884828,False
+AGO,-5.092,2.606,-0.223,-1.270922,-2.477,-307.00578,Lower middle income countries,Sub-Saharan Africa,2019,2024,-2.615,-2.829,-10.408972,True
+ALB,-1.36,2.385,2.536,22.741112,-0.777,1494.0587,Upper middle income countries,Europe & Central Asia,2019,2024,-0.583,0.151,25.845835,True
+ARE,-0.9,-0.353,-0.837,9.8569794,-0.171,-835.12411,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.729,-0.484,-1.939914,True
+ARG,-6.614,2.354,-0.281,13.843063,-2.693,65.383085,Upper middle income countries,Latin America & Caribbean,2019,2024,-3.921,-2.635,0.51324884,True
+ARM,-5.954,2.16,-0.193,-0.81945038,-5.899,1034.505,Upper middle income countries,Europe & Central Asia,2019,2024,-0.055,-2.353,21.363886,True
+ATG,,,,,,-220.55822,High income countries,Latin America & Caribbean,2019,2024,,,-1.1977252,False
+AUS,-2.044,3.645,2.496,-1.3375702,-1.201,2156.561,High income countries,East Asia & Pacific,2019,2024,-0.843,-1.149,3.571463,True
+AUT,1.661,0.632,1.734,6.289238,0.64,-316.75003,High income countries,Europe & Central Asia,2019,2024,1.021,1.102,-0.68276854,True
+AZE,2.069,-1.026,-0.15,8.4192009,0.648,529.07977,Upper middle income countries,Europe & Central Asia,2019,2024,1.421,0.876,9.4354966,True
+BDI,-0.059,-0.539,-0.58,2.6859667,-0.128,-1.7101483,Low income countries,Sub-Saharan Africa,2019,2024,0.069,-0.041,-0.63443384,True
+BEL,3.107,-0.251,0.861,1.840416,0.336,2044.8799,High income countries,Europe & Central Asia,2019,2024,2.771,1.112,4.6452448,True
+BEN,0.787,3.699,4.209,,0.423,255.26037,Lower middle income countries,Sub-Saharan Africa,2019,2024,0.364,0.51,17.530007,False
+BFA,-0.907,-11.059,-12.456,3.1366401,-1.052,47.06103,Low income countries,Sub-Saharan Africa,2019,2024,0.145,-1.397,6.3569973,True
+BGD,-2.645,4.522,3.677,1.0200966,-0.869,377.07072,Lower middle income countries,South Asia,2019,2024,-1.776,-0.845,21.596726,True
+BGR,3.716,-4.622,-4.264,-15.204269,0.052,1346.2734,High income countries,Europe & Central Asia,2019,2024,3.664,0.358,14.536872,True
+BHR,-0.188,-0.404,-0.512,5.4631424,-0.133,1012.5753,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.055,-0.108,3.9901954,True
+BHS,-0.944,0.395,-0.203,,-0.287,3825.4689,High income countries,Latin America & Caribbean,2019,2024,-0.657,-0.598,11.535674,False
+BIH,-7.929,0.312,-2.712,-2.29459,-5.002,1163.6565,Upper middle income countries,Europe & Central Asia,2019,2024,-2.927,-3.024,18.931159,True
+BLR,0.331,-5.145,-5.585,,-0.707,546.60935,Upper middle income countries,Europe & Central Asia,2019,2024,1.038,-0.44,8.3614807,False
+BLZ,-1.381,0.651,-0.117,-0.32888031,-0.355,370.86742,Upper middle income countries,Latin America & Caribbean,2019,2024,-1.026,-0.768,6.1523776,True
+BOL,-1.757,7.53,6.945,,-0.408,-161.77219,Lower middle income countries,Latin America & Caribbean,2019,2024,-1.349,-0.585,-5.1753798,False
+BRA,-11.424,4.546,-2.338,16.110233,-5.135,795.30467,Upper middle income countries,Latin America & Caribbean,2019,2024,-6.289,-6.884,8.6791994,True
+BRB,-7.736,6.56,3.815,4.6460686,-1.962,1733.8866,High income countries,Latin America & Caribbean,2019,2024,-5.774,-2.745,8.0485061,True
+BRN,-2.269,-2.231,-3.794,,-1.42,-432.37244,High income countries,East Asia & Pacific,2019,2024,-0.849,-1.563,-1.4519115,False
+BTN,6.374,1.743,4.193,-2.9307695,0.562,261.7634,Lower middle income countries,South Asia,2019,2024,5.812,2.45,7.277917,True
+BWA,10.708,-0.252,6.515,-0.08775717,3.716,0.61581336,Upper middle income countries,Sub-Saharan Africa,2019,2024,6.992,6.767,0.008858024,True
+CAF,0.354,-0.16,0.061,,0.337,11.239242,Low income countries,Sub-Saharan Africa,2019,2024,0.017,0.221,1.8956688,False
+CAN,2.532,-4.037,-2.735,3.4386826,0.661,-38.950347,High income countries,North America,2019,2024,1.871,1.302,-0.086401076,True
+CHE,0.245,-0.845,-0.744,7.2337112,-0.051,4074.9969,High income countries,Europe & Central Asia,2019,2024,0.296,0.101,4.480249,True
+CHL,2.035,-2.656,-2.518,14.905983,1.225,985.00031,High income countries,Latin America & Caribbean,2019,2024,0.81,0.138,6.9765639,True
+CHN,4.363,-3.511,-1.512,20.270687,0.03,2762.8151,Upper middle income countries,East Asia & Pacific,2019,2024,4.333,1.999,23.647546,True
+CIV,0.206,-6.499,-6.694,2.5170097,-0.128,302.55923,Lower middle income countries,Sub-Saharan Africa,2019,2024,0.334,-0.195,13.501223,True
+CMR,0.033,-3.619,-3.862,1.5783405,-0.029,11.059316,Lower middle income countries,Sub-Saharan Africa,2019,2024,0.062,-0.243,0.74935706,True
+COD,-0.257,0.154,0.047,,-0.184,71.593315,Low income countries,Sub-Saharan Africa,2019,2024,-0.073,-0.107,13.834568,False
+COG,-1.464,0.36,-0.472,,-0.599,-213.78421,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.865,-0.832,-12.034178,False
+COL,-1.247,-1.94,-3.131,1.0150185,-0.661,425.34924,Upper middle income countries,Latin America & Caribbean,2019,2024,-0.586,-1.191,6.3958721,True
+COM,-0.279,2.25,2.404,,-0.111,13.330878,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.168,0.154,0.95492046,False
+CPV,-0.007,-0.619,-0.865,,-0.24,322.48458,Upper middle income countries,Sub-Saharan Africa,2019,2024,0.233,-0.246,7.5432906,False
+CRI,-10.713,-0.259,-6.43,,-3.871,2108.9015,High income countries,Latin America & Caribbean,2019,2024,-6.842,-6.171,15.093826,False
+CUB,0.034,-1.592,-1.65,-1.6751099,0.05,-743.35508,Upper middle income countries,Latin America & Caribbean,2019,2024,-0.016,-0.058,-9.5952289,True
+CYP,-3.999,3.151,1.833,25.062225,-2.255,6252.4023,High income countries,Europe & Central Asia,2019,2024,-1.744,-1.318,20.046836,True
+CZE,3.585,-3.517,-2.7,-1.52108,0.585,89.053669,High income countries,Europe & Central Asia,2019,2024,3,0.817,0.43644016,True
+DEU,0.745,2.557,3.147,4.0046082,0.237,41.96421,High income countries,Europe & Central Asia,2019,2024,0.508,0.59,0.094253533,True
+DJI,0.588,-0.164,-0.351,,-0.25,507.73461,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,0.838,-0.187,16.786908,False
+DMA,,,,,,548.19354,Upper middle income countries,Latin America & Caribbean,2019,2024,,,6.1623869,False
+DNK,1.745,6.001,8.014,-2.7341766,0.34,4199.9629,High income countries,Europe & Central Asia,2019,2024,1.405,2.013,7.0957579,True
+DOM,-2.963,3.511,2.483,-6.733179,-1.044,1051.4078,Upper middle income countries,Latin America & Caribbean,2019,2024,-1.919,-1.028,12.180236,True
+DZA,-1.318,0.127,-0.284,0.56384277,-0.647,93.064915,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.671,-0.411,1.9721139,True
+ECU,-0.159,0.753,0.748,,-0.359,22.357594,Upper middle income countries,Latin America & Caribbean,2019,2024,0.2,-0.005,0.37371274,False
+EGY,-3.34,1.227,0.563,,-1.034,436.36466,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-2.306,-0.664,11.1449,False
+ESP,-5.924,2.554,0.816,2.2301941,-2.704,961.11356,High income countries,Europe & Central Asia,2019,2024,-3.22,-1.738,3.3395977,True
+EST,7.633,-3.173,0.179,-7.0368042,3.086,-109.43847,High income countries,Europe & Central Asia,2019,2024,4.547,3.352,-0.53319313,True
+FIN,1.552,-0.9,-0.089,15.715378,1.705,-596.95554,High income countries,Europe & Central Asia,2019,2024,-0.153,0.811,-1.3091291,True
+FJI,-0.147,0.463,0.479,-2.5472254,0.7,254.55856,Upper middle income countries,East Asia & Pacific,2019,2024,-0.847,0.016,4.3682632,True
+FRA,-1.326,6.66,7.613,4.041481,-1.015,1047.2902,High income countries,Europe & Central Asia,2019,2024,-0.311,0.953,2.6698523,True
+GAB,-0.428,0.066,-0.016,,-0.28,-198.58194,Upper middle income countries,Sub-Saharan Africa,2019,2024,-0.148,-0.082,-2.9560611,False
+GBR,3.628,-3.787,-2.1,12.898544,0.704,16.119516,High income countries,Europe & Central Asia,2019,2024,2.924,1.687,0.033654248,True
+GEO,-0.196,0.901,1.178,14.490021,-0.008,1523.5935,Upper middle income countries,Europe & Central Asia,2019,2024,-0.188,0.277,27.008294,True
+GHA,-0.528,-4.158,-4.594,3.9700853,-0.247,173.44958,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.281,-0.436,8.3186202,True
+GIN,0.08,-0.301,-0.3,,0.114,276.97014,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.034,0.001,17.403504,False
+GMB,3.021,-1.556,-0.679,,1.999,79.161848,Low income countries,Sub-Saharan Africa,2019,2024,1.022,0.877,10.969485,False
+GNB,0.763,-12.484,-12.399,,0.234,93.171085,Low income countries,Sub-Saharan Africa,2019,2024,0.529,0.085,12.606459,False
+GNQ,0.335,0.187,0.341,,0.376,-1125.1676,Upper middle income countries,Sub-Saharan Africa,2019,2024,-0.041,0.154,-20.6979,False
+GRC,-12.379,3.993,1.587,14.640976,-7.025,2165.7296,High income countries,Europe & Central Asia,2019,2024,-5.354,-2.406,10.586677,True
+GTM,0.163,0.084,0.176,,0.42,425.09172,Upper middle income countries,Latin America & Caribbean,2019,2024,-0.257,0.092,9.7762569,False
+GUY,-1.562,4.319,4.81,,-1.298,26756.327,High income countries,Latin America & Caribbean,2019,2024,-0.264,0.491,166.04144,False
+HKG,0.98,-9.749,-10.342,36.23558,0.071,543.43781,High income countries,East Asia & Pacific,2019,2024,0.909,-0.593,1.2221301,True
+HND,-2.473,-1.896,-3.518,-2.4351616,-0.788,127.70432,Lower middle income countries,Latin America & Caribbean,2019,2024,-1.685,-1.622,5.0859423,True
+HRV,-0.231,-2.15,-2.668,5.5787659,-1.551,3315.6481,High income countries,Europe & Central Asia,2019,2024,1.32,-0.518,20.328823,True
+HTI,1.511,-1.658,-1.769,,0.514,-239.73272,Lower middle income countries,Latin America & Caribbean,2019,2024,0.997,-0.111,-18.864884,False
+HUN,3.616,-1.43,-0.308,7.1896782,1.089,1252.2964,High income countries,Europe & Central Asia,2019,2024,2.527,1.122,7.8717494,True
+IDN,-0.502,-1.591,-2.108,,-0.289,517.0442,Upper middle income countries,East Asia & Pacific,2019,2024,-0.213,-0.517,12.598548,False
+IND,-7.201,3.736,1.931,5.618771,-2.337,440.81051,Lower middle income countries,South Asia,2019,2024,-4.864,-1.805,20.513254,True
+IRL,-2.018,6.811,6.545,,-0.65,18825.265,High income countries,Europe & Central Asia,2019,2024,-1.368,-0.266,22.016043,False
+IRN,-4.641,-1.438,-3.363,,-2.594,885.64311,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-2.047,-1.925,16.452161,False
+IRQ,1.976,0.077,0.873,,1.197,-745.90542,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,0.779,0.796,-18.065746,False
+ISL,0.331,3.024,3.6,12.577271,0.093,2261.7909,High income countries,Europe & Central Asia,2019,2024,0.238,0.576,3.8834082,True
+ISR,-0.362,-0.033,-0.223,-1.5596085,-0.136,2560.0094,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.226,-0.19,6.3072148,True
+ITA,-8.856,1.301,-1.252,12.770531,-3.384,2634.7116,High income countries,Europe & Central Asia,2019,2024,-5.472,-2.553,7.8341371,True
+JAM,-5.577,3.544,1.732,,-1.836,281.6402,Upper middle income countries,Latin America & Caribbean,2019,2024,-3.741,-1.812,4.7298697,False
+JOR,1.848,-0.693,-0.359,5.80756,-0.108,127.23183,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,1.956,0.334,2.9067506,True
+JPN,-0.008,1.649,1.714,3.1060867,0.149,1139.3788,High income countries,East Asia & Pacific,2019,2024,-0.157,0.065,3.0461371,True
+KAZ,0.05,0.444,0.484,-3.8856919,0.033,883.10019,Upper middle income countries,Europe & Central Asia,2019,2024,0.017,0.04,7.7291723,True
+KEN,2.93,-2.871,-2.09,-0.078963297,0.473,213.16688,Lower middle income countries,Sub-Saharan Africa,2019,2024,2.457,0.781,12.18006,True
+KGZ,-4.401,-2.484,-4.433,12.348659,-1.959,221.70923,Lower middle income countries,Europe & Central Asia,2019,2024,-2.442,-1.949,16.92947,True
+KHM,0.326,-0.929,-0.702,8.5027583,0.135,175.23588,Lower middle income countries,East Asia & Pacific,2019,2024,0.191,0.227,8.3656098,True
+KIR,,,,,,180.41768,Lower middle income countries,East Asia & Pacific,2019,2024,,,9.3771255,False
+KOR,-3.393,-0.459,-1.481,17.854385,-0.962,3679.2565,High income countries,East Asia & Pacific,2019,2024,-2.431,-1.022,10.421644,True
+KWT,-0.078,-0.392,-0.486,,-0.062,-2439.9007,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.016,-0.094,-9.6283862,False
+LAO,-2.294,4.039,2.93,,-1.357,166.12173,Lower middle income countries,East Asia & Pacific,2019,2024,-0.937,-1.109,6.2993013,False
+LBN,,,,,,-2485.0722,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,,,-36.759081,False
+LBR,-0.084,-0.636,-0.698,,-0.157,28.401953,Low income countries,Sub-Saharan Africa,2019,2024,0.073,-0.062,4.3641796,False
+LCA,-14.589,11.834,4.658,,-5.414,1113.0093,Upper middle income countries,Latin America & Caribbean,2019,2024,-9.175,-7.176,9.5738838,False
+LIE,,,,,,,High income countries,Europe & Central Asia,2019,2024,,,,False
+LKA,-1.363,-3.996,-5.45,,-0.431,-257.03675,Lower middle income countries,South Asia,2019,2024,-0.932,-1.454,-5.941685,False
+LSO,-0.575,-0.107,-0.412,,-0.536,-28.459021,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.039,-0.305,-2.7718972,False
+LTU,1.838,-1.152,-0.539,0.52350616,0.596,1854.7593,High income countries,Europe & Central Asia,2019,2024,1.242,0.613,10.097433,True
+LUX,4.714,0.469,2.685,3.0134201,0.808,-3444.7882,High income countries,Europe & Central Asia,2019,2024,3.906,2.216,-3.254093,True
+LVA,1.199,-1.961,-1.767,-11.71991,0.588,1063.5115,High income countries,Europe & Central Asia,2019,2024,0.611,0.194,6.7097627,True
+MAC,1.756,-0.711,0.065,61.773689,0.532,-12437.441,High income countries,East Asia & Pacific,2019,2024,1.224,0.776,-17.9421,True
+MAR,-0.103,-0.548,-0.743,10.462761,-0.088,175.28223,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.015,-0.195,5.0782319,True
+MDA,1.24,-4.401,-4.105,14.233055,-0.075,417.28693,Upper middle income countries,Europe & Central Asia,2019,2024,1.315,0.296,11.453421,True
+MDG,0.975,-1.028,-0.337,1.0783071,0.572,-13.319604,Low income countries,Sub-Saharan Africa,2019,2024,0.403,0.691,-2.8918851,True
+MDV,1.313,-1.831,-1.337,36.219327,-0.284,637.11583,Upper middle income countries,South Asia,2019,2024,1.597,0.494,5.5350624,True
+MEX,-1.4,0.712,0.087,5.1593018,-0.799,137.25793,Upper middle income countries,Latin America & Caribbean,2019,2024,-0.601,-0.625,1.3419926,True
+MHL,,,,0.32266823,,633.01966,Upper middle income countries,East Asia & Pacific,2019,2024,,,11.565752,False
+MKD,-6.697,0.707,-2.023,,-5.149,826.77339,Upper middle income countries,Europe & Central Asia,2019,2024,-1.548,-2.73,12.927403,False
+MLI,-0.828,-0.13,-0.595,,-0.366,0.49510704,Low income countries,Sub-Saharan Africa,2019,2024,-0.462,-0.465,0.05440745,False
+MLT,-0.951,1.95,1.576,,-0.98,4061.843,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,0.029,-0.374,12.890669,False
+MMR,8.654,-4.239,-0.234,,2.48,-282.5106,Lower middle income countries,East Asia & Pacific,2019,2024,6.174,4.005,-21.822212,False
+MNE,-1.353,6.083,7.35,,-1.922,1069.7119,Upper middle income countries,Europe & Central Asia,2019,2024,0.569,1.267,13.382737,False
+MNG,-9.586,-5.368,-10.275,5.3043647,-3.866,276.26209,Upper middle income countries,East Asia & Pacific,2019,2024,-5.72,-4.907,6.1741079,True
+MOZ,2.987,-0.904,1.134,,2.206,-11.406965,Low income countries,Sub-Saharan Africa,2019,2024,0.781,2.038,-1.8656571,False
+MRT,-0.333,-0.138,-0.268,,-0.159,77.580964,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.174,-0.13,4.7087178,False
+MUS,-5.584,0.628,-1.926,-8.8857432,-0.783,731.99871,Upper middle income countries,Sub-Saharan Africa,2019,2024,-4.801,-2.554,6.1566891,True
+MWI,0.077,-0.898,-0.924,,0.087,-17.922648,Low income countries,Sub-Saharan Africa,2019,2024,-0.01,-0.026,-3.1955814,False
+MYS,1.039,-0.979,-0.57,-2.3069021,0.516,992.09446,Upper middle income countries,East Asia & Pacific,2019,2024,0.523,0.409,8.7088231,True
+NAM,-0.917,0.266,-0.005,7.2223766,-0.772,-210.69124,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.145,-0.271,-5.0930319,True
+NER,-0.359,10.818,10.641,,-0.155,62.482026,Low income countries,Sub-Saharan Africa,2019,2024,-0.204,-0.177,11.212346,False
+NGA,-5.33,4.468,1.13,,-2.161,-106.93826,Lower middle income countries,Sub-Saharan Africa,2019,2024,-3.169,-3.338,-4.4976161,False
+NIC,-0.475,1,0.835,,-0.477,270.40181,Lower middle income countries,Latin America & Caribbean,2019,2024,0.002,-0.165,12.563442,False
+NLD,2.172,1.585,3.632,0.84760284,0.321,1918.5898,High income countries,Europe & Central Asia,2019,2024,1.851,2.047,3.8213432,True
+NOR,2.318,4.679,6.886,9.7353745,0.316,3549.7283,High income countries,Europe & Central Asia,2019,2024,2.002,2.207,4.3448581,True
+NPL,0.959,-1.202,-1.169,7.4842774,0.023,102.83703,Lower middle income countries,South Asia,2019,2024,0.936,0.033,9.1187373,True
+NRU,,,,,,531.52833,High income countries,East Asia & Pacific,2019,2024,,,6.6858915,False
+NZL,2.745,0.107,2.153,-0.34372711,0.615,799.74037,High income countries,East Asia & Pacific,2019,2024,2.13,2.046,1.9499063,True
+OMN,4.509,-0.391,1.577,-2.9454002,1.158,-747.68494,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,3.351,1.968,-4.2210812,True
+PAK,-0.078,2.983,3.263,-0.24660288,0.662,60.948806,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-0.74,0.28,3.7995296,True
+PAN,2.554,-2.275,-1.362,,2.195,1521.7322,High income countries,Latin America & Caribbean,2019,2024,0.359,0.913,9.3063153,False
+PER,2.299,-7.639,-6.876,,1.82,106.0169,Upper middle income countries,Latin America & Caribbean,2019,2024,0.479,0.763,1.5872863,False
+PHL,0.268,-2.676,-2.776,17.358632,-0.035,350.26717,Lower middle income countries,East Asia & Pacific,2019,2024,0.303,-0.1,9.3447238,True
+PNG,-0.337,-1.852,-2.032,,-0.026,-5.6371616,Lower middle income countries,East Asia & Pacific,2019,2024,-0.311,-0.18,-0.21936717,False
+POL,0.827,-3.22,-3.278,10.008461,-0.46,2817.6822,High income countries,Europe & Central Asia,2019,2024,1.287,-0.058,16.983924,True
+PRT,3.44,-0.817,0.462,12.30632,0.078,132.13606,High income countries,Europe & Central Asia,2019,2024,3.362,1.279,0.61478202,True
+PRY,-1.907,-1.43,-2.956,,-0.909,427.16247,Upper middle income countries,Latin America & Caribbean,2019,2024,-0.998,-1.526,6.6178015,False
+PSE,,,,-1.7209396,,-1120.2276,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,,,-40.284134,False
+QAT,0.278,-8.743,-8.602,21.924751,0.03,-2458.2791,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,0.248,0.141,-4.198258,True
+ROU,6.487,-2.22,-0.706,1.8856621,1.488,1467.4064,High income countries,Europe & Central Asia,2019,2024,4.999,1.514,12.274673,True
+RUS,-6.953,-1.292,-3.93,23.109871,-2.083,1210.6094,High income countries,Europe & Central Asia,2019,2024,-4.87,-2.638,11.556387,True
+RWA,0.503,5.508,6.853,3.2439599,0.095,179.28754,Low income countries,Sub-Saharan Africa,2019,2024,0.408,1.345,18.858478,True
+SAU,-13.975,12.509,10.934,4.2710648,-2.118,217.34246,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,-11.857,-1.575,0.8688769,True
+SDN,,,,,,-548.16382,Low income countries,Sub-Saharan Africa,2019,2024,,,-66.667086,False
+SEN,-0.169,1.158,1.151,2.7219906,-0.075,181.78288,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.094,-0.007,10.531591,True
+SGP,-1.3,-4.286,-5.107,5.470871,-0.363,7023.3841,High income countries,East Asia & Pacific,2019,2024,-0.937,-0.821,10.879802,True
+SLB,1.637,-1.49,-0.335,,0.698,-236.70772,Lower middle income countries,East Asia & Pacific,2019,2024,0.939,1.155,-12.313718,False
+SLE,-0.091,-0.517,-0.565,,-0.101,90.322276,Low income countries,Sub-Saharan Africa,2019,2024,0.01,-0.048,8.2750131,False
+SLV,-2.093,-0.194,-1.204,5.4068584,-0.909,433.44411,Upper middle income countries,Latin America & Caribbean,2019,2024,-1.184,-1.01,9.9499523,True
+SOM,0.293,-0.121,-0.111,,0.121,-25.321889,Low income countries,Sub-Saharan Africa,2019,2024,0.172,0.01,-5.4974639,False
+SRB,-6.047,3.851,2.637,2.7928085,-3.155,1716.2982,Upper middle income countries,Europe & Central Asia,2019,2024,-2.892,-1.214,22.298154,True
+SSD,,,,,,,Low income countries,Sub-Saharan Africa,2019,2024,,,,False
+STP,0.157,-0.676,-0.701,,0.222,-47.389262,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.065,-0.025,-3.3926256,False
+SUR,0.281,-1.776,-2.226,,-0.134,-1479.2019,Upper middle income countries,Latin America & Caribbean,2019,2024,0.415,-0.45,-18.689347,False
+SVK,2.875,-3.073,-2.739,6.2840805,-0.461,1525.1956,High income countries,Europe & Central Asia,2019,2024,3.336,0.334,8.025918,True
+SVN,2.893,-0.511,0.603,3.0538788,-0.746,2323.4684,High income countries,Europe & Central Asia,2019,2024,3.639,1.114,9.2616487,True
+SWE,4.244,-0.988,1.781,8.8839569,1.567,1814.6885,High income countries,Europe & Central Asia,2019,2024,2.677,2.769,3.3651043,True
+SWZ,3.169,-0.095,1.593,,6.421,105.22932,Lower middle income countries,Sub-Saharan Africa,2019,2024,-3.252,1.688,2.7604512,False
+SYR,0.712,-1.314,-1.683,,-0.01,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,0.722,-0.369,,False
+TCA,,,,5.0003856,,4759.4098,High income countries,Latin America & Caribbean,2019,2024,,,8.6905848,False
+TCD,-0.042,-0.561,-0.586,,-0.024,-67.605655,Low income countries,Sub-Saharan Africa,2019,2024,-0.018,-0.025,-7.6566234,False
+TGO,0.324,-0.351,-0.28,,-0.088,153.64994,Low income countries,Sub-Saharan Africa,2019,2024,0.412,0.071,15.759379,False
+THA,0.47,-0.882,-0.726,0.29345854,0.065,182.04769,Upper middle income countries,East Asia & Pacific,2019,2024,0.405,0.156,2.7899437,True
+TJK,0.397,0.269,0.403,,0.015,347.99137,Lower middle income countries,Europe & Central Asia,2019,2024,0.382,0.134,26.469757,False
+TKM,0.852,-0.79,-0.612,9.3742695,-0.015,1510.3494,Upper middle income countries,Europe & Central Asia,2019,2024,0.867,0.178,20.27588,True
+TLS,-4.748,1.042,-0.811,,-1.625,-329.78324,Lower middle income countries,East Asia & Pacific,2019,2024,-3.123,-1.853,-24.691704,False
+TON,-0.487,-1.847,-2.109,,-0.2,225.62099,Upper middle income countries,East Asia & Pacific,2019,2024,-0.287,-0.262,4.8230441,False
+TTO,-1.177,-1.258,-1.861,,-0.205,-893.84113,High income countries,Latin America & Caribbean,2019,2024,-0.972,-0.603,-5.3202377,False
+TUN,0.983,-8.528,-13.358,7.7402802,-1.812,-147.0739,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,2.795,-4.83,-3.6053703,True
+TUR,-8.752,6.057,2.592,-4.2641296,-4.93,3178.7919,Upper middle income countries,Europe & Central Asia,2019,2024,-3.822,-3.465,23.090646,True
+TUV,,,,,,98.505584,Upper middle income countries,East Asia & Pacific,2019,2024,,,2.1420697,False
+TZA,-0.323,-0.045,-0.281,1.1629208,-0.178,69.007568,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.145,-0.236,6.3548442,True
+UGA,-0.48,9.757,9.885,,-0.317,65.151044,Low income countries,Sub-Saharan Africa,2019,2024,-0.163,0.128,6.8353864,False
+UKR,,,,5.9187393,,-172.02026,Upper middle income countries,Europe & Central Asia,2019,2024,,,-7.4435382,False
+URY,-1.776,0.597,-0.33,19.924629,-0.627,1265.682,High income countries,Latin America & Caribbean,2019,2024,-1.149,-0.927,6.8846863,True
+UZB,-0.461,0.899,0.819,44.070534,-0.497,916.79694,Lower middle income countries,Europe & Central Asia,2019,2024,0.036,-0.08,18.898066,True
+VNM,0.714,-15.648,-16.27,7.368245,-0.079,771.43131,Lower middle income countries,East Asia & Pacific,2019,2024,0.793,-0.622,21.351091,True
+VUT,-0.911,0.371,0.036,,-0.456,-125.70696,Lower middle income countries,East Asia & Pacific,2019,2024,-0.455,-0.335,-3.8251761,False
+WSM,-4.819,-5.781,-8.679,2.447178,-3.003,414.46343,Upper middle income countries,East Asia & Pacific,2019,2024,-1.816,-2.898,8.8745491,True
+YEM,-0.175,0.575,0.79,,-0.243,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2024,0.068,0.215,,False
+ZAF,2.931,-0.327,1.073,1.9532509,3.811,-379.69767,Upper middle income countries,Sub-Saharan Africa,2019,2024,-0.88,1.4,-6.5139772,True
+ZMB,-0.246,0.328,0.264,4.6887698,0.36,42.208334,Lower middle income countries,Sub-Saharan Africa,2019,2024,-0.606,-0.064,3.1923453,True
+ZWE,3.711,-3.428,-1.856,-3.8456736,2.062,60.183459,Lower middle income countries,Sub-Saharan Africa,2019,2024,1.649,1.572,4.3378434,True
+ABW,,,,,,4963.424,High income countries,Latin America & Caribbean,2019,2025,,,15.453627,False
+AFG,1.265,-1.899,-1.682,,2.164,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.899,0.217,,False
+AGO,-4.603,2.287,-0.299,,-2.389,-304.64186,Lower middle income countries,Sub-Saharan Africa,2019,2025,-2.214,-2.586,-10.324539,False
+ALB,-1.375,2.504,2.688,,-0.54,1813.7561,Upper middle income countries,Europe & Central Asia,2019,2025,-0.835,0.184,30.604363,False
+ARE,-0.874,-0.092,-0.545,11.015968,-0.157,-249.39597,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.717,-0.453,-0.57539236,True
+ARG,-6.654,2.393,-0.251,,-2.698,592.79905,Upper middle income countries,Latin America & Caribbean,2019,2025,-3.956,-2.644,4.5598016,False
+ARM,-6.369,2.249,-0.289,3.6956978,-5.433,1317.6256,Upper middle income countries,Europe & Central Asia,2019,2025,-0.936,-2.538,26.494449,True
+ATG,,,,,,72.563577,High income countries,Latin America & Caribbean,2019,2025,,,0.39093559,False
+AUS,-1.842,3.483,2.474,,-1.053,2185.1445,High income countries,East Asia & Pacific,2019,2025,-0.789,-1.009,3.6179539,False
+AUT,2.231,0.249,1.67,,1.022,-152.9421,High income countries,Europe & Central Asia,2019,2025,1.209,1.421,-0.32909141,False
+AZE,1.616,-0.639,0.07,8.6080704,0.457,590.53623,Upper middle income countries,Europe & Central Asia,2019,2025,1.159,0.709,10.475949,True
+BDI,-0.076,-0.511,-0.56,,-0.121,3.0768682,Low income countries,Sub-Saharan Africa,2019,2025,0.045,-0.049,1.1314239,False
+BEL,3.541,-0.387,0.865,,0.542,2224.0221,High income countries,Europe & Central Asia,2019,2025,2.999,1.252,5.042097,False
+BEN,0.585,3.889,4.296,,0.375,342.67488,Lower middle income countries,Sub-Saharan Africa,2019,2025,0.21,0.407,22.890203,False
+BFA,-0.994,-11.206,-12.661,1.5202699,-1.016,69.944842,Low income countries,Sub-Saharan Africa,2019,2025,0.022,-1.455,9.3079642,True
+BGD,-2.357,4.488,3.793,0.32643419,-0.726,420.5249,Lower middle income countries,South Asia,2019,2025,-1.631,-0.695,23.810472,True
+BGR,1.375,-4.31,-4.431,,-0.612,1664.1875,High income countries,Europe & Central Asia,2019,2025,1.987,-0.121,17.68184,False
+BHR,-0.241,-0.351,-0.479,1.1460915,-0.115,1670.0013,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.126,-0.128,6.4981551,True
+BHS,0.013,-0.117,-0.136,,-0.129,5001.7014,High income countries,Latin America & Caribbean,2019,2025,0.142,-0.019,14.830769,False
+BIH,-7.062,0.029,-2.792,2.3564796,-4.655,1380.7162,Upper middle income countries,Europe & Central Asia,2019,2025,-2.407,-2.821,22.097644,True
+BLR,-1.024,-4.752,-5.738,,-0.785,673.14994,Upper middle income countries,Europe & Central Asia,2019,2025,-0.239,-0.986,10.201423,False
+BLZ,-0.613,0.165,-0.206,1.3757687,-0.197,463.71638,Upper middle income countries,Latin America & Caribbean,2019,2025,-0.416,-0.371,7.6351902,True
+BOL,-1.914,8.196,7.546,,-0.715,-250.11434,Lower middle income countries,Latin America & Caribbean,2019,2025,-1.199,-0.65,-8.1189143,False
+BRA,-13.117,5.407,-2.413,,-5.966,976.55506,Upper middle income countries,Latin America & Caribbean,2019,2025,-7.151,-7.82,10.556063,False
+BRB,-7.306,6.461,3.948,,-1.886,2336.926,High income countries,Latin America & Caribbean,2019,2025,-5.42,-2.513,10.702528,False
+BRN,-1.911,-2.582,-4.069,5.45356,-1.323,-372.51674,High income countries,East Asia & Pacific,2019,2025,-0.588,-1.487,-1.2496538,True
+BTN,5.492,2.016,4.194,,0.507,553.3295,Lower middle income countries,South Asia,2019,2025,4.985,2.178,14.805888,False
+BWA,11.416,-0.681,6.274,,4.383,-160.79904,Upper middle income countries,Sub-Saharan Africa,2019,2025,7.033,6.955,-2.3402504,False
+CAF,0.449,-0.175,0.107,,0.335,23.299298,Low income countries,Sub-Saharan Africa,2019,2025,0.114,0.282,3.8905898,False
+CAN,3.056,-4.351,-2.715,,1.217,367.21579,High income countries,North America,2019,2025,1.839,1.636,0.81092273,False
+CHE,1.048,-1.454,-0.833,,0.479,4444.2402,High income countries,Europe & Central Asia,2019,2025,0.569,0.621,4.8764672,False
+CHL,2.682,-2.982,-2.684,,1.481,1272.7151,High income countries,Latin America & Caribbean,2019,2025,1.201,0.298,8.9258088,False
+CHN,5.114,-4.071,-1.735,19.209568,0.055,3436.9131,Upper middle income countries,East Asia & Pacific,2019,2025,5.059,2.336,28.658182,True
+CIV,-0.032,-6.819,-7.119,2.9668493,-0.078,397.64928,Lower middle income countries,Sub-Saharan Africa,2019,2025,0.046,-0.3,17.393737,True
+CMR,-0.037,-4.208,-4.519,,-0.03,23.626373,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.007,-0.311,1.594115,False
+COD,-0.36,0.327,0.186,,-0.171,84.775615,Low income countries,Sub-Saharan Africa,2019,2025,-0.189,-0.141,16.185683,False
+COG,-1.544,0.394,-0.473,,-0.618,-202.50144,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.926,-0.867,-11.361529,False
+COL,-3.005,-1.489,-3.513,,-1.99,530.70172,Upper middle income countries,Latin America & Caribbean,2019,2025,-1.015,-2.024,7.9187787,False
+COM,-0.34,2.452,2.61,,-0.107,38.507888,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.233,0.158,2.733904,False
+CPV,0.308,-0.858,-1.062,,-0.184,580.05851,Upper middle income countries,Sub-Saharan Africa,2019,2025,0.492,-0.204,13.184464,False
+CRI,-11.245,-0.172,-6.58,,-3.964,2724.9907,High income countries,Latin America & Caribbean,2019,2025,-7.281,-6.408,19.10511,False
+CUB,0.028,-1.548,-1.606,,0.041,,Upper middle income countries,Latin America & Caribbean,2019,2025,-0.013,-0.058,,False
+CYP,-4.147,3.241,1.867,,-2.231,7404.3789,High income countries,Europe & Central Asia,2019,2025,-1.916,-1.374,23.338915,False
+CZE,3.604,-3.659,-2.851,,0.81,602.04647,High income countries,Europe & Central Asia,2019,2025,2.794,0.808,2.9141215,False
+DEU,1.003,2.51,3.249,,0.548,140.98427,High income countries,Europe & Central Asia,2019,2025,0.455,0.739,0.31630561,False
+DJI,0.86,-0.212,-0.4,,-0.242,622.46097,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,1.102,-0.188,20.219169,False
+DMA,,,,,,938.113,Upper middle income countries,Latin America & Caribbean,2019,2025,,,10.325383,False
+DNK,1.696,5.976,7.946,,0.511,5978.3673,High income countries,Europe & Central Asia,2019,2025,1.185,1.97,9.9549497,False
+DOM,-3.523,4.014,2.75,-6.518629,-1.264,1170.0165,Upper middle income countries,Latin America & Caribbean,2019,2025,-2.259,-1.264,13.465601,True
+DZA,-1.758,0.221,-0.304,-3.0112495,-0.669,210.13183,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-1.089,-0.525,4.3988612,True
+ECU,-0.573,0.972,0.784,,-0.504,193.19201,Upper middle income countries,Latin America & Caribbean,2019,2025,-0.069,-0.188,3.1840607,False
+EGY,-2.338,0.804,0.331,,-1.07,551.39233,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-1.268,-0.473,13.88701,False
+ESP,-7.81,3.143,0.75,,-3.728,1424.497,High income countries,Europe & Central Asia,2019,2025,-4.082,-2.393,4.9107278,False
+EST,8.072,-3.204,0.379,,3.799,258.93576,High income countries,Europe & Central Asia,2019,2025,4.273,3.583,1.2503493,False
+FIN,4.351,-2.406,-0.108,,2.766,-413.54828,High income countries,Europe & Central Asia,2019,2025,1.585,2.298,-0.9050883,False
+FJI,-0.072,0.436,0.482,,0.686,376.26145,Upper middle income countries,East Asia & Pacific,2019,2025,-0.758,0.046,6.3911469,False
+FRA,-1.039,6.522,7.595,,-0.873,1238.4618,High income countries,Europe & Central Asia,2019,2025,-0.166,1.073,3.1496042,False
+GAB,-0.43,0.073,-0.006,,-0.217,-127.39337,Upper middle income countries,Sub-Saharan Africa,2019,2025,-0.213,-0.079,-1.8862831,False
+GBR,3.959,-4.171,-2.345,,1.089,491.62136,High income countries,Europe & Central Asia,2019,2025,2.87,1.826,1.021344,False
+GEO,0.199,0.588,0.952,21.52298,0.532,2025.897,Upper middle income countries,Europe & Central Asia,2019,2025,-0.333,0.364,34.521891,True
+GHA,-0.049,-4.789,-5.104,,-0.088,261.02184,Lower middle income countries,Sub-Saharan Africa,2019,2025,0.039,-0.315,12.269544,False
+GIN,0.029,-0.479,-0.507,,0.145,360.53904,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.116,-0.028,22.110501,False
+GMB,3.054,-1.591,-0.708,,2.04,105.106,Low income countries,Sub-Saharan Africa,2019,2025,1.014,0.883,14.317726,False
+GNB,0.781,-12.207,-12.105,,0.26,120.50687,Low income countries,Sub-Saharan Africa,2019,2025,0.521,0.102,16.022458,False
+GNQ,0.515,0.082,0.282,,0.42,-1520.3695,Upper middle income countries,Sub-Saharan Africa,2019,2025,0.095,0.2,-29.119751,False
+GRC,-13.365,4.188,1.535,,-8.505,2622.4031,High income countries,Europe & Central Asia,2019,2025,-4.86,-2.653,12.682796,False
+GTM,0.303,0.019,0.184,,0.411,548.74149,Upper middle income countries,Latin America & Caribbean,2019,2025,-0.108,0.165,12.449324,False
+GUY,-1.408,4.145,4.68,,-1.21,32904.245,High income countries,Latin America & Caribbean,2019,2025,-0.198,0.535,183.10879,False
+HKG,0.431,-9.595,-10.351,34.822502,-0.118,2313.0715,High income countries,East Asia & Pacific,2019,2025,0.549,-0.756,5.10139,True
+HND,-2.248,-2,-3.508,-0.75886154,-0.778,180.58073,Lower middle income countries,Latin America & Caribbean,2019,2025,-1.47,-1.508,7.1183453,True
+HRV,-0.236,-2.184,-2.711,,-1.549,3911.2385,High income countries,Europe & Central Asia,2019,2025,1.313,-0.527,23.579823,False
+HTI,2.271,-1.926,-1.785,,0.849,-283.65795,Lower middle income countries,Latin America & Caribbean,2019,2025,1.422,0.141,-22.743204,False
+HUN,2.733,-1.055,-0.2,,1.11,1420.6541,High income countries,Europe & Central Asia,2019,2025,1.623,0.855,8.8842968,False
+IDN,-0.6,-1.529,-2.088,,-0.353,704.27734,Upper middle income countries,East Asia & Pacific,2019,2025,-0.247,-0.559,16.795745,False
+IND,-6.925,3.632,1.91,5.6443711,-2.291,604.01641,Lower middle income countries,South Asia,2019,2025,-4.634,-1.722,27.154278,True
+IRL,-1.964,6.817,6.584,,-0.318,24925.956,High income countries,Europe & Central Asia,2019,2025,-1.646,-0.233,28.223278,False
+IRN,-4.048,-1.664,-3.48,,-2.439,775.12129,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-1.609,-1.816,14.5409,False
+IRQ,2.262,-0.061,0.783,,1.389,-903.83826,Upper middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,0.873,0.844,-22.348579,False
+ISL,0.222,3.08,3.564,,0.118,2082.7449,High income countries,Europe & Central Asia,2019,2025,0.104,0.484,3.5814301,False
+ISR,-0.493,-0.038,-0.295,,-0.242,3503.6378,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.251,-0.257,8.5352698,False
+ITA,-8.557,1.16,-1.335,,-3.493,2859.175,High income countries,Europe & Central Asia,2019,2025,-5.064,-2.495,8.4740383,False
+JAM,-5.151,3.432,1.785,,-1.701,298.35035,Upper middle income countries,Latin America & Caribbean,2019,2025,-3.45,-1.647,5.0035919,False
+JOR,1.671,-0.7,-0.444,,-0.266,265.52291,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,1.937,0.256,5.9731858,False
+JPN,-0.04,2.013,2.075,,0.1,1782.0783,High income countries,East Asia & Pacific,2019,2025,-0.14,0.062,4.7243313,False
+KAZ,0.04,0.461,0.498,-8.0064015,-0.029,1502.4552,Upper middle income countries,Europe & Central Asia,2019,2025,0.069,0.037,12.814257,True
+KEN,2.699,-2.922,-2.248,,0.435,262.10914,Lower middle income countries,Sub-Saharan Africa,2019,2025,2.264,0.674,14.778891,False
+KGZ,-4.593,-2.852,-4.9,13.050475,-1.924,353.56748,Lower middle income countries,Europe & Central Asia,2019,2025,-2.669,-2.048,25.787684,True
+KHM,0.333,-0.996,-0.764,8.1212858,0.144,265.08076,Lower middle income countries,East Asia & Pacific,2019,2025,0.189,0.232,12.397823,True
+KIR,,,,,,256.03858,Lower middle income countries,East Asia & Pacific,2019,2025,,,13.060172,False
+KOR,-3.132,-0.528,-1.483,,-1.063,4151.0786,High income countries,East Asia & Pacific,2019,2025,-2.069,-0.955,11.68283,False
+KWT,-0.165,-0.296,-0.399,,-0.032,-1617.4944,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.133,-0.103,-6.2783578,False
+LAO,-2.088,4.034,3.039,,-1.344,260.12039,Lower middle income countries,East Asia & Pacific,2019,2025,-0.744,-0.995,9.6954382,False
+LBN,,,,,,-2292.0926,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,,,-33.367401,False
+LBR,-0.005,-0.753,-0.773,,-0.187,47.546108,Low income countries,Sub-Saharan Africa,2019,2025,0.182,-0.02,7.201914,False
+LCA,-15.632,12.471,4.663,14.554484,-6.161,1015.7161,Upper middle income countries,Latin America & Caribbean,2019,2025,-9.471,-7.808,8.7725981,True
+LIE,,,,,,,High income countries,Europe & Central Asia,2019,2025,,,,False
+LKA,-1.847,-4.044,-5.658,,-0.665,-16.646322,Lower middle income countries,South Asia,2019,2025,-1.182,-1.614,-0.37428883,False
+LSO,-0.646,-0.36,-0.782,,-0.561,-0.7620419,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.085,-0.422,-0.073230136,False
+LTU,1.906,-1.059,-0.403,,0.476,2428.8764,High income countries,Europe & Central Asia,2019,2025,1.43,0.656,13.027012,False
+LUX,4.492,0.832,3.04,,0.751,-4223.9182,High income countries,Europe & Central Asia,2019,2025,3.741,2.208,-4.0050106,False
+LVA,0.535,-1.877,-1.933,,0.256,1615.4756,High income countries,Europe & Central Asia,2019,2025,0.279,-0.056,10.022402,False
+MAC,1.843,-0.686,0.133,74.903923,0.617,-9853.9601,High income countries,East Asia & Pacific,2019,2025,1.226,0.819,-13.941054,True
+MAR,-0.593,-0.542,-0.908,,-0.191,313.04883,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.402,-0.366,8.8961028,False
+MDA,0.941,-4.279,-4.086,,0.003,551.91953,Upper middle income countries,Europe & Central Asia,2019,2025,0.938,0.193,14.885391,False
+MDG,0.762,-0.915,-0.381,1.3614301,0.562,-10.767718,Low income countries,Sub-Saharan Africa,2019,2025,0.2,0.534,-2.3313176,True
+MDV,2.198,-2.048,-1.054,43.51825,-0.048,1339.9368,Upper middle income countries,South Asia,2019,2025,2.246,0.994,11.305315,True
+MEX,-1.446,0.686,0.037,,-0.804,103.2747,Upper middle income countries,Latin America & Caribbean,2019,2025,-0.642,-0.649,1.0114068,False
+MHL,,,,3.1417763,,943.7585,Upper middle income countries,East Asia & Pacific,2019,2025,,,16.788384,False
+MKD,-6.603,0.677,-2.026,,-5.158,1104.1161,Upper middle income countries,Europe & Central Asia,2019,2025,-1.445,-2.703,16.914761,False
+MLI,-0.792,-0.354,-0.809,,-0.459,24.030715,Low income countries,Sub-Saharan Africa,2019,2025,-0.333,-0.455,2.6071764,False
+MLT,-1.639,2.36,1.604,,-1.184,4897.5565,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.455,-0.756,15.348603,False
+MMR,8.493,-4.282,-0.364,,2.64,-313.07243,Lower middle income countries,East Asia & Pacific,2019,2025,5.853,3.918,-24.495732,False
+MNE,-0.867,5.814,7.277,,-1.556,1359.7801,Upper middle income countries,Europe & Central Asia,2019,2025,0.689,1.463,16.722908,False
+MNG,-9.418,-5.501,-10.371,6.7089517,-3.791,539.1545,Upper middle income countries,East Asia & Pacific,2019,2025,-5.627,-4.87,11.715321,True
+MOZ,3.099,-1.025,1.079,,2.166,-29.397989,Low income countries,Sub-Saharan Africa,2019,2025,0.933,2.104,-4.8807864,False
+MRT,-0.45,-0.171,-0.34,,-0.097,89.828192,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.353,-0.169,5.4322012,False
+MUS,-4.709,0.274,-1.95,4.5137177,-0.696,1183.1427,Upper middle income countries,Sub-Saharan Africa,2019,2025,-4.013,-2.224,9.7706246,True
+MWI,0.135,-1.382,-1.416,,0.108,-18.612943,Low income countries,Sub-Saharan Africa,2019,2025,0.027,-0.034,-3.3207258,False
+MYS,0.742,-0.773,-0.49,3.0935686,0.434,1458.6851,Upper middle income countries,East Asia & Pacific,2019,2025,0.308,0.283,12.556398,True
+NAM,-0.107,-0.016,-0.076,11.524725,-0.638,-224.06588,Lower middle income countries,Sub-Saharan Africa,2019,2025,0.531,-0.06,-5.4252625,True
+NER,-0.293,10.342,10.21,,-0.137,83.115538,Low income countries,Sub-Saharan Africa,2019,2025,-0.156,-0.132,14.655033,False
+NGA,-5.078,4.247,1.068,,-2.142,-62.996622,Lower middle income countries,Sub-Saharan Africa,2019,2025,-2.936,-3.179,-2.6249695,False
+NIC,-0.513,1.059,0.879,,-0.417,351.8442,Lower middle income countries,Latin America & Caribbean,2019,2025,-0.096,-0.18,16.057615,False
+NLD,2.227,1.583,3.681,,0.495,2450.2501,High income countries,Europe & Central Asia,2019,2025,1.732,2.098,4.8549379,False
+NOR,3.61,3.811,6.87,,0.953,3875.2462,High income countries,Europe & Central Asia,2019,2025,2.657,3.059,4.7340013,False
+NPL,0.88,-1.279,-1.293,,-0.012,156.48794,Lower middle income countries,South Asia,2019,2025,0.892,-0.014,13.565259,False
+NRU,,,,,,653.19085,High income countries,East Asia & Pacific,2019,2025,,,8.1553508,False
+NZL,3.061,-0.027,2.239,,0.967,720.29535,High income countries,East Asia & Pacific,2019,2025,2.094,2.266,1.7578976,False
+OMN,4.87,-0.437,1.693,-3.1280899,1.206,-1034.4172,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,3.664,2.13,-5.8883101,True
+PAK,-0.005,2.881,3.185,-0.84961887,0.59,95.897488,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-0.595,0.304,5.9148181,True
+PAN,2.64,-2.265,-1.3,,2.104,2051.9965,High income countries,Latin America & Caribbean,2019,2025,0.536,0.965,12.355904,False
+PER,2.048,-7.596,-6.982,,1.738,264.71152,Upper middle income countries,Latin America & Caribbean,2019,2025,0.31,0.614,3.9171532,False
+PHL,0.345,-2.963,-3.058,21.017015,-0.002,490.0044,Lower middle income countries,East Asia & Pacific,2019,2025,0.347,-0.095,12.841993,True
+PNG,-0.334,-2.065,-2.252,,-0.08,106.67243,Lower middle income countries,East Asia & Pacific,2019,2025,-0.254,-0.187,4.0628872,False
+POL,0.864,-3.171,-3.209,,-0.291,3582.2624,High income countries,Europe & Central Asia,2019,2025,1.155,-0.038,21.135047,False
+PRT,1.895,-0.283,0.459,,-0.258,326.76811,High income countries,Europe & Central Asia,2019,2025,2.153,0.742,1.513507,False
+PRY,-3.613,-0.447,-2.931,,-1.792,785.14085,Upper middle income countries,Latin America & Caribbean,2019,2025,-1.821,-2.484,11.845201,False
+PSE,,,,,,-1076.2865,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,,,-38.356981,False
+QAT,0.264,-8.681,-8.548,18.561569,0.03,4102.4964,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,0.234,0.133,6.6360841,True
+ROU,7.401,-2.437,-0.688,,2.08,1572.3527,High income countries,Europe & Central Asia,2019,2025,5.321,1.749,13.097403,False
+RUS,-7.596,-1.421,-4.274,25.147057,-2.38,1334.2207,High income countries,Europe & Central Asia,2019,2025,-5.216,-2.853,12.664579,True
+RWA,0.356,5.8,7.116,4.6187701,0.127,252.59791,Low income countries,Sub-Saharan Africa,2019,2025,0.229,1.316,25.650249,True
+SAU,-15.467,13.226,11.214,4.9903412,-2.598,182.43949,High income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,-12.869,-2.012,0.72985202,True
+SDN,,,,,,-544.4389,Low income countries,Sub-Saharan Africa,2019,2025,,,-66.025135,False
+SEN,-0.421,1.275,1.191,0.71775055,-0.128,255.48868,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.293,-0.084,14.50459,True
+SGP,-0.848,-4.452,-5.125,,-0.282,9577.3714,High income countries,East Asia & Pacific,2019,2025,-0.566,-0.673,14.559959,False
+SLB,1.46,-1.372,-0.343,,0.685,-214.77074,Lower middle income countries,East Asia & Pacific,2019,2025,0.775,1.029,-11.106618,False
+SLE,0.137,-0.637,-0.617,,-0.054,118.7563,Low income countries,Sub-Saharan Africa,2019,2025,0.191,0.02,10.744427,False
+SLV,-1.791,-0.311,-1.191,,-0.867,591.80002,Upper middle income countries,Latin America & Caribbean,2019,2025,-0.924,-0.88,13.351588,False
+SOM,0.386,-0.147,-0.129,,0.12,-26.686342,Low income countries,Sub-Saharan Africa,2019,2025,0.266,0.018,-5.8024493,False
+SRB,-6.569,4.039,2.662,3.7494888,-3.272,1949.9006,Upper middle income countries,Europe & Central Asia,2019,2025,-3.297,-1.377,24.98221,True
+SSD,,,,,,,Low income countries,Sub-Saharan Africa,2019,2025,,,,False
+STP,0.391,-0.782,-0.763,-2.528548,0.297,-60.510552,Lower middle income countries,Sub-Saharan Africa,2019,2025,0.094,0.019,-4.3526968,True
+SUR,0.777,-1.939,-2.212,,0.079,-1253.9818,Upper middle income countries,Latin America & Caribbean,2019,2025,0.698,-0.273,-15.608417,False
+SVK,2.307,-3.027,-2.87,,-0.402,1713.0025,High income countries,Europe & Central Asia,2019,2025,2.709,0.157,8.9710995,False
+SVN,1.4,-0.046,0.509,,-1.271,2659.451,High income countries,Europe & Central Asia,2019,2025,2.671,0.555,10.53266,False
+SWE,4.22,-0.906,1.871,,1.861,2439.4859,High income countries,Europe & Central Asia,2019,2025,2.359,2.777,4.4979912,False
+SWZ,3.128,-0.057,1.65,,5.98,249.27706,Lower middle income countries,Sub-Saharan Africa,2019,2025,-2.852,1.707,6.4197594,False
+SYR,1.045,-1.462,-1.785,,0.2,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,0.845,-0.323,,False
+TCA,,,,7.8064232,,6867.6058,High income countries,Latin America & Caribbean,2019,2025,,,12.311233,False
+TCD,-0.037,-0.748,-0.773,,-0.02,-47.582903,Low income countries,Sub-Saharan Africa,2019,2025,-0.017,-0.025,-5.3272334,False
+TGO,0.36,-0.382,-0.304,,-0.041,196.01703,Low income countries,Sub-Saharan Africa,2019,2025,0.401,0.078,19.701014,False
+THA,0.341,-1.003,-0.905,4.4744747,0.065,348.13403,Upper middle income countries,East Asia & Pacific,2019,2025,0.276,0.098,5.2691087,True
+TJK,0.435,0.186,0.314,,-0.095,444.23975,Lower middle income countries,Europe & Central Asia,2019,2025,0.53,0.128,32.703612,False
+TKM,1.54,-1.089,-0.739,9.7573395,0.232,1886.0383,Upper middle income countries,Europe & Central Asia,2019,2025,1.308,0.35,24.7398,True
+TLS,-4.251,0.753,-0.916,,-1.556,-264.21629,Lower middle income countries,East Asia & Pacific,2019,2025,-2.695,-1.669,-19.272849,False
+TON,-0.444,-1.935,-2.191,,-0.157,457.6259,Upper middle income countries,East Asia & Pacific,2019,2025,-0.287,-0.256,9.5512914,False
+TTO,-0.954,-1.615,-2.16,,-0.194,-967.32028,High income countries,Latin America & Caribbean,2019,2025,-0.76,-0.545,-5.7704486,False
+TUN,0.208,-8.296,-13.274,8.7281189,-2.045,-70.957627,Lower middle income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,2.253,-4.978,-1.7232349,True
+TUR,-8.997,6.431,2.899,,-5.21,3687.9816,Upper middle income countries,Europe & Central Asia,2019,2025,-3.787,-3.532,26.340039,False
+TUV,,,,,,422.51934,Upper middle income countries,East Asia & Pacific,2019,2025,,,8.8807974,False
+TZA,-0.276,-0.147,-0.352,,-0.163,101.40869,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.113,-0.205,9.2048034,False
+UGA,-0.508,9.736,9.844,,-0.311,99.637104,Low income countries,Sub-Saharan Africa,2019,2025,-0.197,0.108,10.272874,False
+UKR,,,,-9.8964233,,-201.44019,Upper middle income countries,Europe & Central Asia,2019,2025,,,-8.7739644,False
+URY,-3.325,1.254,-0.424,,-1.32,1616.0774,High income countries,Latin America & Caribbean,2019,2025,-2.005,-1.678,8.7097779,False
+UZB,0.111,0.717,0.856,47.71245,-0.314,1226.6167,Lower middle income countries,Europe & Central Asia,2019,2025,0.425,0.139,24.554239,True
+VNM,0.541,-15.512,-16.201,22.219949,-0.158,1067.1286,Lower middle income countries,East Asia & Pacific,2019,2025,0.699,-0.689,28.461584,True
+VUT,-0.993,0.194,-0.197,,-0.371,-81.375234,Lower middle income countries,East Asia & Pacific,2019,2025,-0.622,-0.391,-2.4594286,False
+WSM,-4.509,-6.249,-9.114,2.6662944,-2.862,589.81561,Upper middle income countries,East Asia & Pacific,2019,2025,-1.647,-2.865,12.404392,True
+YEM,0.251,0.474,0.787,,0.109,,Low income countries,"Middle East, North Africa, Afghanistan & Pakistan",2019,2025,0.142,0.313,,False
+ZAF,2.613,-0.216,1.137,,3.923,-391.42164,Upper middle income countries,Sub-Saharan Africa,2019,2025,-1.31,1.353,-6.7220217,False
+ZMB,0.122,0.164,0.233,,0.38,75.873784,Lower middle income countries,Sub-Saharan Africa,2019,2025,-0.258,0.069,5.6674676,False
+ZWE,3.83,-3.534,-1.913,-3.5192537,1.92,149.01214,Lower middle income countries,Sub-Saharan Africa,2019,2025,1.91,1.621,10.415012,True

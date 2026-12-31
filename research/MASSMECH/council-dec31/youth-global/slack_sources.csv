@@ -1,0 +1,9 @@
+name,sha256,url
+LU2,3a328293f2fa3de68986eaaa4b4d176080a1d3ef78e9a8518fc9db8560e2be4d,https://rplumber.ilo.org/data/indicator/?id=LUU_2LU2_SEX_AGE_RT_A
+underemployed,6c4ebcc0b4776b16dd8bf623d934610d1f524e3daec4e621a970cd92f04ee6cb,https://rplumber.ilo.org/data/indicator/?id=EMP_2TRU_SEX_AGE_RT_A
+LU3,eeda895364cda82dbf504d5e39d1f93185557d003bef236edff172800bf2a8a1,https://rplumber.ilo.org/data/indicator/?id=LUU_XLU3_SEX_AGE_RT_A
+LU4,66a4c3df4671dc2999d8b538074584491a7b0f4c08133436a364843ad755dc84,https://rplumber.ilo.org/data/indicator/?id=LUU_XLU4_SEX_AGE_RT_A
+informal,b0f5beaa6cb7d04fca37524b301216ee77628ec80f7fb5429b360c857990829d,https://rplumber.ilo.org/data/indicator/?id=EMP_NIFL_SEX_AGE_RT_A
+NEET,451866804f9fb2b2480e1e3fabe62934e74713ec237ca1e5725eab83c4e65fe4,https://rplumber.ilo.org/data/indicator/?id=EIP_NEET_SEX_AGE_RT_A
+unemployment,54d6ca231fa6a13096ef398f897563091f3ccacf3c17868a77c3726791e6ce2f,https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_A
+active,2e84f7f6f80aca798afdef87908f7666c6506db2482ea21cacca50c1341e399e,https://rplumber.ilo.org/data/indicator/?id=EAP_DWAP_SEX_AGE_RT_A

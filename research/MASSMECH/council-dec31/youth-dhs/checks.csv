@@ -1,0 +1,77 @@
+stage,group,signal,model,scope,systems,windows,df,estimate,low,high,p,avg
+lower,Total,youth_u,full,all UIS,117,953,928,0.13940259,-0.9695351,1.2483403,0.80381579,2.3929317
+lower,Total,youth_u,full,all UIS same programme,90,587,562,-0.16063869,-1.5543365,1.2330591,0.81937827,2.507751
+lower,Total,youth_u,full,UIS switching or other,102,366,341,1.5500027,0.3063407,2.7936647,0.01509279,2.1565958
+lower,Total,youth_u,full,UIS same LFS,42,380,355,0.14977849,-0.25902826,0.55858523,0.46356525,0.81595363
+lower,Total,youth_u,full,UIS same EU-LFS,23,262,244,0.0081620632,-0.51856564,0.53488977,0.97465313,0.40677163
+lower,Total,youth_u,full,UIS same ECLAC,13,148,123,0.55336237,-1.0282591,2.1349839,0.46060156,3.4181972
+lower,Total,youth_u,full,WIDE,40,69,43,-1.5141832,-8.3833874,5.3550209,0.65816166,6.4393208
+lower,Total,youth_u,full,parent UIS DHS MICS,40,59,38,-2.4850902,-8.325053,3.3548727,0.39465341,3.947178
+lower,Total,youth_u,full,common WIDE,17,23,5,-8.1651436,-23.627413,7.297126,0.2794701,5.0482353
+lower,Total,youth_u,full,common UIS,17,23,5,-5.2857486,-16.85622,6.2847233,0.34723791,4.7454971
+lower,Total,youth_u,full,exclude three leverage cases,37,66,40,-0.34658601,-2.6799528,1.9867808,0.76496284,5.5579144
+lower,Total,youth_u,full,LMIC,39,68,42,-1.5408434,-8.4789066,5.3972199,0.65556118,6.289047
+lower,Total,youth_u,full,2004 onwards,38,58,36,-1.9474251,-9.8459868,5.9511366,0.62033812,6.3870263
+lower,Total,youth_u,full,repeated countries,17,46,22,0.87550115,-0.83095396,2.5819563,0.29287474,5.8207549
+lower,Total,youth_u,full,five or six years,33,54,28,-3.9271441,-10.665648,2.8113596,0.24392307,7.2213131
+lower,Total,youth_u,full,under five points,37,61,35,-4.5200527,-10.962083,1.9219781,0.16334114,5.2397387
+lower,Total,youth_u,compact,WIDE,40,69,60,-2.5042741,-8.4154988,3.4069506,0.39673106,6.4393208
+lower,Total,youth_u,compact,parent UIS DHS MICS,40,59,50,-1.7019057,-6.8260612,3.4222497,0.50566872,3.947178
+lower,Total,youth_u,compact,common WIDE,17,23,14,-11.404437,-25.50806,2.6991864,0.10579558,5.0482353
+lower,Total,youth_u,compact,common UIS,17,23,14,-8.4381757,-19.16357,2.2872183,0.11479889,4.7454971
+lower,Total,youth_u,compact,exclude three leverage cases,37,66,57,-1.5376845,-3.4609884,0.38561938,0.11364522,5.5579144
+lower,Total,youth_u,compact,LMIC,39,68,59,-2.5399371,-8.4795661,3.3996919,0.39209701,6.289047
+lower,Total,youth_u,compact,2004 onwards,38,58,49,-2.8726348,-10.605459,4.8601893,0.4563916,6.3870263
+lower,Total,youth_u,compact,repeated countries,17,46,37,-0.16054228,-1.7919956,1.470911,0.83738669,5.8207549
+lower,Total,youth_u,compact,five or six years,33,54,45,-4.6102723,-10.190586,0.9700412,0.10213832,7.2213131
+lower,Total,youth_u,compact,under five points,37,61,52,-0.19460807,-7.0791855,6.6899693,0.95460043,5.2397387
+lower,Total,youth_u,compact,at least two points,16,18,9,-1.9384612,-5.4097837,1.5328614,0.25244653,6.976875
+lower,Total,youth_u,compact,low income,11,20,11,12.04464,-10.983149,35.07243,0.2708931,6.1438636
+lower,Total,youth_u,compact,low income excluding Madagascar,10,19,10,11.694388,-16.173791,39.562567,0.36727341,6.84425
+lower,Total,youth_u,compact,low income excluding Madagascar and DRC,9,18,9,-0.60280413,-30.291235,29.085627,0.96380291,5.6325
+lower,Total,youth_u,compact,low income DHS,9,16,8,11.733013,-5.6742089,29.140234,0.15871533,6.5597222
+lower,Total,youth_u,raw,low income,11,20,18,6.726064,-9.4810419,22.93317,0.3768998,6.1438636
+lower,Total,youth_u,raw,low income excluding Madagascar,10,19,17,-0.35790245,-31.397895,30.68209,0.97975993,6.84425
+lower,Total,youth_u,raw,low income excluding Madagascar and DRC,9,18,16,-14.072496,-39.77561,11.630617,0.24231205,5.6325
+lower,Total,youth_u,raw,low income DHS,9,16,14,11.543017,-1.4941649,24.580199,0.075472359,6.5597222
+lower,Total,youth_u,compact,MICS excluding Sao Tome and Principe,17,21,13,0.32303931,-6.8829871,7.5290657,0.92546837,3.8588235
+lower,Total,youth_u,compact,MICS excluding Tunisia,17,20,12,-12.455386,-27.147854,2.237083,0.091214974,5.1473529
+lower,Total,youth_u,raw,MICS excluding Sao Tome and Principe,17,21,19,-0.71733429,-7.8015911,6.3669225,0.83274724,3.8588235
+lower,Total,youth_u,raw,MICS excluding Tunisia,17,20,18,-12.163638,-26.049399,1.7221234,0.08181864,5.1473529
+upper,Total,youth_u,full,all UIS,122,1027,1002,1.4696228,0.80872588,2.1305197,2.3239147e-05,2.6705275
+upper,Total,youth_u,full,all UIS same programme,86,591,566,1.0734615,0.58355878,1.5633642,3.6736147e-05,2.6815092
+upper,Total,youth_u,full,UIS switching or other,111,436,411,1.6972305,0.38397916,3.0104819,0.011785274,2.4885854
+upper,Total,youth_u,full,UIS same LFS,46,389,364,1.1340331,0.60522898,1.6628371,8.5158879e-05,1.8726473
+upper,Total,youth_u,full,UIS same EU-LFS,25,307,289,0.3777932,-0.093621223,0.84920761,0.11114623,1.2950197
+upper,Total,youth_u,full,UIS same ECLAC,13,145,120,1.000017,-0.55690306,2.5569371,0.18699042,4.0016854
+upper,Total,youth_u,full,WIDE,39,66,40,1.0283853,-2.9119273,4.9686978,0.60032998,6.1489786
+upper,Total,youth_u,full,parent UIS DHS MICS,33,57,35,1.7942654,-1.4294541,5.0179849,0.26533393,3.5991836
+upper,Total,youth_u,full,exclude three leverage cases,36,63,37,0.97894621,-1.8606479,3.8185403,0.48863023,5.8144491
+upper,Total,youth_u,full,LMIC,38,65,39,0.83229406,-3.4535444,5.1181326,0.69622396,5.2850044
+upper,Total,youth_u,full,2004 onwards,37,55,33,0.74395868,-3.662586,5.1505033,0.73403807,6.2546667
+upper,Total,youth_u,full,repeated countries,15,42,18,1.2812625,-1.089129,3.6516539,0.26571866,4.0800111
+upper,Total,youth_u,full,five or six years,32,51,25,-1.5741674,-6.0927341,2.9443994,0.48269284,6.7604948
+upper,Total,youth_u,full,under five points,37,59,33,1.1581844,-3.7543064,6.0706752,0.63543448,5.4118063
+upper,Total,youth_u,compact,WIDE,39,66,57,-0.17645414,-4.7355958,4.3826875,0.93796008,6.1489786
+upper,Total,youth_u,compact,parent UIS DHS MICS,33,57,48,1.7782314,-1.0973715,4.6538344,0.21691997,3.5991836
+upper,Total,youth_u,compact,common WIDE,14,19,10,6.4090547,-3.2665303,16.08464,0.17602326,2.6360714
+upper,Total,youth_u,compact,common UIS,14,19,10,5.9894467,-4.4897915,16.468685,0.23877063,2.6454006
+upper,Total,youth_u,compact,exclude three leverage cases,36,63,54,0.17506223,-2.4537853,2.8039098,0.89323577,5.8144491
+upper,Total,youth_u,compact,LMIC,38,65,56,-0.32691207,-4.8852542,4.23143,0.88525242,5.2850044
+upper,Total,youth_u,compact,2004 onwards,37,55,46,-0.36568205,-5.9313117,5.1999475,0.89473529,6.2546667
+upper,Total,youth_u,compact,repeated countries,15,42,33,0.78018097,-0.92865904,2.489021,0.3440929,4.0800111
+upper,Total,youth_u,compact,five or six years,32,51,42,-1.6396731,-6.340426,3.0610797,0.48215305,6.7604948
+upper,Total,youth_u,compact,under five points,37,59,50,2.6806557,-2.4620504,7.8233619,0.29748485,5.4118063
+upper,Total,youth_u,compact,at least two points,14,18,9,2.1164375,-5.4980837,9.7309587,0.55851709,6.9585714
+upper,Total,youth_u,compact,low income,10,18,9,10.63447,0.57037038,20.698569,0.040533319,3.56525
+upper,Total,youth_u,compact,low income excluding Madagascar,9,17,8,1.4801048,-18.419151,21.37936,0.86807379,4.6591667
+upper,Total,youth_u,compact,low income excluding Madagascar and DRC,8,16,7,-17.69127,-38.40834,3.0257995,0.083220799,3.8078125
+upper,Total,youth_u,compact,low income DHS,8,14,6,10.597417,-3.0501649,24.244999,0.10895958,2.6996875
+upper,Total,youth_u,raw,low income,10,18,16,11.151642,1.1663746,21.136909,0.032426411,3.56525
+upper,Total,youth_u,raw,low income excluding Madagascar,9,17,15,-1.0054481,-26.091426,24.08053,0.9286331,4.6591667
+upper,Total,youth_u,raw,low income excluding Madagascar and DRC,8,16,14,-13.570627,-28.60568,1.4644267,0.070222073,3.8078125
+upper,Total,youth_u,raw,low income DHS,8,14,12,11.727888,2.3825119,21.073265,0.020882782,2.6996875
+upper,Total,youth_u,compact,MICS excluding Sao Tome and Principe,17,21,13,-2.0287792,-12.711581,8.6540226,0.69257554,5.8923529
+upper,Total,youth_u,compact,MICS excluding Tunisia,17,20,12,-8.373851,-19.615919,2.8682172,0.13388907,7.0970588
+upper,Total,youth_u,raw,MICS excluding Sao Tome and Principe,17,21,19,4.3417838,-5.298506,13.982074,0.35390228,5.8923529
+upper,Total,youth_u,raw,MICS excluding Tunisia,17,20,18,-3.9093332,-17.082286,9.2636201,0.53814767,7.0970588

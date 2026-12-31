@@ -1,0 +1,17 @@
+stage,group,signal,model,scope,systems,windows,df,estimate,low,high,p,avg
+lower,Total,youth_uprior,full,same rows,36,50,31,-1.230667,-3.7484761,1.2871422,0.32786897,6.7419444
+lower,Total,youth_uprior,compact,same rows,36,50,41,0.18459964,-1.8445865,2.2137858,0.85454328,6.7419444
+lower,Total,youth_u,full,same rows,36,50,31,-3.8649032,-12.076253,4.3464462,0.34586462,6.7419444
+lower,Total,youth_u,compact,same rows,36,50,41,-2.7875402,-10.664881,5.0898006,0.47728509,6.7419444
+lower,Total,youth_ulater,full,same rows,36,50,31,-0.35307895,-4.2487169,3.542559,0.85507718,6.7419444
+lower,Total,youth_ulater,compact,same rows,36,50,41,-1.0558916,-5.0684425,2.9566593,0.59656848,6.7419444
+lower,Total,youth_usame,full,same rows,36,50,31,0.024730159,-3.0857483,3.1352086,0.98721391,6.7419444
+lower,Total,youth_usame,compact,same rows,36,50,41,-0.46589338,-3.7420284,2.8102416,0.77451545,6.7419444
+upper,Total,youth_uprior,full,same rows,35,50,29,-0.61179466,-3.871258,2.6476686,0.7052442,6.4506429
+upper,Total,youth_uprior,compact,same rows,35,50,41,1.2695335,-0.62783774,3.1669048,0.18285,6.4506429
+upper,Total,youth_u,full,same rows,35,50,29,0.6696439,-4.1963049,5.5355927,0.78142193,6.4506429
+upper,Total,youth_u,compact,same rows,35,50,41,-1.0331759,-6.5362875,4.4699356,0.70517552,6.4506429
+upper,Total,youth_ulater,full,same rows,35,50,29,2.9146024,-2.5723944,8.4015993,0.28796581,6.4506429
+upper,Total,youth_ulater,compact,same rows,35,50,41,0.76586103,-4.4746139,6.0063359,0.76827408,6.4506429
+upper,Total,youth_usame,full,same rows,35,50,29,2.9206028,-1.7599188,7.6011243,0.21337657,6.4506429
+upper,Total,youth_usame,compact,same rows,35,50,41,1.4259248,-3.4888777,6.3407272,0.55934869,6.4506429
