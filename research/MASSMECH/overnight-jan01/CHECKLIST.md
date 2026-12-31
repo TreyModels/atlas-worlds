@@ -28,4 +28,4 @@ The school-age calendar has complete years for alignment, with gaps left empty w
 - [x] Verify all 264 adjusted comparisons of administrative employment before school expansion. [First expansions](administrative-takeoff.csv)
 - [x] Verify the 56-country regressions, including the original group boundaries and the nine main five-year coefficients in R. [Predictions](divergence-prediction.csv) · [Comparisons](divergence-comparisons.csv)
 - [x] Reconcile both economic matrices for the revised release, including the earlier intervals and correction families.
-- [ ] Complete final verification of the tables.
+- [x] Complete final verification of the tables and monitor the results through 06:00 Shanghai time.
