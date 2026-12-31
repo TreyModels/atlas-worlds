@@ -1,15 +1,8 @@
-Warning: truncated output (original token count: 6310)
-Total output lines: 131
-
-Warning: truncated output (original token count: 6027)
-Total output lines: 122
-
-Warning: truncated output (original token count: 6139)
-Total output lines: 124
-
 # MASSMECH arithmetic reruns, 1 January 2027
 
 The clearest change is in the first-grade series. Knowing the size of Grade 1 reduced the forecast error for growth in primary pupils excluding repeaters by 11.90% in the longer February histories and 12.22% in November. The original 9.89% result had a Holm probability of .267. Both new probabilities are below .000003. The forecasts use the year after the first-grade observation to obtain the repeater count and predict growth from that point to three years later. The age group by itself added less information. [Grade forecasts](grade-forecast.csv)
+
+The existing first-grade comparison gives a similar result. In 23 systems with a first observed sustained rise in Grade 1 numbers, growth in primary enrolment excluding repeaters over the next three years was 13.28 log points higher than in the same-year comparisons in February (9.73 to 16.82) and 13.33 in November (9.77 to 16.88). The earlier gaps were 3.63 and 3.53 points, with p=.233 and .252. Both later estimates survived the combined correction. Grade 1 numbers here include repeaters. The growth used to select the event includes the requirement that Grade 1 also rose in the following interval. [Grade 1 comparisons](grade-events.csv)
 
 Among the periods selected for rising upper-secondary completion and weak income and employment, survey completion continued to rise in 32 of 34 observations. Direct pupil counts were available in only 16 of those periods in the longer February panel. Eleven rose. In a separate comparison, pupil numbers grew after 63.66% of pauses and 63.82% of continued rises. [Economic conditions](crosscheck.csv) · [Pauses](pauses.csv)
 
@@ -57,7 +50,23 @@ Of the 223 new Holm rejections on the February matrix, 214 had changed unadjuste
 
 ## Where the longer histories changed the arithmetic
 
-| Original comparison | Archived | Longer February histories | November…310 tokens truncated… pause was −0.16 points (−11.09 to +10.76). November gives +3.01 points (−7.72 to +13.74). In the separate overlap-weighted test that accounts for earlier growth, the February difference was +5.69 points (−10.04 to +21.41) and November +10.70 (−8.52 to +29.91). [Overlap comparisons](pause-overlap.csv)
+| Original comparison | Archived | Longer February histories | November release |
+|---|---:|---:|---:|
+| Grade 1 size, reduction in forecast error | 9.89% | 11.90% | 12.22% |
+| Systems with a better forecast | 73 of 114 | 105 of 137 | 110 of 143 |
+| Primary intake and lower-secondary pupil counts, one-year error reduction on matched dates | 16.11% | 17.18% | 16.11% |
+| Same comparison at five years | 10.71% | 11.75% | 15.72% |
+| Primary pauses | 153 | 391 | 459 |
+| Lower-secondary pauses | 244 | 250 | 263 |
+| Upper-secondary pauses | 197 | 200 | 225 |
+| Tertiary pauses | 184 | 262 | 326 |
+| Upper-secondary pupil numbers grew after a pause, equal country weights | 63.52% | 63.38% | 62.63% |
+
+The primary intake comparison uses the same forecast origins across horizons. The February and November samples contain 453 and 536 origins respectively. At five years, the February interval runs from a 7.65% loss to a 23.38% improvement. November gives an improvement of 2.49% to 23.74%. [Intake forecasts](intake.csv) · [Grade forecasts](grade-forecast.csv)
+
+The joint counts use 2002–21 origins. The longer February data preserve the 8,184 eligible observations. November adds 595, with 8,779 in total. Both pupil and teacher numbers grew by at least 2% in 355 of 1,514 primary pauses, 191 of 1,154 lower-secondary, 112 of 735 upper-secondary and 244 of 795 tertiary. The numerator uses confirmed cases. [Pupils and teachers](joint-counts.csv)
+
+The comparison after a prior rise uses a different set of periods. Across all 200 upper-secondary pauses in February, pupil counts rose in 63.38% of periods and grew by 5.94 log points on average, giving each system equal weight. The comparison with a continuing rise used the 196 pauses with controls in the same year. The February difference in the probability of growth after a pause was −0.16 points (−11.09 to +10.76). November gives +3.01 points (−7.72 to +13.74). In the separate overlap-weighted test that accounts for earlier growth, the February difference was +5.69 points (−10.04 to +21.41) and November +10.70 (−8.52 to +29.91). [Same-year comparisons](pauses.csv) · [Overlap comparisons](pause-overlap.csv)
 
 Among 41 upper-secondary expansions after a pause with a shrinking age group, the extended February decomposition had 28 observations with enough information. The change in the number completing lower secondary, combined with the cohort size change, predicted some growth in 14 and the full observed increase in one. The November figures were 13 and one out of 33. [Decomposition](decomposition.csv)
 
