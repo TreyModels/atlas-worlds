@@ -1,0 +1,53 @@
+\ProvidesPackage{guangzhou}
+\usepackage[a4paper,top=25mm,bottom=24mm,left=26mm,right=26mm,headheight=16pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{fontspec,xcolor,graphicx,array,booktabs,fancyhdr,needspace,longtable,hyperref}
+\setmainfont{Charter}
+\setsansfont{Avenir Next}
+\newfontfamily\chinesefont{Arial Unicode MS}
+\newcommand{\han}{\chinesefont\XeTeXlinebreaklocale "zh"\XeTeXlinebreakskip=0pt plus .1pt}
+\newfontfamily\sym{Arial Unicode MS}
+\definecolor{ink}{HTML}{122F49}
+\definecolor{accent}{HTML}{007269}
+\definecolor{rust}{HTML}{B64327}
+\definecolor{muted}{HTML}{415C71}
+\definecolor{body}{HTML}{1B2836}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=ink,pdfauthor={Trey Menefee},bookmarksopen=false}
+\setlength\parindent{1.15em}
+\setlength\parskip{3pt plus 1pt}
+\setlength\emergencystretch{3em}
+\linespread{1.08}
+\raggedbottom
+\clubpenalty=6500 \widowpenalty=6500
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{.35pt}
+\fancyhead[L]{\color{ink}\sffamily\bfseries\small\shorttitle}
+\fancyhead[R]{\sffamily\footnotesize\color{accent}GUANGZHOU\quad / \quad\paperid}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Trey Menefee\quad\textperiodcentered\quad Working paper}
+\fancyfoot[R]{\sffamily\color{ink}\bfseries\thepage}
+\newcommand{\opening}[3]{%
+\thispagestyle{empty}\color{body}
+\noindent{\color{accent}\rule{\linewidth}{2.2pt}}\par
+\noindent{\sffamily\footnotesize\bfseries\color{accent}GUANGZHOU\quad / \quad\paperid\hfill 26 DECEMBER 2026}\par\vspace{16pt}
+{\raggedright\noindent\color{ink}\fontsize{27}{29}\selectfont\bfseries #1\par}
+\vspace{3pt}
+{\raggedright\noindent\color{muted}\fontsize{16}{19}\selectfont #2\par}
+\vspace{13pt}
+\noindent{\sffamily\bfseries\color{ink}Dr. Trey Menefee}\hfill{\sffamily\small\color{muted}#3}\par
+\vspace{11pt}\hrule\vspace{9pt}
+\noindent{\sffamily\bfseries\color{accent}Abstract}\par\noindent}
+\newcommand{\heading}[1]{\Needspace{6\baselineskip}\section*{\color{ink}\sffamily\large #1}\addcontentsline{toc}{section}{#1}}
+\newcommand{\subhead}[1]{\Needspace{5\baselineskip}\subsection*{\color{accent}\sffamily\normalsize #1}\addcontentsline{toc}{subsection}{#1}}
+\newcommand{\refitem}[1]{\par\begingroup\small\parindent=0pt\hangindent=1.5em\hangafter=1\raggedright #1\par\endgroup}
+\newcommand{\detail}[1]{\par{\small\color{muted}\noindent #1\par}}
+\newcommand{\chart}[3]{\par\addvspace{9pt}\noindent\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.99\linewidth]{figures/#1.pdf}\par\vspace{6pt}
+\raggedright\small\color{muted}{\sffamily\bfseries\color{accent}#2}\enspace #3\par
+\end{minipage}\par\addvspace{8pt}}
+\newcommand{\tabtitle}[2]{\par\addvspace{9pt}\Needspace{105pt}\noindent{\raggedright\sffamily\small\color{ink}\bfseries{\color{accent}#1}\enspace #2\par}\nopagebreak}
+\newcommand{\thd}[1]{{\bfseries\color{ink}#1}}
+\newcommand{\cellsep}{\par\vspace{1.2pt}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\LTpre}{4pt}\setlength{\LTpost}{6pt}
+\setlength{\tabcolsep}{4pt}
+\setlength{\extrarowheight}{2pt}
+\urlstyle{same}

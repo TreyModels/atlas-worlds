@@ -1,0 +1,529 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{guangzhou}
+
+\newcommand{\shorttitle}{Shadow Education Inside the Sorting Machine}
+
+\newcommand{\paperid}{2026c}
+
+\hypersetup{pdftitle={Shadow Education Inside the Sorting Machine: Boarding, Double Reduction, and Observational Bias in Guangzhou}}
+
+\begin{document}
+
+\opening{Shadow Education Inside\\the Sorting Machine}{Boarding, Double Reduction, and Observational Bias in Guangzhou}{Working paper for discussion}
+
+A pupil who takes up tutoring after a poor examination result may gain from the lessons and still finish behind her classmates. What, then, can a researcher learn about the value of the lessons from pupils’ marks? I examine this question in Guangzhou through an executable literature review (Menefee, 2026b). Official documents describe the schools the children attend. Household surveys give some indication of how many take lessons outside school. My pupils and a local tutoring practitioner drew my attention to the holidays, when the school no longer organized the boarders’ day. I drew on these accounts, local educators’ observations, official documents, surveys and published research to build a Monte Carlo simulation. In the simulation I knew how many marks I had added for each pupil who took lessons. I could therefore check how closely a comparison of entrance and final marks recovered the average gain. Under the baseline rules for buying lessons, I calculated the mean gain among tutored pupils in each of 342 settings. The median of those means was 0.066 standard deviations. In 180 settings, pupils who took lessons did no better on average than pupils who did without them once I adjusted for household wealth and entrance marks. When I gave larger gains to senior-high pupils with lower starting ability but kept purchases and the mean gain fixed, the count fell to 178. In a separate model, the estimate can exceed the gain I assign if the pupils who stand to gain most are sufficiently likely to buy lessons. To find out whether a setback prompts pupils to take up tutoring, a school could record when each pupil began lessons and how she was doing just beforehand.
+
+\detail{Keywords: China; shadow education; private supplementary tutoring; boarding schools; Double Reduction; timescapes; selection bias; Guangzhou}
+
+\detail{\href{https://treymodels.github.io/atlas-worlds/guangzhou-explorer/}{Guangzhou Education Explorer}}
+
+\heading{1. Introduction}
+
+In 2025 I returned to Guangzhou to teach at a public senior high school. I asked my pupils what they did at weekends. Very few mentioned tutoring. They spend Sunday evening to Friday afternoon at school without their phones or access to the open internet. I wondered how much time that left for lessons outside school. When I went over my assumptions with a local tutoring practitioner, the conversation turned to the winter and summer holidays. By asking about weekends I may have missed the weeks when my pupils took the most lessons.
+
+A pupil who took lessons every day of the summer and another who took just one lesson could both answer yes if asked whether they had received tutoring in the past year. Ask instead about last weekend and both might answer no.
+
+The practitioner asked a further question. To what extent does private tutoring shift to other times of the year if the public school assumes responsibility for most of a child's study during the week? The model distinguishes between tutoring bought during term and tutoring bought during the holidays. To estimate how far families substitute holiday lessons for term-time lessons, we would need to follow the same families over the year. In Cambodia, public school teachers have charged their own pupils for extra lessons, effectively making access to parts of the curriculum depend on what families can afford (Brehm \& Silova, 2014; Bray, Kobakhidze, Liu \& Zhang, 2016). In Guangzhou, the school timetable may help determine how the tutoring market operates. Bray’s (2024) analysis of timescapes bears on the timing of family surveys and on his earlier question about what the literature tells us about effectiveness (Bray, 1999a, pp. 50, 87; Bray, 2014). What would a researcher find if parents were most likely to buy tutoring for children already falling short of their expectations?
+
+How the benefits of an hour with a private tutor are distributed depends partly on what has happened over twelve years of schooling. By the time pupils start tutoring, they have received varying degrees of support at home and from junior school teachers. In Guangzhou, they also face municipal quotas, weekday boarding and competition for a fixed number of places at selective universities. In this executable review of the literature, I bring together the city’s 2025–2026 institutional rules, dormitory capacities and published findings in a single cohort microsimulation. Of 20,480 combinations of 42 uncertain inputs, 342 reproduce four empirical benchmarks and satisfy a ceiling on local demand.
+
+A model can match the proportions of pupils taking lessons before the zhongkao and in senior high yet overstate the participation gap between richer and poorer families. I therefore compared the shares of pupils receiving tutoring before the zhongkao in the richest and poorest quarters of families ranked by wealth. The 2025 national survey found that pupils in the highest quarter by household consumption were about four times as likely to receive academic tutoring as those in the lowest quarter (Wei, 2026).
+
+In the model, tutoring in senior high can raise a pupil’s marks or leave them unchanged. However, in 180 out of 342 settings, the estimated association between tutoring in senior high and examination scores is either zero or negative. I assumed that pupils at either end of the skill distribution and those who ranked higher in family wealth than in skill were more likely to purchase lessons. Removing both assumptions reduced the number of settings with a zero or negative estimate to 14. For younger pupils, the China Family Panel Studies (CFPS) offer a different test. I came closest to matching the national pattern of participation by class rank when I assumed that the weakest pupils were less likely to buy lessons and that nobody gained any marks from them. Selecting the best of twelve purchasing rules separately for each setting, I found that a gain of 0.6 standard deviations (SD) met a conventional survey-error benchmark chosen after the fact in 290 of 342 settings (85\%), although only 30 (9\%) fit at least as well as their own best specification without any gain. At each gain, the best rule may vary. Under the linear rule that makes weaker pupils more likely to buy lessons, the regression also captures only a fraction of the gain (Section 5.1.2).
+
+The survey distinguishes between some accounts of tutoring, but it does not clarify the size of its effects. I also examine how much commercial tutoring contributes to the placement gap given the limits the model places on children’s time outside school. In Menefee (2026a), I follow the same cohorts through both examinations and examine what it costs families to take up a place. Menefee (2026b) documents the shared model and its verification.
+
+\heading{2. Shadow Education, Institutional Time, and the Observational Puzzle}
+
+\subhead{2.1 Private tutoring in post-Double Reduction China}
+
+Following Stevenson and Baker (1992) and Bray (1999a), I use shadow education to mean fee-paying supplementary academic instruction that follows the mainstream curriculum (Baker et al., 2001; Bray, 2017). During the 2000s and 2010s, China's urban tutoring industry expanded rapidly in parallel with the competition for entry into key senior highs and selective universities (Zhang \& Bray, 2018; Wei, 2024). The China Institute for Educational Finance Research Household Surveys (CIEFR-HS) put participation in academic tutoring at 38.1\% nationally in 2017 and at 39.6\% among senior high pupils in first-tier cities in 2018–2019 (Wei, 2024, 2026). In 2025, among pupils who received academic tutoring, families spent an average of ¥15,121 per pupil over the year in the highest household consumption quartile and ¥4,765 in the lowest (Wei, 2026).
+
+In July 2021, the Double Reduction policy prohibited for-profit academic tutoring in the nine compulsory grades, regulated homework, and expanded after-school services within schools (General Office of the CPC Central Committee \& General Office of the State Council, 2021). National participation in academic tutoring dropped to 14.4\% in 2023 before rising to 20.1\% in 2025. Among pupils in the top household consumption quartile, 36.9\% received academic tutoring, while 9.3\% in the bottom quartile received it (around 4.0 to 1, Wei, 2026, figure 3, p. 8). Local studies describe a shift in demand towards senior high (where the 2021 directive also halted the approval of new academic tutoring institutions), holiday classes and informal or individual lessons (Liu, Morgan, Zhang \& Wu, 2024; Liu \& Bray, 2025).
+
+Household income is one of several factors that determine who buys tutoring in senior high. Drawing on random classroom assignment in Chinese secondary schools, Dai and Zhou (2025) find that higher-ranked pupils are less likely to buy tutoring and that relative rank matters more for participation than their peers’ average achievement. Liu and Bray (2025) describe how families take their cues from other parents, including those whose children are doing well. Neither study shows how demand varies with the gap between a senior high pupil’s skill rank and her family’s wealth rank. The functional form of remedial demand remains unknown.
+
+\subhead{2.2 Institutionalised time, boarding, and timescapes}
+
+The timescapes of formal schooling, which Bray (2024) divides into four dimensions (clock and calendar time, curricular time, mental-concentration time and life-cycle time), shape shadow education. Across Asia, the same level of examination pressure can produce quite different tutoring markets depending on how much of the week pupils spend in public schools. In Cambodia, where school hours are short and teachers receive low salaries, teachers themselves can sell extra instruction (rien kuo) to pupils (Brehm \& Silova, 2014; Bray et al., 2016). Commercial tutorial schools in Hong Kong have clustered around senior secondary examinations (Chan \& Bray, 2014).
+
+The school week in urban mainland China is shaped by two institutional developments. Lu and Wei (2025) found that after Double Reduction pupils spent more time at school as the number of off-campus tutoring centers fell. Weekday boarding is common in public senior highs in cities such as Guangzhou. Boarding from Sunday to Friday gives pupils time for evening study and limits their use of electronic devices. It also takes them away from tutoring centers and their parents’ daily supervision. Evidence from admission lotteries at French boarding schools suggests that disadvantaged pupils benefited only after a delay (Behaghel, de Chaisemartin \& Gurgand, 2017). We lack comparable causal estimates for urban Chinese public boarding schools.
+
+Some surveys distinguish between taking tutoring and the time pupils spend on it. For Vietnam, Dang and Rogers (2013, Table 3) report an annual average of 89 hours of tutoring across all enrolled children aged 6–18 and 215 hours among those who received tutoring. In Hong Kong, mathematics tutoring averages 2.19 hours a week during ordinary term, 2.85 during examinations and 2.09 during holidays (Zhan et al., 2013, Table 3). Drawing on the 2017 China Household Finance Survey, Liu (2018, p. 144) reports 5.9 hours a week during term and 15 during holidays (the Chinese review includes non-academic activities). These figures illustrate how measures of tutoring time vary by pupil group and subject, so we cannot use them to rank cities.
+
+Another question is what pupils do during the hours they might otherwise spend being tutored. Carr and Wang (2018) found that after-school classes provided by schools in South Korea reduced the time pupils spent in paid private tuition. A study of boarding in Guangzhou would need to consider the support available to pupils during supervised study.
+
+\subhead{2.3 Why empirical estimates of tutoring efficacy remain contested}
+
+Estimates of the benefits of tutoring vary considerably. For structured PreK–12 tutoring programs, Nickow, Oreopoulos and Quan (2024) report a pooled experimental effect of 0.288 standard deviations. Ryu and Kang (2013) estimate how scores vary with spending on tutoring in South Korea, while Kang and Park (2014, p. 18) report gains by subject (approximately 0.08 SD for English and 0.18 SD for mathematics, with statistically insignificant estimates for Korean). The comparisons do not allow us to estimate the gain from a year of tutoring in Guangzhou. Loyalka and Zakharov (2016) find that in Russia, college-prep tutoring benefits mainly pupils who already do well.
+
+Chinese observational studies report smaller, mixed or negative associations between tutoring and achievement, with diminishing returns as hours of tutoring rise to high levels (Zhang \& Xie, 2016; Guo et al., 2020; Zhang, 2024; Zhang, An \& Chen, 2025). Zheng and Yu (2024) apply their gap-closing method to observational data, leaving it susceptible to selection into remedial tutoring. If a family buys tutoring after a poor result, the regression confounds the benefit of tutoring with the unobserved shock to attainment that prompted the purchase (Bray, 2014). To estimate how much tutoring contributes to inequality, we also need to consider the advantages pupils gain at home before age 15 and from junior school teachers, as well as cumulative skill formation (Li \& Qiu, 2018; Liu, Peng \& Luo, 2020; Cunha \& Heckman, 2007; Yang, Tan \& Yang, 2025).
+
+\heading{3. Guangzhou's Institutional Setting: Gates, Boarding, and the Shadow Market}
+
+In 2026, Guangzhou recorded 149,479 zhongkao candidates. Pupils take the examination at about age 15, and the results help determine access to academic and vocational senior high. For those seeking university admission, the next gate is the gaokao. 77,242 of 101,720 planned academic senior-high places were public, including comprehensive senior highs. The third-round guide lists 1,969 publicly funded places at private schools. Provincial- or city-run elite schools have room for approximately 10\% of candidates. Demonstration schools account for approximately 54\% of planned places and allocate at least half their places through junior-school quotas subject to minimum scores. The city counted 31,652 non-local pupils who filed preferences and 29,451 in the eligible migrant category. Public schools capped non-local admissions at 8–18\% (Guangzhou Admissions Office, 2026a–e).
+
+At age 18, pupils across Guangdong province compete for university places through the gaokao. I included a test-day noise term in the model because both examinations are subject to measurement error (Jiang et al., 2019, report Rasch person reliabilities of 0.67 to 0.73 in gaokao mathematics). The highest 10\% of simulated gaokao scores in Guangzhou, after accounting for alternative admission pathways, serve as a proxy for selective university placement. The province allocates Double First-Class seats from a common pool in which Guangzhou pupils qualify at above-average rates. Guangzhou’s municipal threshold measures relative position within the city.
+
+Most public senior highs in Guangzhou are residential and heavily subsidized, both of which affect access to tutoring. The regulated tuition schedule for September 2025 varies from ¥1,880 for unclassified schools to ¥2,350 for provincial demonstration schools, while annual dormitory fees range from ¥700 to ¥1,300 (Guangzhou Development and Reform Commission et al., 2025). Across 141 public academic entries in the 2026 admissions guide, I counted 62,167 beds for 73,515 planned places, a bed-capacity ratio of 84.6\% (Guangzhou Admissions Office, 2026e). These entries cover 3,727 fewer seats than the aggregate plan (77,242), and I calculated the ratio only for entries with both counts available. School disclosures suggest that weekday boarding rates fall below bed capacity, at around 72\% to 74\%, so I also tested boarding shares below the 84.6\% baseline.
+
+Commercial tutoring in the compulsory grades and senior high weekend teaching are subject to municipal restrictions. Guangzhou’s Double Reduction after-school program in 2025 served 1.29 million compulsory-stage pupils in 916 schools (Guangzhou Education Bureau, 2026b). At the boarding school where I teach, pupils are grouped into class bands and partly regrouped in Senior 2. A local tutoring practitioner outlined three costly options alongside public schooling: classes during the winter and summer holidays, full-time private preparation off campus (weaker but affluent pupils keep their school places, known as ‘ghost seats’, while small classes cost about ¥60,000 to ¥80,000 per semester and one-to-one instruction costs up to ¥100,000 a month), and admission through the art-specialty route (2,963 intake places in 2026) or the joint Hong Kong/Macau/Taiwan examinations (720 children's-class places, Guangzhou Admissions Office, 2026e).
+
+\heading{4. Methods for studying tutoring in Guangzhou}
+
+\subhead{4.1 Pupils, schools and tutoring purchases}
+
+No publicly available Chinese dataset tracks starting ability, wealth, junior school teachers, tutoring before and after entry to senior high, boarding, zhongkao scores and selective placement at the gaokao for a single cohort. I therefore combine Guangzhou’s institutional rules, estimates from the literature and a range of assumptions in a six-stage microsimulation of 40,000 synthetic pupils (Figure 1, with checks against cohorts of 151,000 pupils and the city's 216 real campuses in Menefee, 2026b).
+
+\chart{c1}{Figure 1.}{How the Guangzhou rules and the evidence on tutoring enter the simulation. Each retained setting meets four empirical benchmarks and the local-demand ceiling.}
+
+1. Cohort and families: I assign pupils to 300 junior school neighborhoods, cluster families by wealth, calibrate family incomes to official Guangzhou figures and assign local or non-local hukou. I vary the coefficient linking starting ability to wealth over a nonnegative range.
+
+2. Pre-15 skill and the zhongkao: Skill at age 15 reflects latent starting ability (initial academic capacity which need not imply innate genetic talent), the home environment before age 15, neighborhood junior school teachers (direction from Yang, Tan \& Yang, 2025, with a penalty for private migrant schools), premium kindergarten and commercial tutoring before the zhongkao under the 2021 restriction (the wealth gradient in compliance remains unmeasured). I add examination noise to obtain zhongkao scores. I applied the formula for teachers in private junior schools to all non-local pupils in the baseline. In March 2023, the city reported that 46\% of migrant pupils in compulsory education were enrolled in publicly operated schools. I therefore ran the same cohorts through the model again, allowing some non-local pupils to attend public junior schools. I distinguished public senior high eligibility from the type of junior school attended, using observed fees for private places. Among pupils initially in the top tenth by ability, 60.9\% of non-locals and 71.8\% of locals finished in the top tenth, compared with 61.3\% and 72.3\% respectively under the baseline rules (Menefee, 2026b, F15).
+
+3. First gate (senior-high admission): I allocate public academic places by zhongkao score, subject to caps on non-local admissions. Displaced non-local pupils can purchase private places if fees are affordable. Pupils enter elite senior highs through junior school quotas and open competition, with the top eighth in each school joining the highest class band.
+
+4. Senior high and weekday boarding: Gains from earlier schooling and tutoring fade between ages 15 and 18, at varying rates across settings (upper end informed by Jacob, Lefgren \& Sims, 2010). In the baseline, gains from home support fade no faster than gains from schooling. In the baseline scenario, the model independently assigns boarding at a probability of 84.6\%, using bed capacity as a proxy for occupancy. Boarders receive less home support on weekdays (by a fraction that varies across the sweep), and in the baseline they are one-third as likely as day pupils to buy term-time tutoring. Skills acquired by age 15 can compound during senior high (Cunha \& Heckman, 2007).
+
+5. Re-sorting and senior-high tutoring demand: In Senior 2, pupils are partly re-sorted into class bands based on recent scores. How could the demand for lessons among classmates affect a family’s decision (Bray, 2024, p. 898)? I begin by letting the probability of buying lessons vary with family wealth. For term and holiday lessons separately, I raise each pupil’s probability of purchase according to the class average, which includes her own initial probability. I adjust the probabilities once before simulating purchases. Demand is also higher in the top and bottom quintiles of the skill distribution, and a separate rule raises demand when a family ranks higher in wealth than its child does in skill. This rule tests a hypothesis about parental expectations, which the model does not observe (even a child whose rank has never fallen can meet the condition). Under a separate rule, I draw candidates for full-time private preparation from academic pupils below the median skill rank whose fees would take less than half their household income.
+
+6. Second gate (the gaokao): I calculate effective gaokao scores from skill at age 18, gains from tutoring in senior high, test-day noise and bonuses for the art and Hong Kong/Macau/Taiwan routes (bonuses varied across settings). I count only the top 10\% of the cohort as gaining selective university places, so each pupil who gains a place displaces another.
+
+The advantage of coming from a wealthier home may already be partially reflected in starting ability. In a separate exercise, I split a fixed direct wealth coefficient between starting ability and early home support in different proportions and screened the same draws again (Menefee, 2026b, F13).
+
+Among pupils admitted to academic senior high, I compare final examination scores for those who took ordinary private lessons during term or the holidays and those who took neither. With the same records, a researcher at the school could make much the same comparison after adjusting for the model’s index of family resources and senior high entrance marks. Since I assigned the gains in the simulation, I can add each pupil’s term and holiday gains and average the totals across pupils who took lessons. How closely the adjusted difference in marks matches that average depends partly on which families buy lessons. For the placement comparison, I select the top tenth of pupils citywide by starting ability and compare local pupils from the richest and poorest 40\% of local families. I call the difference between their rates of reaching the final top tenth the 40/40 gap.
+
+\subhead{4.2 Calibration and interpretation}
+
+I sampled 20,480 combinations of 42 uncertain inputs. Of those combinations, 342 (1.67\%) fall within the four empirical ranges in Table 1 and satisfy the ceiling on local demand. Once the non-local quota is full, the number of remaining public academic places must fall below 90 per 100 locally registered pupils. Unless otherwise noted, I present the median across 342 settings and use the 5th and 95th percentiles to describe their spread. In paired comparisons, I apply each set of rules to the same synthetic pupils (Note 1).
+
+I selected the 342 settings from a much larger sweep in which both the parameters and the random cohort vary. The percentile ranges therefore show how much the simulated quantities vary under the chosen input ranges and screens. The four empirical ranges constrain the joint relationship between wealth, tutoring and scores, but they yield no probability distribution for the parameters of Guangzhou’s schools.
+
+Calibration selects the 342 settings, so we cannot interpret them as a Bayesian posterior or use them to identify causal effects for actual pupils. I give decimal places so readers can reproduce the results exactly from the archives, though following Box (1976), I place more weight on rankings and orders of magnitude. The screens constrain tutoring participation and the strength of the association between wealth and scores at age 15. Uncertainty remains regarding the contribution of home, teachers, and tutoring, as well as the rate at which gains subsequently decay (Table 1).
+
+The calibration check in Menefee (2026b, Section D) identified pairs of settings with similar values on all four screening outputs despite substantial differences in their inputs. This helps explain why matching participation rates tells us little about the relative contributions of tutoring, the home and schools.
+
+I fixed the specification before the decompositions to avoid adjusting the model after seeing the results (Gelman \& Loken, 2014). I ran the simulations in Python and checked them against archived checksums. AI tools helped with coding, literature retrieval, drafting, editing and consistency checks. I take responsibility for the specification and interpretations (Menefee, 2026b, Sections E and G).
+
+Each of the 20,480 settings tracks 40,000 synthetic pupils, giving 819.2 million pupil records across all runs. A pupil may spend much more time with a tutor during the holidays than during term, or the reverse. I therefore varied the gains separately for each period and used the cohort identifier to track the same pupils across comparisons. The studies of tutoring hours do not provide a direct conversion from hours to gaokao score gains.
+
+I examine the consequences of a change in tutoring using paired random streams. Owen (2018, p. 17) cautions that “There is no guarantee that ρ > 0” for the correlation between two outputs under common random numbers. The model uses the same seed to regenerate pupils’ starting attributes, but a change in the rules can alter their schools, classes and subsequent circumstances. Pairing avoids comparisons between unrelated synthetic cohorts, but the precision of the contrast still depends on how closely the outcomes correlate and how much they vary across new cohorts. Menefee (2026b, Section E) reports separate checks that repeat specific comparisons.
+
+The supplementary decomposition in Menefee (2026b, Section F1) uses repeated cohorts to assess how precisely the gap can be allocated among the six mechanisms at five retained settings. I repeated each setting with six new cohorts and used three more at one setting. In all five settings, the estimated Monte Carlo standard error for each of the six contributions to the placement gap was at most 0.5 percentage points. The test measures uncertainty from generating synthetic cohorts at those settings, while tutoring’s relative contribution still depends on the assumed inputs and how the model represents each mechanism.
+
+\tabtitle{Table 1.}{Calibration benchmarks and evidential status of shadow-education and boarding links in the baseline model.}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{131.84pt}P{89.31pt}P{97.82pt}P{106.33pt}@{}}
+\toprule
+\thd{Model link or target} & \thd{Status in China} & \thd{Main empirical source} & \thd{Role in the 342-setting ensemble} \\ \midrule\endhead
+\bottomrule\endfoot
+Pre-zhongkao tutoring take-up & Measured nationally and in one Guangzhou school & Wei (2026); Liu et al. (2024) & Target 1 (15\%–30\% window) \\[3pt]
+Senior-high tutoring take-up & Measured pre-policy in first-tier cities & Wei (2024, table 5) & Target 2 (20\%–40\% ceiling window) \\[3pt]
+Age-15 score variance from wealth & Measured via regional PISA proxy & OECD (2019, vol. II, p. 17) & Target 3 (8\%–17\% window) \\[3pt]
+Pre-gate tutoring quartile ratio & Measured nationally by consumption & Wei (2026, figure 3, p. 8) & Target 4 (2.5–6.0 ratio window) \\[3pt]
+Commercial tutoring score gain & Contested; small, null, or negative in China & Zhang (2024); Guo et al. (2020); Nickow et al. (2024) & Swept priors (0–0.15 SD pre; 0–0.10 SD post); stressed at 2×–8× \\[3pt]
+Boarding share and weekday effect & Bed capacity measured (84.6\%); occupancy and home-help cut unmeasured & Guangzhou Admissions Office (2026e); Behaghel et al. (2017) & 84.6\% baseline proxy; home cut swept; CFPS shares tested \\[3pt]
+Wealth-relative and U-shaped demand & Rank effect established; functional shape unmeasured & Dai \& Zhou (2025); Liu \& Bray (2025); informant & Stipulated forms; ablated separately in Table 2 \\[3pt]
+Holiday tutoring among boarders & Poorly measured post-2021 & Wei (2024); practitioner accounts & Strongly narrowed by Target 2 (prior SD ratio 0.37) \\[3pt]
+\end{longtable}\endgroup
+
+\detail{Note: Complete provenance for all 42 swept inputs appears in Menefee (2026b), Section B and Table D1.}
+
+\heading{5. Findings}
+
+\subhead{5.1 Why a regression can miss a gain from tutoring}
+
+\subhead{5.1.1 Senior high: who buys lessons after the zhongkao?}
+
+Why do some Chinese studies report small or even negative associations between tutoring and scores (Bray, 2014; Zhang \& Xie, 2016; Zhang, 2024; Zhang, An \& Chen, 2025)? A pupil who spends ninety minutes with a tutor may have given up the same ninety minutes of supervised study at school. I cannot tell how much she would have learned during supervised study. Even if I add what she learned with the tutor to what she learned at school, how much of that gain can I infer from her examination marks? I estimate a regression of gaokao scores on tutoring participation, household wealth and zhongkao scores. In each of the 342 settings, I compare the tutoring coefficient with the mean gain I assigned to pupils who took lessons. Under the baseline purchasing rules, the median coefficient is −0.004 SD and the median assigned gain is 0.066 SD. In 341 settings, the coefficient is below the assigned mean, while in 180 settings, it is either zero or negative. With wealth as the sole control, 139 coefficients are zero or negative.
+
+\tabtitle{Table 2.}{How rules linking tutoring purchases to academic rank affect regression estimates across 342 paired settings. The shortfall is the mean assigned gain among tutored pupils minus the coefficient on tutoring.}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{131.84pt}P{89.31pt}P{97.82pt}P{106.33pt}@{}}
+\toprule
+\thd{Demand rule} & \thd{Median shortfall (SD)} & \thd{Below assigned gain} & \thd{Zero or negative estimate} \\ \midrule\endhead
+\bottomrule\endfoot
+Baseline & 0.072 & 341 (99.7\%) & 180 (52.6\%) \\[3pt]
+Remove rank relative to wealth & 0.030 & 320 (93.6\%) & 69 (20.2\%) \\[3pt]
+Remove U-shaped demand & 0.046 & 339 (99.1\%) & 140 (40.9\%) \\[3pt]
+Remove both rules & 0.002 & 191 (55.8\%) & 14 (4.1\%) \\[3pt]
+\end{longtable}\endgroup
+
+\detail{Note. Within each setting I subtract the regression coefficient from the mean gain assigned to tutored academic pupils. Both columns of counts use all 342 settings. Each comparison holds the cohort fixed and controls for household wealth and zhongkao score.}
+
+Consider a child whose family is in the 90th percentile of wealth and whose skill level is at the 50th percentile. The model raises her probability of buying lessons because her family ranks higher in wealth than she does in skill, even if her rank has stayed constant for years. Removing that rule reduces the median shortfall in the regression from 0.072 to 0.030 SD. If I remove only the extra demand among the strongest and weakest pupils instead, the shortfall is 0.046 SD. The removal of both assumptions reduces it to 0.002 SD.
+
+A pupil who takes lessons both during term and in the holidays counts only once as having received tutoring. Her score includes the gains from both periods, which may differ in size. The regression gives these gains different weights from those in a simple mean among recipients, so the estimates can differ even without confounding. I repeated the regression twice with the same pupils and controls. To determine the remaining difference between the two groups, I subtracted the assigned gains from their scores. Next I used the gains themselves as the outcome to see how the regression weighted them.
+
+Across the 342 baseline settings, the mean shortfall was 0.07670 SD. I subtracted the marks added by lessons from each pupil’s score and adjusted for household wealth and zhongkao scores, leaving ordinary tutoring recipients 0.07577 SD below those who took neither term nor holiday lessons. The difference explains 98.8\% of the mean shortfall. The regression weights for individual gains account for the remaining 0.00093 SD (1.2\%). I report means here because within each setting the two components sum to the shortfall (Menefee, 2026b, Table F9c). The regression may account for part of the difference in marks if it captures the relationships between marks, wealth and earlier attainment poorly. The size of the difference between these groups in Guangzhou remains an empirical question.
+
+\chart{c2}{Figure 2.}{Mean shortfall in the adjusted tutoring coefficient across 342 settings. The first two bars add to the third. Each regression controls for log household wealth and zhongkao score (Menefee, 2026b, F9c).}
+
+Would a larger gain from tutoring substantially reduce the shortfall? Across 15 specifications including the baseline (Menefee, 2026b, F11), the median shortfall was 0.0716 SD when I halved the original gains and 0.0729 SD when I doubled them. The coefficient in each specification underestimates the average assigned gain in 341 settings. The score difference remains constant after subtracting the assigned gains, as the same pupils purchase lessons throughout. The sign of the regression coefficient depends on how far the gains offset that difference. There is no reason to assume that the error will be in the same direction if the prospect of learning more induces different children to take lessons.
+
+\tabtitle{Table 2a.}{Sensitivity of the tutoring regression to the assumed gain (342 settings per row)}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{112.67pt}P{75.11pt}P{75.11pt}P{75.11pt}P{79.29pt}@{}}
+\toprule
+\thd{Gain rule} & \thd{Gain (SD)} & \thd{OLS (SD)} & \thd{{\sym β} {\sym ≤} 0} & \thd{{\sym β} {\sym ≤} 0 without both rules} \\ \midrule\endhead
+\bottomrule\endfoot
+Baseline & 0.0658 & -0.0044 & 180 & 14 \\[3pt]
+Half & 0.0329 & -0.0374 & 285 & 25 \\[3pt]
+Double & 0.1316 & 0.0576 & 90 & 7 \\[3pt]
+One gain & 0.0585 & -0.0124 & 208 & 16 \\[3pt]
+Holiday only & 0.0378 & -0.0337 & 268 & 21 \\[3pt]
+\end{longtable}\endgroup
+
+Gain and OLS each report a separately calculated median. The last two columns count zero or negative coefficients before and after I remove the rules that raise demand among the strongest and weakest pupils and those whose wealth rank exceeds their skill rank. Without the rules, median shortfalls vary from 0.0021 to 0.0023 SD. A pupil who takes lessons in both periods receives at most one gain under ‘One gain’. Under ‘Holiday only’, the same pupils buy lessons, but term-time tutoring adds nothing to their marks.
+
+How much does the estimate of tutoring gains change if we count some of the advantages of growing up in a wealthy family as ability? I split the wealth coefficient between starting ability and early home support in seven ways, assuming in each case that 84.6\% of pupils boarded and then that 73\% did. Across the 342 settings, 264 consistently met the criteria across all fourteen comparisons. The regression coefficient on tutoring at 84.6\% boarding underestimated the mean gain among those tutored in 263 of 264 settings under each of the seven divisions. Median shortfalls ranged from 0.0673 to 0.0746 SD, with 137 to 152 zero or negative coefficients. Menefee (2026a, Figure 4) shows that the group of pupils classified as able can change considerably, but the regression covers all academic pupils regardless of whether they rank in the top tenth.
+
+What if pupils who stand to gain most from tutoring are also the most likely to buy lessons? In a separate model, I ranked pupils by the multiplier applied to their tutoring gains and varied how strongly their probability of buying lessons depended on that rank (Note 3). Ignoring this tendency, I found that the adjusted tutoring coefficient fell below the mean gain among recipients in 295 of the 297 settings. Setting the parameter governing this tendency to 0.5 reduced the number to 26, and at 1.0, it fell to zero. For the comparison, I selected these values and maintained the same 297 settings throughout without recalibrating the model. This model suggests that comparing marks may overestimate or underestimate what pupils have learned.
+
+Who gains most from a lesson is a separate question from who takes it. In a study of Grade 8 pupils in central China, estimated gains in mathematics and science were smaller at higher score quantiles. The pattern for English followed an inverted U. A pupil’s position in the distribution of observed marks need not correspond to her rank in starting ability. The study suggested three ways to vary the gains in the simulation. In all three, I hold each senior high pupil’s purchases of term and holiday lessons fixed and keep the mean gain among recipients constant. I vary only the distribution of gains (Hu, Yuan \& Wang, 2019, Grade 8 study abstract).
+
+\tabtitle{Table 2a(i).}{Who gains from ordinary senior-high tutoring? Medians across 342 baseline settings.}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{112.67pt}P{75.11pt}P{75.11pt}P{75.11pt}P{79.29pt}@{}}
+\toprule
+\thd{Who gains most?} & \thd{Assigned gain (SD)} & \thd{Adjusted coefficient (SD)} & \thd{Zero or negative, of 342} & \thd{40/40 gap (points)} \\ \midrule\endhead
+\bottomrule\endfoot
+Stronger starters & 0.066 & {\sym −}0.0044 & 180 & 25.72 \\[3pt]
+Equal per exposure & 0.066 & {\sym −}0.0042 & 179 & 25.59 \\[3pt]
+Weaker starters & 0.066 & {\sym −}0.0029 & 178 & 25.18 \\[3pt]
+\end{longtable}\endgroup
+
+I then let an earlier class score influence purchases before the examination and varied who gained at both stages. The rich–poor 40/40 gap is 24.43 points, with remedial buying and larger gains for weaker pupils, and 182 adjusted coefficients are zero or negative. Of every 100 able local children from the poorest tenth of families, about 46 finish in the top tenth, compared with 89 from the richest tenth. A rule selecting pupils based on their potential benefit can reverse the bias, as shown by the 297-setting comparison (Menefee, 2026b, F15).
+
+\subhead{5.1.2 Before the zhongkao: which purchasing rules fit the survey?}
+
+I specify the purchasing rules for senior high tutoring in the model, whereas national survey data show who buys lessons before senior high (Menefee, 2026b, F14 and F14r). In CFPS 2022, 22.5\% of pupils aged 12 to 15 in the two highest class-rank categories purchased academic tutoring, compared with 22.6\% in the middle two and 12.2\% in the lowest category. In the baseline model, wealth alone determines demand for lessons before the exam. Once I control for wealth, the regression recovers almost all the gain I assigned to those lessons (median bias across the values tested, −0.002 to −0.010 SD). Pupils who gain more marks from lessons tend to move higher up the class ranking. When wealth alone determines purchases, the model fits the CFPS data less well as the gain increases. I calculate the difference in participation between the top and middle groups and between the middle and bottom groups for both the survey and the simulation. The smaller the loss, the closer the simulated differences come to those in the survey. The fit loss increases from approximately 2.5 at zero gain to 7 at 0.3 SD, and further to 39 and 62 at 1.0 and 1.5 SD, respectively. At every pre-exam gain tested, the coefficient for senior high tutoring falls below the assigned gain in at least 99.4\% of settings.
+
+In another exercise, I let purchases depend on prior attainment while holding expected participation constant (Menefee, 2026b, F14r). Actual participation rates differ by no more than 0.76 percentage points across purchasing rules. A family deciding whether to buy lessons can look at a child’s earlier marks. The family can hardly anticipate her luck on the day of the zhongkao. I therefore give more weight to runs in which the random component of her earlier mark is independent of her luck that day. Under the alternative assumption that the earlier mark already incorporates the pupil’s luck on examination day, Figure 3 displays all six gains. Under this assumption, the closest fit to national participation by class rank gives a median loss of 0.68 when tutoring yields no gain and the lowest performers buy fewer lessons. Restricting the comparison to rules where purchase probability rises or falls linearly with class rank gives minimum losses of 2.46 at zero gain and 3.09 at 0.60 SD. In 42\% of settings, the model fits at least as well at 0.60 SD as at zero. Among the twelve rules, those that make the weakest pupils less likely to buy lessons fit best at zero gain in 337 settings.
+
+When I make the random component of the earlier mark independent of examination-day luck, the loss at 0.60 SD rises only from 3.09 to 3.11 and the regression shortfall falls from 0.43 to 0.42 SD. The loss increases from 4.75 to 6.35 at 1.00 SD. At the larger gain, the results depend more on what I assume parents could have anticipated when they bought the lessons.
+
+Under the best linear rule, the adjusted coefficient falls short by 0.147 SD with a gain of 0.15 SD. Where remedial purchases allow larger gains to fit the rank data, the median shortfall reaches 0.43 SD at 0.60 SD and 0.64–0.68 SD at 1.00–1.50 SD (Figure 3, panel B). At 1.00 SD, the strongest remedial rule allowed gives the best fit in 71\% of settings.
+
+\chart{c3}{Figure 3.}{Fit to national class-rank data and bias of the standard regression under three pre-examination purchasing rules. Panel A: class-rank fit loss against national CFPS 2022 (log scale; lower is better). Panel B: mean gain among recipients minus the regression estimate. The dotted line shows a shortfall equal to the base gain. Individual gains vary with starting ability. Rules: wealth-only purchasing (baseline rule), the best linear rule with remedial buying allowed, and the best of three bottom-suppression strengths (weakest pupils buy less). Lines show medians across the 342 settings; bands show interquartile ranges. Source: Menefee (2026b, F14r). The calculation assumes families know how the pupil would have done without tutoring, including her luck on examination day.}
+
+\subhead{5.1.3 Does the choice of reference group matter?}
+
+How much does the fit change when pupils are grouped by grade rank instead of class rank? After inspecting the results, I chose 5.991 as a descriptive threshold, the 95th percentile of a chi-squared distribution with two degrees of freedom. If survey sampling were the sole source of error, this comparison would be pertinent for a single rule in one setting. I allowed any one of twelve rules to qualify. The calculation does not account for simulation noise, uncertainty regarding the numbers in each rank group, or differences between Guangzhou and the national sample.
+
+\tabtitle{Table 2b.}{Fit to CFPS 2022 by academic reference group (342 settings).}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{160.32pt}P{129.99pt}P{142.99pt}@{}}
+\toprule
+\thd{Assigned gain (SD)} & \thd{Class rank} & \thd{Grade rank} \\ \midrule\endhead
+\bottomrule\endfoot
+0 & 342 & 342 \\[3pt]
+0.15 & 342 & 342 \\[3pt]
+0.30 & 342 & 302 \\[3pt]
+0.60 & 290 & 237 \\[3pt]
+1.00 & 210 & 22 \\[3pt]
+1.50 & 1 & 0 \\[3pt]
+At 0.60 SD, fit at least as good as at zero & 30 & 137 \\[3pt]
+\end{longtable}\endgroup
+
+The first six rows count settings where the lowest loss among twelve purchasing rules falls below 5.991. The final row compares the lowest loss at 0.60 SD with the lowest loss at zero for each setting. The best-fitting rule can change with the effect size. The source is Menefee (2026b), Table F14s.
+
+Using class rank, 290 settings (85\%) meet the threshold at 0.60 SD, but only 30 (9\%) fit at least as well as they do under their own best rule with zero gain. The respective counts using grade rank are 237 and 137. The criteria answer different questions because a setting can fit poorly at both zero and a positive gain yet still fit better at the positive gain.
+
+\chart{c4}{Figure 4.}{Settings meeting the same descriptive loss threshold under each reference group. The lines join the six tested gains. At 1.00 SD the counts are 210 for class rank and 22 for grade rank.}
+
+A pupil near the bottom of a high-achieving class could rank near the middle of her grade. Her parents may judge her progress by how well she does compared with her classmates. Grouping pupils by attainment can narrow the range of scores within each class, so the same purchases may fall into quite different categories when pupils are ranked by grade. When her parents decided whether to pay for lessons, which of these ranks would they have known? Around 15–16\% of respondents say their school does not publish class ranks, while 26–29\% say it does not publish grade ranks. Where both ranks are available, we could ask parents which they had seen before deciding and compare purchases by both measures for the same children.
+
+\subhead{5.2 How much does tutoring contribute to the placement gap?}
+
+What proportion of local pupils who begin in the top tenth of ability also end up in the top tenth? For each setting, I compared these proportions for the richest and poorest 40\% of families. The median gap was 25.7 percentage points. I turn six mechanisms on and off in the model (the home, neighborhood teachers, commercial tutoring, boarding, kindergarten and alternative admission routes). Shapley values average the contribution of each factor to the gap across combinations of the other five. The six mechanisms account for 23.71 points of the mean difference of 25.73 points, with background terms accounting for the remaining 2.02 (Menefee, 2026b, F1).
+
+Commercial tutoring ranks fourth, contributing an average of 2.17 percentage points (9.1\% of the gap explained by the six mechanisms, or 8.4\% of the full gap, Note 2). The home contribution amounts to 14.35 points (60.5\%). Turning off the home contribution removes early inputs at home and the later help linked to them. When I retain only settings that match the association between family background and zhongkao marks reported in an Anhui study, ordinary tutoring accounts for 10.9\% of the six mechanisms’ combined contribution and the home for 58.5\%. If the same pupils buy senior high tutoring but those with lower starting ranks gain more, tutoring’s mean contribution falls from 2.17 to 1.51 points (6.5\% of the six-mechanism contrast). A substantial skill gap between richer and poorer pupils is already visible at age 15 (Figure 5), though scores at each age use different standard deviation units. Menefee (2026a, Section 5.4) discusses how this ranking depends on assumptions about the home.
+
+\chart{c5}{Figure 5.}{Richer-minus-poorer skill gap among able local pupils by channel, comparing age 15 (zhongkao, in standard deviations) and age 18 (gaokao, before examination-day luck), with an age-15 counterfactual removing the 2021 commercial tutoring restriction. Points show medians across the 342 calibrated settings; lines show 5th–95th percentile ranges.}
+
+Among able local children at the bottom of the wealth distribution, removing gains from ordinary pre-exam, term-time and holiday lessons while retaining full-time preparation raises selective placement by a paired median of +1.56 percentage points (5th to 95th percentiles, −4.47 to +7.96, with separate medians of 44.3\% and 45.3\%). This reduces the 44.5-point gap between the richest and poorest tenths by 2.8 points. Removing early home advantage and the later support linked to it raises the poorest group’s placement rate to 62.1\% (+17.77 points) and narrows the gap by 23.9 points. Even when tutoring for richer families is three or seven times as effective per unit as tutoring for poorer families, removing tutoring alone narrows the 40/40 gap by 3.3 and 3.9 points respectively, up from 1.59 points (within-setting proportional reductions of 11.3\% and 13.9\%). By comparison, removing the home contribution narrows the gap by 13.6 points.
+
+With a fixed number of selective places, much of the extra tutoring wealthy families buy puts their children in competition with one another near the cut-off. The extent to which tutoring explains differences between rich and poor families depends on how one defines tutoring. I count only instruction that families buy outside the household. I count what parents teach their children as part of the home contribution, alongside early language exposure, study habits, material conditions and knowledge of admission rules. Including parental teaching alongside purchased lessons would raise the share attributed to supplementary instruction considerably above 9.1\%.
+
+How much can I increase tutoring’s contribution relative to the home while still meeting the Chinese benchmarks? I doubled the upper bounds on tutoring gains to 0.30 SD before the zhongkao and 0.20 SD afterwards (ranges which overlap the experimental evidence of Nickow et al., 2024). Of the 342 settings, 319 continued to pass the screens. The share of settings in which tutoring contributed more than the home increased from 3.8\% to 9.4\%. In a separate experiment I compared commercial tutoring with support at home, leaving all the other mechanisms in operation (Menefee, 2026b, Section F8). The six-way Shapley calculation averages each contribution over different combinations of those mechanisms.
+
+With the home coefficient set to 0.15, tutoring gains doubled and early home and tutoring gains fading at the same rate, 220 of the 342 settings still pass the screens. Tutoring accounts for more of the gap than the home in 5 of these settings (2.3\%). When I lower the home coefficient to 0.05 and retain the other two assumptions, 198 settings fail to reproduce the required association between wealth and marks at age 15. Commercial tutoring contributes more than the home in 73 (50.7\%) of the 144 settings that pass. In settings that pass, the stronger relationship between starting ability and wealth accounts for the wealth-score gradient at age 15. This account of educational advantage is consistent with the cross-sectional evidence.
+
+With small home inputs and doubled tutoring gains, those 144 settings still pass the screens. Section 5.1.1 considers a different question, whether assigning early wealth advantage to starting ability changes the regression shortfall.
+
+How large would the gains from tutoring need to be for it to rank higher? I vary the pre-examination gain from zero to 1.5 SD, assigning the same value to all 342 settings at each step and keeping the purchasers fixed (Menefee, 2026b, F14). Across the baseline range (zero to 0.15 SD), the median paired change in the 40/40 gap relative to each setting’s original effect stays below one point in magnitude (−0.6 to +0.8), with a median gap of 25.1 at zero gain and 26.1 at 0.15 SD. The paired median change in the gap at 0.3 SD, close to the experimental pooled estimate of 0.288 SD (Nickow et al., 2024), is approximately +2 points, whereas at 0.6 to 1.5 SD, it ranges from +4 to +6 points.
+
+The median share of the six-mechanism gap (all on minus all off) explained by tutoring is 5\% at zero pre-exam gain, 17\% at 0.3 SD, and 36\% at 1.5 SD. At about 0.3 SD, tutoring contributes more than neighborhood teachers in half the settings. Tutoring contributes more than the home in 14\% of settings at 0.3 SD and 42\% at 1.5 SD. I keep the same settings when increasing the effect, without reapplying the wealth screen. Section 5.1.2 examines whether these results fit the national rank data.
+
+\subhead{5.3 Double Reduction, weekday boarding, and institutional interactions}
+
+The model enables poorer families to adhere more strictly to the 2021 restriction, potentially widening the income gradient in tutoring. The national survey of pupils aged 12 to 15 tells a different story. The ratio of tutoring rates in the top and bottom income quarters fell from 2.40 in 2020 to 2.16 in 2022 (standard errors around 0.5). In the model the ban raises the median ratio from 2.7 to 3.9 (Menefee, 2026b, F14). Despite fairly wide errors and its national scope, the before-and-after comparison suggests that assuming stricter compliance among poorer families may overstate differences in compliance.
+
+I model only the compulsory-stage restriction on commercial tutoring, leaving the other Double Reduction provisions on homework and after-school services outside the comparison. The median paired change in the placement gap across 342 settings is +0.001 percentage points (mean −0.004, with 5th–95th percentiles ranging from −2.36 to +2.70, as detailed in Table 3). Repeating the first 64 retained settings with nine fresh cohorts each gives a median Monte Carlo standard error of 0.403 points for the paired gap contrast (Menefee, 2026b, Section E). This gives an indication of the precision of the mean change within a setting. Uncertainty about the median across all 342 settings remains a distinct issue.
+
+\tabtitle{Table 3.}{Double Reduction, weekday boarding, and boarding-channel counterfactuals across the 342 calibrated settings (paired within-setting changes in the 40/40 able-pupil placement gap).}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{131.84pt}P{89.31pt}P{97.82pt}P{106.33pt}@{}}
+\toprule
+\thd{Counterfactual contrast} & \thd{Median change (pp)} & \thd{Mean change (pp)} & \thd{5th–95th percentile range} \\ \midrule\endhead
+\bottomrule\endfoot
+Double Reduction effect with boarding ON (base minus no-ban) & +0.001 & {\sym −}0.004 & {\sym −}2.36 to +2.70 \\[3pt]
+Double Reduction effect with boarding OFF (all-day minus all-day no-ban) & +0.069 & +0.038 & {\sym −}2.37 to +2.55 \\[3pt]
+Double Reduction × boarding interaction & {\sym −}0.046 & {\sym −}0.041 & {\sym −}1.06 to +1.12 \\[3pt]
+Uniform restriction compared with no restriction (BAN\_\allowbreak{}GRAD = 0 vs. no-ban) & {\sym −}0.068 & {\sym −}0.203 & {\sym −}2.70 to +2.32 \\[3pt]
+Wealth-graded restriction compared with a uniform restriction (base vs. BAN\_\allowbreak{}GRAD = 0) & +0.079 & +0.199 & {\sym −}1.26 to +1.66 \\[3pt]
+No score gain from pre-zhongkao tutoring & {\sym −}0.622 & {\sym −}0.707 & {\sym −}3.59 to +2.44 \\[3pt]
+Removing senior-high boarding completely (everyone a day pupil) & +1.010 & +1.340 & {\sym −}0.09 to +3.82 \\[3pt]
+Day-pupil term-time tutoring access only (weekday home help unchanged) & +0.37 & +0.47 & {\sym −}0.27 to +1.68 \\[3pt]
+Day-pupil weekday home support only (term-time access rule held fixed) & +0.43 & +0.86 & {\sym −}0.04 to +3.15 \\[3pt]
+\end{longtable}\endgroup
+
+\detail{Note: Positive values mean the richer-minus-poorer placement gap widens; negative values mean it narrows. Per-setting channel interaction has median 0.00 pp (mean +0.007 pp). Source: Menefee (2026b), Tables F2 and F7. Changing home support can alter ranks and hence purchases even when the tutoring access rule is fixed.}
+
+Before entering senior high, pupils are subject to a tutoring restriction. Weekday boarding starts upon entry to senior high. How much does the subsequent move into a dormitory change the estimated effect of the earlier restriction on the placement gap? I calculated the effect for each cohort first with weekday boarding and then without it. The median paired difference (with boarding minus without) was −0.046 percentage points. Even eliminating all gains from pre-zhongkao tutoring narrows the placement gap among able pupils by just 0.62 percentage points. The gap narrows by 0.20 points on average with uniform compliance. The gap widens by 0.20 points when poorer families adhere more strictly. On average, the two changes largely cancelled each other out. Since richer families were initially more likely to buy lessons, changing who complies can also change the number of children who take lessons. I would have to hold expected participation constant under both rules to isolate the change in who takes them.
+
+Pang, Xue and Xiao found that lower- and middle-status families reported less participation in academic tutoring and lower spending after Double Reduction. The high-status estimate was indistinguishable from zero. These observations provide a check on changes in purchases. They cannot tell us which families evaded the rules or establish the numerical compliance gradient I use here (Pang, Xue \& Xiao, 2025).
+
+The median outcome indicates a slight advantage for disadvantaged students when assigned randomly to boarding, although a minor reversal remains within the range of possible results. Assigning all academic pupils to day attendance widens the 40/40 gap by a paired median of +1.01 percentage points (mean +1.34, range −0.09 to +3.82). Restoring access to tutoring alone to day-pupil levels gives a median change of +0.37 points (−0.27 to +1.68), while restoring home support alone gives +0.43 (−0.04 to +3.15). The results leave open which of the two channels matters more.
+
+The median take-up of any senior high tutoring in the retained settings is 34.1\%, with 15.3\% participating during the term and 22.7\% during the holidays. Day pupils make up 15.4\% of the academic cohort but account for 29.7\% of term-time tutoring. Lowering boarding from 84.6\% to the national and urban CFPS benchmarks (79.2\%, 71.0\% and 67.4\%, spanning Guangzhou’s likely occupancy of 72\% to 74\%) widens the median gap by at most +0.21 percentage points (Menefee, 2026b, Table F7b). At the lowest urban CFPS boarding share (56.5\%), the gap widens by a paired median of 0.38 points. By comparison, excluding the art and Hong Kong/Macau/Taiwan routes increases the placement rate of able poorer pupils by 3.0 percentage points.
+
+I draw each child’s boarding status at a probability set outside the model. The 73\% occupancy scenario and the 84.6\% bed-capacity proxy fail to reveal when day pupils depart the campus or what boarders do during weekends. Neither tells us whether pupils have access to tutoring. Guangzhou requires schools to plan how to allocate beds when applications exceed capacity. Shenzhen publishes separate thresholds for day pupils and boarders, and interviews at two local schools describe day pupils staying for supervised evening study. I assume that day pupils take term-time tutoring at three times the rate of boarders. The sources are the Guangzhou Admissions Office (2026f, item 14), the Shenzhen Education Bureau (2025) and Yao (2025, school interviews).
+
+\subhead{5.4 How closely do the simulated participation rates match national surveys?}
+
+I check the model against national CFPS aggregates that I did not use for calibration (Menefee, 2026b, F14). Under the ban, the median pre-examination tutoring rate is 23.1\% (nationally 22.4\%, SE 2.1, in CFPS 2022), with 58\% of settings within two standard errors of the national rate. Without the restriction, the median is 33.7\% against a national rate of 25.1\% in 2020 (pre-examination tutoring only among 12- to 15-year-olds), with 28\% of settings within two standard errors. Among academic pupils, 34.1\% take some senior high tutoring in the model (34.2\% without the ban), compared with 35.3\% in 2022 and 33.6\% in 2020. In the model, the figures combine both term and holiday tutoring, as the survey question does not specify a reference period. Counting term-time tutoring alone gives a much lower rate (15\% against 35\%).
+
+The model reproduces income and wealth gradients less closely. The median simulated take-up ratio for the top and bottom quartiles is 3.9 under the ban, compared to 2.2 in 2022 (24\% of settings within two standard errors). In the median setting, the academic-track entry gradient is about 3.5 times the 2022 national figure (2.8 to 4.1 times across the middle 90\% of settings), and no setting comes within two standard errors of the national figure. The survey covers current enrollment nationwide, whereas the model measures first admission among Guangzhou locals. Guangzhou may have a steeper gradient, or the model may exaggerate sorting at the first gate. The simulated wealth gap in senior high tutoring (+0.21) is close to the national 2020 figure of +0.11 (86\% of settings within two standard errors) but larger than the national 2022 gap of +0.02 (28\%). For the urban subsample comparison, I rank families by household net wealth. The model gives an academic-track gap of 0.705, compared with 0.516 in 2020 (SE 0.273) and 0.414 in 2022 (SE 0.307). All 342 settings lie within two standard errors of these less precise urban estimates (Menefee, 2026b, F14f).
+
+\subhead{5.5 Reconstructing Yang’s 2020 participation estimate}
+
+In his model of intergenerational mobility, Yang (2026) groups family background effects into a single term, a precedent for the approach here. His national survey estimates of tutoring participation, reported separately, bear on my choice of demand assumptions.
+
+From the CFPS, Yang (2026) estimates that nationally 67.8\% of children aged 12 to 18 took tutoring in 2020 before the ban and 37.5\% in 2022 after it. Yang reports a gap of 26.5 percentage points between income groups. Even counting children aged 12 to 18 who took lessons at either stage, I found that only 45.9\% took lessons before the ban in the baseline simulation. I then shifted and narrowed the ranges for participation before the zhongkao and for the effect of the restriction, widened the range for the slope relating purchases to wealth and allowed a band around each of Yang’s estimates (Menefee, 2026b, Section F5). Applying these requirements alongside the four original screens left 97 qualifying settings (Calibration A). When I dropped the screen on the ratio of pre-examination participation in the richest quarter of families to that in the poorest, 317 settings qualified (Calibration B). In the baseline, commercial tutoring's mean Shapley contribution was +2.17 percentage points, +2.32 in Calibration A, and +2.42 in Calibration B. Correspondingly, the figures for boarding were −0.67, −0.73, and −0.70 points. Home support before age 15 still contributed the most (+14.73 and +14.71 points). Linked records on the children would still be needed to find out whether the contributions rank in this order in Guangzhou.
+
+I first harmonized the survey questions on classes and spending for 12- to 18-year-olds in households with positive income. The weighted shares came to 28.9\% in 2016 (SE 1.4 points), 35.5\% in 2020 (SE 2.5) and 39.7\% in 2022 (SE 2.1). Yang reported the following figures: 26.5\%, 67.8\%, and 37.5\%. For 2020, I can trace the difference further by following the item mapping in his supplement.
+
+\tabtitle{Table 3a.}{National tutoring participation, ages 12–18, under survey constructions with different denominators.}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{259.98pt}P{86.66pt}P{86.66pt}@{}}
+\toprule
+\thd{Construction} & \thd{2020} & \thd{2022} \\ \midrule\endhead
+\bottomrule\endfoot
+Yang (2026), published & 67.8\% & 37.5\% \\[3pt]
+Harmonised, reported class or reported spending (weighted) & 35.5\% & 39.7\% \\[3pt]
+Harmonised, residual spending allowed, missing indicator counted as zero (weighted) & 70.0\% & 36.6\% \\[3pt]
+Harmonised sensitivity, also dropping non-attenders with missing spending (weighted) & 83.5\% & 40.2\% \\[3pt]
+Author’s item mapping, residual spending allowed (unweighted) & 67.84\% & 38.24\% \\[3pt]
+Same mapped records, reported class or reported spending (unweighted) & 35.69\% & 37.75\% \\[3pt]
+\end{longtable}\endgroup
+
+I reproduced Yang’s 67.8\% for 2020 to the published precision. The class questions mapped in his submitted files come from the child-proxy items. After the merge, the indicator is defined for only 10.4\% of those who meet the 2020 age and income criteria. This group of children is disproportionately young. In 2020, the survey skipped the tutoring expenditure question for children who reported taking no classes. When that item is missing, Yang’s rule allows total education spending minus school spending to be counted as tutoring. Counting reported classes or reported spending on tutoring in the same mapped records gives 35.7\%. Counting the residual raises the estimate to 67.8\%. Skipping the question leaves us unable to tell what the family bought.
+
+In 2022, the mapped rule yielded 38.2\% when the question was asked more widely, compared to the published 37.5\%. These fields yield a defined indicator for only 9.0\% of the eligible sample. The plotting file has a stored series, leaving the source of the remaining difference unclear. The estimates in Table 3a depend on the children who supply answers, on weighting, and on whether residual expenditure counts as tutoring. I retain the published 67.8\% as an external stress test for Guangzhou. The decline between Yang’s two figures alone cannot establish how many families stopped buying lessons after the policy.
+
+Yang asks whether the welfare cost of restricting tutoring depends on how much of the skill pupils acquire lasts. The paper and the code differ on one part of this calculation. The inheritance shock specified in Equation (2) follows a normal distribution. In the released calibration and policy simulations, the shock follows a Student t distribution with five degrees of freedom, and the code imposes a floor on inherited human capital. Yang’s calibration code sets the participation target at 0.678. The released R target function also pools 2018 and 2020, whereas Appendix D.3.1 describes a 2020 target. Anyone trying to reproduce the benchmark needs to account for these details. Recalibrating his model would be needed to assess their effect on the size of the welfare loss or the ranking of policies. I report no such recalibration here (Yang, 2026, equation 2 and Appendix D, Yang, supplementary code).
+
+I held the input participation rates for term and holiday tutoring constant in a simplified version of the model. The settings that passed the screens in the simplified and full models then overlapped much less (Menefee, 2026b, F12). Changing what pupils learned once they had bought the lessons had remarkably little effect on the number of zero or negative estimates. In each of five comparisons, I shifted gains between term and holiday lessons while keeping the mean gain among recipients fixed, and the tutoring coefficient was zero or negative in 180 settings (Menefee, 2026b, F11). A survey would have to establish who took lessons at each time of year and what the children would otherwise have done with those hours.
+
+\heading{6. Discussion: Timescapes, the Managed Boarding Week, and Comparative Implications}
+
+Of the dimensions in Bray’s (2024) timescapes, the model captures only a narrow part of clock and calendar time (five nights of weekday boarding limit access to commercial tutors and parental supervision). I leave out curricular time and mental-concentration time. Bray (2024, p. 897) observes that tutoring ahead of the school curriculum can lead to boredom and 'waiting time' in regular classes, while excessive tutoring hours can cause fatigue. The baseline model allows only nonnegative gains from ordinary commercial tutoring and leaves out fatigue, lost sleep and disengagement in class. At our boarding school, pupils follow a tightly managed week without phones, yet shadow education "silently consumes more" (Bray, 2024, p. 900) of their time during holidays and weekends. The share of the attainment gap due to tutoring says little about its costs to pupils and families in rest, autonomy and time together.
+
+In this model, holiday purchases are independent of weekday access. The model does not tell us how families might spend what they would otherwise have paid for weekday lessons. Making all academic pupils day pupils widens the placement gap by a paired median of 1.01 percentage points, while restoring only day-pupil access to term-time tutoring widens it by 0.37. Part of the first change reflects the support pupils could receive at home on weekdays. If wealthier parents use the money saved by boarding to pay for holiday intensive courses, the model might overestimate how much boarding narrows the gap. Following the same families through the year would help us measure this substitution.
+
+I have seen pupils leave my school in Guangzhou at lunchtime, though I teach mostly in the mornings and rarely see when they finally go home. Knowing where children spend the night provides little insight into whether they attend evening study. A parent might rent a nearby flat to accompany their child (peidu, {\chinesefont 陪读}) in order to share meals and discuss the day. With phones restricted on campus, the chance to spend time together could be reason enough to rent the flat. I would like to ask parents why they moved and how their families spend the evenings after the move.
+
+Imagine a child arriving home at 18:30. If she spends half an hour eating, another half hour getting to and from the tutor and ninety minutes in the lesson, she finishes at 21:00. How much school homework does she still have to do? A tutor who helps her with school assignments takes up a different part of her evening from one who sets her additional exercises.
+
+What could she have learned during those ninety minutes in school? In the classrooms I know, pupils work alongside one another under supervision with few electronic distractions and can ask their classmates for help. How readily can students get help from subject teachers when they are stuck, and how closely do teachers follow up unfinished homework across different class bands? Pupils pay no separate tutoring fee for help at school. The additional benefit she gains from the private lesson depends partly on the help available at school.
+
+One week, while teaching my Senior 1 classes about using AI in mathematics, I showed them a photograph of a trigonometry assignment. Pupils across my classes recognized the assignment as their own homework. This suggests a simple comparison within the school. When pupils get stuck on the same homework problem, who helps them and how soon do they get feedback? Does anyone check later that the pupil has corrected the error?
+
+In the model, I assign a child a nonnegative gain for each period in which the family buys ordinary tutoring, once for term and once for holidays. For a given child, a single lesson adds as much as weekly lessons throughout that period. Adding this gain leaves all gains from school instruction intact. The net gain remains uncertain when a tutoring lesson replaces supervised study in school. Under these assumptions, varying the boarding rate in the simulation shows how the placement gap changes as the share of pupils who board changes.
+
+Suppose two children each take four hours of tutoring a week for eight weeks during the holidays, and one also takes two hours a week for forty weeks during the school year. A survey of annual tutoring participation counts each child once, although one received 32 hours and the other 112. In Guangzhou, how many of the additional hours fall in periods when a teacher or another pupil might have been available to help?
+
+How much a boarder learns from a paid hour of tutoring depends partly on which hour it replaces. Her parents might purchase faster feedback on the same homework that she would complete during supervised study in school. Or they might pay for holiday lessons when she would otherwise have little help. If pupils kept diaries of what they would otherwise have done and who could have helped them, we could better judge whether they received extra teaching or did the same work with another teacher.
+
+The estimates for the home (60.5\%) and commercial tutoring (9.1\%) depend on when children receive different forms of parental support over their lives and during the week. Table 4 distinguishes eight possible home contributions by when they occur and how much five-night weekday boarding might affect them. Some forms of family support may substitute quite closely for commercial tutoring.
+
+\tabtitle{Table 4.}{Temporal properties of household advantage and their intersection with Guangzhou's weekday boarding regime (conceptual typology, not separately estimated in the baseline model).}
+
+\begingroup\sffamily\fontsize{9}{10.6}\selectfont\color{body}
+\begin{longtable}{@{}P{160.32pt}P{129.99pt}P{142.99pt}@{}}
+\toprule
+\thd{Channel of household advantage} & \thd{Temporal property} & \thd{Likely interaction with five-night weekday boarding} \\ \midrule\endhead
+\bottomrule\endfoot
+1. Direct parental instruction and homework help & Continuous daily input & Interrupted on weekdays; may shift to weekends or peidu rentals \\[3pt]
+2. Early language environment and reading & Embodied early accumulation & Unaffected; travels inside the pupil across school transitions \\[3pt]
+3. Study habits and academic expectations & Formed early; intermittently reinforced & Partially reshaped by campus schedules and dorm peers \\[3pt]
+4. Physical study environment (quiet desk, books) & Continuous home condition & Partially substituted by school libraries, dorms, and evening halls \\[3pt]
+5. Nutrition, sleep, and household financial stress & Persistent background condition & Meals and lights-out standardized; family financial stress persists \\[3pt]
+6. Strategic knowledge of quotas and admissions & Spikes at ages 15 and 18 gates & Unaffected; exercised by parents at application windows \\[3pt]
+7. Parental social networks and tutor referrals & Activated at choice and crisis points & Unaffected; governs access to holiday tutors and alternative routes \\[3pt]
+8. Daily time allocation and phone restriction & Continuous weekday routine & Transferred from household supervision to school administration \\[3pt]
+\end{longtable}\endgroup
+
+\heading{7. Empirical Agenda: What Can Begin Inside One School}
+
+In his study of how states make their populations legible, Scott (1998) warns of the risk of giving undue weight to what we can easily count. Interviews with pupils, parents, teachers and tutors offer a quick way to see what a formal model leaves out (a conversation with one practitioner drew my attention to post-2021 holiday tutoring and full-time 'ghost seats'). The simulation suggests six questions that would be especially valuable to researchers studying tutoring and boarding.
+
+1. Tutoring decisions and mock examinations: Record when pupils start tutoring, their previous results and the grades their families expected them to achieve. Pupils who have fallen short of parental expectations for years may differ considerably from those whose marks have suddenly fallen. Repeated test scores could distinguish these groups, and surveys could ask parents directly what they expected instead of using the model’s proxy for unmet expectations, the gap between wealth and skill ranks. Researchers could then use the timing of purchases to test the demand rule. Asking families what benefits they expected and recording pupils’ prior progress and the type of tutoring sought would also help researchers investigate whether those who stood to gain most were more likely to buy lessons, something purchase timing alone cannot establish.
+
+2. Annual tutoring hours: For school nights, weekends, and each holiday, document the number of weeks pupils attend courses and the hours per week during those weeks. Report participation rates and annual hours both per recipient and per pupil in the grade. Include pupils who remain enrolled while attending private courses during school hours, and count these hours of ‘poached time’ (Bray, 2024) separately. This comparison would help show how far holiday lessons substitute for term-time tuition.
+
+3. Residence and departure times: Record nights spent on campus, lunchtime leave, evening study attendance, and final departure time for each day. Ask families who rent near the school when they moved and why. Comparing access to tutoring on otherwise similar days could help test whether boarders are one-third as likely as day pupils to take lessons during term.
+
+4. What a lesson replaces: For the most recent lesson with a paid tutor, ask pupils what they would have been doing in its absence and whether the tutor assisted them with their school assignments. Across the class bands, compare the availability of subject teachers and peers during supervised study time. A diary pupils kept before starting tutoring and for several weeks afterwards could help check their account. Does the model overstate the extra gain from a paid lesson by retaining the full contribution of schooling?
+
+5. Returns by tutoring format. Alongside successive marks, record the subject, group size and hours of tutoring each pupil receives. To assess how much pupils gained from tutoring in each period, we would need to know how well they had done beforehand and why they enrolled.
+
+6. Compliance across income groups. Repeated surveys using comparable measures before and after 2021 could test the assumed compliance gradient (Table 3). Asking about spending on informal tutoring and changes in access during the pandemic would bring both into the comparison.
+
+The first four studies could begin at one senior high school in Guangzhou. With ethical approval and safeguards for pupils’ privacy, researchers could link administrative records of zhongkao results, class bands, mock examinations and boarding status (distinguishing full boarders, commuters and peidu families) with coded questionnaire responses on time use and holiday tutoring and eventual gaokao results. These data would help narrow the range of plausible assumptions about selection by rank, substitution of holiday lessons and access to help for boarders. One campus cannot establish prevalence across the city, and estimating the causal effect of boarding would require accounting for how pupils select into it. It could, however, test assumptions about the instruction pupils can access and when families buy lessons. With the archived model, sweeps and public Explorer, comparative studies could substitute institutional rules from Seoul, Hong Kong or Cambodia to examine how these timescapes shape shadow education.
+
+\heading{8. Conclusion}
+
+My first question to my pupils was what they did at weekends. I would now ask them to walk me through the past school year, beginning with their examination results before their first tutoring session. Children who began tutoring after a particularly poor examination result might still lag behind their classmates many months later. In the simulation, we know how much each of these pupils gained by assumption. At school, we would need a record of earlier results to tell whether a recent setback preceded the purchase. A researcher visiting the school at year’s end sees only where the pupils finished.
+
+An October survey of boarders might miss a whole summer of intensive tutoring. Following the same boarders and day pupils into the next holidays might reveal how much of the tutoring apparently displaced by supervised study at school had simply been postponed. Linking their successive mock examination marks to the dates they began tutoring would also let us examine the purchasing assumptions to which the estimates in Table 2 were so sensitive. If pupils who are doing poorly are more likely to seek help, then the national figures on class rank are consistent with fairly large gains. They may have learned much that a regression fails to capture. The procedure may overestimate the gain if those who stand to learn most are the most likely to take lessons. A small coefficient is therefore compatible with either a small gain or a larger one obscured by the way pupils came to take lessons. The simulation leaves open which children in Guangzhou actually seek help and when.
+
+\heading{Notes}
+
+\detail{Note 1: In each counterfactual or regression ablation the same synthetic cohort seeds are used across paired arms. This controls the starting cohort, though the size of the contrast can vary across fresh cohorts. For verification (151,000-pupil cohorts and Guangzhou's 216 real campuses), see Menefee (2026b), Section E.}
+
+\detail{Note 2: Except where indicated, the figures are medians and 5th–95th percentile ranges for the 342 retained settings. The exact additive Shapley contributions of six mechanisms are given as means, for which the shares sum to 100.0\% of the 23.71-point explained gap before rounding (99.9\% when the displayed values are added). With medians the same ranking holds: home +14.39 pp, neighborhood teachers +4.27 pp, alternative routes +2.26 pp, commercial tutoring +2.04 pp, kindergarten +0.59 pp and boarding {\sym −}0.50 pp (Menefee, 2026b, Table F1).}
+
+\detail{Note 3: This comparison uses a separate model with 297 qualifying settings. I report its results separately from the main 342 settings. Source: research/\allowbreak{}guangzhou-v2/\allowbreak{}battery/\allowbreak{}paperc\_\allowbreak{}takeup.\allowbreak{}py and results/\allowbreak{}paperc\_\allowbreak{}takeup.\allowbreak{}csv in the Atlas Worlds repository, branch claude/\allowbreak{}guangzhou-v2 (13 December 2026). TAKEUP\_\allowbreak{}GAIN takes values {\sym −}1, {\sym −}0.5, 0, 0.5 and 1 and multiplies term and holiday purchase probabilities by 1 + g(2r {\sym −} 1), where r ranks the tutoring-gain multiplier among academic pupils. The comparison is between the adjusted OLS coefficient and the exact mean post-gate gain among tutored academic pupils in gaokao standard-deviation units. For g = 0, 0.5 and 1, median participation is 33.4\%, 32.1\% and 29.1\%; the median coefficients are {\sym −}0.010, 0.130 and 0.320 SD and the median recipient gains are 0.061, 0.066 and 0.074 SD. Both participation and recipient composition change. These scenarios demonstrate sensitivity within the 297-setting model; they do not establish empirical compatibility of each variant. Reproduction files: \url{https://github.com/TreyModels/atlas-worlds/tree/claude/guangzhou-v2/research/guangzhou-v2/battery}}
+
+\clearpage\heading{References}
+
+\refitem{Baker, D. P., Akiba, M., LeTendre, G. K., \& Wiseman, A. W. (2001). Worldwide shadow education: Outside-school learning, institutional quality of schooling, and cross-national mathematics achievement. Educational Evaluation and Policy Analysis, 23(1), 1–17. \url{https://doi.org/10.3102/01623737023001001}}
+
+\refitem{Behaghel, L., de Chaisemartin, C., \& Gurgand, M. (2017). Ready for boarding? The effects of a boarding school for disadvantaged students. American Economic Journal: Applied Economics, 9(1), 140–164. \url{https://doi.org/10.1257/app.20150090}}
+
+\refitem{Box, G. E. P. (1976). Science and statistics. Journal of the American Statistical Association, 71(356), 791–799. \url{https://doi.org/10.1080/01621459.1976.10480949}}
+
+\refitem{Bray, M. (1999a). The shadow education system: Private tutoring and its implications for planners. Fundamentals of Educational Planning No. 61. UNESCO International Institute for Educational Planning.}
+
+\refitem{Bray, M. (2014). The impact of shadow education on student academic achievement: Why the research is inconclusive and what can be done about it. Asia Pacific Education Review, 15(3), 381–389. \url{https://doi.org/10.1007/s12564-014-9326-9}}
+
+\refitem{Bray, M. (2017). Schooling and its supplements: Changing global patterns and implications for comparative education. Comparative Education Review, 61(3), 469–491. \url{https://doi.org/10.1086/692709}}
+
+\refitem{Bray, M. (2024). Timescapes of shadow education: Patterns and forces in the temporal features of private supplementary tutoring. Globalisation, Societies and Education, 22(5), 890–903. \url{https://doi.org/10.1080/14767724.2022.2143330}}
+
+\refitem{Bray, M., Kobakhidze, M. N., Liu, J., \& Zhang, W. (2016). The internal dynamics of privatised public education: Fee-charging supplementary tutoring provided by teachers in Cambodia. International Journal of Educational Development, 49, 291–299. \url{https://doi.org/10.1016/j.ijedudev.2016.04.003}}
+
+\refitem{Brehm, W. C., \& Silova, I. (2014). Hidden privatization of public education in Cambodia: Equity implications of private tutoring. Journal for Educational Research Online, 6(1), 94–116.}
+
+\refitem{Carr, D., \& Wang, L. C. (2018). The effect of after-school classes on private tuition, mental health and academic outcomes: Evidence from Korea. Sociology, 52(5), 877–897. \url{https://doi.org/10.1177/0038038516677219}}
+
+\refitem{Chan, C., \& Bray, M. (2014). Marketized private tutoring as a supplement to regular schooling: Liberal Studies and the shadow sector in Hong Kong secondary education. Journal of Curriculum Studies, 46(3), 361–388. \url{http://hdl.handle.net/10722/196809}}
+
+\refitem{Cunha, F., \& Heckman, J. J. (2007). The technology of skill formation. American Economic Review, 97(2), 31–47. \url{https://doi.org/10.1257/aer.97.2.31}}
+
+\refitem{Dai, C., \& Zhou, Y. (2025). Rank, peer achievement, and shadow education: Evidence from secondary school students in China. Economics of Education Review, 108, 102682. \url{https://doi.org/10.1016/j.econedurev.2025.102682}}
+
+\refitem{Dang, H.-A., \& Rogers, F. H. (2013). The decision to invest in child quality over quantity: Household size and household investment in education in Vietnam. Policy Research Working Paper 6487. World Bank. \url{https://doi.org/10.1596/1813-9450-6487}}
+
+\refitem{Gelman, A., \& Loken, E. (2014). The statistical crisis in science. American Scientist, 102(6), 460–465.}
+
+\refitem{General Office of the CPC Central Committee \& General Office of the State Council. (2021). Opinions on further reducing the burden of homework and off-campus training for students in compulsory education [{\han 关于进一步减轻义务教育阶段学生作业负担和校外培训负担的意见}]. Issued 24 July 2021. \url{https://www.gov.cn/zhengce/2021-07/24/content_5627132.htm}}
+
+\refitem{Guangzhou Admissions Office. (2026a, June 5). 2026{\han 年广州市中考志愿填报准时结束} [2026 zhongkao applications closed on time]. \url{https://gzzk.gz.gov.cn/zkzz/zkxx/zkzx/content/post_10844384.html}}
+
+\refitem{Guangzhou Admissions Office. (2026b, April 27). {\han 广州市招生考试委员会办公室关于做好}2026{\han 年普通高中名额分配招生工作的通知} [Notice on 2026 quota allocation]. \url{https://gzzk.gz.gov.cn/gkmlpt/content/10/10787/post_10787109.html}}
+
+\refitem{Guangzhou Admissions Office. (2026c, February 28). {\han 广州市招生考试委员会办公室关于做好}2026{\han 年广州市高中阶段学校考试招生报名工作的通知} [Notice on 2026 senior-high admission registration], Attachment 1 (application scope table), item 4. \url{https://gzzk.gz.gov.cn/gkmlpt/content/10/10705/mpost_10705165.html}}
+
+\refitem{Guangzhou Admissions Office. (2026e). 2026{\han 年广州市高中阶段学校招生报考指南} [2026 Guangzhou senior-high admissions guide]. \url{https://gzzk.gz.gov.cn/attachment/8/8027/8027351/10816553.pdf}}
+
+\refitem{Guangzhou Admissions Office. (2026f). 2026{\han 年广州市中考志愿填报问答} [Questions and answers on senior high preferences]. \href{https://gzzk.gz.gov.cn/gkmlpt/content/10/10811/post_10811628.html}{Full text}}
+
+\refitem{Guangzhou Development and Reform Commission, Guangzhou Education Bureau, Guangzhou Finance Bureau, \& Guangzhou Administration for Market Regulation. (2025, September 30). {\han 广州市发展和改革委员会等}4{\han 部门关于规范公办中小学及相关中等职业技术学校收费管理有关事项的通知} [Notice on regulation of fees at public schools and relevant secondary vocational schools] ({\han 穗发改规字〔}2025{\han 〕}9{\han 号}). \url{https://fgw.gz.gov.cn/gkmlpt/content/10/10497/post_10497500.html}}
+
+\refitem{Guangzhou Education Bureau. (2026b). {\han 广州市教育局关于印发}2025{\han 年广州教育工作总结和}2026{\han 年工作要点的通知} [2025 Guangzhou education work summary and 2026 work plan]. \url{https://jyj.gz.gov.cn/gk/zfxxgkml/qt/ghjh/content/post_10696105.html}}
+
+\refitem{Guo, Y., Chen, Q., Zhai, S., \& Pei, C. (2020). Does private tutoring improve student learning in China? Evidence from the China Education Panel Survey. Asia \& the Pacific Policy Studies, 7(3), 322–343. \url{https://doi.org/10.1002/app5.310}}
+
+\refitem{Hu, Y., Yuan, J., \& Wang, Y. (2019). {\han 课外补习对中学生不同学科学业成绩的异质性影响} [Conference abstract]. {\han 第五届全国教育实证研究论坛论文集} (p. 47). \href{https://feer.ecnu.edu.cn/_upload/article/files/d8/f9/9042edfb4d179a6d28e91dc92b60/4cf9b5ee-8a10-44e9-8363-627a9f06011b.pdf\#page=48}{Full text}}
+
+\refitem{Jacob, B. A., Lefgren, L., \& Sims, D. P. (2010). The persistence of teacher-induced learning. Journal of Human Resources, 45(4), 915–943. \url{https://doi.org/10.3368/jhr.45.4.915}}
+
+\refitem{Jiang, C., Kim, D.-H., Wang, C., \& Wang, J. (2019). Premises and challenges of high-stakes examinations: National Higher Education Entrance Examination mathematics test scores in China. Journal of Applied Educational and Policy Research, 4(1). \url{https://doi.org/10.55370/jaepr.v4i1.768}}
+
+\refitem{Kang, C., \& Park, Y. S. (2014, October 21). To whom does money matter? Distributional effects of private tutoring expenditures on student performance [Conference paper]. KDI Workshop on Human Capital Policy. \url{https://www.kdi.re.kr/upload/10152/Paper_9.pdf}}
+
+\refitem{Li, Z., \& Qiu, Z. (2018). How does family background affect children's educational achievement? Evidence from contemporary China. The Journal of Chinese Sociology, 5, 13. \url{https://doi.org/10.1186/s40711-018-0083-8}}
+
+\refitem{Liu, D., Morgan, W. J., Zhang, X., \& Wu, W. (2024). Private tutoring before and after the "double-reduction" policy in China: Choices and rationale. SAGE Open, 14(2). \url{https://doi.org/10.1177/21582440241255864}}
+
+\refitem{Liu, J. (2018). Review of regulatory policies on private supplementary tutoring in China. ECNU Review of Education, 1(3), 143–153. \url{https://doi.org/10.30926/ecnuroe2018010307}}
+
+\refitem{Liu, J., \& Bray, M. (2025). Parental heuristics and demand for private tutoring: Continuities amidst changes brought by China's double-reduction policy. International Journal of Educational Development, 119, 103451. \url{https://doi.org/10.1016/j.ijedudev.2025.103451}}
+
+\refitem{Liu, J., Peng, P., \& Luo, L. (2020). The relation between family socioeconomic status and academic achievement in China: A meta-analysis. Educational Psychology Review, 32(1), 49–76. \url{https://doi.org/10.1007/s10648-019-09494-0}}
+
+\refitem{Loyalka, P., \& Zakharov, A. (2016). Does shadow education help students prepare for college? Evidence from Russia. International Journal of Educational Development, 49, 22–30. \url{https://doi.org/10.1016/j.ijedudev.2016.01.008}}
+
+\refitem{Lu, W., \& Wei, Y. [{\han 陆伟}, {\han 魏易}]. (2025). {\han 学科类培训机构缩减对学生在校时长的影响：基于}“{\han 双减}”{\han 政策的评估研究} [The impact of reduction in disciplinary off-campus tutoring institutions on students' time in school: An evaluation study based on the "Double Reduction" policy]. Journal of East China Normal University (Educational Sciences) [{\han 华东师范大学学报}({\han 教育科学版})], 43(1), 37–48. \url{https://doi.org/10.16382/j.cnki.1000-5560.2025.01.003}}
+
+\refitem{Menefee, T. (2026a). Does the Sorting Machine Find Talent? Family Background, Two-Gate Selection, and Educational Inequality in Guangzhou. Working paper, 26 December 2026.}
+
+\refitem{Menefee, T. (2026b). Modeling Educational Inequality in Guangzhou: Specification, Calibration and Verification of an Executable Literature Review. Technical companion working paper, 26 December 2026.}
+
+\refitem{Nanfang Daily [{\han 南方日报}]. (2026, May 13). {\han 约}3.6{\han 个指标生竞争一个名额} [About 3.6 qualifying applicants compete for each quota place]. \url{https://epaper.nfnews.com/nfdaily/html/202605/13/content_10170228.html}}
+
+\refitem{Nickow, A., Oreopoulos, P., \& Quan, V. (2024). The promise of tutoring for PreK–12 learning: A systematic review and meta-analysis of the experimental evidence. American Educational Research Journal, 61(1), 74–107. \url{https://doi.org/10.3102/00028312231208687}}
+
+\refitem{OECD. (2019). PISA 2018 results (Volume II): Where all students can succeed. OECD Publishing. \url{https://doi.org/10.1787/b5fd1b8f-en}}
+
+\refitem{Owen, A. B. (2018). Monte Carlo theory, methods and examples, Chapter 8: Variance reduction. \url{https://artowen.su.domains/mc/Ch-var-basic.pdf}}
+
+\refitem{Pang, X., Xue, H., \& Xiao, F. (2025). “{\han 双减}”{\han 政策对学生家庭校外培训参与和支出的影响} [Preprint]. PSSXIV. \href{https://pssxiv.cn/abs/202504.00281v1}{Full text}}
+
+\refitem{People's Daily Online [{\han 人民网}]. (2026, May 18). {\han 广州今年普高招生计划超}10{\han 万个} {\han 连续三年净增过万} [Guangzhou's 2026 general senior-high admissions plan exceeds 100,000, third consecutive annual increase above 10,000]. \url{https://gd.people.com.cn/n2/2026/0518/c123932-41583745.html}}
+
+\refitem{Ryu, D., \& Kang, C. (2013). Do private tutoring expenditures raise academic performance? Evidence from middle school students in South Korea. Asian Economic Journal, 27(1), 59–83. \url{https://doi.org/10.1111/asej.12002}}
+
+\refitem{Scott, J. C. (1998). Seeing like a state: How certain schemes to improve the human condition have failed. Yale University Press.}
+
+\refitem{Shenzhen Education Bureau. (2025). {\han 深圳市}2025{\han 年高中阶段学校第一批录取标准公布} [First-round senior high admission thresholds]. \href{https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_12297650.html}{Full text}}
+
+\refitem{Stevenson, D. L., \& Baker, D. P. (1992). Shadow education and allocation in formal schooling: Transition to university in Japan. American Journal of Sociology, 97(6), 1639–1657. \url{https://doi.org/10.1086/229942}}
+
+\refitem{Wei, Y. (2024). Household expenditure on education in China: Key findings from the China Institute for Educational Finance Research-Household Surveys. ECNU Review of Education, 7(3), 738–761. \url{https://doi.org/10.1177/20965311241243389}}
+
+\refitem{Wei, Y. (2026, October 16). 2017{\han ～}2025{\han 年中小学生校外培训参与、家庭投入与结构变化} [Off-campus tutoring participation, household investment, and structural change among primary and secondary students, 2017–2025]. Research Brief 2026 No. 16 (No. 320). China Institute for Educational Finance Research, Peking University. \url{https://ciefr.pku.edu.cn/cbw/kyjb/e18f8d278fb64addbe87438379d75405.htm}}
+
+\refitem{Yang, J., Tan, Y., \& Yang, T. (2025). Teacher support and socioeconomic status (SES) at the student and school levels: Implications for educational equity in China. The Asia-Pacific Education Researcher, 34(6), 2071–2084. \url{https://doi.org/10.1007/s40299-025-01015-8}}
+
+\refitem{Yang, Z. (2026). Regulating private tutoring: Human capital formation, inequality, and intergenerational mobility. Economies, 14(9), 415. \url{https://doi.org/10.3390/economies14090415}}
+
+\refitem{Yang, Z. (2026). Supplementary material for Regulating private tutoring [Code and data]. Economies, 14(9), 415. \href{https://www.mdpi.com/article/10.3390/economies14090415/s1}{Supplement}}
+
+\refitem{Yao, Z. (2025, December 24). {\han 深圳高中首批}“{\han 走读调剂生}”{\han ：有苦也有乐} {\han 自律才自由}. {\han 深圳特区报}. Shenzhen News. \href{https://www.sznews.com/news/content/2025-12/24/content_31833541.htm}{Full text}}
+
+\refitem{Zhan, S., Bray, M., Wang, D., Lykins, C., \& Kwo, O. (2013). The effectiveness of private tutoring: Students’ perceptions in comparison with mainstream schooling in Hong Kong. Asia Pacific Education Review, 14(4), 495–509. \url{https://hub.hku.hk/handle/10722/184784}}
+
+\refitem{Zhang, L. (2024). Can private tutoring improve academic performance? A meta-analysis based on 21 empirical studies. Frontiers of Education in China, 19(3), 335–353. \url{https://doi.org/10.3868/s110-010-024-0018-8}}
+
+\refitem{Zhang, W., \& Bray, M. (2018). Equalising schooling, unequalising private supplementary tutoring: Access and tracking through shadow education in China. Oxford Review of Education, 44(2), 221–238. \url{https://doi.org/10.1080/03054985.2017.1389710}}
+
+\refitem{Zhang, Y., \& Xie, Y. (2016). Family background, private tutoring, and children's educational performance in contemporary China. Chinese Sociological Review, 48(1), 64–82. \url{https://doi.org/10.1080/21620555.2015.1096193}}
+
+\refitem{Zhang, Z., An, N., \& Chen, J. (2025). More is worse: The impact of private supplementary tutoring on middle school students' academic achievement. Applied Economics, 57(1), 106–119. \url{https://doi.org/10.1080/00036846.2024.2386843}}
+
+\refitem{Zheng, Q., \& Yu, A. (2024). Inequality in the shadow: The role of private tutoring in SES achievement gaps. Social Science Research, 122, 103053. \url{https://doi.org/10.1016/j.ssresearch.2024.103053}}
+
+\end{document}
