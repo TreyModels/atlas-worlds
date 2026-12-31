@@ -17,3 +17,7 @@ Primary aid payments,compare growth before and after,Staffing per child,did-dec3
 OECD public cuts,compare reversals by stage,Household expenditure growth,did-dec31/funding_reversals.csv
 DHS and MICS,check coverage around reported changes,Wealth gaps,did-dec31/survey_did.csv
 MASSMECH inventory,indexes,Research designs,did-dec31/design_audit.csv
+MASSMECH,15 tests and 270 comparisons,expansion and mechanisms,did-fifteen/README.md
+primary final grade entrants,shared and separated windows,lower secondary rolls,did-fifteen/results.csv
+verified entering birth cohorts,predict primary rolls before and after entry,primary enrolment and staffing,did-fifteen/results.csv
+upper-secondary pauses,compare earlier during and later changes,pupils and teachers,did-fifteen/results.csv

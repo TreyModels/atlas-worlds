@@ -1,0 +1,109 @@
+test,name,n,windows,kind
+1,forward shared,85,660,panel
+1,forward gap,85,660,panel
+1,reverse shared,71,564,panel
+1,reverse gap,71,564,panel
+2,grade accounting,3,20,descriptive
+3,primary,6,6,matched; controls 4; eligible 27
+3,primary all pauses,7,7,matched; controls 5; eligible 27
+3,lower,1,1,matched; controls 1; eligible 13
+3,lower all pauses,1,1,matched; controls 1; eligible 13
+3,upper,1,1,matched; controls 1; eligible 8
+3,upper all pauses,1,1,matched; controls 1; eligible 8
+4,teachers before entry,48,524,panel
+4,teachers after entry,46,479,panel
+4,pupils before entry,56,691,panel
+4,pupils after entry,52,635,panel
+4,cohort and primary-age count,59,944,panel
+5,primary school first lag 5,159,2067,panel
+5,primary fertility first lag 5,159,2067,panel
+5,primary school first lag 10,159,1272,panel
+5,primary fertility first lag 10,159,1272,panel
+5,lower school first lag 5,155,2015,panel
+5,lower fertility first lag 5,155,2015,panel
+5,lower school first lag 10,155,1240,panel
+5,lower fertility first lag 10,155,1240,panel
+5,upper school first lag 5,155,2015,panel
+5,upper fertility first lag 5,155,2015,panel
+5,upper school first lag 10,155,1240,panel
+5,upper fertility first lag 10,155,1240,panel
+6,disjoint periods,54,54,levels
+6,disjoint periods,54,54,trend
+6,earlier training,68,252,training 2000-03
+6,future,69,69,2014
+8,national receipts,9,14,matched; controls 2; eligible 23
+7,revenue to budget,22,79,panel
+7,revenue to share,22,79,panel
+7,revenue to education,22,79,panel
+7,primary teachers budget,29,149,panel
+7,primary teachers allocation,29,149,panel
+7,primary pupils budget,32,174,panel
+7,primary pupils allocation,32,174,panel
+7,lower teachers budget,13,63,panel
+7,lower teachers allocation,13,63,panel
+7,lower pupils budget,28,139,panel
+7,lower pupils allocation,28,139,panel
+7,upper teachers budget,10,56,panel
+7,upper teachers allocation,10,56,panel
+7,upper pupils budget,20,101,panel
+7,upper pupils allocation,20,101,panel
+8,aid and staffing,8,10,matched; controls 5; eligible 35
+8,aid and payments,0,0,matched; controls 0; eligible 3
+8,aid with budget,0,0,matched; controls 0; eligible 4
+9,primary vs secondary,0,0,switch
+9,primary vs tertiary,4,4,switch
+9,secondary vs tertiary,2,2,switch
+9,all switches,4,6,switch
+9,all switches,0,0,earlier
+10,occupation gap,11,84,panel
+10,all-age gap in rising cases,21,125,same dates
+10,all-age gap in rising cases,15,77,earlier
+11,1 to 2 access,22,82,"rising, same dates"
+11,1 to 2 pay,22,82,"rising, same dates"
+11,1 to 2 expected,22,82,"rising, same dates"
+11,1 to 2 access,10,37,"earlier, same dates"
+11,1 to 2 access,9,40,panel
+11,1 to 2 pay,10,37,"earlier, same dates"
+11,1 to 2 pay,9,40,panel
+11,1 to 2 expected,10,37,"earlier, same dates"
+11,1 to 2 expected,9,40,panel
+11,1 to 2 prime informal,11,62,panel
+11,2 to 3 access,22,89,"rising, same dates"
+11,2 to 3 pay,22,89,"rising, same dates"
+11,2 to 3 expected,22,89,"rising, same dates"
+11,2 to 3 access,10,44,"earlier, same dates"
+11,2 to 3 access,9,50,panel
+11,2 to 3 pay,10,44,"earlier, same dates"
+11,2 to 3 pay,9,50,panel
+11,2 to 3 expected,10,44,"earlier, same dates"
+11,2 to 3 expected,9,50,panel
+11,2 to 3 prime informal,11,62,panel
+12,shared,31,53,survey windows
+12,disjoint,16,22,survey windows
+13,primary,132,892,matched; controls 114; eligible 135
+13,lower,128,823,matched; controls 112; eligible 131
+13,upper,127,761,matched; controls 113; eligible 131
+14,primary completion electricity,160,2855,panel
+14,primary completion dpt,160,2855,panel
+14,primary completion joint,160,2855,panel
+14,primary survey electricity,51,435,panel
+14,primary survey dpt,51,435,panel
+14,primary survey joint,51,435,panel
+14,lower completion electricity,156,2783,panel
+14,lower completion dpt,156,2783,panel
+14,lower completion joint,156,2783,panel
+14,lower survey electricity,63,603,panel
+14,lower survey dpt,63,603,panel
+14,lower survey joint,63,603,panel
+14,upper completion electricity,156,2783,panel
+14,upper completion dpt,156,2783,panel
+14,upper completion joint,156,2783,panel
+14,upper survey electricity,57,603,panel
+14,upper survey dpt,57,603,panel
+14,upper survey joint,57,603,panel
+15,pooled vs base,116,350,earlier
+15,region vs base,116,350,earlier
+15,region vs pooled,116,350,earlier
+15,pooled vs base,175,725,main
+15,region vs base,175,725,main
+15,region vs pooled,175,725,main
