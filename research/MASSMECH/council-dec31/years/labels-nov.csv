@@ -1,0 +1,23 @@
+INDICATOR_ID,INDICATOR_LABEL_EN
+20064,"Enrolment in lower secondary education, both sexes (number)"
+20070,"Enrolment in upper secondary education, both sexes (number)"
+41933,"Repeaters in Grade 1 of lower secondary general education, both sexes (number)"
+41934,"Repeaters in Grade 2 of lower secondary general education, both sexes (number)"
+41935,"Repeaters in Grade 3 of lower secondary general education, both sexes (number)"
+41936,"Repeaters in Grade 4 of lower secondary general education, both sexes (number)"
+41937,"Repeaters in Grade 5 of lower secondary general education, both sexes (number)"
+41938,"Repeaters in Grade 6 of lower secondary general education, both sexes (number)"
+41939,"Repeaters in grade unknown of lower secondary general education, both sexes (number)"
+41940,"Repeaters in lower secondary general education, all grades, both sexes (number)"
+999975,Official entrance age to lower secondary education (years)
+999976,Theoretical duration of lower secondary education (years)
+NERT.2.CP,"Total net enrolment rate, lower secondary, both sexes (%)"
+OFST.2.CP,"Out-of-school adolescents of lower secondary school age, both sexes (number)"
+REPR.2.CP,"Repetition rate in lower secondary general education (all grades), both sexes (%)"
+REPR.2.G1.CP,"Repetition rate in Grade 1 of lower secondary general education, both sexes (%)"
+REPR.2.G2.CP,"Repetition rate in Grade 2 of lower secondary general education, both sexes (%)"
+REPR.2.G3.CP,"Repetition rate in Grade 3 of lower secondary general education, both sexes (%)"
+REPR.2.G4.CP,"Repetition rate in Grade 4 of lower secondary general education, both sexes (%)"
+REPR.2.G5.CP,"Repetition rate in Grade 5 of lower secondary general education, both sexes (%)"
+SAP.2,"School age population, lower secondary education, both sexes (number)"
+SAP.3,"School age population, upper secondary education, both sexes (number)"

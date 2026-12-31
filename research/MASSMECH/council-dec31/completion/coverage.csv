@@ -1,0 +1,51 @@
+edition,stage,source,n,m,sample
+feb,lower,WIDE,73,407,all
+feb,lower,modelled all,160,3040,all
+feb,lower,reported,145,1212,all
+feb,upper,WIDE,80,507,all
+feb,upper,modelled all,160,3040,all
+feb,upper,reported,149,1247,all
+nov,lower,WIDE,73,407,all
+nov,lower,modelled all,160,3040,all
+nov,lower,reported,145,1212,all
+nov,upper,WIDE,80,507,all
+nov,upper,modelled all,160,3040,all
+nov,upper,reported,149,1247,all
+feb,lower,WIDE,24,163,usable
+feb,lower,modelled all,84,639,usable
+feb,lower,reported,54,333,usable
+feb,upper,WIDE,32,212,usable
+feb,upper,modelled all,87,679,usable
+feb,upper,reported,57,381,usable
+nov,lower,WIDE,25,186,usable
+nov,lower,modelled all,82,648,usable
+nov,lower,reported,53,346,usable
+nov,upper,WIDE,32,244,usable
+nov,upper,modelled all,88,710,usable
+nov,upper,reported,59,409,usable
+feb,lower,WIDE,20,145,joint
+feb,lower,modelled all,73,520,joint
+feb,lower,reported,40,269,joint
+feb,upper,WIDE,20,145,joint
+feb,upper,modelled all,73,520,joint
+feb,upper,reported,40,269,joint
+nov,lower,WIDE,20,165,joint
+nov,lower,modelled all,70,546,joint
+nov,lower,reported,40,292,joint
+nov,upper,WIDE,20,165,joint
+nov,upper,modelled all,70,546,joint
+nov,upper,reported,40,292,joint
+feb,lower,WIDE,3,4,DHS/MICS
+feb,upper,WIDE,6,8,DHS/MICS
+nov,lower,WIDE,3,4,DHS/MICS
+nov,upper,WIDE,6,8,DHS/MICS
+feb,lower,WIDE,3,3,disjoint
+feb,lower,reported,7,7,disjoint
+feb,upper,WIDE,7,8,disjoint
+feb,upper,modelled all,1,4,disjoint
+feb,upper,reported,13,18,disjoint
+nov,lower,WIDE,3,3,disjoint
+nov,lower,reported,7,7,disjoint
+nov,upper,WIDE,7,8,disjoint
+nov,upper,modelled all,1,4,disjoint
+nov,upper,reported,12,18,disjoint

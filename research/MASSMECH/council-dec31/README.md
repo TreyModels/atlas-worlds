@@ -41,3 +41,15 @@ The [simulation of whole histories](rebound/README.md) underestimated the freque
 ## What happened to salaries when the budget fell?
 
 The [government accounts](smoothing/README.md) distinguish a decline in tax receipts from a fall in actual spending. The education payroll grew relative to spending outside education and health during a contraction, on a comparison that also holds up when education wages are excluded from the definition of a cut. The [school and sector check](payroll-paths/README.md) finds similar protection for health payrolls. In 35 cuts with corresponding school figures the teacher stock grew in 14 of 20 cases with an increase in primary payroll and 10 of 15 with a decrease. The evidence for maintaining public payroll shares is stronger than the evidence for a link to teacher numbers.
+
+## When does participation become completion?
+
+The [completion study](completion/README.md) measures participation over the years that three age cohorts would have been in school. Of 48 upper-secondary survey pairs with a gain of at least five points in participation, 44 recorded rising completion. The association was sensitive to coverage and to earlier changes. The [grade study](years/README.md) shows that most additional lower-secondary pupils were outside the recorded repeater count. It has little direct evidence on cohorts reaching the last grade.
+
+The [access studies](access/README.md) distinguish entry from later progression. In Bogotá an offer increased the chance of finishing Grade 6 by 2.62 points and Grade 8 by 11.19. The clearest increase was among those reaching Grade 8 without repeating. The Ghana and Kenya comparisons had much closer changes at the two milestones.
+
+## When does an education requirement matter?
+
+In [the occupation study](allocation/README.md) I estimated the change in high-skilled employment among lower-secondary graduates at fixed relative odds across education groups. The apparent additional loss in the unrestricted five-year comparison was sensitive to unusual changes in the reported education distribution.
+
+[US employees](piaac/README.md) reported that the qualification needed to secure their job was higher than necessary to perform it in about a quarter of cases. The share rose between 2012/14 and 2017. The [independent analysis](piaac-review/README.md) reproduced the result within occupations. The increase in the share of employees with a degree was better established than the increase in the share of jobs for which they said a degree was required.

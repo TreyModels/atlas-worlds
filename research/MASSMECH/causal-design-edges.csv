@@ -100,3 +100,9 @@ participation anywhere,matched starting conditions,expected participation gains,
 upper-secondary pauses,conditional forecasts of both rates,roll growth and age-specific participation,council-dec31/joint/README.md
 public spending reductions,relative protection of,education payroll,council-dec31/smoothing/README.md
 education payroll,compared on common dates,teacher stocks and health payroll,council-dec31/payroll-paths/README.md
+upper-secondary-age participation,compared on nominal cohort dates,reported upper completion,council-dec31/completion/README.md
+lower-secondary-age participation,decomposition of the roll,repeaters and other pupils,council-dec31/years/README.md
+school access and scholarships,compared at successive stages,progression and completion,council-dec31/access/README.md
+educational attainment,fixed occupational odds comparison,high-skilled employment,council-dec31/allocation/README.md
+US employee surveys,distinguish reported requirements,qualification for getting and doing a job,council-dec31/piaac/README.md
+US employee surveys,independent replication,within-occupation qualifications,council-dec31/piaac-review/README.md

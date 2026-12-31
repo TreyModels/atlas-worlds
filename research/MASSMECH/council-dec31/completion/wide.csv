@@ -1,0 +1,1593 @@
+code,year,stage,program,reported,n,uis_reported,uis_program,source,shared
+AFG,2015,lower,DHS,36.96,11950.0,,,,False
+AFG,2011,lower,MICS,23.380000000000003,6454.0,23.37700080871582,MICS,Afghanistan MICS 2010-11. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+AGO,2015,lower,DHS,36.480000000000004,4050.0,36.59349060058594,DHS,Angola DHS 2015-16. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ALB,2009,lower,DHS,64.52,1709.0,64.52068328857422,DHS,Albania DHS 2008-09. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+ARM,2000,lower,DHS,98.49,1516.0,,,,False
+ARM,2016,lower,DHS,96.97,849.0,97.05895233154295,DHS,Armenia DHS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+AUS,2010,lower,SIH,99.15,1451.0,99.15,other,Australia SIH 2010 (GEMR).,False
+AZE,2006,lower,DHS,91.66,1587.0,91.65569305419922,DHS,Azerbaijan DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BDI,2010,lower,DHS,11.940000000000001,2516.0,11.93795013427734,DHS,Burundi DHS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BEN,2001,lower,DHS,11.1,1477.0,11.1,DHS,Benin DHS 2001 (GEMR).,True
+BEN,2006,lower,DHS,21.29,3770.0,21.28594017028809,DHS,Benin DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BEN,2014,lower,MICS,27.61,3393.0,27.61429977416992,MICS,Benin MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BFA,2003,lower,DHS,9.33,2993.0,9.330300331115724,DHS,Burkina Faso DHS 2003. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BFA,2010,lower,DHS,9.02,3698.0,9.02003002166748,DHS,Burkina Faso DHS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BGD,2000,lower,DHS,38.46,4026.0,,,,False
+BGD,2004,lower,DHS,39.379999999999995,4048.0,39.38,DHS,Bangladesh DHS 2004 (GEMR).,True
+BGD,2007,lower,DHS,41.760000000000005,3826.0,41.76000000000001,DHS,Bangladesh DHS 2007 (GEMR).,True
+BGD,2011,lower,DHS,50.629999999999995,5044.0,50.63494110107422,DHS,Bangladesh DHS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BGD,2014,lower,DHS,54.93,5108.0,54.9339485168457,DHS,Bangladesh DHS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BGD,2013,lower,MICS,54.400000000000006,14557.0,54.40000000000001,MICS,Bangladesh MICS 2013 (GEMR).,True
+BLR,2012,lower,MICS,99.94,506.0,99.93871307373048,MICS,Belarus MICS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BLZ,2011,lower,MICS,42.05,1080.0,42.05,MICS,Belize MICS 2011 (GEMR).,True
+BLZ,2015,lower,MICS,37.35,1078.0,61.0354118347168,MICS,Belize MICS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BOL,2003,lower,DHS,77.48,4601.0,77.48429107666016,DHS,Bolivia DHS 2003-04. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+BOL,2008,lower,DHS,83.93,4570.0,83.9315414428711,DHS,Bolivia DHS 2008. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+BRA,2008,lower,PNAD,73.66,20881.0,74.19999694824219,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2008, September",False
+BRA,2009,lower,PNAD,74.16,20817.0,74.69999694824219,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2009, September",False
+BRA,2011,lower,PNAD,76.44999999999999,18572.0,76.9000015258789,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2011, September",False
+BRA,2012,lower,PNAD,77.77,19032.0,78.4000015258789,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2012, September",False
+BRA,2013,lower,PNAD,79.25999999999999,18996.0,79.80000305175781,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2013, September",False
+BRA,2014,lower,PNAD,80.94,18868.0,81.4000015258789,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2014, September",False
+BRB,2012,lower,MICS,98.25,299.0,,other,,False
+BTN,2010,lower,MICS,38.78,3711.0,38.78342819213867,MICS,Bhutan MICS 2010. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+CAF,2010,lower,MICS,11.200000000000001,2818.0,11.02186965942383,MICS,Central African Republic MICS 2009-10. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+CHL,2011,lower,CASEN,97.57000000000001,16477.0,95.6999969482422,ECLAC,"ECLAC based on Encuesta de Caracterizacion Socioeconomica Nacional (CASEN) 2011, November to January",False
+CHL,2013,lower,CASEN,98.19,11663.0,95.40000152587892,ECLAC,"ECLAC based on Encuesta de Caracterizacion Socioeconomica Nacional (CASEN) 2013, November to January",False
+CHL,2015,lower,CASEN,98.33,13000.0,95.90000152587892,ECLAC,"ECLAC based on Encuesta de Caracterizacion Socioeconomica Nacional (CASEN) 2015, November to January",False
+CHN,2010,lower,CFPS,84.94,1356.0,84.94,other,China CFPS 2010 (GEMR).,False
+CHN,2012,lower,CFPS,84.78,1631.0,84.78,other,China CFPS 2012 (GEMR).,False
+CHN,2014,lower,CFPS,82.56,978.0,82.56,other,China CFPS 2014 (GEMR).,False
+CIV,2012,lower,DHS,24.13,2900.0,24.13493919372559,DHS,Cote d'Ivoire DHS 2011-12. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CIV,2016,lower,MICS,28.28,2735.0,28.26388931274414,MICS,Cote d'Ivoire MICS 2016. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+CMR,2004,lower,DHS,23.98,3034.0,23.98312950134277,DHS,Cameroon DHS 2004. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CMR,2011,lower,DHS,34.38,3874.0,34.37998962402344,DHS,Cameroon DHS 2011. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CMR,2014,lower,MICS,43.25,2424.0,43.24526977539063,MICS,Cameroon MICS 2013-14. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COD,2007,lower,DHS,35.709999999999994,2742.0,35.70956039428711,DHS,Democratic Republic of the Congo DHS 2007. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COD,2013,lower,DHS,53.459999999999994,4897.0,53.46334838867188,DHS,Democratic Republic of the Congo DHS 2013-14. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COD,2010,lower,MICS,34.39,3473.0,34.38906097412109,MICS,Democratic Republic of the Congo MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COG,2005,lower,DHS,21.7,1786.0,21.69807052612305,DHS,Congo DHS 2005. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+COL,2000,lower,DHS,57.46,2972.0,,,,False
+COL,2005,lower,DHS,62.4,8863.0,62.3950309753418,DHS,Colombia DHS 2004-05. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+COL,2010,lower,DHS,72.61,11701.0,72.60894012451172,DHS,Colombia DHS 2009-10. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COL,2015,lower,DHS,76.1,8933.0,77.84441375732422,DHS,Colombia DHS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COM,2012,lower,DHS,45.32,1357.0,45.324951171875,DHS,Comoros DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CRI,2011,lower,MICS,64.28,1202.0,64.28466796875,MICS,Costa Rica MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+CUB,2010,lower,MICS,97.83,1204.0,97.83,MICS,Cuba MICS 2010 (GEMR).,True
+CUB,2014,lower,MICS,97.5,1041.0,97.50023651123048,MICS,Cuba MICS 2014. The survey collected data on educational attainment for age 5 and above.,True
+DOM,2007,lower,DHS,73.3,7489.0,73.30140686035156,DHS,Dominican Republic DHS 2007. The survey collected data on school attendance for age 5-34 and educational attainment for age 5 and above.,True
+DOM,2013,lower,DHS,82.28999999999999,2515.0,82.29017639160156,DHS,Dominican Republic DHS 2013. The survey collected data on school attendance for age 5-34 and educational attainment for age 5 and above.,True
+DOM,2014,lower,MICS,82.80999999999999,6078.0,82.8143310546875,MICS,Dominican Republic MICS 2013-14. The survey collected data on school attendance for age 5-25 and educational attainment for age 5 and above.,True
+EGY,2000,lower,DHS,66.83,6104.0,,,,False
+EGY,2005,lower,DHS,69.74000000000001,8248.0,69.73898315429688,DHS,Egypt DHS 2005. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+EGY,2014,lower,DHS,80.25,6434.0,80.24801635742188,DHS,Egypt DHS 2014. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+ETH,2000,lower,DHS,6.5600000000000005,3759.0,,,,False
+ETH,2005,lower,DHS,9.4,3979.0,9.400219917297363,DHS,Ethiopia DHS 2005. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ETH,2011,lower,DHS,16.439999999999998,4141.0,16.44157981872559,DHS,Ethiopia DHS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GAB,2000,lower,DHS,22.900000000000002,1808.0,,,,False
+GAB,2012,lower,DHS,32.49,2144.0,32.49169921875,DHS,Gabon DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GHA,2003,lower,DHS,50.17,1423.0,50.17,DHS,Ghana DHS 2003 (GEMR).,True
+GHA,2014,lower,DHS,51.51,2271.0,50.06645965576172,DHS,Ghana DHS 2014. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GHA,2011,lower,MICS,45.190000000000005,2740.0,45.19,MICS,Ghana MICS 2011 (GEMR).,True
+GIN,2012,lower,DHS,24.54,2151.0,24.5384407043457,DHS,Guinea DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GMB,2013,lower,DHS,48.29,2973.0,48.29410934448242,DHS,Gambia DHS 2013. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GNB,2014,lower,MICS,17.080000000000002,3168.0,17.07576942443848,MICS,Guinea-Bissau MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GTM,2015,lower,DHS,48.18,6435.0,48.40660858154297,DHS,Guatemala DHS 2014-15. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GTM,2000,lower,ENCOVI,28.999999999999996,1978.0,,,,False
+GTM,2011,lower,ENCOVI,42.94,4228.0,42.94,other,Guatemala ENCOVI 2011 (GEMR).,False
+GUY,2009,lower,DHS,77.68,1153.0,77.6796875,DHS,Guyana DHS 2009. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GUY,2014,lower,MICS,84.05,1233.0,84.0547866821289,MICS,Guyana MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+HND,2006,lower,DHS,35.31,5761.0,35.31,DHS,Honduras DHS 2006 (GEMR).,True
+HTI,2000,lower,DHS,23.1,3001.0,,,,False
+HTI,2012,lower,DHS,31.59,3871.0,31.59215927124023,DHS,Haiti DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+IDN,2012,lower,DHS,77.17,8586.0,77.17,DHS,Indonesia DHS 2012 (GEMR).,True
+IND,2005,lower,HDS,58.24,14182.0,58.24,other,India HDS 2005 (GEMR).,False
+IND,2011,lower,HDS,76.13,11181.0,76.13,other,India HDS 2011 (GEMR).,False
+JAM,2011,lower,MICS,96.74000000000001,1035.0,96.73526000976564,MICS,Jamaica MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+JOR,2002,lower,DHS,86.33,3014.0,86.33,DHS,Jordan DHS 2002 (GEMR).,True
+JOR,2007,lower,DHS,88.97,5481.0,88.96813201904297,DHS,Jordan DHS 2007. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+JOR,2012,lower,DHS,88.81,5470.0,88.81,DHS,Jordan DHS 2012 (GEMR).,True
+KAZ,2015,lower,MICS,99.75,1719.0,99.74896240234376,MICS,Kazakhstan MICS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KEN,2003,lower,DHS,37.53,2505.0,37.53115081787109,DHS,Kenya DHS 2003. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+KEN,2014,lower,DHS,70.50999999999999,8994.0,70.51126861572266,DHS,Kenya DHS 2014. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KGZ,2012,lower,DHS,96.65,1623.0,96.6497802734375,DHS,Kyrgyzstan DHS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KGZ,2014,lower,MICS,95.86,1267.0,95.86387634277344,MICS,Kyrgyzstan MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KHM,2000,lower,DHS,17.39,4403.0,,,,False
+KHM,2005,lower,DHS,26.76,4396.0,26.76247024536133,DHS,Cambodia DHS 2005-06. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KHM,2010,lower,DHS,36.68,5070.0,36.68104934692383,DHS,Cambodia DHS 2010-11. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KHM,2014,lower,DHS,40.52,4092.0,40.52177810668945,DHS,Cambodia DHS 2014. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+LBR,2007,lower,DHS,12.790000000000001,1644.0,12.7890796661377,DHS,Liberia DHS 2007. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+LBR,2013,lower,DHS,25.540000000000003,2415.0,25.5435791015625,DHS,Liberia DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+LSO,2009,lower,DHS,30.37,2998.0,30.37445068359375,DHS,Lesotho DHS 2009-10. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+LSO,2014,lower,DHS,26.56,2401.0,26.55557060241699,DHS,Lesotho DHS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MDA,2005,lower,DHS,93.45,1710.0,93.45060729980467,DHS,Republic of Moldova DHS 2005. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MDA,2012,lower,MICS,96.52,1179.0,96.517578125,MICS,Republic of Moldova MICS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MDG,2004,lower,DHS,14.069999999999999,2202.0,14.07,DHS,Madagascar DHS 2004 (GEMR).,True
+MDG,2009,lower,DHS,13.209999999999999,5182.0,13.20989036560059,DHS,Madagascar DHS 2008-09. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MEX,2000,lower,ENIGH,73.83999999999999,2519.0,,,,False
+MEX,2012,lower,ENIGH,84.17999999999999,1995.0,84.80000305175781,ECLAC,"ECLAC based on Modulo de Condiciones Socioeconomicas de la ENIGH (MCS-ENIGH) 2012, Aug - Nov.",False
+MKD,2011,lower,MICS,97.56,741.0,97.55848693847656,MICS,North Macedonia MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MLI,2001,lower,DHS,8.62,3384.0,8.62,DHS,Mali DHS 2001 (GEMR).,True
+MLI,2006,lower,DHS,14.74,3281.0,14.74083995819092,DHS,Mali DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MLI,2010,lower,MICS,19.36,7003.0,19.36,MICS,Mali MICS 2010 (GEMR).,True
+MLI,2015,lower,MICS,28.470000000000002,4184.0,29.95676040649414,MICS,Mali MICS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MMR,2016,lower,DHS,43.81,2516.0,44.83549880981445,DHS,Myanmar DHS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MNE,2013,lower,MICS,98.95,620.0,98.9476318359375,MICS,Montenegro MICS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MNG,2010,lower,MICS,85.13,1399.0,85.13,MICS,Mongolia MICS 2010 (GEMR).,True
+MOZ,2003,lower,DHS,2.87,3367.0,2.87421989440918,DHS,Mozambique DHS 2003-04. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MOZ,2011,lower,DHS,14.74,2991.0,14.74355030059814,DHS,Mozambique DHS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 3 and above.,True
+MRT,2011,lower,MICS,29.89,2845.0,29.89081954956055,MICS,Mauritania MICS 2010-11. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MWI,2000,lower,DHS,15.950000000000001,3733.0,,,,False
+MWI,2004,lower,DHS,22.45,3319.0,22.4547290802002,DHS,Malawi DHS 2004-05. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MWI,2010,lower,DHS,25.75,5483.0,25.75149917602539,DHS,Malawi DHS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MWI,2014,lower,MICS,21.77,6986.0,21.77,MICS,Malawi MICS 2014 (GEMR).,True
+NAM,2000,lower,DHS,34.75,1799.0,,,,False
+NAM,2007,lower,DHS,43.9,2448.0,43.89854049682617,DHS,Namibia DHS 2006-07. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NAM,2013,lower,DHS,56.44,2252.0,56.43529891967773,DHS,Namibia DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NER,2006,lower,DHS,5.59,1954.0,5.591690063476563,DHS,Niger DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NER,2012,lower,DHS,5.83,2414.0,5.831110000610352,DHS,Niger DHS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2003,lower,DHS,39.98,2655.0,39.98157119750977,DHS,Nigeria DHS 2003. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2008,lower,DHS,50.080000000000005,9563.0,50.07587814331055,DHS,Nigeria DHS 2008. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2013,lower,DHS,51.65,10537.0,51.65158843994141,DHS,Nigeria DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2011,lower,MICS,62.88,8319.0,62.88412857055664,MICS,Nigeria MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+PAK,2012,lower,DHS,45.57,7025.0,45.56642150878906,DHS,Pakistan DHS 2012-13. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+PHL,2008,lower,DHS,67.96,3663.0,67.96,DHS,Philippines DHS 2008 (GEMR).,True
+PHL,2013,lower,DHS,71.27,4262.0,71.27,DHS,Philippines DHS 2013 (GEMR).,True
+PSE,2010,lower,MICS,86.22,5737.0,86.22,MICS,Palestine MICS 2010 (GEMR).,True
+PSE,2014,lower,MICS,85.94000000000001,3997.0,85.94046783447266,MICS,Palestine MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+RUS,2013,lower,RLMS-HSE,99.41,526.0,99.41,other,Russian Federation RLMS-HSE 2013 (GEMR).,False
+RWA,2000,lower,DHS,7.48,2563.0,,,,False
+RWA,2005,lower,DHS,5.91,2960.0,,other,,False
+RWA,2010,lower,DHS,15.440000000000001,3104.0,15.43959999084473,DHS,Rwanda DHS 2010-2011. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+RWA,2015,lower,DHS,27.93,2876.0,27.93313026428223,DHS,Rwanda DHS 2014-15. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SDN,2010,lower,MICS,56.68,4474.0,,other,,False
+SDN,2014,lower,MICS,51.18000000000001,5388.0,51.18033981323242,MICS,Sudan MICS 2014. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+SEN,2014,lower,DHS,22.509999999999998,2071.0,22.51,DHS,Senegal DHS 2014 (GEMR).,True
+SLE,2008,lower,DHS,20.419999999999998,2176.0,20.42201995849609,DHS,Sierra Leone DHS 2008. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SLE,2013,lower,DHS,40.38,4691.0,40.37881851196289,DHS,Sierra Leone DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SLE,2010,lower,MICS,29.21,4119.0,29.21,MICS,Sierra Leone MICS 2010 (GEMR).,True
+SRB,2014,lower,MICS,98.3,547.0,98.29647827148438,MICS,Serbia MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SSD,2010,lower,MICS,14.59,2224.0,14.59321022033691,MICS,South Sudan MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+STP,2014,lower,MICS,33.839999999999996,754.0,33.83506011962891,MICS,Sao Tome and Principe MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 3 and above.,True
+SUR,2010,lower,MICS,46.760000000000005,1273.0,46.75582122802734,MICS,Suriname MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SWZ,2006,lower,DHS,40.18,1400.0,40.17765045166016,DHS,Swaziland DHS 2006-07. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SWZ,2010,lower,MICS,47.36,1206.0,47.35866928100586,MICS,Swaziland MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SWZ,2014,lower,MICS,50.529999999999994,1268.0,50.53205871582031,MICS,Swaziland MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TCD,2004,lower,DHS,8.67,1848.0,8.67300033569336,DHS,Chad DHS 2004. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+TCD,2010,lower,MICS,11.540000000000001,4671.0,11.54,MICS,Chad MICS 2010 (GEMR).,True
+TGO,2014,lower,DHS,23.87,2510.0,23.87191963195801,DHS,Togo DHS 2013-14. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TGO,2010,lower,MICS,26.85,1584.0,26.85206031799316,MICS,Togo MICS 2010. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TJK,2012,lower,DHS,89.57000000000001,2399.0,88.62982940673828,DHS,Tajikistan DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TLS,2009,lower,DHS,43.87,4001.0,43.87131881713867,DHS,Timor-Leste DHS 2009-10. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TTO,2011,lower,MICS,94.15,780.0,86.89019012451172,other,Trinidad and Tobago IPUMS-International 2011. The census collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+TUN,2012,lower,MICS,69.19999999999999,2327.0,69.20358276367188,MICS,Tunisia MICS 2011-12. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TUR,2004,lower,DHS,67.97,3179.0,67.96502685546875,DHS,Turkey DHS 2003-04. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+TUR,2008,lower,DHS,86.56,2715.0,86.56,DHS,Turkiye DHS 2008 (GEMR).,True
+TZA,2004,lower,DHS,9.01,2144.0,9.005550384521484,DHS,United Republic of Tanzania DHS 2004-05. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TZA,2015,lower,DHS,28.720000000000002,2984.0,28.65740013122559,DHS,Tanzania DHS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+UGA,2001,lower,DHS,13.74,2088.0,13.74,DHS,Uganda DHS 2001 (GEMR).,True
+UGA,2006,lower,DHS,15.049999999999999,2078.0,15.04979991912842,DHS,Uganda DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+UGA,2011,lower,DHS,23.14,2082.0,23.13565063476563,DHS,Uganda DHS 2011. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+UKR,2007,lower,DHS,98.75,1285.0,98.74566650390624,DHS,Ukraine DHS 2007. The survey collected data on school attendance for age 6-24 and educational attainment for age 5 and above.,True
+URY,2013,lower,MICS,63.2,479.0,63.20339965820313,MICS,Uruguay MICS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+VNM,2002,lower,DHS,63.449999999999996,2045.0,63.45,DHS,Viet Nam DHS 2002 (GEMR).,True
+VNM,2014,lower,MICS,83.43,1841.0,83.43417358398438,MICS,Viet Nam MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZMB,2007,lower,DHS,38.33,1897.0,38.33018112182617,DHS,Zambia DHS 2007. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZMB,2013,lower,DHS,51.449999999999996,4464.0,51.45444107055664,DHS,Zambia DHS 2013-14. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZWE,2005,lower,DHS,61.91,2800.0,61.90851974487305,DHS,Zimbabwe DHS 2005-06. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZWE,2010,lower,DHS,71.66,2480.0,71.6626205444336,DHS,Zimbabwe DHS 2010-11. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZWE,2015,lower,DHS,72.61999999999999,2482.0,72.42449951171875,DHS,Zimbabwe DHS 2015. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZWE,2014,lower,MICS,69.74000000000001,4084.0,69.74000000000001,MICS,Zimbabwe MICS 2014 (GEMR).,True
+ALB,2017,lower,DHS,93.66,2314.0,93.55213165283205,DHS,Albania DHS 2017-18. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+KIR,2019,lower,MICS,78.36,946.0,,other,,False
+MDV,2017,lower,DHS,90.60000000000001,1358.0,90.72815704345705,DHS,Maldives DHS 2016-17. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MNE,2018,lower,MICS,94.67,479.0,94.67401885986328,MICS,Montenegro MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MNG,2018,lower,MICS,94.87,1367.0,94.8652114868164,MICS,Mongolia MICS 2018. The survey collected data on school attendance for age 2-24 and educational attainment for age 2 and above.,True
+TUN,2018,lower,MICS,74.24,1894.0,74.23895263671875,MICS,Tunisia MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZWE,2019,lower,MICS,53.94,2740.0,,other,,False
+CMR,2018,lower,DHS,47.52,3137.0,47.22777938842773,DHS,Cameroon DHS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+COD,2018,lower,MICS,68.78,5723.0,54.3879508972168,MICS,Democratic Republic of the Congo MICS 2017-18. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GNB,2019,lower,MICS,30.830000000000002,2434.0,24.36138725280762,other,UIS based on GNB - HIES - Harmonized Survey on Household Living Conditions: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+SOM,2011,lower,MICS,21.2,3643.0,21.2,MICS,Somalia MICS 2011 (GEMR).,True
+SRB,2019,lower,MICS,98.26,475.0,98.26323699951172,MICS,Serbia MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+THA,2019,lower,MICS,89.08,3046.0,87.41767883300781,MICS,Thailand MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TKM,2019,lower,MICS,94.78,1132.0,99.06777191162108,MICS,Turkmenistan MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TON,2019,lower,MICS,86.88,626.0,92.43018341064452,MICS,Tonga MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ARM,2018,lower,ILCS,97.36,462.0,97.36,other,Armenia ILCS 2018 (GEMR).,False
+BOL,2019,lower,EH,91.69,2226.0,91.6999969482422,ECLAC,"ECLAC based on Encuesta de Hogares 2019, Nov. - Dec.",False
+CHN,2016,lower,CFPS,90.58,1255.0,90.58,other,China CFPS 2016 (GEMR).,False
+MOZ,2015,lower,AIS,17.06,1979.0,17.06,other,Mozambique AIS 2015 (GEMR).,False
+NAM,2015,lower,NHIES,75.64,2272.0,75.64,other,Namibia NHIES 2015 (GEMR).,False
+PRY,2019,lower,EPHC,81.74,3012.0,81.08361053466797,other,Paraguay Encuesta Permanente de Hogares Continua (EPHC) 2019. The survey collected data on school attendance for age 5-50 and educational attainment for age 5 and above.,False
+RUS,2018,lower,RLMS-HSE,100.0,375.0,100.0,other,Russian Federation RLMS-HSE 2018 (GEMR).,False
+TZA,2017,lower,HBS,29.880000000000003,1856.0,,other,,False
+GEO,2018,lower,MICS,97.7,1125.0,97.70355224609376,MICS,Georgia MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KGZ,2018,lower,MICS,98.92,829.0,,other,,False
+KOR,2012,lower,FHES,100.0,1150.0,100.0,other,Republic of Korea FHES 2012 (GEMR).,False
+GEO,2016,lower,HIES,100.0,306.0,100.0,other,Georgia HIES 2016 (GEMR).,False
+AUS,2014,lower,SIH,98.03,1112.0,98.03,other,Australia SIH 2014 (GEMR).,False
+CUB,2019,lower,MICS,95.04,1058.0,94.09192657470705,MICS,Cuba MICS 2019. The survey collected data on school attendance for age 1-24 and educational attainment for age 1 and above.,True
+DZA,2019,lower,MICS,74.07000000000001,7009.0,73.24459075927734,MICS,Algeria MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GUY,2020,lower,MICS,96.35000000000001,1191.0,,other,,False
+PSE,2020,lower,MICS,88.14999999999999,2847.0,91.86077880859376,LFS,UIS based on PSE - LFS - Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+STP,2019,lower,MICS,68.04,867.0,60.01152038574219,MICS,Sao Tome and Principe MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TCD,2019,lower,MICS,17.25,5654.0,13.11137008666992,MICS,Chad MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+EGY,2015,lower,HIECS,81.71000000000001,3174.0,81.71000000000001,other,Egypt HIECS 2015 (GEMR).,False
+EGY,2017,lower,HIECS,84.06,3320.0,84.06,other,Egypt HIECS 2017 (GEMR).,False
+ISR,2013,lower,HES,98.5,3564.0,98.5,other,Israel HES 2013 (GEMR).,False
+ISR,2015,lower,HES,98.79,2833.0,98.79,other,Israel HES 2015 (GEMR).,False
+ISR,2017,lower,HES,98.66,2988.0,98.66,other,Israel HES 2017 (GEMR).,False
+ISR,2018,lower,HES,98.86,2795.0,98.86,other,Israel HES 2018 (GEMR).,False
+JOR,2013,lower,HEIS,92.74,1760.0,92.74,other,Jordan HEIS 2013 (GEMR).,False
+PSE,2017,lower,PECS,90.83,1284.0,90.83,other,Palestine PECS 2017 (GEMR).,False
+USA,2019,lower,CPS-ASEC,98.61999999999999,6378.0,98.62,other,United States of America CPS-ASEC 2019 (GEMR).,False
+USA,2018,lower,CPS-ASEC,98.59,7394.0,98.59,other,United States of America CPS-ASEC 2018 (GEMR).,False
+CAN,2010,lower,CIS,99.51,2597.0,99.51,other,Canada CIS 2010 (GEMR).,False
+BFA,2019,lower,EHCVM,40.27,2475.0,,other,,False
+CAF,2019,lower,MICS,12.31,2423.0,12.30510997772217,MICS,Central African Republic MICS 2018-19. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+COL,2016,lower,GEIH,76.67,41109.0,76.0999984741211,ECLAC,"ECLAC based on Gran Encuesta Integrada de Hogares 2016, Annual",False
+CRI,2018,lower,MICS,73.52,1380.0,73.04483032226562,MICS,Costa Rica MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+DOM,2019,lower,MICS,87.6,5271.0,77.32025146484375,MICS,Dominican Republic MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+FJI,2021,lower,MICS,88.99000000000001,863.0,88.98587036132812,MICS,Fiji MICS 2021. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+HND,2019,lower,MICS,57.14,5042.0,54.24007034301758,MICS,Honduras MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+IND,2020,lower,DHS,85.64,154302.0,89.2049331665039,LFS,UIS based on IND - LFS - Periodic Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+JOR,2017,lower,DHS,86.97,5700.0,87.05835723876953,DHS,Jordan DHS 2017-18. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+LBR,2019,lower,DHS,27.35,2191.0,27.35283088684082,DHS,Liberia DHS 2019-20. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MDG,2021,lower,DHS,23.46,5914.0,23.45500946044922,DHS,Madagascar DHS 2021. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MRT,2020,lower,DHS,23.11,3874.0,,other,,False
+MWI,2020,lower,MICS,23.07,7226.0,23.07473945617676,MICS,Malawi MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+NPL,2001,lower,DHS,30.55,3055.0,30.55,DHS,Nepal DHS 2001 (GEMR).,True
+NPL,2006,lower,DHS,42.32,2921.0,,other,,False
+NPL,2011,lower,DHS,59.58,3316.0,59.57857894897461,DHS,Nepal DHS 2011. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+NPL,2014,lower,MICS,65.57,3705.0,65.57288360595703,MICS,Nepal MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NPL,2016,lower,DHS,69.67999999999999,3077.0,69.48413848876953,DHS,Nepal DHS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NPL,2019,lower,MICS,71.87,2934.0,73.09626007080078,MICS,Nepal MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+PHL,2017,lower,DHS,78.32000000000001,6375.0,81.2548828125,DHS,Philippines DHS 2017. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+QAT,2012,lower,MICS,96.0,1219.0,96.00048065185548,MICS,Qatar MICS 2011-12. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+RUS,2020,lower,RLMS-HSE,99.72,387.0,99.72,other,Russian Federation RLMS-HSE 2020 (GEMR).,False
+RUS,2021,lower,RLMS-HSE,100.0,356.0,100.0,other,Russian Federation RLMS-HSE 2021 (GEMR).,False
+RWA,2020,lower,DHS,30.049999999999997,3220.0,30.04731941223145,DHS,Rwanda DHS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SLE,2019,lower,DHS,46.949999999999996,4256.0,46.95489883422852,DHS,Sierra Leone DHS 2019. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TJK,2017,lower,DHS,95.36,2424.0,94.231201171875,DHS,Tajikistan DHS 2017. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TUV,2019,lower,MICS,85.19,182.0,85.19387817382812,MICS,Tuvalu MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+UZB,2021,lower,MICS,99.06,2776.0,,other,,False
+VNM,2020,lower,MICS,94.81,1209.0,86.8127670288086,LFS,UIS based on VNM - LFS - Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+WSM,2019,lower,MICS,96.74000000000001,1106.0,96.99179077148438,DHS,Samoa DHS-MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,False
+NPL,2010,lower,MICS,49.45,2085.0,,other,,False
+USA,2013,lower,CPS-ASEC,98.54,5969.0,98.54,other,United States of America CPS-ASEC 2013 (GEMR).,False
+USA,2016,lower,CPS-ASEC,98.57000000000001,7723.0,98.7800064086914,other,United States of America American Community Survey (ACS) 2016 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+GEO,2013,lower,HIES,98.65,371.0,98.65,other,Georgia HIES 2013 (GEMR).,False
+PAN,2016,lower,ECH,81.33,2477.0,81.80000305175781,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2016, March",False
+USA,2017,lower,CPS-ASEC,98.22,7629.0,98.8206024169922,other,United States of America American Community Survey (ACS) 2017 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+AUS,2016,lower,SIH,97.96000000000001,1219.0,97.96,other,Australia SIH 2016 (GEMR).,False
+AUS,2018,lower,SIH,99.14,1077.0,99.14,other,Australia SIH 2018 (GEMR).,False
+MLI,2020,lower,EMOP,17.25,2281.0,,other,,False
+USA,2020,lower,CPS-ASEC,98.74000000000001,6620.0,98.79956817626952,other,United States of America American Community Survey (ACS) 2020 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+AUT,2006,lower,EU-LFS,100.0,7339.0,100.0,EU-LFS,Austria EU-LFS 2006 (GEMR).,True
+AUT,2007,lower,EU-LFS,97.56,7625.0,97.56,EU-LFS,Austria EU-LFS 2007 (GEMR).,True
+AUT,2008,lower,EU-LFS,98.69,7361.0,98.69,EU-LFS,Austria EU-LFS 2008 (GEMR).,True
+AUT,2009,lower,EU-LFS,97.99,7172.0,97.99,EU-LFS,Austria EU-LFS 2009 (GEMR).,True
+AUT,2010,lower,EU-LFS,98.09,6892.0,98.09,EU-LFS,Austria EU-LFS 2010 (GEMR).,True
+AUT,2011,lower,EU-LFS,98.22,6837.0,98.22,EU-LFS,Austria EU-LFS 2011 (GEMR).,True
+AUT,2012,lower,EU-LFS,98.67,6561.0,98.67,EU-LFS,Austria EU-LFS 2012 (GEMR).,True
+AUT,2013,lower,EU-LFS,98.17,6409.0,98.17,EU-LFS,Austria EU-LFS 2013 (GEMR).,True
+AUT,2014,lower,EU-LFS,98.31,6085.0,98.31,EU-LFS,Austria EU-LFS 2014 (GEMR).,True
+AUT,2015,lower,EU-LFS,98.26,5703.0,98.26,EU-LFS,Austria EU-LFS 2015 (GEMR).,True
+AUT,2016,lower,EU-LFS,98.3,5621.0,98.3,EU-LFS,Austria EU-LFS 2016 (GEMR).,True
+AUT,2017,lower,EU-LFS,97.92,5555.0,97.92,EU-LFS,Austria EU-LFS 2017 (GEMR).,True
+AUT,2018,lower,EU-LFS,97.44,5331.0,97.44,EU-LFS,Austria EU-LFS 2018 (GEMR).,True
+AUT,2019,lower,EU-LFS,97.15,5440.0,97.15,EU-LFS,Austria EU-LFS 2019 (GEMR).,True
+AUT,2020,lower,EU-LFS,97.21,5355.0,97.21,EU-LFS,Austria EU-LFS 2020 (GEMR).,True
+AUT,2021,lower,EU-LFS,97.98,5097.0,97.98,EU-LFS,Austria EU-LFS 2021 (GEMR).,True
+BEL,2006,lower,EU-LFS,86.22,4641.0,86.22,EU-LFS,Belgium EU-LFS 2006 (GEMR).,True
+BEL,2007,lower,EU-LFS,85.5,4602.0,85.5,EU-LFS,Belgium EU-LFS 2007 (GEMR).,True
+BEL,2008,lower,EU-LFS,84.28999999999999,4447.0,84.28999999999999,EU-LFS,Belgium EU-LFS 2008 (GEMR).,True
+BEL,2009,lower,EU-LFS,86.15,4378.0,86.15,EU-LFS,Belgium EU-LFS 2009 (GEMR).,True
+BEL,2010,lower,EU-LFS,82.28999999999999,4148.0,82.28999999999999,EU-LFS,Belgium EU-LFS 2010 (GEMR).,True
+BEL,2011,lower,EU-LFS,81.49,3605.0,81.49,EU-LFS,Belgium EU-LFS 2011 (GEMR).,True
+BEL,2012,lower,EU-LFS,82.34,3604.0,82.34,EU-LFS,Belgium EU-LFS 2012 (GEMR).,True
+BEL,2013,lower,EU-LFS,82.45,3456.0,82.45,EU-LFS,Belgium EU-LFS 2013 (GEMR).,True
+BEL,2014,lower,EU-LFS,91.88,3764.0,91.88,EU-LFS,Belgium EU-LFS 2014 (GEMR).,True
+BEL,2015,lower,EU-LFS,91.79,3487.0,91.79,EU-LFS,Belgium EU-LFS 2015 (GEMR).,True
+BEL,2016,lower,EU-LFS,93.85,3473.0,93.85,EU-LFS,Belgium EU-LFS 2016 (GEMR).,True
+BEL,2017,lower,EU-LFS,93.97999999999999,1650.0,93.98,EU-LFS,Belgium EU-LFS 2017 (GEMR).,True
+BEL,2018,lower,EU-LFS,94.15,1522.0,94.15,EU-LFS,Belgium EU-LFS 2018 (GEMR).,True
+BEL,2019,lower,EU-LFS,92.08,1664.0,92.08,EU-LFS,Belgium EU-LFS 2019 (GEMR).,True
+BEL,2020,lower,EU-LFS,94.56,1332.0,94.56,EU-LFS,Belgium EU-LFS 2020 (GEMR).,True
+BEL,2021,lower,EU-LFS,95.39999999999999,1270.0,95.4,EU-LFS,Belgium EU-LFS 2021 (GEMR).,True
+BGR,2006,lower,EU-LFS,93.84,4988.0,93.84,EU-LFS,Bulgaria EU-LFS 2006 (GEMR).,True
+BGR,2007,lower,EU-LFS,95.30999999999999,4669.0,95.31,EU-LFS,Bulgaria EU-LFS 2007 (GEMR).,True
+BGR,2008,lower,EU-LFS,95.12,1215.0,95.12,EU-LFS,Bulgaria EU-LFS 2008 (GEMR).,True
+BGR,2009,lower,EU-LFS,94.69,1234.0,94.69,EU-LFS,Bulgaria EU-LFS 2009 (GEMR).,True
+BGR,2010,lower,EU-LFS,96.47,1128.0,96.47,EU-LFS,Bulgaria EU-LFS 2010 (GEMR).,True
+BGR,2011,lower,EU-LFS,96.19,993.0,96.19,EU-LFS,Bulgaria EU-LFS 2011 (GEMR).,True
+BGR,2012,lower,EU-LFS,95.82000000000001,807.0,95.82,EU-LFS,Bulgaria EU-LFS 2012 (GEMR).,True
+BGR,2013,lower,EU-LFS,97.02,919.0,97.02,EU-LFS,Bulgaria EU-LFS 2013 (GEMR).,True
+BGR,2014,lower,EU-LFS,95.04,880.0,95.04,EU-LFS,Bulgaria EU-LFS 2014 (GEMR).,True
+BGR,2015,lower,EU-LFS,96.67,715.0,96.67,EU-LFS,Bulgaria EU-LFS 2015 (GEMR).,True
+BGR,2016,lower,EU-LFS,96.09,878.0,96.09,EU-LFS,Bulgaria EU-LFS 2016 (GEMR).,True
+BGR,2017,lower,EU-LFS,96.81,765.0,96.81,EU-LFS,Bulgaria EU-LFS 2017 (GEMR).,True
+BGR,2018,lower,EU-LFS,96.34,926.0,96.34,EU-LFS,Bulgaria EU-LFS 2018 (GEMR).,True
+BGR,2019,lower,EU-LFS,94.51,884.0,94.51,EU-LFS,Bulgaria EU-LFS 2019 (GEMR).,True
+BGR,2020,lower,EU-LFS,95.21,750.0,95.21,EU-LFS,Bulgaria EU-LFS 2020 (GEMR).,True
+BGR,2021,lower,EU-LFS,97.99,803.0,97.99,EU-LFS,Bulgaria EU-LFS 2021 (GEMR).,True
+CHE,2006,lower,EU-LFS,95.44,1548.0,95.44,EU-LFS,Switzerland EU-LFS 2006 (GEMR).,True
+CHE,2007,lower,EU-LFS,95.64,1624.0,95.64,EU-LFS,Switzerland EU-LFS 2007 (GEMR).,True
+CHE,2008,lower,EU-LFS,93.74,1642.0,93.74,EU-LFS,Switzerland EU-LFS 2008 (GEMR).,True
+CHE,2009,lower,EU-LFS,93.15,1709.0,93.15,EU-LFS,Switzerland EU-LFS 2009 (GEMR).,True
+CHE,2010,lower,EU-LFS,98.4,1790.0,98.4,EU-LFS,Switzerland EU-LFS 2010 (GEMR).,True
+CHE,2011,lower,EU-LFS,98.19,1936.0,98.19,EU-LFS,Switzerland EU-LFS 2011 (GEMR).,True
+CHE,2012,lower,EU-LFS,98.33,1933.0,98.33,EU-LFS,Switzerland EU-LFS 2012 (GEMR).,True
+CHE,2013,lower,EU-LFS,98.4,1810.0,98.4,EU-LFS,Switzerland EU-LFS 2013 (GEMR).,True
+CHE,2014,lower,EU-LFS,98.85000000000001,2225.0,98.85,EU-LFS,Switzerland EU-LFS 2014 (GEMR).,True
+CHE,2015,lower,EU-LFS,98.8,2691.0,98.8,EU-LFS,Switzerland EU-LFS 2015 (GEMR).,True
+CHE,2016,lower,EU-LFS,98.64,2598.0,98.64,EU-LFS,Switzerland EU-LFS 2016 (GEMR).,True
+CHE,2017,lower,EU-LFS,98.5,2534.0,98.5,EU-LFS,Switzerland EU-LFS 2017 (GEMR).,True
+CHE,2018,lower,EU-LFS,98.33,2532.0,98.33,EU-LFS,Switzerland EU-LFS 2018 (GEMR).,True
+CHE,2019,lower,EU-LFS,97.81,2305.0,97.81,EU-LFS,Switzerland EU-LFS 2019 (GEMR).,True
+CHE,2020,lower,EU-LFS,98.34,2352.0,98.34,EU-LFS,Switzerland EU-LFS 2020 (GEMR).,True
+CHE,2021,lower,EU-LFS,98.7,2433.0,98.7,EU-LFS,Switzerland EU-LFS 2021 (GEMR).,True
+CYP,2006,lower,EU-LFS,95.21,1163.0,95.21,EU-LFS,Cyprus EU-LFS 2006 (GEMR).,True
+CYP,2007,lower,EU-LFS,97.11,1175.0,97.11,EU-LFS,Cyprus EU-LFS 2007 (GEMR).,True
+CYP,2008,lower,EU-LFS,97.06,1261.0,97.06,EU-LFS,Cyprus EU-LFS 2008 (GEMR).,True
+CYP,2009,lower,EU-LFS,98.33,1123.0,98.33,EU-LFS,Cyprus EU-LFS 2009 (GEMR).,True
+CYP,2010,lower,EU-LFS,96.84,1225.0,96.84,EU-LFS,Cyprus EU-LFS 2010 (GEMR).,True
+CYP,2011,lower,EU-LFS,95.72,1356.0,95.72,EU-LFS,Cyprus EU-LFS 2011 (GEMR).,True
+CYP,2012,lower,EU-LFS,96.78999999999999,1353.0,96.79,EU-LFS,Cyprus EU-LFS 2012 (GEMR).,True
+CYP,2013,lower,EU-LFS,98.87,1185.0,98.87,EU-LFS,Cyprus EU-LFS 2013 (GEMR).,True
+CYP,2014,lower,EU-LFS,98.87,985.0,98.87,EU-LFS,Cyprus EU-LFS 2014 (GEMR).,True
+CYP,2015,lower,EU-LFS,96.91,1066.0,96.91,EU-LFS,Cyprus EU-LFS 2015 (GEMR).,True
+CYP,2016,lower,EU-LFS,96.12,1094.0,96.12,EU-LFS,Cyprus EU-LFS 2016 (GEMR).,True
+CYP,2017,lower,EU-LFS,96.56,1035.0,96.56,EU-LFS,Cyprus EU-LFS 2017 (GEMR).,True
+CYP,2018,lower,EU-LFS,97.68,901.0,97.68,EU-LFS,Cyprus EU-LFS 2018 (GEMR).,True
+CYP,2019,lower,EU-LFS,94.17,823.0,94.17,EU-LFS,Cyprus EU-LFS 2019 (GEMR).,True
+CYP,2020,lower,EU-LFS,94.85,842.0,94.85,EU-LFS,Cyprus EU-LFS 2020 (GEMR).,True
+CYP,2021,lower,EU-LFS,95.25,846.0,95.25,EU-LFS,Cyprus EU-LFS 2021 (GEMR).,True
+DEU,2006,lower,EU-LFS,94.47,1590.0,94.47,EU-LFS,Germany EU-LFS 2006 (GEMR).,True
+DEU,2007,lower,EU-LFS,95.28,1686.0,95.28,EU-LFS,Germany EU-LFS 2007 (GEMR).,True
+DEU,2008,lower,EU-LFS,93.83,1573.0,93.83,EU-LFS,Germany EU-LFS 2008 (GEMR).,True
+DEU,2009,lower,EU-LFS,92.53,1672.0,92.53,EU-LFS,Germany EU-LFS 2009 (GEMR).,True
+DEU,2010,lower,EU-LFS,94.04,1444.0,94.04,EU-LFS,Germany EU-LFS 2010 (GEMR).,True
+DEU,2011,lower,EU-LFS,96.23,1435.0,96.23,EU-LFS,Germany EU-LFS 2011 (GEMR).,True
+DEU,2012,lower,EU-LFS,96.57,13509.0,96.57,EU-LFS,Germany EU-LFS 2012 (GEMR).,True
+DEU,2013,lower,EU-LFS,96.89999999999999,13185.0,96.9,EU-LFS,Germany EU-LFS 2013 (GEMR).,True
+DEU,2014,lower,EU-LFS,93.87,13464.0,93.87,EU-LFS,Germany EU-LFS 2014 (GEMR).,True
+DEU,2015,lower,EU-LFS,92.62,13783.0,92.62,EU-LFS,Germany EU-LFS 2015 (GEMR).,True
+DEU,2016,lower,EU-LFS,93.22,15395.0,93.22,EU-LFS,Germany EU-LFS 2016 (GEMR).,True
+DEU,2017,lower,EU-LFS,93.16,16123.0,93.16,EU-LFS,Germany EU-LFS 2017 (GEMR).,True
+DEU,2018,lower,EU-LFS,92.99,15567.0,92.99,EU-LFS,Germany EU-LFS 2018 (GEMR).,True
+DEU,2019,lower,EU-LFS,92.69,15631.0,92.69,EU-LFS,Germany EU-LFS 2019 (GEMR).,True
+DEU,2020,lower,EU-LFS,93.64,3744.0,93.64,EU-LFS,Germany EU-LFS 2020 (GEMR).,True
+DEU,2021,lower,EU-LFS,92.2,4985.0,92.2,EU-LFS,Germany EU-LFS 2021 (GEMR).,True
+DNK,2006,lower,EU-LFS,99.31,1493.0,99.31,EU-LFS,Denmark EU-LFS 2006 (GEMR).,True
+DNK,2007,lower,EU-LFS,99.89,3364.0,99.89,EU-LFS,Denmark EU-LFS 2007 (GEMR).,True
+DNK,2008,lower,EU-LFS,99.91,3242.0,99.91,EU-LFS,Denmark EU-LFS 2008 (GEMR).,True
+DNK,2009,lower,EU-LFS,100.0,4498.0,100.0,EU-LFS,Denmark EU-LFS 2009 (GEMR).,True
+DNK,2010,lower,EU-LFS,100.0,6383.0,100.0,EU-LFS,Denmark EU-LFS 2010 (GEMR).,True
+DNK,2011,lower,EU-LFS,100.0,7735.0,100.0,EU-LFS,Denmark EU-LFS 2011 (GEMR).,True
+DNK,2012,lower,EU-LFS,99.97,8117.0,99.97,EU-LFS,Denmark EU-LFS 2012 (GEMR).,True
+DNK,2013,lower,EU-LFS,99.87,7704.0,99.87,EU-LFS,Denmark EU-LFS 2013 (GEMR).,True
+DNK,2014,lower,EU-LFS,98.4,7483.0,98.4,EU-LFS,Denmark EU-LFS 2014 (GEMR).,True
+DNK,2015,lower,EU-LFS,98.59,7512.0,98.59,EU-LFS,Denmark EU-LFS 2015 (GEMR).,True
+DNK,2016,lower,EU-LFS,98.97,5184.0,98.97,EU-LFS,Denmark EU-LFS 2016 (GEMR).,True
+DNK,2017,lower,EU-LFS,99.07000000000001,5156.0,99.07,EU-LFS,Denmark EU-LFS 2017 (GEMR).,True
+DNK,2018,lower,EU-LFS,99.00999999999999,5133.0,99.01,EU-LFS,Denmark EU-LFS 2018 (GEMR).,True
+DNK,2019,lower,EU-LFS,98.79,5175.0,98.79,EU-LFS,Denmark EU-LFS 2019 (GEMR).,True
+DNK,2020,lower,EU-LFS,98.77,5016.0,98.77,EU-LFS,Denmark EU-LFS 2020 (GEMR).,True
+DNK,2021,lower,EU-LFS,98.83999999999999,4182.0,98.84,EU-LFS,Denmark EU-LFS 2021 (GEMR).,True
+ESP,2006,lower,EU-LFS,92.25999999999999,3530.0,92.26,EU-LFS,Spain EU-LFS 2006 (GEMR).,True
+ESP,2007,lower,EU-LFS,90.97,3528.0,90.97,EU-LFS,Spain EU-LFS 2007 (GEMR).,True
+ESP,2008,lower,EU-LFS,87.96000000000001,3447.0,87.96000000000001,EU-LFS,Spain EU-LFS 2008 (GEMR).,True
+ESP,2009,lower,EU-LFS,85.53,3650.0,85.53,EU-LFS,Spain EU-LFS 2009 (GEMR).,True
+ESP,2010,lower,EU-LFS,88.36,3576.0,88.36,EU-LFS,Spain EU-LFS 2010 (GEMR).,True
+ESP,2011,lower,EU-LFS,88.11,3329.0,88.11,EU-LFS,Spain EU-LFS 2011 (GEMR).,True
+ESP,2012,lower,EU-LFS,90.92,3467.0,90.92,EU-LFS,Spain EU-LFS 2012 (GEMR).,True
+ESP,2013,lower,EU-LFS,87.18,3228.0,87.18,EU-LFS,Spain EU-LFS 2013 (GEMR).,True
+ESP,2014,lower,EU-LFS,93.58999999999999,3164.0,93.59,EU-LFS,Spain EU-LFS 2014 (GEMR).,True
+ESP,2015,lower,EU-LFS,95.05,3164.0,95.05,EU-LFS,Spain EU-LFS 2015 (GEMR).,True
+ESP,2016,lower,EU-LFS,94.28999999999999,3095.0,94.29,EU-LFS,Spain EU-LFS 2016 (GEMR).,True
+ESP,2017,lower,EU-LFS,96.53,2917.0,96.53,EU-LFS,Spain EU-LFS 2017 (GEMR).,True
+ESP,2018,lower,EU-LFS,95.75,2915.0,95.75,EU-LFS,Spain EU-LFS 2018 (GEMR).,True
+ESP,2019,lower,EU-LFS,95.93,2963.0,95.93,EU-LFS,Spain EU-LFS 2019 (GEMR).,True
+ESP,2020,lower,EU-LFS,96.84,3118.0,96.84,EU-LFS,Spain EU-LFS 2020 (GEMR).,True
+ESP,2021,lower,EU-LFS,97.23,3059.0,97.23,EU-LFS,Spain EU-LFS 2021 (GEMR).,True
+EST,2006,lower,EU-LFS,96.67,1396.0,96.67,EU-LFS,Estonia EU-LFS 2006 (GEMR).,True
+EST,2007,lower,EU-LFS,96.97,1693.0,96.97,EU-LFS,Estonia EU-LFS 2007 (GEMR).,True
+EST,2008,lower,EU-LFS,96.46000000000001,1467.0,96.46,EU-LFS,Estonia EU-LFS 2008 (GEMR).,True
+EST,2009,lower,EU-LFS,96.75,1308.0,96.75,EU-LFS,Estonia EU-LFS 2009 (GEMR).,True
+EST,2010,lower,EU-LFS,97.48,1224.0,97.48,EU-LFS,Estonia EU-LFS 2010 (GEMR).,True
+EST,2011,lower,EU-LFS,97.92999999999999,1269.0,97.93,EU-LFS,Estonia EU-LFS 2011 (GEMR).,True
+EST,2012,lower,EU-LFS,99.1,1242.0,99.1,EU-LFS,Estonia EU-LFS 2012 (GEMR).,True
+EST,2013,lower,EU-LFS,98.19,1056.0,98.19,EU-LFS,Estonia EU-LFS 2013 (GEMR).,True
+EST,2014,lower,EU-LFS,99.13,1035.0,99.13,EU-LFS,Estonia EU-LFS 2014 (GEMR).,True
+EST,2015,lower,EU-LFS,98.82,976.0,98.82,EU-LFS,Estonia EU-LFS 2015 (GEMR).,True
+EST,2016,lower,EU-LFS,98.95,980.0,98.95,EU-LFS,Estonia EU-LFS 2016 (GEMR).,True
+EST,2017,lower,EU-LFS,99.07000000000001,1074.0,99.07,EU-LFS,Estonia EU-LFS 2017 (GEMR).,True
+EST,2018,lower,EU-LFS,98.9,937.0,98.9,EU-LFS,Estonia EU-LFS 2018 (GEMR).,True
+EST,2019,lower,EU-LFS,99.03,890.0,99.03,EU-LFS,Estonia EU-LFS 2019 (GEMR).,True
+EST,2020,lower,EU-LFS,98.48,1065.0,98.48,EU-LFS,Estonia EU-LFS 2020 (GEMR).,True
+EST,2021,lower,EU-LFS,99.49,1071.0,99.49,EU-LFS,Estonia EU-LFS 2021 (GEMR).,True
+FIN,2006,lower,EU-LFS,99.57000000000001,1268.0,99.57,EU-LFS,Finland EU-LFS 2006 (GEMR).,True
+FIN,2007,lower,EU-LFS,99.3,1022.0,99.3,EU-LFS,Finland EU-LFS 2007 (GEMR).,True
+FIN,2008,lower,EU-LFS,99.71,1010.0,99.71,EU-LFS,Finland EU-LFS 2008 (GEMR).,True
+FIN,2009,lower,EU-LFS,99.59,1019.0,99.59,EU-LFS,Finland EU-LFS 2009 (GEMR).,True
+FIN,2010,lower,EU-LFS,99.44,1089.0,99.44,EU-LFS,Finland EU-LFS 2010 (GEMR).,True
+FIN,2011,lower,EU-LFS,99.67,985.0,99.67,EU-LFS,Finland EU-LFS 2011 (GEMR).,True
+FIN,2012,lower,EU-LFS,99.66000000000001,924.0,99.66,EU-LFS,Finland EU-LFS 2012 (GEMR).,True
+FIN,2013,lower,EU-LFS,99.71,916.0,99.71,EU-LFS,Finland EU-LFS 2013 (GEMR).,True
+FIN,2014,lower,EU-LFS,99.69,860.0,99.69,EU-LFS,Finland EU-LFS 2014 (GEMR).,True
+FIN,2015,lower,EU-LFS,98.57000000000001,843.0,98.57,EU-LFS,Finland EU-LFS 2015 (GEMR).,True
+FIN,2016,lower,EU-LFS,99.41,791.0,99.41,EU-LFS,Finland EU-LFS 2016 (GEMR).,True
+FIN,2017,lower,EU-LFS,99.29,751.0,99.29,EU-LFS,Finland EU-LFS 2017 (GEMR).,True
+FIN,2018,lower,EU-LFS,99.47,709.0,99.47,EU-LFS,Finland EU-LFS 2018 (GEMR).,True
+FIN,2019,lower,EU-LFS,99.3,645.0,99.3,EU-LFS,Finland EU-LFS 2019 (GEMR).,True
+FIN,2020,lower,EU-LFS,99.08,592.0,99.08,EU-LFS,Finland EU-LFS 2020 (GEMR).,True
+FIN,2021,lower,EU-LFS,99.53999999999999,481.0,99.54,EU-LFS,Finland EU-LFS 2021 (GEMR).,True
+FRA,2006,lower,EU-LFS,98.67,4608.0,98.67,EU-LFS,France EU-LFS 2006 (GEMR).,True
+FRA,2007,lower,EU-LFS,98.50999999999999,4749.0,98.51,EU-LFS,France EU-LFS 2007 (GEMR).,True
+FRA,2008,lower,EU-LFS,98.53,4621.0,98.53,EU-LFS,France EU-LFS 2008 (GEMR).,True
+FRA,2009,lower,EU-LFS,98.33,5688.0,98.33,EU-LFS,France EU-LFS 2009 (GEMR).,True
+FRA,2010,lower,EU-LFS,98.53,6134.0,98.53,EU-LFS,France EU-LFS 2010 (GEMR).,True
+FRA,2011,lower,EU-LFS,97.99,6308.0,97.99,EU-LFS,France EU-LFS 2011 (GEMR).,True
+FRA,2012,lower,EU-LFS,98.54,6258.0,98.54,EU-LFS,France EU-LFS 2012 (GEMR).,True
+FRA,2013,lower,EU-LFS,98.83,2787.0,98.83,EU-LFS,France EU-LFS 2013 (GEMR).,True
+FRA,2014,lower,EU-LFS,98.47,3204.0,98.47,EU-LFS,France EU-LFS 2014 (GEMR).,True
+FRA,2015,lower,EU-LFS,98.92999999999999,3226.0,98.93,EU-LFS,France EU-LFS 2015 (GEMR).,True
+FRA,2016,lower,EU-LFS,98.69,3281.0,98.69,EU-LFS,France EU-LFS 2016 (GEMR).,True
+FRA,2017,lower,EU-LFS,98.36,3035.0,98.36,EU-LFS,France EU-LFS 2017 (GEMR).,True
+FRA,2018,lower,EU-LFS,98.82,3160.0,98.82,EU-LFS,France EU-LFS 2018 (GEMR).,True
+FRA,2019,lower,EU-LFS,98.79,3129.0,98.79,EU-LFS,France EU-LFS 2019 (GEMR).,True
+FRA,2020,lower,EU-LFS,98.15,2203.0,98.15,EU-LFS,France EU-LFS 2020 (GEMR).,True
+FRA,2021,lower,EU-LFS,98.27,2455.0,98.27,EU-LFS,France EU-LFS 2021 (GEMR).,True
+GBR,2006,lower,EU-LFS,99.27,4505.0,99.27,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2006 (GEMR).,True
+GBR,2007,lower,EU-LFS,98.54,4470.0,98.54,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2007 (GEMR).,True
+GBR,2008,lower,EU-LFS,99.07000000000001,3735.0,99.07,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2008 (GEMR).,True
+GBR,2009,lower,EU-LFS,98.88,3520.0,98.88,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2009 (GEMR).,True
+GBR,2010,lower,EU-LFS,99.21,3377.0,99.21,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2010 (GEMR).,True
+GBR,2011,lower,EU-LFS,99.27,2903.0,99.27,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2011 (GEMR).,True
+GBR,2012,lower,EU-LFS,99.56,2808.0,99.56,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2012 (GEMR).,True
+GBR,2013,lower,EU-LFS,99.4,2622.0,99.4,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2013 (GEMR).,True
+GBR,2014,lower,EU-LFS,99.92,2920.0,99.92,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2014 (GEMR).,True
+GBR,2015,lower,EU-LFS,99.95,2678.0,99.95,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2015 (GEMR).,True
+GBR,2016,lower,EU-LFS,99.71,2542.0,99.71,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2016 (GEMR).,True
+GBR,2017,lower,EU-LFS,99.41,2481.0,99.41,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2017 (GEMR).,True
+GBR,2018,lower,EU-LFS,99.59,2513.0,99.59,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2018 (GEMR).,True
+GBR,2019,lower,EU-LFS,99.59,2451.0,99.59,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2019 (GEMR).,True
+GRC,2006,lower,EU-LFS,95.83,8945.0,95.83,EU-LFS,Greece EU-LFS 2006 (GEMR).,True
+GRC,2007,lower,EU-LFS,96.08,8485.0,96.08,EU-LFS,Greece EU-LFS 2007 (GEMR).,True
+GRC,2008,lower,EU-LFS,96.89,8014.0,96.89,EU-LFS,Greece EU-LFS 2008 (GEMR).,True
+GRC,2009,lower,EU-LFS,96.49,8278.0,96.49,EU-LFS,Greece EU-LFS 2009 (GEMR).,True
+GRC,2010,lower,EU-LFS,96.22,8276.0,96.22,EU-LFS,Greece EU-LFS 2010 (GEMR).,True
+GRC,2011,lower,EU-LFS,96.41,7453.0,96.41,EU-LFS,Greece EU-LFS 2011 (GEMR).,True
+GRC,2012,lower,EU-LFS,96.86,6780.0,96.86,EU-LFS,Greece EU-LFS 2012 (GEMR).,True
+GRC,2013,lower,EU-LFS,96.67,7062.0,96.67,EU-LFS,Greece EU-LFS 2013 (GEMR).,True
+GRC,2014,lower,EU-LFS,97.2,6371.0,97.2,EU-LFS,Greece EU-LFS 2014 (GEMR).,True
+GRC,2015,lower,EU-LFS,97.81,6155.0,97.81,EU-LFS,Greece EU-LFS 2015 (GEMR).,True
+GRC,2016,lower,EU-LFS,98.54,6425.0,98.54,EU-LFS,Greece EU-LFS 2016 (GEMR).,True
+GRC,2017,lower,EU-LFS,97.56,6181.0,97.56,EU-LFS,Greece EU-LFS 2017 (GEMR).,True
+GRC,2018,lower,EU-LFS,98.35000000000001,5818.0,98.35,EU-LFS,Greece EU-LFS 2018 (GEMR).,True
+GRC,2019,lower,EU-LFS,98.52,5236.0,98.52,EU-LFS,Greece EU-LFS 2019 (GEMR).,True
+GRC,2020,lower,EU-LFS,98.94,4515.0,98.94,EU-LFS,Greece EU-LFS 2020 (GEMR).,True
+GRC,2021,lower,EU-LFS,98.11999999999999,588.0,98.12,EU-LFS,Greece EU-LFS 2021 (GEMR).,True
+HRV,2006,lower,EU-LFS,98.72,1295.0,98.72,EU-LFS,Croatia EU-LFS 2006 (GEMR).,True
+HRV,2007,lower,EU-LFS,99.13,1762.0,99.13,EU-LFS,Croatia EU-LFS 2007 (GEMR).,True
+HRV,2008,lower,EU-LFS,98.55000000000001,1700.0,98.55,EU-LFS,Croatia EU-LFS 2008 (GEMR).,True
+HRV,2009,lower,EU-LFS,98.92,1596.0,98.92,EU-LFS,Croatia EU-LFS 2009 (GEMR).,True
+HRV,2010,lower,EU-LFS,97.7,1464.0,97.7,EU-LFS,Croatia EU-LFS 2010 (GEMR).,True
+HRV,2011,lower,EU-LFS,98.61999999999999,1383.0,98.62,EU-LFS,Croatia EU-LFS 2011 (GEMR).,True
+HRV,2012,lower,EU-LFS,99.47,1366.0,99.47,EU-LFS,Croatia EU-LFS 2012 (GEMR).,True
+HRV,2013,lower,EU-LFS,98.97,1367.0,98.97,EU-LFS,Croatia EU-LFS 2013 (GEMR).,True
+HRV,2014,lower,EU-LFS,98.86,1375.0,98.86,EU-LFS,Croatia EU-LFS 2014 (GEMR).,True
+HRV,2015,lower,EU-LFS,98.76,1451.0,98.76,EU-LFS,Croatia EU-LFS 2015 (GEMR).,True
+HRV,2016,lower,EU-LFS,98.77,1151.0,98.77,EU-LFS,Croatia EU-LFS 2016 (GEMR).,True
+HRV,2017,lower,EU-LFS,99.00999999999999,1074.0,99.01,EU-LFS,Croatia EU-LFS 2017 (GEMR).,True
+HRV,2018,lower,EU-LFS,99.03999999999999,1179.0,99.04,EU-LFS,Croatia EU-LFS 2018 (GEMR).,True
+HRV,2019,lower,EU-LFS,98.6,1103.0,98.6,EU-LFS,Croatia EU-LFS 2019 (GEMR).,True
+HRV,2020,lower,EU-LFS,98.35000000000001,1016.0,98.35,EU-LFS,Croatia EU-LFS 2020 (GEMR).,True
+HRV,2021,lower,EU-LFS,99.57000000000001,1140.0,99.57,EU-LFS,Croatia EU-LFS 2021 (GEMR).,True
+HUN,2006,lower,EU-LFS,97.85000000000001,12295.0,97.85,EU-LFS,Hungary EU-LFS 2006 (GEMR).,True
+HUN,2007,lower,EU-LFS,98.52,12082.0,98.52,EU-LFS,Hungary EU-LFS 2007 (GEMR).,True
+HUN,2008,lower,EU-LFS,98.15,11742.0,98.15,EU-LFS,Hungary EU-LFS 2008 (GEMR).,True
+HUN,2009,lower,EU-LFS,98.54,11959.0,98.54,EU-LFS,Hungary EU-LFS 2009 (GEMR).,True
+HUN,2010,lower,EU-LFS,98.55000000000001,11458.0,98.55,EU-LFS,Hungary EU-LFS 2010 (GEMR).,True
+HUN,2011,lower,EU-LFS,98.41,11089.0,98.41,EU-LFS,Hungary EU-LFS 2011 (GEMR).,True
+HUN,2012,lower,EU-LFS,98.86,10244.0,98.86,EU-LFS,Hungary EU-LFS 2012 (GEMR).,True
+HUN,2013,lower,EU-LFS,98.65,9195.0,98.65,EU-LFS,Hungary EU-LFS 2013 (GEMR).,True
+HUN,2014,lower,EU-LFS,98.88,8826.0,98.88,EU-LFS,Hungary EU-LFS 2014 (GEMR).,True
+HUN,2015,lower,EU-LFS,98.87,7821.0,98.87,EU-LFS,Hungary EU-LFS 2015 (GEMR).,True
+HUN,2016,lower,EU-LFS,98.89,7193.0,98.89,EU-LFS,Hungary EU-LFS 2016 (GEMR).,True
+HUN,2017,lower,EU-LFS,98.59,6938.0,98.59,EU-LFS,Hungary EU-LFS 2017 (GEMR).,True
+HUN,2018,lower,EU-LFS,98.47,6417.0,98.47,EU-LFS,Hungary EU-LFS 2018 (GEMR).,True
+HUN,2019,lower,EU-LFS,98.04,6236.0,98.04,EU-LFS,Hungary EU-LFS 2019 (GEMR).,True
+HUN,2020,lower,EU-LFS,98.41,6133.0,98.41,EU-LFS,Hungary EU-LFS 2020 (GEMR).,True
+HUN,2021,lower,EU-LFS,98.41,6719.0,98.41,EU-LFS,Hungary EU-LFS 2021 (GEMR).,True
+ITA,2006,lower,EU-LFS,98.64,21536.0,98.64,EU-LFS,Italy EU-LFS 2006 (GEMR).,True
+ITA,2007,lower,EU-LFS,98.72,21102.0,98.72,EU-LFS,Italy EU-LFS 2007 (GEMR).,True
+ITA,2008,lower,EU-LFS,98.48,20808.0,98.48,EU-LFS,Italy EU-LFS 2008 (GEMR).,True
+ITA,2009,lower,EU-LFS,98.69,19805.0,98.69,EU-LFS,Italy EU-LFS 2009 (GEMR).,True
+ITA,2010,lower,EU-LFS,98.58,19453.0,98.58,EU-LFS,Italy EU-LFS 2010 (GEMR).,True
+ITA,2011,lower,EU-LFS,98.9,18764.0,98.9,EU-LFS,Italy EU-LFS 2011 (GEMR).,True
+ITA,2012,lower,EU-LFS,98.58,16937.0,98.58,EU-LFS,Italy EU-LFS 2012 (GEMR).,True
+ITA,2013,lower,EU-LFS,98.95,17289.0,98.95,EU-LFS,Italy EU-LFS 2013 (GEMR).,True
+ITA,2014,lower,EU-LFS,98.72999999999999,17355.0,98.73,EU-LFS,Italy EU-LFS 2014 (GEMR).,True
+ITA,2015,lower,EU-LFS,98.65,16938.0,98.65,EU-LFS,Italy EU-LFS 2015 (GEMR).,True
+ITA,2016,lower,EU-LFS,98.96000000000001,16497.0,98.96,EU-LFS,Italy EU-LFS 2016 (GEMR).,True
+ITA,2017,lower,EU-LFS,99.08,16563.0,99.08,EU-LFS,Italy EU-LFS 2017 (GEMR).,True
+ITA,2018,lower,EU-LFS,99.00999999999999,16654.0,99.01,EU-LFS,Italy EU-LFS 2018 (GEMR).,True
+ITA,2019,lower,EU-LFS,99.2,16128.0,99.2,EU-LFS,Italy EU-LFS 2019 (GEMR).,True
+ITA,2020,lower,EU-LFS,99.28,15064.0,99.28,EU-LFS,Italy EU-LFS 2020 (GEMR).,True
+ITA,2021,lower,EU-LFS,99.38,14662.0,99.38,EU-LFS,Italy EU-LFS 2021 (GEMR).,True
+LTU,2006,lower,EU-LFS,97.84,2716.0,97.84,EU-LFS,Lithuania EU-LFS 2006 (GEMR).,True
+LTU,2007,lower,EU-LFS,98.8,3583.0,98.8,EU-LFS,Lithuania EU-LFS 2007 (GEMR).,True
+LTU,2008,lower,EU-LFS,98.79,2895.0,98.79,EU-LFS,Lithuania EU-LFS 2008 (GEMR).,True
+LTU,2009,lower,EU-LFS,99.03999999999999,3317.0,99.04,EU-LFS,Lithuania EU-LFS 2009 (GEMR).,True
+LTU,2010,lower,EU-LFS,98.68,3236.0,98.68,EU-LFS,Lithuania EU-LFS 2010 (GEMR).,True
+LTU,2011,lower,EU-LFS,99.07000000000001,2999.0,99.07,EU-LFS,Lithuania EU-LFS 2011 (GEMR).,True
+LTU,2012,lower,EU-LFS,99.00999999999999,2777.0,99.01,EU-LFS,Lithuania EU-LFS 2012 (GEMR).,True
+LTU,2013,lower,EU-LFS,98.28,2581.0,98.28,EU-LFS,Lithuania EU-LFS 2013 (GEMR).,True
+LTU,2014,lower,EU-LFS,98.46000000000001,2186.0,98.46,EU-LFS,Lithuania EU-LFS 2014 (GEMR).,True
+LTU,2015,lower,EU-LFS,98.78,1918.0,98.78,EU-LFS,Lithuania EU-LFS 2015 (GEMR).,True
+LTU,2016,lower,EU-LFS,98.25,1758.0,98.25,EU-LFS,Lithuania EU-LFS 2016 (GEMR).,True
+LTU,2017,lower,EU-LFS,98.47,1796.0,98.47,EU-LFS,Lithuania EU-LFS 2017 (GEMR).,True
+LTU,2018,lower,EU-LFS,99.07000000000001,1784.0,99.07,EU-LFS,Lithuania EU-LFS 2018 (GEMR).,True
+LTU,2019,lower,EU-LFS,99.06,1584.0,99.06,EU-LFS,Lithuania EU-LFS 2019 (GEMR).,True
+LTU,2020,lower,EU-LFS,98.8,1445.0,98.8,EU-LFS,Lithuania EU-LFS 2020 (GEMR).,True
+LTU,2021,lower,EU-LFS,99.09,1301.0,99.09,EU-LFS,Lithuania EU-LFS 2021 (GEMR).,True
+LUX,2006,lower,EU-LFS,95.24000000000001,3056.0,95.24,EU-LFS,Luxembourg EU-LFS 2006 (GEMR).,True
+LUX,2007,lower,EU-LFS,92.4,809.0,92.4,EU-LFS,Luxembourg EU-LFS 2007 (GEMR).,True
+LUX,2008,lower,EU-LFS,92.72,568.0,92.72,EU-LFS,Luxembourg EU-LFS 2008 (GEMR).,True
+LUX,2009,lower,EU-LFS,96.44,643.0,96.44,EU-LFS,Luxembourg EU-LFS 2009 (GEMR).,True
+LUX,2010,lower,EU-LFS,92.91,667.0,92.91,EU-LFS,Luxembourg EU-LFS 2010 (GEMR).,True
+LUX,2011,lower,EU-LFS,92.54,744.0,92.54,EU-LFS,Luxembourg EU-LFS 2011 (GEMR).,True
+LUX,2012,lower,EU-LFS,94.16,895.0,94.16,EU-LFS,Luxembourg EU-LFS 2012 (GEMR).,True
+LUX,2013,lower,EU-LFS,94.3,580.0,94.3,EU-LFS,Luxembourg EU-LFS 2013 (GEMR).,True
+LUX,2014,lower,EU-LFS,92.5,464.0,92.5,EU-LFS,Luxembourg EU-LFS 2014 (GEMR).,True
+LUX,2015,lower,EU-LFS,93.89,472.0,93.89,EU-LFS,Luxembourg EU-LFS 2015 (GEMR).,True
+LUX,2016,lower,EU-LFS,92.97,375.0,92.97,EU-LFS,Luxembourg EU-LFS 2016 (GEMR).,True
+LUX,2017,lower,EU-LFS,93.4,466.0,93.4,EU-LFS,Luxembourg EU-LFS 2017 (GEMR).,True
+LUX,2018,lower,EU-LFS,93.8,471.0,93.8,EU-LFS,Luxembourg EU-LFS 2018 (GEMR).,True
+LUX,2019,lower,EU-LFS,94.07,458.0,94.07,EU-LFS,Luxembourg EU-LFS 2019 (GEMR).,True
+LUX,2020,lower,EU-LFS,92.30000000000001,395.0,92.3,EU-LFS,Luxembourg EU-LFS 2020 (GEMR).,True
+LUX,2021,lower,EU-LFS,96.52,315.0,96.52,EU-LFS,Luxembourg EU-LFS 2021 (GEMR).,True
+LVA,2006,lower,EU-LFS,98.77,970.0,98.77,EU-LFS,Latvia EU-LFS 2006 (GEMR).,True
+LVA,2007,lower,EU-LFS,97.99,1892.0,97.99,EU-LFS,Latvia EU-LFS 2007 (GEMR).,True
+LVA,2008,lower,EU-LFS,96.87,1890.0,96.87,EU-LFS,Latvia EU-LFS 2008 (GEMR).,True
+LVA,2009,lower,EU-LFS,97.82,1921.0,97.82,EU-LFS,Latvia EU-LFS 2009 (GEMR).,True
+LVA,2010,lower,EU-LFS,97.71,1667.0,97.71,EU-LFS,Latvia EU-LFS 2010 (GEMR).,True
+LVA,2011,lower,EU-LFS,98.6,1443.0,98.6,EU-LFS,Latvia EU-LFS 2011 (GEMR).,True
+LVA,2012,lower,EU-LFS,97.97,1288.0,97.97,EU-LFS,Latvia EU-LFS 2012 (GEMR).,True
+LVA,2013,lower,EU-LFS,98.79,1313.0,98.79,EU-LFS,Latvia EU-LFS 2013 (GEMR).,True
+LVA,2014,lower,EU-LFS,97.71,1288.0,97.71,EU-LFS,Latvia EU-LFS 2014 (GEMR).,True
+LVA,2015,lower,EU-LFS,98.68,1126.0,98.68,EU-LFS,Latvia EU-LFS 2015 (GEMR).,True
+LVA,2016,lower,EU-LFS,99.22,985.0,99.22,EU-LFS,Latvia EU-LFS 2016 (GEMR).,True
+LVA,2017,lower,EU-LFS,99.83,231.0,99.83,EU-LFS,Latvia EU-LFS 2017 (GEMR).,True
+LVA,2018,lower,EU-LFS,98.53,229.0,98.53,EU-LFS,Latvia EU-LFS 2018 (GEMR).,True
+LVA,2019,lower,EU-LFS,98.97,246.0,98.97,EU-LFS,Latvia EU-LFS 2019 (GEMR).,True
+LVA,2020,lower,EU-LFS,99.06,234.0,99.06,EU-LFS,Latvia EU-LFS 2020 (GEMR).,True
+LVA,2021,lower,EU-LFS,99.42,210.0,99.42,EU-LFS,Latvia EU-LFS 2021 (GEMR).,True
+NOR,2006,lower,EU-LFS,99.92,1095.0,99.92,EU-LFS,Norway EU-LFS 2006 (GEMR).,True
+NOR,2007,lower,EU-LFS,99.9,1024.0,99.9,EU-LFS,Norway EU-LFS 2007 (GEMR).,True
+NOR,2008,lower,EU-LFS,100.0,1120.0,100.0,EU-LFS,Norway EU-LFS 2008 (GEMR).,True
+NOR,2009,lower,EU-LFS,100.0,1089.0,100.0,EU-LFS,Norway EU-LFS 2009 (GEMR).,True
+NOR,2010,lower,EU-LFS,100.0,1045.0,100.0,EU-LFS,Norway EU-LFS 2010 (GEMR).,True
+NOR,2011,lower,EU-LFS,100.0,1064.0,100.0,EU-LFS,Norway EU-LFS 2011 (GEMR).,True
+NOR,2012,lower,EU-LFS,99.89,972.0,99.89,EU-LFS,Norway EU-LFS 2012 (GEMR).,True
+NOR,2013,lower,EU-LFS,100.0,976.0,100.0,EU-LFS,Norway EU-LFS 2013 (GEMR).,True
+NOR,2014,lower,EU-LFS,98.74000000000001,982.0,98.74,EU-LFS,Norway EU-LFS 2014 (GEMR).,True
+NOR,2015,lower,EU-LFS,98.47,965.0,98.47,EU-LFS,Norway EU-LFS 2015 (GEMR).,True
+NOR,2016,lower,EU-LFS,99.51,1016.0,99.51,EU-LFS,Norway EU-LFS 2016 (GEMR).,True
+NOR,2017,lower,EU-LFS,98.07000000000001,1004.0,98.07,EU-LFS,Norway EU-LFS 2017 (GEMR).,True
+NOR,2018,lower,EU-LFS,99.16,1063.0,99.16,EU-LFS,Norway EU-LFS 2018 (GEMR).,True
+NOR,2019,lower,EU-LFS,99.03,995.0,99.03,EU-LFS,Norway EU-LFS 2019 (GEMR).,True
+NOR,2020,lower,EU-LFS,99.22,973.0,99.22,EU-LFS,Norway EU-LFS 2020 (GEMR).,True
+NOR,2021,lower,EU-LFS,100.0,876.0,100.0,EU-LFS,Norway EU-LFS 2021 (GEMR).,True
+POL,2006,lower,EU-LFS,96.88,10635.0,96.88,EU-LFS,Poland EU-LFS 2006 (GEMR).,True
+POL,2007,lower,EU-LFS,98.16,9892.0,98.16,EU-LFS,Poland EU-LFS 2007 (GEMR).,True
+POL,2008,lower,EU-LFS,98.49,9667.0,98.49,EU-LFS,Poland EU-LFS 2008 (GEMR).,True
+POL,2009,lower,EU-LFS,98.27,9482.0,98.27,EU-LFS,Poland EU-LFS 2009 (GEMR).,True
+POL,2010,lower,EU-LFS,98.27,17947.0,98.27,EU-LFS,Poland EU-LFS 2010 (GEMR).,True
+POL,2011,lower,EU-LFS,98.37,17552.0,98.37,EU-LFS,Poland EU-LFS 2011 (GEMR).,True
+POL,2012,lower,EU-LFS,98.32,16668.0,98.32,EU-LFS,Poland EU-LFS 2012 (GEMR).,True
+POL,2013,lower,EU-LFS,98.04,14270.0,98.04,EU-LFS,Poland EU-LFS 2013 (GEMR).,True
+POL,2014,lower,EU-LFS,98.13,12667.0,98.13,EU-LFS,Poland EU-LFS 2014 (GEMR).,True
+POL,2015,lower,EU-LFS,98.39,11163.0,98.39,EU-LFS,Poland EU-LFS 2015 (GEMR).,True
+POL,2016,lower,EU-LFS,98.59,9756.0,98.59,EU-LFS,Poland EU-LFS 2016 (GEMR).,True
+POL,2017,lower,EU-LFS,99.0,8730.0,99.0,EU-LFS,Poland EU-LFS 2017 (GEMR).,True
+POL,2018,lower,EU-LFS,98.54,7666.0,98.54,EU-LFS,Poland EU-LFS 2018 (GEMR).,True
+POL,2019,lower,EU-LFS,98.47,6502.0,98.47,EU-LFS,Poland EU-LFS 2019 (GEMR).,True
+POL,2020,lower,EU-LFS,96.17,7037.0,96.17,EU-LFS,Poland EU-LFS 2020 (GEMR).,True
+POL,2021,lower,EU-LFS,94.19999999999999,6861.0,94.2,EU-LFS,Poland EU-LFS 2021 (GEMR).,True
+PRT,2006,lower,EU-LFS,78.72,6621.0,78.72,EU-LFS,Portugal EU-LFS 2006 (GEMR).,True
+PRT,2007,lower,EU-LFS,80.4,6286.0,80.4,EU-LFS,Portugal EU-LFS 2007 (GEMR).,True
+PRT,2008,lower,EU-LFS,82.44,6162.0,82.44,EU-LFS,Portugal EU-LFS 2008 (GEMR).,True
+PRT,2009,lower,EU-LFS,85.35000000000001,5988.0,85.35000000000001,EU-LFS,Portugal EU-LFS 2009 (GEMR).,True
+PRT,2010,lower,EU-LFS,87.82,5848.0,87.82,EU-LFS,Portugal EU-LFS 2010 (GEMR).,True
+PRT,2011,lower,EU-LFS,91.10000000000001,5806.0,91.1,EU-LFS,Portugal EU-LFS 2011 (GEMR).,True
+PRT,2012,lower,EU-LFS,91.3,5444.0,91.3,EU-LFS,Portugal EU-LFS 2012 (GEMR).,True
+PRT,2013,lower,EU-LFS,92.63,5093.0,92.63,EU-LFS,Portugal EU-LFS 2013 (GEMR).,True
+PRT,2014,lower,EU-LFS,92.88,5437.0,92.88,EU-LFS,Portugal EU-LFS 2014 (GEMR).,True
+PRT,2015,lower,EU-LFS,94.04,5424.0,94.04,EU-LFS,Portugal EU-LFS 2015 (GEMR).,True
+PRT,2016,lower,EU-LFS,94.13,5544.0,94.13,EU-LFS,Portugal EU-LFS 2016 (GEMR).,True
+PRT,2017,lower,EU-LFS,94.83,5478.0,94.83,EU-LFS,Portugal EU-LFS 2017 (GEMR).,True
+PRT,2018,lower,EU-LFS,94.12,5090.0,94.12,EU-LFS,Portugal EU-LFS 2018 (GEMR).,True
+PRT,2019,lower,EU-LFS,96.24000000000001,4958.0,96.24,EU-LFS,Portugal EU-LFS 2019 (GEMR).,True
+PRT,2020,lower,EU-LFS,96.45,3883.0,96.45,EU-LFS,Portugal EU-LFS 2020 (GEMR).,True
+PRT,2021,lower,EU-LFS,98.65,920.0,98.65,EU-LFS,Portugal EU-LFS 2021 (GEMR).,True
+ROU,2006,lower,EU-LFS,95.56,11325.0,95.56,EU-LFS,Romania EU-LFS 2006 (GEMR).,True
+ROU,2007,lower,EU-LFS,95.54,10601.0,95.54,EU-LFS,Romania EU-LFS 2007 (GEMR).,True
+ROU,2008,lower,EU-LFS,95.61,9373.0,95.61,EU-LFS,Romania EU-LFS 2008 (GEMR).,True
+ROU,2009,lower,EU-LFS,96.19,8641.0,96.19,EU-LFS,Romania EU-LFS 2009 (GEMR).,True
+ROU,2010,lower,EU-LFS,95.81,8200.0,95.81,EU-LFS,Romania EU-LFS 2010 (GEMR).,True
+ROU,2011,lower,EU-LFS,95.95,8149.0,95.95,EU-LFS,Romania EU-LFS 2011 (GEMR).,True
+ROU,2012,lower,EU-LFS,96.46000000000001,7760.0,96.46,EU-LFS,Romania EU-LFS 2012 (GEMR).,True
+ROU,2013,lower,EU-LFS,96.91,7495.0,96.91,EU-LFS,Romania EU-LFS 2013 (GEMR).,True
+ROU,2014,lower,EU-LFS,96.95,7347.0,96.95,EU-LFS,Romania EU-LFS 2014 (GEMR).,True
+ROU,2015,lower,EU-LFS,96.17999999999999,8100.0,96.18,EU-LFS,Romania EU-LFS 2015 (GEMR).,True
+ROU,2016,lower,EU-LFS,96.27,8136.0,96.27,EU-LFS,Romania EU-LFS 2016 (GEMR).,True
+ROU,2017,lower,EU-LFS,95.89,8184.0,95.89,EU-LFS,Romania EU-LFS 2017 (GEMR).,True
+ROU,2018,lower,EU-LFS,96.48,7894.0,97.02609252929688,other,Romania Global Adult Tobacco Survey (GATS) 2018. The survey collected data on educational attainment for age 15 and above.,False
+ROU,2019,lower,EU-LFS,96.77,7602.0,96.77,EU-LFS,Romania EU-LFS 2019 (GEMR).,True
+ROU,2020,lower,EU-LFS,96.38,7138.0,96.38,EU-LFS,Romania EU-LFS 2020 (GEMR).,True
+ROU,2021,lower,EU-LFS,96.12,7027.0,96.12,EU-LFS,Romania EU-LFS 2021 (GEMR).,True
+SVN,2006,lower,EU-LFS,99.16,3062.0,99.16,EU-LFS,Slovenia EU-LFS 2006 (GEMR).,True
+SVN,2007,lower,EU-LFS,99.19,2859.0,99.19,EU-LFS,Slovenia EU-LFS 2007 (GEMR).,True
+SVN,2008,lower,EU-LFS,98.88,2642.0,98.88,EU-LFS,Slovenia EU-LFS 2008 (GEMR).,True
+SVN,2009,lower,EU-LFS,99.02,2485.0,99.02,EU-LFS,Slovenia EU-LFS 2009 (GEMR).,True
+SVN,2010,lower,EU-LFS,98.65,2279.0,98.65,EU-LFS,Slovenia EU-LFS 2010 (GEMR).,True
+SVN,2011,lower,EU-LFS,98.42999999999999,2143.0,98.43,EU-LFS,Slovenia EU-LFS 2011 (GEMR).,True
+SVN,2012,lower,EU-LFS,98.15,2016.0,98.15,EU-LFS,Slovenia EU-LFS 2012 (GEMR).,True
+SVN,2013,lower,EU-LFS,98.98,2049.0,98.98,EU-LFS,Slovenia EU-LFS 2013 (GEMR).,True
+SVN,2014,lower,EU-LFS,99.5,1978.0,99.5,EU-LFS,Slovenia EU-LFS 2014 (GEMR).,True
+SVN,2015,lower,EU-LFS,99.57000000000001,1879.0,99.57,EU-LFS,Slovenia EU-LFS 2015 (GEMR).,True
+SVN,2016,lower,EU-LFS,99.39,1971.0,99.39,EU-LFS,Slovenia EU-LFS 2016 (GEMR).,True
+SVN,2017,lower,EU-LFS,99.22999999999999,2051.0,99.23,EU-LFS,Slovenia EU-LFS 2017 (GEMR).,True
+SVN,2018,lower,EU-LFS,98.97,2083.0,98.97,EU-LFS,Slovenia EU-LFS 2018 (GEMR).,True
+SVN,2019,lower,EU-LFS,98.75,1891.0,98.75,EU-LFS,Slovenia EU-LFS 2019 (GEMR).,True
+SVN,2020,lower,EU-LFS,99.33999999999999,1991.0,99.34,EU-LFS,Slovenia EU-LFS 2020 (GEMR).,True
+SVN,2021,lower,EU-LFS,99.33,2397.0,99.33,EU-LFS,Slovenia EU-LFS 2021 (GEMR).,True
+SWE,2006,lower,EU-LFS,99.75,11943.0,99.75,EU-LFS,Sweden EU-LFS 2006 (GEMR).,True
+SWE,2007,lower,EU-LFS,99.61,12210.0,99.61,EU-LFS,Sweden EU-LFS 2007 (GEMR).,True
+SWE,2008,lower,EU-LFS,99.75,11901.0,99.75,EU-LFS,Sweden EU-LFS 2008 (GEMR).,True
+SWE,2009,lower,EU-LFS,99.76,11625.0,99.76,EU-LFS,Sweden EU-LFS 2009 (GEMR).,True
+SWE,2010,lower,EU-LFS,99.35000000000001,12710.0,99.35,EU-LFS,Sweden EU-LFS 2010 (GEMR).,True
+SWE,2011,lower,EU-LFS,99.14,13306.0,99.14,EU-LFS,Sweden EU-LFS 2011 (GEMR).,True
+SWE,2012,lower,EU-LFS,99.19,14197.0,99.19,EU-LFS,Sweden EU-LFS 2012 (GEMR).,True
+SWE,2013,lower,EU-LFS,98.74000000000001,13426.0,98.74,EU-LFS,Sweden EU-LFS 2013 (GEMR).,True
+SWE,2014,lower,EU-LFS,98.06,11684.0,98.06,EU-LFS,Sweden EU-LFS 2014 (GEMR).,True
+SWE,2015,lower,EU-LFS,97.89,10020.0,97.89,EU-LFS,Sweden EU-LFS 2015 (GEMR).,True
+SWE,2016,lower,EU-LFS,97.50999999999999,8850.0,97.51,EU-LFS,Sweden EU-LFS 2016 (GEMR).,True
+SWE,2017,lower,EU-LFS,97.96000000000001,8369.0,97.96,EU-LFS,Sweden EU-LFS 2017 (GEMR).,True
+SWE,2018,lower,EU-LFS,97.41,5778.0,97.41,EU-LFS,Sweden EU-LFS 2018 (GEMR).,True
+SWE,2019,lower,EU-LFS,96.86,3784.0,96.86,EU-LFS,Sweden EU-LFS 2019 (GEMR).,True
+SWE,2020,lower,EU-LFS,97.26,4178.0,97.26,EU-LFS,Sweden EU-LFS 2020 (GEMR).,True
+SWE,2021,lower,EU-LFS,98.79,3149.0,98.79,EU-LFS,Sweden EU-LFS 2021 (GEMR).,True
+BEN,2018,lower,EHCVM,53.11,2251.0,,other,,False
+KHM,2019,lower,LSMS,49.9,264.0,45.8743896484375,other,Cambodia Living Standards Measurement Study Plus (LSMS+) 2019-20. The survey collected data on school attendance and educational attainment for age 3 and above.,False
+NER,2018,lower,EHCVM,26.93,1510.0,9.113450050354004,other,Niger Enquete Harmonisee sur les Conditions de Vie des Menages (EHCVM) 2018-19. The survey collected data on school attendance and educational attainment for age 3 and above.,False
+RUS,2019,lower,RLMS-HSE,100.0,375.0,100.0,other,Russian Federation RLMS-HSE 2019 (GEMR).,False
+UGA,2019,lower,UNPS,22.509999999999998,545.0,22.79079437255859,other,UIS based on UGA - HIES - National Household Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+YEM,2013,lower,HLFS,60.019999999999996,5688.0,46.49127960205078,DHS,Yemen DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,False
+AFG,2022,lower,MICS,31.269999999999996,12199.0,31.27457046508789,MICS,Afghanistan MICS 2022-23. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KHM,2021,lower,DHS,56.04,3907.0,56.04333114624023,DHS,Cambodia DHS 2021-22. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+BEN,2021,lower,MICS,20.880000000000003,4095.0,25.38067054748535,MICS,Benin MICS 2021-22. The survey collected data on school attendance for age 3-24 and educational attainment for age 5 and above.,True
+BFA,2021,lower,DHS,34.339999999999996,4153.0,34.4379997253418,DHS,Burkina Faso DHS 2021.  The survey collected data on school attendance for age 4-24 and educational attainment for age 5 and above.,True
+CIV,2021,lower,DHS,35.63,3709.0,35.17385864257813,DHS,Cote d'Ivoire DHS 2021.  The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+COM,2022,lower,MICS,60.040000000000006,1730.0,60.0447998046875,MICS,Comoros MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GAB,2020,lower,DHS,63.349999999999994,2218.0,,other,,False
+GHA,2022,lower,DHS,64.29,3367.0,63.88576126098633,DHS,Ghana DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+JAM,2022,lower,MICS,94.83,1031.0,95.4302978515625,MICS,Jamaica MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KEN,2022,lower,DHS,58.69,11198.0,78.96488189697266,other,Kenya Continuous Household Survey Programme (KCHSP) 2022. The survey collected data on school attendance and educational attainment for age 3 and above.,False
+NPL,2022,lower,DHS,77.46,3340.0,,other,,False
+PHL,2022,lower,DHS,84.32,7132.0,84.16425323486328,DHS,Philippines DHS 2022.  The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SWZ,2021,lower,MICS,88.5,1135.0,,,,False
+TTO,2022,lower,MICS,95.12,945.0,95.12167358398438,MICS,Trinidad and Tobago MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TUN,2023,lower,MICS,93.78999999999999,1421.0,75.62126159667969,MICS,Tunisia MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TUR,2018,lower,DHS,92.84,2158.0,92.84,DHS,Turkiye DHS 2018 (GEMR).,True
+TZA,2022,lower,DHS,30.080000000000002,3464.0,27.96678924560547,DHS,Tanzania DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+YEM,2023,lower,MICS,52.900000000000006,8830.0,52.8291015625,MICS,Yemen MICS 2022-23. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CHN,2020,lower,CFPS,95.74000000000001,827.0,95.74,other,China CFPS 2020 (GEMR).,False
+EGY,2022,lower,LFS,88.05,16131.0,88.049560546875,LFS,"Egypt Labour Force Survey (LFS) 2022. The survey collected data on school attendance for age 6 and above, and educational attainment for age 10 and above.",True
+GAB,2017,lower,EGEP,44.21,1324.0,44.21,other,Gabon EGEP 2017 (GEMR).,False
+IDN,2022,lower,SUSENAS,89.48,57545.0,89.48,other,Indonesia SUSENAS 2022 (GEMR).,False
+MUS,2020,lower,CMPHS,85.26,317.0,85.26,other,Mauritius CMPHS 2020 (GEMR).,False
+PNG,2022,lower,SDES,47.620000000000005,1894.0,47.62,other,Papua New Guinea SDES 2022 (GEMR).,False
+RUS,2022,lower,HSE,100.0,365.0,100.0,other,Russian Federation HSE 2022 (GEMR).,False
+SDN,2022,lower,SLMPS,45.31,1140.0,,other,,False
+TUR,2022,lower,GYKA-Kesit,95.39999999999999,4030.0,95.4,other,Turkiye GYKA-Kesit 2022 (GEMR).,False
+AZE,2023,lower,MICS,96.35000000000001,1382.0,96.35289001464844,MICS,Azerbaijan MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+BGD,2022,lower,DHS,71.11,8005.0,71.10780334472656,DHS,Bangladesh DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+JOR,2023,lower,DHS,88.22,5398.0,88.21597290039062,DHS,Jordan DHS 2023. The survey collected data on school attendance for age 2-24 and educational attainment for age 4 and above.,True
+KGZ,2023,lower,MICS,99.08,770.0,99.08489990234376,MICS,Kyrgyz Republic MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MOZ,2022,lower,DHS,27.889999999999997,3450.0,27.88503074645996,DHS,Mozambique DHS 2022-23. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+NRU,2023,lower,MICS,73.21,170.0,73.21428680419922,MICS,Nauru MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SEN,2023,lower,DHS,31.05,4163.0,31.05150985717773,DHS,Senegal DHS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+THA,2022,lower,MICS,89.82,2630.0,89.81558227539062,MICS,Thailand MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 5 and above.,True
+VUT,2023,lower,MICS,49.519999999999996,570.0,49.51953125,MICS,Vanuatu MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+LSO,2024,lower,DHS,52.370000000000005,2299.0,55.98780822753906,DHS,Lesotho DHS 2023-24. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+QAT,2023,lower,MICS,98.78,700.0,,other,,False
+AGO,2023,lower,DHS,38.22,4730.0,38.21854019165039,DHS,Angola DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+COD,2023,lower,DHS,60.27,8652.0,60.26644134521484,DHS,Democratic Republic of the Congo DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KAZ,2024,lower,MICS,98.82,2051.0,98.8210906982422,MICS,Kazakhstan MICS 2024. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MLI,2024,lower,DHS,26.75,4576.0,26.75057029724121,DHS,Mali DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TJK,2023,lower,DHS,97.02,1839.0,97.01548767089844,DHS,Tajikistan DHS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZMB,2024,lower,DHS,52.96999999999999,3924.0,52.9705810546875,DHS,Zambia DHS 2024. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MWI,2024,lower,DHS,23.71,5918.0,20.13038063049316,other,Malawi Demographic and Health Survey 2024. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,False
+NPL,2025,lower,MICS,0.0,2204.0,,other,,False
+TKM,2024,lower,MICS,99.71,844.0,,other,,False
+AFG,2015,upper,DHS,24.08,10120.0,22.69832038879395,DHS,Afghanistan DHS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+AFG,2011,upper,MICS,13.719999999999999,4312.0,13.71895980834961,MICS,Afghanistan MICS 2010-11. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+AGO,2015,upper,DHS,18.82,3400.0,18.74578094482422,DHS,Angola DHS 2015-16. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ALB,2009,upper,DHS,48.17,1253.0,48.16764068603516,DHS,Albania DHS 2008-09. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+ARM,2000,upper,DHS,85.05,1404.0,,,,False
+ARM,2016,upper,DHS,64.71000000000001,1040.0,96.95838165283205,other,UIS based on ARM - HIES - Households Living Conditions Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+AUS,2010,upper,SIH,85.02,1344.0,85.02,other,Australia SIH 2010 (GEMR).,False
+AZE,2006,upper,DHS,74.95,1647.0,74.95234680175781,DHS,Azerbaijan DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BDI,2010,upper,DHS,5.06,2062.0,5.062290191650391,DHS,Burundi DHS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BEN,2001,upper,DHS,4.05,1280.0,4.05,DHS,Benin DHS 2001 (GEMR).,True
+BEN,2006,upper,DHS,9.17,3355.0,9.173879623413086,DHS,Benin DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BEN,2014,upper,MICS,10.25,3174.0,10.24647998809814,MICS,Benin MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BFA,2003,upper,DHS,4.8,2547.0,4.7953200340271,DHS,Burkina Faso DHS 2003. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BFA,2010,upper,DHS,3.8600000000000003,3284.0,3.856790065765381,DHS,Burkina Faso DHS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BGD,2000,upper,DHS,10.54,3412.0,,,,False
+BGD,2004,upper,DHS,7.630000000000001,3512.0,7.630000000000001,DHS,Bangladesh DHS 2004 (GEMR).,True
+BGD,2007,upper,DHS,8.17,3375.0,8.17,DHS,Bangladesh DHS 2007 (GEMR).,True
+BGD,2011,upper,DHS,13.450000000000001,4366.0,13.44727993011475,DHS,Bangladesh DHS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BGD,2014,upper,DHS,18.9,3955.0,18.8961296081543,DHS,Bangladesh DHS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BGD,2013,upper,MICS,17.349999999999998,11873.0,17.35,MICS,Bangladesh MICS 2013 (GEMR).,True
+BLR,2012,upper,MICS,90.03,691.0,90.03092956542969,MICS,Belarus MICS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BLZ,2011,upper,MICS,20.84,930.0,20.84,MICS,Belize MICS 2011 (GEMR).,True
+BLZ,2015,upper,MICS,13.669999999999998,1032.0,42.89957809448242,MICS,Belize MICS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+BOL,2003,upper,DHS,50.56,3987.0,50.55884170532227,DHS,Bolivia DHS 2003-04. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+BOL,2008,upper,DHS,60.08,3672.0,60.08469009399414,DHS,Bolivia DHS 2008. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+BRA,2008,upper,PNAD,53.97,21112.0,54.29999923706055,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2008, September",False
+BRA,2009,upper,PNAD,56.44,21093.0,56.79999923706055,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2009, September",False
+BRA,2011,upper,PNAD,58.46,17669.0,58.70000076293945,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2011, September",False
+BRA,2012,upper,PNAD,58.26,17694.0,58.59999847412109,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2012, September",False
+BRA,2013,upper,PNAD,59.9,17514.0,60.09999847412109,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2013, September",False
+BRA,2014,upper,PNAD,60.83,17580.0,61.09999847412109,ECLAC,"ECLAC based on Pesquisa por Amostra de Domicilios (PNAD) 2014, September",False
+BRB,2012,upper,MICS,94.19,349.0,,other,,False
+BTN,2010,upper,MICS,20.979999999999997,3374.0,20.97945976257324,MICS,Bhutan MICS 2010. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+CAF,2010,upper,MICS,6.88,2601.0,6.937839984893799,MICS,Central African Republic MICS 2009-10. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+CHL,2011,upper,CASEN,82.66,15098.0,80.80000305175781,ECLAC,"ECLAC based on Encuesta de Caracterizacion Socioeconomica Nacional (CASEN) 2011, November to January",False
+CHL,2013,upper,CASEN,84.38,11630.0,82.9000015258789,ECLAC,"ECLAC based on Encuesta de Caracterizacion Socioeconomica Nacional (CASEN) 2013, November to January",False
+CHL,2015,upper,CASEN,86.89,13184.0,85.0,ECLAC,"ECLAC based on Encuesta de Caracterizacion Socioeconomica Nacional (CASEN) 2015, November to January",False
+CHN,2010,upper,CFPS,43.97,1495.0,43.97,other,China CFPS 2010 (GEMR).,False
+CHN,2012,upper,CFPS,54.769999999999996,1887.0,54.77,other,China CFPS 2012 (GEMR).,False
+CHN,2014,upper,CFPS,60.870000000000005,1129.0,60.87,other,China CFPS 2014 (GEMR).,False
+CIV,2012,upper,DHS,13.69,2510.0,13.69246006011963,DHS,Cote d'Ivoire DHS 2011-12. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CIV,2016,upper,MICS,15.67,2386.0,15.6602201461792,MICS,Cote d'Ivoire MICS 2016. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+CMR,2004,upper,DHS,7.62,2656.0,7.622789859771729,DHS,Cameroon DHS 2004. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CMR,2011,upper,DHS,15.5,3363.0,15.50382995605469,DHS,Cameroon DHS 2011. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CMR,2014,upper,MICS,16.009999999999998,2341.0,16.01380920410156,MICS,Cameroon MICS 2013-14. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COD,2007,upper,DHS,14.05,2540.0,14.05016040802002,DHS,Democratic Republic of the Congo DHS 2007. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COD,2013,upper,DHS,25.52,4022.0,25.5158805847168,DHS,Democratic Republic of the Congo DHS 2013-14. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COD,2010,upper,MICS,13.88,2972.0,13.87880039215088,MICS,Democratic Republic of the Congo MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COG,2005,upper,DHS,7.71,1641.0,7.71127986907959,DHS,Congo DHS 2005. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+COL,2000,upper,DHS,50.06,2721.0,,,,False
+COL,2005,upper,DHS,57.08,8092.0,57.08034133911133,DHS,Colombia DHS 2004-05. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+COL,2010,upper,DHS,65.16,10673.0,65.16153717041016,DHS,Colombia DHS 2009-10. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COL,2015,upper,DHS,72.66,8256.0,69.8858413696289,DHS,Colombia DHS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+COM,2012,upper,DHS,29.82,1079.0,29.82080078125,DHS,Comoros DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CRI,2011,upper,MICS,46.410000000000004,1194.0,46.41371917724609,MICS,Costa Rica MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+CUB,2010,upper,MICS,78.67,1666.0,78.67,MICS,Cuba MICS 2010 (GEMR).,True
+CUB,2014,upper,MICS,86.05000000000001,1531.0,86.05416107177734,MICS,Cuba MICS 2014. The survey collected data on educational attainment for age 5 and above.,True
+DOM,2007,upper,DHS,46.58,5869.0,46.58478164672852,DHS,Dominican Republic DHS 2007. The survey collected data on school attendance for age 5-34 and educational attainment for age 5 and above.,True
+DOM,2013,upper,DHS,54.75,2331.0,54.75313949584961,DHS,Dominican Republic DHS 2013. The survey collected data on school attendance for age 5-34 and educational attainment for age 5 and above.,True
+DOM,2014,upper,MICS,57.43000000000001,6492.0,57.4322509765625,MICS,Dominican Republic MICS 2013-14. The survey collected data on school attendance for age 5-25 and educational attainment for age 5 and above.,True
+EGY,2000,upper,DHS,57.809999999999995,5723.0,,,,False
+EGY,2005,upper,DHS,28.93,7030.0,,other,,False
+EGY,2014,upper,DHS,41.89,6256.0,71.33263397216797,LFS,UIS based on EGY - LFS - Labour Force Sample Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+ETH,2000,upper,DHS,4.87,3300.0,,,,False
+ETH,2005,upper,DHS,8.62,2771.0,8.619799613952637,DHS,Ethiopia DHS 2005. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ETH,2011,upper,DHS,12.15,3204.0,12.15005970001221,DHS,Ethiopia DHS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GAB,2000,upper,DHS,6.8500000000000005,1531.0,,,,False
+GAB,2012,upper,DHS,13.83,1759.0,13.82765007019043,DHS,Gabon DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GHA,2003,upper,DHS,4.51,1081.0,,other,,False
+GHA,2014,upper,DHS,44.85,1875.0,35.81050872802734,DHS,Ghana DHS 2014. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GHA,2011,upper,MICS,12.590000000000002,1751.0,,other,,False
+GIN,2012,upper,DHS,15.28,1739.0,15.27684020996094,DHS,Guinea DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GMB,2013,upper,DHS,30.19,2412.0,30.18717956542969,DHS,Gambia DHS 2013. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GNB,2014,upper,MICS,6.59,2389.0,6.593709945678711,MICS,Guinea-Bissau MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GTM,2015,upper,DHS,34.510000000000005,5889.0,26.33075904846191,DHS,Guatemala DHS 2014-15. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GTM,2000,upper,ENCOVI,16.28,1776.0,,,,False
+GTM,2011,upper,ENCOVI,24.51,3505.0,24.51,other,Guatemala ENCOVI 2011 (GEMR).,False
+GUY,2009,upper,DHS,55.489999999999995,1050.0,55.49005126953125,DHS,Guyana DHS 2009. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+GUY,2014,upper,MICS,56.15,1180.0,56.14665985107422,MICS,Guyana MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+HND,2006,upper,DHS,24.87,5038.0,24.87,DHS,Honduras DHS 2006 (GEMR).,True
+HTI,2000,upper,DHS,5.33,2209.0,,,,False
+HTI,2012,upper,DHS,11.73,3259.0,11.72568988800049,DHS,Haiti DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+IDN,2012,upper,DHS,50.64999999999999,8187.0,50.64999999999999,DHS,Indonesia DHS 2012 (GEMR).,True
+IND,2005,upper,HDS,22.43,13144.0,22.43,other,India HDS 2005 (GEMR).,False
+IND,2011,upper,HDS,34.98,12821.0,34.98,other,India HDS 2011 (GEMR).,False
+JAM,2011,upper,MICS,81.98,941.0,81.97865295410156,MICS,Jamaica MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+JOR,2002,upper,DHS,54.7,2863.0,54.7,DHS,Jordan DHS 2002 (GEMR).,True
+JOR,2007,upper,DHS,57.29,5149.0,57.28543090820313,DHS,Jordan DHS 2007. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+JOR,2012,upper,DHS,58.91,4903.0,58.91,DHS,Jordan DHS 2012 (GEMR).,True
+KAZ,2015,upper,MICS,93.78999999999999,2205.0,93.79454803466795,MICS,Kazakhstan MICS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KEN,2003,upper,DHS,24.7,2205.0,24.70010948181152,DHS,Kenya DHS 2003. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+KEN,2014,upper,DHS,42.32,6429.0,42.32334136962891,DHS,Kenya DHS 2014. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KGZ,2012,upper,DHS,85.28999999999999,1645.0,85.28571319580078,DHS,Kyrgyzstan DHS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KGZ,2014,upper,MICS,80.58,1279.0,80.57745361328125,MICS,Kyrgyzstan MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KHM,2000,upper,DHS,4.36,2158.0,,,,False
+KHM,2005,upper,DHS,10.39,3889.0,10.39342021942139,DHS,Cambodia DHS 2005-06. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KHM,2010,upper,DHS,16.98,4245.0,16.97507095336914,DHS,Cambodia DHS 2010-11. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KHM,2014,upper,DHS,21.23,4009.0,21.22901916503906,DHS,Cambodia DHS 2014. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+LBR,2007,upper,DHS,6.79,1707.0,6.785739898681641,DHS,Liberia DHS 2007. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+LBR,2013,upper,DHS,12.989999999999998,1905.0,12.98701953887939,DHS,Liberia DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+LSO,2009,upper,DHS,18.47,2813.0,18.47212982177734,DHS,Lesotho DHS 2009-10. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+LSO,2014,upper,DHS,10.81,2261.0,10.80704975128174,DHS,Lesotho DHS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MDA,2005,upper,DHS,57.25,1537.0,56.88750839233398,DHS,Republic of Moldova DHS 2005. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MDA,2012,upper,MICS,64.60000000000001,1212.0,64.5971908569336,MICS,Republic of Moldova MICS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MDG,2004,upper,DHS,11.799999999999999,1909.0,11.8,DHS,Madagascar DHS 2004 (GEMR).,True
+MDG,2009,upper,DHS,5.52,4009.0,5.520009994506836,DHS,Madagascar DHS 2008-09. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MEX,2000,upper,ENIGH,66.45,2174.0,,,,False
+MEX,2012,upper,ENIGH,53.339999999999996,1847.0,50.90000152587891,ECLAC,"ECLAC based on Modulo de Condiciones Socioeconomicas de la ENIGH (MCS-ENIGH) 2012, Aug - Nov.",False
+MKD,2011,upper,MICS,74.44,658.0,74.43607330322266,MICS,North Macedonia MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MLI,2001,upper,DHS,4.3,2273.0,4.3,DHS,Mali DHS 2001 (GEMR).,True
+MLI,2006,upper,DHS,4.08,2580.0,4.080830097198486,DHS,Mali DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MLI,2010,upper,MICS,9.180000000000001,5493.0,9.18,MICS,Mali MICS 2010 (GEMR).,True
+MLI,2015,upper,MICS,16.470000000000002,4255.0,16.45929908752441,MICS,Mali MICS 2015. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MMR,2016,upper,DHS,16.53,2367.0,16.79961967468262,DHS,Myanmar DHS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MNE,2013,upper,MICS,84.0,610.0,83.99846649169922,MICS,Montenegro MICS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MNG,2010,upper,MICS,62.62,1624.0,62.62,MICS,Mongolia MICS 2010 (GEMR).,True
+MOZ,2003,upper,DHS,2.23,3078.0,2.233150005340576,DHS,Mozambique DHS 2003-04. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MOZ,2011,upper,DHS,6.7299999999999995,2694.0,6.729800224304199,DHS,Mozambique DHS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 3 and above.,True
+MRT,2011,upper,MICS,14.19,2342.0,14.19262027740479,MICS,Mauritania MICS 2010-11. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MWI,2000,upper,DHS,9.25,3386.0,,,,False
+MWI,2004,upper,DHS,13.239999999999998,3215.0,13.24429988861084,DHS,Malawi DHS 2004-05. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MWI,2010,upper,DHS,15.409999999999998,5112.0,15.41147994995117,DHS,Malawi DHS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MWI,2014,upper,MICS,10.54,5747.0,10.54,MICS,Malawi MICS 2014 (GEMR).,True
+NAM,2000,upper,DHS,23.11,1556.0,,,,False
+NAM,2007,upper,DHS,23.400000000000002,2242.0,23.39735984802246,DHS,Namibia DHS 2006-07. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NAM,2013,upper,DHS,36.61,2195.0,36.61344909667969,DHS,Namibia DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NER,2006,upper,DHS,0.95,1673.0,0.9527699947357178,DHS,Niger DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NER,2012,upper,DHS,1.63,2325.0,1.628419995307922,DHS,Niger DHS 2012. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2003,upper,DHS,39.43,1594.0,39.43146133422852,DHS,Nigeria DHS 2003. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2008,upper,DHS,48.06,5928.0,48.0624885559082,DHS,Nigeria DHS 2008. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2013,upper,DHS,49.72,6495.0,49.71889114379883,DHS,Nigeria DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+NGA,2011,upper,MICS,46.1,6472.0,46.10398864746094,MICS,Nigeria MICS 2011. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+PAK,2012,upper,DHS,19.509999999999998,6269.0,19.50902938842773,DHS,Pakistan DHS 2012-13. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+PHL,2008,upper,DHS,64.09,3431.0,64.09,DHS,Philippines DHS 2008 (GEMR).,True
+PHL,2013,upper,DHS,67.47,4149.0,67.47,DHS,Philippines DHS 2013 (GEMR).,True
+PSE,2010,upper,MICS,63.56,4646.0,63.56,MICS,Palestine MICS 2010 (GEMR).,True
+PSE,2014,upper,MICS,62.160000000000004,3771.0,62.15510940551758,MICS,Palestine MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+RUS,2013,upper,RLMS-HSE,87.07000000000001,566.0,87.07000000000001,other,Russian Federation RLMS-HSE 2013 (GEMR).,False
+RWA,2000,upper,DHS,4.19,1964.0,,,,False
+RWA,2005,upper,DHS,4.32,2755.0,,other,,False
+RWA,2010,upper,DHS,10.25,3017.0,10.24555969238281,DHS,Rwanda DHS 2010-2011. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+RWA,2015,upper,DHS,17.54,2706.0,17.34131050109863,DHS,Rwanda DHS 2014-15. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SDN,2010,upper,MICS,33.6,4205.0,,other,,False
+SDN,2014,upper,MICS,30.680000000000003,4327.0,30.67521095275879,MICS,Sudan MICS 2014. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+SEN,2014,upper,DHS,7.6899999999999995,1740.0,7.69,DHS,Senegal DHS 2014 (GEMR).,True
+SLE,2008,upper,DHS,10.15,1321.0,10.15410041809082,DHS,Sierra Leone DHS 2008. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SLE,2013,upper,DHS,19.509999999999998,2739.0,19.50885963439941,DHS,Sierra Leone DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SLE,2010,upper,MICS,8.63,2909.0,8.63,MICS,Sierra Leone MICS 2010 (GEMR).,True
+SRB,2014,upper,MICS,75.84,626.0,75.83912658691406,MICS,Serbia MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SSD,2010,upper,MICS,5.510000000000001,2321.0,5.514659881591797,MICS,South Sudan MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+STP,2014,upper,MICS,8.39,567.0,8.39480972290039,MICS,Sao Tome and Principe MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 3 and above.,True
+SUR,2010,upper,MICS,24.8,1197.0,24.79565048217773,MICS,Suriname MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SWZ,2006,upper,DHS,25.319999999999997,1239.0,25.32159042358398,DHS,Swaziland DHS 2006-07. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SWZ,2010,upper,MICS,28.12,1075.0,28.11580085754395,MICS,Swaziland MICS 2010. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+SWZ,2014,upper,MICS,32.300000000000004,1083.0,32.30202865600586,MICS,Swaziland MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TCD,2004,upper,DHS,3.9699999999999998,1094.0,3.968080043792725,DHS,Chad DHS 2004. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+TCD,2010,upper,MICS,5.67,2923.0,5.67,MICS,Chad MICS 2010 (GEMR).,True
+TGO,2014,upper,DHS,15.010000000000002,1842.0,15.00666046142578,DHS,Togo DHS 2013-14. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TGO,2010,upper,MICS,9.700000000000001,1321.0,9.704259872436523,MICS,Togo MICS 2010. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TJK,2012,upper,DHS,61.71,2282.0,59.54166030883789,DHS,Tajikistan DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TLS,2009,upper,DHS,50.82,3145.0,50.82143020629883,DHS,Timor-Leste DHS 2009-10. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TTO,2011,upper,MICS,85.15,780.0,81.60115051269531,other,Trinidad and Tobago IPUMS-International 2011. The census collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+TUN,2012,upper,MICS,44.190000000000005,1998.0,44.18923950195313,MICS,Tunisia MICS 2011-12. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TUR,2004,upper,DHS,43.51,2866.0,43.50521087646484,DHS,Turkey DHS 2003-04. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+TUR,2008,upper,DHS,56.489999999999995,2467.0,56.48999999999999,DHS,Turkiye DHS 2008 (GEMR).,True
+TZA,2004,upper,DHS,3.11,2348.0,3.105259895324707,DHS,United Republic of Tanzania DHS 2004-05. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TZA,2015,upper,DHS,8.24,2870.0,8.493000030517578,DHS,Tanzania DHS 2015-16. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+UGA,2001,upper,DHS,11.129999999999999,1712.0,11.13,DHS,Uganda DHS 2001 (GEMR).,True
+UGA,2006,upper,DHS,10.440000000000001,1744.0,10.43957996368408,DHS,Uganda DHS 2006. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+UGA,2011,upper,DHS,15.98,1849.0,15.97912979125977,DHS,Uganda DHS 2011. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+UKR,2007,upper,DHS,90.22,1327.0,90.21549987792967,DHS,Ukraine DHS 2007. The survey collected data on school attendance for age 6-24 and educational attainment for age 5 and above.,True
+URY,2013,upper,MICS,33.07,461.0,33.07442855834961,MICS,Uruguay MICS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+VNM,2002,upper,DHS,28.53,1572.0,28.53,DHS,Viet Nam DHS 2002 (GEMR).,True
+VNM,2014,upper,MICS,55.11000000000001,1721.0,55.10667037963867,MICS,Viet Nam MICS 2014. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZMB,2007,upper,DHS,20.9,1639.0,20.90357971191406,DHS,Zambia DHS 2007. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZMB,2013,upper,DHS,28.499999999999996,3336.0,28.49827003479004,DHS,Zambia DHS 2013-14. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZWE,2005,upper,DHS,4.9399999999999995,2328.0,4.941400051116943,DHS,Zimbabwe DHS 2005-06. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZWE,2010,upper,DHS,12.120000000000001,2072.0,12.11781978607178,DHS,Zimbabwe DHS 2010-11. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+ZWE,2015,upper,DHS,12.55,2009.0,12.6939697265625,DHS,Zimbabwe DHS 2015. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZWE,2014,upper,MICS,9.76,2979.0,9.76,MICS,Zimbabwe MICS 2014 (GEMR).,True
+ALB,2017,upper,DHS,80.31,2071.0,60.51953125,DHS,Albania DHS 2017-18. The survey collected data on school attendance for age 6-24 and educational attainment for age 6 and above.,True
+KIR,2019,upper,MICS,16.73,925.0,,other,,False
+MDV,2017,upper,DHS,39.65,1490.0,40.26034927368164,DHS,Maldives DHS 2016-17. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MNE,2018,upper,MICS,86.25,398.0,86.24507904052734,MICS,Montenegro MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MNG,2018,upper,MICS,77.29,1378.0,77.2886962890625,MICS,Mongolia MICS 2018. The survey collected data on school attendance for age 2-24 and educational attainment for age 2 and above.,True
+TUN,2018,upper,MICS,48.78,1906.0,48.78102874755859,MICS,Tunisia MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZWE,2019,upper,MICS,13.969999999999999,1860.0,13.96889972686768,MICS,Zimbabwe MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CMR,2018,upper,DHS,23.14,2775.0,22.97876930236816,DHS,Cameroon DHS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+COD,2018,upper,MICS,43.21,3607.0,31.13649940490723,MICS,Democratic Republic of the Congo MICS 2017-18. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GNB,2019,upper,MICS,19.189999999999998,2060.0,10.61128997802734,other,UIS based on GNB - HIES - Harmonized Survey on Household Living Conditions: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+SOM,2011,upper,MICS,9.22,2160.0,9.22,MICS,Somalia MICS 2011 (GEMR).,True
+SRB,2019,upper,MICS,83.69,513.0,83.37580871582031,MICS,Serbia MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+THA,2019,upper,MICS,68.30000000000001,3057.0,66.40886688232422,MICS,Thailand MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TKM,2019,upper,MICS,15.73,1306.0,,other,,False
+TON,2019,upper,MICS,83.8,545.0,,other,,False
+ARM,2018,upper,ILCS,77.99000000000001,518.0,77.99000000000001,other,Armenia ILCS 2018 (GEMR).,False
+BOL,2019,upper,EH,77.07000000000001,2030.0,77.0,ECLAC,"ECLAC based on Encuesta de Hogares 2019, Nov. - Dec.",False
+CHN,2016,upper,CFPS,61.23,1443.0,61.23,other,China CFPS 2016 (GEMR).,False
+MOZ,2015,upper,AIS,9.180000000000001,1696.0,9.18,other,Mozambique AIS 2015 (GEMR).,False
+NAM,2015,upper,NHIES,30.06,2286.0,30.06,other,Namibia NHIES 2015 (GEMR).,False
+PRY,2019,upper,EPHC,67.13,2764.0,66.88178253173828,other,Paraguay Encuesta Permanente de Hogares Continua (EPHC) 2019. The survey collected data on school attendance for age 5-50 and educational attainment for age 5 and above.,False
+RUS,2018,upper,RLMS-HSE,91.34,351.0,91.34,other,Russian Federation RLMS-HSE 2018 (GEMR).,False
+TZA,2017,upper,HBS,8.94,1646.0,,other,,False
+GEO,2018,upper,MICS,81.58,1152.0,77.27311706542969,MICS,Georgia MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KGZ,2018,upper,MICS,86.83,875.0,83.3573989868164,MICS,Kyrgyz Republic MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KOR,2012,upper,FHES,98.57000000000001,684.0,98.57,other,Republic of Korea FHES 2012 (GEMR).,False
+GEO,2016,upper,HIES,94.89999999999999,297.0,94.9,other,Georgia HIES 2016 (GEMR).,False
+AUS,2014,upper,SIH,86.65,1094.0,86.65,other,Australia SIH 2014 (GEMR).,False
+CUB,2019,upper,MICS,68.71000000000001,1260.0,65.28169250488281,MICS,Cuba MICS 2019. The survey collected data on school attendance for age 1-24 and educational attainment for age 1 and above.,True
+DZA,2019,upper,MICS,52.580000000000005,7081.0,46.47404861450195,MICS,Algeria MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GUY,2020,upper,MICS,95.13000000000001,1145.0,,other,,False
+PSE,2020,upper,MICS,72.78999999999999,2691.0,63.34519195556641,LFS,UIS based on PSE - LFS - Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+STP,2019,upper,MICS,32.18,684.0,,other,,False
+TCD,2019,upper,MICS,8.58,3727.0,4.520229816436768,MICS,Chad MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CAN,2015,upper,CIS,90.93,3063.0,90.93,other,Canada CIS 2015 (GEMR).,False
+CAN,2016,upper,CIS,92.66,3284.0,92.66,other,Canada CIS 2016 (GEMR).,False
+CAN,2017,upper,CIS,93.95,4425.0,93.95,other,Canada CIS 2017 (GEMR).,False
+EGY,2015,upper,HIECS,72.25,2493.0,72.25,other,Egypt HIECS 2015 (GEMR).,False
+EGY,2017,upper,HIECS,76.06,2573.0,76.06,other,Egypt HIECS 2017 (GEMR).,False
+JOR,2013,upper,HEIS,56.910000000000004,1639.0,56.91,other,Jordan HEIS 2013 (GEMR).,False
+PSE,2017,upper,PECS,59.61,1263.0,59.61,other,Palestine PECS 2017 (GEMR).,False
+KOR,2006,upper,FHES,93.16,104.0,93.16,other,Republic of Korea HES 2006 (GEMR).,False
+KOR,2008,upper,FHES,83.04,66.0,83.04,other,Republic of Korea HES 2008 (GEMR).,False
+KOR,2010,upper,FHES,97.97,714.0,97.97,other,Republic of Korea FHES 2010 (GEMR).,False
+KOR,2014,upper,FHES,98.3,646.0,98.3,other,Republic of Korea FHES 2014 (GEMR).,False
+KOR,2016,upper,FHES,97.65,548.0,97.65,other,Republic of Korea HES 2016 (GEMR).,False
+USA,2019,upper,CPS-ASEC,93.4,5012.0,93.4,other,United States of America CPS-ASEC 2019 (GEMR).,False
+USA,2018,upper,CPS-ASEC,92.64,5912.0,92.64,other,United States of America CPS-ASEC 2018 (GEMR).,False
+CAN,2010,upper,CIS,85.7,2380.0,85.7,other,Canada CIS 2010 (GEMR).,False
+BFA,2019,upper,EHCVM,15.590000000000002,1859.0,,other,,False
+CAF,2019,upper,MICS,5.58,1926.0,5.58253002166748,MICS,Central African Republic MICS 2018-19. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+COL,2016,upper,GEIH,70.06,42045.0,69.5,ECLAC,"ECLAC based on Gran Encuesta Integrada de Hogares 2016, Annual",False
+CRI,2018,upper,MICS,58.48,1412.0,58.12847900390625,MICS,Costa Rica MICS 2018. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+DOM,2019,upper,MICS,66.25999999999999,4700.0,61.16622924804688,MICS,Dominican Republic MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+FJI,2021,upper,MICS,54.56999999999999,916.0,54.56575012207031,MICS,Fiji MICS 2021. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+HND,2019,upper,MICS,42.43,4444.0,33.12662124633789,MICS,Honduras MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+IND,2020,upper,DHS,50.5,140710.0,52.51229858398438,LFS,UIS based on IND - LFS - Periodic Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+JOR,2017,upper,DHS,55.66,5836.0,56.73046875,DHS,Jordan DHS 2017-18. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+LBR,2019,upper,DHS,19.42,1930.0,19.42160987854004,DHS,Liberia DHS 2019-20. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MDG,2021,upper,DHS,14.04,4265.0,14.03736972808838,DHS,Madagascar DHS 2021. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+MRT,2020,upper,DHS,5.99,2605.0,,other,,False
+MWI,2020,upper,MICS,15.479999999999999,5787.0,15.4821195602417,MICS,Malawi MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+NPL,2001,upper,DHS,5.37,2498.0,5.37,DHS,Nepal DHS 2001 (GEMR).,True
+NPL,2006,upper,DHS,6.87,2463.0,,other,,False
+NPL,2011,upper,DHS,29.5,2981.0,29.5,DHS,Nepal DHS 2011 (GEMR).,True
+NPL,2014,upper,MICS,30.599999999999998,3306.0,30.6,MICS,Nepal MICS 2014 (GEMR).,True
+NPL,2016,upper,DHS,31.6,2857.0,31.6,DHS,Nepal DHS 2016 (GEMR).,True
+NPL,2019,upper,MICS,27.560000000000002,2865.0,27.2888298034668,MICS,Nepal MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+PHL,2017,upper,DHS,74.27,5914.0,76.43295288085938,DHS,Philippines DHS 2017. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+QAT,2012,upper,MICS,83.49,1265.0,83.48783111572266,MICS,Qatar MICS 2011-12. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+RUS,2020,upper,RLMS-HSE,91.19,363.0,91.19,other,Russian Federation RLMS-HSE 2020 (GEMR).,False
+RUS,2021,upper,RLMS-HSE,90.08,334.0,90.08,other,Russian Federation RLMS-HSE 2021 (GEMR).,False
+RWA,2020,upper,DHS,20.7,2513.0,20.69560050964355,DHS,Rwanda DHS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SLE,2019,upper,DHS,19.62,2722.0,19.6188907623291,DHS,Sierra Leone DHS 2019. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+TJK,2017,upper,DHS,71.63000000000001,2386.0,,other,,False
+TUV,2019,upper,MICS,55.230000000000004,209.0,55.45429992675781,MICS,Tuvalu MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+UZB,2021,upper,MICS,95.0,2941.0,,other,,False
+VNM,2020,upper,MICS,82.31,1038.0,59.07273864746094,LFS,UIS based on VNM - LFS - Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+WSM,2019,upper,MICS,56.76,909.0,56.98353958129883,DHS,Samoa DHS-MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,False
+NPL,2010,upper,MICS,33.019999999999996,1739.0,,other,,False
+USA,2013,upper,CPS-ASEC,91.53,4887.0,91.53,other,United States of America CPS-ASEC 2013 (GEMR).,False
+USA,2016,upper,CPS-ASEC,92.45,6213.0,93.58892059326172,other,United States of America American Community Survey (ACS) 2016 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+GEO,2013,upper,HIES,96.00999999999999,403.0,96.01,other,Georgia HIES 2013 (GEMR).,False
+PAN,2016,upper,ECH,63.82,1950.0,63.20000076293945,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2016, March",False
+USA,2017,upper,CPS-ASEC,92.22,6006.0,93.96498107910156,other,United States of America American Community Survey (ACS) 2017 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+AUS,2016,upper,SIH,87.3,1288.0,87.3,other,Australia SIH 2016 (GEMR).,False
+AUS,2018,upper,SIH,90.31,1027.0,90.31,other,Australia SIH 2018 (GEMR).,False
+MLI,2020,upper,EMOP,7.51,1503.0,7.492043972015381,LFS,UIS based on MLI - LFS - Continuous Household Employment Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+USA,2020,upper,CPS-ASEC,92.71000000000001,5243.0,95.0361099243164,other,United States of America American Community Survey (ACS) 2020 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above.,False
+AUT,2006,upper,EU-LFS,84.14,6804.0,84.14,EU-LFS,Austria EU-LFS 2006 (GEMR).,True
+AUT,2007,upper,EU-LFS,82.84,6659.0,82.84,EU-LFS,Austria EU-LFS 2007 (GEMR).,True
+AUT,2008,upper,EU-LFS,83.25,6341.0,83.25,EU-LFS,Austria EU-LFS 2008 (GEMR).,True
+AUT,2009,upper,EU-LFS,84.76,6082.0,84.76,EU-LFS,Austria EU-LFS 2009 (GEMR).,True
+AUT,2010,upper,EU-LFS,84.34,5991.0,84.34,EU-LFS,Austria EU-LFS 2010 (GEMR).,True
+AUT,2011,upper,EU-LFS,84.06,5937.0,84.06,EU-LFS,Austria EU-LFS 2011 (GEMR).,True
+AUT,2012,upper,EU-LFS,84.78999999999999,5930.0,84.78999999999999,EU-LFS,Austria EU-LFS 2012 (GEMR).,True
+AUT,2013,upper,EU-LFS,85.85000000000001,5967.0,85.85000000000001,EU-LFS,Austria EU-LFS 2013 (GEMR).,True
+AUT,2014,upper,EU-LFS,88.59,5570.0,88.59,EU-LFS,Austria EU-LFS 2014 (GEMR).,True
+AUT,2015,upper,EU-LFS,88.03999999999999,5512.0,88.03999999999999,EU-LFS,Austria EU-LFS 2015 (GEMR).,True
+AUT,2016,upper,EU-LFS,88.78,5640.0,88.78,EU-LFS,Austria EU-LFS 2016 (GEMR).,True
+AUT,2017,upper,EU-LFS,86.49,5853.0,86.49,EU-LFS,Austria EU-LFS 2017 (GEMR).,True
+AUT,2018,upper,EU-LFS,86.53999999999999,5576.0,86.53999999999999,EU-LFS,Austria EU-LFS 2018 (GEMR).,True
+AUT,2019,upper,EU-LFS,85.84,5075.0,85.84,EU-LFS,Austria EU-LFS 2019 (GEMR).,True
+AUT,2020,upper,EU-LFS,84.61,4995.0,84.61,EU-LFS,Austria EU-LFS 2020 (GEMR).,True
+AUT,2021,upper,EU-LFS,85.32,4696.0,85.32,EU-LFS,Austria EU-LFS 2021 (GEMR).,True
+BEL,2006,upper,EU-LFS,82.25,4252.0,82.25,EU-LFS,Belgium EU-LFS 2006 (GEMR).,True
+BEL,2007,upper,EU-LFS,82.24000000000001,4178.0,82.24000000000001,EU-LFS,Belgium EU-LFS 2007 (GEMR).,True
+BEL,2008,upper,EU-LFS,81.78,3968.0,81.78,EU-LFS,Belgium EU-LFS 2008 (GEMR).,True
+BEL,2009,upper,EU-LFS,82.66,4159.0,82.66,EU-LFS,Belgium EU-LFS 2009 (GEMR).,True
+BEL,2010,upper,EU-LFS,82.41000000000001,4021.0,82.41000000000001,EU-LFS,Belgium EU-LFS 2010 (GEMR).,True
+BEL,2011,upper,EU-LFS,80.34,3857.0,80.34,EU-LFS,Belgium EU-LFS 2011 (GEMR).,True
+BEL,2012,upper,EU-LFS,83.09,3677.0,83.09,EU-LFS,Belgium EU-LFS 2012 (GEMR).,True
+BEL,2013,upper,EU-LFS,82.44,3678.0,82.44,EU-LFS,Belgium EU-LFS 2013 (GEMR).,True
+BEL,2014,upper,EU-LFS,83.96000000000001,3834.0,83.96000000000001,EU-LFS,Belgium EU-LFS 2014 (GEMR).,True
+BEL,2015,upper,EU-LFS,84.48,3529.0,84.48,EU-LFS,Belgium EU-LFS 2015 (GEMR).,True
+BEL,2016,upper,EU-LFS,84.5,3519.0,84.5,EU-LFS,Belgium EU-LFS 2016 (GEMR).,True
+BEL,2017,upper,EU-LFS,85.41,1625.0,85.41,EU-LFS,Belgium EU-LFS 2017 (GEMR).,True
+BEL,2018,upper,EU-LFS,85.88,1480.0,85.88,EU-LFS,Belgium EU-LFS 2018 (GEMR).,True
+BEL,2019,upper,EU-LFS,85.3,1716.0,85.3,EU-LFS,Belgium EU-LFS 2019 (GEMR).,True
+BEL,2020,upper,EU-LFS,86.6,1333.0,86.6,EU-LFS,Belgium EU-LFS 2020 (GEMR).,True
+BEL,2021,upper,EU-LFS,88.11,1285.0,88.11,EU-LFS,Belgium EU-LFS 2021 (GEMR).,True
+BGR,2006,upper,EU-LFS,80.75,4038.0,80.75,EU-LFS,Bulgaria EU-LFS 2006 (GEMR).,True
+BGR,2007,upper,EU-LFS,84.6,3829.0,84.6,EU-LFS,Bulgaria EU-LFS 2007 (GEMR).,True
+BGR,2008,upper,EU-LFS,84.33,984.0,84.33,EU-LFS,Bulgaria EU-LFS 2008 (GEMR).,True
+BGR,2009,upper,EU-LFS,85.41,1113.0,85.41,EU-LFS,Bulgaria EU-LFS 2009 (GEMR).,True
+BGR,2010,upper,EU-LFS,86.7,1069.0,86.7,EU-LFS,Bulgaria EU-LFS 2010 (GEMR).,True
+BGR,2011,upper,EU-LFS,86.42,968.0,86.42,EU-LFS,Bulgaria EU-LFS 2011 (GEMR).,True
+BGR,2012,upper,EU-LFS,87.36,918.0,87.36,EU-LFS,Bulgaria EU-LFS 2012 (GEMR).,True
+BGR,2013,upper,EU-LFS,86.0,1009.0,86.0,EU-LFS,Bulgaria EU-LFS 2013 (GEMR).,True
+BGR,2014,upper,EU-LFS,87.72999999999999,975.0,87.72999999999999,EU-LFS,Bulgaria EU-LFS 2014 (GEMR).,True
+BGR,2015,upper,EU-LFS,87.8,794.0,87.8,EU-LFS,Bulgaria EU-LFS 2015 (GEMR).,True
+BGR,2016,upper,EU-LFS,86.69,944.0,86.69,EU-LFS,Bulgaria EU-LFS 2016 (GEMR).,True
+BGR,2017,upper,EU-LFS,85.77,729.0,85.77,EU-LFS,Bulgaria EU-LFS 2017 (GEMR).,True
+BGR,2018,upper,EU-LFS,87.62,854.0,87.62,EU-LFS,Bulgaria EU-LFS 2018 (GEMR).,True
+BGR,2019,upper,EU-LFS,84.25,811.0,84.25,EU-LFS,Bulgaria EU-LFS 2019 (GEMR).,True
+BGR,2020,upper,EU-LFS,85.11,672.0,85.11,EU-LFS,Bulgaria EU-LFS 2020 (GEMR).,True
+BGR,2021,upper,EU-LFS,86.97,793.0,86.97,EU-LFS,Bulgaria EU-LFS 2021 (GEMR).,True
+CHE,2006,upper,EU-LFS,83.85000000000001,1291.0,83.85000000000001,EU-LFS,Switzerland EU-LFS 2006 (GEMR).,True
+CHE,2007,upper,EU-LFS,87.85,1263.0,87.85,EU-LFS,Switzerland EU-LFS 2007 (GEMR).,True
+CHE,2008,upper,EU-LFS,87.86,1194.0,87.86,EU-LFS,Switzerland EU-LFS 2008 (GEMR).,True
+CHE,2009,upper,EU-LFS,88.33,1171.0,88.33,EU-LFS,Switzerland EU-LFS 2009 (GEMR).,True
+CHE,2010,upper,EU-LFS,89.44,1489.0,89.44,EU-LFS,Switzerland EU-LFS 2010 (GEMR).,True
+CHE,2011,upper,EU-LFS,89.5,1587.0,89.5,EU-LFS,Switzerland EU-LFS 2011 (GEMR).,True
+CHE,2012,upper,EU-LFS,90.97,1585.0,90.97,EU-LFS,Switzerland EU-LFS 2012 (GEMR).,True
+CHE,2013,upper,EU-LFS,91.2,1429.0,91.2,EU-LFS,Switzerland EU-LFS 2013 (GEMR).,True
+CHE,2014,upper,EU-LFS,92.22,1748.0,92.22,EU-LFS,Switzerland EU-LFS 2014 (GEMR).,True
+CHE,2015,upper,EU-LFS,91.86,2129.0,91.86,EU-LFS,Switzerland EU-LFS 2015 (GEMR).,True
+CHE,2016,upper,EU-LFS,92.11,2122.0,92.11,EU-LFS,Switzerland EU-LFS 2016 (GEMR).,True
+CHE,2017,upper,EU-LFS,92.78999999999999,2071.0,92.79,EU-LFS,Switzerland EU-LFS 2017 (GEMR).,True
+CHE,2018,upper,EU-LFS,92.60000000000001,2014.0,92.6,EU-LFS,Switzerland EU-LFS 2018 (GEMR).,True
+CHE,2019,upper,EU-LFS,92.97999999999999,1864.0,92.98,EU-LFS,Switzerland EU-LFS 2019 (GEMR).,True
+CHE,2020,upper,EU-LFS,93.12,1974.0,93.12,EU-LFS,Switzerland EU-LFS 2020 (GEMR).,True
+CHE,2021,upper,EU-LFS,92.69,2226.0,92.69,EU-LFS,Switzerland EU-LFS 2021 (GEMR).,True
+CYP,2006,upper,EU-LFS,81.5,1042.0,81.5,EU-LFS,Cyprus EU-LFS 2006 (GEMR).,True
+CYP,2007,upper,EU-LFS,84.98,1115.0,84.98,EU-LFS,Cyprus EU-LFS 2007 (GEMR).,True
+CYP,2008,upper,EU-LFS,86.04,1184.0,86.04,EU-LFS,Cyprus EU-LFS 2008 (GEMR).,True
+CYP,2009,upper,EU-LFS,87.5,1260.0,87.5,EU-LFS,Cyprus EU-LFS 2009 (GEMR).,True
+CYP,2010,upper,EU-LFS,85.08,1315.0,85.08,EU-LFS,Cyprus EU-LFS 2010 (GEMR).,True
+CYP,2011,upper,EU-LFS,86.85000000000001,1306.0,86.85000000000001,EU-LFS,Cyprus EU-LFS 2011 (GEMR).,True
+CYP,2012,upper,EU-LFS,87.57000000000001,1363.0,87.57000000000001,EU-LFS,Cyprus EU-LFS 2012 (GEMR).,True
+CYP,2013,upper,EU-LFS,89.75,1239.0,89.75,EU-LFS,Cyprus EU-LFS 2013 (GEMR).,True
+CYP,2014,upper,EU-LFS,93.39,1196.0,93.39,EU-LFS,Cyprus EU-LFS 2014 (GEMR).,True
+CYP,2015,upper,EU-LFS,94.85,1177.0,94.85,EU-LFS,Cyprus EU-LFS 2015 (GEMR).,True
+CYP,2016,upper,EU-LFS,91.93,1111.0,91.93,EU-LFS,Cyprus EU-LFS 2016 (GEMR).,True
+CYP,2017,upper,EU-LFS,90.84,1111.0,90.84,EU-LFS,Cyprus EU-LFS 2017 (GEMR).,True
+CYP,2018,upper,EU-LFS,92.93,867.0,92.93,EU-LFS,Cyprus EU-LFS 2018 (GEMR).,True
+CYP,2019,upper,EU-LFS,93.13,918.0,93.13,EU-LFS,Cyprus EU-LFS 2019 (GEMR).,True
+CYP,2020,upper,EU-LFS,87.64,1082.0,87.64,EU-LFS,Cyprus EU-LFS 2020 (GEMR).,True
+CYP,2021,upper,EU-LFS,88.66000000000001,982.0,88.66000000000001,EU-LFS,Cyprus EU-LFS 2021 (GEMR).,True
+DEU,2006,upper,EU-LFS,76.77000000000001,1681.0,76.77000000000001,EU-LFS,Germany EU-LFS 2006 (GEMR).,True
+DEU,2007,upper,EU-LFS,76.67,1557.0,76.67,EU-LFS,Germany EU-LFS 2007 (GEMR).,True
+DEU,2008,upper,EU-LFS,78.56,1562.0,78.56,EU-LFS,Germany EU-LFS 2008 (GEMR).,True
+DEU,2009,upper,EU-LFS,75.94999999999999,1633.0,75.94999999999999,EU-LFS,Germany EU-LFS 2009 (GEMR).,True
+DEU,2010,upper,EU-LFS,79.56,1592.0,79.56,EU-LFS,Germany EU-LFS 2010 (GEMR).,True
+DEU,2011,upper,EU-LFS,80.24,1615.0,80.24,EU-LFS,Germany EU-LFS 2011 (GEMR).,True
+DEU,2012,upper,EU-LFS,77.60000000000001,16077.0,77.60000000000001,EU-LFS,Germany EU-LFS 2012 (GEMR).,True
+DEU,2013,upper,EU-LFS,78.97999999999999,15306.0,78.97999999999999,EU-LFS,Germany EU-LFS 2013 (GEMR).,True
+DEU,2014,upper,EU-LFS,79.28,14858.0,79.28,EU-LFS,Germany EU-LFS 2014 (GEMR).,True
+DEU,2015,upper,EU-LFS,78.75999999999999,14260.0,78.75999999999999,EU-LFS,Germany EU-LFS 2015 (GEMR).,True
+DEU,2016,upper,EU-LFS,79.77,15498.0,79.77,EU-LFS,Germany EU-LFS 2016 (GEMR).,True
+DEU,2017,upper,EU-LFS,79.97999999999999,15700.0,79.97999999999999,EU-LFS,Germany EU-LFS 2017 (GEMR).,True
+DEU,2018,upper,EU-LFS,78.95,15907.0,78.95,EU-LFS,Germany EU-LFS 2018 (GEMR).,True
+DEU,2019,upper,EU-LFS,79.69000000000001,16166.0,79.69000000000001,EU-LFS,Germany EU-LFS 2019 (GEMR).,True
+DEU,2020,upper,EU-LFS,81.28,4013.0,81.28,EU-LFS,Germany EU-LFS 2020 (GEMR).,True
+DEU,2021,upper,EU-LFS,78.36999999999999,5407.0,78.36999999999999,EU-LFS,Germany EU-LFS 2021 (GEMR).,True
+DNK,2006,upper,EU-LFS,80.54,1116.0,80.54,EU-LFS,Denmark EU-LFS 2006 (GEMR).,True
+DNK,2007,upper,EU-LFS,72.61999999999999,2456.0,72.61999999999999,EU-LFS,Denmark EU-LFS 2007 (GEMR).,True
+DNK,2008,upper,EU-LFS,70.77,2207.0,70.77,EU-LFS,Denmark EU-LFS 2008 (GEMR).,True
+DNK,2009,upper,EU-LFS,74.13,2577.0,74.13,EU-LFS,Denmark EU-LFS 2009 (GEMR).,True
+DNK,2010,upper,EU-LFS,70.96000000000001,3436.0,70.96000000000001,EU-LFS,Denmark EU-LFS 2010 (GEMR).,True
+DNK,2011,upper,EU-LFS,71.72,4166.0,71.72,EU-LFS,Denmark EU-LFS 2011 (GEMR).,True
+DNK,2012,upper,EU-LFS,74.18,4673.0,74.18,EU-LFS,Denmark EU-LFS 2012 (GEMR).,True
+DNK,2013,upper,EU-LFS,73.59,4781.0,73.59,EU-LFS,Denmark EU-LFS 2013 (GEMR).,True
+DNK,2014,upper,EU-LFS,75.16000000000001,5195.0,75.16000000000001,EU-LFS,Denmark EU-LFS 2014 (GEMR).,True
+DNK,2015,upper,EU-LFS,75.77000000000001,5251.0,75.77000000000001,EU-LFS,Denmark EU-LFS 2015 (GEMR).,True
+DNK,2016,upper,EU-LFS,76.48,3766.0,76.48,EU-LFS,Denmark EU-LFS 2016 (GEMR).,True
+DNK,2017,upper,EU-LFS,76.36,3532.0,76.36,EU-LFS,Denmark EU-LFS 2017 (GEMR).,True
+DNK,2018,upper,EU-LFS,76.64,3650.0,76.64,EU-LFS,Denmark EU-LFS 2018 (GEMR).,True
+DNK,2019,upper,EU-LFS,78.13,3458.0,78.13,EU-LFS,Denmark EU-LFS 2019 (GEMR).,True
+DNK,2020,upper,EU-LFS,77.72,3524.0,77.72,EU-LFS,Denmark EU-LFS 2020 (GEMR).,True
+DNK,2021,upper,EU-LFS,77.9,2856.0,77.9,EU-LFS,Denmark EU-LFS 2021 (GEMR).,True
+ESP,2006,upper,EU-LFS,61.27,3686.0,61.27,EU-LFS,Spain EU-LFS 2006 (GEMR).,True
+ESP,2007,upper,EU-LFS,63.1,3584.0,63.1,EU-LFS,Spain EU-LFS 2007 (GEMR).,True
+ESP,2008,upper,EU-LFS,60.519999999999996,3618.0,60.52,EU-LFS,Spain EU-LFS 2008 (GEMR).,True
+ESP,2009,upper,EU-LFS,57.220000000000006,3540.0,57.22000000000001,EU-LFS,Spain EU-LFS 2009 (GEMR).,True
+ESP,2010,upper,EU-LFS,59.96,3546.0,59.96,EU-LFS,Spain EU-LFS 2010 (GEMR).,True
+ESP,2011,upper,EU-LFS,61.59,3272.0,61.59,EU-LFS,Spain EU-LFS 2011 (GEMR).,True
+ESP,2012,upper,EU-LFS,64.21,3410.0,64.21,EU-LFS,Spain EU-LFS 2012 (GEMR).,True
+ESP,2013,upper,EU-LFS,63.53,3394.0,63.53,EU-LFS,Spain EU-LFS 2013 (GEMR).,True
+ESP,2014,upper,EU-LFS,68.74,3315.0,68.74,EU-LFS,Spain EU-LFS 2014 (GEMR).,True
+ESP,2015,upper,EU-LFS,68.72,3193.0,68.72,EU-LFS,Spain EU-LFS 2015 (GEMR).,True
+ESP,2016,upper,EU-LFS,70.83,2942.0,70.83,EU-LFS,Spain EU-LFS 2016 (GEMR).,True
+ESP,2017,upper,EU-LFS,73.29,2794.0,73.29,EU-LFS,Spain EU-LFS 2017 (GEMR).,True
+ESP,2018,upper,EU-LFS,71.82,2801.0,71.82,EU-LFS,Spain EU-LFS 2018 (GEMR).,True
+ESP,2019,upper,EU-LFS,75.14,2727.0,75.14,EU-LFS,Spain EU-LFS 2019 (GEMR).,True
+ESP,2020,upper,EU-LFS,77.64,2948.0,77.64,EU-LFS,Spain EU-LFS 2020 (GEMR).,True
+ESP,2021,upper,EU-LFS,75.62,2855.0,75.62,EU-LFS,Spain EU-LFS 2021 (GEMR).,True
+EST,2006,upper,EU-LFS,84.42,1019.0,84.42,EU-LFS,Estonia EU-LFS 2006 (GEMR).,True
+EST,2007,upper,EU-LFS,82.78999999999999,1277.0,82.78999999999999,EU-LFS,Estonia EU-LFS 2007 (GEMR).,True
+EST,2008,upper,EU-LFS,82.53,1139.0,82.53,EU-LFS,Estonia EU-LFS 2008 (GEMR).,True
+EST,2009,upper,EU-LFS,85.72999999999999,954.0,85.72999999999999,EU-LFS,Estonia EU-LFS 2009 (GEMR).,True
+EST,2010,upper,EU-LFS,84.86,1066.0,84.86,EU-LFS,Estonia EU-LFS 2010 (GEMR).,True
+EST,2011,upper,EU-LFS,83.36,1150.0,83.36,EU-LFS,Estonia EU-LFS 2011 (GEMR).,True
+EST,2012,upper,EU-LFS,83.00999999999999,1144.0,83.00999999999999,EU-LFS,Estonia EU-LFS 2012 (GEMR).,True
+EST,2013,upper,EU-LFS,84.46000000000001,1028.0,84.46000000000001,EU-LFS,Estonia EU-LFS 2013 (GEMR).,True
+EST,2014,upper,EU-LFS,83.86,971.0,83.86,EU-LFS,Estonia EU-LFS 2014 (GEMR).,True
+EST,2015,upper,EU-LFS,80.12,845.0,80.12,EU-LFS,Estonia EU-LFS 2015 (GEMR).,True
+EST,2016,upper,EU-LFS,84.54,846.0,84.54,EU-LFS,Estonia EU-LFS 2016 (GEMR).,True
+EST,2017,upper,EU-LFS,83.03,889.0,83.03,EU-LFS,Estonia EU-LFS 2017 (GEMR).,True
+EST,2018,upper,EU-LFS,81.95,686.0,81.95,EU-LFS,Estonia EU-LFS 2018 (GEMR).,True
+EST,2019,upper,EU-LFS,82.78999999999999,679.0,82.78999999999999,EU-LFS,Estonia EU-LFS 2019 (GEMR).,True
+EST,2020,upper,EU-LFS,87.18,765.0,87.18,EU-LFS,Estonia EU-LFS 2020 (GEMR).,True
+EST,2021,upper,EU-LFS,85.77,682.0,85.77,EU-LFS,Estonia EU-LFS 2021 (GEMR).,True
+FIN,2006,upper,EU-LFS,86.28,1389.0,86.28,EU-LFS,Finland EU-LFS 2006 (GEMR).,True
+FIN,2007,upper,EU-LFS,88.34,1067.0,88.34,EU-LFS,Finland EU-LFS 2007 (GEMR).,True
+FIN,2008,upper,EU-LFS,88.88000000000001,1024.0,88.88000000000001,EU-LFS,Finland EU-LFS 2008 (GEMR).,True
+FIN,2009,upper,EU-LFS,88.19,1034.0,88.19,EU-LFS,Finland EU-LFS 2009 (GEMR).,True
+FIN,2010,upper,EU-LFS,85.85000000000001,931.0,85.85000000000001,EU-LFS,Finland EU-LFS 2010 (GEMR).,True
+FIN,2011,upper,EU-LFS,86.00999999999999,950.0,86.00999999999999,EU-LFS,Finland EU-LFS 2011 (GEMR).,True
+FIN,2012,upper,EU-LFS,89.19,966.0,89.19,EU-LFS,Finland EU-LFS 2012 (GEMR).,True
+FIN,2013,upper,EU-LFS,85.76,887.0,85.76,EU-LFS,Finland EU-LFS 2013 (GEMR).,True
+FIN,2014,upper,EU-LFS,90.07,901.0,90.07,EU-LFS,Finland EU-LFS 2014 (GEMR).,True
+FIN,2015,upper,EU-LFS,88.9,844.0,88.9,EU-LFS,Finland EU-LFS 2015 (GEMR).,True
+FIN,2016,upper,EU-LFS,90.12,820.0,90.12,EU-LFS,Finland EU-LFS 2016 (GEMR).,True
+FIN,2017,upper,EU-LFS,87.71,738.0,87.71,EU-LFS,Finland EU-LFS 2017 (GEMR).,True
+FIN,2018,upper,EU-LFS,89.92,698.0,89.92,EU-LFS,Finland EU-LFS 2018 (GEMR).,True
+FIN,2019,upper,EU-LFS,88.28,614.0,88.28,EU-LFS,Finland EU-LFS 2019 (GEMR).,True
+FIN,2020,upper,EU-LFS,88.52,611.0,88.52,EU-LFS,Finland EU-LFS 2020 (GEMR).,True
+FIN,2021,upper,EU-LFS,90.22,492.0,90.22,EU-LFS,Finland EU-LFS 2021 (GEMR).,True
+FRA,2006,upper,EU-LFS,81.47,4508.0,81.47,EU-LFS,France EU-LFS 2006 (GEMR).,True
+FRA,2007,upper,EU-LFS,82.47,4474.0,82.47,EU-LFS,France EU-LFS 2007 (GEMR).,True
+FRA,2008,upper,EU-LFS,82.58,4518.0,82.58,EU-LFS,France EU-LFS 2008 (GEMR).,True
+FRA,2009,upper,EU-LFS,83.65,5315.0,83.65,EU-LFS,France EU-LFS 2009 (GEMR).,True
+FRA,2010,upper,EU-LFS,82.02000000000001,5841.0,82.02000000000001,EU-LFS,France EU-LFS 2010 (GEMR).,True
+FRA,2011,upper,EU-LFS,83.43,6056.0,83.43,EU-LFS,France EU-LFS 2011 (GEMR).,True
+FRA,2012,upper,EU-LFS,83.45,5908.0,83.45,EU-LFS,France EU-LFS 2012 (GEMR).,True
+FRA,2013,upper,EU-LFS,87.85,2571.0,87.85,EU-LFS,France EU-LFS 2013 (GEMR).,True
+FRA,2014,upper,EU-LFS,86.97,2832.0,86.97,EU-LFS,France EU-LFS 2014 (GEMR).,True
+FRA,2015,upper,EU-LFS,86.66,2771.0,86.66,EU-LFS,France EU-LFS 2015 (GEMR).,True
+FRA,2016,upper,EU-LFS,88.05,2743.0,88.05,EU-LFS,France EU-LFS 2016 (GEMR).,True
+FRA,2017,upper,EU-LFS,86.71,2640.0,86.71,EU-LFS,France EU-LFS 2017 (GEMR).,True
+FRA,2018,upper,EU-LFS,87.92,2553.0,87.92,EU-LFS,France EU-LFS 2018 (GEMR).,True
+FRA,2019,upper,EU-LFS,87.91,2529.0,87.91,EU-LFS,France EU-LFS 2019 (GEMR).,True
+FRA,2020,upper,EU-LFS,88.06,1728.0,88.06,EU-LFS,France EU-LFS 2020 (GEMR).,True
+FRA,2021,upper,EU-LFS,91.44,2169.0,91.44,EU-LFS,France EU-LFS 2021 (GEMR).,True
+GBR,2006,upper,EU-LFS,77.44,3595.0,77.44,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2006 (GEMR).,True
+GBR,2007,upper,EU-LFS,76.21,3588.0,76.21,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2007 (GEMR).,True
+GBR,2008,upper,EU-LFS,76.16000000000001,3075.0,76.16000000000001,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2008 (GEMR).,True
+GBR,2009,upper,EU-LFS,77.16,2964.0,77.16,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2009 (GEMR).,True
+GBR,2010,upper,EU-LFS,77.13,2767.0,77.13,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2010 (GEMR).,True
+GBR,2011,upper,EU-LFS,79.25999999999999,2717.0,79.25999999999999,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2011 (GEMR).,True
+GBR,2012,upper,EU-LFS,81.42,2513.0,81.42,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2012 (GEMR).,True
+GBR,2013,upper,EU-LFS,80.81,2470.0,80.81,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2013 (GEMR).,True
+GBR,2014,upper,EU-LFS,82.55,2496.0,82.55,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2014 (GEMR).,True
+GBR,2015,upper,EU-LFS,84.26,2308.0,84.26,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2015 (GEMR).,True
+GBR,2016,upper,EU-LFS,82.97,2225.0,82.97,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2016 (GEMR).,True
+GBR,2017,upper,EU-LFS,83.3,2209.0,83.3,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2017 (GEMR).,True
+GBR,2018,upper,EU-LFS,82.74000000000001,2192.0,82.74000000000001,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2018 (GEMR).,True
+GBR,2019,upper,EU-LFS,84.47,2263.0,84.47,EU-LFS,United Kingdom of Great Britain and Northern Ireland EU-LFS 2019 (GEMR).,True
+GRC,2006,upper,EU-LFS,83.05,9968.0,83.05,EU-LFS,Greece EU-LFS 2006 (GEMR).,True
+GRC,2007,upper,EU-LFS,84.63000000000001,9004.0,84.63000000000001,EU-LFS,Greece EU-LFS 2007 (GEMR).,True
+GRC,2008,upper,EU-LFS,84.24000000000001,8780.0,84.24000000000001,EU-LFS,Greece EU-LFS 2008 (GEMR).,True
+GRC,2009,upper,EU-LFS,84.44,9051.0,84.44,EU-LFS,Greece EU-LFS 2009 (GEMR).,True
+GRC,2010,upper,EU-LFS,85.68,9049.0,85.68,EU-LFS,Greece EU-LFS 2010 (GEMR).,True
+GRC,2011,upper,EU-LFS,85.64,7685.0,85.64,EU-LFS,Greece EU-LFS 2011 (GEMR).,True
+GRC,2012,upper,EU-LFS,85.82,6499.0,85.82,EU-LFS,Greece EU-LFS 2012 (GEMR).,True
+GRC,2013,upper,EU-LFS,86.87,6534.0,86.87,EU-LFS,Greece EU-LFS 2013 (GEMR).,True
+GRC,2014,upper,EU-LFS,89.67,6477.0,89.67,EU-LFS,Greece EU-LFS 2014 (GEMR).,True
+GRC,2015,upper,EU-LFS,90.62,6142.0,90.62,EU-LFS,Greece EU-LFS 2015 (GEMR).,True
+GRC,2016,upper,EU-LFS,91.89,6441.0,91.89,EU-LFS,Greece EU-LFS 2016 (GEMR).,True
+GRC,2017,upper,EU-LFS,92.92,6165.0,92.92,EU-LFS,Greece EU-LFS 2017 (GEMR).,True
+GRC,2018,upper,EU-LFS,94.03,5606.0,94.03,EU-LFS,Greece EU-LFS 2018 (GEMR).,True
+GRC,2019,upper,EU-LFS,94.71000000000001,5019.0,94.71,EU-LFS,Greece EU-LFS 2019 (GEMR).,True
+GRC,2020,upper,EU-LFS,95.14,3923.0,95.14,EU-LFS,Greece EU-LFS 2020 (GEMR).,True
+GRC,2021,upper,EU-LFS,93.06,607.0,93.06,EU-LFS,Greece EU-LFS 2021 (GEMR).,True
+HRV,2006,upper,EU-LFS,94.45,1369.0,94.45,EU-LFS,Croatia EU-LFS 2006 (GEMR).,True
+HRV,2007,upper,EU-LFS,95.41,1706.0,95.41,EU-LFS,Croatia EU-LFS 2007 (GEMR).,True
+HRV,2008,upper,EU-LFS,94.66,1684.0,94.66,EU-LFS,Croatia EU-LFS 2008 (GEMR).,True
+HRV,2009,upper,EU-LFS,93.42,1653.0,93.42,EU-LFS,Croatia EU-LFS 2009 (GEMR).,True
+HRV,2010,upper,EU-LFS,94.17,1550.0,94.17,EU-LFS,Croatia EU-LFS 2010 (GEMR).,True
+HRV,2011,upper,EU-LFS,95.85000000000001,1396.0,95.85,EU-LFS,Croatia EU-LFS 2011 (GEMR).,True
+HRV,2012,upper,EU-LFS,94.25,1383.0,94.25,EU-LFS,Croatia EU-LFS 2012 (GEMR).,True
+HRV,2013,upper,EU-LFS,94.97,1312.0,94.97,EU-LFS,Croatia EU-LFS 2013 (GEMR).,True
+HRV,2014,upper,EU-LFS,96.5,1204.0,96.5,EU-LFS,Croatia EU-LFS 2014 (GEMR).,True
+HRV,2015,upper,EU-LFS,96.17999999999999,1229.0,96.18,EU-LFS,Croatia EU-LFS 2015 (GEMR).,True
+HRV,2016,upper,EU-LFS,96.16,1104.0,96.16,EU-LFS,Croatia EU-LFS 2016 (GEMR).,True
+HRV,2017,upper,EU-LFS,96.74000000000001,1085.0,96.74,EU-LFS,Croatia EU-LFS 2017 (GEMR).,True
+HRV,2018,upper,EU-LFS,95.95,1244.0,95.95,EU-LFS,Croatia EU-LFS 2018 (GEMR).,True
+HRV,2019,upper,EU-LFS,96.95,1227.0,96.95,EU-LFS,Croatia EU-LFS 2019 (GEMR).,True
+HRV,2020,upper,EU-LFS,97.33000000000001,1134.0,97.33,EU-LFS,Croatia EU-LFS 2020 (GEMR).,True
+HRV,2021,upper,EU-LFS,97.45,1288.0,97.45,EU-LFS,Croatia EU-LFS 2021 (GEMR).,True
+HUN,2006,upper,EU-LFS,83.91,12202.0,83.91,EU-LFS,Hungary EU-LFS 2006 (GEMR).,True
+HUN,2007,upper,EU-LFS,85.50999999999999,11797.0,85.50999999999999,EU-LFS,Hungary EU-LFS 2007 (GEMR).,True
+HUN,2008,upper,EU-LFS,85.17,11459.0,85.17,EU-LFS,Hungary EU-LFS 2008 (GEMR).,True
+HUN,2009,upper,EU-LFS,85.9,11693.0,85.9,EU-LFS,Hungary EU-LFS 2009 (GEMR).,True
+HUN,2010,upper,EU-LFS,85.94000000000001,11179.0,85.94000000000001,EU-LFS,Hungary EU-LFS 2010 (GEMR).,True
+HUN,2011,upper,EU-LFS,84.75,11252.0,84.75,EU-LFS,Hungary EU-LFS 2011 (GEMR).,True
+HUN,2012,upper,EU-LFS,84.65,10797.0,84.65,EU-LFS,Hungary EU-LFS 2012 (GEMR).,True
+HUN,2013,upper,EU-LFS,85.85000000000001,9676.0,85.85000000000001,EU-LFS,Hungary EU-LFS 2013 (GEMR).,True
+HUN,2014,upper,EU-LFS,86.89,9082.0,86.89,EU-LFS,Hungary EU-LFS 2014 (GEMR).,True
+HUN,2015,upper,EU-LFS,86.21,8194.0,86.21,EU-LFS,Hungary EU-LFS 2015 (GEMR).,True
+HUN,2016,upper,EU-LFS,84.5,7511.0,84.5,EU-LFS,Hungary EU-LFS 2016 (GEMR).,True
+HUN,2017,upper,EU-LFS,84.53,7435.0,84.53,EU-LFS,Hungary EU-LFS 2017 (GEMR).,True
+HUN,2018,upper,EU-LFS,85.72,6569.0,85.72,EU-LFS,Hungary EU-LFS 2018 (GEMR).,True
+HUN,2019,upper,EU-LFS,87.12,6183.0,87.12,EU-LFS,Hungary EU-LFS 2019 (GEMR).,True
+HUN,2020,upper,EU-LFS,86.45,5407.0,86.45,EU-LFS,Hungary EU-LFS 2020 (GEMR).,True
+HUN,2021,upper,EU-LFS,84.25,6125.0,84.25,EU-LFS,Hungary EU-LFS 2021 (GEMR).,True
+ITA,2006,upper,EU-LFS,76.88000000000001,21067.0,76.88000000000001,EU-LFS,Italy EU-LFS 2006 (GEMR).,True
+ITA,2007,upper,EU-LFS,77.64,19962.0,77.64,EU-LFS,Italy EU-LFS 2007 (GEMR).,True
+ITA,2008,upper,EU-LFS,77.85,19173.0,77.85,EU-LFS,Italy EU-LFS 2008 (GEMR).,True
+ITA,2009,upper,EU-LFS,77.86999999999999,18599.0,77.86999999999999,EU-LFS,Italy EU-LFS 2009 (GEMR).,True
+ITA,2010,upper,EU-LFS,78.03,18076.0,78.03,EU-LFS,Italy EU-LFS 2010 (GEMR).,True
+ITA,2011,upper,EU-LFS,78.96,17959.0,78.96,EU-LFS,Italy EU-LFS 2011 (GEMR).,True
+ITA,2012,upper,EU-LFS,79.27,16723.0,79.27,EU-LFS,Italy EU-LFS 2012 (GEMR).,True
+ITA,2013,upper,EU-LFS,79.69000000000001,17155.0,79.69000000000001,EU-LFS,Italy EU-LFS 2013 (GEMR).,True
+ITA,2014,upper,EU-LFS,81.13,16542.0,81.13,EU-LFS,Italy EU-LFS 2014 (GEMR).,True
+ITA,2015,upper,EU-LFS,81.25,16241.0,81.25,EU-LFS,Italy EU-LFS 2015 (GEMR).,True
+ITA,2016,upper,EU-LFS,81.98,15363.0,81.98,EU-LFS,Italy EU-LFS 2016 (GEMR).,True
+ITA,2017,upper,EU-LFS,83.07,14993.0,83.07,EU-LFS,Italy EU-LFS 2017 (GEMR).,True
+ITA,2018,upper,EU-LFS,82.59,14821.0,82.59,EU-LFS,Italy EU-LFS 2018 (GEMR).,True
+ITA,2019,upper,EU-LFS,83.43,14514.0,83.43,EU-LFS,Italy EU-LFS 2019 (GEMR).,True
+ITA,2020,upper,EU-LFS,84.61,13932.0,84.61,EU-LFS,Italy EU-LFS 2020 (GEMR).,True
+ITA,2021,upper,EU-LFS,84.61999999999999,13479.0,84.61999999999999,EU-LFS,Italy EU-LFS 2021 (GEMR).,True
+LTU,2006,upper,EU-LFS,87.94,2331.0,87.94,EU-LFS,Lithuania EU-LFS 2006 (GEMR).,True
+LTU,2007,upper,EU-LFS,90.16,2959.0,90.16,EU-LFS,Lithuania EU-LFS 2007 (GEMR).,True
+LTU,2008,upper,EU-LFS,89.63,2387.0,89.63,EU-LFS,Lithuania EU-LFS 2008 (GEMR).,True
+LTU,2009,upper,EU-LFS,88.24,2741.0,88.24,EU-LFS,Lithuania EU-LFS 2009 (GEMR).,True
+LTU,2010,upper,EU-LFS,88.44999999999999,2603.0,88.44999999999999,EU-LFS,Lithuania EU-LFS 2010 (GEMR).,True
+LTU,2011,upper,EU-LFS,87.92999999999999,2309.0,87.92999999999999,EU-LFS,Lithuania EU-LFS 2011 (GEMR).,True
+LTU,2012,upper,EU-LFS,91.01,2152.0,91.01,EU-LFS,Lithuania EU-LFS 2012 (GEMR).,True
+LTU,2013,upper,EU-LFS,92.14,2020.0,92.14,EU-LFS,Lithuania EU-LFS 2013 (GEMR).,True
+LTU,2014,upper,EU-LFS,92.36999999999999,1880.0,92.37,EU-LFS,Lithuania EU-LFS 2014 (GEMR).,True
+LTU,2015,upper,EU-LFS,91.33,1649.0,91.33,EU-LFS,Lithuania EU-LFS 2015 (GEMR).,True
+LTU,2016,upper,EU-LFS,94.28,1566.0,94.28,EU-LFS,Lithuania EU-LFS 2016 (GEMR).,True
+LTU,2017,upper,EU-LFS,92.15,1457.0,92.15,EU-LFS,Lithuania EU-LFS 2017 (GEMR).,True
+LTU,2018,upper,EU-LFS,94.75,1365.0,94.75,EU-LFS,Lithuania EU-LFS 2018 (GEMR).,True
+LTU,2019,upper,EU-LFS,94.94,1245.0,94.94,EU-LFS,Lithuania EU-LFS 2019 (GEMR).,True
+LTU,2020,upper,EU-LFS,90.85,1138.0,90.85,EU-LFS,Lithuania EU-LFS 2020 (GEMR).,True
+LTU,2021,upper,EU-LFS,91.35,969.0,91.35,EU-LFS,Lithuania EU-LFS 2021 (GEMR).,True
+LUX,2006,upper,EU-LFS,73.29,2728.0,73.29,EU-LFS,Luxembourg EU-LFS 2006 (GEMR).,True
+LUX,2007,upper,EU-LFS,74.65,686.0,74.65,EU-LFS,Luxembourg EU-LFS 2007 (GEMR).,True
+LUX,2008,upper,EU-LFS,77.60000000000001,485.0,77.60000000000001,EU-LFS,Luxembourg EU-LFS 2008 (GEMR).,True
+LUX,2009,upper,EU-LFS,81.95,565.0,81.95,EU-LFS,Luxembourg EU-LFS 2009 (GEMR).,True
+LUX,2010,upper,EU-LFS,76.66,533.0,76.66,EU-LFS,Luxembourg EU-LFS 2010 (GEMR).,True
+LUX,2011,upper,EU-LFS,76.5,560.0,76.5,EU-LFS,Luxembourg EU-LFS 2011 (GEMR).,True
+LUX,2012,upper,EU-LFS,73.88,758.0,73.88,EU-LFS,Luxembourg EU-LFS 2012 (GEMR).,True
+LUX,2013,upper,EU-LFS,79.9,451.0,79.9,EU-LFS,Luxembourg EU-LFS 2013 (GEMR).,True
+LUX,2014,upper,EU-LFS,79.4,415.0,79.4,EU-LFS,Luxembourg EU-LFS 2014 (GEMR).,True
+LUX,2015,upper,EU-LFS,71.28999999999999,414.0,71.28999999999999,EU-LFS,Luxembourg EU-LFS 2015 (GEMR).,True
+LUX,2016,upper,EU-LFS,78.97999999999999,249.0,78.97999999999999,EU-LFS,Luxembourg EU-LFS 2016 (GEMR).,True
+LUX,2017,upper,EU-LFS,78.03999999999999,265.0,78.03999999999999,EU-LFS,Luxembourg EU-LFS 2017 (GEMR).,True
+LUX,2018,upper,EU-LFS,79.74,268.0,79.74,EU-LFS,Luxembourg EU-LFS 2018 (GEMR).,True
+LUX,2019,upper,EU-LFS,79.11,283.0,79.11,EU-LFS,Luxembourg EU-LFS 2019 (GEMR).,True
+LUX,2020,upper,EU-LFS,78.55,288.0,78.55,EU-LFS,Luxembourg EU-LFS 2020 (GEMR).,True
+LUX,2021,upper,EU-LFS,78.79,280.0,78.79,EU-LFS,Luxembourg EU-LFS 2021 (GEMR).,True
+LVA,2006,upper,EU-LFS,81.41000000000001,798.0,81.41000000000001,EU-LFS,Latvia EU-LFS 2006 (GEMR).,True
+LVA,2007,upper,EU-LFS,80.12,1403.0,80.12,EU-LFS,Latvia EU-LFS 2007 (GEMR).,True
+LVA,2008,upper,EU-LFS,80.99,1485.0,80.99,EU-LFS,Latvia EU-LFS 2008 (GEMR).,True
+LVA,2009,upper,EU-LFS,81.91000000000001,1622.0,81.91000000000001,EU-LFS,Latvia EU-LFS 2009 (GEMR).,True
+LVA,2010,upper,EU-LFS,81.92,1532.0,81.92,EU-LFS,Latvia EU-LFS 2010 (GEMR).,True
+LVA,2011,upper,EU-LFS,81.89,1408.0,81.89,EU-LFS,Latvia EU-LFS 2011 (GEMR).,True
+LVA,2012,upper,EU-LFS,85.75,1296.0,85.75,EU-LFS,Latvia EU-LFS 2012 (GEMR).,True
+LVA,2013,upper,EU-LFS,88.75,1373.0,88.75,EU-LFS,Latvia EU-LFS 2013 (GEMR).,True
+LVA,2014,upper,EU-LFS,88.53,1402.0,88.53,EU-LFS,Latvia EU-LFS 2014 (GEMR).,True
+LVA,2015,upper,EU-LFS,86.3,1243.0,86.3,EU-LFS,Latvia EU-LFS 2015 (GEMR).,True
+LVA,2016,upper,EU-LFS,85.0,1059.0,85.0,EU-LFS,Latvia EU-LFS 2016 (GEMR).,True
+LVA,2017,upper,EU-LFS,86.74,230.0,86.74,EU-LFS,Latvia EU-LFS 2017 (GEMR).,True
+LVA,2018,upper,EU-LFS,90.3,146.0,90.3,EU-LFS,Latvia EU-LFS 2018 (GEMR).,True
+LVA,2019,upper,EU-LFS,86.26,166.0,86.26,EU-LFS,Latvia EU-LFS 2019 (GEMR).,True
+LVA,2020,upper,EU-LFS,91.03,145.0,91.03,EU-LFS,Latvia EU-LFS 2020 (GEMR).,True
+LVA,2021,upper,EU-LFS,90.7,164.0,90.7,EU-LFS,Latvia EU-LFS 2021 (GEMR).,True
+NOR,2006,upper,EU-LFS,72.32,1004.0,72.32,EU-LFS,Norway EU-LFS 2006 (GEMR).,True
+NOR,2007,upper,EU-LFS,71.59,987.0,71.59,EU-LFS,Norway EU-LFS 2007 (GEMR).,True
+NOR,2008,upper,EU-LFS,71.76,894.0,71.76,EU-LFS,Norway EU-LFS 2008 (GEMR).,True
+NOR,2009,upper,EU-LFS,69.84,918.0,69.84,EU-LFS,Norway EU-LFS 2009 (GEMR).,True
+NOR,2010,upper,EU-LFS,72.84,961.0,72.84,EU-LFS,Norway EU-LFS 2010 (GEMR).,True
+NOR,2011,upper,EU-LFS,74.74,947.0,74.74,EU-LFS,Norway EU-LFS 2011 (GEMR).,True
+NOR,2012,upper,EU-LFS,71.16,977.0,71.16,EU-LFS,Norway EU-LFS 2012 (GEMR).,True
+NOR,2013,upper,EU-LFS,77.41,861.0,77.41,EU-LFS,Norway EU-LFS 2013 (GEMR).,True
+NOR,2014,upper,EU-LFS,79.19,918.0,79.19,EU-LFS,Norway EU-LFS 2014 (GEMR).,True
+NOR,2015,upper,EU-LFS,79.27,973.0,79.27,EU-LFS,Norway EU-LFS 2015 (GEMR).,True
+NOR,2016,upper,EU-LFS,77.88000000000001,924.0,77.88000000000001,EU-LFS,Norway EU-LFS 2016 (GEMR).,True
+NOR,2017,upper,EU-LFS,81.02000000000001,1031.0,81.02000000000001,EU-LFS,Norway EU-LFS 2017 (GEMR).,True
+NOR,2018,upper,EU-LFS,81.13,1078.0,81.13,EU-LFS,Norway EU-LFS 2018 (GEMR).,True
+NOR,2019,upper,EU-LFS,82.34,1055.0,82.34,EU-LFS,Norway EU-LFS 2019 (GEMR).,True
+NOR,2020,upper,EU-LFS,81.69,1007.0,81.69,EU-LFS,Norway EU-LFS 2020 (GEMR).,True
+NOR,2021,upper,EU-LFS,81.35,1025.0,81.35,EU-LFS,Norway EU-LFS 2021 (GEMR).,True
+POL,2006,upper,EU-LFS,93.55,10235.0,93.55,EU-LFS,Poland EU-LFS 2006 (GEMR).,True
+POL,2007,upper,EU-LFS,93.13,9205.0,93.13,EU-LFS,Poland EU-LFS 2007 (GEMR).,True
+POL,2008,upper,EU-LFS,92.75,9117.0,92.75,EU-LFS,Poland EU-LFS 2008 (GEMR).,True
+POL,2009,upper,EU-LFS,92.36,8817.0,92.36,EU-LFS,Poland EU-LFS 2009 (GEMR).,True
+POL,2010,upper,EU-LFS,92.32000000000001,16477.0,92.32,EU-LFS,Poland EU-LFS 2010 (GEMR).,True
+POL,2011,upper,EU-LFS,91.36999999999999,16549.0,91.37,EU-LFS,Poland EU-LFS 2011 (GEMR).,True
+POL,2012,upper,EU-LFS,91.13,16244.0,91.13,EU-LFS,Poland EU-LFS 2012 (GEMR).,True
+POL,2013,upper,EU-LFS,91.41,14064.0,91.41,EU-LFS,Poland EU-LFS 2013 (GEMR).,True
+POL,2014,upper,EU-LFS,92.0,12342.0,92.0,EU-LFS,Poland EU-LFS 2014 (GEMR).,True
+POL,2015,upper,EU-LFS,92.72,10587.0,92.72,EU-LFS,Poland EU-LFS 2015 (GEMR).,True
+POL,2016,upper,EU-LFS,92.43,9207.0,92.43,EU-LFS,Poland EU-LFS 2016 (GEMR).,True
+POL,2017,upper,EU-LFS,92.43,8160.0,92.43,EU-LFS,Poland EU-LFS 2017 (GEMR).,True
+POL,2018,upper,EU-LFS,92.72,7289.0,92.72,EU-LFS,Poland EU-LFS 2018 (GEMR).,True
+POL,2019,upper,EU-LFS,92.78999999999999,6172.0,92.79,EU-LFS,Poland EU-LFS 2019 (GEMR).,True
+POL,2020,upper,EU-LFS,92.36,5748.0,92.36,EU-LFS,Poland EU-LFS 2020 (GEMR).,True
+POL,2021,upper,EU-LFS,93.95,5276.0,93.95,EU-LFS,Poland EU-LFS 2021 (GEMR).,True
+PRT,2006,upper,EU-LFS,48.39,7018.0,48.39,EU-LFS,Portugal EU-LFS 2006 (GEMR).,True
+PRT,2007,upper,EU-LFS,52.12,6480.0,52.12,EU-LFS,Portugal EU-LFS 2007 (GEMR).,True
+PRT,2008,upper,EU-LFS,53.6,6003.0,53.6,EU-LFS,Portugal EU-LFS 2008 (GEMR).,True
+PRT,2009,upper,EU-LFS,54.779999999999994,5658.0,54.77999999999999,EU-LFS,Portugal EU-LFS 2009 (GEMR).,True
+PRT,2010,upper,EU-LFS,59.050000000000004,5633.0,59.05,EU-LFS,Portugal EU-LFS 2010 (GEMR).,True
+PRT,2011,upper,EU-LFS,64.49000000000001,5479.0,64.49000000000001,EU-LFS,Portugal EU-LFS 2011 (GEMR).,True
+PRT,2012,upper,EU-LFS,67.95,5217.0,67.95,EU-LFS,Portugal EU-LFS 2012 (GEMR).,True
+PRT,2013,upper,EU-LFS,69.47,5311.0,69.47,EU-LFS,Portugal EU-LFS 2013 (GEMR).,True
+PRT,2014,upper,EU-LFS,71.09,5277.0,71.09,EU-LFS,Portugal EU-LFS 2014 (GEMR).,True
+PRT,2015,upper,EU-LFS,76.11,5063.0,76.11,EU-LFS,Portugal EU-LFS 2015 (GEMR).,True
+PRT,2016,upper,EU-LFS,76.95,4981.0,76.95,EU-LFS,Portugal EU-LFS 2016 (GEMR).,True
+PRT,2017,upper,EU-LFS,77.68,4754.0,77.68,EU-LFS,Portugal EU-LFS 2017 (GEMR).,True
+PRT,2018,upper,EU-LFS,80.51,4714.0,80.51,EU-LFS,Portugal EU-LFS 2018 (GEMR).,True
+PRT,2019,upper,EU-LFS,82.26,4542.0,82.26,EU-LFS,Portugal EU-LFS 2019 (GEMR).,True
+PRT,2020,upper,EU-LFS,84.78999999999999,4115.0,84.78999999999999,EU-LFS,Portugal EU-LFS 2020 (GEMR).,True
+PRT,2021,upper,EU-LFS,89.87,893.0,89.87,EU-LFS,Portugal EU-LFS 2021 (GEMR).,True
+ROU,2006,upper,EU-LFS,78.43,9057.0,78.43,EU-LFS,Romania EU-LFS 2006 (GEMR).,True
+ROU,2007,upper,EU-LFS,78.85,9027.0,78.85,EU-LFS,Romania EU-LFS 2007 (GEMR).,True
+ROU,2008,upper,EU-LFS,79.41,8879.0,79.41,EU-LFS,Romania EU-LFS 2008 (GEMR).,True
+ROU,2009,upper,EU-LFS,78.95,8830.0,78.95,EU-LFS,Romania EU-LFS 2009 (GEMR).,True
+ROU,2010,upper,EU-LFS,79.58,9019.0,79.58,EU-LFS,Romania EU-LFS 2010 (GEMR).,True
+ROU,2011,upper,EU-LFS,80.97999999999999,9405.0,80.97999999999999,EU-LFS,Romania EU-LFS 2011 (GEMR).,True
+ROU,2012,upper,EU-LFS,80.75,8593.0,80.75,EU-LFS,Romania EU-LFS 2012 (GEMR).,True
+ROU,2013,upper,EU-LFS,81.24,7809.0,81.24,EU-LFS,Romania EU-LFS 2013 (GEMR).,True
+ROU,2014,upper,EU-LFS,80.93,7029.0,80.93,EU-LFS,Romania EU-LFS 2014 (GEMR).,True
+ROU,2015,upper,EU-LFS,80.25,7525.0,80.25,EU-LFS,Romania EU-LFS 2015 (GEMR).,True
+ROU,2016,upper,EU-LFS,81.47,7589.0,81.47,EU-LFS,Romania EU-LFS 2016 (GEMR).,True
+ROU,2017,upper,EU-LFS,80.96,7435.0,80.96,EU-LFS,Romania EU-LFS 2017 (GEMR).,True
+ROU,2018,upper,EU-LFS,83.5,6982.0,83.5,EU-LFS,Romania EU-LFS 2018 (GEMR).,True
+ROU,2019,upper,EU-LFS,84.64,6691.0,84.64,EU-LFS,Romania EU-LFS 2019 (GEMR).,True
+ROU,2020,upper,EU-LFS,84.45,6454.0,84.45,EU-LFS,Romania EU-LFS 2020 (GEMR).,True
+ROU,2021,upper,EU-LFS,83.83,6663.0,83.83,EU-LFS,Romania EU-LFS 2021 (GEMR).,True
+SVN,2006,upper,EU-LFS,90.05,3287.0,90.05,EU-LFS,Slovenia EU-LFS 2006 (GEMR).,True
+SVN,2007,upper,EU-LFS,91.67,3087.0,91.67,EU-LFS,Slovenia EU-LFS 2007 (GEMR).,True
+SVN,2008,upper,EU-LFS,92.5,2824.0,92.5,EU-LFS,Slovenia EU-LFS 2008 (GEMR).,True
+SVN,2009,upper,EU-LFS,90.64,2939.0,90.64,EU-LFS,Slovenia EU-LFS 2009 (GEMR).,True
+SVN,2010,upper,EU-LFS,90.96,2785.0,90.96,EU-LFS,Slovenia EU-LFS 2010 (GEMR).,True
+SVN,2011,upper,EU-LFS,90.36,2614.0,90.36,EU-LFS,Slovenia EU-LFS 2011 (GEMR).,True
+SVN,2012,upper,EU-LFS,91.59,2345.0,91.59,EU-LFS,Slovenia EU-LFS 2012 (GEMR).,True
+SVN,2013,upper,EU-LFS,91.91,2378.0,91.91,EU-LFS,Slovenia EU-LFS 2013 (GEMR).,True
+SVN,2014,upper,EU-LFS,90.92,2287.0,90.92,EU-LFS,Slovenia EU-LFS 2014 (GEMR).,True
+SVN,2015,upper,EU-LFS,90.82000000000001,2114.0,90.82,EU-LFS,Slovenia EU-LFS 2015 (GEMR).,True
+SVN,2016,upper,EU-LFS,91.96,2062.0,91.96,EU-LFS,Slovenia EU-LFS 2016 (GEMR).,True
+SVN,2017,upper,EU-LFS,91.12,2094.0,91.12,EU-LFS,Slovenia EU-LFS 2017 (GEMR).,True
+SVN,2018,upper,EU-LFS,92.06,2081.0,92.06,EU-LFS,Slovenia EU-LFS 2018 (GEMR).,True
+SVN,2019,upper,EU-LFS,92.95,1902.0,92.95,EU-LFS,Slovenia EU-LFS 2019 (GEMR).,True
+SVN,2020,upper,EU-LFS,94.69,1920.0,94.69,EU-LFS,Slovenia EU-LFS 2020 (GEMR).,True
+SVN,2021,upper,EU-LFS,95.21,2418.0,95.21,EU-LFS,Slovenia EU-LFS 2021 (GEMR).,True
+SWE,2006,upper,EU-LFS,87.24,9884.0,87.24,EU-LFS,Sweden EU-LFS 2006 (GEMR).,True
+SWE,2007,upper,EU-LFS,87.08,10224.0,87.08,EU-LFS,Sweden EU-LFS 2007 (GEMR).,True
+SWE,2008,upper,EU-LFS,87.3,10252.0,87.3,EU-LFS,Sweden EU-LFS 2008 (GEMR).,True
+SWE,2009,upper,EU-LFS,88.22,10133.0,88.22,EU-LFS,Sweden EU-LFS 2009 (GEMR).,True
+SWE,2010,upper,EU-LFS,87.36,14434.0,87.36,EU-LFS,Sweden EU-LFS 2010 (GEMR).,True
+SWE,2011,upper,EU-LFS,87.82,13638.0,87.82,EU-LFS,Sweden EU-LFS 2011 (GEMR).,True
+SWE,2012,upper,EU-LFS,87.06,13418.0,87.06,EU-LFS,Sweden EU-LFS 2012 (GEMR).,True
+SWE,2013,upper,EU-LFS,87.19,12646.0,87.19,EU-LFS,Sweden EU-LFS 2013 (GEMR).,True
+SWE,2014,upper,EU-LFS,87.83999999999999,11314.0,87.83999999999999,EU-LFS,Sweden EU-LFS 2014 (GEMR).,True
+SWE,2015,upper,EU-LFS,88.49000000000001,10070.0,88.49000000000001,EU-LFS,Sweden EU-LFS 2015 (GEMR).,True
+SWE,2016,upper,EU-LFS,88.12,9208.0,88.12,EU-LFS,Sweden EU-LFS 2016 (GEMR).,True
+SWE,2017,upper,EU-LFS,86.32,8730.0,86.32,EU-LFS,Sweden EU-LFS 2017 (GEMR).,True
+SWE,2018,upper,EU-LFS,85.65,5928.0,85.65,EU-LFS,Sweden EU-LFS 2018 (GEMR).,True
+SWE,2019,upper,EU-LFS,85.18,3341.0,85.18,EU-LFS,Sweden EU-LFS 2019 (GEMR).,True
+SWE,2020,upper,EU-LFS,83.56,3863.0,83.56,EU-LFS,Sweden EU-LFS 2020 (GEMR).,True
+SWE,2021,upper,EU-LFS,81.45,2778.0,81.45,EU-LFS,Sweden EU-LFS 2021 (GEMR).,True
+BEN,2018,upper,EHCVM,24.490000000000002,1806.0,,other,,False
+KHM,2019,upper,LSMS,23.51,240.0,21.78261947631836,other,Cambodia Living Standards Measurement Study Plus (LSMS+) 2019-20. The survey collected data on school attendance and educational attainment for age 3 and above.,False
+NER,2018,upper,EHCVM,8.23,1171.0,2.504379987716675,other,Niger Enquete Harmonisee sur les Conditions de Vie des Menages (EHCVM) 2018-19. The survey collected data on school attendance and educational attainment for age 3 and above.,False
+RUS,2019,upper,RLMS-HSE,91.34,351.0,91.34,other,Russian Federation RLMS-HSE 2019 (GEMR).,False
+UGA,2019,upper,UNPS,15.68,530.0,14.73090934753418,other,UIS based on UGA - HIES - National Household Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+YEM,2013,upper,HLFS,30.65,5577.0,30.60272026062012,DHS,Yemen DHS 2013. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,False
+AFG,2022,upper,MICS,26.700000000000003,9696.0,26.69584083557129,MICS,Afghanistan MICS 2022-23. The survey collected data on school attendance for age 5-24 and educational attainment for age 5 and above.,True
+KHM,2021,upper,DHS,26.650000000000002,3706.0,26.65299034118652,DHS,Cambodia DHS 2021-22. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+BEN,2021,upper,MICS,15.809999999999999,3293.0,12.51589965820313,MICS,Benin MICS 2021-22. The survey collected data on school attendance for age 3-24 and educational attainment for age 5 and above.,True
+BFA,2021,upper,DHS,16.25,3327.0,16.20269966125488,DHS,Burkina Faso DHS 2021.  The survey collected data on school attendance for age 4-24 and educational attainment for age 5 and above.,True
+CIV,2021,upper,DHS,17.560000000000002,2912.0,17.46833992004395,DHS,Cote d'Ivoire DHS 2021.  The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+COM,2022,upper,MICS,36.96,1373.0,36.81565093994141,MICS,Comoros MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+GAB,2020,upper,DHS,34.21,1955.0,,other,,False
+GHA,2022,upper,DHS,47.67,3283.0,47.91603088378906,DHS,Ghana DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+JAM,2022,upper,MICS,86.18,1034.0,87.23322296142578,MICS,Jamaica MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KEN,2022,upper,DHS,22.37,7932.0,55.01459121704102,other,Kenya Continuous Household Survey Programme (KCHSP) 2022. The survey collected data on school attendance and educational attainment for age 3 and above.,False
+NPL,2022,upper,DHS,44.51,3014.0,,other,,False
+PHL,2022,upper,DHS,74.97,6916.0,68.2765121459961,LFS,UIS based on PHL - LFS - Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+SWZ,2021,upper,MICS,77.28,1054.0,,,,False
+TTO,2022,upper,MICS,79.97999999999999,816.0,79.90679168701172,MICS,Trinidad and Tobago MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TUN,2023,upper,MICS,50.81,1115.0,35.62709045410156,MICS,Tunisia MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TUR,2018,upper,DHS,64.25,1800.0,64.25,DHS,Turkiye DHS 2018 (GEMR).,True
+TZA,2022,upper,DHS,8.83,3134.0,8.936530113220215,DHS,Tanzania DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+YEM,2023,upper,MICS,36.63,7163.0,36.56673812866211,MICS,Yemen MICS 2022-23. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+CHN,2020,upper,CFPS,87.52,967.0,87.52,other,China CFPS 2020 (GEMR).,False
+EGY,2022,upper,LFS,75.71,15743.0,75.71317291259766,LFS,"Egypt Labour Force Survey (LFS) 2022. The survey collected data on school attendance for age 6 and above, and educational attainment for age 10 and above.",True
+GAB,2017,upper,EGEP,22.18,1230.0,22.18,other,Gabon EGEP 2017 (GEMR).,False
+IDN,2022,upper,SUSENAS,42.99,50373.0,42.99,other,Indonesia SUSENAS 2022 (GEMR).,False
+MUS,2020,upper,CMPHS,48.43,768.0,48.43,other,Mauritius CMPHS 2020 (GEMR).,False
+PNG,2022,upper,SDES,20.25,1894.0,20.25,other,Papua New Guinea SDES 2022 (GEMR).,False
+RUS,2022,upper,HSE,90.06,345.0,90.06,other,Russian Federation HSE 2022 (GEMR).,False
+SDN,2022,upper,SLMPS,45.9,1070.0,37.40483093261719,LFS,UIS based on SDN - LFS - Labor Market Panel Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+TUR,2022,upper,GYKA-Kesit,73.21,3258.0,73.21,other,Turkiye GYKA-Kesit 2022 (GEMR).,False
+AZE,2023,upper,MICS,82.15,1281.0,82.15354919433594,MICS,Azerbaijan MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+BGD,2022,upper,DHS,31.31,6431.0,31.30805969238281,DHS,Bangladesh DHS 2022. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+JOR,2023,upper,DHS,64.58,5056.0,64.57911682128906,DHS,Jordan DHS 2023. The survey collected data on school attendance for age 2-24 and educational attainment for age 4 and above.,True
+KGZ,2023,upper,MICS,86.36,727.0,86.35987854003906,MICS,Kyrgyz Republic MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MOZ,2022,upper,DHS,17.76,3316.0,17.76099967956543,DHS,Mozambique DHS 2022-23. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+NRU,2023,upper,MICS,48.120000000000005,161.0,48.125,MICS,Nauru MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+SEN,2023,upper,DHS,15.8,3287.0,15.8010196685791,DHS,Senegal DHS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+THA,2022,upper,MICS,71.05,2535.0,71.05200958251953,MICS,Thailand MICS 2022. The survey collected data on school attendance for age 3-24 and educational attainment for age 5 and above.,True
+VUT,2023,upper,MICS,23.09,578.0,23.08757019042969,MICS,Vanuatu MICS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+LSO,2024,upper,DHS,37.7,1913.0,40.22864151000977,DHS,Lesotho DHS 2023-24. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,True
+QAT,2023,upper,MICS,91.0,425.0,,other,,False
+AGO,2023,upper,DHS,21.11,3642.0,21.10821914672852,DHS,Angola DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+COD,2023,upper,DHS,34.449999999999996,5893.0,34.45069885253906,DHS,Democratic Republic of the Congo DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+KAZ,2024,upper,MICS,95.28999999999999,1791.0,95.28511810302734,MICS,Kazakhstan MICS 2024. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+MLI,2024,upper,DHS,12.61,3307.0,12.60575008392334,DHS,Mali DHS 2023-24. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+TJK,2023,upper,DHS,82.87,1767.0,82.87149810791016,DHS,Tajikistan DHS 2023. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ZMB,2024,upper,DHS,29.080000000000002,2981.0,29.07955932617188,DHS,Zambia DHS 2024. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,True
+ARG,2000,upper,ARG-EPHP (IDB),54.6,4409.0,,,,False
+ARG,2001,upper,ARG-EPHP (IDB),56.16,4347.0,,other,,False
+ARG,2002,upper,ARG-EPHP (IDB),58.989999999999995,4160.0,,other,,False
+ARG,2003,upper,ARG-EPHC (IDB),62.06,5233.0,,other,,False
+ARG,2004,upper,ARG-EPHC (IDB),65.42999999999999,5451.0,,other,,False
+ARG,2005,upper,ARG-EPHC (IDB),67.17999999999999,4922.0,,other,,False
+ARG,2006,upper,ARG-EPHC (IDB),67.63,6791.0,,other,,False
+ARG,2007,upper,ARG-EPHC (IDB),67.32000000000001,6719.0,,other,,False
+ARG,2008,upper,ARG-EPHC (IDB),65.01,6858.0,,other,,False
+ARG,2009,upper,ARG-EPHC (IDB),62.01,6428.0,,other,,False
+ARG,2010,upper,ARG-EPHC (IDB),60.23,6522.0,56.83102035522461,other,Argentina IPUMS-International 2010. The census collected data on school attendance for age 3-95 and educational attainment for age 3 and above.,False
+ARG,2011,upper,ARG-EPHC (IDB),64.24,6231.0,,other,,False
+ARG,2012,upper,ARG-EPHC (IDB),65.61,6007.0,,other,,False
+ARG,2013,upper,ARG-EPHC (IDB),62.36000000000001,6150.0,,other,,False
+ARG,2014,upper,ARG-EPHC (IDB),62.62,6585.0,,other,,False
+ARG,2015,upper,ARG-EPHC (IDB),64.91,6340.0,,other,,False
+ARG,2016,upper,ARG-EPHC (IDB),64.97,6052.0,,other,,False
+ARG,2017,upper,ARG-EPHC (IDB),67.89,6038.0,,other,,False
+ARG,2018,upper,ARG-EPHC (IDB),70.72,5806.0,,other,,False
+ARG,2019,upper,ARG-EPHC (IDB),70.38,5574.0,,other,,False
+ARG,2020,upper,ARG-EPHC (IDB),67.91,4295.0,,other,,False
+ARG,2021,upper,ARG-EPHC (IDB),71.34,4835.0,,other,,False
+ARG,2022,upper,ARG-EPHC (IDB),76.83,4700.0,,other,,False
+ARG,2023,upper,ARG-EPHC (IDB),76.73,4579.0,,other,,False
+ARG,2024,upper,ARG-EPHC (IDB),75.96000000000001,4433.0,,other,,False
+BLZ,2001,upper,BLZ-LFS (IDB),33.879999999999995,915.0,,,,False
+BLZ,2002,upper,BLZ-LFS (IDB),26.83,853.0,,,,False
+BLZ,2003,upper,BLZ-LFS (IDB),27.08,863.0,,,,False
+BLZ,2004,upper,BLZ-LFS (IDB),29.12,839.0,,,,False
+BLZ,2005,upper,BLZ-LFS (IDB),24.14,1098.0,,,,False
+BLZ,2007,upper,BLZ-LFS (IDB),43.3,485.0,,,,False
+BRB,2024,upper,BRB-BSLC (IDB),93.82000000000001,191.0,,other,,False
+DOM,2000,upper,DOM-ENFT (IDB),40.1,1310.0,,,,False
+DOM,2001,upper,DOM-ENFT (IDB),38.84,1260.0,38.09999847412109,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2001, October",False
+DOM,2002,upper,DOM-ENFT (IDB),39.65,1258.0,39.0,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2002, October",False
+DOM,2003,upper,DOM-ENFT (IDB),44.05,1559.0,43.90000152587891,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2003, October",False
+DOM,2004,upper,DOM-ENFT (IDB),42.63,1562.0,43.0,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2004, October",False
+DOM,2005,upper,DOM-ENFT (IDB),46.339999999999996,1578.0,46.90000152587891,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2005, October",False
+DOM,2006,upper,DOM-ENFT (IDB),48.309999999999995,1555.0,49.29999923706055,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2006, October",False
+DOM,2007,upper,DOM-ENFT (IDB),49.63,1538.0,46.58478164672852,DHS,Dominican Republic DHS 2007. The survey collected data on school attendance for age 5-34 and educational attainment for age 5 and above.,False
+DOM,2008,upper,DOM-ENFT (IDB),51.54,1679.0,52.5,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2008, October",False
+DOM,2009,upper,DOM-ENFT (IDB),51.9,1717.0,53.29999923706055,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2009, October",False
+DOM,2010,upper,DOM-ENFT (IDB),54.879999999999995,1672.0,56.59999847412109,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2010, October",False
+DOM,2011,upper,DOM-ENFT (IDB),56.65,1731.0,58.59999847412109,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2011, October",False
+DOM,2012,upper,DOM-ENFT (IDB),54.59,1651.0,56.20000076293945,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2012, October",False
+DOM,2013,upper,DOM-ENFT (IDB),56.120000000000005,1629.0,54.75313949584961,DHS,Dominican Republic DHS 2013. The survey collected data on school attendance for age 5-34 and educational attainment for age 5 and above.,False
+DOM,2014,upper,DOM-ENFT (IDB),61.18,1440.0,57.4322509765625,MICS,Dominican Republic MICS 2013-14. The survey collected data on school attendance for age 5-25 and educational attainment for age 5 and above.,False
+DOM,2015,upper,DOM-ENFT (IDB),58.98,1437.0,60.5,ECLAC,"ECLAC based on Encuesta de Fuerza de Trabajo (EFT) 2015, October",False
+DOM,2016,upper,DOM-ENFT (IDB),59.56,1382.0,62.59999847412109,ECLAC,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2016, Annual",False
+DOM,2017,upper,DOM-ENCFT (IDB),62.56,1111.0,62.20000076293945,ECLAC,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2017, Annual",False
+DOM,2018,upper,DOM-ENCFT (IDB),66.18,1009.0,62.59999847412109,ECLAC,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2018, Annual",False
+DOM,2019,upper,DOM-ENCFT (IDB),65.75999999999999,1074.0,61.16622924804688,MICS,Dominican Republic MICS 2019. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,False
+DOM,2020,upper,DOM-ENCFT (IDB),64.03,893.0,64.0999984741211,ECLAC,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2020, Annual",False
+DOM,2021,upper,DOM-ENCFT (IDB),64.38000000000001,1058.0,63.20000076293945,ECLAC,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2021, Annual",False
+DOM,2022,upper,DOM-ENCFT (IDB),65.88000000000001,990.0,65.5999984741211,ECLAC,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2022, Annual",False
+DOM,2023,upper,DOM-ENCFT (IDB),64.82,826.0,64.9000015258789,ECLAC,"ECLAC based on Encuesta Nacional Continua de Fuerza de Trabajo (ENCFT) 2023, Annual",False
+DOM,2024,upper,DOM-ENCFT (IDB),66.51,810.0,63.81776809692383,other,"Dominican Republic Encuesta Nacional de Hogares de Propositos Multiples (ENHOGAR) 2024, August to October. The survey collected data on school attendance and educational attainment for age 3 and above.",False
+GUY,2017,upper,GUY-LFS (IDB),54.66,710.0,,other,,False
+GUY,2018,upper,GUY-LFS (IDB),60.27,637.0,61.26520538330078,LFS,UIS based on GUY - LFS - Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+GUY,2019,upper,GUY-LFS (IDB),58.77,580.0,61.75212860107422,MICS,Guyana MICS 2019-20. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,False
+GUY,2021,upper,GUY-LFS (IDB),64.14,625.0,,other,,False
+HTI,2012,upper,HTI-ECVMAS (IDB),14.280000000000001,1360.0,11.72568988800049,DHS,Haiti DHS 2012. The survey collected data on school attendance for age 3-24 and educational attainment for age 3 and above.,False
+JAM,2000,upper,JAM-LFS (IDB),68.83,989.0,,,,False
+JAM,2001,upper,JAM-LFS (IDB),70.19,995.0,86.77848815917969,other,"Jamaica Population Census 2001. IPUMS-International, Statistical Institute.",False
+JAM,2002,upper,JAM-LFS (IDB),72.04,894.0,,other,,False
+JAM,2003,upper,JAM-LFS (IDB),74.67,1101.0,,other,,False
+JAM,2005,upper,JAM-LFS (IDB),76.59,1044.0,78.12,MICS,Jamaica MICS 2005 (GEMR).,False
+PAN,2000,upper,PAN-EH (IDB),49.43,2021.0,,,,False
+PAN,2001,upper,PAN-EH (IDB),46.68,3082.0,46.59999847412109,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2001, August",False
+PAN,2002,upper,PAN-EH (IDB),47.56,2856.0,47.5,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2002, August",False
+PAN,2003,upper,PAN-EH (IDB),51.0,2730.0,50.90000152587891,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2003, August",False
+PAN,2004,upper,PAN-EH (IDB),50.5,2729.0,50.40000152587891,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2004, August",False
+PAN,2005,upper,PAN-EH (IDB),52.900000000000006,2403.0,52.90000152587891,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2005, August",False
+PAN,2006,upper,PAN-EH (IDB),54.669999999999995,2426.0,54.90000152587891,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2006, August",False
+PAN,2007,upper,PAN-EH (IDB),55.61000000000001,2447.0,55.90000152587891,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2007, August",False
+PAN,2008,upper,PAN-EH (IDB),56.489999999999995,2374.0,56.70000076293945,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2008, August",False
+PAN,2009,upper,PAN-EH (IDB),57.37,2393.0,57.5,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2009, August",False
+PAN,2010,upper,PAN-EH (IDB),58.58,2347.0,56.82722854614258,other,Panama IPUMS-International 2010. The census collected data on school attendance for age 4-95 and educational attainment for age 4 and above.,False
+PAN,2011,upper,PAN-EHPM (IDB),58.93000000000001,2320.0,59.20000076293945,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2011, August",False
+PAN,2012,upper,PAN-EHPM (IDB),59.660000000000004,2167.0,59.26804733276367,LFS,UIS based on PAN - LFS - Labour Market Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+PAN,2013,upper,PAN-EHPM (IDB),60.089999999999996,1912.0,59.5,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2013, August",False
+PAN,2014,upper,PAN-EHPM (IDB),59.84,1951.0,59.70000076293945,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2014, March",False
+PAN,2015,upper,PAN-EHPM (IDB),61.18,1861.0,61.40000152587891,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2015, March",False
+PAN,2016,upper,PAN-EHPM (IDB),63.190000000000005,1862.0,63.20000076293945,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2016, March",False
+PAN,2017,upper,PAN-EHPM (IDB),63.28,2068.0,63.79999923706055,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2017, March",False
+PAN,2018,upper,PAN-EHPM (IDB),66.75,2004.0,66.69999694824219,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2018, March",False
+PAN,2019,upper,PAN-EHPM (IDB),65.79,2153.0,65.9000015258789,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2019, March",False
+PAN,2022,upper,PAN-EHPM (IDB),73.85000000000001,1992.0,73.69999694824219,ECLAC,"ECLAC based on Encuesta de Propositos Multiples 2022, April",False
+PAN,2023,upper,PAN-EML (IDB),75.14999999999999,1864.0,74.69999694824219,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2023, August",False
+PAN,2024,upper,PAN-EML (IDB),75.81,1872.0,75.4000015258789,ECLAC,"ECLAC based on Encuesta de Mercado Laboral 2024, October",False
+SLV,2000,upper,SLV-EHPM (IDB),39.32,4351.0,,,,False
+SLV,2001,upper,SLV-EHPM (IDB),42.41,3259.0,42.40000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2001, Annual",False
+SLV,2002,upper,SLV-EHPM (IDB),42.94,4107.0,42.90000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2002, Annual",False
+SLV,2003,upper,SLV-EHPM (IDB),38.769999999999996,4059.0,38.70000076293945,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2003, Annual",False
+SLV,2005,upper,SLV-EHPM (IDB),43.38,3697.0,43.40000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2005, Annual",False
+SLV,2006,upper,SLV-EHPM (IDB),44.93,3468.0,44.90000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2006, Annual",False
+SLV,2007,upper,SLV-EHPM (IDB),44.95,3598.0,31.30191993713379,other,"El Salvador Census of Population 2007. IPUMS-International, General Directorate of Statistics and Censuses.",False
+SLV,2008,upper,SLV-EHPM (IDB),44.43,3774.0,,other,,False
+SLV,2009,upper,SLV-EHPM (IDB),47.11,4640.0,47.09999847412109,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2009, Annual",False
+SLV,2010,upper,SLV-EHPM (IDB),49.2,4876.0,49.20000076293945,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2010, Annual",False
+SLV,2011,upper,SLV-EHPM (IDB),48.870000000000005,5002.0,,other,,False
+SLV,2012,upper,SLV-EHPM (IDB),51.970000000000006,5058.0,52.0,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2012, Annual",False
+SLV,2013,upper,SLV-EHPM (IDB),53.010000000000005,4934.0,53.0,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2013, Annual",False
+SLV,2014,upper,SLV-EHPM (IDB),54.39000000000001,4927.0,54.40000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2014, Annual",False
+SLV,2015,upper,SLV-EHPM (IDB),55.510000000000005,5464.0,55.5,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2015, Annual",False
+SLV,2016,upper,SLV-EHPM (IDB),56.489999999999995,4849.0,56.5,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2016, Annual",False
+SLV,2017,upper,SLV-EHPM (IDB),57.25,4809.0,57.29999923706055,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2017, Annual",False
+SLV,2018,upper,SLV-EHPM (IDB),59.24,4642.0,59.20000076293945,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2018, Annual",False
+SLV,2019,upper,SLV-EHPM (IDB),57.31,4427.0,58.90000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2019, Annual",False
+SLV,2020,upper,SLV-EHPM (IDB),64.44,2250.0,64.4000015258789,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2020, Annual",False
+SLV,2021,upper,SLV-EHPM (IDB),59.9,3836.0,59.90000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2021, Annual",False
+SLV,2022,upper,SLV-EHPM (IDB),62.63999999999999,3425.0,62.59999847412109,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2022, Annual",False
+SLV,2023,upper,SLV-EHPM (IDB),61.370000000000005,2922.0,61.40000152587891,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2023, Annual",False
+SLV,2024,upper,SLV-EHPM (IDB),64.24,2729.0,64.5650863647461,other,El Salvador Encuesta de Hogares de Propositos Multiples (EHPM) 2024. The survey collected data on school attendance and educational attainment for age 4 and above.,False
+VEN,2003,upper,VEN-EHM (IDB),23.169999999999998,11323.0,47.79999923706055,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2003, 2nd semester",False
+VEN,2004,upper,VEN-EHM (IDB),23.1,4539.0,49.29999923706055,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2004, 2nd semester",False
+VEN,2005,upper,VEN-EHM (IDB),25.83,9534.0,52.5,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2005, 2nd semester",False
+VEN,2006,upper,VEN-EHM (IDB),30.240000000000002,9180.0,56.79999923706055,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2006, 2nd semester",False
+VEN,2007,upper,VEN-EHM (IDB),32.690000000000005,9223.0,61.40000152587891,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2007, 2nd semester",False
+VEN,2008,upper,VEN-EHM (IDB),35.64,9338.0,62.79999923706055,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2008, 2nd semester",False
+VEN,2009,upper,VEN-EHM (IDB),37.72,8762.0,66.0,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2009, 2nd semester",False
+VEN,2010,upper,VEN-EHM (IDB),39.62,8660.0,68.0999984741211,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2010, 2nd semester",False
+VEN,2011,upper,VEN-EHM (IDB),40.86,8949.0,69.9000015258789,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2011, 2nd semester",False
+VEN,2012,upper,VEN-EHM (IDB),68.67,8850.0,68.69999694824219,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2012, 2nd semester",False
+VEN,2013,upper,VEN-EHM (IDB),70.54,8528.0,70.5,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2013, 2nd semester",False
+VEN,2014,upper,VEN-EHM (IDB),70.07,7540.0,70.0999984741211,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2014, 2nd semester",False
+VEN,2015,upper,VEN-EHM (IDB),71.95,6484.0,,other,,False
+VEN,2016,upper,VEN-ENCOVI (IDB),77.53999999999999,1435.0,,other,,False
+VEN,2017,upper,VEN-ENCOVI (IDB),76.44,1177.0,,other,,False
+VEN,2018,upper,VEN-ENCOVI (IDB),79.64,1012.0,,other,,False
+VEN,2020,upper,VEN-ENCOVI (IDB),77.36,1327.0,,other,,False
+VEN,2021,upper,VEN-ENCOVI (IDB),75.18,1732.0,,other,,False
+VEN,2024,upper,VEN-ENCOVI (IDB),74.56,242.0,,other,,False
+BHS,2015,upper,BHS-LFS (IDB),9.93,389.0,,,,False
+BHS,2016,upper,BHS-LFS (IDB),10.61,339.0,,,,False
+BHS,2017,upper,BHS-LFS (IDB),7.670000000000001,391.0,,,,False
+BHS,2018,upper,BHS-LFS (IDB),10.26,363.0,,,,False
+BHS,2019,upper,BHS-LFS (IDB),7.99,344.0,95.37370300292967,other,"Bahamas STEPS Noncommunicable Disease Risk Factor Survey, 2019. The survey collected data on educational attainment for age 18 to 69.",False
+BHS,2023,upper,BHS-LFS (IDB),7.68,295.0,95.04285430908205,LFS,UIS based on BHS - LFS - Labour Force & Household Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+BLZ,2018,upper,BLZ-LFS (IDB),59.47,459.0,,,,False
+JAM,2004,upper,JAM-LFS (IDB),74.17,1041.0,,other,,False
+JAM,2006,upper,JAM-LFS (IDB),78.17,977.0,,other,,False
+JAM,2007,upper,JAM-LFS (IDB),80.38,997.0,,other,,False
+JAM,2008,upper,JAM-LFS (IDB),81.67,1141.0,87.85358428955078,LFS,UIS based on JAM - LFS - Labour Force Survey: ILO Harmonized Microdata. Repository: ILO-STATISTICS - Micro data processing,False
+JAM,2009,upper,JAM-LFS (IDB),82.46,962.0,,other,,False
+JAM,2010,upper,JAM-LFS (IDB),81.54,934.0,,other,,False
+JAM,2012,upper,JAM-LFS (IDB),86.92999999999999,1024.0,,other,,False
+JAM,2013,upper,JAM-LFS (IDB),85.63,954.0,,other,,False
+JAM,2014,upper,JAM-LFS (IDB),86.24000000000001,989.0,,other,,False
+JAM,2016,upper,JAM-LFS (IDB),84.6,907.0,,other,,False
+JAM,2019,upper,JAM-LFS (IDB),88.28,927.0,85.41874694824219,other,Jamaica Survey of Living Conditions (JSLC) 2019. The survey collected data on school attendance and educational attainment for age 0 and above.,False
+JAM,2020,upper,JAM-LFS (IDB),91.08000000000001,967.0,,other,,False
+SLV,2004,upper,SLV-EHPM (IDB),41.72,3865.0,41.70000076293945,ECLAC,"ECLAC based on Encuesta de Hogares de Propositos Multiples 2004, Annual",False
+VEN,2000,upper,VEN-EHM (IDB),20.11,4789.0,,,,False
+VEN,2001,upper,VEN-EHM (IDB),22.16,11347.0,45.5,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2001, 2nd semester",False
+VEN,2002,upper,VEN-EHM (IDB),21.27,13259.0,45.79999923706055,ECLAC,"ECLAC based on Encuesta de Hogares por Muestreo 2002, 2nd semester",False
+MWI,2024,upper,DHS,13.22,4989.0,10.41658020019531,other,Malawi Demographic and Health Survey 2024. The survey collected data on school attendance for age 4-24 and educational attainment for age 4 and above.,False
+NPL,2025,upper,MICS,0.0,2043.0,,other,,False
+TKM,2024,upper,MICS,20.86,1015.0,,other,,False
