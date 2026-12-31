@@ -1,0 +1,543 @@
+ID,contrast,unit,sample,method,kind,note,treated,controls,events,comparisons
+M005,primary first rise with prior secondary growth → lower_gross,pp,all,year,growth,,5,4,5,4
+M005,primary first rise with prior secondary growth → lower_gross,pp,LMIC,year,growth,,0,0,0,0
+M005,primary first rise with prior secondary growth → lower_gross,pp,all,year,during,,5,4,5,4
+M005,primary first rise with prior secondary growth → lower_gross,pp,all,year,later,,5,4,5,4
+M005,primary first rise with prior secondary growth → upper_gross,pp,all,year,growth,,4,3,4,3
+M005,primary first rise with prior secondary growth → upper_gross,pp,LMIC,year,growth,,0,0,0,0
+M005,primary first rise with prior secondary growth → upper_gross,pp,all,year,during,,4,3,4,3
+M005,primary first rise with prior secondary growth → upper_gross,pp,all,year,later,,4,3,4,3
+M005,primary first rise with prior secondary growth → tertiary_gross,pp,all,year,growth,,0,0,0,0
+M005,primary first rise with prior secondary growth → tertiary_gross,pp,LMIC,year,growth,,0,0,0,0
+M005,primary first rise with prior secondary growth → tertiary_gross,pp,all,year,during,,0,0,0,0
+M005,primary first rise with prior secondary growth → tertiary_gross,pp,all,year,later,,0,0,0,0
+M011,primary_gross pause vs rise → primary_teachers,log,Upper middle income countries,year,growth,,6,3,7,4
+M011,primary_gross pause vs rise → primary_teachers_per_child,log,Upper middle income countries,year,growth,,6,3,7,4
+M019,primary_gross rise with premium decline → primary_pupils,log,all,year,growth,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_pupils,log,LMIC,year,growth,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_pupils,log,all,year,during,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_pupils,log,all,year,later,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_teachers,log,all,year,growth,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_teachers,log,LMIC,year,growth,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_teachers,log,all,year,during,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_teachers,log,all,year,later,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_teachers_per_child,log,all,year,growth,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_teachers_per_child,log,LMIC,year,growth,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_teachers_per_child,log,all,year,during,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_teachers_per_child,log,all,year,later,,0,0,0,0
+M019,primary_gross rise with premium decline → primary_gross,pp,all,year,growth,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_gross,pp,LMIC,year,growth,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_gross,pp,all,year,during,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_gross,pp,all,year,later,,1,1,1,1
+M019,primary_gross rise with premium decline → primary_completion,pp,all,year,growth,,3,2,3,2
+M019,primary_gross rise with premium decline → primary_completion,pp,LMIC,year,growth,,3,2,3,2
+M019,primary_gross rise with premium decline → primary_completion,pp,all,year,during,,3,2,3,2
+M019,primary_gross rise with premium decline → primary_completion,pp,all,year,later,,3,2,3,2
+M188,primary_gross by prior electricity → admin,pp,all,year,growth,,0,0,0,0
+M188,primary_gross by prior electricity → admin,pp,LMIC,year,growth,,0,0,0,0
+M188,primary_gross by prior electricity → admin,pp,all,year,during,,0,0,0,0
+M188,primary_gross by prior electricity → admin,pp,all,year,later,,0,0,0,0
+M011,lower_gross pause vs rise → lower_teachers,log,Low income countries,year,growth,,3,3,5,5
+M011,lower_gross pause vs rise → lower_teachers_per_child,log,Low income countries,year,growth,,3,3,5,5
+M018,lower_gross pupils rising with rate falling vs flat → lower_teachers,log,LMIC,year,growth,,3,14,3,15
+M018,lower_gross pupils rising with rate falling vs flat → lower_teachers_per_child,log,LMIC,year,growth,,3,14,3,15
+M019,lower_gross rise with premium decline → lower_pupils,log,all,year,growth,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_pupils,log,LMIC,year,growth,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_pupils,log,all,year,during,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_pupils,log,all,year,later,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_teachers,log,all,year,growth,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_teachers,log,LMIC,year,growth,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_teachers,log,all,year,during,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_teachers,log,all,year,later,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_teachers_per_child,log,all,year,growth,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_teachers_per_child,log,LMIC,year,growth,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_teachers_per_child,log,all,year,during,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_teachers_per_child,log,all,year,later,,0,0,0,0
+M019,lower_gross rise with premium decline → lower_gross,pp,all,year,growth,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_gross,pp,LMIC,year,growth,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_gross,pp,all,year,during,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_gross,pp,all,year,later,,1,2,1,2
+M019,lower_gross rise with premium decline → lower_completion,pp,all,year,growth,,3,4,3,4
+M019,lower_gross rise with premium decline → lower_completion,pp,LMIC,year,growth,,3,4,3,4
+M019,lower_gross rise with premium decline → lower_completion,pp,all,year,during,,3,4,3,4
+M019,lower_gross rise with premium decline → lower_completion,pp,all,year,later,,3,4,3,4
+M060,lower_teachers rise >4.879016416943205 → lower_pupils,log,Low income countries,year,growth,,5,2,11,6
+M060,lower_teachers rise >4.879016416943205 → lower_gross,pp,Low income countries,year,growth,,5,2,11,6
+M060,lower_teachers rise >4.879016416943205 → lower_pupils_per_teacher,log,Low income countries,year,growth,,3,2,7,4
+M060,lower_teachers rise >4.879016416943205 → lower_completion,pp,Low income countries,year,growth,,7,4,14,8
+M071,secondary_budget rise >4.879016416943205 → lower_teachers,log,Low income countries,year,growth,,3,2,5,3
+M071,secondary_budget rise >4.879016416943205 → lower_teachers,log,Lower middle income countries,year,growth,,4,2,4,2
+M071,secondary_budget rise >4.879016416943205 → lower_pupils,log,Low income countries,year,growth,,7,4,13,5
+M071,secondary_budget rise >4.879016416943205 → lower_gross,pp,Low income countries,year,growth,,7,4,13,5
+M078,secondary_budget recovery → lower_teachers,log,LMIC,year,growth,,2,2,3,3
+M106,secondary_premium fall → household_gdp,% GDP,LMIC,year,growth,,7,3,13,6
+M188,lower_gross by prior electricity → admin,pp,all,year,growth,,1,5,1,5
+M188,lower_gross by prior electricity → admin,pp,LMIC,year,growth,,1,5,1,5
+M188,lower_gross by prior electricity → admin,pp,all,year,during,,1,5,1,5
+M188,lower_gross by prior electricity → admin,pp,all,year,later,,1,5,1,5
+M011,upper_gross pause vs rise → upper_pupils,log,Low income countries,year,growth,,6,3,7,8
+M011,upper_gross pause vs rise → upper_teachers,log,Low income countries,year,growth,,0,0,0,0
+M011,upper_gross pause vs rise → upper_teachers_per_child,log,Low income countries,year,growth,,0,0,0,0
+M011,upper_gross pause vs rise → upper_gross,pp,Low income countries,year,growth,,6,3,7,8
+M011,upper_gross pause vs rise → upper_completion,pp,Low income countries,year,growth,,10,4,14,9
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers,log,all,year,growth,,2,7,3,8
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers,log,LMIC,year,growth,,0,0,0,0
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers,log,all,year,during,,2,7,3,8
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers,log,all,year,later,,2,7,3,8
+M018,upper_gross pupils rising with rate falling vs flat → upper_pupils,log,LMIC,year,growth,,4,12,5,14
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers_per_child,log,all,year,growth,,2,7,3,8
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers_per_child,log,LMIC,year,growth,,0,0,0,0
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers_per_child,log,all,year,during,,2,7,3,8
+M018,upper_gross pupils rising with rate falling vs flat → upper_teachers_per_child,log,all,year,later,,2,7,3,8
+M019,upper_gross rise with premium decline → upper_pupils,log,all,year,growth,,5,3,13,4
+M019,upper_gross rise with premium decline → upper_pupils,log,LMIC,year,growth,,3,2,4,2
+M019,upper_gross rise with premium decline → upper_pupils,log,all,year,during,,5,3,13,4
+M019,upper_gross rise with premium decline → upper_pupils,log,all,year,later,,5,3,13,4
+M019,upper_gross rise with premium decline → upper_teachers,log,all,year,growth,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_teachers,log,LMIC,year,growth,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_teachers,log,all,year,during,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_teachers,log,all,year,later,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_teachers_per_child,log,all,year,growth,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_teachers_per_child,log,LMIC,year,growth,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_teachers_per_child,log,all,year,during,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_teachers_per_child,log,all,year,later,,0,0,0,0
+M019,upper_gross rise with premium decline → upper_gross,pp,all,year,growth,,5,3,13,4
+M019,upper_gross rise with premium decline → upper_gross,pp,LMIC,year,growth,,3,2,4,2
+M019,upper_gross rise with premium decline → upper_gross,pp,all,year,during,,5,3,13,4
+M019,upper_gross rise with premium decline → upper_gross,pp,all,year,later,,5,3,13,4
+M019,upper_gross rise with premium decline → upper_completion,pp,LMIC,year,growth,,6,4,12,4
+M021,upper_gross rising with budget cut → upper_teachers,log,all,year,growth,,4,6,5,7
+M021,upper_gross rising with budget cut → upper_teachers,log,LMIC,year,growth,,4,5,5,6
+M021,upper_gross rising with budget cut → upper_teachers,log,all,year,during,,4,6,5,7
+M021,upper_gross rising with budget cut → upper_teachers,log,all,year,later,,4,6,5,7
+M021,upper_gross rising with budget cut → upper_teachers_per_child,log,all,year,growth,,4,6,5,7
+M021,upper_gross rising with budget cut → upper_teachers_per_child,log,LMIC,year,growth,,4,5,5,6
+M021,upper_gross rising with budget cut → upper_teachers_per_child,log,all,year,during,,4,6,5,7
+M021,upper_gross rising with budget cut → upper_teachers_per_child,log,all,year,later,,4,6,5,7
+M060,upper_teachers rise >4.879016416943205 → upper_pupils,log,Low income countries,year,growth,,0,0,0,0
+M060,upper_teachers rise >4.879016416943205 → upper_gross,pp,Low income countries,year,growth,,0,0,0,0
+M060,upper_teachers rise >4.879016416943205 → upper_pupils_per_teacher,log,Low income countries,year,growth,,0,0,0,0
+M060,upper_teachers rise >4.879016416943205 → upper_completion,pp,Low income countries,year,growth,,10,4,17,7
+M071,secondary_budget rise >4.879016416943205 → upper_teachers,log,Low income countries,year,growth,,0,0,0,0
+M071,secondary_budget rise >4.879016416943205 → upper_teachers,log,Lower middle income countries,year,growth,,0,0,0,0
+M071,secondary_budget rise >4.879016416943205 → upper_pupils,log,Low income countries,year,growth,,6,3,7,4
+M071,secondary_budget rise >4.879016416943205 → upper_pupils,log,Lower middle income countries,year,growth,,4,4,8,5
+M071,secondary_budget rise >4.879016416943205 → upper_gross,pp,Low income countries,year,growth,,6,3,7,4
+M071,secondary_budget rise >4.879016416943205 → upper_gross,pp,Lower middle income countries,year,growth,,4,4,8,5
+M078,secondary_budget recovery → upper_teachers,log,LMIC,year,growth,,0,0,0,0
+M078,secondary_budget recovery → upper_pupils,log,all,year,growth,,9,4,12,5
+M078,secondary_budget recovery → upper_pupils,log,LMIC,year,growth,,6,4,7,5
+M078,secondary_budget recovery → upper_pupils,log,all,year,during,,9,4,12,5
+M078,secondary_budget recovery → upper_pupils,log,all,year,later,,9,4,12,5
+M078,secondary_budget recovery → upper_gross,pp,all,year,growth,,9,4,12,5
+M078,secondary_budget recovery → upper_gross,pp,LMIC,year,growth,,6,4,7,5
+M078,secondary_budget recovery → upper_gross,pp,all,year,during,,9,4,12,5
+M078,secondary_budget recovery → upper_gross,pp,all,year,later,,9,4,12,5
+M106,secondary_premium fall → household_gdp,% GDP,LMIC,year,growth,,7,3,13,6
+M188,upper_gross by prior electricity → admin,pp,all,year,growth,,0,0,0,0
+M188,upper_gross by prior electricity → admin,pp,LMIC,year,growth,,0,0,0,0
+M188,upper_gross by prior electricity → admin,pp,all,year,during,,0,0,0,0
+M188,upper_gross by prior electricity → admin,pp,all,year,later,,0,0,0,0
+M011,tertiary_gross pause vs rise → tertiary_pupils,log,Low income countries,year,growth,,1,1,1,1
+M011,tertiary_gross pause vs rise → tertiary_teachers,log,Low income countries,year,growth,,0,0,0,0
+M011,tertiary_gross pause vs rise → tertiary_teachers_per_child,log,Low income countries,year,growth,,0,0,0,0
+M011,tertiary_gross pause vs rise → tertiary_gross,pp,Low income countries,year,growth,,1,1,1,1
+M013,tertiary_gross pause by prior teacher density → tertiary_pupils,log,LMIC,year,growth,,13,4,16,4
+M013,tertiary_gross pause by prior teacher density → tertiary_teachers,log,LMIC,year,growth,,10,3,10,3
+M013,tertiary_gross pause by prior teacher density → tertiary_teachers_per_child,log,LMIC,year,growth,,10,3,10,3
+M013,tertiary_gross pause by prior teacher density → tertiary_gross,pp,LMIC,year,growth,,13,4,16,4
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers,log,all,year,growth,,2,15,3,27
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers,log,LMIC,year,growth,,0,0,0,0
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers,log,all,year,during,,2,15,3,27
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers,log,all,year,later,,2,15,3,27
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_pupils,log,LMIC,year,growth,,3,34,4,52
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers_per_child,log,all,year,growth,,2,13,2,18
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers_per_child,log,LMIC,year,growth,,0,0,0,0
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers_per_child,log,all,year,during,,2,13,2,18
+M018,tertiary_gross pupils rising with rate falling vs flat → tertiary_teachers_per_child,log,all,year,later,,2,13,2,18
+M019,tertiary_gross rise with premium decline → tertiary_pupils,log,LMIC,year,growth,,3,5,6,5
+M019,tertiary_gross rise with premium decline → tertiary_teachers,log,all,year,growth,,2,4,4,4
+M019,tertiary_gross rise with premium decline → tertiary_teachers,log,LMIC,year,growth,,1,2,1,2
+M019,tertiary_gross rise with premium decline → tertiary_teachers,log,all,year,during,,2,4,4,4
+M019,tertiary_gross rise with premium decline → tertiary_teachers,log,all,year,later,,2,4,4,4
+M019,tertiary_gross rise with premium decline → tertiary_teachers_per_child,log,all,year,growth,,2,4,4,4
+M019,tertiary_gross rise with premium decline → tertiary_teachers_per_child,log,LMIC,year,growth,,1,2,1,2
+M019,tertiary_gross rise with premium decline → tertiary_teachers_per_child,log,all,year,during,,2,4,4,4
+M019,tertiary_gross rise with premium decline → tertiary_teachers_per_child,log,all,year,later,,2,4,4,4
+M019,tertiary_gross rise with premium decline → tertiary_gross,pp,LMIC,year,growth,,3,5,6,5
+M060,tertiary_teachers rise >4.879016416943205 → tertiary_pupils,log,Low income countries,year,growth,,7,4,16,8
+M060,tertiary_teachers rise >4.879016416943205 → tertiary_gross,pp,Low income countries,year,growth,,7,4,16,8
+M060,tertiary_teachers rise >4.879016416943205 → tertiary_pupils_per_teacher,log,Low income countries,year,growth,,5,2,10,6
+M071,tertiary_budget rise >4.879016416943205 → tertiary_teachers,log,Low income countries,year,growth,,0,0,0,0
+M071,tertiary_budget rise >4.879016416943205 → tertiary_pupils,log,Low income countries,year,growth,,4,3,6,3
+M071,tertiary_budget rise >4.879016416943205 → tertiary_gross,pp,Low income countries,year,growth,,4,3,6,3
+M106,tertiary_premium fall → household_gdp,% GDP,LMIC,year,growth,,6,4,14,11
+M188,tertiary_gross by prior electricity → admin,pp,all,year,growth,,0,0,0,0
+M188,tertiary_gross by prior electricity → admin,pp,LMIC,year,growth,,0,0,0,0
+M188,tertiary_gross by prior electricity → admin,pp,all,year,during,,0,0,0,0
+M188,tertiary_gross by prior electricity → admin,pp,all,year,later,,0,0,0,0
+M045,primary_completion rise >3 → lower_pupils,log,Low income countries,year,growth,"Stock and rate proxies, no new entrants",6,1,7,2
+M045,primary_completion rise >3 → lower_pupils,log,Lower middle income countries,year,growth,"Stock and rate proxies, no new entrants",23,4,104,17
+M045,primary_completion rise >3 → lower_gross,pp,Low income countries,year,growth,"Stock and rate proxies, no new entrants",6,1,7,2
+M045,primary_completion rise >3 → lower_gross,pp,Lower middle income countries,year,growth,"Stock and rate proxies, no new entrants",22,4,103,17
+M045,primary_completion rise >3 → lower_gross,pp,Upper middle income countries,year,growth,"Stock and rate proxies, no new entrants",8,4,38,23
+M048,lower_gross rise >3 → primary_survey,pp,Low income countries,year,growth,Gross enrolment proxy for access,0,0,0,0
+M130,primary_adult_share rise → primary_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M130,primary_adult_share rise → primary_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M130,primary_adult_share rise → primary_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,3,11,3
+M130,primary_adult_share rise → primary_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,3,11,3
+M130,primary_adult_share rise → primary_prime_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M130,primary_adult_share rise → primary_prime_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M130,primary_adult_share rise → primary_prime_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,2,11,2
+M130,primary_adult_share rise → primary_prime_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,2,11,2
+M131,lower_gross rise → primary_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M131,lower_gross rise → primary_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M131,lower_gross rise → primary_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,4,5,5
+M131,lower_gross rise → primary_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,4,5,5
+M131,lower_gross rise → primary_hourly,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,3,4,4
+M131,lower_gross rise → primary_hourly,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,3,4,4
+M131,lower_gross rise → primary_hourly,log,all,year,during,"Adult share measures higher attainment, not entrants",2,3,4,4
+M131,lower_gross rise → primary_hourly,log,all,year,later,"Adult share measures higher attainment, not entrants",2,3,4,4
+M131,primary_adult_share rise → primary_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M131,primary_adult_share rise → primary_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M131,primary_adult_share rise → primary_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,1,2,1
+M131,primary_adult_share rise → primary_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,1,2,1
+M131,primary_adult_share rise → primary_hourly,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M131,primary_adult_share rise → primary_hourly,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M131,primary_adult_share rise → primary_hourly,log,all,year,during,"Adult share measures higher attainment, not entrants",2,1,2,1
+M131,primary_adult_share rise → primary_hourly,log,all,year,later,"Adult share measures higher attainment, not entrants",2,1,2,1
+M132,lower_gross rise → primary_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M132,lower_gross rise → primary_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M132,lower_gross rise → primary_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,4,5,5
+M132,lower_gross rise → primary_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,4,5,5
+M132,primary_adult_share rise → primary_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M132,primary_adult_share rise → primary_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M132,primary_adult_share rise → primary_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,1,2,1
+M132,primary_adult_share rise → primary_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,lower_gross rise → primary_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,lower_gross rise → primary_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,lower_gross rise → primary_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,lower_gross rise → primary_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,lower_gross rise → primary_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,lower_gross rise → primary_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,lower_gross rise → primary_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,lower_gross rise → primary_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,4,5,5
+M133,primary_adult_share rise → primary_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M133,primary_adult_share rise → primary_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M133,primary_adult_share rise → primary_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,3,11,3
+M133,primary_adult_share rise → primary_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,3,11,3
+M133,primary_adult_share rise → primary_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,primary_adult_share rise → primary_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,primary_adult_share rise → primary_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,primary_adult_share rise → primary_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,primary_adult_share rise → primary_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,primary_adult_share rise → primary_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,primary_adult_share rise → primary_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",2,1,2,1
+M133,primary_adult_share rise → primary_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",2,1,2,1
+M136,primary_adult_share rise → primary_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M136,primary_adult_share rise → primary_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M136,primary_adult_share rise → primary_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,3,11,3
+M136,primary_adult_share rise → primary_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,3,11,3
+M136,primary_adult_share rise → primary_employment,pp,all,year,growth,"Adult share measures higher attainment, not entrants",10,3,15,3
+M136,primary_adult_share rise → primary_employment,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",10,3,15,3
+M136,primary_adult_share rise → primary_employment,pp,all,year,during,"Adult share measures higher attainment, not entrants",10,3,15,3
+M136,primary_adult_share rise → primary_employment,pp,all,year,later,"Adult share measures higher attainment, not entrants",10,3,15,3
+M136,primary_adult_share rise → primary_prime_emp,pp,all,year,growth,"Adult share measures higher attainment, not entrants",10,2,14,2
+M136,primary_adult_share rise → primary_prime_emp,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",10,2,14,2
+M136,primary_adult_share rise → primary_prime_emp,pp,all,year,during,"Adult share measures higher attainment, not entrants",10,2,14,2
+M136,primary_adult_share rise → primary_prime_emp,pp,all,year,later,"Adult share measures higher attainment, not entrants",10,2,14,2
+M136,primary_adult_share rise → primary_prime_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M136,primary_adult_share rise → primary_prime_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M136,primary_adult_share rise → primary_prime_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,2,11,2
+M136,primary_adult_share rise → primary_prime_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M137,primary_adult_share rise → primary_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,3,11,3
+M137,primary_adult_share rise → primary_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,3,11,3
+M137,primary_adult_share rise → primary_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,3,11,3
+M137,primary_adult_share rise → primary_prime_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_prime_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_prime_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_prime_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_prime_emp,pp,all,year,growth,"Adult share measures higher attainment, not entrants",10,2,14,2
+M137,primary_adult_share rise → primary_prime_emp,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",10,2,14,2
+M137,primary_adult_share rise → primary_prime_emp,pp,all,year,during,"Adult share measures higher attainment, not entrants",10,2,14,2
+M137,primary_adult_share rise → primary_prime_emp,pp,all,year,later,"Adult share measures higher attainment, not entrants",10,2,14,2
+M137,primary_adult_share rise → primary_prime_informal,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_prime_informal,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_prime_informal,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,2,11,2
+M137,primary_adult_share rise → primary_prime_informal,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,2,11,2
+M138,primary_adult_share rise → primary_prime_skilled_lo,pp,all,year,growth,"Adult share measures higher attainment, not entrants",5,1,5,1
+M138,primary_adult_share rise → primary_prime_skilled_lo,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,1,5,1
+M138,primary_adult_share rise → primary_prime_skilled_lo,pp,all,year,during,"Adult share measures higher attainment, not entrants",5,1,5,1
+M138,primary_adult_share rise → primary_prime_skilled_lo,pp,all,year,later,"Adult share measures higher attainment, not entrants",5,1,5,1
+M138,primary_adult_share rise → primary_prime_skilled_hi,pp,all,year,growth,"Adult share measures higher attainment, not entrants",5,1,5,1
+M138,primary_adult_share rise → primary_prime_skilled_hi,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,1,5,1
+M138,primary_adult_share rise → primary_prime_skilled_hi,pp,all,year,during,"Adult share measures higher attainment, not entrants",5,1,5,1
+M138,primary_adult_share rise → primary_prime_skilled_hi,pp,all,year,later,"Adult share measures higher attainment, not entrants",5,1,5,1
+M046,lower_completion rise >3 → upper_pupils,log,Low income countries,year,growth,"Stock and rate proxies, no new entrants",2,2,3,5
+M046,lower_completion rise >3 → upper_pupils,log,Lower middle income countries,year,growth,"Stock and rate proxies, no new entrants",0,0,0,0
+M046,lower_completion rise >3 → upper_gross,pp,Low income countries,year,growth,"Stock and rate proxies, no new entrants",2,2,3,5
+M046,lower_completion rise >3 → upper_gross,pp,Lower middle income countries,year,growth,"Stock and rate proxies, no new entrants",0,0,0,0
+M046,lower_completion rise >3 → upper_gross,pp,Upper middle income countries,year,growth,"Stock and rate proxies, no new entrants",12,4,63,28
+M046,lower_completion rise >3 → upper_entry_pool,log,Low income countries,year,growth,"Stock and rate proxies, no new entrants",10,3,35,10
+M046,lower_completion rise >3 → upper_entry_pool,log,Lower middle income countries,year,growth,"Stock and rate proxies, no new entrants",30,4,104,9
+M048,upper_gross rise >3 → lower_survey,pp,Low income countries,year,growth,Gross enrolment proxy for access,0,0,0,0
+M048,upper_gross rise >3 → lower_survey,pp,Lower middle income countries,year,growth,Gross enrolment proxy for access,5,4,10,7
+M130,lower_adult_share rise → lower_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M130,lower_adult_share rise → lower_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M130,lower_adult_share rise → lower_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",11,4,26,8
+M130,lower_adult_share rise → lower_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",11,4,26,8
+M130,lower_adult_share rise → lower_prime_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",9,3,24,7
+M130,lower_adult_share rise → lower_prime_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",9,3,24,7
+M130,lower_adult_share rise → lower_prime_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",9,3,24,7
+M130,lower_adult_share rise → lower_prime_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",9,3,24,7
+M131,upper_gross rise → lower_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_gross rise → lower_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_gross rise → lower_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_gross rise → lower_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_gross rise → lower_hourly,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_gross rise → lower_hourly,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_gross rise → lower_hourly,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_gross rise → lower_hourly,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,lower_adult_share rise → lower_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M131,lower_adult_share rise → lower_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M131,lower_adult_share rise → lower_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,2,9,4
+M131,lower_adult_share rise → lower_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,2,9,4
+M131,lower_adult_share rise → lower_hourly,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M131,lower_adult_share rise → lower_hourly,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M131,lower_adult_share rise → lower_hourly,log,all,year,during,"Adult share measures higher attainment, not entrants",5,2,9,4
+M131,lower_adult_share rise → lower_hourly,log,all,year,later,"Adult share measures higher attainment, not entrants",5,2,9,4
+M132,upper_gross rise → lower_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,upper_gross rise → lower_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,upper_gross rise → lower_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,upper_gross rise → lower_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,lower_adult_share rise → lower_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M132,lower_adult_share rise → lower_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M132,lower_adult_share rise → lower_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,2,9,4
+M132,lower_adult_share rise → lower_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,upper_gross rise → lower_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_gross rise → lower_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_gross rise → lower_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_gross rise → lower_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_gross rise → lower_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_gross rise → lower_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_gross rise → lower_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_gross rise → lower_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,lower_adult_share rise → lower_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M133,lower_adult_share rise → lower_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M133,lower_adult_share rise → lower_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",11,4,26,8
+M133,lower_adult_share rise → lower_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",11,4,26,8
+M133,lower_adult_share rise → lower_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,lower_adult_share rise → lower_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,lower_adult_share rise → lower_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,lower_adult_share rise → lower_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,lower_adult_share rise → lower_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,lower_adult_share rise → lower_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,lower_adult_share rise → lower_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,2,9,4
+M133,lower_adult_share rise → lower_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,2,9,4
+M136,lower_adult_share rise → lower_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M136,lower_adult_share rise → lower_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M136,lower_adult_share rise → lower_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",11,4,26,8
+M136,lower_adult_share rise → lower_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",11,4,26,8
+M136,lower_adult_share rise → lower_employment,pp,all,year,growth,"Adult share measures higher attainment, not entrants",12,4,34,8
+M136,lower_adult_share rise → lower_employment,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",12,4,34,8
+M136,lower_adult_share rise → lower_employment,pp,all,year,during,"Adult share measures higher attainment, not entrants",12,4,34,8
+M136,lower_adult_share rise → lower_employment,pp,all,year,later,"Adult share measures higher attainment, not entrants",12,4,34,8
+M136,lower_adult_share rise → lower_prime_emp,pp,all,year,growth,"Adult share measures higher attainment, not entrants",11,3,29,7
+M136,lower_adult_share rise → lower_prime_emp,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",11,3,29,7
+M136,lower_adult_share rise → lower_prime_emp,pp,all,year,during,"Adult share measures higher attainment, not entrants",11,3,29,7
+M136,lower_adult_share rise → lower_prime_emp,pp,all,year,later,"Adult share measures higher attainment, not entrants",11,3,29,7
+M136,lower_adult_share rise → lower_prime_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",9,3,24,7
+M136,lower_adult_share rise → lower_prime_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",9,3,24,7
+M136,lower_adult_share rise → lower_prime_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",9,3,24,7
+M136,lower_adult_share rise → lower_prime_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",9,3,24,7
+M137,upper_gross rise → lower_prime_informal,pp,all,year,growth,"Adult share measures higher attainment, not entrants",4,2,5,2
+M137,upper_gross rise → lower_prime_informal,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",4,2,5,2
+M137,upper_gross rise → lower_prime_informal,pp,all,year,during,"Adult share measures higher attainment, not entrants",4,2,5,2
+M137,upper_gross rise → lower_prime_informal,pp,all,year,later,"Adult share measures higher attainment, not entrants",4,2,5,2
+M137,lower_adult_share rise → lower_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M137,lower_adult_share rise → lower_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",11,4,26,8
+M137,lower_adult_share rise → lower_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",11,4,26,8
+M137,lower_adult_share rise → lower_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",11,4,26,8
+M137,lower_adult_share rise → lower_prime_paid,pp,all,year,growth,"Adult share measures higher attainment, not entrants",9,3,24,7
+M137,lower_adult_share rise → lower_prime_paid,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",9,3,24,7
+M137,lower_adult_share rise → lower_prime_paid,pp,all,year,during,"Adult share measures higher attainment, not entrants",9,3,24,7
+M137,lower_adult_share rise → lower_prime_paid,pp,all,year,later,"Adult share measures higher attainment, not entrants",9,3,24,7
+M137,lower_adult_share rise → lower_prime_emp,pp,all,year,growth,"Adult share measures higher attainment, not entrants",11,3,29,7
+M137,lower_adult_share rise → lower_prime_emp,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",11,3,29,7
+M137,lower_adult_share rise → lower_prime_emp,pp,all,year,during,"Adult share measures higher attainment, not entrants",11,3,29,7
+M137,lower_adult_share rise → lower_prime_emp,pp,all,year,later,"Adult share measures higher attainment, not entrants",11,3,29,7
+M137,lower_adult_share rise → lower_prime_informal,pp,all,year,growth,"Adult share measures higher attainment, not entrants",5,3,14,5
+M137,lower_adult_share rise → lower_prime_informal,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,3,14,5
+M137,lower_adult_share rise → lower_prime_informal,pp,all,year,during,"Adult share measures higher attainment, not entrants",5,3,14,5
+M137,lower_adult_share rise → lower_prime_informal,pp,all,year,later,"Adult share measures higher attainment, not entrants",5,3,14,5
+M138,upper_gross rise → lower_prime_skilled_lo,pp,all,year,growth,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,upper_gross rise → lower_prime_skilled_lo,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,upper_gross rise → lower_prime_skilled_lo,pp,all,year,during,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,upper_gross rise → lower_prime_skilled_lo,pp,all,year,later,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,upper_gross rise → lower_prime_skilled_hi,pp,all,year,growth,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,upper_gross rise → lower_prime_skilled_hi,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,upper_gross rise → lower_prime_skilled_hi,pp,all,year,during,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,upper_gross rise → lower_prime_skilled_hi,pp,all,year,later,"Adult share measures higher attainment, not entrants",3,5,4,7
+M138,lower_adult_share rise → lower_prime_skilled_lo,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,2,18,5
+M138,lower_adult_share rise → lower_prime_skilled_lo,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,2,18,5
+M138,lower_adult_share rise → lower_prime_skilled_lo,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,2,18,5
+M138,lower_adult_share rise → lower_prime_skilled_lo,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,2,18,5
+M138,lower_adult_share rise → lower_prime_skilled_hi,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,2,18,5
+M138,lower_adult_share rise → lower_prime_skilled_hi,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,2,18,5
+M138,lower_adult_share rise → lower_prime_skilled_hi,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,2,18,5
+M138,lower_adult_share rise → lower_prime_skilled_hi,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,2,18,5
+M135,upper_gross rise → lower_skilled,pp,all,year,growth,,3,5,4,7
+M135,upper_gross rise → lower_skilled,pp,LMIC,year,growth,,3,5,4,7
+M135,upper_gross rise → lower_skilled,pp,all,region,growth,,0,0,0,0
+M135,upper_gross rise → lower_skilled,pp,all,matched,growth,,3,5,4,9
+M135,upper_gross rise → lower_skilled,pp,Low income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_skilled,pp,Lower middle income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_skilled,pp,Upper middle income countries,year,growth,,3,4,4,6
+M135,upper_gross rise → lower_skilled,pp,all,year,during,,3,5,4,7
+M135,upper_gross rise → lower_skilled,pp,all,year,later,,3,5,4,7
+M135,upper_gross rise → lower_low_skill,pp,all,region,growth,,1,1,1,1
+M135,upper_gross rise → lower_low_skill,pp,Low income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_low_skill,pp,Lower middle income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_prime_self_other,pp,all,region,growth,,1,1,1,1
+M135,upper_gross rise → lower_prime_self_other,pp,Low income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_prime_self_other,pp,Lower middle income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_prime_informal,pp,all,year,growth,,4,2,5,2
+M135,upper_gross rise → lower_prime_informal,pp,LMIC,year,growth,,4,2,5,2
+M135,upper_gross rise → lower_prime_informal,pp,all,region,growth,,0,0,0,0
+M135,upper_gross rise → lower_prime_informal,pp,all,matched,growth,,4,2,5,5
+M135,upper_gross rise → lower_prime_informal,pp,Low income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_prime_informal,pp,Lower middle income countries,year,growth,,0,0,0,0
+M135,upper_gross rise → lower_prime_informal,pp,Upper middle income countries,year,growth,,2,1,2,1
+M135,upper_gross rise → lower_prime_informal,pp,all,year,during,,4,2,5,2
+M135,upper_gross rise → lower_prime_informal,pp,all,year,later,,4,2,5,2
+M047,upper_completion rise >3 → tertiary_pupils,log,Low income countries,year,growth,"Stock and rate proxies, no new entrants",0,0,0,0
+M047,upper_completion rise >3 → tertiary_pupils,log,Lower middle income countries,year,growth,"Stock and rate proxies, no new entrants",13,3,70,11
+M047,upper_completion rise >3 → tertiary_gross,pp,Low income countries,year,growth,"Stock and rate proxies, no new entrants",0,0,0,0
+M047,upper_completion rise >3 → tertiary_gross,pp,Lower middle income countries,year,growth,"Stock and rate proxies, no new entrants",13,3,70,11
+M047,upper_completion rise >3 → tertiary_gross,pp,Upper middle income countries,year,growth,"Stock and rate proxies, no new entrants",17,4,86,18
+M047,upper_completion rise >3 → tertiary_entry_pool,log,Low income countries,year,growth,"Stock and rate proxies, no new entrants",4,4,8,6
+M048,tertiary_gross rise >3 → upper_completion,pp,Low income countries,year,growth,Gross enrolment proxy for access,2,5,7,8
+M048,tertiary_gross rise >3 → upper_survey,pp,Low income countries,year,growth,Gross enrolment proxy for access,0,0,0,0
+M048,tertiary_gross rise >3 → upper_survey,pp,Lower middle income countries,year,growth,Gross enrolment proxy for access,2,2,3,3
+M131,tertiary_gross rise → upper_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,tertiary_gross rise → upper_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,tertiary_gross rise → upper_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,tertiary_gross rise → upper_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,tertiary_gross rise → upper_hourly,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,tertiary_gross rise → upper_hourly,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,tertiary_gross rise → upper_hourly,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,tertiary_gross rise → upper_hourly,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M131,upper_adult_share rise → upper_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M131,upper_adult_share rise → upper_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M131,upper_adult_share rise → upper_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,3,7,3
+M131,upper_adult_share rise → upper_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,3,7,3
+M131,upper_adult_share rise → upper_hourly,log,all,year,growth,"Adult share measures higher attainment, not entrants",4,2,5,2
+M131,upper_adult_share rise → upper_hourly,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",4,2,5,2
+M131,upper_adult_share rise → upper_hourly,log,all,year,during,"Adult share measures higher attainment, not entrants",4,2,5,2
+M131,upper_adult_share rise → upper_hourly,log,all,year,later,"Adult share measures higher attainment, not entrants",4,2,5,2
+M132,tertiary_gross rise → upper_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,tertiary_gross rise → upper_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,tertiary_gross rise → upper_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,tertiary_gross rise → upper_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M132,upper_adult_share rise → upper_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M132,upper_adult_share rise → upper_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M132,upper_adult_share rise → upper_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,3,7,3
+M132,upper_adult_share rise → upper_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,tertiary_gross rise → upper_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,tertiary_gross rise → upper_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,tertiary_gross rise → upper_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,tertiary_gross rise → upper_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,tertiary_gross rise → upper_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,tertiary_gross rise → upper_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,tertiary_gross rise → upper_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,tertiary_gross rise → upper_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",1,1,1,1
+M133,upper_adult_share rise → upper_real_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,upper_adult_share rise → upper_real_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,upper_adult_share rise → upper_real_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,upper_adult_share rise → upper_real_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,upper_adult_share rise → upper_expected_pay,log,all,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,upper_adult_share rise → upper_expected_pay,log,LMIC,year,growth,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,upper_adult_share rise → upper_expected_pay,log,all,year,during,"Adult share measures higher attainment, not entrants",5,3,7,3
+M133,upper_adult_share rise → upper_expected_pay,log,all,year,later,"Adult share measures higher attainment, not entrants",5,3,7,3
+M137,tertiary_gross rise → upper_prime_informal,pp,all,year,growth,"Adult share measures higher attainment, not entrants",8,2,9,2
+M137,tertiary_gross rise → upper_prime_informal,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",8,2,9,2
+M137,tertiary_gross rise → upper_prime_informal,pp,all,year,during,"Adult share measures higher attainment, not entrants",8,2,9,2
+M137,tertiary_gross rise → upper_prime_informal,pp,all,year,later,"Adult share measures higher attainment, not entrants",8,2,9,2
+M137,upper_adult_share rise → upper_prime_informal,pp,all,year,growth,"Adult share measures higher attainment, not entrants",6,4,7,4
+M137,upper_adult_share rise → upper_prime_informal,pp,LMIC,year,growth,"Adult share measures higher attainment, not entrants",6,4,7,4
+M137,upper_adult_share rise → upper_prime_informal,pp,all,year,during,"Adult share measures higher attainment, not entrants",6,4,7,4
+M137,upper_adult_share rise → upper_prime_informal,pp,all,year,later,"Adult share measures higher attainment, not entrants",6,4,7,4
+M134,tertiary_gross rise → upper_skilled,pp,all,region,growth,,4,4,5,4
+M134,tertiary_gross rise → upper_skilled,pp,all,matched,growth,,10,4,18,18
+M134,tertiary_gross rise → upper_skilled,pp,Low income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_skilled,pp,Lower middle income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_skilled,pp,Upper middle income countries,year,growth,,8,4,15,5
+M134,tertiary_gross rise → upper_low_skill,pp,all,region,growth,,4,4,5,4
+M134,tertiary_gross rise → upper_low_skill,pp,all,matched,growth,,10,4,18,18
+M134,tertiary_gross rise → upper_low_skill,pp,Low income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_low_skill,pp,Lower middle income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_low_skill,pp,Upper middle income countries,year,growth,,8,4,15,5
+M134,tertiary_gross rise → upper_prime_self_other,pp,all,region,growth,,4,4,5,5
+M134,tertiary_gross rise → upper_prime_self_other,pp,all,matched,growth,,10,4,18,22
+M134,tertiary_gross rise → upper_prime_self_other,pp,Low income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_prime_self_other,pp,Lower middle income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_prime_self_other,pp,Upper middle income countries,year,growth,,8,4,15,6
+M134,tertiary_gross rise → upper_prime_informal,pp,all,year,growth,,8,2,9,2
+M134,tertiary_gross rise → upper_prime_informal,pp,LMIC,year,growth,,8,2,9,2
+M134,tertiary_gross rise → upper_prime_informal,pp,all,region,growth,,2,2,2,2
+M134,tertiary_gross rise → upper_prime_informal,pp,all,matched,growth,,8,2,9,9
+M134,tertiary_gross rise → upper_prime_informal,pp,Low income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_prime_informal,pp,Lower middle income countries,year,growth,,0,0,0,0
+M134,tertiary_gross rise → upper_prime_informal,pp,Upper middle income countries,year,growth,,6,2,7,2
+M134,tertiary_gross rise → upper_prime_informal,pp,all,year,during,,8,2,9,2
+M134,tertiary_gross rise → upper_prime_informal,pp,all,year,later,,8,2,9,2
+M053,primary_teachers_per_child rise → primary_grade1_loss,pp,all,region,growth,,3,3,4,4
+M053,primary_teachers_per_child rise → primary_grade1_loss,pp,Low income countries,year,growth,,3,3,4,4
+M053,primary_teachers_per_child rise → primary_grade1_loss,pp,Lower middle income countries,year,growth,,3,3,3,3
+M053,primary_teachers_per_child rise → primary_grade1_loss,pp,Upper middle income countries,year,growth,,0,0,0,0
+M053,primary_teachers_per_child rise → primary_non_survival,pp,Low income countries,year,growth,,5,3,8,5
+M039,fertility fall → primary_pupils,log,Low income countries,year,growth,,16,4,91,11
+M039,fertility fall → lower_pupils,log,Low income countries,year,growth,,13,2,40,7
+M039,fertility fall → upper_pupils,log,Low income countries,year,growth,,8,1,16,3
+M039,fertility fall → tertiary_pupils,log,Low income countries,year,growth,,9,1,23,4
+M073,education_share rise → upper_teachers,log,LMIC,year,growth,,4,7,6,14
+M115,farm fall → primary_gross,pp,Low income countries,year,growth,,0,0,0,0
+M115,farm fall → lower_gross,pp,Low income countries,year,growth,,0,0,0,0
+M115,farm fall → upper_gross,pp,Low income countries,year,growth,,0,0,0,0
+M115,farm fall → tertiary_gross,pp,Low income countries,year,growth,,0,0,0,0
+M115,farm fall → primary_completion,pp,Low income countries,year,growth,,1,1,1,1
+M115,farm fall → lower_completion,pp,Low income countries,year,growth,,1,1,1,1
+M115,farm fall → upper_completion,pp,Low income countries,year,growth,,1,1,1,1
+M118,urban rise → primary_gross,pp,Low income countries,year,growth,,16,1,104,9
+M118,urban rise → lower_gross,pp,Low income countries,year,growth,,11,1,40,6
+M118,urban rise → upper_gross,pp,Low income countries,year,growth,,8,1,11,2
+M118,urban rise → tertiary_gross,pp,Low income countries,year,growth,,7,1,7,1
+M118,urban rise → primary_completion,pp,Low income countries,year,growth,,23,2,308,14
+M118,urban rise → lower_completion,pp,Low income countries,year,growth,,22,2,294,14
+M118,urban rise → upper_completion,pp,Low income countries,year,growth,,22,2,294,14
+M118,urban rise → primary_teachers,log,Low income countries,year,growth,,11,1,74,9
+M118,urban rise → primary_teachers,log,Lower middle income countries,year,growth,,38,4,317,42
+M118,urban rise → lower_teachers,log,Low income countries,year,growth,,2,1,11,6
+M118,urban rise → lower_teachers,log,Lower middle income countries,year,growth,,11,1,15,2
+M118,urban rise → lower_teachers,log,Upper middle income countries,year,growth,,24,4,157,24
+M118,urban rise → upper_teachers,log,Low income countries,year,growth,,0,0,0,0
+M118,urban rise → upper_teachers,log,Lower middle income countries,year,growth,,7,2,17,5
+M118,urban rise → tertiary_teachers,log,Low income countries,year,growth,,0,0,0,0
+M119,wage_emp rise → upper_gross,pp,Low income countries,year,growth,,10,4,47,13
+M125,upper_completion rise → farm,pp,LMIC,year,growth,,37,4,175,14
+M125,upper_completion rise → farm,pp,Low income countries,year,growth,,0,0,0,0
+M125,upper_completion rise → farm,pp,Lower middle income countries,year,growth,,6,1,17,6
+M125,upper_completion rise → farm,pp,Upper middle income countries,year,growth,,27,3,87,8
+M125,upper_completion rise → tax_share,pp,Low income countries,year,growth,,7,1,7,1
+M125,upper_completion rise → tax_share,pp,Lower middle income countries,year,growth,,23,3,93,6
+M126,tertiary_gross rise → tertiary_premium,log,LMIC,year,growth,,11,4,20,6
+M139,secondary_premium fall → household_gdp,% GDP,LMIC,year,growth,,7,3,13,6
+M139,tertiary_premium fall → household_gdp,% GDP,LMIC,year,growth,,6,4,14,11
+M089,aid rise → public_budget,log,Low income countries,year,growth,,1,1,2,2
+M089,aid rise → education_share,pp,Low income countries,year,growth,,1,1,2,2
+M091,aid rise → public_budget,log,Low income countries,year,growth,,1,1,2,2
+M091,aid rise → education_share,pp,Low income countries,year,growth,,1,1,2,2
+M092,aid_net rise → public_budget,log,Low income countries,year,growth,,1,1,2,2
+M092,aid_net rise → education_share,pp,Low income countries,year,growth,,1,1,2,2
+M087,recorded foreign funding → primary_pupils,log,all,year,during,,6,4,9,17

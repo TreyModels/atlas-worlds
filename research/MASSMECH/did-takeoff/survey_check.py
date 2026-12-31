@@ -1,0 +1,15 @@
+import pandas as pd,numpy as np
+d=pd.read_csv('../did-administration/survey_jobs.csv.gz')
+r=pd.read_csv('windows.csv.gz').query('first and lmic and horizon==5 and cut==10')
+cols=['code','year','source','admin','workforce','admin_share']
+a=d[cols].dropna().query('admin>0 and workforce>0')
+m=a.merge(a.assign(year=a.year+5),on=['code','year','source'],suffixes=['','_old']).merge(r,on=['code','year'])
+m['survey_growth']=100*np.log(m.admin/m.admin_old)
+m['survey_relative']=100*np.log(m.admin_share/m.admin_share_old)
+m.to_csv('surveys.csv',index=False)
+print(m.groupby('school').agg(n=('code','nunique'),rise=('survey_growth',lambda x:(x>0).sum()),relative=('survey_relative',lambda x:(x>0).sum())))
+print(m.query('school=="upper_gross"')[['code','year','source','survey_growth','admin_before','survey_relative','relative_before']].round(2).to_string(index=False))
+b=pd.DataFrame({'year':[1851,1861,1871,1881,1891,1901,1914],'civil_service':[39147,31943,53874,50859,79241,116413,280000],'per_thousand':[2.18,1.59,2.37,1.96,2.73,3.58,6.86],'note':['','','some workmen included','excludes telegraph and telephone services','','includes General Post Office','includes Scotland']})
+b.to_csv('britain.csv',index=False)
+h=pd.read_csv('../did-state/historical_panel.csv.gz')
+h.query('code=="GBR" and stage in ["pri","sec"]')[['year','stage','enrolment','source_token']].to_csv('britain_school.csv',index=False)

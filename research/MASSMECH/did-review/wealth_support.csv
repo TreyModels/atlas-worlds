@@ -1,0 +1,818 @@
+ID,contrast,unit,sample,method,kind,note,treated,controls,events,comparisons
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M148,DHS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",19,4,23,4
+M148,DHS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",19,4,23,4
+M148,DHS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",19,4,23,4
+M148,DHS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",19,4,23,4
+M148,DHS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",19,4,23,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q1",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q2",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q3",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q4",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q5",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",22,4,27,4
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",22,4,27,4
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",22,4,27,4
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",22,4,27,4
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,19,4,23
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,19,4,23
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,19,4,23
+M149,DHS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,19,4,23
+M150,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,pp/year,all,year,adjacent,,19,4,23,4
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,pp/year,all,year,nonoverlap,,5,1,5,1
+M150,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,pp/year,all,year,adjacent,,19,4,23,4
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,pp/year,all,year,nonoverlap,,5,1,5,1
+M150,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,pp/year,all,year,adjacent,,19,4,23,4
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,pp/year,all,year,nonoverlap,,5,1,5,1
+M150,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,pp/year,all,year,adjacent,,19,4,23,4
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,pp/year,all,year,nonoverlap,,5,1,5,1
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1 shared date,pp/year,all,year,adjacent,,21,4,27,4
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q1",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q2",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q3",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q4",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q5",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,pp/year,all,year,nonoverlap,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1 shared date,pp/year,all,year,adjacent,,0,0,0,0
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M155,combined comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,pp/year,all,year,nonoverlap,,12,4,15,4
+M155,combined comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,pp/year,all,year,nonoverlap,,12,4,15,4
+M155,combined comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,pp/year,all,year,nonoverlap,,12,4,15,4
+M155,combined comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,pp/year,all,year,nonoverlap,,12,4,15,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M147,DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",21,4,27,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q1",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q2",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q3",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q4",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M151,"DHS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q5",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,4,20,4
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,1,2,1
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M146,DHS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,2,4,2
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,log odds/year,all,year,nonoverlap,,3,3,3,3
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,log odds/year,all,year,nonoverlap,,3,3,3,3
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,log odds/year,all,year,nonoverlap,,3,3,3,3
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,log odds/year,all,year,nonoverlap,,3,3,3,3
+M155,DHS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1 shared date,log odds/year,all,year,adjacent,,21,4,27,4
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_prim_1524 → comp_lowsec_1524 Q1–3 catching Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q1",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q2",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q3",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q4",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_prim_1524 → comp_lowsec_1524 Q5 gain, sustained Q5",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_prim_1524 → comp_lowsec_1524 high initial Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_prim_1524 → comp_lowsec_1524 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_prim_1524 → comp_lowsec_1524 Q5 crosses 90 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q1 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q2 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q3 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q4 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_prim_1524 → comp_lowsec_1524 Q5 outpaces Q1–3 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q2,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q3,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q4,log odds/year,all,year,nonoverlap,,0,0,0,0
+M155,MICS comp_prim_1524 → comp_lowsec_1524 Q5 minus Q1 shared date,log odds/year,all,year,adjacent,,0,0,0,0
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M156,combined comp_prim_1524 → comp_lowsec_1524 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,1,18,1
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,2,2,2
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",6,4,6,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M146,combined comp_prim_1524 → comp_lowsec_1524 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,4,4,4
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1,pp/year,all,year,nonoverlap,,1,5,1,5
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q2,pp/year,all,year,nonoverlap,,1,5,1,5
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q3,pp/year,all,year,nonoverlap,,1,5,1,5
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q4,pp/year,all,year,nonoverlap,,1,5,1,5
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q1",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q2",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q3",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q4",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q5",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1,pp/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q2,pp/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q2,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q3,pp/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q3,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q4,pp/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q4,pp/year,all,year,nonoverlap,,0,0,0,0
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1 shared date,pp/year,all,year,adjacent,,0,0,0,0
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,5,34
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,5,34
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,5,34
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,5,34
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,5,34
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M156,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",5,1,5,1
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,6,3,6
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,9,3,10
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,13,4,16
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M146,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,21
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1,log odds/year,all,year,nonoverlap,,2,4,2,4
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q2,log odds/year,all,year,nonoverlap,,2,4,2,4
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q3,log odds/year,all,year,nonoverlap,,2,4,2,4
+M155,DHS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q4,log odds/year,all,year,nonoverlap,,2,4,2,4
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_lowsec_1524 → comp_upsec_2029 Q1–3 catching Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q1",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q2",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q3",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q4",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_lowsec_1524 → comp_upsec_2029 Q5 gain, sustained Q5",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_lowsec_1524 → comp_upsec_2029 high initial Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q1 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q2 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q3 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q4 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 outpaces Q1–3 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q2,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q2,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q3,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q3,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q4,log odds/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q4,log odds/year,all,year,nonoverlap,,0,0,0,0
+M155,MICS comp_lowsec_1524 → comp_upsec_2029 Q5 minus Q1 shared date,log odds/year,all,year,adjacent,,0,0,0,0
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M156,combined comp_lowsec_1524 → comp_upsec_2029 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",14,2,17,2
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,10,4,11
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,18,4,27
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,4,35
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,4,35
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,4,35
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,4,35
+M146,combined comp_lowsec_1524 → comp_upsec_2029 Q5 crosses 90 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,21,4,35
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q1",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q2",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q3",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q4",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q5",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1,pp/year,all,year,nonoverlap,,1,5,1,5
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q2,pp/year,all,year,nonoverlap,,1,5,1,5
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q3,pp/year,all,year,nonoverlap,,1,5,1,5
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q4,pp/year,all,year,nonoverlap,,1,5,1,5
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1 shared date,pp/year,all,year,adjacent,,17,3,20,3
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q1",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q2",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q3",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q4",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q5",pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q2,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q2,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q3,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q3,pp/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q4,pp/year,all,year,adjacent,,0,0,0,0
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q4,pp/year,all,year,nonoverlap,,0,0,0,0
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1 shared date,pp/year,all,year,adjacent,,0,0,0,0
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q1,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q2,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q3,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q4,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q5,pp/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q1,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q2,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q3,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q4,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q5,pp/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M155,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1,pp/year,all,year,nonoverlap,,4,9,4,12
+M155,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q2,pp/year,all,year,nonoverlap,,4,9,4,12
+M155,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q3,pp/year,all,year,nonoverlap,,4,9,4,12
+M155,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q4,pp/year,all,year,nonoverlap,,4,9,4,12
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M147,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",17,3,20,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q1",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q2",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q3",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q4",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M151,"DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q5",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",15,3,18,3
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M153,DHS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,4,22
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,14,3,17
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,2,1,2
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,16,2,19
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M146,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,16,1,18
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1,log odds/year,all,year,nonoverlap,,2,4,2,4
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q2,log odds/year,all,year,nonoverlap,,2,4,2,4
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q3,log odds/year,all,year,nonoverlap,,2,4,2,4
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q4,log odds/year,all,year,nonoverlap,,2,4,2,4
+M155,DHS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1 shared date,log odds/year,all,year,adjacent,,17,3,20,3
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M147,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M148,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1–3 catching Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q1",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q2",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q3",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q4",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M151,"MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 gain, sustained Q5",log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M153,MICS comp_upsec_2029 → comp_higher_4yrs_2529 high initial Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M156,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M146,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q1 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q2 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q3 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q4 catches Q5 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",0,0,0,0
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M149,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 outpaces Q1–3 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,1,1,1
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1,log odds/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q2,log odds/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q2,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q3,log odds/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q3,log odds/year,all,year,nonoverlap,,0,0,0,0
+M150,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q4,log odds/year,all,year,adjacent,,1,1,1,1
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q4,log odds/year,all,year,nonoverlap,,0,0,0,0
+M155,MICS comp_upsec_2029 → comp_higher_4yrs_2529 Q5 minus Q1 shared date,log odds/year,all,year,adjacent,,0,0,0,0
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q1,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q2,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q3,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q4,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M156,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 rise Q5,log odds/year,all,year,nonoverlap,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",11,3,13,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 60 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",4,17,4,27
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 70 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",2,3,2,3
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 80 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",3,18,3,29
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q1,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q2,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q3,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q4,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31
+M146,combined comp_upsec_2029 → comp_higher_4yrs_2529 Q5 crosses 90 Q5,log odds/year,all,year,adjacent,"Five-year survey calendar bins, annualized changes. Repeated cross sections.",1,20,1,31

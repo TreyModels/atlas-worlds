@@ -1,0 +1,34 @@
+ID,contrast,unit,sample,method,kind,note,treated,controls,events,comparisons
+M005,Cohort primary sustained gains → upper,pp,all,year,growth,"Female attainment, not entry. Lower and upper refer to the next generation.",40,4,40,4
+M131,primary higher attainment share → monthly 3y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",13,4,22,5
+M131,primary higher attainment share → hourly 3y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",8,3,17,4
+M132,primary higher attainment share → expected 3y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",13,4,22,5
+M131,primary higher attainment share → monthly 5y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",13,3,25,5
+M131,primary higher attainment share → hourly 5y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",7,2,13,4
+M132,primary higher attainment share → expected 5y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",13,3,25,5
+M130,primary higher attainment share → paid 5y,pp,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",21,4,48,6
+M131,lower higher attainment share → hourly 3y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",11,4,33,8
+M131,lower higher attainment share → hourly 5y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",12,4,33,8
+M131,upper higher attainment share → hourly 3y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",10,3,26,6
+M131,upper higher attainment share → monthly 5y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",13,3,23,5
+M131,upper higher attainment share → hourly 5y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",11,3,21,5
+M132,upper higher attainment share → expected 5y,log,all,year,during,"Same ILO source, higher adult attainment share rather than schooling flow",13,3,23,5
+M031,primary entry changes → primary_pupils,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,primary entry changes → primary_gross,pp,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,primary entry changes → primary_age,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,primary length changes → primary_pupils,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,primary length changes → primary_gross,pp,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,primary length changes → primary_age,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,lower entry changes → lower_pupils,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,lower entry changes → lower_gross,pp,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,lower entry changes → lower_age,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,lower length changes → lower_pupils,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,lower length changes → lower_gross,pp,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,lower length changes → lower_age,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,upper entry changes → upper_pupils,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,upper entry changes → upper_gross,pp,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,upper entry changes → upper_age,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,upper length changes → upper_pupils,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,upper length changes → upper_gross,pp,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M031,upper length changes → upper_age,log,all,year,during,Unmasked endpoints intentionally retain changes in school definitions,0,0,0,0
+M046,lower_completion → upper_pupils omit Europe & Central Asia,log,all,year,leave region out,,29,4,123,23

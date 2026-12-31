@@ -1,0 +1,16 @@
+ID,contrast,unit,sample,method,kind,note,treated,controls,events,comparisons
+M156,DHS first observed Q5 rise → lower secondary Q1,pp/year,all,year,adjacent,,19,3,19,3
+M156,DHS first observed Q5 rise → lower secondary Q2,pp/year,all,year,adjacent,,19,3,19,3
+M156,DHS first observed Q5 rise → lower secondary Q3,pp/year,all,year,adjacent,,19,3,19,3
+M156,DHS first observed Q5 rise → lower secondary Q4,pp/year,all,year,adjacent,,19,3,19,3
+M156,DHS first observed Q5 rise → lower secondary Q5,pp/year,all,year,adjacent,,19,3,19,3
+M156,MICS first observed Q5 rise → lower secondary Q1,pp/year,all,year,adjacent,,0,0,0,0
+M156,MICS first observed Q5 rise → lower secondary Q2,pp/year,all,year,adjacent,,0,0,0,0
+M156,MICS first observed Q5 rise → lower secondary Q3,pp/year,all,year,adjacent,,0,0,0,0
+M156,MICS first observed Q5 rise → lower secondary Q4,pp/year,all,year,adjacent,,0,0,0,0
+M156,MICS first observed Q5 rise → lower secondary Q5,pp/year,all,year,adjacent,,0,0,0,0
+M156,combined first observed Q5 rise → lower secondary Q1,pp/year,all,year,adjacent,,23,4,23,5
+M156,combined first observed Q5 rise → lower secondary Q2,pp/year,all,year,adjacent,,23,4,23,5
+M156,combined first observed Q5 rise → lower secondary Q3,pp/year,all,year,adjacent,,23,4,23,5
+M156,combined first observed Q5 rise → lower secondary Q4,pp/year,all,year,adjacent,,23,4,23,5
+M156,combined first observed Q5 rise → lower secondary Q5,pp/year,all,year,adjacent,,23,4,23,5

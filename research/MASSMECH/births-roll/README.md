@@ -1,0 +1,7 @@
+# Births and primary enrolment
+
+Run birth.py from the MASSMECH root. Births are UN annual estimates in thousands, converted to persons. Primary enrolment counts include all ages. The endpoint exercise uses the 110 systems in eight-studies/04/data/enrolment.csv. The main group has six as the official entry age and stable entry and duration over 2000–19. Of 58 such systems 30 added pupils.
+
+For each system multiply its 2000 roll by the ratio of 2019 to 2000 births six years earlier. Subtract the 2000 roll. For the stock version sum births from six years earlier back through the official duration of primary school. The January variants move the birth years back one year. The resident comparison uses the official primary-age population. These are fixed-ratio counterfactuals, with no adjustment of births for migration, survival or changes in entry, repetition or retention. The aggregate fraction is the sum of signed predictions divided by summed gains in growing systems. The median is the median of country ratios. The 2000–19 aggregate is sensitive to India.
+
+The annual check includes all available stable six-entry systems, including declines. Predict each later roll from the earlier roll and growth in the corresponding birth counts. Scores report the reduction in squared log prediction error compared with a flat roll, weighting each complete window equally. This retrospective comparison uses the same dates across predictors. It is not a real-time forecast with archived data vintages.

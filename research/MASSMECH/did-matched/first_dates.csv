@@ -1,0 +1,714 @@
+stage,horizon,sample,origin,definition,code,shift,school,order
+upper_completion,3,all,2001,shares,ECU,2004,2002,overlap
+upper_completion,3,all,2001,shares,PAK,2009,2006,school first
+upper_completion,3,all,2001,shares,PAN,2002,2005,shift first
+upper_completion,3,all,2001,shares,QAT,2004,2005,overlap
+upper_completion,3,all,2001,shares,UGA,2007,2007,overlap
+upper_completion,3,all,2001,shares,ZMB,2004,2004,overlap
+upper_completion,3,all,2001,counts,ARG,2004,2004,overlap
+upper_completion,3,all,2001,counts,CMR,2006,2004,overlap
+upper_completion,3,all,2001,counts,CYP,2002,2008,shift first
+upper_completion,3,all,2001,counts,ECU,2005,2002,school first
+upper_completion,3,all,2001,counts,LSO,2005,2003,overlap
+upper_completion,3,all,2001,counts,PAN,2002,2005,shift first
+upper_completion,3,all,2001,counts,QAT,2007,2005,overlap
+upper_completion,3,all,2001,counts,RWA,2003,2005,overlap
+upper_completion,3,all,2001,counts,SDN,2010,2003,school first
+upper_completion,3,all,2001,counts,TGO,2005,2009,shift first
+upper_completion,3,all,2001,counts,ZMB,2007,2004,school first
+upper_completion,3,all,2001,large,ARG,2002,2004,overlap
+upper_completion,3,all,2001,large,CMR,2002,2004,overlap
+upper_completion,3,all,2001,large,CYP,2009,2008,overlap
+upper_completion,3,all,2001,large,ECU,2004,2002,overlap
+upper_completion,3,all,2001,large,LSO,2003,2003,overlap
+upper_completion,3,all,2001,large,PAN,2004,2005,overlap
+upper_completion,3,all,2001,large,PHL,2002,2007,shift first
+upper_completion,3,all,2001,large,ZMB,2006,2004,overlap
+upper_completion,3,all,2004,shares,NAM,2009,2006,school first
+upper_completion,3,all,2004,shares,PAK,2009,2006,school first
+upper_completion,3,all,2004,shares,TGO,2006,2009,shift first
+upper_completion,3,all,2004,shares,THA,2006,2011,shift first
+upper_completion,3,all,2004,shares,UGA,2007,2007,overlap
+upper_completion,3,all,2004,counts,BGD,2010,2007,school first
+upper_completion,3,all,2004,counts,KHM,2005,2005,overlap
+upper_completion,3,all,2004,counts,MMR,2012,2009,school first
+upper_completion,3,all,2004,counts,NAM,2012,2006,school first
+upper_completion,3,all,2004,counts,QAT,2007,2005,overlap
+upper_completion,3,all,2004,counts,TGO,2005,2009,shift first
+upper_completion,3,all,2004,counts,THA,2007,2011,shift first
+upper_completion,3,all,2004,large,CYP,2009,2008,overlap
+upper_completion,3,all,2004,large,NAM,2012,2006,school first
+upper_completion,3,all,2004,large,THA,2007,2011,shift first
+upper_completion,3,all,2007,shares,IRL,2011,2009,overlap
+upper_completion,3,all,2007,shares,LVA,2010,2010,overlap
+upper_completion,3,all,2007,counts,IRL,2015,2009,school first
+upper_completion,3,all,2007,counts,LVA,2010,2010,overlap
+upper_completion,3,all,2007,counts,MMR,2012,2009,school first
+upper_completion,3,all,2007,counts,SEN,2009,2016,shift first
+upper_completion,3,all,2007,large,CYP,2009,2008,overlap
+upper_completion,3,all,2007,large,SEN,2016,2016,overlap
+upper_completion,3,LMIC,2001,shares,ECU,2004,2002,overlap
+upper_completion,3,LMIC,2001,shares,PAK,2009,2006,school first
+upper_completion,3,LMIC,2001,shares,UGA,2007,2007,overlap
+upper_completion,3,LMIC,2001,shares,ZMB,2004,2004,overlap
+upper_completion,3,LMIC,2001,counts,ARG,2004,2004,overlap
+upper_completion,3,LMIC,2001,counts,CMR,2006,2004,overlap
+upper_completion,3,LMIC,2001,counts,ECU,2005,2002,school first
+upper_completion,3,LMIC,2001,counts,LSO,2005,2003,overlap
+upper_completion,3,LMIC,2001,counts,RWA,2003,2005,overlap
+upper_completion,3,LMIC,2001,counts,SDN,2010,2003,school first
+upper_completion,3,LMIC,2001,counts,TGO,2005,2009,shift first
+upper_completion,3,LMIC,2001,counts,ZMB,2007,2004,school first
+upper_completion,3,LMIC,2001,large,ARG,2002,2004,overlap
+upper_completion,3,LMIC,2001,large,CMR,2002,2004,overlap
+upper_completion,3,LMIC,2001,large,ECU,2004,2002,overlap
+upper_completion,3,LMIC,2001,large,LSO,2003,2003,overlap
+upper_completion,3,LMIC,2001,large,PHL,2002,2007,shift first
+upper_completion,3,LMIC,2001,large,ZMB,2006,2004,overlap
+upper_completion,3,LMIC,2004,shares,NAM,2009,2006,school first
+upper_completion,3,LMIC,2004,shares,PAK,2009,2006,school first
+upper_completion,3,LMIC,2004,shares,TGO,2006,2009,shift first
+upper_completion,3,LMIC,2004,shares,THA,2006,2011,shift first
+upper_completion,3,LMIC,2004,shares,UGA,2007,2007,overlap
+upper_completion,3,LMIC,2004,counts,BGD,2010,2007,school first
+upper_completion,3,LMIC,2004,counts,KHM,2005,2005,overlap
+upper_completion,3,LMIC,2004,counts,MMR,2012,2009,school first
+upper_completion,3,LMIC,2004,counts,NAM,2012,2006,school first
+upper_completion,3,LMIC,2004,counts,TGO,2005,2009,shift first
+upper_completion,3,LMIC,2004,counts,THA,2007,2011,shift first
+upper_completion,3,LMIC,2004,large,NAM,2012,2006,school first
+upper_completion,3,LMIC,2004,large,THA,2007,2011,shift first
+upper_completion,3,LMIC,2007,counts,MMR,2012,2009,school first
+upper_completion,3,LMIC,2007,counts,SEN,2009,2016,shift first
+upper_completion,3,LMIC,2007,large,SEN,2016,2016,overlap
+upper_completion,3,low,2001,shares,UGA,2007,2007,overlap
+upper_completion,3,low,2001,counts,RWA,2003,2005,overlap
+upper_completion,3,low,2001,counts,SDN,2010,2003,school first
+upper_completion,3,low,2001,counts,TGO,2005,2009,shift first
+upper_completion,3,low,2004,shares,TGO,2006,2009,shift first
+upper_completion,3,low,2004,shares,UGA,2007,2007,overlap
+upper_completion,3,low,2004,counts,TGO,2005,2009,shift first
+upper_completion,3,middle,2001,shares,ECU,2004,2002,overlap
+upper_completion,3,middle,2001,shares,PAK,2009,2006,school first
+upper_completion,3,middle,2001,shares,ZMB,2004,2004,overlap
+upper_completion,3,middle,2001,counts,ARG,2004,2004,overlap
+upper_completion,3,middle,2001,counts,CMR,2006,2004,overlap
+upper_completion,3,middle,2001,counts,ECU,2005,2002,school first
+upper_completion,3,middle,2001,counts,LSO,2005,2003,overlap
+upper_completion,3,middle,2001,counts,ZMB,2007,2004,school first
+upper_completion,3,middle,2001,large,ARG,2002,2004,overlap
+upper_completion,3,middle,2001,large,CMR,2002,2004,overlap
+upper_completion,3,middle,2001,large,ECU,2004,2002,overlap
+upper_completion,3,middle,2001,large,LSO,2003,2003,overlap
+upper_completion,3,middle,2001,large,PHL,2002,2007,shift first
+upper_completion,3,middle,2001,large,ZMB,2006,2004,overlap
+upper_completion,3,middle,2004,shares,NAM,2009,2006,school first
+upper_completion,3,middle,2004,shares,PAK,2009,2006,school first
+upper_completion,3,middle,2004,shares,THA,2006,2011,shift first
+upper_completion,3,middle,2004,counts,BGD,2010,2007,school first
+upper_completion,3,middle,2004,counts,KHM,2005,2005,overlap
+upper_completion,3,middle,2004,counts,MMR,2012,2009,school first
+upper_completion,3,middle,2004,counts,NAM,2012,2006,school first
+upper_completion,3,middle,2004,counts,THA,2007,2011,shift first
+upper_completion,3,middle,2004,large,NAM,2012,2006,school first
+upper_completion,3,middle,2004,large,THA,2007,2011,shift first
+upper_completion,3,middle,2007,counts,MMR,2012,2009,school first
+upper_completion,3,middle,2007,counts,SEN,2009,2016,shift first
+upper_completion,3,middle,2007,large,SEN,2016,2016,overlap
+upper_completion,3,lower_middle,2001,shares,PAK,2009,2006,school first
+upper_completion,3,lower_middle,2001,shares,ZMB,2004,2004,overlap
+upper_completion,3,lower_middle,2001,counts,CMR,2006,2004,overlap
+upper_completion,3,lower_middle,2001,counts,LSO,2005,2003,overlap
+upper_completion,3,lower_middle,2001,counts,ZMB,2007,2004,school first
+upper_completion,3,lower_middle,2001,large,CMR,2002,2004,overlap
+upper_completion,3,lower_middle,2001,large,LSO,2003,2003,overlap
+upper_completion,3,lower_middle,2001,large,PHL,2002,2007,shift first
+upper_completion,3,lower_middle,2001,large,ZMB,2006,2004,overlap
+upper_completion,3,lower_middle,2004,shares,NAM,2009,2006,school first
+upper_completion,3,lower_middle,2004,shares,PAK,2009,2006,school first
+upper_completion,3,lower_middle,2004,counts,BGD,2010,2007,school first
+upper_completion,3,lower_middle,2004,counts,KHM,2005,2005,overlap
+upper_completion,3,lower_middle,2004,counts,MMR,2012,2009,school first
+upper_completion,3,lower_middle,2004,counts,NAM,2012,2006,school first
+upper_completion,3,lower_middle,2004,large,NAM,2012,2006,school first
+upper_completion,3,lower_middle,2007,counts,MMR,2012,2009,school first
+upper_completion,3,lower_middle,2007,counts,SEN,2009,2016,shift first
+upper_completion,3,lower_middle,2007,large,SEN,2016,2016,overlap
+upper_completion,3,upper_middle,2001,shares,ECU,2004,2002,overlap
+upper_completion,3,upper_middle,2001,counts,ARG,2004,2004,overlap
+upper_completion,3,upper_middle,2001,counts,ECU,2005,2002,school first
+upper_completion,3,upper_middle,2001,large,ARG,2002,2004,overlap
+upper_completion,3,upper_middle,2001,large,ECU,2004,2002,overlap
+upper_completion,3,upper_middle,2004,shares,THA,2006,2011,shift first
+upper_completion,3,upper_middle,2004,counts,THA,2007,2011,shift first
+upper_completion,3,upper_middle,2004,large,THA,2007,2011,shift first
+upper_completion,3,high,2001,shares,PAN,2002,2005,shift first
+upper_completion,3,high,2001,shares,QAT,2004,2005,overlap
+upper_completion,3,high,2001,counts,CYP,2002,2008,shift first
+upper_completion,3,high,2001,counts,PAN,2002,2005,shift first
+upper_completion,3,high,2001,counts,QAT,2007,2005,overlap
+upper_completion,3,high,2001,large,CYP,2009,2008,overlap
+upper_completion,3,high,2001,large,PAN,2004,2005,overlap
+upper_completion,3,high,2004,counts,QAT,2007,2005,overlap
+upper_completion,3,high,2004,large,CYP,2009,2008,overlap
+upper_completion,3,high,2007,shares,IRL,2011,2009,overlap
+upper_completion,3,high,2007,shares,LVA,2010,2010,overlap
+upper_completion,3,high,2007,counts,IRL,2015,2009,school first
+upper_completion,3,high,2007,counts,LVA,2010,2010,overlap
+upper_completion,3,high,2007,large,CYP,2009,2008,overlap
+lower_completion,3,all,2001,shares,BDI,2003,2003,overlap
+lower_completion,3,all,2001,shares,BEL,2005,2010,shift first
+lower_completion,3,all,2001,shares,CIV,2003,2005,overlap
+lower_completion,3,all,2001,shares,NER,2004,2010,shift first
+lower_completion,3,all,2001,shares,PAK,2009,2002,school first
+lower_completion,3,all,2001,shares,PAN,2002,2003,overlap
+lower_completion,3,all,2001,counts,BEL,2004,2010,shift first
+lower_completion,3,all,2001,counts,PAN,2002,2003,overlap
+lower_completion,3,all,2001,counts,PRY,2004,2002,overlap
+lower_completion,3,all,2001,counts,SDN,2010,2004,school first
+lower_completion,3,all,2001,counts,TJK,2002,2005,shift first
+lower_completion,3,all,2001,large,CIV,2007,2005,overlap
+lower_completion,3,all,2001,large,PAN,2004,2003,overlap
+lower_completion,3,all,2001,large,PHL,2002,2008,shift first
+lower_completion,3,all,2001,large,PRY,2002,2002,overlap
+lower_completion,3,all,2001,large,TZA,2003,2003,overlap
+lower_completion,3,all,2004,shares,BEL,2005,2010,shift first
+lower_completion,3,all,2004,shares,BWA,2011,2006,school first
+lower_completion,3,all,2004,counts,BWA,2006,2006,overlap
+lower_completion,3,all,2004,counts,GHA,2005,2007,overlap
+lower_completion,3,all,2004,counts,TJK,2009,2005,school first
+lower_completion,3,all,2004,large,CIV,2007,2005,overlap
+lower_completion,3,all,2007,shares,FJI,2015,2012,school first
+lower_completion,3,all,2007,shares,MEX,2009,2010,overlap
+lower_completion,3,all,2007,shares,NER,2015,2010,school first
+lower_completion,3,all,2007,shares,VUT,2010,2015,shift first
+lower_completion,3,all,2007,counts,FJI,2011,2012,overlap
+lower_completion,3,all,2007,counts,VUT,2010,2015,shift first
+lower_completion,3,all,2007,large,VUT,2010,2015,shift first
+lower_completion,3,LMIC,2001,shares,BDI,2003,2003,overlap
+lower_completion,3,LMIC,2001,shares,CIV,2003,2005,overlap
+lower_completion,3,LMIC,2001,shares,NER,2004,2010,shift first
+lower_completion,3,LMIC,2001,shares,PAK,2009,2002,school first
+lower_completion,3,LMIC,2001,counts,PRY,2004,2002,overlap
+lower_completion,3,LMIC,2001,counts,SDN,2010,2004,school first
+lower_completion,3,LMIC,2001,counts,TJK,2002,2005,shift first
+lower_completion,3,LMIC,2001,large,CIV,2007,2005,overlap
+lower_completion,3,LMIC,2001,large,PHL,2002,2008,shift first
+lower_completion,3,LMIC,2001,large,PRY,2002,2002,overlap
+lower_completion,3,LMIC,2001,large,TZA,2003,2003,overlap
+lower_completion,3,LMIC,2004,shares,BWA,2011,2006,school first
+lower_completion,3,LMIC,2004,counts,BWA,2006,2006,overlap
+lower_completion,3,LMIC,2004,counts,GHA,2005,2007,overlap
+lower_completion,3,LMIC,2004,counts,TJK,2009,2005,school first
+lower_completion,3,LMIC,2004,large,CIV,2007,2005,overlap
+lower_completion,3,LMIC,2007,shares,FJI,2015,2012,school first
+lower_completion,3,LMIC,2007,shares,MEX,2009,2010,overlap
+lower_completion,3,LMIC,2007,shares,NER,2015,2010,school first
+lower_completion,3,LMIC,2007,shares,VUT,2010,2015,shift first
+lower_completion,3,LMIC,2007,counts,FJI,2011,2012,overlap
+lower_completion,3,LMIC,2007,counts,VUT,2010,2015,shift first
+lower_completion,3,LMIC,2007,large,VUT,2010,2015,shift first
+lower_completion,3,low,2001,shares,BDI,2003,2003,overlap
+lower_completion,3,low,2001,shares,NER,2004,2010,shift first
+lower_completion,3,low,2001,counts,SDN,2010,2004,school first
+lower_completion,3,low,2007,shares,NER,2015,2010,school first
+lower_completion,3,middle,2001,shares,CIV,2003,2005,overlap
+lower_completion,3,middle,2001,shares,PAK,2009,2002,school first
+lower_completion,3,middle,2001,counts,PRY,2004,2002,overlap
+lower_completion,3,middle,2001,counts,TJK,2002,2005,shift first
+lower_completion,3,middle,2001,large,CIV,2007,2005,overlap
+lower_completion,3,middle,2001,large,PHL,2002,2008,shift first
+lower_completion,3,middle,2001,large,PRY,2002,2002,overlap
+lower_completion,3,middle,2001,large,TZA,2003,2003,overlap
+lower_completion,3,middle,2004,shares,BWA,2011,2006,school first
+lower_completion,3,middle,2004,counts,BWA,2006,2006,overlap
+lower_completion,3,middle,2004,counts,GHA,2005,2007,overlap
+lower_completion,3,middle,2004,counts,TJK,2009,2005,school first
+lower_completion,3,middle,2004,large,CIV,2007,2005,overlap
+lower_completion,3,middle,2007,shares,FJI,2015,2012,school first
+lower_completion,3,middle,2007,shares,MEX,2009,2010,overlap
+lower_completion,3,middle,2007,shares,VUT,2010,2015,shift first
+lower_completion,3,middle,2007,counts,FJI,2011,2012,overlap
+lower_completion,3,middle,2007,counts,VUT,2010,2015,shift first
+lower_completion,3,middle,2007,large,VUT,2010,2015,shift first
+lower_completion,3,lower_middle,2001,shares,CIV,2003,2005,overlap
+lower_completion,3,lower_middle,2001,shares,PAK,2009,2002,school first
+lower_completion,3,lower_middle,2001,counts,TJK,2002,2005,shift first
+lower_completion,3,lower_middle,2001,large,CIV,2007,2005,overlap
+lower_completion,3,lower_middle,2001,large,PHL,2002,2008,shift first
+lower_completion,3,lower_middle,2001,large,TZA,2003,2003,overlap
+lower_completion,3,lower_middle,2004,counts,GHA,2005,2007,overlap
+lower_completion,3,lower_middle,2004,counts,TJK,2009,2005,school first
+lower_completion,3,lower_middle,2004,large,CIV,2007,2005,overlap
+lower_completion,3,lower_middle,2007,shares,VUT,2010,2015,shift first
+lower_completion,3,lower_middle,2007,counts,VUT,2010,2015,shift first
+lower_completion,3,lower_middle,2007,large,VUT,2010,2015,shift first
+lower_completion,3,upper_middle,2001,counts,PRY,2004,2002,overlap
+lower_completion,3,upper_middle,2001,large,PRY,2002,2002,overlap
+lower_completion,3,upper_middle,2004,shares,BWA,2011,2006,school first
+lower_completion,3,upper_middle,2004,counts,BWA,2006,2006,overlap
+lower_completion,3,upper_middle,2007,shares,FJI,2015,2012,school first
+lower_completion,3,upper_middle,2007,shares,MEX,2009,2010,overlap
+lower_completion,3,upper_middle,2007,counts,FJI,2011,2012,overlap
+lower_completion,3,high,2001,shares,BEL,2005,2010,shift first
+lower_completion,3,high,2001,shares,PAN,2002,2003,overlap
+lower_completion,3,high,2001,counts,BEL,2004,2010,shift first
+lower_completion,3,high,2001,counts,PAN,2002,2003,overlap
+lower_completion,3,high,2001,large,PAN,2004,2003,overlap
+lower_completion,3,high,2004,shares,BEL,2005,2010,shift first
+primary_completion,3,all,2001,shares,LBR,2002,2003,overlap
+primary_completion,3,all,2001,shares,PNG,2003,2007,shift first
+primary_completion,3,all,2001,counts,BWA,2006,2004,overlap
+primary_completion,3,all,2001,counts,LBR,2010,2003,school first
+primary_completion,3,all,2001,counts,MRT,2003,2005,overlap
+primary_completion,3,all,2001,large,MRT,2003,2005,overlap
+primary_completion,3,all,2001,large,PHL,2002,2010,shift first
+primary_completion,3,all,2001,large,TZA,2003,2002,overlap
+primary_completion,3,all,2004,counts,ECU,2005,2009,shift first
+primary_completion,3,all,2004,counts,PHL,2012,2010,overlap
+primary_completion,3,all,2004,large,PHL,2005,2010,shift first
+primary_completion,3,all,2007,counts,PHL,2012,2010,overlap
+primary_completion,3,all,2007,large,ECU,2011,2009,overlap
+primary_completion,3,all,2007,large,PER,2009,2013,shift first
+primary_completion,3,LMIC,2001,shares,LBR,2002,2003,overlap
+primary_completion,3,LMIC,2001,shares,PNG,2003,2007,shift first
+primary_completion,3,LMIC,2001,counts,BWA,2006,2004,overlap
+primary_completion,3,LMIC,2001,counts,LBR,2010,2003,school first
+primary_completion,3,LMIC,2001,counts,MRT,2003,2005,overlap
+primary_completion,3,LMIC,2001,large,MRT,2003,2005,overlap
+primary_completion,3,LMIC,2001,large,PHL,2002,2010,shift first
+primary_completion,3,LMIC,2001,large,TZA,2003,2002,overlap
+primary_completion,3,LMIC,2004,counts,ECU,2005,2009,shift first
+primary_completion,3,LMIC,2004,counts,PHL,2012,2010,overlap
+primary_completion,3,LMIC,2004,large,PHL,2005,2010,shift first
+primary_completion,3,LMIC,2007,counts,PHL,2012,2010,overlap
+primary_completion,3,LMIC,2007,large,ECU,2011,2009,overlap
+primary_completion,3,LMIC,2007,large,PER,2009,2013,shift first
+primary_completion,3,low,2001,shares,LBR,2002,2003,overlap
+primary_completion,3,low,2001,counts,LBR,2010,2003,school first
+primary_completion,3,middle,2001,shares,PNG,2003,2007,shift first
+primary_completion,3,middle,2001,counts,BWA,2006,2004,overlap
+primary_completion,3,middle,2001,counts,MRT,2003,2005,overlap
+primary_completion,3,middle,2001,large,MRT,2003,2005,overlap
+primary_completion,3,middle,2001,large,PHL,2002,2010,shift first
+primary_completion,3,middle,2001,large,TZA,2003,2002,overlap
+primary_completion,3,middle,2004,counts,ECU,2005,2009,shift first
+primary_completion,3,middle,2004,counts,PHL,2012,2010,overlap
+primary_completion,3,middle,2004,large,PHL,2005,2010,shift first
+primary_completion,3,middle,2007,counts,PHL,2012,2010,overlap
+primary_completion,3,middle,2007,large,ECU,2011,2009,overlap
+primary_completion,3,middle,2007,large,PER,2009,2013,shift first
+primary_completion,3,lower_middle,2001,shares,PNG,2003,2007,shift first
+primary_completion,3,lower_middle,2001,counts,MRT,2003,2005,overlap
+primary_completion,3,lower_middle,2001,large,MRT,2003,2005,overlap
+primary_completion,3,lower_middle,2001,large,PHL,2002,2010,shift first
+primary_completion,3,lower_middle,2001,large,TZA,2003,2002,overlap
+primary_completion,3,lower_middle,2004,counts,PHL,2012,2010,overlap
+primary_completion,3,lower_middle,2004,large,PHL,2005,2010,shift first
+primary_completion,3,lower_middle,2007,counts,PHL,2012,2010,overlap
+primary_completion,3,upper_middle,2001,counts,BWA,2006,2004,overlap
+primary_completion,3,upper_middle,2004,counts,ECU,2005,2009,shift first
+primary_completion,3,upper_middle,2007,large,ECU,2011,2009,overlap
+primary_completion,3,upper_middle,2007,large,PER,2009,2013,shift first
+tertiary_gross,3,all,2001,counts,BRN,2010,2009,overlap
+tertiary_gross,3,all,2001,counts,BWA,2006,2005,overlap
+tertiary_gross,3,all,2001,counts,LAO,2008,2002,school first
+tertiary_gross,3,all,2001,counts,MAR,2004,2008,shift first
+tertiary_gross,3,all,2001,counts,MYS,2008,2005,school first
+tertiary_gross,3,all,2001,large,MAR,2003,2008,shift first
+tertiary_gross,3,all,2004,shares,MYS,2005,2005,overlap
+tertiary_gross,3,all,2004,counts,BRN,2010,2009,overlap
+tertiary_gross,3,all,2004,counts,EGY,2007,2011,shift first
+tertiary_gross,3,all,2004,counts,MYS,2008,2005,school first
+tertiary_gross,3,all,2004,counts,SAU,2013,2007,school first
+tertiary_gross,3,all,2004,large,EGY,2007,2011,shift first
+tertiary_gross,3,all,2004,large,GEO,2005,2009,shift first
+tertiary_gross,3,all,2004,large,IND,2008,2005,school first
+tertiary_gross,3,all,2004,large,KGZ,2013,2005,school first
+tertiary_gross,3,all,2007,shares,BRN,2014,2009,school first
+tertiary_gross,3,all,2007,shares,URY,2008,2009,overlap
+tertiary_gross,3,all,2007,counts,BRN,2010,2009,overlap
+tertiary_gross,3,all,2007,counts,LBN,2008,2008,overlap
+tertiary_gross,3,all,2007,counts,SRB,2010,2009,overlap
+tertiary_gross,3,all,2007,counts,URY,2008,2009,overlap
+tertiary_gross,3,all,2007,large,KGZ,2013,2010,school first
+tertiary_gross,3,all,2007,large,URY,2009,2009,overlap
+tertiary_gross,3,LMIC,2001,counts,BWA,2006,2005,overlap
+tertiary_gross,3,LMIC,2001,counts,LAO,2008,2002,school first
+tertiary_gross,3,LMIC,2001,counts,MAR,2004,2008,shift first
+tertiary_gross,3,LMIC,2001,counts,MYS,2008,2005,school first
+tertiary_gross,3,LMIC,2001,large,MAR,2003,2008,shift first
+tertiary_gross,3,LMIC,2004,shares,MYS,2005,2005,overlap
+tertiary_gross,3,LMIC,2004,counts,EGY,2007,2011,shift first
+tertiary_gross,3,LMIC,2004,counts,MYS,2008,2005,school first
+tertiary_gross,3,LMIC,2004,large,EGY,2007,2011,shift first
+tertiary_gross,3,LMIC,2004,large,GEO,2005,2009,shift first
+tertiary_gross,3,LMIC,2004,large,IND,2008,2005,school first
+tertiary_gross,3,LMIC,2004,large,KGZ,2013,2005,school first
+tertiary_gross,3,LMIC,2007,counts,LBN,2008,2008,overlap
+tertiary_gross,3,LMIC,2007,counts,SRB,2010,2009,overlap
+tertiary_gross,3,LMIC,2007,large,KGZ,2013,2010,school first
+tertiary_gross,3,middle,2001,counts,BWA,2006,2005,overlap
+tertiary_gross,3,middle,2001,counts,LAO,2008,2002,school first
+tertiary_gross,3,middle,2001,counts,MAR,2004,2008,shift first
+tertiary_gross,3,middle,2001,counts,MYS,2008,2005,school first
+tertiary_gross,3,middle,2001,large,MAR,2003,2008,shift first
+tertiary_gross,3,middle,2004,shares,MYS,2005,2005,overlap
+tertiary_gross,3,middle,2004,counts,EGY,2007,2011,shift first
+tertiary_gross,3,middle,2004,counts,MYS,2008,2005,school first
+tertiary_gross,3,middle,2004,large,EGY,2007,2011,shift first
+tertiary_gross,3,middle,2004,large,GEO,2005,2009,shift first
+tertiary_gross,3,middle,2004,large,IND,2008,2005,school first
+tertiary_gross,3,middle,2004,large,KGZ,2013,2005,school first
+tertiary_gross,3,middle,2007,counts,LBN,2008,2008,overlap
+tertiary_gross,3,middle,2007,counts,SRB,2010,2009,overlap
+tertiary_gross,3,middle,2007,large,KGZ,2013,2010,school first
+tertiary_gross,3,lower_middle,2001,counts,LAO,2008,2002,school first
+tertiary_gross,3,lower_middle,2001,counts,MAR,2004,2008,shift first
+tertiary_gross,3,lower_middle,2001,large,MAR,2003,2008,shift first
+tertiary_gross,3,lower_middle,2004,counts,EGY,2007,2011,shift first
+tertiary_gross,3,lower_middle,2004,large,EGY,2007,2011,shift first
+tertiary_gross,3,lower_middle,2004,large,IND,2008,2005,school first
+tertiary_gross,3,lower_middle,2004,large,KGZ,2013,2005,school first
+tertiary_gross,3,lower_middle,2007,counts,LBN,2008,2008,overlap
+tertiary_gross,3,lower_middle,2007,large,KGZ,2013,2010,school first
+tertiary_gross,3,upper_middle,2001,counts,BWA,2006,2005,overlap
+tertiary_gross,3,upper_middle,2001,counts,MYS,2008,2005,school first
+tertiary_gross,3,upper_middle,2004,shares,MYS,2005,2005,overlap
+tertiary_gross,3,upper_middle,2004,counts,MYS,2008,2005,school first
+tertiary_gross,3,upper_middle,2004,large,GEO,2005,2009,shift first
+tertiary_gross,3,upper_middle,2007,counts,SRB,2010,2009,overlap
+tertiary_gross,3,high,2001,counts,BRN,2010,2009,overlap
+tertiary_gross,3,high,2004,counts,BRN,2010,2009,overlap
+tertiary_gross,3,high,2004,counts,SAU,2013,2007,school first
+tertiary_gross,3,high,2007,shares,BRN,2014,2009,school first
+tertiary_gross,3,high,2007,shares,URY,2008,2009,overlap
+tertiary_gross,3,high,2007,counts,BRN,2010,2009,overlap
+tertiary_gross,3,high,2007,counts,URY,2008,2009,overlap
+tertiary_gross,3,high,2007,large,URY,2009,2009,overlap
+upper_gross,3,all,2001,shares,PER,2002,2005,shift first
+upper_gross,3,all,2001,counts,ARG,2004,2008,shift first
+upper_gross,3,all,2001,counts,PER,2004,2005,overlap
+upper_gross,3,all,2001,large,ARG,2002,2008,shift first
+upper_gross,3,all,2001,large,PER,2003,2005,overlap
+upper_gross,3,all,2004,shares,BOL,2005,2007,overlap
+upper_gross,3,all,2004,shares,MYS,2005,2009,shift first
+upper_gross,3,all,2004,shares,SLV,2005,2010,shift first
+upper_gross,3,all,2004,shares,URY,2008,2007,overlap
+upper_gross,3,all,2004,counts,BOL,2005,2007,overlap
+upper_gross,3,all,2004,counts,ISL,2005,2007,overlap
+upper_gross,3,all,2004,counts,MYS,2008,2009,overlap
+upper_gross,3,all,2004,counts,SRB,2005,2005,overlap
+upper_gross,3,all,2004,large,BOL,2005,2007,overlap
+upper_gross,3,all,2004,large,SLV,2005,2010,shift first
+upper_gross,3,all,2004,large,URY,2009,2007,overlap
+upper_gross,3,all,2007,shares,BLZ,2011,2009,overlap
+upper_gross,3,all,2007,shares,SLV,2011,2010,overlap
+upper_gross,3,all,2007,counts,MYS,2008,2009,overlap
+upper_gross,3,all,2007,counts,SLV,2011,2010,overlap
+upper_gross,3,all,2007,large,SLV,2011,2010,overlap
+upper_gross,3,LMIC,2001,shares,PER,2002,2005,shift first
+upper_gross,3,LMIC,2001,counts,ARG,2004,2008,shift first
+upper_gross,3,LMIC,2001,counts,PER,2004,2005,overlap
+upper_gross,3,LMIC,2001,large,ARG,2002,2008,shift first
+upper_gross,3,LMIC,2001,large,PER,2003,2005,overlap
+upper_gross,3,LMIC,2004,shares,BOL,2005,2007,overlap
+upper_gross,3,LMIC,2004,shares,MYS,2005,2009,shift first
+upper_gross,3,LMIC,2004,shares,SLV,2005,2010,shift first
+upper_gross,3,LMIC,2004,counts,BOL,2005,2007,overlap
+upper_gross,3,LMIC,2004,counts,MYS,2008,2009,overlap
+upper_gross,3,LMIC,2004,counts,SRB,2005,2005,overlap
+upper_gross,3,LMIC,2004,large,BOL,2005,2007,overlap
+upper_gross,3,LMIC,2004,large,SLV,2005,2010,shift first
+upper_gross,3,LMIC,2007,shares,BLZ,2011,2009,overlap
+upper_gross,3,LMIC,2007,shares,SLV,2011,2010,overlap
+upper_gross,3,LMIC,2007,counts,MYS,2008,2009,overlap
+upper_gross,3,LMIC,2007,counts,SLV,2011,2010,overlap
+upper_gross,3,LMIC,2007,large,SLV,2011,2010,overlap
+upper_gross,3,middle,2001,shares,PER,2002,2005,shift first
+upper_gross,3,middle,2001,counts,ARG,2004,2008,shift first
+upper_gross,3,middle,2001,counts,PER,2004,2005,overlap
+upper_gross,3,middle,2001,large,ARG,2002,2008,shift first
+upper_gross,3,middle,2001,large,PER,2003,2005,overlap
+upper_gross,3,middle,2004,shares,BOL,2005,2007,overlap
+upper_gross,3,middle,2004,shares,MYS,2005,2009,shift first
+upper_gross,3,middle,2004,shares,SLV,2005,2010,shift first
+upper_gross,3,middle,2004,counts,BOL,2005,2007,overlap
+upper_gross,3,middle,2004,counts,MYS,2008,2009,overlap
+upper_gross,3,middle,2004,counts,SRB,2005,2005,overlap
+upper_gross,3,middle,2004,large,BOL,2005,2007,overlap
+upper_gross,3,middle,2004,large,SLV,2005,2010,shift first
+upper_gross,3,middle,2007,shares,BLZ,2011,2009,overlap
+upper_gross,3,middle,2007,shares,SLV,2011,2010,overlap
+upper_gross,3,middle,2007,counts,MYS,2008,2009,overlap
+upper_gross,3,middle,2007,counts,SLV,2011,2010,overlap
+upper_gross,3,middle,2007,large,SLV,2011,2010,overlap
+upper_gross,3,lower_middle,2004,shares,BOL,2005,2007,overlap
+upper_gross,3,lower_middle,2004,counts,BOL,2005,2007,overlap
+upper_gross,3,lower_middle,2004,large,BOL,2005,2007,overlap
+upper_gross,3,upper_middle,2001,shares,PER,2002,2005,shift first
+upper_gross,3,upper_middle,2001,counts,ARG,2004,2008,shift first
+upper_gross,3,upper_middle,2001,counts,PER,2004,2005,overlap
+upper_gross,3,upper_middle,2001,large,ARG,2002,2008,shift first
+upper_gross,3,upper_middle,2001,large,PER,2003,2005,overlap
+upper_gross,3,upper_middle,2004,shares,MYS,2005,2009,shift first
+upper_gross,3,upper_middle,2004,shares,SLV,2005,2010,shift first
+upper_gross,3,upper_middle,2004,counts,MYS,2008,2009,overlap
+upper_gross,3,upper_middle,2004,counts,SRB,2005,2005,overlap
+upper_gross,3,upper_middle,2004,large,SLV,2005,2010,shift first
+upper_gross,3,upper_middle,2007,shares,BLZ,2011,2009,overlap
+upper_gross,3,upper_middle,2007,shares,SLV,2011,2010,overlap
+upper_gross,3,upper_middle,2007,counts,MYS,2008,2009,overlap
+upper_gross,3,upper_middle,2007,counts,SLV,2011,2010,overlap
+upper_gross,3,upper_middle,2007,large,SLV,2011,2010,overlap
+upper_gross,3,high,2004,shares,URY,2008,2007,overlap
+upper_gross,3,high,2004,counts,ISL,2005,2007,overlap
+upper_gross,3,high,2004,large,URY,2009,2007,overlap
+lower_gross,3,all,2001,shares,PER,2002,2003,overlap
+lower_gross,3,all,2001,counts,ARG,2004,2006,overlap
+lower_gross,3,all,2001,counts,PER,2004,2003,overlap
+lower_gross,3,all,2001,large,ARG,2002,2006,shift first
+lower_gross,3,all,2001,large,PER,2003,2003,overlap
+lower_gross,3,all,2004,shares,BOL,2005,2010,shift first
+lower_gross,3,all,2004,shares,LKA,2006,2008,overlap
+lower_gross,3,all,2004,shares,MYS,2005,2007,overlap
+lower_gross,3,all,2004,shares,NAM,2009,2006,school first
+lower_gross,3,all,2004,shares,SLV,2005,2007,overlap
+lower_gross,3,all,2004,shares,URY,2008,2010,overlap
+lower_gross,3,all,2004,counts,BOL,2005,2010,shift first
+lower_gross,3,all,2004,counts,LKA,2006,2008,overlap
+lower_gross,3,all,2004,counts,MYS,2008,2007,overlap
+lower_gross,3,all,2004,counts,NAM,2012,2006,school first
+lower_gross,3,all,2004,counts,SDN,2010,2006,school first
+lower_gross,3,all,2004,large,BOL,2005,2010,shift first
+lower_gross,3,all,2004,large,KGZ,2013,2007,school first
+lower_gross,3,all,2004,large,LKA,2007,2008,overlap
+lower_gross,3,all,2004,large,NAM,2012,2006,school first
+lower_gross,3,all,2004,large,SLV,2005,2007,overlap
+lower_gross,3,all,2004,large,URY,2009,2010,overlap
+lower_gross,3,all,2007,shares,AZE,2009,2014,shift first
+lower_gross,3,all,2007,shares,BLZ,2011,2009,overlap
+lower_gross,3,all,2007,shares,HKG,2011,2009,overlap
+lower_gross,3,all,2007,shares,URY,2008,2010,overlap
+lower_gross,3,all,2007,counts,HKG,2008,2009,overlap
+lower_gross,3,all,2007,counts,IDN,2008,2008,overlap
+lower_gross,3,all,2007,counts,KHM,2009,2014,shift first
+lower_gross,3,all,2007,counts,URY,2008,2010,overlap
+lower_gross,3,all,2007,counts,VNM,2012,2014,overlap
+lower_gross,3,all,2007,large,AZE,2010,2014,shift first
+lower_gross,3,all,2007,large,GMB,2015,2008,school first
+lower_gross,3,all,2007,large,URY,2009,2010,overlap
+lower_gross,3,all,2007,large,VNM,2010,2014,shift first
+lower_gross,3,LMIC,2001,shares,PER,2002,2003,overlap
+lower_gross,3,LMIC,2001,counts,ARG,2004,2006,overlap
+lower_gross,3,LMIC,2001,counts,PER,2004,2003,overlap
+lower_gross,3,LMIC,2001,large,ARG,2002,2006,shift first
+lower_gross,3,LMIC,2001,large,PER,2003,2003,overlap
+lower_gross,3,LMIC,2004,shares,BOL,2005,2010,shift first
+lower_gross,3,LMIC,2004,shares,LKA,2006,2008,overlap
+lower_gross,3,LMIC,2004,shares,MYS,2005,2007,overlap
+lower_gross,3,LMIC,2004,shares,NAM,2009,2006,school first
+lower_gross,3,LMIC,2004,shares,SLV,2005,2007,overlap
+lower_gross,3,LMIC,2004,counts,BOL,2005,2010,shift first
+lower_gross,3,LMIC,2004,counts,LKA,2006,2008,overlap
+lower_gross,3,LMIC,2004,counts,MYS,2008,2007,overlap
+lower_gross,3,LMIC,2004,counts,NAM,2012,2006,school first
+lower_gross,3,LMIC,2004,counts,SDN,2010,2006,school first
+lower_gross,3,LMIC,2004,large,BOL,2005,2010,shift first
+lower_gross,3,LMIC,2004,large,KGZ,2013,2007,school first
+lower_gross,3,LMIC,2004,large,LKA,2007,2008,overlap
+lower_gross,3,LMIC,2004,large,NAM,2012,2006,school first
+lower_gross,3,LMIC,2004,large,SLV,2005,2007,overlap
+lower_gross,3,LMIC,2007,shares,AZE,2009,2014,shift first
+lower_gross,3,LMIC,2007,shares,BLZ,2011,2009,overlap
+lower_gross,3,LMIC,2007,counts,IDN,2008,2008,overlap
+lower_gross,3,LMIC,2007,counts,KHM,2009,2014,shift first
+lower_gross,3,LMIC,2007,counts,VNM,2012,2014,overlap
+lower_gross,3,LMIC,2007,large,AZE,2010,2014,shift first
+lower_gross,3,LMIC,2007,large,GMB,2015,2008,school first
+lower_gross,3,LMIC,2007,large,VNM,2010,2014,shift first
+lower_gross,3,low,2004,counts,SDN,2010,2006,school first
+lower_gross,3,low,2007,large,GMB,2015,2008,school first
+lower_gross,3,middle,2001,shares,PER,2002,2003,overlap
+lower_gross,3,middle,2001,counts,ARG,2004,2006,overlap
+lower_gross,3,middle,2001,counts,PER,2004,2003,overlap
+lower_gross,3,middle,2001,large,ARG,2002,2006,shift first
+lower_gross,3,middle,2001,large,PER,2003,2003,overlap
+lower_gross,3,middle,2004,shares,BOL,2005,2010,shift first
+lower_gross,3,middle,2004,shares,LKA,2006,2008,overlap
+lower_gross,3,middle,2004,shares,MYS,2005,2007,overlap
+lower_gross,3,middle,2004,shares,NAM,2009,2006,school first
+lower_gross,3,middle,2004,shares,SLV,2005,2007,overlap
+lower_gross,3,middle,2004,counts,BOL,2005,2010,shift first
+lower_gross,3,middle,2004,counts,LKA,2006,2008,overlap
+lower_gross,3,middle,2004,counts,MYS,2008,2007,overlap
+lower_gross,3,middle,2004,counts,NAM,2012,2006,school first
+lower_gross,3,middle,2004,large,BOL,2005,2010,shift first
+lower_gross,3,middle,2004,large,KGZ,2013,2007,school first
+lower_gross,3,middle,2004,large,LKA,2007,2008,overlap
+lower_gross,3,middle,2004,large,NAM,2012,2006,school first
+lower_gross,3,middle,2004,large,SLV,2005,2007,overlap
+lower_gross,3,middle,2007,shares,AZE,2009,2014,shift first
+lower_gross,3,middle,2007,shares,BLZ,2011,2009,overlap
+lower_gross,3,middle,2007,counts,IDN,2008,2008,overlap
+lower_gross,3,middle,2007,counts,KHM,2009,2014,shift first
+lower_gross,3,middle,2007,counts,VNM,2012,2014,overlap
+lower_gross,3,middle,2007,large,AZE,2010,2014,shift first
+lower_gross,3,middle,2007,large,VNM,2010,2014,shift first
+lower_gross,3,lower_middle,2004,shares,BOL,2005,2010,shift first
+lower_gross,3,lower_middle,2004,shares,LKA,2006,2008,overlap
+lower_gross,3,lower_middle,2004,shares,NAM,2009,2006,school first
+lower_gross,3,lower_middle,2004,counts,BOL,2005,2010,shift first
+lower_gross,3,lower_middle,2004,counts,LKA,2006,2008,overlap
+lower_gross,3,lower_middle,2004,counts,NAM,2012,2006,school first
+lower_gross,3,lower_middle,2004,large,BOL,2005,2010,shift first
+lower_gross,3,lower_middle,2004,large,KGZ,2013,2007,school first
+lower_gross,3,lower_middle,2004,large,LKA,2007,2008,overlap
+lower_gross,3,lower_middle,2004,large,NAM,2012,2006,school first
+lower_gross,3,lower_middle,2007,counts,KHM,2009,2014,shift first
+lower_gross,3,lower_middle,2007,counts,VNM,2012,2014,overlap
+lower_gross,3,lower_middle,2007,large,VNM,2010,2014,shift first
+lower_gross,3,upper_middle,2001,shares,PER,2002,2003,overlap
+lower_gross,3,upper_middle,2001,counts,ARG,2004,2006,overlap
+lower_gross,3,upper_middle,2001,counts,PER,2004,2003,overlap
+lower_gross,3,upper_middle,2001,large,ARG,2002,2006,shift first
+lower_gross,3,upper_middle,2001,large,PER,2003,2003,overlap
+lower_gross,3,upper_middle,2004,shares,MYS,2005,2007,overlap
+lower_gross,3,upper_middle,2004,shares,SLV,2005,2007,overlap
+lower_gross,3,upper_middle,2004,counts,MYS,2008,2007,overlap
+lower_gross,3,upper_middle,2004,large,SLV,2005,2007,overlap
+lower_gross,3,upper_middle,2007,shares,AZE,2009,2014,shift first
+lower_gross,3,upper_middle,2007,shares,BLZ,2011,2009,overlap
+lower_gross,3,upper_middle,2007,counts,IDN,2008,2008,overlap
+lower_gross,3,upper_middle,2007,large,AZE,2010,2014,shift first
+lower_gross,3,high,2004,shares,URY,2008,2010,overlap
+lower_gross,3,high,2004,large,URY,2009,2010,overlap
+lower_gross,3,high,2007,shares,HKG,2011,2009,overlap
+lower_gross,3,high,2007,shares,URY,2008,2010,overlap
+lower_gross,3,high,2007,counts,HKG,2008,2009,overlap
+lower_gross,3,high,2007,counts,URY,2008,2010,overlap
+lower_gross,3,high,2007,large,URY,2009,2010,overlap
+primary_gross,3,all,2001,shares,IDN,2002,2006,shift first
+primary_gross,3,all,2001,counts,ARG,2004,2005,overlap
+primary_gross,3,all,2001,counts,IDN,2003,2006,shift first
+primary_gross,3,all,2001,counts,MYS,2008,2002,school first
+primary_gross,3,all,2001,counts,TGO,2005,2006,overlap
+primary_gross,3,all,2001,large,ARG,2002,2005,shift first
+primary_gross,3,all,2001,large,IDN,2003,2006,shift first
+primary_gross,3,all,2004,shares,LKA,2006,2007,overlap
+primary_gross,3,all,2004,shares,TGO,2006,2006,overlap
+primary_gross,3,all,2004,counts,AFG,2007,2005,overlap
+primary_gross,3,all,2004,counts,IDN,2008,2006,overlap
+primary_gross,3,all,2004,counts,LKA,2006,2007,overlap
+primary_gross,3,all,2004,counts,PSE,2005,2009,shift first
+primary_gross,3,all,2004,counts,SRB,2005,2010,shift first
+primary_gross,3,all,2004,counts,TGO,2005,2006,overlap
+primary_gross,3,all,2004,large,AZE,2010,2010,overlap
+primary_gross,3,all,2004,large,LKA,2007,2007,overlap
+primary_gross,3,all,2004,large,PSE,2005,2009,shift first
+primary_gross,3,all,2007,shares,AZE,2009,2010,overlap
+primary_gross,3,all,2007,shares,DOM,2008,2012,shift first
+primary_gross,3,all,2007,shares,NAM,2009,2009,overlap
+primary_gross,3,all,2007,counts,DOM,2009,2012,shift first
+primary_gross,3,all,2007,counts,IDN,2008,2008,overlap
+primary_gross,3,all,2007,counts,NAM,2012,2009,school first
+primary_gross,3,all,2007,counts,SRB,2010,2010,overlap
+primary_gross,3,all,2007,counts,UKR,2010,2016,shift first
+primary_gross,3,all,2007,counts,VNM,2012,2013,overlap
+primary_gross,3,all,2007,large,AZE,2010,2010,overlap
+primary_gross,3,all,2007,large,DOM,2009,2012,shift first
+primary_gross,3,all,2007,large,NAM,2012,2009,school first
+primary_gross,3,all,2007,large,PER,2009,2016,shift first
+primary_gross,3,all,2007,large,VNM,2010,2013,shift first
+primary_gross,3,LMIC,2001,shares,IDN,2002,2006,shift first
+primary_gross,3,LMIC,2001,counts,ARG,2004,2005,overlap
+primary_gross,3,LMIC,2001,counts,IDN,2003,2006,shift first
+primary_gross,3,LMIC,2001,counts,MYS,2008,2002,school first
+primary_gross,3,LMIC,2001,counts,TGO,2005,2006,overlap
+primary_gross,3,LMIC,2001,large,ARG,2002,2005,shift first
+primary_gross,3,LMIC,2001,large,IDN,2003,2006,shift first
+primary_gross,3,LMIC,2004,shares,LKA,2006,2007,overlap
+primary_gross,3,LMIC,2004,shares,TGO,2006,2006,overlap
+primary_gross,3,LMIC,2004,counts,AFG,2007,2005,overlap
+primary_gross,3,LMIC,2004,counts,IDN,2008,2006,overlap
+primary_gross,3,LMIC,2004,counts,LKA,2006,2007,overlap
+primary_gross,3,LMIC,2004,counts,PSE,2005,2009,shift first
+primary_gross,3,LMIC,2004,counts,SRB,2005,2010,shift first
+primary_gross,3,LMIC,2004,counts,TGO,2005,2006,overlap
+primary_gross,3,LMIC,2004,large,AZE,2010,2010,overlap
+primary_gross,3,LMIC,2004,large,LKA,2007,2007,overlap
+primary_gross,3,LMIC,2004,large,PSE,2005,2009,shift first
+primary_gross,3,LMIC,2007,shares,AZE,2009,2010,overlap
+primary_gross,3,LMIC,2007,shares,DOM,2008,2012,shift first
+primary_gross,3,LMIC,2007,shares,NAM,2009,2009,overlap
+primary_gross,3,LMIC,2007,counts,DOM,2009,2012,shift first
+primary_gross,3,LMIC,2007,counts,IDN,2008,2008,overlap
+primary_gross,3,LMIC,2007,counts,NAM,2012,2009,school first
+primary_gross,3,LMIC,2007,counts,SRB,2010,2010,overlap
+primary_gross,3,LMIC,2007,counts,UKR,2010,2016,shift first
+primary_gross,3,LMIC,2007,counts,VNM,2012,2013,overlap
+primary_gross,3,LMIC,2007,large,AZE,2010,2010,overlap
+primary_gross,3,LMIC,2007,large,DOM,2009,2012,shift first
+primary_gross,3,LMIC,2007,large,NAM,2012,2009,school first
+primary_gross,3,LMIC,2007,large,PER,2009,2016,shift first
+primary_gross,3,LMIC,2007,large,VNM,2010,2013,shift first
+primary_gross,3,low,2001,counts,TGO,2005,2006,overlap
+primary_gross,3,low,2004,shares,TGO,2006,2006,overlap
+primary_gross,3,low,2004,counts,AFG,2007,2005,overlap
+primary_gross,3,low,2004,counts,TGO,2005,2006,overlap
+primary_gross,3,middle,2001,shares,IDN,2002,2006,shift first
+primary_gross,3,middle,2001,counts,ARG,2004,2005,overlap
+primary_gross,3,middle,2001,counts,IDN,2003,2006,shift first
+primary_gross,3,middle,2001,counts,MYS,2008,2002,school first
+primary_gross,3,middle,2001,large,ARG,2002,2005,shift first
+primary_gross,3,middle,2001,large,IDN,2003,2006,shift first
+primary_gross,3,middle,2004,shares,LKA,2006,2007,overlap
+primary_gross,3,middle,2004,counts,IDN,2008,2006,overlap
+primary_gross,3,middle,2004,counts,LKA,2006,2007,overlap
+primary_gross,3,middle,2004,counts,PSE,2005,2009,shift first
+primary_gross,3,middle,2004,counts,SRB,2005,2010,shift first
+primary_gross,3,middle,2004,large,AZE,2010,2010,overlap
+primary_gross,3,middle,2004,large,LKA,2007,2007,overlap
+primary_gross,3,middle,2004,large,PSE,2005,2009,shift first
+primary_gross,3,middle,2007,shares,AZE,2009,2010,overlap
+primary_gross,3,middle,2007,shares,DOM,2008,2012,shift first
+primary_gross,3,middle,2007,shares,NAM,2009,2009,overlap
+primary_gross,3,middle,2007,counts,DOM,2009,2012,shift first
+primary_gross,3,middle,2007,counts,IDN,2008,2008,overlap
+primary_gross,3,middle,2007,counts,NAM,2012,2009,school first
+primary_gross,3,middle,2007,counts,SRB,2010,2010,overlap
+primary_gross,3,middle,2007,counts,UKR,2010,2016,shift first
+primary_gross,3,middle,2007,counts,VNM,2012,2013,overlap
+primary_gross,3,middle,2007,large,AZE,2010,2010,overlap
+primary_gross,3,middle,2007,large,DOM,2009,2012,shift first
+primary_gross,3,middle,2007,large,NAM,2012,2009,school first
+primary_gross,3,middle,2007,large,PER,2009,2016,shift first
+primary_gross,3,middle,2007,large,VNM,2010,2013,shift first
+primary_gross,3,lower_middle,2004,shares,LKA,2006,2007,overlap
+primary_gross,3,lower_middle,2004,counts,LKA,2006,2007,overlap
+primary_gross,3,lower_middle,2004,counts,PSE,2005,2009,shift first
+primary_gross,3,lower_middle,2004,large,LKA,2007,2007,overlap
+primary_gross,3,lower_middle,2004,large,PSE,2005,2009,shift first
+primary_gross,3,lower_middle,2007,shares,NAM,2009,2009,overlap
+primary_gross,3,lower_middle,2007,counts,NAM,2012,2009,school first
+primary_gross,3,lower_middle,2007,counts,VNM,2012,2013,overlap
+primary_gross,3,lower_middle,2007,large,NAM,2012,2009,school first
+primary_gross,3,lower_middle,2007,large,VNM,2010,2013,shift first
+primary_gross,3,upper_middle,2001,shares,IDN,2002,2006,shift first
+primary_gross,3,upper_middle,2001,counts,ARG,2004,2005,overlap
+primary_gross,3,upper_middle,2001,counts,IDN,2003,2006,shift first
+primary_gross,3,upper_middle,2001,counts,MYS,2008,2002,school first
+primary_gross,3,upper_middle,2001,large,ARG,2002,2005,shift first
+primary_gross,3,upper_middle,2001,large,IDN,2003,2006,shift first
+primary_gross,3,upper_middle,2004,counts,IDN,2008,2006,overlap
+primary_gross,3,upper_middle,2004,counts,SRB,2005,2010,shift first
+primary_gross,3,upper_middle,2004,large,AZE,2010,2010,overlap
+primary_gross,3,upper_middle,2007,shares,AZE,2009,2010,overlap
+primary_gross,3,upper_middle,2007,shares,DOM,2008,2012,shift first
+primary_gross,3,upper_middle,2007,counts,DOM,2009,2012,shift first
+primary_gross,3,upper_middle,2007,counts,IDN,2008,2008,overlap
+primary_gross,3,upper_middle,2007,counts,SRB,2010,2010,overlap
+primary_gross,3,upper_middle,2007,counts,UKR,2010,2016,shift first
+primary_gross,3,upper_middle,2007,large,AZE,2010,2010,overlap
+primary_gross,3,upper_middle,2007,large,DOM,2009,2012,shift first
+primary_gross,3,upper_middle,2007,large,PER,2009,2016,shift first

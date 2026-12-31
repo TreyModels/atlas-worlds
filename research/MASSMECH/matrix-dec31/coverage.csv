@@ -1,0 +1,158 @@
+exposure,rule,treated,controls,events,comparisons
+urban,rise,203,90,4115,1093
+urban_large,change of at least 2 vs flat or opposite,75,90,728,1093
+wage_emp,rise,187,168,3263,1216
+wage_emp_large,change of at least 2 vs flat or opposite,97,168,519,1216
+electricity,rise,161,200,2681,2360
+dpt,rise,190,193,2031,2573
+duration,rise,84,186,303,3868
+fertility,fall,217,152,4009,1199
+fertility_large,change of at least 0.3 vs flat or opposite,113,152,539,1199
+gdp_pc,rise,195,164,3576,1054
+population,rise,197,72,4209,711
+farm,fall,119,107,1287,369
+farm_large,change of at least 2 vs flat or opposite,70,107,300,369
+admin,rise,93,99,427,487
+tax_share,rise,153,152,1473,1201
+adult_lower,rise,0,0,0,0
+adult_upper,rise,0,0,0,0
+adult_tertiary,rise,0,0,0,0
+productivity,rise,177,153,3156,1059
+household_gdp,rise,80,81,389,395
+consumption_pc,rise,171,150,2916,777
+lower_pupils,rise,150,111,1451,748
+lower_age,rise,200,159,2756,1715
+lower_gross,rise,147,131,1382,727
+lower_gross_3,at least 3 pp vs flat or down,139,131,907,727
+lower_teachers,rise,135,109,948,546
+lower_teachers_5,at least 5% vs flat or down,123,109,635,546
+lower_teachers_per_child,rise,133,112,933,451
+lower_pupils_per_teacher,rise,86,94,359,510
+lower_private,rise,176,137,1514,705
+lower_completion,rise,160,46,3562,278
+lower_completion_3,at least 3 pp vs flat or down,89,46,1025,278
+lower_survey,rise,102,78,776,323
+primary_pupils,rise,152,133,1459,1143
+primary_age,rise,199,165,2677,1903
+primary_gross,rise,146,148,1224,1283
+primary_gross_3,at least 3 pp vs flat or down,131,148,685,1283
+primary_teachers,rise,186,164,1814,907
+primary_teachers_5,at least 5% vs flat or down,171,164,1144,907
+primary_teachers_per_child,rise,181,169,1701,872
+primary_pupils_per_teacher,rise,138,145,670,1296
+primary_private,rise,183,148,1924,641
+primary_completion,rise,164,57,3479,457
+primary_completion_3,at least 3 pp vs flat or down,64,57,881,457
+primary_survey,rise,92,79,596,272
+primary_budget,rise,120,102,935,356
+primary_budget_5,at least 5% vs flat or down,116,102,766,356
+primary_budget_pc,rise,119,108,858,433
+primary_budget_pc_5,at least 5% vs flat or down,115,108,655,433
+primary_premium,rise,51,61,201,299
+tertiary_pupils,rise,134,87,1395,387
+tertiary_age,rise,205,163,3048,1676
+tertiary_gross,rise,129,95,1359,379
+tertiary_gross_3,at least 3 pp vs flat or down,106,95,730,379
+tertiary_teachers,rise,148,112,1329,423
+tertiary_teachers_5,at least 5% vs flat or down,146,112,1084,423
+tertiary_teachers_per_child,rise,148,108,1299,363
+tertiary_pupils_per_teacher,rise,104,99,598,525
+tertiary_private,rise,131,113,965,658
+tertiary_budget,rise,133,112,1000,410
+tertiary_budget_5,at least 5% vs flat or down,127,112,850,410
+tertiary_budget_pc,rise,128,118,924,486
+tertiary_budget_pc_5,at least 5% vs flat or down,126,118,756,486
+tertiary_premium,rise,74,78,397,517
+upper_pupils,rise,147,110,1290,546
+upper_age,rise,203,164,2762,1692
+upper_gross,rise,143,120,1254,497
+upper_gross_3,at least 3 pp vs flat or down,136,120,881,497
+upper_teachers,rise,133,110,894,484
+upper_teachers_5,at least 5% vs flat or down,122,110,612,484
+upper_teachers_per_child,rise,132,112,867,405
+upper_pupils_per_teacher,rise,83,90,303,441
+upper_private,rise,159,150,1167,805
+upper_completion,rise,160,52,3555,285
+upper_completion_3,at least 3 pp vs flat or down,81,52,920,285
+upper_survey,rise,110,83,841,286
+secondary_budget,rise,121,107,895,386
+secondary_budget_5,at least 5% vs flat or down,119,107,734,386
+secondary_budget_pc,rise,118,109,795,486
+secondary_budget_pc_5,at least 5% vs flat or down,116,109,650,486
+secondary_premium,rise,75,81,366,551
+upper_entry_pool,rise,158,95,2548,940
+tertiary_entry_pool,rise,157,87,2915,771
+foreign_share,rise,42,44,143,215
+foreign_share_positive,positive vs zero both ends,44,7,287,36
+foreign_share_start,start vs zero,9,7,15,36
+foreign_share_stop,stop vs positive,11,44,20,287
+education_share,rise,42,48,151,207
+public_budget,rise,47,36,268,90
+public_budget_5,at least 5% vs flat or down,46,36,222,90
+domestic_budget,rise,47,36,274,84
+domestic_budget_5,at least 5% vs flat or down,47,36,231,84
+aid,rise,140,136,893,751
+aid_positive,positive vs zero both ends,140,0,1644,0
+aid_start,start vs zero,0,0,0,0
+aid_stop,stop vs positive,0,140,0,1644
+aid_20,at least 20% rise vs fall,134,118,572,386
+aid_net,rise,135,136,797,739
+aid_net_positive,positive vs zero both ends,136,0,1536,0
+aid_net_start,start vs zero,1,0,1,0
+aid_net_stop,stop vs positive,2,136,4,1536
+aid_net_20,at least 20% rise vs fall,128,130,557,490
+primary_repeat,rise,167,180,854,1786
+primary_repeater_count,rise,170,172,910,1589
+primary_nonrepeat,rise,170,160,1432,1208
+primary_non_survival,fall,157,143,916,664
+primary_grade1_loss,fall,86,96,188,205
+primary_grade1_repeat,rise,147,167,704,1435
+primary_grade1_size,rise,148,146,819,816
+lower_general_grade1_loss,fall,85,87,170,224
+lower_general_grade1_repeat,rise,152,169,751,1258
+lower_general_grade1_size,rise,147,141,868,765
+lower_qualified,rise,30,39,92,152
+primary_qualified,rise,57,76,248,334
+upper_qualified,rise,27,32,83,138
+primary_paid,rise,33,29,105,101
+primary_employment,rise,31,35,103,133
+primary_expected_pay,rise,21,20,57,49
+primary_adult_share,rise,35,12,200,14
+primary_prime_self_other,rise,26,29,79,99
+primary_real_pay,rise,21,18,64,42
+primary_hourly,rise,17,17,53,42
+primary_prime_paid,rise,31,21,120,58
+primary_prime_emp,rise,33,29,123,84
+primary_prime_informal,rise,20,23,65,71
+primary_skilled,rise,19,19,66,64
+primary_low_skill,rise,29,25,95,82
+primary_prime_skilled_lo,rise,0,25,0,130
+primary_prime_skilled_hi,rise,20,19,67,63
+lower_paid,rise,29,33,102,106
+lower_employment,rise,31,34,121,111
+lower_expected_pay,rise,20,18,67,44
+lower_adult_share,rise,32,14,185,24
+lower_prime_self_other,rise,30,25,80,95
+lower_real_pay,rise,20,17,72,39
+lower_hourly,rise,19,13,65,35
+lower_prime_paid,rise,27,29,94,81
+lower_prime_emp,rise,30,29,99,96
+lower_prime_informal,rise,16,19,56,60
+lower_skilled,rise,21,21,65,81
+lower_low_skill,rise,25,22,102,64
+lower_prime_skilled_lo,rise,2,24,2,143
+lower_prime_skilled_hi,rise,21,21,66,79
+upper_paid,rise,31,31,112,107
+upper_employment,rise,35,31,138,98
+upper_expected_pay,rise,22,21,63,53
+upper_adult_share,rise,32,16,184,25
+upper_prime_self_other,rise,31,26,107,85
+upper_real_pay,rise,21,20,62,54
+upper_hourly,rise,14,19,51,54
+upper_prime_paid,rise,31,26,100,92
+upper_prime_emp,rise,32,26,116,93
+upper_prime_informal,rise,19,20,71,65
+upper_skilled,rise,22,27,61,120
+upper_low_skill,rise,25,21,110,66
+upper_prime_skilled_lo,rise,15,28,32,145
+upper_prime_skilled_hi,rise,22,27,64,113

@@ -17,7 +17,58 @@ Primary aid payments,compare growth before and after,Staffing per child,did-dec3
 OECD public cuts,compare reversals by stage,Household expenditure growth,did-dec31/funding_reversals.csv
 DHS and MICS,check coverage around reported changes,Wealth gaps,did-dec31/survey_did.csv
 MASSMECH inventory,indexes,Research designs,did-dec31/design_audit.csv
+MASSMECH inventory,extends to 112013 exploratory comparisons,Schooling and development,matrix-dec31/README.md
+Upper-secondary pauses,split by school-age population and lower-secondary completion,Pupil growth,matrix-dec31/decomposition.csv
+Lower-secondary completion,compare earlier and later growth on identical histories,Upper-secondary pupil growth,matrix-dec31/trajectories.csv
+Fertility decline,compare changes in completion growth,Upper-secondary completion,matrix-dec31/trajectories.csv
+Primary aid payments,compare pre and post growth gaps,Teacher and pupil counts,matrix-dec31/aid_audit.csv
+Recorded foreign education funding,distinguish zero from missing,Public education accounts,matrix-dec31/coverage.csv
+Compulsory and free schooling,compare stable rules and extensions,Schooling and labour outcomes,matrix-dec31/events.csv
+MASSMECH inventory,maps to 268 open checks,Differences-in-differences agenda,did-checklist/CHECKLIST.md
+Massification and Its Mechanisms,proposes tests of,Credential gates and investment,did-checklist/CHECKLIST.md#19-when-the-floor-moves
+In Search of the Surplus Motor,proposes tests of,Linked decisions by states families and employers,did-checklist/CHECKLIST.md#20-linked-tests-of-the-three-actors
+Schooling and development,indexes coverage of,15252 directed variable pairs,did-checklist/variable-pairs.csv
+Differences-in-differences agenda,reviews all 268 questions,Evidence and missing records,did-review/review.csv
+Teacher recruitment,compares growth before during and after,Pupils per teacher at four levels,did-review/staffing.csv
+Primary pupil growth,changes sign with exposed population weighting,Country sensitivity,did-review/sensitivity.csv
+USAID DFID FCDO and IDA,compare primary disbursements and other recorded aid,Donor substitution,did-review/donor_summary.csv
+Fertility crossing below three births at ages 25–39,compares subsequent cohorts,Upper-secondary completion,did-review/extra.csv
+MASSMECH,records 4380 specifications,Exploratory country and cohort contrasts,did-review/estimates.csv
+MASSMECH 4380 comparisons,corrects unit mismatch and screens earlier trends,127 original family Holm results,did-screen/screened.csv
+Household spending recovery,withdraws cross-source comparisons,M103 correction,did-screen/README.md
+Upper-secondary pauses,tests completion dating and population sensitivity,Subsequent completion growth,did-screen/focus.csv
+CausalML chapter 16,applies country-held-out conditional contrasts,1277 additional tests,did-screen/new_tests.csv
+Schooling expansion,compares joint and original family corrections,5856 specifications,did-screen/all_tests.csv
+Economic growth and massification,compare four groups on common calendar years,Employment and school expansion,did-economy/groups.csv
+GDP and schooling growth,compare prior and subsequent worker growth,Employment and labour markets,did-economy/common.csv.gz
+Wage and nonfarm work,test subsequent gains,Education completion,did-economy/jobs_to_school.csv.gz
+Weak income and employment growth,compare reported and modelled completion,Persistence of upper secondary expansion,did-economy/crosscheck.csv
+Economic growth and massification,review influence of Zimbabwe,Farm labour estimates,did-economy/influence.csv
+MASSMECH,reports 39235 economic specifications,Country comparisons,did-economy/README.md
+GDP and schooling growth,match on starting income and completion,Four-group overlap,did-matched/coverage.csv
+Agricultural and wage employment,compare preceding and subsequent growth,Upper-secondary completion,did-matched/timing.csv.gz
+Farm and wage employment,compare first observed changes with schooling,Order of expansion,did-matched/episodes.csv
+MASSMECH,compares income groups and country matches,Matched economic histories,did-matched/README.md
+Public administration employment,distinguishes sector occupation and employer,National employment series,did-administration/data_coverage.csv
+Public administration employment,compares preceding and subsequent changes,School completion and enrolment,did-administration/admin_tests.csv
+Lower-middle-income farm and wage work,checks sensitivity to matching and geography,Upper-secondary completion,did-administration/signal.csv
+MASSMECH,extends labour market comparisons,Administrative and clerical work,did-administration/README.md
+national census and statistical agency,preceded in 53 of 53 dated histories,50 percent secondary enrolment,did-state/order_cases.csv
+school expansion,tested against subsequent change in,administrative practices,did-state/complete_trends.csv
+administrative improvement,prior schooling trend sensitivity,primary enrolment growth,did-state/balanced.csv
+administrative headcount growth,preceded 26 of 29 modern LMIC rises,upper secondary gross enrolment,did-takeoff/windows.csv.gz
+administrative employment growth,adjusted comparison with slower expansion,school enrolment growth,did-takeoff/adjusted.csv
+low initial school completion,56 countries grouped by gains 1998-2018,schooling divergence,did-divergence/countries.csv
+schooling divergence,associated with greater expansion of,electricity access,did-divergence/comparisons.csv
+administrative and paid employment,tested for preceding gains in,school completion,did-divergence/timing.csv
+jobs and electricity growth,within-country 3 and 5 year lead tests,school completion gains,did-prediction/estimates.csv
+electricity access growth,between and within country comparison,mean school completion,did-prediction/contrast.csv
+Paper 05 fiscal comparison,tested with continuous income and country trends,lower-secondary completion,methods-review-dec31/fiscal.csv
+Massification and Its Mechanisms,research origins and methods of eight papers,MASSMECH revised manuscripts,methods-review-dec31/README.md
+MASSMECH,proposed for further testing,15 panel and comparative designs,methods-review-dec31/proposed.md
 MASSMECH,15 tests and 270 comparisons,expansion and mechanisms,did-fifteen/README.md
 primary final grade entrants,shared and separated windows,lower secondary rolls,did-fifteen/results.csv
 verified entering birth cohorts,predict primary rolls before and after entry,primary enrolment and staffing,did-fifteen/results.csv
 upper-secondary pauses,compare earlier during and later changes,pupils and teachers,did-fifteen/results.csv
+birth counts,six-year lag and full cohort forecasts,primary enrolment,births-roll/README.md
+upper secondary pause,first and repeated windows with overlap weights,later pupil growth,pause-overlap/README.md

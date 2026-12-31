@@ -1,0 +1,29 @@
+# MASSMECH | Where a further analysis could change the answer
+
+I reviewed the eight manuscripts dated 30 December and the later work on schooling, employment, government and demography. The question in each case is what we could learn from a different comparison of the same evidence. The fiscal check below uses the published windows. The other comparisons are proposals.
+
+## 05 | Tax receipts and secondary completion
+
+I recovered the two published partial correlations of .155 and −.214, and the corresponding slopes of .105 and −.116. The 1,070 windows cover 92 systems. The median division gives 534 and 536 windows. I used the initial log income per person as a continuous variable in a regression of the subsequent ten-year gain in lower-secondary completion on the preceding five-year change in the tax share. I included initial completion, the initial tax share, prior completion growth, and country and year effects. The interaction measures how much the tax slope changes with a one-unit difference in log income. I clustered the uncertainty by country.
+
+The estimated difference was −.059 (−.094 to −.024). Allowing the slope to vary with the initial completion rate as well gave −.098 (−.159 to −.037). Leaving out one country at a time gave estimates from −.120 to −.077. With separate linear time trends for each country the estimate fell to −.012 (−.027 to +.004). The result is sensitive to the treatment of long-term national changes. The trend specification also removes slow variation in the outcome. The ten-year gains overlap and each country supplies at most fifteen starting dates. These exploratory intervals are conditional on the earlier search.
+
+The most useful next comparison would use the same dates and the same measure of income to ask how much of the difference remains when the country trends are estimated from earlier periods. See fiscal.R, fiscal.csv and fiscal-leave-one.csv. Run the script with fixest from this directory.
+
+## Other papers
+
+* **01.** Repeat the prediction of the direction of the point gap using only earlier surveys to fit the rule. Score the next survey separately for each country. Compare with the fixed-odds prediction and report the cases in which the two measures disagree. The existing DHS and MICS comparison already answers a question about replication. The question here is whether the rule can anticipate a change within a country.
+* **02.** The accounts contain one full secondary offset. A comparison of the fraction covered, with each system given equal weight, might reveal partial substitution. Use the dates on which cuts changed levels and compare the earlier changes in household payments at those levels. A causal study needs a reason that one level lost funding and another did not.
+* **03.** Compare the grade model and the national forecast on the same dates, with each model limited to what was published by the forecast date. Report the error by country and how often the grade information changes a decision about places. The paper and progression-dec30/cohorts distinguish incoming classes from the number who stay. The latter requires grade counts.
+* **04.** Use births dated before entry to estimate the number due to arrive, then compare the timing of changes in the teaching force and pupil counts. Use the corrected January age convention in council-dec30/birth_clock. Report the countries in which migration or changes in the official age range account for a substantial discrepancy. The earlier fertility comparison alone cannot identify a change in the supply of children.
+* **06.** Hold out whole economic periods as well as countries. Compare the gain from learning regional groupings with a forecast that uses the same years and a single relationship. In the simulations we can compare both forecasts to the known parameters. In the observed history the test concerns prediction.
+* **07.** The new did-divergence and did-prediction results show why it matters whether a country with wider services has more schooling or whether a change in one precedes a change in the other. A useful registration study would compare districts before and after staggered school campaigns using the dates and eligibility rules for each district. It would need a denominator that includes children outside school.
+* **08.** A comparison of the same employer and occupation across the reform could distinguish changing qualifications from changes in the jobs advertised. The 2015 baseline is a single year and the later generic wording leaves the school cycle unspecified. Additional earlier years and a comparison group whose eligibility was unaffected would be needed to estimate a reform effect. The six civil-service changes lowered the formal requirement.
+
+## Wider work
+
+The upper-secondary pause comparison in did-dec31 and the cohort work in progression-dec30 are the closest to the question of persistence. Compare changes in entry, repetition and continuation on the same grade histories before and after a pause. The population denominator changes independently of the number of pupils. The Thailand discrepancy and Indonesian revision make national checks important.
+
+The wage, administrative employment and electricity comparisons in did-prediction and the quintile work in competition-dec30 already ask about timing. A new study of access to jobs would benefit most from changes in qualifications for a particular occupation with a known date and comparable unaffected occupations. The labour measures can also change through selection into further study. Earlier Philippine evidence gives a basis for choosing occupations and checking the dates.
+
+For any staggered policy with recorded dates, use group and period estimates with eligible comparison units, show earlier differences and keep the same units at each horizon where possible. For the national comparisons retain the full series of gains, pauses and reversals.

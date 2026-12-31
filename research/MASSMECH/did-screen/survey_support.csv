@@ -1,0 +1,3 @@
+ID,contrast,unit,sample,method,kind,note,treated,controls,events,comparisons
+M011,same survey program ±1 end to later,pp,all,year,survey,,1,2,1,2
+M011,mixed programs ±1 end to later,pp,all,year,survey,,2,3,2,3

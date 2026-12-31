@@ -1,0 +1,7 @@
+source,measure,countries,country_years,records,first,last
+ILO modelled,admin_share,166,4001,4001,1998,2024
+ILO modelled,clerical_share,178,3582,3582,1998,2024
+Survey,admin_share,164,1446,1446,1998,2024
+Survey,clerical_share,159,1358,1358,1998,2024
+Survey,public_share,161,1504,1504,1998,2024
+Survey,advanced_public_share,130,1155,1155,1998,2024

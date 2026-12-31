@@ -1,0 +1,9 @@
+ID,contrast,unit,sample,method,kind,note,treated,controls,events,comparisons
+M052,MICS primary_gross → eduout_prim,pp,all,year,survey levels,"Out-of-school share, not individual dropout",1,2,1,2
+M052,MICS lower_gross → eduout_lowsec,pp,all,year,survey levels,"Out-of-school share, not individual dropout",3,3,3,3
+M052,MICS upper_gross → eduout_upsec,pp,all,year,survey levels,"Out-of-school share, not individual dropout",3,3,3,3
+M052,DHS tertiary_gross → attend_higher_1822,pp,all,year,survey levels,Higher attendance at ages 18–22,3,2,3,2
+M052,MICS tertiary_gross → attend_higher_1822,pp,all,year,survey levels,Higher attendance at ages 18–22,9,4,10,4
+M045,primary_completion → trans_prim,pp,all,year,survey levels,"WIDE transition metric, mixed programmes",25,3,30,3
+M046,lower_completion → trans_lowsec,pp,all,year,survey levels,"WIDE transition metric, mixed programmes",26,2,31,2
+M072,secondary spending per school-age child → upper_teachers_per_child,log,LMIC,year,growth,,12,4,17,6

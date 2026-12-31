@@ -1,0 +1,191 @@
+ID,contrast,unit,sample,method,kind,note,treated,controls,events,comparisons
+M097,USAID primary exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,DFID primary → public_budget,log,all,year,growth,,0,0,0,0
+M095,DFID primary → public_budget,log,all,year,during,,3,1,3,1
+M095,DFID primary → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,DFID primary → domestic_budget,log,all,year,during,,3,1,3,1
+M095,DFID primary → education_share,pp,all,year,growth,,0,0,0,0
+M095,DFID primary → education_share,pp,all,year,during,,3,1,3,1
+M097,DFID primary exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,FCDO primary → other aid growth,USD m,all,year,growth,,0,0,0,0
+M095,FCDO primary → primary_teachers,log,all,year,growth,,0,0,0,0
+M095,FCDO primary → primary_teachers,log,all,year,during,,3,7,3,7
+M095,FCDO primary → primary_pupils,log,all,year,growth,,0,0,0,0
+M095,FCDO primary → primary_pupils,log,all,year,during,,3,7,3,7
+M095,FCDO primary → primary_teachers_per_child,log,all,year,growth,,0,0,0,0
+M095,FCDO primary → primary_teachers_per_child,log,all,year,during,,3,7,3,7
+M095,FCDO primary → public_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO primary → public_budget,log,all,year,during,,0,0,0,0
+M095,FCDO primary → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO primary → domestic_budget,log,all,year,during,,0,0,0,0
+M095,FCDO primary → education_share,pp,all,year,growth,,0,0,0,0
+M095,FCDO primary → education_share,pp,all,year,during,,0,0,0,0
+M097,FCDO primary exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M096,IDA primary → public_budget,log,all,year,growth,,2,2,3,2
+M096,IDA primary → domestic_budget,log,all,year,growth,,2,2,3,2
+M096,IDA primary → education_share,pp,all,year,growth,,2,2,3,2
+M097,IDA primary exit → other aid,USD m,all,year,during,Explicit zero at end only,4,57,4,72
+M090,total lower → lower_teachers,log,all,year,growth,,0,0,0,0
+M090,total lower → lower_pupils,log,all,year,growth,,2,3,2,3
+M090,total lower → lower_teachers_per_child,log,all,year,growth,,0,0,0,0
+M090,total lower → public_budget,log,all,year,growth,,0,0,0,0
+M090,total lower → domestic_budget,log,all,year,growth,,0,0,0,0
+M090,total lower → education_share,pp,all,year,growth,,0,0,0,0
+M094,USAID lower → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",0,0,0,0
+M094,USAID lower → other aid relative to starting total,pp,all,year,during,,0,0,0,0
+M094,USAID lower → other aid growth,USD m,all,year,growth,,0,0,0,0
+M094,USAID lower → lower_teachers,log,all,year,growth,,0,0,0,0
+M094,USAID lower → lower_teachers,log,all,year,during,,0,0,0,0
+M094,USAID lower → lower_pupils,log,all,year,growth,,0,0,0,0
+M094,USAID lower → lower_pupils,log,all,year,during,,0,0,0,0
+M094,USAID lower → lower_teachers_per_child,log,all,year,growth,,0,0,0,0
+M094,USAID lower → lower_teachers_per_child,log,all,year,during,,0,0,0,0
+M094,USAID lower → public_budget,log,all,year,growth,,0,0,0,0
+M094,USAID lower → public_budget,log,all,year,during,,0,0,0,0
+M094,USAID lower → domestic_budget,log,all,year,growth,,0,0,0,0
+M094,USAID lower → domestic_budget,log,all,year,during,,0,0,0,0
+M094,USAID lower → education_share,pp,all,year,growth,,0,0,0,0
+M094,USAID lower → education_share,pp,all,year,during,,0,0,0,0
+M097,USAID lower exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,DFID lower → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",0,0,0,0
+M095,DFID lower → other aid relative to starting total,pp,all,year,during,,0,0,0,0
+M095,DFID lower → other aid growth,USD m,all,year,growth,,0,0,0,0
+M095,DFID lower → lower_teachers,log,all,year,growth,,0,0,0,0
+M095,DFID lower → lower_teachers,log,all,year,during,,0,0,0,0
+M095,DFID lower → lower_pupils,log,all,year,growth,,0,0,0,0
+M095,DFID lower → lower_pupils,log,all,year,during,,0,0,0,0
+M095,DFID lower → lower_teachers_per_child,log,all,year,growth,,0,0,0,0
+M095,DFID lower → lower_teachers_per_child,log,all,year,during,,0,0,0,0
+M095,DFID lower → public_budget,log,all,year,growth,,0,0,0,0
+M095,DFID lower → public_budget,log,all,year,during,,0,0,0,0
+M095,DFID lower → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,DFID lower → domestic_budget,log,all,year,during,,0,0,0,0
+M095,DFID lower → education_share,pp,all,year,growth,,0,0,0,0
+M095,DFID lower → education_share,pp,all,year,during,,0,0,0,0
+M097,DFID lower exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,FCDO lower → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",0,0,0,0
+M095,FCDO lower → other aid relative to starting total,pp,all,year,during,,0,0,0,0
+M095,FCDO lower → other aid growth,USD m,all,year,growth,,0,0,0,0
+M095,FCDO lower → lower_teachers,log,all,year,growth,,0,0,0,0
+M095,FCDO lower → lower_teachers,log,all,year,during,,0,0,0,0
+M095,FCDO lower → lower_pupils,log,all,year,growth,,0,0,0,0
+M095,FCDO lower → lower_pupils,log,all,year,during,,0,0,0,0
+M095,FCDO lower → lower_teachers_per_child,log,all,year,growth,,0,0,0,0
+M095,FCDO lower → lower_teachers_per_child,log,all,year,during,,0,0,0,0
+M095,FCDO lower → public_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO lower → public_budget,log,all,year,during,,0,0,0,0
+M095,FCDO lower → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO lower → domestic_budget,log,all,year,during,,0,0,0,0
+M095,FCDO lower → education_share,pp,all,year,growth,,0,0,0,0
+M095,FCDO lower → education_share,pp,all,year,during,,0,0,0,0
+M097,FCDO lower exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M096,IDA lower → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",0,0,0,0
+M096,IDA lower → other aid relative to starting total,pp,all,year,during,,0,0,0,0
+M096,IDA lower → other aid growth,USD m,all,year,growth,,0,0,0,0
+M096,IDA lower → lower_teachers,log,all,year,growth,,0,0,0,0
+M096,IDA lower → lower_teachers,log,all,year,during,,0,0,0,0
+M096,IDA lower → lower_pupils,log,all,year,growth,,0,0,0,0
+M096,IDA lower → lower_pupils,log,all,year,during,,0,0,0,0
+M096,IDA lower → lower_teachers_per_child,log,all,year,growth,,0,0,0,0
+M096,IDA lower → lower_teachers_per_child,log,all,year,during,,0,0,0,0
+M096,IDA lower → public_budget,log,all,year,growth,,0,0,0,0
+M096,IDA lower → public_budget,log,all,year,during,,0,0,0,0
+M096,IDA lower → domestic_budget,log,all,year,growth,,0,0,0,0
+M096,IDA lower → domestic_budget,log,all,year,during,,0,0,0,0
+M096,IDA lower → education_share,pp,all,year,growth,,0,0,0,0
+M096,IDA lower → education_share,pp,all,year,during,,0,0,0,0
+M097,IDA lower exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M094,USAID upper → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",1,1,1,1
+M094,USAID upper → other aid relative to starting total,pp,all,year,during,,1,1,1,1
+M094,USAID upper → other aid growth,USD m,all,year,growth,,0,0,0,0
+M094,USAID upper → upper_teachers,log,all,year,growth,,0,0,0,0
+M094,USAID upper → upper_teachers,log,all,year,during,,0,0,0,0
+M094,USAID upper → upper_pupils,log,all,year,growth,,0,0,0,0
+M094,USAID upper → upper_pupils,log,all,year,during,,0,0,0,0
+M094,USAID upper → upper_teachers_per_child,log,all,year,growth,,0,0,0,0
+M094,USAID upper → upper_teachers_per_child,log,all,year,during,,0,0,0,0
+M094,USAID upper → public_budget,log,all,year,growth,,0,0,0,0
+M094,USAID upper → public_budget,log,all,year,during,,0,0,0,0
+M094,USAID upper → domestic_budget,log,all,year,growth,,0,0,0,0
+M094,USAID upper → domestic_budget,log,all,year,during,,0,0,0,0
+M094,USAID upper → education_share,pp,all,year,growth,,0,0,0,0
+M094,USAID upper → education_share,pp,all,year,during,,0,0,0,0
+M097,USAID upper exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,DFID upper → other aid growth,USD m,all,year,growth,,0,0,0,0
+M095,DFID upper → upper_teachers,log,all,year,growth,,0,0,0,0
+M095,DFID upper → upper_teachers,log,all,year,during,,2,3,2,3
+M095,DFID upper → upper_pupils,log,all,year,growth,,2,3,2,3
+M095,DFID upper → upper_pupils,log,all,year,during,,3,5,3,8
+M095,DFID upper → upper_teachers_per_child,log,all,year,growth,,0,0,0,0
+M095,DFID upper → upper_teachers_per_child,log,all,year,during,,2,3,2,3
+M095,DFID upper → public_budget,log,all,year,growth,,0,0,0,0
+M095,DFID upper → public_budget,log,all,year,during,,1,2,1,2
+M095,DFID upper → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,DFID upper → domestic_budget,log,all,year,during,,1,2,1,2
+M095,DFID upper → education_share,pp,all,year,growth,,0,0,0,0
+M095,DFID upper → education_share,pp,all,year,during,,1,2,1,2
+M097,DFID upper exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,FCDO upper → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",2,5,3,9
+M095,FCDO upper → other aid relative to starting total,pp,all,year,during,,2,5,3,9
+M095,FCDO upper → other aid growth,USD m,all,year,growth,,0,0,0,0
+M095,FCDO upper → upper_teachers,log,all,year,growth,,0,0,0,0
+M095,FCDO upper → upper_teachers,log,all,year,during,,1,2,1,2
+M095,FCDO upper → upper_pupils,log,all,year,growth,,0,0,0,0
+M095,FCDO upper → upper_pupils,log,all,year,during,,0,0,0,0
+M095,FCDO upper → upper_teachers_per_child,log,all,year,growth,,0,0,0,0
+M095,FCDO upper → upper_teachers_per_child,log,all,year,during,,1,2,1,2
+M095,FCDO upper → public_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO upper → public_budget,log,all,year,during,,0,0,0,0
+M095,FCDO upper → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO upper → domestic_budget,log,all,year,during,,0,0,0,0
+M095,FCDO upper → education_share,pp,all,year,growth,,0,0,0,0
+M095,FCDO upper → education_share,pp,all,year,during,,0,0,0,0
+M097,FCDO upper exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M096,IDA upper → upper_teachers,log,all,year,growth,,4,7,8,12
+M096,IDA upper → upper_teachers_per_child,log,all,year,growth,,2,4,3,6
+M096,IDA upper → public_budget,log,all,year,growth,,0,0,0,0
+M096,IDA upper → public_budget,log,all,year,during,,5,3,5,4
+M096,IDA upper → domestic_budget,log,all,year,growth,,0,0,0,0
+M096,IDA upper → domestic_budget,log,all,year,during,,5,3,5,4
+M096,IDA upper → education_share,pp,all,year,growth,,0,0,0,0
+M096,IDA upper → education_share,pp,all,year,during,,5,3,5,4
+M097,IDA upper exit → other aid,USD m,all,year,during,Explicit zero at end only,4,18,4,18
+M094,USAID tertiary → public_budget,log,all,year,growth,,3,2,4,3
+M094,USAID tertiary → domestic_budget,log,all,year,growth,,3,2,4,3
+M094,USAID tertiary → education_share,pp,all,year,growth,,3,2,4,3
+M097,USAID tertiary exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,DFID tertiary → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",2,1,2,2
+M095,DFID tertiary → other aid relative to starting total,pp,all,year,during,,2,1,2,2
+M095,DFID tertiary → other aid growth,USD m,all,year,growth,,0,0,0,0
+M095,DFID tertiary → tertiary_teachers,log,all,year,growth,,0,0,0,0
+M095,DFID tertiary → tertiary_teachers,log,all,year,during,,1,1,1,1
+M095,DFID tertiary → tertiary_pupils,log,all,year,growth,,2,1,2,2
+M095,DFID tertiary → tertiary_pupils,log,all,year,during,,2,1,2,2
+M095,DFID tertiary → tertiary_teachers_per_child,log,all,year,growth,,0,0,0,0
+M095,DFID tertiary → tertiary_teachers_per_child,log,all,year,during,,1,1,1,1
+M095,DFID tertiary → public_budget,log,all,year,growth,,0,0,0,0
+M095,DFID tertiary → public_budget,log,all,year,during,,0,0,0,0
+M095,DFID tertiary → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,DFID tertiary → domestic_budget,log,all,year,during,,0,0,0,0
+M095,DFID tertiary → education_share,pp,all,year,growth,,0,0,0,0
+M095,DFID tertiary → education_share,pp,all,year,during,,0,0,0,0
+M097,DFID tertiary exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M095,FCDO tertiary → other recorded aid,USD m,all,year,during,"Total less named donor, includes other agencies of same country",0,0,0,0
+M095,FCDO tertiary → other aid relative to starting total,pp,all,year,during,,0,0,0,0
+M095,FCDO tertiary → other aid growth,USD m,all,year,growth,,0,0,0,0
+M095,FCDO tertiary → tertiary_teachers,log,all,year,growth,,0,0,0,0
+M095,FCDO tertiary → tertiary_teachers,log,all,year,during,,0,0,0,0
+M095,FCDO tertiary → tertiary_pupils,log,all,year,growth,,0,0,0,0
+M095,FCDO tertiary → tertiary_pupils,log,all,year,during,,0,0,0,0
+M095,FCDO tertiary → tertiary_teachers_per_child,log,all,year,growth,,0,0,0,0
+M095,FCDO tertiary → tertiary_teachers_per_child,log,all,year,during,,0,0,0,0
+M095,FCDO tertiary → public_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO tertiary → public_budget,log,all,year,during,,0,0,0,0
+M095,FCDO tertiary → domestic_budget,log,all,year,growth,,0,0,0,0
+M095,FCDO tertiary → domestic_budget,log,all,year,during,,0,0,0,0
+M095,FCDO tertiary → education_share,pp,all,year,growth,,0,0,0,0
+M095,FCDO tertiary → education_share,pp,all,year,during,,0,0,0,0
+M097,FCDO tertiary exit → other aid,USD m,all,year,during,Explicit zero at end only,0,0,0,0
+M096,IDA tertiary → public_budget,log,all,year,growth,,0,0,0,0
+M096,IDA tertiary → domestic_budget,log,all,year,growth,,0,0,0,0
+M096,IDA tertiary → education_share,pp,all,year,growth,,0,0,0,0

@@ -1,0 +1,64 @@
+006|feedback_cohorts.csv|Five-year attainment at ages 20–24 by sex. Add an age-consistent mean-years series and complete event dates.
+007|competition-dec30|Quintile results do not follow parents and children across cohorts. Link parental occupation before expansion to attainment.
+008 009|education-onset|National education dates lack comparable colonial districts, recruitment rules and locally dated openings.
+010|surplus-motor|The national annual panel spans 27 years. A 25-year follow-up plus a baseline needs a longer series.
+032|birth_clock|Expected births and resident counts do not distinguish forced displacement from mortality and migration. Need district inflows and school capacity.
+042 043 044|feedback_cohorts.csv|National cohort averages lack family-planning rollout, marriage records and sibling links. Requires local age-specific exposure.
+055|progression-dec30/cohorts|Nepal grade accounting is available. A control cohort with comparable intake and a common grade definition is missing.
+056|progression-dec30/cohorts|Türkiye grade accounting is available. Pandemic promotion needs unaffected grades and dated implementation.
+057|progression-dec30/cohorts|Indonesia has alternative vintages of the same grades. Revisions change the estimated contribution of intake. Compare original and revised source tables.
+058|progression-dec30/cohorts|Thailand national and international counts diverge. A common sector perimeter and matching grade histories are needed.
+059|grade_support|Grade-specific repetition is available. School opening locations and pupil-level exits are missing.
+065 066 067|teacher_authority|The OECD decision inventory identifies who hires and sets pay. It lacks reform dates, local training flows and school-level hiring histories.
+068 069 070|electricity|National power access does not date school construction, electricity connections or closures. Need school-level dates and attendance.
+082|surplus-motor/fiscal|Tax share and income are available. No comparable linked series for military, health and infrastructure expenditure was used.
+083|growth|Recorded foreign funding is not a grant-specific series. Distinguish grants, loans and domestic revenue before following payroll.
+084 085|budget_share|National education shares do not reveal district transfer eligibility or public wage-bill limits.
+094 095 096 097|donors.csv|Named disbursements and other recorded aid are matched. Missing reports remain missing. Only explicit zeros count as exits.
+098 099|stage_aid|Recipient and sector totals lack eligibility boundaries and dates when money reached individual schools.
+107|registration_costs|Free registration and certificate costs are distinct. Tuition abolition needs school fee schedules and household costs before and after.
+108|offers_trials|Ghana offers establish a randomized enrolment comparison. To identify household spending and sibling effects, link budgets and sibling attendance to offers.
+109 110 111|vacancy-history|Repeated national household surveys lack a panel tracking the same income or remittance shocks, schooling decisions and debt.
+112 113 114|paid_lessons, paid_time|Grade 6 participation and age-15 paid hours are available. Need dated tutoring restrictions or examination changes and comparable unaffected subjects.
+127|sector_dates|National employment and output shares do not locate rural depopulation and urban school catchments.
+128 129|sector_dates|Need plant openings or mechanisation dates, baseline industrial exposure and locally linked school and job outcomes.
+140|progression-dec30/labour|Existing selection simulations bound a scenario. Observed occupations for the students induced to continue under the alternative stopping decision are missing.
+141 142 143 144|applicant_competition, job_reports|Experiments identify effects of certificate information. A dated change in an actual minimum, comparable vacancies and linked applications and hires are needed.
+145|offers_trials|Ghana scholarship assignment is available in published comparisons. Occupation by offer and actual completion is required for a selection calculation.
+157 158 159|competition-dec30|Repeated survey quintiles lack rule exposure, parental education and tracked switching into selective schools.
+160|philippines-jobs|K–12 cohort labels and vacancy requirements are observable. Cohort-specific entry, applications and job outcomes are missing.
+161|four-tests/08|Six recurring posts opened eligibility to Grade 12. No matched applicant, shortlist and appointment histories measuring the resulting access.
+162 163|subic-occupations|Subic recurring jobs rarely distinguish school cycles. Link comparable private and public jobs, wording changes and applicants.
+164 165|tracks, job_reports|Track totals and skill assessments do not identify treatment of individual alternative credentials in comparable jobs.
+166 167 168 169|philippines|The migration and recognition hypotheses need dated destination rules and origin-region or occupation exposure with linked schooling and labour outcomes.
+170 171 172|applicant_competition|Information experiments do not measure screening costs or employer responses to an actual change in a school certificate. Need repeated tasks and application logs.
+179 180 181 182|guarantees, law|Annual legal reports identify changes. They lack independently dated enforcement, regional deadlines, fiscal shocks and regime transitions for matched comparisons.
+183 184|implementation|A reported guarantee is distinct from enforcement and fees collected. Need staggered rollout, attendance and payment records.
+189|infrastructure-trajectories|Road coverage has no matched district opening dates and pupil travel histories in the annual panel.
+190|legibility|National survey timing and documentation differ. Need dated registration reforms and school applications affected by certificate rules.
+191 192|legibility|National schooling and registration measures do not link local administrative capacity, school openings and service records.
+193 194|registration_costs|Profile descriptions do not provide exemptions, rollout dates, rejected applicants or employee verification histories.
+195 196|health-chain|National health changes do not supply school programme rollout and comparable local attendance or nutrition histories.
+197 198 199|admissions, applicants|Reported admissions criteria and offers do not provide comparable programme-level reform exposure. For France use the corrected assignment rule and affected programmes.
+200|tracks|Track totals do not link the same applicants to eligibility changes and earlier completion.
+201|conditions|Randomized comparisons of participation exist. Preserve the original assignment and obtain repeated outcomes if estimating changes.
+202|offers_trials|A scholarship offer after admission is not a staggered rollout. Keep the lottery design and link later outcomes.
+203|earnings_information|The information experiment tests a treatment at assignment. It lacks the specified matched change in expectations and continuation.
+204|applicants|Offer counts are not an intervention on knowledge of rules. Need dated information exposure and application behavior.
+205 206 207|dual_training, apprenticeships|Subsidy comparisons and apprenticeship vacancies do not link comparable employer participation, duration and later employment.
+208 209 210|tracks, school_choice|Changes in recognition, transfer rights and school openings need local dates and linked individual pathways.
+211 212 213|development-stress|Comparable independent assessments before and after expansion, including newly enrolled pupils, are needed to study learning.
+214 215 216 217|district-cohorts-dec26|Need exposure to age rules, curriculum, duration or certificate changes holding other components fixed, with common tests and jobs.
+218 219 220|district-cohorts-dec26|Need comparable districts and linked pupil or family records to distinguish changing composition, learning and mobility.
+241 242 243 244|philippines-jobs|A sequence of job minima requires repeated observations of the same tasks, employers and access at each credential boundary.
+245|four-tests/08|Eligibility expansion is documented. Re-entry by otherwise eligible applicants requires longitudinal recruitment records.
+246 247 248|vacancy-history|Need dated rule changes linked to local occupations, affected cohorts, family expectations and spending. Aggregate wages cannot supply exclusion probabilities.
+249 250|job_reports|Alternative routes and rejection require records of actual pathway choice and employer eligibility decisions.
+251 252|competition-dec30|National wealth changes lack local hiring exposure. Link elite expansion and formal employment to vacancies and household responses in the same market.
+253 254|applicant_competition|Need comparable tests or portfolios and commuting-area exposure to changes in the same jobs.
+255 256|paid_time, tracks|Cross-sectional activity is insufficient to date substitution after restriction or re-entry after intermediate certification.
+257 258|surplus-motor|Long-run fiscal and work histories are national. The proposed comparison needs shared districts, budgets, formal recruitment and households.
+259 260 261|review/decisions|Existing studies connect some actors. Need the same cohorts' admissions, spending and hiring, or comparable districts with a dated gate or supply change.
+262 263|applicant_competition, dual_training|Need employer screening costs and placements linked to household demand and school capacity.
+264 265|surplus-motor/fiscal|Need a dated fiscal shock and linked taxable earnings and actual receipts for affected cohorts.
+266 267 268|review/decisions|Need comparable subsidized cohorts, employer commitments, task demand and subsequent applications, completion and hiring.

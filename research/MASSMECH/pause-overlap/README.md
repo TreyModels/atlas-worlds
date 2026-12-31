@@ -1,0 +1,7 @@
+# Upper-secondary enrolment after a pause
+
+Run Rscript pause-overlap/pause-check.R from the MASSMECH root with clubSandwich installed. The original pause_windows.csv defines a pause as a gross enrolment change within three points after a gain of more than three points. Controls continued gaining more than three points. The outcome is growth of pupil counts in the next three years.
+
+I required two earlier three-year pupil changes and complete income and age data. I used each system's first eligible window, then all eligible windows. I retained calendar years with both groups and estimated the probability of a pause by logistic regression. Weights are the probability of the other group. Calendar uses year alone. Balanced adds income, baseline participation, prior participation, pupil and population growth. Earlier also balances the preceding pupil growth rate and its sign. The earlier comparisons on balanced variables describe the weighting, so the earlier period in the balanced model provides the more informative diagnostic. The teacher comparison uses available observations only. CR2 intervals with Satterthwaite degrees of freedom condition on estimated weights. Holm covers 48 comparisons.
+
+The first-window difference was 27.7 points with earlier balance, compared with 6.3 points across all windows. Neither survived correction. The difference in samples and weighting affects the comparison. These estimates concern subsequent growth, with no assigned intervention.
