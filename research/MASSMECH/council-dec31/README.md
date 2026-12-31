@@ -89,3 +89,5 @@ The [five-year cohort comparisons](youth-entry/README.md) follow the same birth 
 ## Neural forecasts across the national panel
 
 The [shared network](neural/README.md) predicts 61 changes from national histories. In countries and years held out together, the strongest results concern primary and upper-secondary pupil counts and wage employment. The [age-specific access comparison](youth-access/README.md) uses matched surveys to bound changes in access to skilled jobs after secondary education.
+
+The [backward tests](neural/BACKCAST.md) reconstruct earlier national statistics. The network improved on all three benchmarks for the share of employment in agriculture at every distance from three to twenty years.

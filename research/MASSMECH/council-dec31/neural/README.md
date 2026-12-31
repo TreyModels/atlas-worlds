@@ -54,3 +54,7 @@ To reproduce the exercises from the supplied panel, run
 The first two commands produce the original network, the ridge benchmark and the prediction tables. The next two add the compact model to those tables. Rebuild the panel with `python3 build.py` from this directory in the Atlas tree. The [three-year predictions](predictions_3.csv.gz), [five-year predictions](predictions_5.csv.gz) and [joint holdout predictions](transfer_predictions.csv.gz) are included. The chart uses Matplotlib.
 
 The [plan](PLAN.md) defines the scope. The geographic tests split whole countries into five folds. The later-period test uses earlier observations from the same countries. The combined test holds out both. Modelled completion and other reconstructed series can borrow information from nearby years. This is a retrospective comparison using frozen releases, with no claim that all input values were available to a ministry at the time. The uncertainty calculations compare paired errors averaged within country. Benjamini–Hochberg adjustment applies within each benchmark, horizon, sample and test. These comparisons share training data and the final design was chosen after seeing early results. The estimates require fresh validation before operational use.
+
+## Reconstructing earlier years
+
+The [backward tests](BACKCAST.md) cover three, five, ten and twenty years. The most consistent improvement was for the share of employment in agriculture.
