@@ -1,0 +1,7 @@
+file,old,rerun,same,numeric_differences,string_differences
+all_tests.csv.gz,19769,19769,True,0,0
+matches.csv.gz,33834,33834,True,0,0
+contrasts.csv.gz,14170,14170,True,0,0
+timing.csv.gz,5065,5065,True,0,0
+episodes.csv,781,781,True,0,0
+coverage.csv,912,912,True,0,0

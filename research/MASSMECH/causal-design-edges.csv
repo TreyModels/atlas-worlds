@@ -156,3 +156,16 @@ Earlier enrolment histories,extend training data for,primary and tertiary foreca
 Earlier economic and school histories,improve forecasts of,lower secondary teacher numbers,council-dec31/long-history/annual_scores.csv
 Historical enrolment reconstruction,improves five year forecasts of,secondary enrolment,council-dec31/long-history/historical_scores.csv
 Education expenditure shares,use original denominator from,public expenditure accounts,council-dec31/long-history/audit.py
+February historical data,extend original national matrix to,113118 comparisons,overnight-jan01/families.csv
+Earlier enrolment histories,improve grade one forecast of,primary nonrepeat pupil growth,overnight-jan01/grade-forecast.csv
+Updated source and historical dates,change sensitivity of,modelled primary completion comparisons,overnight-jan01/headline_estimates.csv
+Upper secondary expansion during weak employment,continues in,32 of 34 available survey comparisons,overnight-jan01/crosscheck.csv
+Historical labour histories,extend the combined economy family to,46407 estimates,overnight-jan01/labour-comparison.csv
+Longer inputs and corrected finance,improve neural forecasts for,lower and upper secondary pupil counts,overnight-jan01/long-transfer.csv
+Additional school histories,extend check of,the matched comparisons for economic and school expansion,overnight-jan01/economy-releases.csv
+November school release,confirms concurrent pupil and teacher growth in,112 of 735 flat upper secondary periods,overnight-jan01/joint-counts.csv
+Birth cohorts aged six to eleven,account for a projected increase of,7.81 million of 30.17 million added primary pupils,overnight-jan01/README.md
+Longer tax histories,add five windows to,the 25 year education spending and tax comparison,overnight-jan01/fiscal-horizons.csv
+The 56 country panel,reproduces all 198 estimates for,paid work administration and electricity changes before school gains,overnight-jan01/divergence-prediction.csv
+The archived 52 country group sizes,recover 25 coefficients for,the 2003 to 2018 catch up comparison,overnight-jan01/divergence-comparisons.csv
+Rising administrative employment,precedes upper secondary expansion in,28 of 31 February and 24 of 27 November cases,overnight-jan01/administrative-takeoff.csv

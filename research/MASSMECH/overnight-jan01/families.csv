@@ -1,0 +1,17 @@
+sample,family,rows,p,holm,q,q_bh,holm_all,by_all,bh_all
+base,matrix,112998,112266,2503.0,7133.0,,,,
+feb_exact,matrix,113118,112386,2634.0,7311.0,,,,
+common_exact,matrix,109869,109180,2184.0,6279.0,,,,
+expanded_exact,matrix,110684,109995,2517.0,6811.0,,,,
+base,review,4383,3873,284.0,,493.0,,,
+feb_exact,review,4404,3897,317.0,,544.0,,,
+common_exact,review,4198,3691,241.0,,420.0,,,
+expanded_exact,review,4261,3765,308.0,,500.0,,,
+base,screen,4383,3871,,,,128.0,216.0,379.0
+feb_exact,screen,4404,3895,,,,150.0,247.0,435.0
+common_exact,screen,4198,3689,,,,98.0,161.0,315.0
+expanded_exact,screen,4261,3763,,,,153.0,246.0,418.0
+base,all-tests,5865,5338,,,,123.0,220.0,425.0
+feb_exact,all-tests,5892,5368,,,,146.0,253.0,474.0
+common_exact,all-tests,5558,5031,,,,102.0,163.0,351.0
+expanded_exact,all-tests,5663,5155,,,,152.0,259.0,481.0

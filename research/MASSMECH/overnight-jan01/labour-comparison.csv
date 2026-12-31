@@ -1,0 +1,10 @@
+label,old_rows,new_rows,comparison,old_holm,new_holm,old_tests,new_tests
+economy,39235,46407,different dimensions,4.0,14.0,31144.0,37283.0
+matched,19769,20441,different dimensions,0.0,0.0,7216.0,8325.0
+administration,1466,1487,different dimensions,0.0,0.0,842.0,989.0
+weak,54,54,changed,,,,
+growth,120,120,changed,,,,
+youth,4,4,changed,1.0,1.0,4.0,4.0
+takeoff,84,90,different dimensions,0.0,0.0,84.0,90.0
+divergence,34,35,different dimensions,,,,
+progression,6405,6405,reproduced,,,,

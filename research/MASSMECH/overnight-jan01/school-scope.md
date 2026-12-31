@@ -1,0 +1,28 @@
+# School panel reruns
+
+These calculations use the original country universe and preserve the exact outcome definitions, windows, lags, estimation rules and multiplicity adjustments. The achieved source coverage determines which records are eligible. I kept the archived 1998–2024 sample, the longer February 2026 UIS history and the separate November 2026 release apart. The 1970–2024 grid retains every year for each system, including missing observations. The years before 1998 use WDI series with identical definitions and verified overlap. Where an early input is unavailable it remains empty. The panel contains no estimates inserted between observed dates.
+
+## Calendar and source limits
+
+| Analysis | Numerical treatment |
+|---|---|
+| Trajectory matching, life, lead, transition and forecast tables | The original origins are 2002–21 with previous values back to 1998. The February school counts are unchanged. WDI adds PPP income for 81 country-years over the original 1998–2024 calendar, alongside new compulsory schooling and population values. Recalculate the same calendar with the extra WDI values and separately with the November source refresh. |
+| Prior growth, pause, recovery and persistence | The original code permits earlier origins if prior six-year histories are present. Use the expanded school history, with the same final origin in 2019. |
+| Upper-secondary decomposition and feeder tests | Recalculate from the new pause windows, stage-specific counts, and original completion and cohort records. Earlier missing completions remain missing. |
+| Attendance by age, release audit, benchmark | Use the expanded eligible pause dates, adding earlier age-specific enrolment where available. Keep the original agreement and age-band checks. The benchmark uses the original fixed dates where prescribed. |
+| Joint forecast and staffing | Use separate February and November release grids. Apply the existing stable school structure, attendance complement and timing requirements. Use the original 2004–19 cross-vintage pause calendar. |
+| First grade, corrected grade reconstruction, cohort forecasts | Use the following year's repeater count. The 2025 return can establish grade size in 2024, with no new forecast origin. Maintain the original eligible system list. |
+| Final primary class and lower-secondary intake | The older source already begins in 1970. Use the original 1970–2024 period and fill additional exact records on that grid. Keep the existing intake series and unavailable observations outside the school panel. |
+| Progression and persistence of adjacent grades | Use the longer calendar for observed pairs. Completion remains the original November SDG extract. Reported survey intervals still determine coverage. |
+| Boundaries and transfers | Retain the original contiguous age and duration checks, with all previously unexamined years available. |
+| Coverage of the January birth calendar | Recalculate the full sample of pauses. Keep the 2006–16 origin restriction and the verified 2000–19 calendar sample. |
+| Completion exposure, surveys and forecasts | Keep 2004–26 exposure years and the reported surveys. Only the earlier inputs needed for cohort exposures can be added. |
+| Policy reach | Keep the common guarantee-report dates. The February school inputs at these dates match the original values. The WDI extension provides no additional income at the policy dates and the original guarantee reports have no earlier records. |
+| Births, original 2000–19 fertility paper and six-year lag estimates | The WPP births, study periods and verified calendars already include every required birth year. Fertility and population values at the 2000 and 2019 endpoints match all 324 rows of the published dataset. No new births enter. A separate school-count refresh can change arithmetic without changing the dates. |
+| Sustained-expansion histories | The archival test already begins in 1970. The separate forecasts explicitly use 1998–2024. No additional dates in those fixed observations. |
+| Synthetic recovery experiments | Retain the earlier experiments where inputs are synthetic or their observation masks were already based on 1970–2024 records. This is distinct from the rebound simulation, which draws on actual school histories. |
+| Country grade tables, national hiring notices, education accounts and household surveys | The new national data give no additional national administrative records in the original job, household and individual-level sources. |
+
+The full extracts are stored outside the source tree. The calculations are in the local working directory. The files runs.csv, release_overlap.csv and the family logs record each run and source audit. Cross-study coverage depends on the earlier input periods. A refreshed result can change because of new observations of an earlier period, revised observations within the original period or changed peer-country weights.
+
+The updated WDI coverage supplies additional values for four systems for income, twelve for population and twelve for compulsory years. For the 1998–2024 panel, the 81 new income observations appear on each of four school levels. The 2000 and 2019 birth and population calculations are unchanged. The February archive supplies the original 217-system sample. The November data package had excluded the US and the paired series preserve all original systems from the raw release, including US observations only for the original published universe. The earlier US records were absent from the 216-country package. This distinction affects coverage of the source-refresh calculations.

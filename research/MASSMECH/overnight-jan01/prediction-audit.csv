@@ -1,0 +1,8 @@
+model,horizon,cases,outcomes
+forward,3,249937,63
+forward,5,221623,63
+reverse,3,38042,57
+reverse,5,37831,57
+reverse,10,37556,54
+reverse,20,14475,48
+joint,3,30349,61

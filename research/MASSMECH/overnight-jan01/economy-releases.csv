@@ -1,0 +1,9 @@
+sample,family,rows,available,holm,by,bh,earlier,quiet,unavailable
+base,economy,39235,31144,4,1,10.0,,,
+base,matched,19769,7216,0,0,,,,
+feb,economy,46407,37283,14,15,83.0,12.0,,2.0
+feb,matched,20441,8325,0,0,,,,
+common_exact,economy,38028,29587,5,1,13.0,4.0,1.0,
+common_exact,matched,19230,6709,0,0,,,,
+expanded_exact,economy,45585,36474,14,14,79.0,13.0,,1.0
+expanded_exact,matched,19900,8088,0,0,,,,

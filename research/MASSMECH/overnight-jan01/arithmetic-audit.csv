@@ -1,0 +1,17 @@
+panel,kind,checked,max_error,available
+base,four,18516,2.1316282072803006e-14,
+base,two,6201,2.842170943040401e-14,
+long,four,22158,2.1316282072803006e-14,
+long,two,6587,2.1316282072803006e-14,
+common_exact_long,four,17976,2.3092638912203256e-14,
+common_exact_long,two,6078,2.1316282072803006e-14,
+expanded_exact_long,four,21720,2.1316282072803006e-14,
+expanded_exact_long,two,6493,2.1316282072803006e-14,
+matched_base,contrasts.csv.gz,14170,,3265.0
+matched_base,timing.csv.gz,5065,,3701.0
+matched,contrasts.csv.gz,14802,,3924.0
+matched,timing.csv.gz,5087,,4089.0
+common_exact_matched,contrasts.csv.gz,13675,,2943.0
+common_exact_matched,timing.csv.gz,5031,,3538.0
+expanded_exact_matched,contrasts.csv.gz,14310,,3831.0
+expanded_exact_matched,timing.csv.gz,5052,,3971.0

@@ -1,0 +1,16 @@
+folder,table,predictions,outcomes,passes,names
+neural,backcast_scores_3.csv,38042,52,9,age25_grad first_degree_rate high_skill_jobs_share lower_gross lower_teachers primary_survey primary_teachers tertiary_teachers upper_gross
+neural,backcast_scores_5.csv,37831,52,8,age_high_25 farm_jobs_share first_degree_rate high_skill_jobs_share lower_teachers tertiary_gross wage_emp y_youth_lfp
+neural,backcast_scores_10.csv,37556,52,8,age_high_25 farm_jobs_share high_skill_jobs_share tertiary_gross upper_age upper_survey wage_emp y_youth_lfp
+neural,backcast_scores_20.csv,14475,48,4,adult_employment_rate farm_jobs_share wage_emp y_adult_u
+neural,transfer.csv,30349,61,2,upper_pupils wage_emp
+neural_long,backcast_scores_3.csv,38042,52,9,age25_grad first_degree_rate high_skill_jobs_share lower_gross lower_teachers primary_survey primary_teachers tertiary_teachers upper_gross
+neural_long,backcast_scores_5.csv,37831,52,8,age_high_25 farm_jobs_share first_degree_rate high_skill_jobs_share lower_teachers tertiary_gross wage_emp y_youth_lfp
+neural_long,backcast_scores_10.csv,37556,52,8,age_high_25 farm_jobs_share high_skill_jobs_share tertiary_gross upper_age upper_survey wage_emp y_youth_lfp
+neural_long,backcast_scores_20.csv,14475,48,4,adult_employment_rate farm_jobs_share wage_emp y_adult_u
+neural_long,transfer.csv,30349,61,3,lower_pupils upper_pupils wage_emp
+neural_all,backcast_scores_3.csv,38042,52,9,age25_grad first_degree_rate high_skill_jobs_share lower_gross lower_teachers primary_survey primary_teachers tertiary_teachers upper_gross
+neural_all,backcast_scores_5.csv,37831,52,8,age_high_25 farm_jobs_share first_degree_rate high_skill_jobs_share lower_teachers tertiary_gross wage_emp y_youth_lfp
+neural_all,backcast_scores_10.csv,37556,52,8,age_high_25 farm_jobs_share high_skill_jobs_share tertiary_gross upper_age upper_survey wage_emp y_youth_lfp
+neural_all,backcast_scores_20.csv,14475,48,4,adult_employment_rate farm_jobs_share wage_emp y_adult_u
+neural_all,transfer.csv,30349,61,2,lower_pupils upper_pupils

@@ -1,0 +1,9 @@
+file,old,rerun,same,numeric_differences,string_differences
+results.csv.gz,18516,18516,True,0,0
+pairs.csv.gz,6201,6201,True,0,0
+jobs_to_school.csv.gz,4546,4546,True,0,0
+all_comparisons.csv.gz,39235,39235,True,0,0
+weak_did.csv,744,744,True,0,0
+common.csv.gz,8400,8400,True,0,0
+crosscheck.csv,180,180,True,0,0
+persistence.csv,778,778,True,0,0

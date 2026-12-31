@@ -1,0 +1,62 @@
+sample_old,sample_new,family,step,change,support,n
+base,feb_exact,matrix,February dates,gained,changed raw p,214
+base,feb_exact,matrix,February dates,gained,new support,8
+base,feb_exact,matrix,February dates,gained,same raw p,1
+base,feb_exact,matrix,February dates,lost,changed raw p,92
+base,feb_exact,matrix,February dates,retained,changed raw p,1148
+base,feb_exact,matrix,February dates,retained,same raw p,1263
+base,common_exact,matrix,Release and country universe,gained,changed raw p,152
+base,common_exact,matrix,Release and country universe,gained,same raw p,2
+base,common_exact,matrix,Release and country universe,lost,changed raw p,470
+base,common_exact,matrix,Release and country universe,lost,lost support,3
+base,common_exact,matrix,Release and country universe,retained,changed raw p,1719
+base,common_exact,matrix,Release and country universe,retained,same raw p,311
+common_exact,expanded_exact,matrix,Revised dates,gained,changed raw p,503
+common_exact,expanded_exact,matrix,Revised dates,gained,new support,46
+common_exact,expanded_exact,matrix,Revised dates,lost,changed raw p,216
+common_exact,expanded_exact,matrix,Revised dates,retained,changed raw p,1642
+common_exact,expanded_exact,matrix,Revised dates,retained,same raw p,326
+base,expanded_exact,matrix,Combined changes,gained,changed raw p,453
+base,expanded_exact,matrix,Combined changes,gained,new support,39
+base,expanded_exact,matrix,Combined changes,gained,same raw p,2
+base,expanded_exact,matrix,Combined changes,lost,changed raw p,480
+base,expanded_exact,matrix,Combined changes,retained,changed raw p,1813
+base,expanded_exact,matrix,Combined changes,retained,same raw p,210
+base,feb_exact,screen,February dates,gained,changed raw p,25
+base,feb_exact,screen,February dates,lost,changed raw p,3
+base,feb_exact,screen,February dates,retained,changed raw p,76
+base,feb_exact,screen,February dates,retained,same raw p,49
+base,common_exact,screen,Release and country universe,gained,changed raw p,2
+base,common_exact,screen,Release and country universe,lost,changed raw p,32
+base,common_exact,screen,Release and country universe,retained,changed raw p,78
+base,common_exact,screen,Release and country universe,retained,same raw p,18
+common_exact,expanded_exact,screen,Revised dates,gained,changed raw p,56
+common_exact,expanded_exact,screen,Revised dates,gained,new p,1
+common_exact,expanded_exact,screen,Revised dates,gained,new support,1
+common_exact,expanded_exact,screen,Revised dates,lost,changed raw p,3
+common_exact,expanded_exact,screen,Revised dates,retained,changed raw p,77
+common_exact,expanded_exact,screen,Revised dates,retained,same raw p,18
+base,expanded_exact,screen,Combined changes,gained,changed raw p,37
+base,expanded_exact,screen,Combined changes,gained,new support,1
+base,expanded_exact,screen,Combined changes,lost,changed raw p,13
+base,expanded_exact,screen,Combined changes,retained,changed raw p,97
+base,expanded_exact,screen,Combined changes,retained,same raw p,18
+base,feb_exact,all-tests,February dates,gained,changed raw p,24
+base,feb_exact,all-tests,February dates,lost,changed raw p,1
+base,feb_exact,all-tests,February dates,retained,changed raw p,73
+base,feb_exact,all-tests,February dates,retained,same raw p,44
+base,common_exact,all-tests,Release and country universe,gained,changed raw p,3
+base,common_exact,all-tests,Release and country universe,lost,changed raw p,25
+base,common_exact,all-tests,Release and country universe,retained,changed raw p,76
+base,common_exact,all-tests,Release and country universe,retained,same raw p,17
+common_exact,expanded_exact,all-tests,Revised dates,gained,changed raw p,57
+common_exact,expanded_exact,all-tests,Revised dates,gained,new p,1
+common_exact,expanded_exact,all-tests,Revised dates,gained,new support,1
+common_exact,expanded_exact,all-tests,Revised dates,lost,changed raw p,3
+common_exact,expanded_exact,all-tests,Revised dates,retained,changed raw p,76
+common_exact,expanded_exact,all-tests,Revised dates,retained,same raw p,17
+base,expanded_exact,all-tests,Combined changes,gained,changed raw p,44
+base,expanded_exact,all-tests,Combined changes,gained,new support,1
+base,expanded_exact,all-tests,Combined changes,lost,changed raw p,11
+base,expanded_exact,all-tests,Combined changes,retained,changed raw p,90
+base,expanded_exact,all-tests,Combined changes,retained,same raw p,17
