@@ -1,0 +1,202 @@
+repository_path,value,calculation,n,max_diff
+competition-dec30/crossings.csv,change,after − before,311,0.0
+council-dec30/consumption/results/countries.csv,gain,baseline − augmented,240,9.000067358044817e-11
+council-dec30/consumption/results/primary.csv,gain,baseline − augmented,2,9.140045664768337e-11
+council-dec30/consumption/results/scores.csv,gain,baseline − augmented,29,9.699913094962653e-11
+council-dec30/consumption/results/sensitivity.csv,gain,baseline − augmented,36,9.160044944778178e-11
+council-dec30/graduates/summary.csv,difference,after − before,430,1.0000007766297614e-10
+council-dec30/repeaters/results/periods.csv,dN,dT − dR,2215,2.9103830456733704e-11
+council-dec30/repeaters/results/ratio_terms.csv,dN,dT − dR,36,5.820766091346741e-11
+council-dec31/age-attendance/means.csv,gap,gross − net,132,3.3306690738754696e-15
+council-dec31/china-hiring/slot-change.csv,change,new − old,36,0.0
+council-dec31/youth-level/results.csv,gap,after − before,313,7.466249840604178e-15
+did-administration/admin_tests.csv,change,after − prior,1466,1.0658141036401503e-14
+did-administration/admin_tests.csv,post_change,after − during,1466,7.105427357601002e-15
+did-administration/signal.csv,change,after − prior,54,6.661338147750939e-16
+did-administration/signal.csv,post_change,after − during,54,5.551115123125783e-16
+did-dec31/all_results.csv,effect,treated_change − control_change,2392,4.840572387365683e-13
+did-dec31/cross.csv,effect,treated_change − control_change,413,1.2878587085651816e-13
+did-dec31/estimates.csv,effect,treated_change − control_change,1168,9.592326932761353e-14
+did-dec31/extensions.csv,effect,treated_change − control_change,484,2.5135449277513544e-13
+did-dec31/focused.csv,effect,treated_change − control_change,51,6.17284001691587e-14
+did-dec31/pauses.csv,effect,treated_change − control_change,180,4.840572387365683e-13
+did-dec31/persistence.csv,effect,treated_change − control_change,72,4.840572387365683e-13
+did-dec31/primary.csv,effect,treated_change − control_change,24,7.460698725481052e-14
+did-economy/all_comparisons.csv.gz,change,after − prior,39235,5.062616992290714e-14
+did-economy/all_comparisons.csv.gz,post_change,after − during,31248,2.1316282072803006e-14
+did-economy/all_comparisons.csv.gz,during_change,during − prior,39235,4.463096558993129e-14
+did-economy/common.csv.gz,change,after − prior,8400,1.4210854715202004e-14
+did-economy/common.csv.gz,post_change,after − during,8400,1.4210854715202004e-14
+did-economy/common.csv.gz,during_change,during − prior,8400,1.4210854715202004e-14
+did-economy/historical.csv,change,after − prior,72,8.881784197001252e-16
+did-economy/historical.csv,post_change,after − during,54,8.881784197001252e-16
+did-economy/historical.csv,during_change,during − prior,72,8.881784197001252e-16
+did-economy/influence.csv,change,after − prior,517,4.263256414560601e-14
+did-economy/influence.csv,during_change,during − prior,517,2.4868995751603507e-14
+did-economy/jobs_to_school.csv.gz,change,after − prior,4546,1.0658141036401503e-14
+did-economy/jobs_to_school.csv.gz,post_change,after − during,4278,8.881784197001252e-15
+did-economy/jobs_to_school.csv.gz,during_change,during − prior,4546,1.0658141036401503e-14
+did-economy/pairs.csv.gz,change,after − prior,6201,5.1514348342607263e-14
+did-economy/pairs.csv.gz,during_change,during − prior,6201,4.463096558993129e-14
+did-economy/prebalanced.csv,change,after − prior,756,1.7763568394002505e-14
+did-economy/prebalanced.csv,during_change,during − prior,756,1.4210854715202004e-14
+did-economy/results.csv.gz,change,after − prior,18516,2.842170943040401e-14
+did-economy/results.csv.gz,post_change,after − during,18516,1.4210854715202004e-14
+did-economy/results.csv.gz,during_change,during − prior,18516,1.4210854715202004e-14
+did-economy/weak_did.csv,change,after − prior,744,2.6645352591003757e-14
+did-economy/weak_did.csv,during_change,during − prior,744,2.6645352591003757e-14
+did-matched/all_tests.csv.gz,change,after − prior,19769,2.842170943040401e-14
+did-matched/all_tests.csv.gz,post_change,after − during,19769,2.842170943040401e-14
+did-matched/contrasts.csv.gz,change,after − prior,14170,1.4210854715202004e-14
+did-matched/contrasts.csv.gz,post_change,after − during,14170,1.4210854715202004e-14
+did-matched/shift_frequency.csv,change,after − prior,534,2.1316282072803006e-14
+did-matched/shift_frequency.csv,post_change,after − during,534,2.1316282072803006e-14
+did-matched/timing.csv.gz,change,after − prior,5065,7.105427357601002e-15
+did-matched/timing.csv.gz,post_change,after − during,5065,7.105427357601002e-15
+did-review/checks.csv,did,post_gap − pre_gap,24,0.0
+did-review/coverage.csv,did,post_gap − pre_gap,82,0.0
+did-review/donors.csv,did,post_gap − pre_gap,114,0.0
+did-review/extra.csv,did,post_gap − pre_gap,438,0.0
+did-review/further.csv,did,post_gap − pre_gap,195,0.0
+did-review/panel.csv,did,post_gap − pre_gap,2977,0.0
+did-review/staffing.csv,did,post_gap − pre_gap,32,0.0
+did-review/wealth.csv,did,post_gap − pre_gap,551,0.0
+did-screen/focus.csv,did,post_gap − pre_gap,168,0.0
+did-screen/survey_check.csv,did,post_gap − pre_gap,10,0.0
+did-state/balanced.csv,did,post_gap − pre_gap,168,0.0
+did-state/complete_trends.csv,did,post_gap − pre_gap,1374,0.0
+did-state/historical_tests.csv,did,post_gap − pre_gap,1374,0.0
+four-tests/08/inputs/wording_audit.csv,diff,post − pre,54,1.000000002422674e-08
+overnight-jan01/adjusted_hits.csv,change,after − prior,14,7.105427357601002e-15
+overnight-jan01/adjusted_hits.csv,post_change,after − during,2,4.440892098500626e-16
+overnight-jan01/adjusted_hits.csv,during_change,during − prior,14,5.329070518200751e-15
+overnight-jan01/administrative-tests.csv,change,after − prior,4424,1.4210854715202004e-14
+overnight-jan01/administrative-tests.csv,post_change,after − during,4424,7.105427357601002e-15
+overnight-jan01/headline_estimates.csv,did,post_gap − pre_gap,104,0.0
+overnight-jan01/november-economy-original-calendar.csv,change,after − prior,5,7.105427357601002e-15
+overnight-jan01/november-economy-original-calendar.csv,during_change,during − prior,5,3.552713678800501e-15
+overnight-jan01/november-economy-screen.csv,change,after − prior,14,7.105427357601002e-15
+overnight-jan01/november-economy-screen.csv,post_change,after − during,1,2.220446049250313e-16
+overnight-jan01/november-economy-screen.csv,during_change,during − prior,14,5.329070518200751e-15
+overnight-jan01/pauses.csv,effect,treated_change − control_change,720,1.0000007932831068e-08
+sustained-expansion/simulation/annual.csv.gz,gap,treated − control,16443,1.0000008821009487e-08
+competition-dec30/quintile_results.csv,holm,holm(p),20,0.0
+council-dec30/conditions/results.csv,holm,holm(p),10,0.0
+council-dec31/age-attendance/estimates.csv,holm,holm(p),1101,0.0
+council-dec31/age-benchmark/november/results.csv,holm,holm(p),4,0.0
+council-dec31/age-benchmark/results.csv,holm,holm(p),4,0.0
+council-dec31/age-review/age_tests.csv,holm,holm(p),6,0.0
+council-dec31/age-staff/estimates.csv,holm,holm(p),6,0.0
+council-dec31/alignment/all-tests.csv,holm_all,holm(p),5865,0.0
+council-dec31/alignment/all-tests.csv,bh_all,fdr_bh(p),5865,2.220446049250313e-16
+council-dec31/alignment/all-tests.csv,by_all,fdr_by(p),5865,1.1102230246251565e-16
+council-dec31/alignment/follow-up.csv,holm_all,holm(p),1283,0.0
+council-dec31/alignment/follow-up.csv,bh_all,fdr_bh(p),1283,1.1102230246251565e-16
+council-dec31/alignment/follow-up.csv,by_all,fdr_by(p),1283,5.551115123125783e-17
+council-dec31/alignment/screen.csv,holm_all,holm(p),4383,0.0
+council-dec31/alignment/screen.csv,bh_all,fdr_bh(p),4383,1.1102230246251565e-16
+council-dec31/alignment/screen.csv,by_all,fdr_by(p),4383,2.220446049250313e-16
+council-dec31/allocation/audit-results.csv,holm,holm(p),378,0.0
+council-dec31/allocation/estimates.csv,holm,holm(p),5168,0.0
+council-dec31/birth-flows/scores.csv,holm,holm(p),12,0.0
+council-dec31/boundaries/estimates.csv,holm,holm(p),1467,0.0
+council-dec31/brazil-capacity/estimates.csv,holm,holm(p),81,0.0
+council-dec31/brazil/estimates.csv,holm,holm(p),145,0.0
+council-dec31/china-link/primary.csv,holm,holm(p),4,0.0
+council-dec31/cohorts/scores.csv,holm,holm(p),14,0.0
+council-dec31/completion/estimates.csv,holm,holm(p),4,0.0
+council-dec31/coverage/gaps.csv,holm,holm(p),12,0.0
+council-dec31/feeders/estimates.csv,holm,holm(p),216,0.0
+council-dec31/finance/estimates.csv,holm,holm(p),265,7.771561172376096e-16
+council-dec31/finance/teacher-estimates.csv,holm,holm(p),570,5.551115123125783e-16
+council-dec31/first-grade/results.csv,holm,holm(p),103,0.0
+council-dec31/gate/contrasts.csv,holm,holm(p),6,0.0
+council-dec31/grade-replication/comparisons.csv,holm,holm(p),8,0.0
+council-dec31/grade-replication/scores.csv,holm,holm(p),4,0.0
+council-dec31/institutions/estimates.csv,holm,holm(p),9,0.0
+council-dec31/joint/comparisons.csv,holm,holm(p),2550,0.0
+council-dec31/lead/results.csv,holm,holm(p),82,2.55351295663786e-15
+council-dec31/payroll-paths/estimates.csv,holm,holm(p),327,1.2212453270876722e-15
+council-dec31/payroll-paths/joint.csv,holm,holm(p),327,1.2212453270876722e-15
+council-dec31/piaac-review/review.csv,holm,holm(p),72,0.0
+council-dec31/piaac/adjusted.csv,holm,holm(p),951,0.0
+council-dec31/policy/estimates.csv,holm,holm(p),198,0.0
+council-dec31/qualifications/estimates.csv,holm,holm(p),18,7.771561172376096e-16
+council-dec31/review/audit.csv,holm,holm(p),28,1.2212453270876722e-15
+council-dec31/smoothing/estimates.csv,holm,holm(p),122,5.551115123125783e-16
+council-dec31/smoothing/joint.csv,holm,holm(p),122,5.551115123125783e-16
+council-dec31/smoothing/review.csv,holm,holm(p),420,1.7763568394002505e-15
+council-dec31/spillovers/results.csv,holm,holm(p),675,0.0
+council-dec31/years/effects.csv,holm,holm(p),4,0.0
+council-dec31/youth-dhs/results.csv,holm,holm(p),5,0.0
+council-dec31/youth-entry/age_jobs.csv,holm,holm(p),24,1.42928988e-10
+council-dec31/youth-entry/path_drivers.csv,holm,holm(p),48,1.6999999963296375e-08
+council-dec31/youth-floor/results.csv,holm,holm(p),4,1.9999999989472883e-09
+council-dec31/youth-global/age_results.csv,holm,holm(p),8,5.999999996841865e-09
+council-dec31/youth-global/cohort_sources.csv,holm,holm(p),16,7.999999968033578e-10
+council-dec31/youth-global/cohort_timing.csv,holm,holm(p),13,3.0000000039720476e-08
+council-dec31/youth-global/completion_results.csv,holm,holm(p),4,1.9999999920083944e-12
+council-dec31/youth-global/continuation.csv,holm,holm(p),4,1.000000006412538e-09
+council-dec31/youth-global/gender_results.csv,holm,holm(p),8,0.0
+council-dec31/youth-global/intake.csv,holm,holm(p),2,9.999999994736442e-09
+council-dec31/youth-global/net_response.csv,holm,holm(p),9,3.999999997894577e-09
+council-dec31/youth-global/primary.csv,holm,holm(p),4,1.9999999920083944e-11
+council-dec31/youth-global/recessions.csv,holm,holm(p),7,0.0
+council-dec31/youth-level/paired_trend_results.csv,holm,holm(p),8,0.0
+council-dec31/youth-level/results.csv,holm,holm(p),6,0.0
+council-dec31/youth-level/sensitivity.csv,holm,holm(p),8,0.0
+council-dec31/youth-students/after.csv,holm,holm(p),24,0.0
+council-dec31/youth-students/timing.csv,holm,holm(p),24,7.999999995789153e-09
+dhs-advantage/summary.csv,holm,holm(p),3,3.469446951953614e-18
+dhs-positional-competition/summary.csv,holm,holm(p),8,0.0
+diagnostics-dec29/paired_ranks.csv,holm,holm(p),4,0.0
+did-economy/all_comparisons.csv.gz,total_holm,holm(change_p),39235,0.0
+did-economy/all_comparisons.csv.gz,total_bh,fdr_bh(change_p),39235,2.220446049250313e-16
+did-economy/all_comparisons.csv.gz,total_by,fdr_by(change_p),39235,2.220446049250313e-16
+did-economy/common.csv.gz,change_holm,holm(change_p),8400,0.0
+did-economy/common.csv.gz,change_by,fdr_by(change_p),8400,0.0
+did-economy/historical.csv,change_holm,holm(change_p),72,0.0
+did-economy/historical.csv,change_by,fdr_by(change_p),72,0.0
+did-economy/jobs_to_school.csv.gz,change_holm,holm(change_p),4546,0.0
+did-economy/jobs_to_school.csv.gz,change_by,fdr_by(change_p),4546,0.0
+did-economy/pairs.csv.gz,change_holm,holm(change_p),6201,0.0
+did-economy/pairs.csv.gz,change_by,fdr_by(change_p),6201,2.220446049250313e-16
+did-economy/prebalanced.csv,change_holm,holm(change_p),756,0.0
+did-economy/prebalanced.csv,change_by,fdr_by(change_p),756,2.220446049250313e-16
+did-economy/results.csv.gz,change_holm,holm(change_p),18516,0.0
+did-economy/results.csv.gz,change_by,fdr_by(change_p),18516,0.0
+did-economy/weak_did.csv,change_holm,holm(change_p),744,0.0
+did-economy/weak_did.csv,change_by,fdr_by(change_p),744,0.0
+did-fifteen/results.csv,holm,holm(p),270,0.0
+did-matched/all_tests.csv.gz,all_holm,holm(change_p),19769,0.0
+did-matched/all_tests.csv.gz,all_by,fdr_by(change_p),19769,0.0
+did-screen/all_tests.csv,holm_all,holm(p),5856,0.0
+did-screen/all_tests.csv,bh_all,fdr_bh(p),5856,2.220446049250313e-16
+did-screen/all_tests.csv,by_all,fdr_by(p),5856,2.220446049250313e-16
+did-screen/corrected.csv,holm_all,holm(p),4380,0.0
+did-screen/corrected.csv,bh_all,fdr_bh(p),4380,2.220446049250313e-16
+did-screen/corrected.csv,by_all,fdr_by(p),4380,2.220446049250313e-16
+did-screen/focus.csv,holm_all,holm(p),168,0.0
+did-screen/focus.csv,bh_all,fdr_bh(p),168,2.220446049250313e-16
+did-screen/focus.csv,by_all,fdr_by(p),168,2.220446049250313e-16
+did-screen/gdp.csv,holm_all,holm(p),21,0.0
+did-screen/gdp.csv,bh_all,fdr_bh(p),21,3.469446951953614e-18
+did-screen/gdp.csv,by_all,fdr_by(p),21,1.1102230246251565e-16
+did-screen/global.csv,holm_all,holm(p),4380,0.0
+did-screen/global.csv,bh_all,fdr_bh(p),4380,2.220446049250313e-16
+did-screen/global.csv,by_all,fdr_by(p),4380,1.1102230246251565e-16
+did-screen/new_tests.csv,holm_all,holm(p),1277,0.0
+did-screen/new_tests.csv,bh_all,fdr_bh(p),1277,2.220446049250313e-16
+did-screen/new_tests.csv,by_all,fdr_by(p),1277,5.551115123125783e-17
+did-takeoff/adjusted.csv,holm,holm(p),84,0.0
+empirical-tests/country_record_scores.csv,holm,holm(p),11,0.0
+empirical-tests/macro_with_productivity.csv,holm,holm(p),225,8.881784197001252e-16
+empirical-tests/paired_ranks.csv,holm,holm(p),4,0.0
+four-tests/01/inputs/summary.csv,holm,holm(p),3,3.469446951953614e-18
+four-tests/01/inputs/timing.csv,holm,holm(p),8,0.0
+overnight-jan01/youth-surveys.csv,holm,holm(p),10,0.0
+pause-overlap/pause-results.csv,holm,holm(p),48,2.220446049250313e-16
+persistence-hysteresis/government/tests.csv,holm,holm(p),12,8.000017315268337e-12
+pipeline-timing/scores.csv,holm,holm(p),12,0.0
+progression-dec30/labour/status_checks.csv,holm,holm(p),12,0.0
+spending-offsets/tests.csv,holm,holm(p),9,4.0000000002798214e-10

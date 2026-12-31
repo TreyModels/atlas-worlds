@@ -1,0 +1,5 @@
+years,scored,wins,outcomes
+3,52,9,"age25_grad, first_degree_rate, high_skill_jobs_share, lower_gross, lower_teachers, primary_survey, primary_teachers, tertiary_teachers, upper_gross"
+5,52,8,"age_high_25, farm_jobs_share, first_degree_rate, high_skill_jobs_share, lower_teachers, tertiary_gross, wage_emp, y_youth_lfp"
+10,52,8,"age_high_25, farm_jobs_share, high_skill_jobs_share, tertiary_gross, upper_age, upper_survey, wage_emp, y_youth_lfp"
+20,48,4,"adult_employment_rate, farm_jobs_share, wage_emp, y_adult_u"

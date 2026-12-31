@@ -1,0 +1,25 @@
+sample,rows,p,holm,family
+Original checklist,4380,3869,129,Checklist
+Household join corrected,4380,3867,127,Checklist
+Feb 1998–24,112998,112266,2503,National matrix
+Feb extended,113118,112386,2634,National matrix
+Nov 1998–24,109869,109180,2184,National matrix
+Nov extended,110684,109995,2517,National matrix
+Feb 1998–24,4383,3871,128,Checklist
+Feb extended,4404,3895,150,Checklist
+Nov 1998–24,4198,3689,98,Checklist
+Nov extended,4261,3763,153,Checklist
+Feb 1998–24,5865,5338,123,Combined family
+Feb extended,5892,5368,146,Combined family
+Nov 1998–24,5558,5031,102,Combined family
+Nov extended,5663,5155,152,Combined family
+Feb 1998–24,39235,31144,4,Economy
+Feb 1998–24,19769,7216,0,Matched
+Feb extended,46407,37283,14,Economy
+Feb extended,20441,8325,0,Matched
+Nov 1998–24,38028,29587,5,Economy
+Nov 1998–24,19230,6709,0,Matched
+Nov extended,45585,36474,14,Economy
+Nov extended,19900,8088,0,Matched
+imputed,504572,504572,3,ILOSTAT
+observed,339414,339414,66,ILOSTAT

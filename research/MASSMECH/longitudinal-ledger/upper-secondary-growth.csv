@@ -1,0 +1,10 @@
+version,series,direction,group,sample,windows,countries,roll,age,completion,residual,predicted_up,covers,actual_up
+original,aligned,all,pause,growth,94,57,14.3078681,3.061929945,3.917930112,7.328008047,80,23,94
+original,aligned,growing,pause,growth,66,40,16.23920184,5.815845398,4.735102748,5.688253692,66,22,66
+original,aligned,shrinking,pause,growth,28,19,9.656805292,-2.889842758,2.101805974,10.44484207,14,1,28
+extended,aligned,all,pause,growth,95,58,14.6025113,3.099656238,3.967991847,7.534863218,81,23,95
+extended,aligned,growing,pause,growth,67,41,16.60890847,5.802045631,4.785990749,6.020872089,67,22,67
+extended,aligned,shrinking,pause,growth,28,19,9.656805292,-2.889842758,2.101805974,10.44484207,14,1,28
+november,aligned,all,pause,growth,110,63,13.60999902,2.592944935,3.800073112,7.216980972,90,31,110
+november,aligned,growing,pause,growth,77,44,14.98710593,5.559766092,4.582959091,4.84438075,77,30,77
+november,aligned,shrinking,pause,growth,33,24,9.357488258,-3.907371754,2.518036766,10.74682325,13,1,33

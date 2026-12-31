@@ -1,0 +1,114 @@
+commit,date,summary
+6913e6dd,2027-01-01,Complete overnight numerical checks through 06:00 Shanghai time
+e1d56c38,2027-01-01,Recalculate youth employment and completion comparisons with the extended school calendars
+21e9d044,2027-01-01,Restore the full results table and verify the Grade 1 comparisons in all four panels
+b7e52246,2027-01-01,Recalculate MASSMECH comparisons on the extended histories and reconcile the archived estimates
+f4896fd2,2027-01-01,Extend national schooling and economic histories and compare longer training windows
+7565f11f,2027-01-01,Audit neural forecasts after enrolment pauses and identify additional training histories
+207740a2,2026-12-31,Test reverse national forecasts over three to twenty years
+3943c433,2026-12-31,Train a shared neural network on MASSMECH histories and bound age-specific occupational access
+7ba034ed,2026-12-31,Trace youth unemployment and skilled work across five-year birth cohorts
+7e07e8d2,2026-12-31,"Compare youth unemployment gaps, graduate growth and job access in 28 economies"
+a3fd9f8a,2026-12-31,Link youth unemployment to employment and schooling during economic growth
+c769ec85,2026-12-31,Separate China’s youth employment losses from changes in cohort size and participation
+9c0e285a,2026-12-31,Compare school growth across labour market cycles and distinguish Chinese admissions from exam demand
+54215a11,2026-12-31,Align youth unemployment with school cohorts and trace China’s graduation surge
+10a25d8b,2026-12-31,"Trace China’s shift toward ordinary high school, civil-service eligibility and urban youth unemployment"
+be72ea0d,2026-12-31,Track school progression and distinguish reported hiring qualifications from job demands
+d043b0eb,2026-12-31,Test upper-secondary growth against ordinary forecasts and compare education and health payrolls
+9a7741ca,2026-12-31,Distinguish upper-secondary rolls from age-specific participation and trace payroll protection
+e21c02ac,2026-12-31,Correct grade repetition timing and test the sources of school expansion
+ef8e2772,2026-12-31,Test delayed primary intake as a predictor of lower-secondary growth
+c7879b6c,2026-12-31,"Publish MASSMECH panel studies, fiscal checks, birth cohorts and pause reanalysis"
+a26fecf1,2026-12-31,Test fifteen MASSMECH mechanisms with earlier trends and family-wide correction
+714568f5,2026-12-31,"Compare schooling policy changes, funding reversals and expansion after enrolment pauses"
+d2b64c88,2026-12-30,"Compare upper-secondary growth with prior completion, cohort sizes and labour outcomes"
+7800e90a,2026-12-30,Extend MASSMECH odds tests with mixed DHS and MICS windows and calibrated simulations
+e7213a54,2026-12-30,"Add MASSMECH wealth-quintile competition, odds and simulation comparisons"
+a1d5b1ff,2026-12-30,Compare employment and value added during schooling gains and check electricity access in schools against population coverage
+6ff35f0e,2026-12-30,Verify demographic cohort dates and compare parental ratings of cost and school reputation
+72d6ff96,2026-12-30,Compare pupil and staff growth during ratio pauses and opposite funding changes between levels
+dbe87db9,2026-12-30,Distinguish budget growth from changing education shares and compare graduate and staffing sequences
+10ede8f4,2026-12-30,"Distinguish expansion from route shifts, training displacement and study time"
+324d9399,2026-12-30,Compare school admissions criteria and bound regional apprenticeship matching
+b263f46d,2026-12-30,Separate birth registration from certificate fees and teacher hiring from salary authority
+68820d37,2026-12-30,Compare secondary staffing before and after divergent pupil and population shifts
+c2825446,2026-12-30,Compare rival certificate exposure at fixed application status in the Johannesburg audit
+fd54f35b,2026-12-30,Compare two skill disclosure experiments and preserve inconclusive results
+1413a2cb,2026-12-30,Recalculate six schooling discontinuities at two exam cutoffs
+41d5ddbd,2026-12-30,Compare earlier and later primary staffing on identical aid dates
+8293d75d,2026-12-30,Check matching aid and school coverage after the 2020 OECD coding change
+8d4c4790,2026-12-30,"Audit peer-dependent targets, tuition coverage and responses to earnings information"
+1746e228,2026-12-30,Bound overlap between international rank and other reported sources of policy change
+bbb745e5,2026-12-30,Compare the reported length of tuition guarantees and compulsory schooling in two UIS editions
+d256cccd,2026-12-30,Compare assigned attendance conditions in three cash transfer experiments
+b6835a6f,2026-12-30,Separate reported scholarships and imputed student costs from changes in education aid
+7c3fd9ed,2026-12-30,Check degree and institution trade-offs in nine published employer samples
+13fe2a21,2026-12-30,Compare teacher headcounts and professional qualifications as enrolment grew at three school levels
+ecdcb359,2026-12-30,Audit employer skill gaps and bound overlap in reasons for foregoing training
+9faf07e2,2026-12-30,Distinguish school entry from switching providers in two scholarship trials
+474fe0c2,2026-12-30,Check Grade 6 lesson participation against paid tuition in 14 SACMEQ systems
+b8dbcded,2026-12-30,Audit OECD applicant coverage and distinguish French acceptances from starts
+cb32266e,2026-12-30,Decompose primary enrolment growth and audit international repeater coverage
+2d458a27,2026-12-30,"Audit public education funding, household constraints and the ninth compulsory year"
+79d495d8,2026-12-30,Distinguish foreign-funded spending from donor influence in ministry decisions
+3e609dde,2026-12-30,"Compare matched schooling trajectories, stalls and rebounds at four levels"
+fde54d5b,2026-12-29,"Compare nine explanations of mandates, enrolment growth and persistence"
+6038f5f0,2026-12-29,Audit regional matches and compare enrolment forecasts with compulsory-schooling timing
+89d39c46,2026-12-29,Compare five accounts of educational expansion with recovery tests and held-out systems
+1fa837eb,2026-12-29,Document register overlap and time coverage for testing the surplus motor
+e736c8e8,2026-12-29,Test whether expansion continues after temporary support and forecast enrolment in withheld systems
+044048bb,2026-12-29,Compare household and state signals with seven simulated schooling mechanisms under observed gaps
+174cddea,2026-12-29,Record the two MASSMECH demand recovery plans before scoring
+f272e29f,2026-12-29,Test survey error under constant odds for MASSMECH 01 and release reproducible results
+1f2bdeb0,2026-12-29,Freeze MASSMECH 01 constant-odds survey simulations and magnitude check before draws
+70c207ef,2026-12-29,"Publish four revised MASSMECH studies with frozen tests, country results and verified replays"
+e3bd93d9,2026-12-29,Record four MASSMECH supplementary plans with their pre-run Atlas Bridge receipts
+dbaca0d4,2026-12-29,Reproduce eight MASSMECH studies with aggregate data and simulation checks
+7c92d0a0,2026-12-29,Compare household and government education spending on matched dates
+f339f998,2026-12-29,Test the persistence of school spending after sustained wage premium and tax receipt declines
+285304ae,2026-12-29,Archive the Subic Bay occupational and employer vacancy comparisons
+14954798,2026-12-29,Test whether poorer households catching up preceded faster schooling gains among richer households
+4d9b5258,2026-12-29,Test changes in relative education advantage across DHS survey pairs
+5b020314,2026-12-29,Test saturation against the 33-country wealth-gap pattern without a positional response
+9a17b1be,2026-12-29,Compare wealth gaps across stages of schooling in DHS surveys and published WIDE indicators
+3da38523,2026-12-29,Compare Philippine household survey trends with massification mechanisms and audit entry requirements
+d4b34455,2026-12-29,"Test the Philippine credential threshold against hiring rules, earnings and aggregate insurance measures"
+80490fda,2026-12-29,Distinguish surplus incentives from reinvestment and test private enrolment and Philippine progression
+31153a59,2026-12-29,Extend fiscal evidence to 25 years and focus surplus motor paper on identification
+61005338,2026-12-29,"Clarify surplus motor argument, relocate three checks and align fee charts"
+14f216b4,2026-12-29,Show individual detection rates and opposing effects in Figures 6b and 7
+47a639d9,2026-12-29,Revise In Search of the Surplus Motor with paired recovery checks and Figure 7
+eecdfe97,2026-12-29,"Replay injected school signals, nulls and opposing responses with verification"
+41b8bf77,2026-12-29,Freeze MASSMECH signal injection and recovery experiment
+833a1d32,2026-12-29,Report all MASSMECH diagnostic outcomes and include replay inputs
+91e5a298,2026-12-29,"Freeze MASSMECH precision, opposing associations, persistence and exposure diagnostics"
+fb6566e6,2026-12-27,Typeset MASSMECH in LaTeX and compare school forecasts across horizons
+e365000f,2026-12-27,Revise MASSMECH fee and intake evidence and publish its replication index
+6899f5b3,2026-12-27,"Revise MASSMECH around ordered expansion, family decisions and tested forecasts"
+f92adec6,2026-12-27,Finalize global paper with fee histories and paired labour-market evidence
+d1f21878,2026-12-27,Explain all 66 reported-endpoint ILO hits on paired support and common multiplicity
+aad27f44,2026-12-27,Lock same-support diagnosis of all observed ILO hits
+172439f7,2026-12-27,"Publish full two-direction ILO matrix, farm occupations, imputation validation and every miss"
+d4fefe09,2026-12-27,Preserve raw-vintage hashes for all eligible ILO tables and index occupation tests
+4ea90387,2026-12-27,"Implement CPI supplement, classification labels and full QA ledger"
+73e08530,2026-12-27,Lock real local earnings extension with national CPI deflation
+0518e7a5,2026-12-27,Add catalogue matrix runner and observed and imputed agricultural employment tests
+cf56bb71,2026-12-27,Lock agricultural employment counts and shares companion
+9a963f70,2026-12-27,Freeze ILO catalogue-wide bidirectional schooling matrix and eligibility rules
+2dc3ffa6,2026-12-27,Restore three credential values and distinguish household gains from fiscal and productivity returns
+c863d564,2026-12-27,Revise global massification paper around historical origins and tested mechanisms
+c81e64bb,2026-12-27,"Publish all 28 lead checks, paired tests, cases and coverage limits"
+c4e4fb9b,2026-12-27,Lock paired directional productivity test before computing covariance
+c37ac5e8,2026-12-27,"Lock eleven country-level tests on wealth, electricity and budgets"
+ac4f8004,2026-12-27,Lock stress checks for leads 11–28 before execution
+ee86e7c2,2026-12-27,Lock follow-ups for leads 1–10 and archive source reader
+4ff6b53a,2026-12-27,Record successful 2025 Eurostat retrieval and construct check
+e9ffb57c,2026-12-27,Publish every scored and unscored cell of the locked mechanism tests
+86107a04,2026-12-27,Freeze twelve schooling and fertility transport tests before scoring
+8aef9cf1,2026-12-27,Score reciprocal productivity forecasts and serialize MASSMECH empirical jobs
+6f0aa91c,2026-12-27,Lock reciprocal productivity forecast benchmarks and support criteria
+421bab5d,2026-12-27,"Audit 28 research leads, correct November forecast leakage and verify recovery calls"
+72a23734,2026-12-27,"Publish blinded four-way mechanism calls, outsider checks and all misses"
+4fa316f5,2026-12-27,Freeze four-way MASSENG recovery and outsider scoring before simulation
+c4bde804,2026-12-27,Publish MASSMECH project catalog and versioned manuscripts
