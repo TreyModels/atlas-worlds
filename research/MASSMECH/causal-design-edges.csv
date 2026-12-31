@@ -133,3 +133,8 @@ China graduate admissions,rose despite a fall in,masters examination registratio
 China graduate admissions,grew proportionally to,bachelors graduates 2023 to 2025,council-dec31/china-choices/comparison.csv
 China civil service eligibility,coincided with rising competition,central government posts,council-dec31/china-choices/README.md
 China youth labour market,recorded more unemployed and fewer employed,ages 15 to 24 from 2019 to 2023,council-dec31/china-tertiary/population.csv
+GDP growth with falling adult employment,coincides with,larger youth unemployment increases,council-dec31/youth-triad/growth.csv
+Adult employment declines,coincide with,less employment among youth outside schooling,council-dec31/youth-triad/search.csv
+School expansion,persists under both signs of,adult employment change during growth,council-dec31/youth-triad/persistence.csv
+Initial schooling levels,interact weakly after labour structure adjustment with,youth unemployment response to adult employment,council-dec31/youth-triad/levels.csv
+China youth unemployment 2019 to 2023,rose most among,76 growing economies with complete data,council-dec31/youth-triad/china_peers.csv
