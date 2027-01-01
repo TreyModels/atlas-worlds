@@ -1,0 +1,93 @@
+\input{series.tex}
+\begin{document}
+\paper{09}{Forecasting Secondary Enrolment}{What can a ministry learn from the school returns of other countries?}
+
+\minor{Abstract}
+I used the earlier national returns of other countries to estimate how many pupils a country would have in its secondary schools three years later. Across all available dates the neural network predicted the rate of growth more accurately than three simpler forecasts at both levels. How much would it have helped to know how many children were coming through the preceding level? In the 84 countries for which I could make this estimate at lower secondary, the mean absolute errors were 7.91 log points for the network and 8.75 for the progression forecast. At upper secondary they were 13.37 and 15.20 in 82 countries. Both differences were uncertain. When the errors were expressed in pupils, the progression forecast had the smaller average error at both levels. The average errors differed by nearly 29,000 pupils at lower secondary and by fewer than 1,200 at upper secondary.
+
+\major{How many pupils will there be in three years?}
+
+In 2017 a ministry expecting a larger number of children to finish primary school could have made a fairly good guess about the size of the next class entering secondary school. How many pupils would there be in the secondary schools in 2020? Some of the children in school in 2017 would still be there. Others would have left, with or without finishing. The ministry would also have to allow for the two classes following the one it knew most about.
+
+I came to this question through Massification and Its Mechanisms (MASSMECH), a study of the expansion of schooling. In an earlier paper I asked how much knowing the size of the last primary class improved a forecast of lower-secondary enrolment one year later. In 971 forecasts, adding the intake figures reduced the mean squared error in log growth by 11.86\%. In pupils, the mean absolute error increased by 1,868. A small gain in predicting the rate of growth in a small country could easily be outweighed by an error in a much larger one.
+
+I subsequently tried to predict changes in a much wider range of national statistics. I wanted to know whether the earlier records of other countries could tell me anything about what would happen in a country I had left out of the estimation. Of 61 outcomes, two met the criterion I had set for the three-year forecasts. These were the numbers enrolled in lower and upper secondary. Both were better predicted by a neural network than by assuming no change, repeating the previous three years' growth or fitting a ridge regression, after allowing for the number of comparisons.
+
+The results of that exercise determined the choice of these two outcomes. A ministry, however, has some idea of how many of the children now in school will be in the next grade a year from now. How much of the apparent advantage would remain if I made use of this information?
+
+\clearpage
+\major{What the school returns tell us}
+
+Xiang, Raymer and Gray (2023) developed a model for projecting enrolment by school, academic level and sector. A child transferring from one school to another in the same district would enter the projection twice, once as a departure and once as an arrival. For the district as a whole the two movements would cancel. A national return simplifies the problem in much the same way. It also makes it difficult to distinguish an additional year spent in school from a change in the number of entrants.
+
+Lan and Terbeck (2026) used 200 development indicators to forecast two national indices for 184 countries and regions. They had the earlier records of the countries for which they made their forecasts. I was interested in how well a relationship estimated elsewhere would travel. I therefore withheld both the country and the later years from estimation. The earlier observations for that country supplied the information used to make the forecast.
+
+For upper secondary I would have liked to know the number of children in each grade and the number progressing to the next one. I did not have a comparable series of these transitions. I could, however, estimate the size of the pool from which the schools drew their pupils. For lower secondary I used primary completion. For upper secondary I used lower-secondary completion.
+
+Let $A_s$ be the population of official school age for the level being forecast in year $s$ and $c_s$ the proportion completing the preceding level. I held the official duration $d$ fixed at the value reported for the forecast year. For a three-year course the calculation includes the three successive pools ending in the year of interest. I used
+\[
+    B_s=\sum_{j=0}^{d-1} A_{s-j}c_{s-j},
+    \qquad
+    \widehat N_{t+3}=N_t\frac{B_{t+3}}{B_t}.
+\]
+Dividing each year's population by $d$ to approximate the size of a single age group would give the same answer. The initial roll fixes the scale. The calculation assumes a constant relationship between enrolment and the sum of the pools.
+
+For years after $t$ the projection extended the average annual change in the log of the population over the previous three years. Completion was projected in percentage points, with limits of 1 and 100 percent. Each of these projections can be wrong. The ministry might, for instance, have a more precise idea of how many children would reach secondary school age from the number of births several years earlier.
+
+\minor{The comparison}
+
+For country $i$ the change in the number of pupils, $N$, was
+\[
+    y_{it}=100\log\left(\frac{N_{i,t+3}}{N_{it}}\right).
+\]
+A forecast of zero leaves the number of pupils unchanged. Repeating the previous change gives the same proportional increase or decrease as in the preceding three years. For a forecast $\widehat y_{it}$, the equivalent number of pupils is $N_{it}\exp(\widehat y_{it}/100)$.
+
+The countries were assigned at random to five groups. In turn one group was reserved for the forecasts and a second used to decide when to stop training. The three-year changes used in fitting the model ended by 2016. I made the forecasts for 2017 through 2021, which I could check against the returns for 2020 through 2024. A country could contribute up to five forecasts at each level. In each comparison it received the same weight as a country with only one.
+
+The network had one hidden layer of twenty units. Each unit formed a weighted sum of the inputs and applied a hyperbolic tangent to it. The model then used these twenty quantities to estimate each of the changes separately. A country with a missing wage observation could still contribute to the estimate for enrolment. The inputs included the current levels, their changes over the preceding three years and the year itself. I standardized the series using the training countries, assigned missing observations the training mean and supplied an indicator of their absence. The ridge regression used the same inputs. Two first-grade measures, size and loss, were available only with a further year's delay because their construction used the following year's repeater figures. At each forecast date I used their values for the preceding year in both models.
+
+A second network estimated the difference between actual growth and the growth implied by the progression forecast. Adding this estimate to the progression forecast gave a third prediction. This gave the network a chance to correct the estimate where the relationship between the size of the pool and the number enrolled had changed. I required at least forty training observations for each outcome. For the second fit the two school rolls also had to have a progression estimate.
+
+A date on a national return identifies the year to which the figure refers. An estimate of completion published several years later could have incorporated evidence from both sides of that date. I therefore treat the comparisons as retrospective. To find out what a ministry could have achieved in 2017 I would need the returns in the form in which they were available to it in 2017.
+
+\clearpage
+\major{How far out were the forecasts?}
+
+I used the same countries and dates for all six forecasts wherever the progression estimate could be made. I also compared the four forecasts requiring no progression estimate across all available dates. For each alternative the difference in absolute error was averaged within country. I used a paired $t$ test on these country means and applied Holm's correction separately to the six comparisons in the full sample and the ten in the common sample. The intervals in Figure 2 give the unadjusted uncertainty. Countries in the same region, for instance, could have experienced the same interruption to schooling. The intervals presume independent country errors and do not account for uncertainty from fitting the same model to many countries.
+
+\plate{\includegraphics[width=\linewidth]{figures/errors.pdf}}{1}{Mean absolute error in the three-year forecast.}{Absolute errors were averaged first within each country and then across countries. The forecasts within each comparison use the same countries and dates. Errors are in log points of the change in the number of pupils.}
+
+For the 452 forecasts of lower-secondary enrolment in 118 countries, the network's mean absolute error was 7.81 log points. The next best forecast, from the ridge regression, missed by 8.88. The corresponding comparison at upper secondary involved 413 forecasts in 113 countries. The network missed by 12.34 log points and the next best estimate, that the roll would stay the same, by 13.99. All six differences survived the adjustment for multiple comparisons.
+
+The progression forecast required the population figures and completion rates for a succession of years. This left 323 forecasts at lower secondary and 300 at upper secondary. When I restricted the other four methods to these dates, the network still gave the smallest mean absolute error at each level. Of the three simpler alternatives, only no change was beaten at lower secondary after adjustment. All three differences at upper secondary survived. The result for the ridge regression is particularly instructive. The lower-secondary advantage fell from 1.07 log points to 0.67 simply by changing the dates over which the same forecasts were compared.
+
+\clearpage
+\major{How much did the choice of forecast matter?}
+
+\plate{\includegraphics[width=\linewidth]{figures/differences.pdf}}{2}{Difference in mean absolute error between the network and each alternative.}{A negative difference favours the network. Each observation in the comparison is a country's average difference over its eligible dates. The lines give 95\% confidence intervals for the mean difference across countries.}
+
+The progression calculation missed lower-secondary growth by 0.85 log points more than the network on average. The interval for the difference, taking the network first, extended from $-2.47$ to $+0.78$. At upper secondary the advantage was 1.83 points, with an interval from $-3.93$ to $+0.26$. The adjusted probabilities were .61 and .34. Allowing the second network to correct the progression forecast reduced its error slightly at lower secondary and increased it slightly at upper secondary.
+
+\minor{How many places would the ministry have provided?}
+
+Using the forecast to estimate the number of places required gives a different answer. For lower secondary the progression calculation missed by an average of 175,242 pupils, the network by 204,311. At upper secondary the corresponding errors were 195,568 and 196,751. These are descriptive comparisons. In the larger sample of lower-secondary forecasts, simply repeating the previous growth rate gave a smaller average error in pupils than the network did.
+
+A country which had a million children in its secondary schools and one which had ten thousand could both have been expected to increase enrolment by ten percent. If neither increased enrolment, the errors would have been 100,000 and 1,000 pupils. The countries would have contributed equally to the error in log points. Where a ministry is trying to decide how many additional places to provide, the size of the error in pupils has an obvious importance.
+
+\clearpage
+\major{The school returns by grade}
+
+In lower secondary I could make a more direct estimate for a smaller group of countries. The repetition rate for a grade divides the number repeating it the following year by the number enrolled this year. Where the rate was at least 0.1 percent I recovered the denominator by dividing the repeater count by the rate expressed as a proportion. Thus at $t$ the last grade return I could use was for $t-1$. I required the reported length of lower secondary, between two and five years, to agree at $t$, $t-1$, $t-2$ and $t-4$.
+
+For grade $j$ I divided the number in that grade at $t-1$ by the number in grade $j-1$ at $t-2$. Each year I multiplied the preceding grade's projected enrolment by this ratio. For the first grade I continued the annual proportional change between $t-4$ and $t-1$. Four successive projections gave estimates for $t$ and $t+3$, from which I calculated the three-year growth of the roll. The calculation uses the general programme to estimate growth in the whole of lower secondary. A ratio can exceed one if, for instance, a grade has many repeaters. It is a ratio of two classes in successive years and need not describe the movements of individual children.
+
+The 154 forecasts in 54 countries gave a mean absolute error of 9.06 log points for the grade projection and 7.66 for the network. The difference of $-1.40$ points had a 95\% interval of $-2.93$ to $+0.12$ ($p=.070$ before adjustment). The other forecasts missed by 9.08 points for no change, 9.13 for previous growth and 8.59 for ridge regression. These results give little reason to expect the network to displace a ministry's grade projections, particularly where it can distinguish between a child repeating a grade and one entering it for the first time.
+
+The size of a class coming through primary school gives some indication of how many children will reach secondary school. How much that knowledge adds depends on what was already known about the size of the generation, the recent history of the secondary schools and the children who were in them. Where the progression estimate was available, the much larger collection of national statistics produced a smaller error in the rate of growth and a larger error in pupils at each level.
+
+\major{References and data}
+\sourceentry{Lan, H. and F. Terbeck (2026). \href{https://doi.org/10.3390/su18115530}{Forecasting National Sustainability Trajectories with Deep Learning: Predictability, Surprise, and Early Predictive Signals}. \emph{Sustainability} 18(11), 5530.}
+\sourceentry{Menefee, T. (2027). \emph{Forecasting Lower-Secondary Enrolment}. Massification and Its Mechanisms, working paper 03.}
+\sourceentry{Menefee, T. (2027). \href{https://github.com/TreyModels/atlas-worlds/tree/b7828a5a/research/MASSMECH/longitudinal-ledger}{Massification and Its Mechanisms. Longitudinal calculations and neural forecasts}. Atlas working records.}
+\sourceentry{Xiang, L., J. Raymer and E. Gray (2023). \href{https://doi.org/10.1002/psp.2681}{The School Transition Estimation and Projection (STEP) model: A flexible framework for analysing and projecting school enrolments}. \emph{Population, Space and Place} 29(5), e2681.}
+\end{document}
