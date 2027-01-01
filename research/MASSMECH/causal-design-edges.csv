@@ -178,3 +178,9 @@ National neural forecast,beats flat drift and ridge benchmarks for,lower and upp
 Upper-secondary pupil counts after a pause,show correct direction in,31 of 35 network forecasts and 25 of 35 drift forecasts,longitudinal-ledger/network-after-pauses.csv
 ILO observed and imputed comparisons,produce no common Holm rejections across,843986 estimable comparisons,longitudinal-ledger/ilo-summary.csv
 Longer annual histories,improve five forecasts after correction for,primary age group lower secondary staff electricity births and health budget,longitudinal-ledger/annual_scores.csv
+MASSMECH January manuscripts,draw numerical revisions from,January longitudinal calculations,revised-papers/CHANGES.md
+Primary intake forecast,compares additional returns with,original forecast dates,revised-papers/03/main.tex
+Upper-secondary expansion after pauses,distinguishes,growing and shrinking school-age populations,revised-papers/04/main.tex
+Neural forecasts,improve on all three alternatives after correction for,two of 61 outcomes,revised-papers/06/main.tex
+Relational floor,distinguishes,eligibility for work from wages conditional on employment,revised-papers/motor-test/mechanism.tex
+In Search of the Surplus Motor,reassesses,fiscal feedback and continuing expansion,revised-papers/surplus-motor/main.tex

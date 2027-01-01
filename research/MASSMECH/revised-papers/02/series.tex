@@ -1,0 +1,49 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=16pt,headsep=9mm]{geometry}
+\usepackage{fontspec,amsmath,booktabs,tabularx,graphicx,xcolor,fancyhdr,needspace,placeins}
+\usepackage[unicode,hidelinks]{hyperref}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setmonofont{texgyreheros-regular.otf}[Scale=0.94]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=0.94]
+\definecolor{ink}{HTML}{162E42}
+\definecolor{accent}{HTML}{12665E}
+\definecolor{muted}{HTML}{4D6270}
+\definecolor{linegray}{HTML}{C7D3D9}
+\hypersetup{pdftitle={Massification and Its Mechanisms},pdfauthor={Dr. Trey Menefee},bookmarksopen=false}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8}{10}\selectfont\color{muted}MASSIFICATION AND ITS MECHANISMS\quad /\quad \edition}
+\fancyhead[R]{\sffamily\fontsize{8}{10}\selectfont\color{muted}TREY MENEFEE}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.25pt}
+\setlength{\parskip}{4.7pt plus 1pt minus .7pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.4em}
+\setlength{\textfloatsep}{14pt plus 3pt minus 3pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{.94}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.65}
+\widowpenalty=9000\clubpenalty=9000\raggedbottom
+\newcommand{\major}[1]{\par\Needspace{6\baselineskip}\vspace{7pt}\phantomsection\addcontentsline{toc}{section}{#1}{\raggedright\sffamily\bfseries\color{ink}\fontsize{16}{19}\selectfont #1\par}\nobreak}
+\newcommand{\minor}[1]{\par\Needspace{4\baselineskip}\vspace{4pt}\phantomsection\addcontentsline{toc}{subsection}{#1}{\raggedright\sffamily\bfseries\color{accent}\fontsize{11.5}{14}\selectfont #1\par}\nobreak}
+\newcommand{\plotwidth}{\linewidth}
+\newcommand{\plate}[4]{\begin{figure}[!htbp]\centering
+#1\par\vspace{4pt}
+\begin{minipage}{\linewidth}\raggedright\fontsize{9.3}{11.6}\selectfont
+{\sffamily\bfseries\color{accent}Figure #2.}\enspace\textbf{#3} #4\end{minipage}\end{figure}}
+\newcommand{\sourceentry}[1]{\par\raggedright\small\hangindent=1.25em\hangafter=1 #1\par}
+
+\newcommand{\edition}{}
+\newcommand{\paper}[3]{%
+\renewcommand{\edition}{#1}
+\hypersetup{pdftitle={#2},pdfsubject={#3},colorlinks=true,urlcolor=accent,linkcolor=ink,citecolor=ink}
+\thispagestyle{empty}
+{\sffamily\color{accent}\fontsize{8.5}{11}\selectfont MASSIFICATION AND ITS MECHANISMS\enspace /\enspace #1\hfill WORKING PAPER\quad JANUARY 2027\par}
+{\color{accent}\rule{\linewidth}{1.15pt}}\par\vspace{7pt}
+{\raggedright\fontsize{25}{30}\selectfont\bfseries\color{ink}#2\par}
+{\raggedright\sffamily\fontsize{13}{16.5}\selectfont\color{muted}#3\par}
+\vspace{2pt}
+{\sffamily\bfseries Dr. Trey Menefee\par}
+\vspace{6pt}
+}

@@ -1,0 +1,207 @@
+\input{series.tex}
+\begin{document}
+\paper{03}{Forecasting Lower-Secondary Enrolment}{What does primary intake tell us about next year’s secondary roll?}
+
+\minor{Abstract}
+How much would a ministry gain from knowing how many children had entered the last grade of primary school? In the November UIS series, adding five-year growth in estimated intake reduced mean squared error in next year's log growth of lower-secondary enrolment by 11.86\% across 971 forecasts. The estimate improved in 81 of 113 systems. Yet mean absolute error increased by 1,868 pupils, with a 95\% interval extending from 7,254 fewer to 16,052 more. In Canada's public schools, where I could allow for the pupils already enrolled in Grades 7 and 8, adding Grade 6 reduced mean absolute error by 167 pupils. In seven forecasts from dated Texas reports it increased error by 2,323. A ministry which already knows how many pupils it has in each grade can do much of the calculation before the primary returns arrive.
+
+\major{How many pupils next year?}
+In 2022 the Philippines had 8,750,436 pupils in lower secondary school. Given the size of the system, its recent growth and changes in the sizes of the two age groups coming through primary and secondary school, I would have expected close to nine million the following year. Allowing for how much the number entering the last grade of primary school had grown brought the estimate down to 8,568,092. Both estimates were high. The second came within 152,000 of the reported enrolment of 8,416,401.
+
+In India, in the same year, the additional information took an estimate of 67.4 million pupils up to 68.8 million. Reported enrolment the following year was just under 63.8 million. In the Philippines I had reduced the error by some 406,000 pupils. In India I had increased it by over 1.4 million. In comparing the two systems, how much weight should one give the fact that India has rather more children to educate?
+
+A further difficulty arises even before making the comparison. A ministry with the number enrolled in each grade can estimate how many pupils are due to leave lower secondary. To estimate admissions it would also need to know how many applicants its schools could accommodate. Where all I know is the total, a particularly large entering class may give me much the same increase in enrolment as a particularly small graduating class. I wanted to know how much the primary figures contributed under each of these circumstances.
+
+\clearpage
+\major{Which children are coming through?}
+
+In Massification and Its Mechanisms (MASSMECH) I have been concerned with how the expansion of schooling at one level might contribute to its expansion at the next. A ministry which had provided places for a particularly large class of primary pupils would have had some notice of the number likely to turn up at its secondary schools. How much of this information would it already have had from the size of the generation and the recent growth of the secondary schools themselves? I made the estimate twice for each year for which I had the necessary figures, first with these particulars and then with the additional information about the last grade of primary school.
+Suppose a country has a million children of the official age for entering the final primary grade and 800,000 new entrants to the grade, including older and younger pupils. Its gross intake ratio is 80\%. If the population of the official age falls to 900,000 while the ratio rises to 85\%, the number entering will have fallen by 35,000. A growing proportion of a generation can get this far in school while teachers have fewer pupils to teach.
+
+The Education Policy and Data Center used intake, repetition and dropout in projecting enrolment and checked its projections for 45 countries against five years of subsequent figures, updating the population projections in the process. Xiang, Raymer and Gray (2023) could follow pupils between grades, schools and sectors in the Australian Capital Territory. For a ministry considering whether to ask its primary schools for an additional return, neither comparison tells us how much less accurate its forecast would have been had it done without that return. Both forecasts need to be made for the same year, with whatever else the ministry already knew about the children in secondary school.
+
+\minor{The national records}
+My original UNESCO Institute for Statistics (UIS) series cover 224 systems from 1970 to 2024. Of 11,601 system-years, 4,500 have a lower-secondary roll (20064) and 4,337 a gross intake ratio to the last grade of primary (AIR.1.GLAST). I multiplied this ratio by the population of official age for the grade (SAP.1.GLAST) and divided by 100 to estimate new entrants. Revisions to the population series can leave this estimate at some distance from the original count. My outcome is enrolment in all grades of lower secondary. A school admitting 300 pupils to a three-year course might have 300 pupils leaving that year or only 200. In the latter case its roll could increase by 100 with no change in admissions. To establish how many children actually entered lower secondary I would need a separate return for new entrants.
+
+For year $t$, the benchmark predicts $\log(Y_{t+1}/Y_t)$ from the log of current enrolment $Y_t$, its one- and five-year log changes, and five-year log changes in the populations of official age for the last primary grade and for lower secondary (SAP.2). I added five-year log growth in entrants. Of 1,738 dates with positive endpoints for the benchmark and outcome, 948 also had both entrant estimates. I left missing years empty. Filling an internal gap from the next reported figure would have told me something about the future of the system I was trying to predict.
+
+I subsequently recovered more of the earlier school returns in the February 2026 release and repeated the comparison with the November release. All three panels have 11,601 system-years. The number with a lower-secondary roll increased to 4,585 with the additional February records and to 4,664 in November. The number with a primary intake ratio remained 4,337. The November series also revised returns for years already covered. The additional forecasts therefore give me a second look at the same question with some of the same observations.
+
+\minor{Whose experience could I use?}
+I sorted system codes alphabetically and assigned successive codes in rotation to five groups. In each year I left out the entire group containing the system being predicted. As the date moved forward I admitted training observations only if their outcome year had ended by $t$ (Hyndman and Athanasopoulos, 2021, ch.~5). Requiring thirty training systems outside the excluded group left 855 forecasts for 2004--23 in the original comparison. With the additional February returns I had 896 forecasts for the same years. The November comparison began in 2002 and gave me 971 forecasts through 2023. I standardised predictors on each training sample and fitted both equations to the same records, penalising the sum of squared slopes with weight one and leaving the intercept free. All the national figures come from later releases. The dates tell us which year a return concerned, without telling us when it arrived.
+
+\minor{What would count as an improvement?}
+For each system, a forecast can be closer to the reported total in nine years and considerably further out in the tenth. Squaring the error in log growth gives particular weight to large proportional misses. Before making the additional comparisons I required a reduction in this measure with an interval excluding zero, gains in a majority of systems and lower error than either carrying enrolment forward or continuing its recent growth. For a practical advantage I also required smaller errors in pupils and a lower average loss when underestimates were given extra weight, even after leaving out large systems or whole periods.
+
+\major{How far out was the estimate?}
+In 74 systems the additional information reduced mean squared error in next year's log growth. I averaged errors over dates within each system and then gave each system equal weight. Across the 110 systems, error fell by 13.0\% (97.5\% interval, 3.7 to 22.2\%). The reduction was 24.5\% against repeating the current roll and 56.0\% against continuing the preceding year's rate of growth. The corresponding 95\% intervals were 14.9 to 35.0\% and 37.3 to 69.3\%.
+
+Table 1 gives the original forecasts in pupils. I multiplied the current roll by the exponential of predicted log growth, then took the absolute difference from the following year's figure. In 67 systems this difference fell. For the median system, mean absolute error as a percentage of subsequent enrolment fell by 0.14 percentage points. Yet absolute error rose on average by 2,404 pupils (95\% interval, $-8,167$ to $+17,518$).
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Forecast & Absolute error & Too low & When low & Shortfall & Loss\\
+\midrule
+Current roll &55,034&66.2\%&50,953&33,750&88,783\\
+Continue growth &53,245&48.0\%&30,808&14,786&68,031\\
+Benchmark &48,529&39.9\%&30,492&12,177&60,706\\
+Add primary intake &50,933&38.0\%&37,445&14,222&65,155\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 1. Errors in 855 one-year forecasts of lower-secondary enrolment.} All entries except frequencies are in pupils or pupil equivalents. Each system has equal weight before conditioning. The fourth column divides the mean shortfall across all forecasts by the weighted frequency of underestimation. Loss counts each pupil underestimated twice and each pupil overestimated once. Columns are rounded independently.
+\end{center}
+
+The estimates fell short on 321 occasions with the primary figures and 334 without them. On the occasions when they fell short, however, the average underestimate rose from 30,492 to 37,445 pupils. Allowing twice as much for a pupil left out of the estimate as for one added in excess increased the difference in loss to 4,449 pupil equivalents (95\% interval, $-7,573$ to $+22,473$). The two-to-one allowance illustrates a choice a planner might make. I have no estimate of the cost of either error.
+
+\minor{How much difference did India make?}
+Adding primary intake increased absolute error on each of India's three dates. The average increase came to 672,402 pupils. Leaving India out of the scoring changed the mean increase of 2,404 pupils into a reduction of 3,743. Leaving Nigeria out raised the increase to 4,273. Even with each country counting once, the size of the school system matters a great deal to the average in pupils.
+
+The reduction in squared log error survived every omission of a system (9.0--13.9\%), a forecast year (10.4--15.7\%) or a calendar block beginning in a year ending in zero or five (10.0--19.2\%). It came to 17.6\% on the 91 forecasts for 2020 and 2021 and 12.0\% on the other 764. Omitting a year or a block could change the sign of the difference in pupils.
+
+\major{How old are the primary figures?}
+On 498 dates in 79 systems I could move both ends of the five-year change in entrants back one or two years and still make all three comparisons on identical records. I kept the secondary and population figures current. As Figure 1 shows, the reduction in squared log error fell from 15.8\% to 9.3\% and then 3.9\%. The last interval included a small deterioration. In pupils, a reduction of 1,288 became increases of 112 and 550. Each interval in pupils included zero.
+
+\plate{\includegraphics[width=\plotwidth]{figures/national.pdf}}{1}{Changes in national forecast errors on adding primary information.}{The figure uses the original national returns. Left of zero indicates improvement. Circles give percentage changes in mean squared log error and squares give changes in mean absolute pupil error. Lines show paired system resampling intervals of 97.5\% for the first circle and 95\% elsewhere. The first row uses current five-year growth. The next three hold dates constant as information ages. The last three compare measures in 108 systems. All use the benchmark in Table 1.}
+\FloatBarrier
+
+One might expect the latest intake to tell us more than its growth over five years. On the 799 dates with all three measures available the latest count reduced squared log error by 2.4\%, its annual growth by 6.5\% and its five-year growth by 9.9\%. Each increased mean absolute error in pupils. These comparisons change the training records as well as the forecast dates relative to the first row of Figure 1.
+
+\minor{How much of this came from counting children?}
+Growth in the log count equals growth in the log intake ratio plus growth in the log population. The benchmark already included population growth. Adding either the ratio or the count gave identical forecasts by ordinary least squares. With a penalty on the slopes, the reductions in squared log error were 12.99\% and 12.96\% respectively.
+
+Across 1,640 dates in 142 systems, using intake where available and the benchmark elsewhere reduced squared log error by 7.1\% against the benchmark alone. Mean absolute error rose by 64 pupils. The median change in percentage error was zero.
+
+\clearpage
+\major{What difference did the additional returns make?}
+
+% Updated national comparisons. Atlas, research/MASSMECH/overnight-jan01/paper-03-forecasts.csv.
+The number of systems in which the primary return improved the estimate of growth rose from 74 to 79 with the additional February figures and to 81 in November. In November mean absolute error in pupils also fell in 78 of the 113 systems. The size of the errors in the remaining systems was sufficient to raise the average. As the Indian example illustrates, even a single large miss can outweigh the gains elsewhere. Against simply repeating the roll, the November estimate reduced squared log error by 24.12\%. Against continuing the previous year's growth the reduction was 52.24\%.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+& Original & February, extended & November\\
+\midrule
+Forecasts &855&896&971\\
+Systems &110&113&113\\
+Lower squared log error &74&79&81\\
+Reduction (\%) &12.96&13.66&11.86\\
+97.5\% interval &3.71 to 22.22&4.67 to 22.57&4.53 to 20.73\\
+Lower absolute error in pupils &67&72&78\\
+Increase in error (pupils) &2,404&1,761&1,868\\
+95\% interval &$-8,167$ to 17,518&$-7,977$ to 16,290&$-7,254$ to 16,052\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 1a.} One-year forecasts of the lower-secondary roll with and without five-year growth in estimated entrants to the last primary grade. The rows beginning with \emph{Lower} count systems. I averaged errors over dates within each system before comparing averages across systems. I resampled systems with their forecast dates kept together.
+\end{center}
+
+On the 533 February dates on which I could also use older returns, the reduction in squared log error fell from 16.15\% to 4.33\% when I moved the intake series back two years. The corresponding comparison in November gave 15.13\% and 4.24\% on 552 dates. In both cases the interval for the smaller reduction excluded zero. A primary return two years out of date could still have improved my estimate of growth. The intervals for the differences in absolute pupil errors included zero at each delay.
+
+\minor{How much notice did the first grade give?}
+% Grade 1 forecasts use a different outcome and calendar. See overnight-jan01/grade-forecast.csv and council-dec31/grade-replication.
+It is possible to ask much the same question at the other end of primary school. The proportion of first-grade pupils who repeat the grade and the number repeating it the following year give me an estimate of the original size of the class. I used three years of growth in this estimate, ending in year $t$, to forecast growth in the number of primary pupils excluding repeaters from $t+1$ to $t+4$. The additional year allows for the return from which I estimated the size of the class. The benchmark used the earlier pupil and population figures through $t-1$.
+
+Adding the first-grade figures reduced mean squared error by 9.89\% in the original 702 forecasts. With the additional February returns the reduction was 11.90\% in 1,291 forecasts. In November it was 12.22\% in 1,475 forecasts, with gains in 110 of 143 systems. With the latest change in the population of primary school age already in the equation, adding Grade 1 reduced error by 8.72\% in November. The probability for the comparison with the original benchmark fell from .267 to below .000003 in both extensions after correction for four comparisons. The ministry which has to find places for this class in the remaining primary grades may thus have some notice of the increase even after allowing for the time it takes to count the repeaters.
+
+\clearpage
+\major{When a ministry knows the grade of each pupil}
+Statistics Canada reports the number of pupils enrolled in each grade of the public schools in every province and territory. For a forecast of next year's enrolment in Grades 7--9, the first pupils to be accounted for are those already in Grades 7 and 8. If each pupil advances a grade, I need only add the number in Grade 6 to obtain next year's total. In the absence of that figure, I might allow for the same number coming into Grade 7 as are in it this year. Under the first assumption the change in enrolment is simply the difference between the numbers in Grades 6 and 9.
+
+Consider, however, a province where the number enrolled in Grade 9 regularly exceeds the number in Grade 8 the year before. I estimated the ratio of the two by adding up enrolments in Grade 9 over the last three years and dividing by enrolments in Grade 8 over the three years ending a year earlier. I multiplied this year's Grade 8 by that ratio and did the same for each preceding grade. For the comparison without Grade 6 I again used this year's Grade 7 as my estimate of next year's Grade 7. These ratios allow for pupils moving in and out of the province or repeating a grade without telling us who did either.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Forecast & Absolute error & \% error & Shortfall & Loss\\
+\midrule
+Current roll &1,443&2.11&808&2,251\\
+Continue growth &803&1.75&393&1,196\\
+One grade per year, repeat Grade 7 &1,652&1.91&1,386&3,037\\
+One grade per year, use Grade 6 &1,721&1.74&1,396&3,117\\
+Adjusted, repeat Grade 7 &799&1.42&456&1,255\\
+Adjusted, use Grade 6 &632&1.12&331&963\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 2. Forecasts for Grades 7--9 in 13 Canadian provinces and territories.} The 310 forecasts use public schools' regular programmes for youth, with school years beginning in 2000--23 as forecast dates. Errors are in pupils and as a percentage of actual enrolment, both absolute. Shortfall includes zeros. Loss uses the weights in Table 1. Adjustments use each jurisdiction's own grade ratios.
+\end{center}
+
+Allowing for Grade 6 in the adjusted forecasts reduced mean absolute error in 11 jurisdictions and by 167 pupils overall (95\% interval, 70 to 279 fewer). The gain survived every omission of a province or territory, year or five-year block. In forecasts for 2020 and 2021, however, error rose by 296 pupils. Simply advancing everyone a grade also gave quite a different result. Adding Grade 6 then increased mean absolute error by 69 pupils (Table 2).
+
+\minor{A change in the territory being counted}
+Squared log error fell in ten jurisdictions but rose by 17.8\% overall (97.5\% interval, $-61.2$ to $+53.1$\%). In 1999 Nunavut separated from the Northwest Territories, which kept its name and statistical code. The latter's Grade 6 roll fell from 1,188 to 675. After seeing the results I left out the two forecasts using transitions across that boundary. Squared log error now fell by 31.4\% (95\% interval, $-62.5$ to $+3.8$\%). The reduction in absolute error changed by a single pupil.
+
+The Northwest Territories illustrates why the two measures can give such different answers. For the school year beginning in 2001 the grade calculation with Grade 6 gave 1,652 pupils against a reported 2,259. Missing by 607 pupils in a system of that size meant missing more than a quarter of the roll. Even so, it would take about 2,350 such errors to equal the additional error in pupils in the one Indian forecast I began with.
+
+\clearpage
+\major{What had been published by August?}
+The Texas Education Agency lists the month in which it published each annual enrolment report. Take the report for 2022--23. The agency dates it September 2023. Had I been asked on 31 August 2023 how many pupils to expect in Grades 7--9 that autumn, I could hardly have based my estimate on the agency's September publication. A year later I could have used it, together with the 2023--24 report dated August 2024.
+
+I set 31 August as the cutoff before retrieving the series. Of the fourteen possible pairs of successive reports from 2010--11 through 2024--25, seven supplied a current report by that month. Each had the three prior transitions as well. I took each count from its own year's edition and checked the estimate against the following edition. I used the publication months in the agency's index. The counts for Grades 6--9 agreed in all fourteen cases where a later edition also gave the preceding year's figures. I cannot recover the day the files first became public or when districts had the underlying returns. By the end of August a school may already have opened and its teachers been appointed.
+
+\plate{\includegraphics[width=\plotwidth]{figures/texas.pdf}}{2}{Seven Texas forecasts using dated enrolment reports.}{Each line joins the two errors for the same public school roll in Grades 7--9. Values below zero indicate too few pupils forecast. Both estimates adjust for the recent ratios between successive grades. Only the estimate of the incoming grade changes. The September 2023 publication misses the cutoff for predicting 2023--24.}
+\FloatBarrier
+
+The estimate for 2019--20 came some 19,912 pupils short without Grade 6. With Grade 6 it came within 4,066 pupils of the reported total. It was the one occasion on which the additional count brought the estimate closer (Figure 2). For 2022--23, for instance, it took an underestimate of 7,095 pupils to one of 22,608.
+
+Over the seven years the mean absolute error rose from 10,121 to 12,444 pupils. Repeating total enrolment missed by 17,926 and continuing its growth by 22,540. The forecast with Grade 6 thus did considerably better than either of the latter estimates. A planner already using the numbers in Grades 7 and 8 to estimate how many would stay on could have done better still by simply allowing for another entering class the size of the last one.
+
+Here too, provision based on the forecast would have fallen short less often with the additional figure, three times in seven instead of four. Mean shortfall across all seven dates rose slightly, from 6,429 to 6,465 pupils. Squared log error rose by 38.2\%. Leaving out any one date still left a larger mean absolute error with the Grade 6 count.
+
+\clearpage
+\major{How long does the information last?}
+A pupil entering the last grade of primary school who goes straight on to a three-year lower-secondary programme will have left it four years from now. I had originally asked how much primary intake told me about growth from one to six years after the forecast. By the beginning of that interval many of the pupils in question would already be in the secondary roll. On 368 dates in 84 systems adding growth in the intake ratio increased squared log error by 5.5\%. Substituting growth in the number entering reduced it by 2.8\%. Both intervals included zero.
+
+Measuring growth from the forecast date gave the results in Table 3. The earlier benchmark used both population trends and the level and five-year growth of secondary enrolment. It omitted the last year's growth included in Table 1. At two years the reduction in error more than doubled when I required the same systems and dates to supply five years of subsequent figures. Choosing the records on the basis of what was reported later changed the answer to a question a planner had to settle much earlier.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Years ahead & Dates & Systems & Change (\%) & Matched change (\%)\\
+\midrule
+One &917&116&$-14.4$ ($-23.2,\,-4.8$)&$-12.2$ ($-29.8,\,-1.6$)\\
+Two &793&113&$-5.2$ ($-21.5,\,+2.9$)&$-12.4$ ($-27.2,\,-2.5$)\\
+Five &480&93&$-5.1$ ($-13.1,\,+5.7$)&$-8.6$ ($-17.4,\,+2.5$)\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+\textbf{Table 3. The earlier national comparison using both age populations.} Percentage changes in mean squared log error after adding five-year growth in entrants. The final column holds the 435 dates in 85 systems constant across horizons. Parentheses give paired bootstrap intervals adjusted for twelve exploratory demographic comparisons. The earlier estimates informed the choice of the one-year test.
+\end{center}
+
+In the earlier comparison with only the secondary-age population in the benchmark, the five-year forecasts on these same 435 dates missed by 236,550 pupils without the primary intake and 237,177 with it. Simply carrying the existing roll forward missed by 221,943. In the reverse comparison, using secondary enrolment to predict the number entering the last primary grade, the changes in squared log error on all available dates were $-0.9$, $-1.4$ and $+1.3$\% respectively. All three intervals included zero. The two directions concern different children and outcomes.
+
+% Repeated horizon comparisons. See overnight-jan01/intake.csv, count forward matched.
+I repeated the matched comparison with the additional returns, retaining the earlier benchmark with both age groups. At one year the reductions in squared log error were 17.18\% on 453 February dates in 86 systems and 16.11\% on 536 November dates in 92 systems. At five years they were 11.75\% and 15.72\%. At five years the February interval extended from a loss of 7.65\% to a gain of 23.38\%. The November interval ran from a gain of 2.49\% to one of 23.74\%. Where I used all 580 November dates available at five years, the reduction was 9.62\% and the interval again included zero.
+
+\minor{Using an older grade count}
+The Canadian comparison uses the whole Grade 6 roll to estimate the following year’s Grade 7 roll. Both include repeaters. On the 284 dates with all three reporting lags, using current Grade 6 reduced mean absolute error by 186 pupils. Using the previous year's figure and its earlier transition history increased error by 12 pupils, and going back a further year increased it by 278. On these same dates ten Canadian jurisdictions improved in squared log error with the current return, two with a one-year delay and none with a two-year delay.
+
+In Texas the older figures happened to give smaller mean absolute errors than the current one, 9,254 and 8,787 pupils. The difference between the two exercises is worth keeping in mind. A five-year national trend can still tell us something about the direction in which enrolment has been moving a year after the period it describes. A count of children in Grade 6 last year may tell us most about the pupils we have already counted in Grade 7 this year. Seven forecasts from one state give little basis for choosing a reporting lag elsewhere.
+
+\clearpage
+\major{What would a school need to know?}
+In a separate comparison I paired systems with similar incomes and lower-secondary gross enrolment ratios in the same year and with the same earlier direction of change. In 104 pairs with comparable primary figures, both lower-secondary ratios had risen by at least three points over three years and only one rose that much again. The earlier period ended a year before the second began. In 79 of these pairs the system which continued to grow had also recorded the larger increase in the primary gross enrolment ratio during the earlier period. The system that continued to grow had recorded faster growth in primary pupil numbers in only 51 of the 104 pairs. A shrinking primary-age population could have raised the ratio even with the same number of pupils in primary school.
+
+These comparisons select pairs on the basis of what happened subsequently. The national forecasts had to allow for the possibility that both systems would grow or that neither would. Adding primary intake improved the estimate of growth in most systems. Yet the average shortfall in pupils increased by 2,045 in the original comparison, 1,939 in the longer February series and 1,569 in November. Each interval included zero.
+
+Once the ministry has a return for each grade, much of what it needs to know about next year's roll is already on the form. In Canada I generally improved on that estimate by looking one grade further back. In Texas I rarely did. Grade 6 in these records includes repeaters and need not mark the end of primary education. The UIS returns used for the national forecasts lacked the grade counts I would have needed to make the Canadian comparison. Neither national nor Canadian estimates satisfied all the conditions for a practical advantage set out on page 2.
+
+A head teacher deciding how many sections to open faces a further difficulty. An unexpected increase of 100 pupils in one school and a decline of 100 in the next cancel one another in every calculation I have made. Even within one school a large entering class can be offset by older pupils leaving early. To estimate the additional sections a school would need, I would want its separate counts of new entrants and repeaters, its class-size rule and the rooms it had available on the day it had to appoint its teachers.
+
+\clearpage
+\minor{Evidence and uncertainty}
+I fixed the additional forecast comparisons on 29 December 2026 after seeing the earlier national estimates and exploratory checks of recent growth and reporting delays. The revised Canadian counts had been used for an earlier study of progression. The Texas reports were collected after I fixed the cutoff. I resampled whole systems 20,000 times, keeping dates and forecasts together. I used 97.5\% percentile intervals for the two principal log-error comparisons to allow for testing both, and pointwise 95\% intervals for the new secondary comparisons. These ranges condition on the fitted forecasts. They omit revisions and shared calendar shocks, and thirteen Canadian jurisdictions leave little scope for estimating the tails. I give no interval for a single state. The longer national histories were examined after the original comparisons. For the separate first-grade forecasts I used earlier observations from other systems, averaged squared errors within systems and compared the paired differences across systems. I applied Holm's correction to the four comparisons of the first-grade and age figures against the respective benchmarks.
+
+\minor{References and data}
+\sourceentry{Education Policy and Data Center. \href{https://www.epdc.org/node/6111.html}{Looking ahead: Assessing the accuracy of Education Policy and Data Center projections}. EPDC Data Points.}
+\sourceentry{Hyndman, R. J. and G. Athanasopoulos (2021). \href{https://otexts.com/fpp3/tscv.html}{Forecasting: Principles and Practice}, 3rd ed., ch.~5. OTexts.}
+\sourceentry{Statistics Canada (1999). \href{https://www150.statcan.gc.ca/n1/daily-quotidien/990331/dq990331-eng.htm}{The Daily}, 31 March, on territorial boundaries. \href{https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710000701}{Table 37-10-0007-01}, regular public school programmes, total by grade, school years 1997--98 through 2024--25.}
+\sourceentry{Texas Education Agency. \href{https://tea.texas.gov/data-reports/school-performance/accountability-research/enrollment-trends}{Enrollment in Texas Public Schools}, annual editions 2010--11 to 2024--25, PDF page 16 in each edition. The accompanying data give all fifteen links and publication months.}
+\sourceentry{UNESCO Institute for Statistics. \href{https://databrowser.uis.unesco.org/}{Education data}, OPRI and SDG extracts, February and November 2026 respectively. \href{https://github.com/TreyModels/atlas-worlds/tree/7c92d0a0216df06b1f2afafe6dcbd512f8dc682e/research/MASSMECH/surplus-motor}{Archived national series and original timing exercise}.}
+\sourceentry{Xiang, L., J. Raymer and E. Gray (2023). \href{https://doi.org/10.1002/psp.2681}{The School Transition Estimation and Projection (STEP) model: A flexible framework for analysing and projecting school enrolments}. \emph{Population, Space and Place} 29, e2681.}
+\sourceentry{\href{https://github.com/TreyModels/atlas-worlds/tree/a1d5b1ff06ca1c1366a135489b0227298868cd9a/research/MASSMECH/four-tests/03}{Forecast comparisons} and \href{https://github.com/TreyModels/atlas-worlds/tree/a1d5b1ff06ca1c1366a135489b0227298868cd9a/research/MASSMECH/trajectories}{paired changes in primary and secondary enrolment}. Analysis plans, aggregate inputs, scripts and results.}
+\sourceentry{Menefee, T. (2027). MASSMECH longitudinal calculations, 1 January. Atlas, commit a0ea7b25, \texttt{research/MASSMECH/overnight-jan01}. National forecast comparisons in \texttt{paper-03-forecasts.csv}, matched horizons in \texttt{intake.csv} and first-grade forecasts in \texttt{grade-forecast.csv}. The first-grade procedure is documented in \texttt{council-dec31/grade-replication}.}
+\end{document}
