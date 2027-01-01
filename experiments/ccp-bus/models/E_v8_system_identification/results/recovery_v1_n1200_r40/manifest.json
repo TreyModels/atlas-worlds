@@ -1,0 +1,131 @@
+{
+ "tag": "n1200_r40",
+ "reps": 40,
+ "n": 1200,
+ "train_end": 2022,
+ "test_years": [
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "priors": {
+  "shared": {
+   "c0": [
+    -1.0,
+    -0.2
+   ],
+   "alpha": [
+    0.5,
+    1.5
+   ],
+   "kappa": [
+    0.1,
+    0.5
+   ],
+   "obs_tie": [
+    0.3,
+    0.9
+   ],
+   "obs_faction_err": [
+    0.05,
+    0.3
+   ],
+   "obs_deliv_noise": [
+    0.02,
+    0.1
+   ],
+   "h_target": [
+    0.02,
+    0.05
+   ],
+   "core_recruit": [
+    0.3,
+    0.6
+   ]
+  },
+  "null": {
+   "a_c": [
+    0.5,
+    1.5
+   ]
+  },
+  "bus": {
+   "a_c": [
+    0.5,
+    1.5
+   ],
+   "tol": [
+    0.0,
+    0.4
+   ],
+   "a_d": [
+    2.0,
+    6.0
+   ],
+   "a_pf": [
+    0.3,
+    1.5
+   ],
+   "a_prot": [
+    0.3,
+    1.2
+   ]
+  },
+  "paranoid": {
+   "g_trend": [
+    0.03,
+    0.12
+   ],
+   "s_succ": [
+    0.2,
+    1.0
+   ],
+   "a_rank": [
+    0.3,
+    1.5
+   ],
+   "a_sig": [
+    0.5,
+    1.5
+   ],
+   "a_c_weak": [
+    0.0,
+    0.4
+   ]
+  },
+  "stalin": {
+   "a_f": [
+    1.0,
+    3.0
+   ],
+   "a_core": [
+    0.5,
+    2.0
+   ],
+   "a_n": [
+    0.2,
+    1.0
+   ],
+   "f_min": [
+    0.1,
+    0.4
+   ],
+   "k_cons": [
+    1.0,
+    3.0
+   ]
+  }
+ },
+ "source_sha256": {
+  "check_invariants.py": "a689e01a5b2154936585051d92b56d461650cdba3f7c06ecc926e7468e0f3c47",
+  "model.py": "18ac21589e62167ef18d5849c19fb0f753512a6bfb3303e7177d4517156cb381",
+  "recovery.py": "2f41b246157a6e9bfed1ea910ce4367b0231148c5ab16c4a52e6a00fccd2a179",
+  "tests.py": "410f47008b857c080e5d88d6613c5daf0cd7e0cb9b234b4dd7fa8c0881e4fb80"
+ },
+ "seconds": 35.3,
+ "python": "3.10.2",
+ "numpy": "1.24.3",
+ "pandas": "2.3.3",
+ "label": "SYNTHETIC recovery experiment; no real officials or outcomes"
+}

@@ -1,0 +1,6 @@
+2026-12-08 11:42:51 waiting for PIDs 79481 87809 and load < 8
+2026-12-08 11:42:51 still waiting (other job alive=1, load=42)
+2026-12-08 11:52:51 still waiting (other job alive=1, load=60)
+2026-12-08 12:02:51 still waiting (other job alive=1, load=14)
+2026-12-08 12:12:51 still waiting (other job alive=0, load=14)
+2026-12-08 12:15:31 cancelled: run moved to Anthropic cloud session session_01UgTU4AHeUDTF1tMnijcebd (branch claude/ccp-v8b-sweep)

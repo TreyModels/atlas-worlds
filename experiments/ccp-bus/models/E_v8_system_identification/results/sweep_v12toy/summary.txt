@@ -1,0 +1,26 @@
+n 15850 failed 0
+ALL8 {'null': 0.03, 'bus_threat': 0.07, 'bus_shield': 0.12, 'mao': 0.26, 'bus_delivery': 0.13, 'paranoid': 0.0, 'stalin': 0.03, 'capacity': 0.37} 1.0
+COMP5 {'null': 0.06, 'bus_threat': 0.01, 'bus_shield': 0.01, 'mao': 0.05, 'bus_delivery': 0.1, 'paranoid': 0.0, 'stalin': 0.0, 'capacity': 0.78} 0.98
+ drop xi_ratio       {'null': 0.07, 'bus_threat': 0.01, 'bus_shield': 0.07, 'mao': 0.03, 'bus_delivery': 0.13, 'paranoid': 0.01, 'stalin': 0.0, 'capacity': 0.68} 0.98
+ drop months_median  {'null': 0.03, 'bus_threat': 0.0, 'bus_shield': 0.0, 'mao': 0.03, 'bus_delivery': 0.04, 'paranoid': 0.0, 'stalin': 0.01, 'capacity': 0.89} 0.94
+ drop seq_rr         {'null': 0.06, 'bus_threat': 0.01, 'bus_shield': 0.01, 'mao': 0.04, 'bus_delivery': 0.11, 'paranoid': 0.0, 'stalin': 0.0, 'capacity': 0.77} 0.99
+ drop senior_growth  {'null': 0.05, 'bus_threat': 0.02, 'bus_shield': 0.01, 'mao': 0.39, 'bus_delivery': 0.11, 'paranoid': 0.01, 'stalin': 0.04, 'capacity': 0.38} 0.92
+ drop senior_surge   {'null': 0.08, 'bus_threat': 0.01, 'bus_shield': 0.06, 'mao': 0.12, 'bus_delivery': 0.08, 'paranoid': 0.07, 'stalin': 0.01, 'capacity': 0.57} 0.99
+ no timing stats {'null': 0.01, 'bus_threat': 0.04, 'bus_shield': 0.06, 'mao': 0.27, 'bus_delivery': 0.08, 'paranoid': 0.42, 'stalin': 0.09, 'capacity': 0.03} 0.89
+ surge with 2022=32 {'null': 0.04, 'bus_threat': 0.01, 'bus_shield': 0.01, 'mao': 0.03, 'bus_delivery': 0.08, 'paranoid': 0.0, 'stalin': 0.0, 'capacity': 0.84} 0.98
+ acc 0.005 {'null': 0.06, 'bus_threat': 0.01, 'bus_shield': 0.01, 'mao': 0.04, 'bus_delivery': 0.1, 'paranoid': 0.0, 'stalin': 0.0, 'capacity': 0.77}
+ acc 0.03 {'null': 0.04, 'bus_threat': 0.0, 'bus_shield': 0.02, 'mao': 0.06, 'bus_delivery': 0.11, 'paranoid': 0.02, 'stalin': 0.02, 'capacity': 0.72}
+abc_results selftest 0.48 {'capacity': '30/47', 'mao': '17/56', 'bus_delivery': '16/50', 'bus_shield': '9/50', 'paranoid': '39/46'}
+abc_results_comparable selftest 0.43 {'capacity': '30/47', 'mao': '15/56', 'bus_delivery': '16/50', 'bus_shield': '9/50', 'paranoid': '32/46'}
+null          growth>=3 0.01 surge>=1.6 0.05 medians 1.11 1.06
+bus_threat    growth>=3 0.0 surge>=1.6 0.02 medians 1.07 0.94
+bus_shield    growth>=3 0.01 surge>=1.6 0.02 medians 1.22 0.92
+mao           growth>=3 0.0 surge>=1.6 0.13 medians 1.06 1.18
+bus_delivery  growth>=3 0.01 surge>=1.6 0.06 medians 1.26 1.15
+paranoid      growth>=3 0.0 surge>=1.6 0.0 medians 1.31 0.91
+stalin        growth>=3 0.0 surge>=1.6 0.02 medians 1.0 1.01
+capacity      growth>=3 0.04 surge>=1.6 0.31 medians 1.61 1.42
+capacity 123 accepted {'p_h_former': 0.81, 'p_lookback': 10.04, 'p_b_data': 1.06, 'p_b_senior': 0.76} prior {'p_h_former': 0.8, 'p_lookback': 12.51, 'p_b_data': 0.75, 'p_b_senior': 0.5}
+bus_delivery 16 accepted {'p_h_former': 0.96, 'p_lookback': 9.53, 'p_a_d': 3.8} prior {'p_h_former': 0.8, 'p_lookback': 12.5, 'p_a_d': 4.0}
+null 9 accepted {'p_h_former': 0.58, 'p_lookback': 10.17} prior {'p_h_former': 0.8, 'p_lookback': 12.5}
+mao 8 accepted {'p_h_former': 0.71, 'p_lookback': 12.63, 'p_succ_mix': 0.38, 'p_b_f': 1.3, 'p_b_age': 0.87, 'p_a_shield': 0.99, 'p_a_crit': 0.94, 'p_a_heir': 0.57} prior {'p_h_former': 0.8, 'p_lookback': 12.48, 'p_succ_mix': 0.5, 'p_b_f': 1.49, 'p_b_age': 0.99, 'p_a_shield': 1.5, 'p_a_crit': 1.43, 'p_a_heir': 1.63}

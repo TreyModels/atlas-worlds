@@ -1,0 +1,115 @@
+# Why do China's anti-corruption purges look the way they do? Several mechanisms, no fit
+
+**Status: an honest non-result, with the code to challenge it.** Atlas Worlds project, December 2026. Not peer reviewed. All simulations are synthetic and say nothing about any real person. The models, tests and most of the checking were done by AI assistants (Claude), directed by the project author. There was no independent referee (see "What could be our mistakes").
+
+## The finding
+
+We built one synthetic world of officials, with misconduct generated the same way every time, and ran eight rival accounts of **who the centre goes after, and when** through it. We then asked which account reproduces what we can observe about the real campaign.
+
+**None does.** The sharpest failure is at the top. Investigations of centrally managed officials rose from 45 (2019) to 181 (2025), about 4 times, against 1.6 times for national case totals. No mechanism we built, including the project author's own, produces a surge that size (at most 7% of any rule's runs reach 3 times, usually under 4%). Which mechanism looks "least bad" changes depending on which patterns we include, and our fitting method can pick the right mechanism out of simulated worlds only 40% to 64% of the time (chance is 11% to 20%). As modelled here, with the data we could assemble, **what drives the purges remains unexplained.** We may have made mistakes (below). The code is public so you can try to do better.
+
+## Three things any explanation has to account for
+
+| | What the data show | Source and quality |
+|---|---|---|
+| **When, at the top** | Centrally managed officials placed under investigation: 45 (2019), 24 (2020), 63 (2021), 87 (2023), 92 (2024), 181 (2025). Total case filings rose only 619k to 1,012k over 2019 to 2025. | Official figures as reported by news outlets; 2019 from a blog quoting reports, 2022 missing. See `models/E_v8_system_identification/data/senior_filings.csv` |
+| **Who** | Officials promoted after 2012 were investigated slightly less (ratio 0.81, from a keyword guess at promotion dates). About half of 2025 to 2026 investigations name a *former* post (42% in 2025, 59% in 2026). Median 69 months from taking the post to investigation. No chain reaction: officials whose co-service colleague fell earlier were not more likely to fall next (58 observed vs 54 expected). | ccporg.org snapshot (2025 to 2026 only); see `sna_ccporg/REPORT.md` |
+| **Where** | Provinces whose land-sale revenue fell more from 2021 to 2024 tended to have more investigations per listed official (rank correlation +0.29, p = 0.055, **inconclusive**). The link vanishes for senior officials (+0.04) and without the big municipalities and Tibet (+0.13). | `province_test/`; pre-registered before the data were collected |
+
+What we cannot observe: what the centre actually knows, who it sees as a threat, and which failures stay hidden.
+
+## The rival mechanisms
+
+All eight share the same misconduct process; only the enforcement rule differs.
+
+| Rule | Idea | Credit |
+|---|---|---|
+| `null` | Evidence-driven discipline only | baseline |
+| `bus_delivery` | Corruption is tolerated while units deliver; punished where delivery fails; patron falls expose clients | project author's "bus" hypothesis, first version; patron protection after Zeng and Yang (2017) |
+| `bus_threat`, `bus_shield` | Everyone near the top is corrupt; the centre opens its eye on a threat: a clique, or an official who looks like a successor | project author's hypothesis |
+| `bus_trust` | The centre extends good-faith trust to the new cohort, hidden failures surface, discoveries that astound it collapse trust; CCDI has limited knowledge and manpower | project author's hypothesis |
+| `paranoid` | Constant cleansing with no end point; loyalty cannot be read, so targets are chosen on noisy signals | after Torigian, [Foreign Affairs, 7 Dec 2026](https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics) |
+| `stalin` | Consolidation: rival factions targeted, own faction protected, denunciation cascades | our stylisation of historians' accounts |
+| `mao` | Insecurity purge: bad fundamentals, leader age and succession raise intensity; critics and heir-like figures are hit | our stylisation of historians' accounts |
+| `capacity` | No politics: routine discipline whose detection capacity rises with the 2018 supervisory commission, digital supervision and 2024 rule changes | after [Hope, Jamestown China Brief, 4 Dec 2026](https://jamestown.org/strict-governance-the-party-dreams-of-electric-sheep/) |
+
+The Stalin and Mao rules are cartoons, not claims about what happened in those periods or about any person.
+
+## What we ran
+
+Each round added mechanisms or changed what is measured, then re-ran a prior-predictive sweep (thousands of parameter settings per rule) and an ABC comparison against the real patterns. See `models/E_v8_system_identification/results/ROUNDS.md` (generated by `rounds_summary.py`).
+
+| Round | What changed | Best-scoring rule, five comparable patterns | Fit: how far the real data sit from the nearest simulations (0 = typical, 1 = further than almost any) | Can the method find the true rule in simulated worlds? |
+|---|---|---|---:|---:|
+| v8b | five rules, national case totals | delivery bus 0.77 | 0.74 | 0.64 (all eight patterns) |
+| v9 | + Mao, shielded bus, economic fundamentals, leader age | delivery bus 0.59, Mao 0.25 | 0.61 | 0.49 |
+| v10 | + detection capacity | capacity 0.73 | 0.36 | 0.54 |
+| v11 | timing measured on senior filings instead of national totals | capacity 0.78 | 0.90 | 0.43 |
+| v12 | + retired officials can be investigated | capacity 0.78 | 0.98 | 0.43 |
+| v13 | + trust-collapse rule, CCDI knowledge and manpower | capacity 0.65, trust 0.15 | 0.97 | 0.40 |
+
+Reading it: **with national totals the capacity story fits comfortably (v10). Once timing is measured where the theories are actually about, at the senior level, nothing fits (v11 to v13).** Scores are shares of the closest-matching simulations; they say which rule is least bad, not that it is right.
+
+Also in the repo: the first v8 prototype (`recovery.py`) showed the design could tell the mechanisms apart in simulation when delivery and patron-tie data are good (the first, delivery-based version of the project author's bus was recovered in 35 of 40 runs) and could not when those data are poor (5 of 40). We do not have such data for China.
+
+## What could be our mistakes
+
+- **Built after seeing the facts.** The 2024 to 2025 surge was known. The economic stress measure was redefined once after a first version missed the downturn; the detection-capacity dates were chosen knowing when the surge happened; the trust loop was found to be inert in its first version (distrust stayed at zero) and fixed once. An earlier project model (v7) turned out to have switches that did nothing. Every fit here is calibration, not prediction.
+- **A small world.** 1,500 officials, 3 ranks, 4 sectors, 40 organisations. "Senior" means the top two simulated ranks, not centrally managed cadres. Many real features are absent.
+- **Fragile real data.** The senior series comes from secondary reports (the 2019 figure from a blog; 2022 missing; a different 2022 figure may be a count of publicly named cases). ccporg.org is a derived, uneven, 2025-to-2026 snapshot. Promotion dates are a keyword heuristic. Provincial land figures were copied by hand from charts in one brokerage report. Ranks are known only for officials with an event.
+- **Mismatched measures.** Three of the eight real patterns are not measured the same way in the simulation (clustering, rank gradient, PhD share). We report results with all eight and with the five comparable ones.
+- **Method choices.** ABC acceptance rate, distance function, equal prior weight per rule. Our own self-test says the method is weak (0.40 to 0.64).
+- **No independent referee.** The same AI system built the models, the sweeps and the checks. One cloud session re-ran the v8b sweep from the committed code (same code, same model family). Nobody else has rerun the rest.
+- **Not tried:** a cross-era test (fit on Mao's or Stalin's periods and apply to Xi without refitting); dated predictions for the 2027 Party Congress, written in advance; a city-level version of the property test; other ways of measuring each pattern.
+
+## Role of each piece of data
+
+| Data | Role |
+|---|---|
+| CCDI national case totals 2013 to 2025; ccporg 2025 to 2026 patterns; senior filings 2019 to 2025; provincial land revenue | calibration targets, all known in advance. There is no untouched holdout |
+| Provincial test | pre-registered (`province_test/PREREG.md`) before the land data were collected, though ccporg province clustering had already been seen |
+| 2027 Party Congress cycle | the first outcome none of this has seen |
+
+## Try it yourself
+
+Requires Python 3.10+ with numpy and pandas only.
+
+```bash
+cd experiments/ccp-bus/models/E_v8_system_identification
+python3 -I check_invariants.py                              # consistency checks
+python3 -I abc_v13.py --tag v13toy --accept 0.01            # reproduce the latest comparison from the committed sweep
+python3 -I abc_v13.py --tag v13toy --accept 0.01 --drop neigh_ratio,rank_gradient,phd_ratio   # five comparable patterns only
+```
+
+To re-run a sweep yourself, copy `results/sweep_v13toy` to a new folder name and run, for example, `python3 -I sweep_v13.py --draws 500 --seeds 1 --workers 4 --tag mine --rules bus_trust` (it writes new chunks for the rules you name; copy the other rules' chunk files into `results/sweep_mine/` first so ABC can compare against them), then `python3 -I abc_v13.py --tag mine`.
+
+The full sweep takes 10 to 30 minutes on a laptop. The latest version of everything is `model_v13.py`; earlier versions are kept so every round can be reproduced.
+
+**To add a mechanism:** (1) add its parameters to `PB` in `model_v13.py`; (2) add a branch for it in the political layer of `WorldB.step`, and in `WorldB._former` if it should apply to retired officials; (3) add its prior ranges to `RULE_PRIORS` in `sweep_v13.py`; (4) sweep it and run `abc_v13.py`.
+
+**A yardstick, which is ours and not an authority.** A better explanation should (a) produce a senior surge of 3 times or more in a good share of its runs without a dated input, (b) fit the five comparable patterns (misfit below 0.5), and (c) be recovered by the self-test at 0.6 or better. Nothing here meets all three.
+
+## Data in this repository, and what is left out
+
+Included: all code; synthetic results; aggregate real inputs (`results/real_targets*.json`, `data/senior_filings.csv`, `province_test/land_revenue.csv`, `province_test/province_table.csv`); the audit of ccporg.org (`sna_ccporg/REPORT.md`) and the scripts that build it.
+
+**Not included:** the person-level ccporg tables (officials, career links, events). The site states no reuse licence and the tables describe named real individuals' investigation status. `real_targets.py` and `province_test/run_test.py` need those tables; their aggregate outputs are included so everything downstream runs without them.
+
+## Sources
+
+- Torigian, [The Paranoid Style in Chinese Politics](https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics), Foreign Affairs, 7 Dec 2026.
+- Hope, [Strict Governance](https://jamestown.org/strict-governance-the-party-dreams-of-electric-sheep/), Jamestown China Brief 26(23), 4 Dec 2026.
+- Zeng and Yang (2017), informal networks and anti-corruption investigations, [record](https://experts.illinois.edu/en/publications/informal-networks-as-safety-nets-the-role-of-personal-ties-in-chi/).
+- Senior filings: [Xinhua, 2025](https://www.news.cn/20260228/adf58e0daa404c78a8842cbde8522105/c.html); [Beijing Daily, 2024](https://news.bjd.com.cn/2025/02/28/11080859.shtml); [HK01, 2023 to 2025](https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60405255/%E4%BA%94%E4%B8%AD%E5%85%A8%E4%BC%9A-%E5%8D%81%E5%85%AB%E5%A4%A7%E4%BB%A5%E6%9D%A5%E5%A4%84%E5%88%86792%E4%B8%87%E4%BA%BA-%E4%B8%AD%E7%AE%A1%E5%B9%B2%E9%83%A8963%E4%BA%BA); [The Paper, 2020](https://m.thepaper.cn/newsDetail_forward_11713516); [China Daily, 2021](https://china.chinadaily.com.cn/a/202202/26/WS621978f7a3107be497a07de5.html); [blog, 2019](https://m.szhgh.com/Article/opinion/zatan/2024-03-27/349644.html). These were collected through web search and a fetch agent and not checked against the original reports.
+- Provincial land revenue: [Luo Zhiheng, 粤开证券, 7 Apr 2026](https://finance.sina.cn/zl/2026-04-07/zl-inhtrqcf5330564.d.html?from=wap) (charts 6, 9, 10, compiled from provincial finance departments).
+- ccporg.org (Organization Department Plaza), an independent compiled source; see the audit in `sna_ccporg/REPORT.md`.
+
+## Map of the repository
+
+| Path | What |
+|---|---|
+| `models/E_v8_system_identification/` | models v8 to v13, sweeps, ABC, tests, results (`results/ROUNDS.md`) |
+| `models/E_v8_system_identification/DESIGN_v8b.md` | design of the threat-triggered mechanism |
+| `models/A` to `D` | earlier project models (v1 to v7) |
+| `province_test/` | pre-registered provincial test and result |
+| `sna_ccporg/` | audit and scripts for the ccporg.org network (no person-level data) |

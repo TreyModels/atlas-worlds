@@ -1,0 +1,50 @@
+runs 1997 growth>=2 0.147 growth>=3 0.039 strong surge 0.059
+                 senior_growth  senior_surge  months_median  xi_ratio
+h_routine                -0.12         -0.02          -0.18      0.16
+h_former                 -0.06         -0.01           0.56     -0.65
+astound                  -0.05         -0.01          -0.02     -0.00
+know                     -0.04         -0.03          -0.32      0.21
+c0                       -0.03          0.02          -0.16     -0.13
+q_reveal                 -0.03         -0.04          -0.12     -0.01
+g_rank                   -0.03          0.00          -0.20      0.15
+kappa                    -0.03          0.01          -0.01     -0.07
+pol_rate                 -0.02         -0.00          -0.08     -0.07
+a_fail                   -0.01         -0.04           0.03     -0.06
+a_shield                 -0.01         -0.01           0.11     -0.17
+k_max                     0.00         -0.01          -0.10      0.01
+div_share                 0.01         -0.03          -0.34      0.11
+lr                        0.01          0.03          -0.14      0.10
+a_chain                   0.02         -0.00           0.04     -0.02
+obs_deliv_noise           0.02         -0.01          -0.01     -0.01
+core_recruit              0.02          0.04           0.00      0.02
+a_gen                     0.02          0.03           0.02     -0.04
+alpha                     0.03          0.02          -0.01      0.03
+a_succ                    0.03          0.02          -0.09      0.14
+prior_div                 0.04          0.01           0.34     -0.16
+k_surge                   0.06          0.01          -0.09      0.01
+lookback                  0.09          0.06           0.49      0.25
+medians: strong-surge runs vs all
+                    surge     all
+p_h_former          0.655   0.800
+p_lookback         12.446  12.506
+p_c0               -1.249  -1.201
+p_alpha             1.005   1.000
+p_g_rank            1.493   1.749
+p_kappa             0.297   0.300
+p_h_routine         0.013   0.017
+p_pol_rate          0.016   0.014
+p_core_recruit      0.456   0.450
+p_obs_deliv_noise   0.055   0.060
+p_a_succ            1.658   1.499
+p_a_shield          1.423   1.497
+p_know              0.371   0.475
+p_k_max             0.038   0.035
+p_k_surge           1.145   0.998
+p_prior_div         0.034   0.035
+p_div_share         0.237   0.225
+p_lr                0.450   0.426
+p_astound           2.193   1.999
+p_q_reveal          0.357   0.411
+p_a_fail            2.824   3.001
+p_a_chain           1.058   1.000
+p_a_gen             1.100   1.001

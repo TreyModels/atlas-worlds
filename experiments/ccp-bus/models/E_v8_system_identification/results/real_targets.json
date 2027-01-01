@@ -1,0 +1,24 @@
+{
+ "targets": {
+  "xi_ratio": 0.8059534396239598,
+  "phd_ratio": 1.9813953488372094,
+  "months_median": 69.0,
+  "neigh_ratio": 2.04903801302866,
+  "seq_rr": 1.0751421519297306,
+  "rank_gradient": 0.33617743182895493,
+  "growth_25_19": 1.6348949919224556,
+  "surge": 1.5458265139116203
+ },
+ "n_phd_known": 1323,
+ "n_phd": 46,
+ "label": "Calibration patterns, all known during model building. Not a test.",
+ "definition_notes": {
+  "xi_ratio": "real: keyword-heuristic promoted_after_2012; sim: entered after 2012",
+  "phd_ratio": "real: 博士 in CV text, only 46 of 1323 with education text; weak",
+  "months_median": "real: months from start of post held at fall; sim: months in seat",
+  "neigh_ratio": "real: co-service graph share vs degree-binned label shuffle; sim: same-org share vs on-stage non-investigated",
+  "seq_rr": "real: observed/expected earlier-fallen neighbour (risk set); sim: 2026 relative risk given org colleague fell 2025",
+  "rank_gradient": "real: ranks known only for event persons (on-stage), 2025-26; sim: same on-stage conditioning",
+  "growth_25_19, surge": "real: national CCDI filings (mostly low-level); sim: all events"
+ }
+}

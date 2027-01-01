@@ -1,0 +1,13 @@
+{
+ "targets": {
+  "xi_ratio": 0.8059534396239598,
+  "phd_ratio": 1.9813953488372094,
+  "months_median": 69.0,
+  "neigh_ratio": 2.04903801302866,
+  "seq_rr": 1.0751421519297306,
+  "rank_gradient": 0.33617743182895493,
+  "senior_growth": 4.022222222222222,
+  "senior_surge": 1.82
+ },
+ "label": "Calibration; senior timing from data/senior_filings.csv"
+}
